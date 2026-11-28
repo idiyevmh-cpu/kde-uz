@@ -1,0 +1,9 @@
+Source text - Tarjima text
+KDebugSettings - KDebugSettings
+Set which debug messages are shown - Qaysi sozlaş xabarlari körsatilişini belgilang
+KDebugSettings edits which QLoggingCategory are displayed. QLoggingCategory prints messages on the console for applications and you can define which applications display messages for information, warning or critical errors to help debugging Qt applications. - KDebugSettings qaysi QLoggingCategory körsatilişini tahrirlaydi. QLoggingCategory ilovalar uçun konsolga xabarlarni çop etadi va siz Qt ilovalarini sozlaşga yordam beriş uçun qaysi ilovalar maʼlumot, ogohlantiriş yoki kritik xatolar haqidagi xabarlarni körsatişini belgilaşingiz mumkin.
+The main window of KDebugSettings. - KDebugSettings ning asosiy oynasi.
+New features: - Yangi imkoniyatlar:
+Add a Preview button showing the qtlogging.ini file that will be generated, before saving it. - Saqlaşdan oldin yaratiladigan qtlogging.ini faylini körsatuvçi «Oldindan köriş» tugmasini qöşiş.
+Add a --list command line option showing the list of known logging categories. - Maʼlum jurnallaş toifalari röyxatini körsatuvçi --list buyruq satri parametrini qöşiş.
+Add a warning when qtlogging.ini is modified outside the application, with an action for reloading it. - qtlogging.ini ilovadan taşqarida özgartirilganda uni qayta yuklaş amali bilan ogohlantiriş qöşiş.

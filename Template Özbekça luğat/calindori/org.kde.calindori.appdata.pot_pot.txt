@@ -1,0 +1,36 @@
+Source text - Tarjima text
+Calindori - Calindori
+Calendar application - Taqvim ilovasi
+Calindori is a touch friendly calendar application. It has been designed for mobile devices but it can also run on desktop environments. Users of Calindori are able to check previous and future dates and manage tasks and events. - Calindori — sensorli ekranlarga mos taqvim ilovasi. U mobil qurilmalar uçun möljalangan, ammo iş stoli muhitlarida ham işlay oladi. Calindori foydalanuvçilari oldingi va kelajakdagi sanalarni tekşirişlari hamda vazifa va tadbirlarni boşqarişlari mumkin.
+When executing the application for the first time, a new calendar file is created that follows the ical standard. Alternatively, users may create additional calendars or import existing ones. - Ilova birinçi marta işga tuşirilganda ical standartiga amal qiladigan yangi taqvim fayli yaratiladi. Muqobil ravişda foydalanuvçilar qöşimça taqvimlar yaratişlari yoki mavjudlarini import qilişlari mumkin.
+Features: - İmkoniyatlar:
+Agenda - Kun tartibi
+Events - Tadbirlar
+Todos - Vazifalar
+Multiple calendars - Bir neçta taqvimlar
+Import calendar - Taqvimni import qiliş
+Calindori on Mobile - Mobil qurilmada Calindori
+Calindori on Desktop - Kompyuterda Calindori
+General user interface improvements and backend rework - Foydalanuvçi interfeysini umumiy yaxşilaş va backend ni qayta işlaş
+Improvements and fixes - Yaxşilaşlar va tuzatişlar
+Ensure that the footer inline message is displayed on top of the content - Pastki qismdagi içki xabar tarkib ustida körsatilişini taʼminlaş
+Show events by default only on wide screens - Standart böyiça tadbirlarni faqat keng ekranlarda körsatiş
+On desktop, ensure that no more than two page columns are visible at the same time - İş stolida bir vaqtning özida ikkitadan ortiq sahifa ustuni körinmasligini taʼminlaş
+Update translations - Tarjimalarni yangilaş
+New features, improvements and fixes - Yangi imkoniyatlar, yaxşilaşlar va tuzatişlar
+Show progress of month swipes - Oy surişlarining jarayonini körsatiş
+Improve calendar month performance - Taqvim oyi samaradorligini oşiriş
+Directly open calendar files - Taqvim fayllarini töğridan-töğri oçiş
+Show import notifications in the app footer - İmport bildirişnomalarini ilova pastki qismida körsatiş
+Fix inline message display on desktop - İş stolida içki xabar körsatilişini tuzatiş
+Introduce the import-calendar-data action - import-calendar-data amalini joriy etiş
+Fix scheduling of repeating events - Takrorlanuvçi tadbirlarni rejalaştirişni tuzatiş
+Fix time picker display - Vaqt tanlagiç körinişini tuzatiş
+Add attendees support to events - Tadbirlarga iştirokçilarni qöllab-quvvatlaşni qöşiş
+Refactor event and task editor pages - Tadbir va vazifa muharriri sahifalarini qayta tuziş
+Prevent accidental task or event deletion - Vazifa yoki tadbirning tasodifiy öçirilişini oldini oliş
+Offer attendee role editing - İştirokçi rolini tahrirlaşni taklif qiliş
+Solve string puzzles - Satrlar muammosini hal qiliş
+Add a proper generic name for the application - Ilova uçun töğri umumiy nom qöşiş
+Offer export functionality - Eksport funksiyasini taklif qiliş
+Offer import on specific calendars - Muayyan taqvimlarga import qilişni taklif qiliş

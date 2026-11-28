@@ -1,0 +1,11 @@
+Source text - Tarjima text
+Heaptrack - Heaptrack
+A heap memory profiler for Linux - Linux uçun heap xotira profayleri
+Heaptrack traces all memory allocations and annotates these events with stack traces. Dedicated analysis tools then allow you to interpret the heap memory profile to: - Heaptrack barça xotira ajratişlarini kuzatadi va uşbu hodisalarni stek izlari bilan izohlaydi. Maxsus tahlil vositalari esa heap xotira profilini quyidagi maqsadlarda talqin qiliş imkonini beradi:
+find hotspots that need to be optimized to reduce the memory footprint of your application - ilovangizning xotira sarfini kamaytiriş uçun optimizatsiya qilinişi kerak bölgan qaynoq nuqtalarni topiş
+find memory leaks, i.e. locations that allocate memory which is never deallocated - xotira sizib çiqişlarini, yaʼni heç qaçon böşatilmaydigan xotirani ajratadigan joylarni topiş
+find allocation hotspots, i.e. code locations that trigger a lot of memory allocation calls - ajratiş qaynoq nuqtalarini, yaʼni köplab xotira ajratiş çaqiruvlarini keltirib çiqaradigan kod joylarini topiş
+find temporary allocations, which are allocations that are directly followed by their deallocation - vaqtinçalık ajratişlarni, yaʼni darhol böşatilişi bilan davom etadigan ajratişlarni topiş
+Summary of tracked heap memory allocation data - Kuzatilgan heap xotira ajratişi maʼlumotlarining qisqaça mazmuni
+Flamegraph visualization of number of heap memory allocations - Heap xotira ajratişlari sonining alanga grafigi vizualizatsiyasi
+Chart of heap memory allocations over time - Vaqt ötişi bilan heap xotira ajratişlari diagrammasi

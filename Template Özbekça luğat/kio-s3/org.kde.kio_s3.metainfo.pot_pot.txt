@@ -1,0 +1,8 @@
+Source text - Tarjima text
+KIO S3 - KIO S3
+Amazon S3 integration with KDE Plasma and KDE applications - Amazon S3ʼning KDE Plasma va KDE ilovalari bilan integratsiyasi
+KIO S3 enables KIO-aware applications (such as Dolphin, Kate or Gwenview) to access and edit Amazon S3 buckets and objects. - KIO S3 KIO bilan işlovçi ilovalarga (masalan, Dolphin, Kate yoki Gwenview) Amazon S3 paqirlari va obyektlariga kiriş hamda ularni tahrirlaş imkonini beradi.
+Dolphin showing a picture uploaded on an Amazon S3 bucket. - Amazon S3 paqiriga yuklangan rasmni körsatayotgan Dolphin.
+The release improves the handling of large files. Improving the chunking behavior for multipart uploads and streaming downloaded files instead of buffering them in memory. - Uşbu reliz katta fayllar bilan işlaşni yaxşilaydi: köp qismli yuklaşlar uçun bölaklaşni takomillaştiradi va yuklab olingan fayllarni xotirada buferlaş örniga oqimli uzatadi.
+Small bug fix release to fix renaming S3 profiles and implement mkdir operations in a more standard way. - S3 profillarini qayta nomlaşdagi xatoni tuzatiş va mkdir amallarini standartroq tarzda amalga oşirişga qaratilgan kiçik tuzatiş relizi.
+Initial release of kio-s3, which provides access to S3 in Dolphin and other KDE Apps. - Dolphin va boşqa KDE ilovalarida S3ʼga kirişni taʼminlovçi kio-s3ʼning dastlabki relizi.

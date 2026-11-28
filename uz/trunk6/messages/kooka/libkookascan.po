@@ -1,0 +1,1309 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: libkookascan\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: ../libdialogutil/imagefilter.cpp:85
+#, kde-format
+msgid "All Image Files"
+msgstr "Barça tasvir fayllari"
+
+#: ../libdialogutil/imagefilter.cpp:90
+#, kde-format
+msgid "All Files"
+msgstr "Barça fayllar"
+
+#: adddevicedialog.cpp:58
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"If your scanner has not been automatically detected, you can specify it here. "
+"The <interface>Scanner device</interface> is the SANE backend device name. The"
+" <interface>Manufacturer</interface>, <interface>Type</interface> and <interfa"
+"ce>Description</interface> can be used to identify the scanner later.<nl/><nl/"
+">More information on <link url=\"?1\">SANE backends</link>, <link url=\"?2\">l"
+"ocating devices</link>, <link url=\"?3\">HP scanners</link>, <link url=\"?4\">"
+"device not found</link>."
+msgstr ""
+"Agar skaneringiz avtomatik aniqlanmagan bölsa, uni bu yerda körsatişingiz mum"
+"kin. <interface>Skaner qurilmasi</interface> — SANE backend qurilmasi nomi. <i"
+"nterface>Işlab çiqaruvçi</interface>, <interface>Tur</interface> va <interfac"
+"e>Tavsif</interface> keyinçalik skanerni aniqlaş uçun işlatilişi mumkin.<nl/"
+"><nl/>Batafsil maʼlumot: <link url=\"?1\">SANE backendlar</link>, <link url=\""
+"?2\">qurilmalarni topiş</link>, <link url=\"?3\">HP skanerlar</link>, <link u"
+"rl=\"?4\">qurilma topilmadi</link>."
+
+#: adddevicedialog.cpp:77
+#, kde-format
+msgid "Scanner device:"
+msgstr "Skaner qurilmasi:"
+
+#: adddevicedialog.cpp:80 scandevices.cpp:186
+#, kde-format
+msgctxt "Value used for manufacturer if none entered"
+msgid "User specified"
+msgstr "Foydalanuvçi körsatgan"
+
+#: adddevicedialog.cpp:82
+#, kde-format
+msgid "Manufacturer:"
+msgstr "Işlab çiqaruvçi:"
+
+#: adddevicedialog.cpp:86
+#, kde-format
+msgid "Device type:"
+msgstr "Qurilma turi:"
+
+#: adddevicedialog.cpp:90
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: adddevicedialog.cpp:126
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The <interface>Scanner device</interface> should be a backend name (with optio"
+"nal parameters) that is understood by SANE. See <link url=\"man:/sane\">sane(7"
+")</link> or <link url=\"man:/sane-dll\">sane&#8209;dll(5)</link> for more info"
+"rmation on available backends and the format of device names."
+msgstr ""
+"<interface>Skaner qurilmasi</interface> SANE tuşunadigan backend nomi (ixtiyor"
+"iy parametrlar bilan) bölişi kerak. Mavjud backendlar va qurilma nomlari form"
+"ati haqida batafsil maʼlumot oliş uçun <link url=\"man:/sane\">sane(7)</link>"
+" yoki <link url=\"man:/sane-dll\">sane&#8209;dll(5)</link> sahifalariga qarang"
+"."
+
+#: adddevicedialog.cpp:134
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"To find the information that needs to be entered here, try to locate the devic"
+"e using the <link url=\"man:/sane-find-scanner\">sane&#8209;find&#8209;scanner"
+"(1)</link> command for SCSI, USB or parallel port scanners, or the <link url="
+"\"man:/scanimage\">scanimage(1)</link> command with the <icode>&#8209;L</icode"
+"> option for network scanners. If the scanner is found, then enter the device "
+"name displayed by these commands."
+msgstr ""
+"Bu yerga kiritilişi kerak bölgan maʼlumotni topiş uçun SCSI, USB yoki paralle"
+"l portli skanerlar uçun <link url=\"man:/sane-find-scanner\">sane&#8209;find&#"
+"8209;scanner(1)</link> buyruğini, tarmoq skanerlari uçun esa <icode>&#8209;L</"
+"icode> parametri bilan <link url=\"man:/scanimage\">scanimage(1)</link> buyruğ"
+"ini işlatib köring. Agar skaner topilsa, uşbu buyruqlar körsatgan qurilma nomi"
+"ni kiriting."
+
+#: adddevicedialog.cpp:143
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"For a USB or networked HP scanner using <link url=\"http://hplip.sourceforge.n"
+"et/\">HPLIP</link>, try using the <command>hp&#8209;probe</command> command to"
+" locate it, for example <icode>hp&#8209;probe&nbsp;&#8209;b&nbsp;usb</icode> o"
+"r <icode>hp&#8209;probe&nbsp;&#8209;b&nbsp;net</icode>. Note that if the scann"
+"er is found by HPLIP, then the device name <icode>hp:</icode> that it displays"
+" needs to be replaced by <icode>hpaio:</icode> for SANE."
+msgstr ""
+"<link url=\"http://hplip.sourceforge.net/\">HPLIP</link> dan foydalanuvçi USB "
+"yoki tarmoq HP skanerini topiş uçun <command>hp&#8209;probe</command> buyruği"
+"ni işlatib köring, masalan, <icode>hp&#8209;probe&nbsp;&#8209;b&nbsp;usb</icod"
+"e> yoki <icode>hp&#8209;probe&nbsp;&#8209;b&nbsp;net</icode>. Eʼtibor bering, "
+"agar skaner HPLIP tomonidan topilsa, u körsatadigan <icode>hp:</icode> qurilma"
+" nomini SANE uçun <icode>hpaio:</icode> ga almaştiriş kerak."
+
+#: adddevicedialog.cpp:152
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"If these commands fail to locate your scanner, then it may not be supported by"
+" SANE. Check the SANE documentation for a <link url=\"http://www.sane-project."
+"org/sane-supported-devices.html\">list of supported devices</link>."
+msgstr ""
+"Agar uşbu buyruqlar skaneringizni topa olmasa, u SANE tomonidan qöllab-quvvatl"
+"anmasligi mumkin. <link url=\"http://www.sane-project.org/sane-supported-devic"
+"es.html\">Qöllab-quvvatlanadigan qurilmalar röyxati</link> uçun SANE hujjatlar"
+"ini tekşiring."
+
+#: autoselectbar.cpp:56
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<subtitle>Auto Select</subtitle>"
+msgstr "<subtitle>Avtomatik tanlaş</subtitle>"
+
+#: autoselectbar.cpp:82
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This is the grayscale value of the selected threshold"
+msgstr "Bu tanlangan çegaraviy qiymatning kulrang şkala qiymati"
+
+#: autoselectbar.cpp:90
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Perform the auto-detection again"
+msgstr "Avtomatik aniqlaşni qayta bajariş"
+
+#: autoselectbar.cpp:97
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Advanced settings for auto-detection"
+msgstr "Avtomatik aniqlaş uçun qöşimça sozlamalar"
+
+#: autoselectdialog.cpp:56
+#, kde-format
+msgctxt "@title:window"
+msgid "Autoselect Settings"
+msgstr "Avtomatik tanlaş sozlamalari"
+
+#: autoselectdialog.cpp:82
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: autoselectdialog.cpp:83
+#, kde-format
+msgid "White"
+msgstr "Oq"
+
+#: continuescandialog.cpp:61
+#, kde-format
+msgid "First Page"
+msgstr "Birinçi sahifa"
+
+#: continuescandialog.cpp:61
+#, kde-format
+msgid "Next Page"
+msgstr "Keyingi sahifa"
+
+#: continuescandialog.cpp:63
+#, kde-format
+msgid "Start Scan"
+msgstr "Skanerlaşni boşlaş"
+
+#: continuescandialog.cpp:72
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<emphasis strong=\"1\">Ready to scan the first page</emphasis>%1...<nl/><nl/>P"
+"repare the page and then use <interface>Start&nbsp;Scan</interface> to scan it"
+",<nl/>or <interface>Cancel</interface> to cancel the scan."
+msgstr ""
+"<emphasis strong=\"1\">Birinçi sahifani skanerlaşga tayyor</emphasis>%1...<nl"
+"/><nl/>Sahifani tayyorlang va uni skanerlaş uçun <interface>Skanerlaşni&nbsp"
+";boşlaş</interface> tugmasini bosing<nl/>yoki skanerlaşni bekor qiliş uçun "
+"<interface>Bekor&nbsp;qiliş</interface> ni tanlang."
+
+#: continuescandialog.cpp:80
+#, kde-format
+msgid "Scan Next"
+msgstr "Keyingisini skanerlaş"
+
+#: continuescandialog.cpp:84
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<emphasis strong=\"1\">Ready to scan the next page</emphasis>%1...<nl/><nl/>Pr"
+"epare the next page and then use <interface>Scan&nbsp;Next</interface> to scan"
+" it,<nl/>or <interface>Finish</interface> to end the scan batch."
+msgstr ""
+"<emphasis strong=\"1\">Keyingi sahifani skanerlaşga tayyor</emphasis>%1...<nl"
+"/><nl/>Keyingi sahifani tayyorlang va uni skanerlaş uçun <interface>Keyingisi"
+"ni&nbsp;skanerlaş</interface> ni bosing<nl/>yoki skanerlaş turkumini yakunla"
+"sh uçun <interface>Yakunlaş</interface> ni tanlang."
+
+#: continuescandialog.cpp:93
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<emphasis strong=\"1\">Ready to scan the next page</emphasis>%1...<nl/><nl/>Pr"
+"epare the next page and then use <interface>Scan&nbsp;Next</interface> to scan"
+" it,<nl/>or <interface>Finish</interface> to end the scan batch or <interface>"
+"Cancel</interface> to cancel the entire scan."
+msgstr ""
+"<emphasis strong=\"1\">Keyingi sahifani skanerlaşga tayyor</emphasis>%1...<nl"
+"/><nl/>Keyingi sahifani tayyorlang va uni skanerlaş uçun <interface>Keyingisi"
+"ni&nbsp;skanerlaş</interface> ni bosing<nl/>yoki turkumni tugatiş uçun <inte"
+"rface>Yakunlaş</interface> ni, yoxud butun skanerlaşni bekor qiliş uçun <in"
+"terface>Bekor&nbsp;qiliş</interface> ni tanlang."
+
+#: continuescandialog.cpp:107
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<emphasis strong=\"1\">Waiting to scan the first page</emphasis>%1...<nl/><nl/"
+">Prepare the page and then wait, or use <interface>Start&nbsp;Scan</interface>"
+" to scan it immediately<nl/>or <interface>Cancel</interface> to cancel the sca"
+"n."
+msgstr ""
+"<emphasis strong=\"1\">Birinçi sahifani skanerlaş kutilmoqda</emphasis>%1...<"
+"nl/><nl/>Sahifani tayyorlab kuting yoki darhol skanerlaş uçun <interface>Skan"
+"erlaşni&nbsp;boşlaş</interface> ni bosing<nl/>yoki skanerlaşni bekor qiliş"
+" uçun <interface>Bekor&nbsp;qiliş</interface> ni tanlang."
+
+#: continuescandialog.cpp:115
+#, kde-format
+msgid "Scan Now"
+msgstr "Hozir skanerlaş"
+
+#: continuescandialog.cpp:119
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<emphasis strong=\"1\">Waiting to scan the next page</emphasis>%1...<nl/><nl/>"
+"Prepare the next page and then wait, or use <interface>Scan&nbsp;Now</interfac"
+"e> to scan it immediately<nl/>or <interface>Finish</interface> to end the scan"
+" batch."
+msgstr ""
+"<emphasis strong=\"1\">Keyingi sahifani skanerlaş kutilmoqda</emphasis>%1...<"
+"nl/><nl/>Keyingi sahifani tayyorlab kuting yoki darhol skanerlaş uçun <interf"
+"ace>Hozir&nbsp;skanerlaş</interface> ni bosing<nl/>yoki turkumni yakunlaş uç"
+"un <interface>Yakunlaş</interface> ni tanlang."
+
+#: continuescandialog.cpp:128
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<emphasis strong=\"1\">Waiting to scan the next page</emphasis>%1...<nl/><nl/>"
+"Prepare the next page and then wait, or use <interface>Scan&nbsp;Now</interfac"
+"e> to scan it immediately<nl/>or <interface>Finish</interface> to end the scan"
+" batch or <interface>Cancel</interface> to cancel the entire scan."
+msgstr ""
+"<emphasis strong=\"1\">Keyingi sahifani skanerlaş kutilmoqda</emphasis>%1...<"
+"nl/><nl/>Keyingi sahifani tayyorlab kuting yoki darhol skanerlaş uçun <interf"
+"ace>Hozir&nbsp;skanerlaş</interface> ni bosing<nl/>yoki turkumni yakunlaş uç"
+"un <interface>Yakunlaş</interface> ni, yoxud butun skanerlaşni bekor qiliş "
+"uçun <interface>Bekor&nbsp;qiliş</interface> ni tanlang."
+
+#: continuescandialog.cpp:142
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: continuescandialog.cpp:162
+#, kde-format
+msgid "Finish"
+msgstr "Tugatiş"
+
+#: continuescandialog.cpp:235
+#, kde-format
+msgid " (%1 second)"
+msgid_plural " (%1 seconds)"
+msgstr[0] " (%1 soniya)"
+msgstr[1] " (%1 soniya)"
+
+#: continuescandialog.cpp:254
+#, kde-format
+msgid " (Paused)"
+msgstr " (Töxtatib turilgan)"
+
+#: deviceselector.cpp:58
+#, kde-format
+msgid "Select"
+msgstr "Tanlang"
+
+#: deviceselector.cpp:59
+#, kde-format
+msgid "Select Scan Device"
+msgstr "Skanerlaş qurilmasini tanlaş"
+
+#: deviceselector.cpp:71
+#, kde-format
+msgid "Available Scanners:"
+msgstr "Mavjud skanerlar:"
+
+#: deviceselector.cpp:82
+#, kde-format
+msgid "Always use this device at startup"
+msgstr "Işga tuşganda doim uşbu qurilmadan foydalaniş"
+
+#: gammadialog.cpp:53
+#, kde-format
+msgid "Edit Gamma Table"
+msgstr "Gamma jadvalini tahrirlaş"
+
+#: gammadialog.cpp:61
+#, kde-format
+msgid "Brightness"
+msgstr "Yorqinlik"
+
+#: gammadialog.cpp:71
+#, kde-format
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: gammadialog.cpp:81
+#, kde-format
+msgid "Gamma"
+msgstr "Gamma-funksiya"
+
+#: gammadialog.cpp:95
+#, kde-format
+msgid "This gamma table is passed to the scanner hardware."
+msgstr "Uşbu gamma jadvali skaner apparatiga uzatiladi."
+
+#: imagecanvas.cpp:785
+#, kde-format
+msgid "Fit Best"
+msgstr "Eng mos ölçam"
+
+#: imagecanvas.cpp:786
+#, kde-format
+msgid "Original size"
+msgstr "Asl ölçam"
+
+#: imagecanvas.cpp:787
+#, kde-format
+msgid "Fit Width"
+msgstr "Kenglik böyiça moslaştiriş"
+
+#: imagecanvas.cpp:788
+#, kde-format
+msgid "Fit Height"
+msgstr "Balandlikka moslaş"
+
+#: imagecanvas.cpp:789
+#, kde-format
+msgid "Zoom %1%"
+msgstr "Masştab %1%"
+
+#: imagecanvas.cpp:790
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: imagecanvas.cpp:888
+#, kde-format
+msgid "%1x%2 pix, %3 bpp"
+msgstr "%1x%2 piksel, %3 bpp"
+
+#: imgscaledialog.cpp:51
+#, kde-format
+msgid "Image Zoom"
+msgstr "Tasvir massştabi"
+
+#: imgscaledialog.cpp:68
+#, kde-format
+msgid "25 %"
+msgstr "25 %"
+
+#: imgscaledialog.cpp:75
+#, kde-format
+msgid "50 %"
+msgstr "50 %"
+
+#: imgscaledialog.cpp:82
+#, kde-format
+msgid "75 %"
+msgstr "75 %"
+
+#: imgscaledialog.cpp:89
+#, kde-format
+msgid "&100 %"
+msgstr "&100 %"
+
+#: imgscaledialog.cpp:101
+#, kde-format
+msgid "150 &%"
+msgstr "150 &%"
+
+#: imgscaledialog.cpp:108
+#, kde-format
+msgid "200 %"
+msgstr "200 %"
+
+#: imgscaledialog.cpp:115
+#, kde-format
+msgid "300 %"
+msgstr "300 %"
+
+#: imgscaledialog.cpp:122
+#, kde-format
+msgid "400 %"
+msgstr "400 %"
+
+#: imgscaledialog.cpp:137
+#, kde-format
+msgid "Custom:"
+msgstr "Maxsus:"
+
+#: kscancontrols.cpp:67
+#, kde-format
+msgid "(Unknown)"
+msgstr "(Nomaʼlum)"
+
+#: kscancontrols.cpp:170
+#, kde-format
+msgid "Reset this setting to its standard value, %1"
+msgstr "Uşbu sozlamani standart qiymatiga qaytariş: %1"
+
+#: kscancontrols.cpp:422
+#, kde-format
+msgid "PNM Image Files (*.pnm *.pbm *.pgm *.ppm)"
+msgstr "PNM tasvir fayllari (*.pnm *.pbm *.pgm *.ppm)"
+
+#: kscandevice.cpp:296
+#, kde-format
+msgid "No scanner selected"
+msgstr "Skaner tanlanmagan"
+
+#: kscandevice.cpp:1938
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The scanner<nl/><icode>%1</icode><nl/>requires authentication."
+msgstr "<icode>%1</icode><nl/>skaneri autentifikatsiyani talab qiladi."
+
+#: kscandevice.cpp:1939
+#, kde-format
+msgid "Scanner Authentication"
+msgstr "Skaner autentifikatsiyasi"
+
+#: kscandevice.cpp:1983
+#, kde-format
+msgid "OK"
+msgstr "OK"
+
+#: kscandevice.cpp:1984
+#, kde-format
+msgid "No device"
+msgstr "Qurilma yöq"
+
+#: kscandevice.cpp:1985
+#, kde-format
+msgid "Bad parameter"
+msgstr "Nötöğri parametr"
+
+#: kscandevice.cpp:1986
+#, kde-format
+msgid "Cannot open device"
+msgstr "Qurilmani oçib bölmadi"
+
+#: kscandevice.cpp:1987
+#, kde-format
+msgid "sane_control_option() failed"
+msgstr "sane_control_option() muvaffaqiyatsiz tugadi"
+
+#: kscandevice.cpp:1988
+#, kde-format
+msgid "Error while scanning"
+msgstr "Skanerlaşda xatolik"
+
+#: kscandevice.cpp:1989
+#, kde-format
+msgid "Empty picture"
+msgstr "Böş tasvir"
+
+#: kscandevice.cpp:1990
+#, kde-format
+msgid "Out of memory"
+msgstr "Xotira yetarli emas"
+
+#: kscandevice.cpp:1991
+#, kde-format
+msgid "Needs reload"
+msgstr "Qayta yuklaş kerak"
+
+#: kscandevice.cpp:1992
+#, kde-format
+msgid "Cancelled"
+msgstr "Bekor qilindi"
+
+#: kscandevice.cpp:1993
+#, kde-format
+msgid "Not active"
+msgstr "Faol emas"
+
+#: kscandevice.cpp:1994
+#, kde-format
+msgid "Not supported"
+msgstr "Qöllab-quvvatlanmaydi"
+
+#: kscandevice.cpp:1995
+#, kde-format
+msgid "ADF no document loaded"
+msgstr "ADF da hujjat yuklanmagan"
+
+#: kscandevice.cpp:1996
+#, kde-format
+msgid "ADF empty"
+msgstr "ADF böş"
+
+#: kscandevice.cpp:1997
+#, kde-format
+msgid "Not accepted"
+msgstr "Qabul qilinmadi"
+
+#: kscandevice.cpp:1998
+#, kde-format
+msgid "Unknown status %1"
+msgstr "Nomaʼlum holat: %1"
+
+#: kscanoption.cpp:1027
+#, kde-format
+msgid "pixels"
+msgstr "piksel"
+
+#: kscanoption.cpp:1028
+#, kde-format
+msgid "bits"
+msgstr "bit"
+
+#: kscanoption.cpp:1029
+#, kde-format
+msgid "mm"
+msgstr "mm"
+
+#: kscanoption.cpp:1030
+#, kde-format
+msgid "dpi"
+msgstr "dpi"
+
+#: kscanoption.cpp:1031
+#, kde-format
+msgid "%"
+msgstr "%"
+
+#: kscanoption.cpp:1032
+#, kde-format
+msgid "µsec"
+msgstr "µsek"
+
+#: multiscandialog.cpp:56
+#, kde-format
+msgctxt "@item:inlistbox no rotation"
+msgid "None"
+msgstr "Yöq"
+
+#: multiscandialog.cpp:57
+#, kde-format
+msgctxt "@item:inlistbox rotation 90 degrees"
+msgid "90°"
+msgstr "90°"
+
+#: multiscandialog.cpp:58
+#, kde-format
+msgctxt "@item:inlistbox rotation 180 degrees"
+msgid "180°"
+msgstr "180°"
+
+#: multiscandialog.cpp:59
+#, kde-format
+msgctxt "@item:inlistbox rotation 270 degrees"
+msgid "270°"
+msgstr "270°"
+
+#: multiscandialog.cpp:71
+#, kde-format
+msgid "ADF & Multiple Scan Options"
+msgstr "ADF va köp sahifali skanerlaş parametrlari"
+
+#: multiscandialog.cpp:87
+#, kde-format
+msgid "Scan source:"
+msgstr "Skanerlaş manbasi:"
+
+#: multiscandialog.cpp:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the scan source"
+msgstr "Skanerlaş manbasini tanlang"
+
+#: multiscandialog.cpp:116
+#, kde-format
+msgid "Scan and ADF"
+msgstr "Skanerlaş va ADF"
+
+#: multiscandialog.cpp:126
+#, kde-format
+msgid "Single scan"
+msgstr "Bitta skanerlaş"
+
+#: multiscandialog.cpp:127
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Perform a single scan from the selected source"
+msgstr "Tanlangan manbadan bitta skanerlaşni bajariş"
+
+#: multiscandialog.cpp:133
+#, kde-format
+msgid "Multiple scan"
+msgstr "Köp martalik skanerlaş"
+
+#: multiscandialog.cpp:134
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Perform multiple scans from the selected source"
+msgstr "Tanlangan manbadan bir neça marta skanerlaşni bajariş"
+
+#: multiscandialog.cpp:144
+#, kde-format
+msgid "Scan until ADF is empty"
+msgstr "ADF böşagunça skanerlaş"
+
+#: multiscandialog.cpp:145
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Keep scanning until the automatic document feeder is empty"
+msgstr "Avtomatik hujjat uzatgiç böşagunça skanerlaşni davom ettiriş"
+
+#: multiscandialog.cpp:151
+#, kde-format
+msgid "Wait until ready for next scan"
+msgstr "Keyingi skanerlaşga tayyor bölginça kutiş"
+
+#: multiscandialog.cpp:152
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Wait for confirmation between scans"
+msgstr "Skanerlaşlar orasida tasdiqlaşni kutiş"
+
+#: multiscandialog.cpp:158
+#, kde-format
+msgid "Scan after waiting for"
+msgstr "Kutişdan keyin skanerlaş:"
+
+#: multiscandialog.cpp:159
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delay for a time between scans"
+msgstr "Skanerlaşlar orasida maʼlum vaqt keçiktiriş"
+
+#: multiscandialog.cpp:165
+#, kde-format
+msgctxt "Time unit"
+msgid " second"
+msgid_plural " seconds"
+msgstr[0] " soniya"
+msgstr[1] " soniya"
+
+#: multiscandialog.cpp:166
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the delay time between scans"
+msgstr "Skanerlaşlar orasidagi keçiktiriş vaqtini örnatiş"
+
+#: multiscandialog.cpp:171
+#, kde-format
+msgid "Wait or delay before the first scan"
+msgstr "Birinçi skanerlaşdan oldin kutiş yoki keçiktiriş"
+
+#: multiscandialog.cpp:172
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Wait for confirmation or delay for the set time before the first scan starts"
+msgstr ""
+"Birinçi skanerlaş boşlanişidan oldin tasdiqlaşni kutiş yoki belgilangan vaq"
+"tga keçiktiriş"
+
+#: multiscandialog.cpp:182
+#, kde-format
+msgid "Destination"
+msgstr "Manzil"
+
+#: multiscandialog.cpp:188
+#, kde-format
+msgid "Process multiple scans as a batch"
+msgstr "Bir neçta skanerlaşni turkum sifatida qayta işlaş"
+
+#: multiscandialog.cpp:190
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set this option on to process multiple scans together in a batch, or turn it o"
+"ff to process them individually.<br/><br/>The effect of this option depends on"
+" the selected destination and its own settings. For example, sharing multiple "
+"scans by email, with this option on, will attach all of the scans to the same "
+"email message.  With this option off, they will each be attached to a separate"
+" message."
+msgstr ""
+"Bir neçta skanerlaşni birgalikda turkum sifatida qayta işlaş uçun bu paramet"
+"rni yoqing yoki har birini alohida qayta işlaş uçun öçiring.<br/><br/>Uşbu pa"
+"rametrning taʼsiri tanlangan manzil va uning sozlamalariga boğliq. Masalan, bi"
+"r neçta skanerni elektron poçta orqali ulaşişda bu parametr yoqilgan bölsa, "
+"barça skanerlar bitta xabarga biriktiriladi. Öçirilgan bölsa, har biri alohida"
+" xabarga biriktiriladi."
+
+#: multiscandialog.cpp:201
+#, kde-format
+msgid "Automatically generate file names"
+msgstr "Fayl nomlarini avtomatik yaratiş"
+
+#: multiscandialog.cpp:203
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Set this option on to automatically generate a file name when possible, or tur"
+"n it off to always ask for a name.<br/><br/>The effect of this option depends "
+"on the selected destination and its own settings. For example, when saving to "
+"the scan gallery or another location a file name will be requested for the fir"
+"st file of a multiple scan. From then on the file name will be automatically i"
+"ncremented to generate the next.<br/><br/>A numeric suffix, or '#' characters,"
+" for the first file name will be automatically incremented with the same numbe"
+"r of digits as entered.  Any existing numbered file will be skipped and not ov"
+"erwritten."
+msgstr ""
+"Imkon bölganida fayl nomini avtomatik yaratiş uçun bu parametrni yoqing yoki "
+"har doim nom söraş uçun öçiring.<br/><br/>Uşbu parametrning taʼsiri tanlangan"
+" manzil va uning sozlamalariga boğliq. Masalan, skaner galereyasiga yoki boşqa"
+" joyga saqlaşda köp sahifali skanerlaşning birinçi fayli uçun fayl nomi söra"
+"ladi. Şundan söng keyingi nomlarni yaratiş uçun fayl nomi avtomatik ravişda "
+"oşirib boriladi.<br/><br/>Birinçi fayl nomi uçun raqamli qöşimça yoki '#' belg"
+"ilari kiritilgan raqamlar soni bilan avtomatik oşiriladi. Mavjud raqamlangan f"
+"ayl ötlab ötiladi va ustiga yozilmaydi."
+
+#: multiscandialog.cpp:222
+#, kde-format
+msgid "Rotation"
+msgstr "Buriş"
+
+#: multiscandialog.cpp:228
+#, kde-format
+msgid "Odd pages:"
+msgstr "Toq sahifalar:"
+
+#: multiscandialog.cpp:232
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the rotation for odd scan pages. The first page is page 1."
+msgstr ""
+"Toq skanerlangan sahifalar uçun burilişni tanlang. Birinçi sahifa 1-sahifadir"
+"."
+
+#: multiscandialog.cpp:237
+#, kde-format
+msgid "Even pages:"
+msgstr "Juft sahifalar:"
+
+#: multiscandialog.cpp:241
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the rotation for even scan pages."
+msgstr "Juft skanerlangan sahifalar uçun burilişni tanlang."
+
+#: previewer.cpp:242
+#, no-c-format, kde-format
+msgctxt "@info:status"
+msgid "%1x%2mm, %3x%4pix"
+msgstr "%1x%2mm, %3x%4piksel"
+
+#: previewer.cpp:245
+#, no-c-format, kde-format
+msgctxt "@info:status"
+msgid "%1x%2mm"
+msgstr "%1x%2mm"
+
+#: previewer.cpp:335
+#, kde-format
+msgid ""
+"The autodetection of images on the preview depends on the background color of "
+"the preview image (the result of scanning with no document loaded).\n\nPlease "
+"select whether the background of the preview image is black or white."
+msgstr ""
+"Oldindan körişdagi tasvirlarni avtomatik aniqlaş oldindan köriş tasvirining"
+" fon rangiga (hujjat yuklanmasdan skanerlaş natijasiga) boğliq.\n\nIltimos, o"
+"ldindan köriş tasvirining foni qora yoki oq ekanligini tanlang."
+
+#: previewer.cpp:336
+#, kde-format
+msgctxt "@title:window"
+msgid "Autodetection Background"
+msgstr "Avtomatik aniqlaş foni"
+
+#: previewer.cpp:337
+#, kde-format
+msgctxt "@action:button Name of colour"
+msgid "White"
+msgstr "Oq"
+
+#: previewer.cpp:338
+#, kde-format
+msgctxt "@action:button Name of colour"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: scandevices.cpp:204
+#, kde-format
+msgid "Unknown device '%1'"
+msgstr "Nomaʼlum qurilma: '%1'"
+
+#: scanglobal.cpp:152
+#, kde-format
+msgid "SANE - Scanner Access Now Easy"
+msgstr "SANE - Scanner Access Now Easy"
+
+#: scanglobal.cpp:153
+#, kde-format
+msgid "Scanner access and driver library"
+msgstr "Skanerga kiriş va drayver kutubxonasi"
+
+#: scanglobal.cpp:160
+#, kde-format
+msgid "LibTIFF"
+msgstr "LibTIFF"
+
+#: scanglobal.cpp:161
+#, kde-format
+msgid "TIFF image format library"
+msgstr "TIFF tasvir formati kutubxonasi"
+
+#: scanglobal.cpp:174
+#, kde-format
+msgid "libpaper"
+msgstr "libpaper"
+
+#: scanglobal.cpp:175
+#, kde-format
+msgid "Paper size configuration library"
+msgstr "Qoğoz ölçamini sozlaş kutubxonasi"
+
+#: scanimage.cpp:76
+#, kde-format
+msgid "Loading non-local images is not yet implemented"
+msgstr "Mahalliy bölmagan tasvirlarni yuklaş hali amalga oşirilmagan"
+
+#: scanimage.cpp:128
+#, kde-format
+msgid "Image loading failed"
+msgstr "Rasmni yuklaş muvaffaqiyatsiz tugadi"
+
+#: scanimage.cpp:162
+#, kde-format
+msgid "Failed to open TIFF file"
+msgstr "TIFF faylini oçib bölmadi"
+
+#: scanimage.cpp:169
+#, kde-format
+msgid "Failed to read TIFF directory"
+msgstr "TIFF jildini öqib bölmadi"
+
+#: scanimage.cpp:199
+#, kde-format
+msgid "Failed to read TIFF image"
+msgstr "TIFF tasvirini öqib bölmadi"
+
+#: scanimage.cpp:229
+#, kde-format
+msgid "TIFF not supported"
+msgstr "TIFF qöllab-quvvatlanmaydi"
+
+#: scanparams.cpp:139
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<title>Scanner&nbsp;Settings</title>"
+msgstr "<title>Skaner&nbsp;sozlamalari</title>"
+
+#: scanparams.cpp:158
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Multiple scans are enabled.<nl/><link url=\"1\">Do not show again</link>"
+msgstr ""
+"Köp martalik skanerlaş yoqilgan.<nl/><link url=\"1\">Qayta körsatilmasin</lin"
+"k>"
+
+#: scanparams.cpp:175
+#, kde-format
+msgid "Pre&view"
+msgstr "&Oldindan köriş"
+
+#: scanparams.cpp:176
+#, kde-format
+msgid "Start a preview scan and show the preview image"
+msgstr ""
+"Oldindan köriş skanerlaşini boşlaş va oldindan köriş tasvirini körsatiş"
+
+#: scanparams.cpp:181
+#, kde-format
+msgid "Star&t Scan"
+msgstr "Skanerlaşni &boşlaş"
+
+#: scanparams.cpp:182
+#, kde-format
+msgid "Start a scan and save the scanned image"
+msgstr "Skanerlaşni boşlaş va skanerlangan tasvirni saqlaş"
+
+#: scanparams.cpp:209
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: scanparams.cpp:213
+#, kde-format
+msgid "Scanning"
+msgstr "Skanerlanmoqda"
+
+#: scanparams.cpp:256
+#, kde-format
+msgid "&Basic"
+msgstr "&Asosiy"
+
+#: scanparams.cpp:257
+#, kde-format
+msgid "Other"
+msgstr "Boşqa"
+
+#: scanparams.cpp:258
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: scanparams.cpp:284
+#, kde-format
+msgid "SANE Debug (from PNM image)"
+msgstr "SANE Debug (PNM tasvirdan)"
+
+#: scanparams.cpp:285
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Operate in the same way that a real scanner does (including scan area, image p"
+"rocessing etc.), but reading from the specified image file. See <link url=\"ma"
+"n:sane-pnm(5)\">sane-pnm(5)</link> for more information."
+msgstr ""
+"Haqiqiy skaner kabi (skanerlaş maydoni, tasvirni qayta işlaş va hokazolarni "
+"inobatga olib) işlaydi, lekin körsatilgan tasvir faylidan öqiydi. Batafsil ma’"
+"lumot uçun <link url=\"man:sane-pnm(5)\">sane-pnm(5)</link> ga qarang."
+
+#: scanparams.cpp:287
+#, kde-format
+msgid "Virtual Scanner (any image format)"
+msgstr "Virtual skaner (istalgan tasvir formati)"
+
+#: scanparams.cpp:288
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid ""
+"Do not perform any scanning or processing, but simply read the specified image"
+" file. This is for testing the image saving, etc."
+msgstr ""
+"Heç qanday skanerlaş yoki qayta işlaşni bajarmasdan, şunçaki körsatilgan tas"
+"vir faylini öqiydi. Bu tasvirni saqlaş va şunga öxşaşlarni sinaş uçundur."
+
+#: scanparams.cpp:301
+#, kde-format
+msgid "Reading mode:"
+msgstr "Öqiş rejimi:"
+
+#: scanparams.cpp:395
+#, kde-format
+msgid "ADF && Multiple Scan Options..."
+msgstr "ADF && köp sahifali skanerlaş parametrlari..."
+
+#: scanparams.cpp:397
+#, kde-format
+msgctxt "@info:tootip"
+msgid "Set ADF, rotation and destination options for scanning multiple pages"
+msgstr ""
+"Köp sahifalarni skanerlaş uçun ADF, buriş va manzil parametrlarini örnatiş"
+
+#: scanparams.cpp:421
+#, kde-format
+msgid "Default (from scan settings)"
+msgstr "Standart (skanerlaş sozlamalaridan)"
+
+#: scanparams.cpp:422
+#, kde-format
+msgid "Black/white bitmap"
+msgstr "Oq-qora rastr tasvir"
+
+#: scanparams.cpp:423
+#, kde-format
+msgid "Grey scale"
+msgstr "Kulrang şkala"
+
+#: scanparams.cpp:424
+#, kde-format
+msgid "Low colour"
+msgstr "Past rangli"
+
+#: scanparams.cpp:425
+#, kde-format
+msgid "High colour"
+msgstr "Yuqori rangli"
+
+#: scanparams.cpp:435
+#, kde-format
+msgid "Force image format:"
+msgstr "Tasvir formatini majburlaş:"
+
+#: scanparams.cpp:488
+#, kde-format
+msgid "Edit Gamma Table..."
+msgstr "Gamma jadvalini tahrirlaş..."
+
+#: scanparams.cpp:579
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<title>No scanner selected</title><nl/><nl/>Select a scanner device to perform"
+" scanning."
+msgstr ""
+"<title>Skaner tanlanmagan</title><nl/><nl/>Skanerlaşni bajariş uçun skaner q"
+"urilmasini tanlang."
+
+#: scanparams.cpp:599
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<title>No scanner found, or unable to access it</title><nl/><nl/>There was a p"
+"roblem using the SANE (Scanner Access Now Easy) library to access the scanner "
+"device.  There may be a problem with your SANE installation, or it may not be "
+"configured to support your scanner.<nl/><nl/>Check that SANE is correctly inst"
+"alled and configured on your system, and also that the scanner device name and"
+" settings are correct.<nl/><nl/>See the SANE project home page (<link url=\"ht"
+"tp://www.sane-project.org\">www.sane-project.org</link>) for more information "
+"on SANE installation and setup."
+msgstr ""
+"<title>Skaner topilmadi yoki unga kirib bölmadi</title><nl/><nl/>Skaner qurilm"
+"asiga kirişda SANE (Scanner Access Now Easy) kutubxonasidan foydalanişda mua"
+"mmo yuz berdi. SANE örnatilişida muammo bölişi yoki u skaneringizni qöllab-q"
+"uvvatlaş uçun sozlanmagan bölişi mumkin.<nl/><nl/>Tizimingizda SANE töğri ör"
+"natilgani va sozlanganini, şuningdek skaner qurilmasi nomi hamda sozlamalari t"
+"öğri ekanligini tekşiring.<nl/><nl/>SANE ni örnatiş va sozlaş haqida batafsi"
+"l maʼlumot oliş uçun SANE loyihasining boş sahifasiga (<link url=\"http://www"
+".sane-project.org\">www.sane-project.org</link>) qarang."
+
+#: scanparams.cpp:698
+#, kde-format
+msgid "1-bit depth scan cannot be done in color"
+msgstr "1-bitli çuqurlikdagi skanerlaşni rangli qilib bölmaydi"
+
+#: scanparams.cpp:701
+#, kde-format
+msgid "16-bit depth scans are not supported"
+msgstr "16-bitli çuqurlikdagi skanerlaşlar qöllab-quvvatlanmaydi"
+
+#: scanparams.cpp:711
+#, kde-format
+msgid "A file must be entered for testing or virtual scanning"
+msgstr "Sinov yoki virtual skanerlaş uçun fayl kiritilişi şart"
+
+#: scanparams.cpp:717
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The testing or virtual file <filename>%1</filename><nl/>was not found or is no"
+"t readable."
+msgstr ""
+"<filename>%1</filename> sinov yoki virtual fayli<nl/>topilmadi yoki öqib bölma"
+"ydi."
+
+#: scanparams.cpp:728
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"SANE Debug can only read PNM files.<nl/>The specified file is type <icode>%1</"
+"icode>."
+msgstr ""
+"SANE Debug faqat PNM fayllarini öqiy oladi.<nl/>Körsatilgan fayl turi: <icode>"
+"%1</icode>."
+
+#: scanparams.cpp:743
+#, kde-kuit-format
+msgid "Scan in progress"
+msgstr "Skanerlaş davom etmoqda"
+
+#: scanparams.cpp:744
+#, kde-kuit-format
+msgid "Scan in progress<nl/><nl/>%1"
+msgstr "Skanerlaş davom etmoqda<nl/><nl/>%1"
+
+#: scanparams.cpp:764
+#, kde-format
+msgid "Cannot preview in Virtual Scanner mode"
+msgstr "Virtual skaner rejimida oldindan köriş mumkin emas"
+
+#: scanparams.cpp:775
+#, kde-format
+msgid ""
+"The scan source is set to the automatic document feeder.<br/>The preview may t"
+"ake the first sheet from the feeder.<br/><br/>Are you sure you want to preview"
+"?"
+msgstr ""
+"Skanerlaş manbasi avtomatik hujjat uzatgiçga örnatilgan.<br/>Oldindan köriş "
+"uzatgiçdan birinçi varaqni olişi mumkin.<br/><br/>Haqiqatan ham oldindan köri"
+"şni xohlaysizmi?"
+
+#: scanparams.cpp:779
+#, kde-format
+msgid "ADF Selected"
+msgstr "ADF tanlangan"
+
+#: scanparams.cpp:780
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#. i18n: ectx: label, entry (StartupOnlyLocal), group (Startup)
+#: scansettings.kcfg:20
+#, kde-format
+msgid "Query network for available scanners"
+msgstr "Mavjud skanerlar uçun tarmoqdan söraş"
+
+#. i18n: ectx: tooltip, entry (StartupOnlyLocal), group (Startup)
+#: scansettings.kcfg:21
+#, kde-format
+msgid ""
+"<div>Check this if you want a network query for available scanners.<br/><br/>N"
+"ote that this does not mean a query over the entire network, but only those ho"
+"sts configured for SANE.</div>"
+msgstr ""
+"<div>Mavjud skanerlar uçun tarmoq sörovini amalga oşirişni istasangiz, buni b"
+"elgilang.<br/><br/>Eʼtibor bering, bu butun tarmoq böylab söraşni emas, balki"
+" faqat SANE uçun sozlangan xostlarni anglatadi.</div>"
+
+#. i18n: ectx: label, entry (StartupUseProxy), group (Startup)
+#: scansettings.kcfg:26
+#, kde-format
+msgid "Use the system proxy settings to access network scanners"
+msgstr ""
+"Tarmoq skanerlariga kiriş uçun tizim proksi sozlamalaridan foydalaniş"
+
+#. i18n: ectx: tooltip, entry (StartupUseProxy), group (Startup)
+#: scansettings.kcfg:27
+#, kde-format
+msgid ""
+"<div>Check this if you want to use the standard system proxy settings to acces"
+"s network scanners.<br/><br/>Note that some SANE backends (for example 'escl')"
+" may not work properly through a proxy.</div>"
+msgstr ""
+"<div>Tarmoq skanerlariga kiriş uçun standart tizim proksi sozlamalaridan foyd"
+"alanişni istasangiz, buni belgilang.<br/><br/>Eʼtibor bering, baʼzi SANE back"
+"endlar (masalan, 'escl') proksi orqali töğri işlamasligi mumkin.</div>"
+
+#. i18n: ectx: label, entry (StartupSkipAsk), group (Startup)
+#: scansettings.kcfg:36
+#, kde-format
+msgid "Show the scanner selection dialog"
+msgstr "Skaner tanlaş oynasini körsatiş"
+
+#. i18n: ectx: tooltip, entry (StartupSkipAsk), group (Startup)
+#: scansettings.kcfg:37
+#, kde-format
+msgid "<div>Check this to show the scanner selection dialog on startup.</div>"
+msgstr ""
+"<div>Işga tuşganda skaner tanlaş oynasini körsatiş uçun buni belgilang.</div"
+">"
+
+#. i18n: ectx: label, entry (PreviewAutoselThreshold), group (Options SCANNERNAME)
+#: scansettings.kcfg:73
+#, kde-format
+msgid "Threshold:"
+msgstr "Çegara qiymati:"
+
+#. i18n: ectx: tooltip, entry (PreviewAutoselThreshold), group (Options SCANNERNAME)
+#: scansettings.kcfg:74
+#, kde-format
+msgid ""
+"<div>Threshold for auto-detection. All pixels lighter (on a black background) "
+"or darker (on a white background) than this are considered to be part of the i"
+"mage.</div>"
+msgstr ""
+"<div>Avtomatik aniqlaş uçun çegaraviy qiymat. Bundan yoruğroq (qora fonda) yo"
+"ki töqroq (oq fonda) bölgan barça piksellar tasvirning bir qismi sifatida qara"
+"ladi.</div>"
+
+#. i18n: ectx: label, entry (PreviewAutoselDustsize), group (Options SCANNERNAME)
+#: scansettings.kcfg:81
+#, kde-format
+msgid "Dust size (pixels):"
+msgstr "Çang ölçami (piksellarda):"
+
+#. i18n: ectx: tooltip, entry (PreviewAutoselDustsize), group (Options SCANNERNAME)
+#: scansettings.kcfg:82
+#, kde-format
+msgid ""
+"<div>Set the dust size; dark or light areas smaller than this will be ignored<"
+"/div>"
+msgstr ""
+"<div>Çang ölçamini örnating; bundan kiçik töq yoki yoruğ joylar eʼtiborsiz qol"
+"diriladi</div>"
+
+#. i18n: ectx: label, entry (PreviewAutoselMargin), group (Options SCANNERNAME)
+#: scansettings.kcfg:89
+#, kde-format
+msgid "Add/subtract margin (mm):"
+msgstr "Çetki boşliqni qöşiş/ayiriş (mm):"
+
+#. i18n: ectx: tooltip, entry (PreviewAutoselMargin), group (Options SCANNERNAME)
+#: scansettings.kcfg:90
+#, kde-format
+msgid ""
+"<div>Set a margin to be added to or subtracted from the detected area</div>"
+msgstr ""
+"<div>Aniqlangan maydonga qöşiladigan yoki undan ayiriladigan çetki boşliqni ör"
+"nating</div>"
+
+#. i18n: ectx: label, entry (PreviewAutoselBackground), group (Options SCANNERNAME)
+#: scansettings.kcfg:97
+#, kde-format
+msgid "Scanner background:"
+msgstr "Skaner foni:"
+
+#. i18n: ectx: tooltip, entry (PreviewAutoselBackground), group (Options SCANNERNAME)
+#: scansettings.kcfg:98
+#, kde-format
+msgid ""
+"<div>Select whether a scan of the empty scanner glass results in a black or a "
+"white image</div>"
+msgstr ""
+"<div>Böş skaner oynasini skanerlaş qora yoki oq tasvir berişini tanlang</div>"
+
+#: scansizeselector.cpp:57
+#, kde-format
+msgid "Set the size of the scanned area"
+msgstr "Skanerlangan maydon ölçamini örnatiş"
+
+#: scansizeselector.cpp:62
+#, kde-format
+msgid "Full size"
+msgstr "Töliq ölçam"
+
+#: scansizeselector.cpp:63
+#, kde-format
+msgid "(No selection)"
+msgstr "(Tanlanmagan)"
+
+#: scansizeselector.cpp:75
+#, kde-format
+msgid "Portrait"
+msgstr "Tik (Portret)"
+
+#: scansizeselector.cpp:80
+#, kde-format
+msgid "Landscape"
+msgstr "Yotiq (Albom)"
+
+#: scansizeselector.cpp:91
+#, kde-format
+msgid "Set the orientation for a preset size of the scanned area"
+msgstr ""
+"Skanerlangan maydonning oldindan örnatilgan ölçami uçun yönalişni örnatiş"
+
+#: scansizeselector.cpp:197
+#, kde-format
+msgid "Selection"
+msgstr "Tanlov"

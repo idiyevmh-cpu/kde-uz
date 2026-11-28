@@ -1,0 +1,86 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+The file sounds.xml was not found in\n$KDEDIR/share/apps/klettres/\n\nPlease install this file and start KLettres again.\n\n - sounds.xml fayli\n$KDEDIR/share/apps/klettres/ katalogida topilmadi\n\nIltimos, uşbu faylni örnating va KLettresʼni qayta işga tuşiring.\n\n
+KLettres - Error - KLettres - Xatolik
+New Sound - Yangi tovuş
+Play a new sound - Yangi tovuşni çaliş
+You can play a new sound by clicking this button or using the File menu, New Sound. - Yangi tovuşni uşbu tugmani bosib yoki Fayl menyusidan Yangi tovuş bandini tanlab çalişingiz mumkin.
+Get Alphabet in New Language... - Yangi tilda alifboni oliş...
+Replay Sound - Tovuşni qayta çaliş
+Play the same sound again - Xuddi şu tovuşni yana çaliş
+You can replay the same sound again by clicking this button or using the File menu, Replay Sound. - Xuddi şu tovuşni uşbu tugmani bosib yoki Fayl menyusidan Tovuşni qayta çaliş bandini tanlab qayta çalişingiz mumkin.
+L&evel - &Bosqiç
+Select the level - Bosqiçni tanlang
+You can select the level: level 1 displays a letter and you hear it; level 2 does not display the letter, you only hear it; level 3 displays a syllable and you hear it; level 4 does not display the syllable, you only hear it. - Bosqiçni tanlaşingiz mumkin: 1-bosqiçda harf körsatiladi va uni eşitasiz; 2-bosqiçda harf körsatilmaydi, faqat eşitasiz; 3-bosqiçda böğin körsatiladi va uni eşitasiz; 4-bosqiçda böğin körsatilmaydi, faqat eşitasiz.
+&Language - &Til
+Level %1 - %1-bosqiç
+Themes - Mavzular
+Select the theme - Mavzuni tanlang
+Here you can change the theme for KLettres. A theme consists in the background picture and the font color for the letter displayed. - Bu yerda KLettres uçun mavzuni özgartirişingiz mumkin. Mavzu fon rasmi va körsatiladigan harf şrifti rangidan iborat.
+Mode Kid - Bolalar rejimi
+If you are in the Grown-up mode, clicking on this button will set up the Kid mode. The Kid mode has no menubar and the font is bigger in the statusbar. - Agar Kattalar rejimida bölsangiz, uşbu tugmani bosiş Bolalar rejimini yoqadi. Bolalar rejimida menyu satri yöq va holat satridagi şrift kattaroq böladi.
+Mode Grown-up - Kattalar rejimi
+The Grownup mode is the normal mode where you can see the menubar. - Kattalar rejimi — menyu satrini körişingiz mumkin bölgan oddiy rejim.
+Font - Şrift
+Font Settings - Şrift sozlamalari
+Timer - Taymer
+Timer Settings - Taymer sozlamalari
+(Level %1) - (%1-bosqiç)
+Grown-up mode is currently active - Hozirda Kattalar rejimi faol
+Switch to Kid mode - Bolalar rejimiga ötiş
+Kid mode is currently active - Hozirda Bolalar rejimi faol
+Switch to Grown-up mode - Kattalar rejimiga ötiş
+File $KDEDIR/share/apps/klettres/%1.txt not found;\nplease check your installation. - $KDEDIR/share/apps/klettres/%1.txt fayli topilmadi;\niltimos, örnatilişni tekşiring.
+Error - Xatolik
+Language - Til
+Theme - Mavzu
+Whether the menubar is shown or hidden - Menyu satri körsatilişi yoki yaşirilganligi
+Mode - Rejim
+Difficulty level. - Qiyinlik darajasi.
+Kid Timer - Bolalar taymeri
+Grown-up Timer - Kattalar taymeri
+&File - &Fayl
+L&ook - &Köriniş
+&Settings - &Sozlamalar
+Main - Asosiy
+Special Characters - Maxsus belgilar
+Type the letter or syllable that you just heard - Hozirgina eşitgan harf yoki böğinni tering
+%1 / %2 - %1 / %2
+Kid - Bolalar
+Desert - Sahro
+Savannah - Savanna
+Aqua - Akva
+Romanized Hindi - Lotinlaşgan hindça
+Luganda - Luganda
+English Phonics - Inglizça fonetika
+Tswana - Tsvana
+None - Yöq
+KLettres - KLettres
+KLettres helps a very young child or an adult learning \na new language by associating sounds and \nletters in this language.\n\n25 languages are available. - KLettres juda yoş bolaga yoki kattalarga yangi tilni \nuşbu tildagi tovuşlar va harflarni boğlaş orqali \nörganişga yordam beradi.\n\n25 ta til mavjud.
+(C) 2001-2011 Anne-Marie Mahfouf - (C) 2001-2011 Anne-Marie Mahfouf
+Anne-Marie Mahfouf - Anne-Marie Mahfouf
+Marc Cheng - Marc Cheng
+Kids and grown-up oxygen icons - Bolalar va kattalar uçun oxygen nişonçalari
+Danny Allen - Danny Allen
+SVG background pictures - SVG fon rasmlari
+Robert Gogolok - Robert Gogolok
+Support and coding guidance - Qöllab-quvvatlaş va dasturlaş böyiça yöl-yöriq
+Peter Hedlund - Peter Hedlund
+Code for generating special characters' icons - Maxsus belgilar nişonçalarini yaratiş kodi
+Waldo Bastian - Waldo Bastian
+Port to KConfig XT, coding help - KConfig XTʼga ötkaziş, dasturlaşda yordam
+Pino Toscano - Pino Toscano
+Code cleaning, Theme class - Kodni tozalaş, Mavzu sinfi
+Michael Goettsche - Michael Goettsche
+Timer setting widgets - Taymer sozlamalari vidjetlari
+Laurent Navet - Laurent Navet
+Port to KDE Frameworks 5 - KDE Frameworks 5 ga ötkaziş
+Error while loading the sound names. - Tovuş nomlarini yuklaşda xatolik yuz berdi.
+1 tenth of second - Soniyaning 1/10 qismi
+Set the time between 2 letters. - 2 ta harf orasidagi vaqtni belgilang.
+Set the timer (in tenths of seconds) - Taymerni belgilang (soniyaning öndan bir qismlarida)
+You can set the time between two letters in Kid mode. Default is 4 tenths of seconds but younger children might need longer time. - Bolalar rejimida ikkita harf orasidagi vaqtni belgilaşingiz mumkin. Standart qiymat — 0.4 soniya, biroq kiçikroq bolalarga köproq vaqt kerak bölişi mumkin.
+<html><head><meta name="qrichtext" content="1" /></head><body style=" white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;"><p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Kid Mode</p></body></html> - <html><head><meta name="qrichtext" content="1" /></head><body style=" white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;"><p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Bolalar rejimi</p></body></html>
+You can set the time between two letters in Grown-up mode. Default is 2 tenths of seconds. - Kattalar rejimida ikkita harf orasidagi vaqtni belgilaşingiz mumkin. Standart qiymat — 0.2 soniya.
+<html><head><meta name="qrichtext" content="1" /></head><body style=" white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;"><p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Grown-up Mode</p></body></html> - <html><head><meta name="qrichtext" content="1" /></head><body style=" white-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; font-style:normal; text-decoration:none;"><p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Kattalar rejimi</p></body></html>

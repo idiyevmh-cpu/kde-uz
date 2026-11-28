@@ -1,0 +1,55 @@
+Source text - Tarjima text
+No LDAP Support... - LDAP qöllab-quvvatlovi yöq...
+An error occurred during the connection initialization phase. - Ulanişni işga tuşiriş bosqiçida xatolik yuz berdi.
+Cannot set protocol version to %1. - Protokol versiyasini %1 ga örnatib bölmadi.
+Cannot set timeout to %1 second. - Kutiş vaqtini %1 soniyaga örnatib bölmadi.
+Could not set CA certificate file. - CA sertifikat faylini örnatib bölmadi.
+Invalid TLS require certificate mode. - TLS sertifikat talab qiliş rejimi notöğri.
+Could not set TLS require certificate mode. - TLS sertifikat talab qiliş rejimini örnatib bölmadi.
+Could not initialize new TLS context. - Yangi TLS kontekstini işga tuşirib bölmadi.
+TLS support not available in the LDAP client libraries. - LDAP mijoz kutubxonalarida TLS qöllab-quvvatlovi mavjud emas.
+Cannot set size limit. - Ölçam çegarasini örnatib bölmadi.
+Cannot set time limit. - Vaqt çegarasini örnatib bölmadi.
+Cannot initialize the SASL client. - SASL mijozini işga tuşirib bölmadi.
+LDAP support not compiled in. Please recompile libkldap with the OpenLDAP (or compatible) client libraries, or complain to your distribution packagers. - LDAP qöllab-quvvatlovi kompilyatsiya qilinmagan. Iltimos, libkldapʼni OpenLDAP (yoki mos) mijoz kutubxonalari bilan qayta kompilyatsiya qiling yoki distributiv paketlovçilariga murojaat qiling.
+Cannot access to server. Please reconfigure it. - Serverga kirib bölmadi. Iltimos, uni qayta sozlang.
+Add Host - Xost qöşiş
+Configure - Sozlaş
+Activities - Faoliyatlar
+Show only ldap servers on current activity - Faqat joriy faoliyatdagi LDAP serverlarni körsatiş
+Edit Host - Xostni tahrirlaş
+Do you want to remove setting for host "%1"? - "%1" xosti uçun sozlamani öçirmoqçimisiz?
+Remove Host - Xostni öçiriş
+Check all servers that should be used: - İşlatilişi kerak bölgan barça serverlarni belgilang:
+&Add Host… - Xost &qöşiş…
+&Edit Host… - Xostni &tahrirlaş…
+&Remove Host - Xostni &öçiriş
+User: - Foydalanuvçi:
+Bind DN: - Boğlaniş DN:
+Realm: - Soha (Realm):
+Password: - Parol:
+Host: - Xost:
+Port: - Port:
+LDAP version: - LDAP versiyasi:
+Default - Andoza
+Size limit: - Ölçam çegarasi:
+ sec -  soniya
+Default - Andoza
+Time limit: - Vaqt çegarasi:
+No paging - Sahifalaşsiz
+Page size: - Sahifa ölçami:
+Query Server - Serverga sörov yuboriş
+DN: - DN:
+Filter: - Filtr:
+No - Yöq
+TLS - TLS
+SSL - SSL
+Security: - Xavfsizlik:
+Anonymous - Anonim
+Simple - Oddiy
+SASL - SASL
+Authentication: - Autentifikatsiya:
+SASL mechanism: - SASL mexanizmi:
+Check server - Serverni tekşiriş
+LDAP Query - LDAP sörovi
+Unknown error connecting %1 - %1 ga ulanişda nomaʼlum xatolik

@@ -1,0 +1,1299 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: angelfish\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-09 00:55+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: angelfish-webapp/main.cpp:65
+#, kde-format
+msgid "desktop file to open"
+msgstr "oçiladigan desktop fayli"
+
+#: angelfish-webapp/main.cpp:90
+#, kde-format
+msgid "Angelfish Web App runtime"
+msgstr "Angelfiş veb-ilovasi işçi muhiti"
+
+#: angelfish-webapp/main.cpp:92
+#, kde-format
+msgid "Copyright 2020 Angelfish developers"
+msgstr "Mualliflik huquqi 2020 Angelfiş dasturçilari"
+
+#: angelfish-webapp/main.cpp:94
+#, kde-format
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: lib/angelfishwebprofile.cpp:47
+#, kde-format
+msgid "Open"
+msgstr "Oçiş"
+
+#: lib/contents/ui/AuthSheet.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Authentication Required"
+msgstr "Autentifikatsiya talab qilinadi"
+
+#: lib/contents/ui/AuthSheet.qml:29
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: lib/contents/ui/AuthSheet.qml:35
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Password:"
+msgstr "Parol:"
+
+#: lib/contents/ui/DownloadQuestion.qml:16
+#, kde-format
+msgctxt "Would you like to download (filename) from (domain)?"
+msgid "Would you like to download %1 from %2?"
+msgstr "%2 dan %1 ni yuklab olişni istaysizmi?"
+
+#: lib/contents/ui/DownloadQuestion.qml:25
+#: src/qml/AdblockFilterDownloadQuestion.qml:32
+#, kde-format
+msgctxt "@action:button"
+msgid "Download"
+msgstr "Yuklab oliş"
+
+#: lib/contents/ui/DownloadQuestion.qml:33
+#: lib/contents/ui/ErrorHandler.qml:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: lib/contents/ui/ErrorHandler.qml:51
+#, kde-format
+msgctxt "@title"
+msgid "Error Loading the Page"
+msgstr "Sahifani yuklaşda xato"
+
+#: lib/contents/ui/ErrorHandler.qml:64
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Retry"
+msgstr "Qayta uriniş"
+
+#: lib/contents/ui/ErrorHandler.qml:111
+#, kde-format
+msgctxt "@title"
+msgid "Connection Not Secure"
+msgstr "Ulaniş xavfsiz emas"
+
+#: lib/contents/ui/ErrorHandler.qml:131
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Someone could be trying to impersonate this website or intercept your connecti"
+"on. Only continue if you trust this network and website."
+msgstr ""
+"Kimdir uşbu veb-sayt qiyofasiga kirişga yoki ulanişingizni uşlab qolişga urina"
+"yotgan bölişi mumkin. Faqat uşbu tarmoq va veb-saytga işonsangizgina davom eti"
+"ng."
+
+#: lib/contents/ui/ErrorHandler.qml:132
+#, kde-format
+msgctxt "@info"
+msgid "This website requires a secure connection, so it cannot be opened."
+msgstr ""
+"Uşbu veb-sayt xavfsiz ulanişni talab qiladi, şuning uçun uni oçib bölmaydi."
+
+#: lib/contents/ui/ErrorHandler.qml:149
+#, kde-format
+msgctxt "@action:button"
+msgid "Go Back"
+msgstr "Orqaga qaytiş"
+
+#: lib/contents/ui/ErrorHandler.qml:164
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue Anyway (Unsafe)"
+msgstr "Baribir davom etiş (Xavfli)"
+
+#: lib/contents/ui/ErrorHandler.qml:177
+#, kde-format
+msgctxt "@info"
+msgid "The website's certificate has expired or is not yet valid."
+msgstr ""
+"Veb-sayt sertifikatining amal qiliş muddati tugagan yoki hali kuçga kirmagan."
+
+#: lib/contents/ui/ErrorHandler.qml:179
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The website's certificate could not be verified, because it was not issued by "
+"a trusted authority. It may be self-signed."
+msgstr ""
+"Veb-sayt sertifikatini tasdiqlab bölmadi, çunki u işonçli organ tomonidan beri"
+"lmagan. U özi imzolangan bölişi mumkin."
+
+#: lib/contents/ui/ErrorHandler.qml:181
+#, kde-format
+msgctxt "@info"
+msgid "The website's certificate belongs to a different website."
+msgstr "Veb-sayt sertifikati bošqa veb-saytga tegişli."
+
+#: lib/contents/ui/ErrorHandler.qml:183
+#, kde-format
+msgctxt "@info"
+msgid "The website's certificate has been revoked."
+msgstr "Veb-sayt sertifikati bekor qilingan."
+
+#: lib/contents/ui/ErrorHandler.qml:186
+#, kde-format
+msgctxt "@info"
+msgid "The website's certificate uses weak security."
+msgstr "Veb-sayt sertifikati zaif xavfsizlikdan foydalanadi."
+
+#: lib/contents/ui/JavaScriptDialogSheet.qml:49
+#, kde-format
+msgctxt "@title:window"
+msgid "This Page Says"
+msgstr "Uşbu sahifa aytadi"
+
+#: lib/contents/ui/JavaScriptDialogSheet.qml:64
+#, kde-format
+msgid ""
+"The website asks for confirmation that you want to leave. Unsaved information "
+"might not be saved."
+msgstr ""
+"Veb-sayt tark etişni istayotganingizni tasdiqlaşni söramoqda. Saqlanmagan maʼl"
+"umotlar saqlanmasligi mumkin."
+
+#: lib/contents/ui/JavaScriptDialogSheet.qml:79
+#, kde-format
+msgctxt "@action:button"
+msgid "Leave Page"
+msgstr "Sahifani tark etiş"
+
+#: lib/contents/ui/JavaScriptDialogSheet.qml:87
+#, kde-format
+msgctxt "@action:button"
+msgid "Submit"
+msgstr "Yuboriş"
+
+#: lib/contents/ui/ListWebView.qml:43
+#, kde-format
+msgid "Download finished"
+msgstr "Yuklab oliş yakunlandi"
+
+#: lib/contents/ui/ListWebView.qml:46
+#, kde-format
+msgid "Download failed"
+msgstr "Yuklab oliş amalga oşmadi"
+
+#: lib/contents/ui/ListWebView.qml:80 lib/contents/ui/ListWebView.qml:83
+#, kde-format
+msgctxt "@title:webview"
+msgid "Loading"
+msgstr "Yuklanmoqda"
+
+#: lib/contents/ui/NewTabQuestion.qml:11
+#, kde-format
+msgctxt "@info:status"
+msgid ""
+"Site wants to open a new tab:\n"
+"%1"
+msgstr ""
+"Sayt yangi varaq oçmoqçi:\n"
+"%1"
+
+#: lib/contents/ui/NewTabQuestion.qml:19
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open"
+msgstr "Oçiş"
+
+#: lib/contents/ui/PermissionQuestion.qml:22
+#, kde-format
+msgid ""
+"Do you want to allow the website <b>%1</b> to access the <b>microphone</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>mikrofondan</b> foydalanişga ruxsat berişni istaysizm"
+"i?"
+
+#: lib/contents/ui/PermissionQuestion.qml:24
+#, kde-format
+msgid "Do you want to allow the website <b>%1</b> to access the <b>camera</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>kameradan</b> foydalanişga ruxsat berişni istaysizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:26
+#, kde-format
+msgid ""
+"Do you want to allow the website <b>%1</b> to access the <b>camera and the mic"
+"rophone</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>kamera va mikrofondan</b> foydalanişga ruxsat berişni"
+" istaysizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:28
+#, kde-format
+msgid "Do you want to allow the website <b>%1</b> to share your <b>screen</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>ekraningizni</b> ulaşişga ruxsat berişni istaysizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:30
+#, kde-format
+msgid ""
+"Do you want to allow the website <b>%1</b> to share the sound <b>output</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga tovuş <b>çiqişini</b> ulaşişga ruxsat berişni istaysizmi"
+"?"
+
+#: lib/contents/ui/PermissionQuestion.qml:32
+#, kde-format
+msgid ""
+"Do you want to allow the website <b>%1</b> to send you <b>notifications</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga sizga <b>bildirişnomalar</b> yuborişga ruxsat berişni is"
+"taysizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:34
+#, kde-format
+msgid ""
+"Do you want to allow the website <b>%1</b> to access the <b>geo location</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>geolokatsiyadan</b> foydalanişga ruxsat berişni istay"
+"sizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:36
+#, kde-format
+msgid ""
+"Do you want to allow the website <b>%1</b> to access the <b>clipboard</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>almaşuv buferidan</b> foydalanişga ruxsat berişni ist"
+"aysizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:38
+#, kde-format
+msgid "Do you want to allow the website <b>%1</b> to access your <b>fonts</b>?"
+msgstr ""
+"<b>%1</b> veb-saytiga <b>şriftlaringizdan</b> foydalanişga ruxsat berişni ista"
+"ysizmi?"
+
+#: lib/contents/ui/PermissionQuestion.qml:40
+#, kde-format
+msgctxt ""
+"The website (website) requested an unknown permission: Do you want to allow th"
+"e website (website) to access your fonts?"
+msgid "The website %1 requested an unknown permission: %2"
+msgstr "%1 veb-sayti nomaʼlum ruxsatni söradi: %2"
+
+#: lib/contents/ui/PermissionQuestion.qml:48
+#, kde-format
+msgctxt "@action:button"
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: lib/contents/ui/PermissionQuestion.qml:58
+#, kde-format
+msgctxt "@action:button"
+msgid "Decline"
+msgstr "Rad etiş"
+
+#: lib/contents/ui/PrintPreview.qml:36
+#, kde-format
+msgctxt "@title:window"
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: lib/contents/ui/PrintPreview.qml:88
+#, kde-format
+msgctxt "@title:group"
+msgid "Destination"
+msgstr "Manzil"
+
+#: lib/contents/ui/PrintPreview.qml:92
+#, kde-format
+msgctxt "@title:group"
+msgid "Save to PDF"
+msgstr "PDF ga saqlaş"
+
+#: lib/contents/ui/PrintPreview.qml:101
+#, kde-format
+msgctxt "@title:group"
+msgid "Orientation"
+msgstr "Yönaliş"
+
+#: lib/contents/ui/PrintPreview.qml:126
+#, kde-format
+msgctxt "@label:combobox"
+msgid "Paper Size"
+msgstr "Qoğoz ölçami"
+
+#: lib/contents/ui/PrintPreview.qml:169
+#, kde-format
+msgctxt "@title:group"
+msgid "Options"
+msgstr "Parametrlar"
+
+#: lib/contents/ui/PrintPreview.qml:173
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Print backgrounds"
+msgstr "Orqa fonlarni çop etiş"
+
+#: lib/contents/ui/WebView.qml:363
+#, kde-format
+msgctxt "@info:status"
+msgid "Website was opened in a new tab"
+msgstr "Veb-sayt yangi varaqda oçildi"
+
+#: lib/contents/ui/WebView.qml:381
+#, kde-format
+msgctxt "@info:status"
+msgid "Entered Full Screen mode"
+msgstr "Töliq ekran rejimiga ötildi"
+
+#: lib/contents/ui/WebView.qml:382
+#, kde-format
+msgctxt "@action:button"
+msgid "Exit Full Screen (Esc)"
+msgstr "Töliq ekrandan çiqiş (Esc)"
+
+#: lib/contents/ui/WebView.qml:541
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Play"
+msgstr "Ijro"
+
+#: lib/contents/ui/WebView.qml:542
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pause"
+msgstr "Pauza"
+
+#: lib/contents/ui/WebView.qml:549
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unmute"
+msgstr "Ovozni yoqiş"
+
+#: lib/contents/ui/WebView.qml:550
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Mute"
+msgstr "Ovozni öçiriş"
+
+#: lib/contents/ui/WebView.qml:560
+#, kde-format
+msgctxt "@label"
+msgid "Speed"
+msgstr "Tezlik"
+
+#: lib/contents/ui/WebView.qml:583
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Loop"
+msgstr "Takrorlaş (sikl)"
+
+#: lib/contents/ui/WebView.qml:590
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Exit Fullscreen"
+msgstr "Töliq ekrandan çiqiş"
+
+#: lib/contents/ui/WebView.qml:590
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Enter Fullscreen"
+msgstr "Töliq ekranga ötiş"
+
+#: lib/contents/ui/WebView.qml:603
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Controls"
+msgstr "Boşqaruv elementlarini yaşiriş"
+
+#: lib/contents/ui/WebView.qml:604
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Controls"
+msgstr "Boşqaruv elementlarini körsatiş"
+
+#: lib/contents/ui/WebView.qml:612
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Video"
+msgstr "Videoni oçiş"
+
+#: lib/contents/ui/WebView.qml:612
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Audio"
+msgstr "Audioni oçiş"
+
+#: lib/contents/ui/WebView.qml:613
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Video in New Tab"
+msgstr "Videoni yangi varaqda oçiş"
+
+#: lib/contents/ui/WebView.qml:613
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Audio in New Tab"
+msgstr "Audioni yangi varaqda oçiş"
+
+#: lib/contents/ui/WebView.qml:625
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Video"
+msgstr "Videoni saqlaş"
+
+#: lib/contents/ui/WebView.qml:631
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Video Link"
+msgstr "Video havolasidan nusxa oliş"
+
+#: lib/contents/ui/WebView.qml:637
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Image"
+msgstr "Rasmni oçiş"
+
+#: lib/contents/ui/WebView.qml:637
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Image in New Tab"
+msgstr "Rasmni yangi varaqda oçiş"
+
+#: lib/contents/ui/WebView.qml:649
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Image"
+msgstr "Tasvirni saqlaş"
+
+#: lib/contents/ui/WebView.qml:655
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Image"
+msgstr "Rasmdan nusxa oliş"
+
+#: lib/contents/ui/WebView.qml:661
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Image Link"
+msgstr "Rasm havolasidan nusxa oliş"
+
+#: lib/contents/ui/WebView.qml:667
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link"
+msgstr "Havolani oçiş"
+
+#: lib/contents/ui/WebView.qml:667
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link in New Tab"
+msgstr "Havolani yangi varaqda oçiş"
+
+#: lib/contents/ui/WebView.qml:679
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bookmark Link"
+msgstr "Havolani xatçöplarga qöşiş"
+
+#: lib/contents/ui/WebView.qml:691
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Link"
+msgstr "Havolani saqlaş"
+
+#: lib/contents/ui/WebView.qml:697
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Link"
+msgstr "Havoladan nusxa oliş"
+
+#: lib/contents/ui/WebView.qml:704
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Nusxa oliş"
+
+#: lib/contents/ui/WebView.qml:710
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Kesiş"
+
+#: lib/contents/ui/WebView.qml:716
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: lib/contents/ui/WebView.qml:724
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Search for “%1”"
+msgstr "“%1” ni qidiriş"
+
+#: lib/contents/ui/WebView.qml:737 src/qml/desktop/Desktop.qml:394
+#: src/qml/Mobile.qml:321
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Share Page"
+msgstr "Sahifani ulaşiş"
+
+#: lib/contents/ui/WebView.qml:749
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "View Page Source"
+msgstr "Sahifa manba kodini köriş"
+
+#: src/main.cpp:70
+#, kde-format
+msgid "Jonah Brüchert"
+msgstr "Jonah Brüçert"
+
+#: src/main.cpp:70
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: src/main.cpp:71
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: src/main.cpp:71
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/main.cpp:75
+#, kde-format
+msgid "A browser engine based on Chromium for embeding web content."
+msgstr "Veb-tarkibni örnatiş uçun Çromium ga asoslangan brauzer dvigateli."
+
+#: src/main.cpp:77
+#, kde-format
+msgctxt "<version number> (built against <possibly different version number>)"
+msgid "%1 (built against %2)"
+msgstr "%1 (%2 asosida yiğilgan)"
+
+#: src/main.cpp:83
+#, kde-format
+msgid "Web browser project developed by Google."
+msgstr "Google tomonidan işlab çiqilgan veb-brauzer loyihasi."
+
+#: src/main.cpp:92
+#, kde-format
+msgid "URL to open"
+msgstr "Oçiladigan URL"
+
+#: src/qml/AdblockFilterDownloadQuestion.qml:15
+#, kde-format
+msgctxt "@info"
+msgid ""
+"The adblocker is missing its filter lists, do you want to download them now?"
+msgstr ""
+"Reklama bloklovçida filtr röyxatlari yetişmayapti, ularni hozir yuklab olişni "
+"istaysizmi?"
+
+#: src/qml/AdblockFilterDownloadQuestion.qml:37
+#, kde-format
+msgctxt "@info"
+msgid "Downloading…"
+msgstr "Yuklab olinmoqda…"
+
+#: src/qml/AdblockFilterDownloadQuestion.qml:43
+#, kde-format
+msgctxt "@action:button"
+msgid "Disable Adblock"
+msgstr "Adblock ni öçiriş"
+
+#: src/qml/AdblockFilterDownloadQuestion.qml:49
+#, kde-format
+msgctxt "@info"
+msgid "Adblock Disabled…"
+msgstr "Adblock öçirilgan…"
+
+#: src/qml/Bookmarks.qml:14
+#, kde-format
+msgctxt "@title:window"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: src/qml/Bookmarks.qml:24 src/qml/Downloads.qml:34 src/qml/History.qml:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close"
+msgstr "Yopiş"
+
+#: src/qml/desktop/Desktop.qml:152
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search or enter URL…"
+msgstr "Qidiruv yoki URL manzilni kiriting…"
+
+#: src/qml/desktop/Desktop.qml:278 src/qml/desktop/DesktopTabs.qml:272
+#: src/qml/Navigation.qml:466
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Tab"
+msgstr "Yangi tab"
+
+#: src/qml/desktop/Desktop.qml:285 src/qml/Mobile.qml:85
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Leave Private Mode"
+msgstr "Maxfiy rejimdan çiqiş"
+
+#: src/qml/desktop/Desktop.qml:285 src/qml/Mobile.qml:85
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Private Mode"
+msgstr "Maxfiy rejim"
+
+#: src/qml/desktop/Desktop.qml:294 src/qml/Mobile.qml:101
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "History"
+msgstr "Tarix"
+
+#: src/qml/desktop/Desktop.qml:307 src/qml/Mobile.qml:93
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: src/qml/desktop/Desktop.qml:320 src/qml/Mobile.qml:105
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Downloads"
+msgstr "Yuklanmalar"
+
+#: src/qml/desktop/Desktop.qml:335
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Toggle Mobile Mode"
+msgstr "Mobil rejimni almaştiriş"
+
+#: src/qml/desktop/Desktop.qml:345
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: src/qml/desktop/Desktop.qml:351
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Full Screen"
+msgstr "Töliq ekran"
+
+#: src/qml/desktop/Desktop.qml:368
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Developer Tools"
+msgstr "Dasturçi vositalarini yaşiriş"
+
+#: src/qml/desktop/Desktop.qml:369 src/qml/Mobile.qml:396
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Developer Tools"
+msgstr "Dasturçi vositalarini körsatiş"
+
+#: src/qml/desktop/Desktop.qml:378 src/qml/Mobile.qml:317
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Find in Page"
+msgstr "Sahifadan topiş"
+
+#: src/qml/desktop/Desktop.qml:387 src/qml/Mobile.qml:379
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reader Mode"
+msgstr "Öqiş rejimi"
+
+#: src/qml/desktop/Desktop.qml:404
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add to Application Launcher"
+msgstr "Ilovalar işga tuşiruvçisiga qöşiş"
+
+#: src/qml/desktop/Desktop.qml:425 src/qml/Mobile.qml:120
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: src/qml/desktop/Desktop.qml:434
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "About Angelfish"
+msgstr "Angelfiş haqida"
+
+#: src/qml/desktop/Desktop.qml:458
+#, kde-format
+msgctxt "@action:toolbutton"
+msgid "New Tab"
+msgstr "Yangi tab"
+
+#: src/qml/desktop/DesktopTabDelegate.qml:88
+#: src/qml/Tabs.qml:246
+#, kde-format
+msgctxt "@label"
+msgid "Reader mode: %1"
+msgstr "Öqiş rejimi: %1"
+
+#: src/qml/desktop/DesktopTabDelegate.qml:118
+#: src/qml/Tabs.qml:262
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close tab"
+msgstr "Varaqni yopiş"
+
+#: src/qml/desktop/DesktopTabs.qml:202
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open a new tab"
+msgstr "Yangi tab oçiş"
+
+#: src/qml/desktop/DesktopTabs.qml:235
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "List all tabs"
+msgstr "Barça varaqlarni körsatiş"
+
+#: src/qml/desktop/DesktopTabs.qml:281
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reload Tab"
+msgstr "Varaqni qayta yuklaş"
+
+#: src/qml/desktop/DesktopTabs.qml:289
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Duplicate Tab"
+msgstr "Varaqdan nusxa oliş"
+
+#: src/qml/desktop/DesktopTabs.qml:298
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove Bookmark"
+msgstr "Xatçöpni olib taşlaş"
+
+#: src/qml/desktop/DesktopTabs.qml:299
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bookmark Tab"
+msgstr "Varaqni xatçöplarga qöşiş"
+
+#: src/qml/desktop/DesktopTabs.qml:319
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Close Tab"
+msgstr "Tabni yopiş"
+
+#: src/qml/desktop/DesktopTabs.qml:325
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reopen Closed Tab"
+msgstr "Yopilgan varaqni qayta oçiş"
+
+#: src/qml/Downloads.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Downloads"
+msgstr "Yuklanmalar"
+
+#: src/qml/Downloads.qml:27
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clear finished downloads"
+msgstr "Yakunlangan yuklanmalarni tozalaş"
+
+#: src/qml/Downloads.qml:47
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No running downloads"
+msgstr "Işlayotgan yuklanmalar yöq"
+
+#: src/qml/Downloads.qml:96
+#, kde-format
+msgctxt "@info:progress"
+msgid "Starting…"
+msgstr "Boşlanmoqda…"
+
+#: src/qml/Downloads.qml:98
+#, kde-format
+msgctxt "@info:progress"
+msgid "Completed"
+msgstr "Bajarilgan"
+
+#: src/qml/Downloads.qml:100
+#, kde-format
+msgctxt "@info:progress"
+msgid "Cancelled"
+msgstr "Bekor qilindi"
+
+#: src/qml/Downloads.qml:102
+#, kde-format
+msgctxt "@info:progress"
+msgid "Interrupted"
+msgstr "Uzildi"
+
+#: src/qml/Downloads.qml:104
+#, kde-format
+msgctxt "@info:progress"
+msgid "In progress…"
+msgstr "Jarayonda…"
+
+#: src/qml/Downloads.qml:111
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/qml/Downloads.qml:124
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Pause"
+msgstr "Pauza"
+
+#: src/qml/Downloads.qml:136
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: src/qml/FindInPageBar.qml:45
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: src/qml/History.qml:14
+#, kde-format
+msgctxt "@title:window"
+msgid "History"
+msgstr "Tarix"
+
+#: src/qml/History.qml:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clear all history"
+msgstr "Barça tarixni tozalaş"
+
+#: src/qml/Mobile.qml:22
+#, kde-format
+msgctxt "@title:window"
+msgid "Angelfish Web Browser"
+msgstr "Angelfiş veb-brauzeri"
+
+#: src/qml/Mobile.qml:113
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Toggle Desktop Mode"
+msgstr "Iş stoli rejimini almaştiriş"
+
+#: src/qml/Mobile.qml:332
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Add to Homescreen"
+msgstr "Boş ekranga qöşiş"
+
+#: src/qml/Mobile.qml:344
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open in App"
+msgstr "Ilovada oçiş"
+
+#: src/qml/Mobile.qml:354
+#, kde-format
+msgctxt "@info:status"
+msgid "Bookmarked"
+msgstr "Xatçöplarga qöşildi"
+
+#: src/qml/Mobile.qml:354
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bookmark"
+msgstr "Xatçöp"
+
+#: src/qml/Mobile.qml:370
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Desktop Site"
+msgstr "Saytning kompyuter versiyasini körsatiş"
+
+#: src/qml/Mobile.qml:387
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Navigation Bar"
+msgstr "Navigatsiya panelini yaşiriş"
+
+#: src/qml/Mobile.qml:406
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Go Back"
+msgstr "Orqaga qaytiş"
+
+#: src/qml/Mobile.qml:414
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Go Forward"
+msgstr "Oldinga"
+
+#: src/qml/Mobile.qml:421
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Stop Loading"
+msgstr "Yuklaşni töxtatiş"
+
+#: src/qml/Mobile.qml:421
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#: src/qml/Navigation.qml:439
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Done"
+msgstr "Tayyor"
+
+#: src/qml/Navigation.qml:452
+#, kde-format
+msgctxt "@info:status"
+msgid "%1 tabs"
+msgstr "%1 ta varaq"
+
+#: src/qml/ShareSheet.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Share Page"
+msgstr "Sahifani ulaşiş"
+
+#: src/qml/WebAppNameDialog.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Add to Application Launcher"
+msgstr "Ilovalar işga tuşiruvçisiga qöşiş"
+
+#: src/qml/WebAppNameDialog.qml:32
+#, kde-format
+msgctxt "@info"
+msgid "Enter a name for the web application:"
+msgstr "Veb-ilova uçun nom kiriting:"
+
+#: src/qml/WebAppNameDialog.qml:39
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Application name"
+msgstr "Ilova nomi"
+
+#: src/settings/AngelfishConfigurationView.qml:14
+#: src/settings/SettingsGeneral.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "General"
+msgstr "Umumiy"
+
+#: src/settings/AngelfishConfigurationView.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Adblock"
+msgstr "Reklama bloklovçi"
+
+#: src/settings/AngelfishConfigurationView.qml:26
+#: src/settings/SettingsWebApps.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Web Apps"
+msgstr "Veb-ilovalar"
+
+#: src/settings/AngelfishConfigurationView.qml:32
+#: src/settings/SettingsSearchEnginePage.qml:118
+#, kde-format
+msgctxt "@title:window"
+msgid "Search Engines"
+msgstr "Qidiruv tizimlari"
+
+#: src/settings/AngelfishConfigurationView.qml:38
+#: src/settings/DesktopHomeSettingsPage.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Toolbars"
+msgstr "Asboblar panellari"
+
+#: src/settings/AngelfishConfigurationView.qml:44
+#, kde-format
+msgid "About Angelfish"
+msgstr "Angelfiş haqida"
+
+#: src/settings/AngelfishConfigurationView.qml:47
+#, kde-format
+msgctxt "@title:group"
+msgid "About"
+msgstr "Haqida"
+
+#: src/settings/DesktopHomeSettingsPage.qml:25
+#, kde-format
+msgctxt "@label"
+msgid "Show home button:"
+msgstr "Uy tugmasini körsatiş:"
+
+#: src/settings/DesktopHomeSettingsPage.qml:26
+#, kde-format
+msgid "The home button will be shown next to the reload button in the toolbar."
+msgstr ""
+"Uy tugmasi asboblar panelidagi qayta yuklaş tugmasi yonida körsatiladi."
+
+#: src/settings/DesktopHomeSettingsPage.qml:36
+#, kde-format
+msgctxt "@label"
+msgid "Homepage:"
+msgstr "Boş sahifa:"
+
+#: src/settings/DesktopHomeSettingsPage.qml:59
+#, kde-format
+msgctxt "@label"
+msgid "New tabs:"
+msgstr "Yangi varaqlar:"
+
+#: src/settings/DesktopHomeSettingsPage.qml:82
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Always show the tab bar"
+msgstr "Varaqlar panelini doim körsatiş"
+
+#: src/settings/DesktopHomeSettingsPage.qml:83
+#, kde-format
+msgid "The tab bar will be displayed even if there is only one tab open."
+msgstr "Varaqlar paneli hatto faqat bitta varaq oçiq bölganda ham körsatiladi."
+
+#: src/settings/SettingsAdblock.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Adblock Settings"
+msgstr "Reklama bloklovçi moslamalari"
+
+#: src/settings/SettingsAdblock.qml:23
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add filter list"
+msgstr "Filtr röyxatini qöşiş"
+
+#: src/settings/SettingsAdblock.qml:27
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Update Lists"
+msgstr "Röyxatlarni yangilaş"
+
+#: src/settings/SettingsAdblock.qml:49
+#, kde-format
+msgid "The adblock functionality isn't included in this build."
+msgstr "Reklama bloklovçi funksiyasi uşbu yiğmaga kiritilmagan."
+
+#: src/settings/SettingsAdblock.qml:101
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove this filter list"
+msgstr "Uşbu filtr röyxatini olib taşlaş"
+
+#: src/settings/SettingsAdblock.qml:113
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Filter List"
+msgstr "Filtr röyxatini qöşiş"
+
+#: src/settings/SettingsAdblock.qml:125
+#, kde-format
+msgctxt "@title:group"
+msgid "Add Filter List"
+msgstr "Filtr röyxatini qöşiş"
+
+#: src/settings/SettingsAdblock.qml:130
+#, kde-format
+msgctxt "@label"
+msgid "Name"
+msgstr "Nomi"
+
+#: src/settings/SettingsAdblock.qml:139
+#, kde-format
+msgctxt "@label"
+msgid "URL"
+msgstr "URL"
+
+#: src/settings/SettingsGeneral.qml:28
+#, kde-format
+msgid "Enable JavaScript"
+msgstr "JavaScript ni yoqiş"
+
+#: src/settings/SettingsGeneral.qml:29
+#, kde-format
+msgid "This may be required on certain websites for them to work."
+msgstr "Bu baʼzi veb-saytlarning işlaşi uçun talab qilinişi mumkin."
+
+#: src/settings/SettingsGeneral.qml:38
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Load images"
+msgstr "Rasmlarni yuklaş"
+
+#: src/settings/SettingsGeneral.qml:39
+#, kde-format
+msgid "Whether to load images on websites."
+msgstr "Veb-saytlarda rasmlarni yuklaş yoki yuklamaslik."
+
+#: src/settings/SettingsGeneral.qml:48
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Enable adblock"
+msgstr "Reklama bloklovçini yoqiş"
+
+#: src/settings/SettingsGeneral.qml:49
+#, kde-format
+msgid "Attempts to prevent advertisements on websites from showing."
+msgstr "Veb-saytlarda reklamalarning körinişini oldini olişga harakat qiladi."
+
+#: src/settings/SettingsGeneral.qml:49
+#, kde-format
+msgid "Adblock functionality was not included in this build."
+msgstr "Reklama bloklovçi funksiyasi uşbu yiğmaga kiritilmagan."
+
+#: src/settings/SettingsGeneral.qml:59
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Switch to new tab immediately"
+msgstr "Darhol yangi varaqqa ötiş"
+
+#: src/settings/SettingsGeneral.qml:60
+#, kde-format
+msgid ""
+"When you open a link, image or media in a new tab, switch to it immediately."
+msgstr "Havola, rasm yoki mediani yangi varaqda oçganingizda darhol unga ötiş."
+
+#: src/settings/SettingsGeneral.qml:69
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Use smooth scrolling"
+msgstr "Tekis (ravon) varaqlaşdan foydalaniş"
+
+#: src/settings/SettingsGeneral.qml:70
+#, kde-format
+msgid ""
+"Scrolling is smoother and will not stop suddenly when you stop scrolling. Requ"
+"ires app restart to take effect."
+msgstr ""
+"Aylantiriş silliqroq böladi va aylantirişni töxtatganingizda keskin töxtab qol"
+"maydi. Kuçga kirişi uçun ilovani qayta işga tuşiriş talab qilinadi."
+
+#: src/settings/SettingsGeneral.qml:79
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Use dark color scheme"
+msgstr "Qoronği rang sxemasidan foydalaniş"
+
+#: src/settings/SettingsGeneral.qml:80
+#, kde-format
+msgid ""
+"Websites will have their color schemes set to dark. Requires app restart to ta"
+"ke effect."
+msgstr ""
+"Veb-saytlarning rang sxemasi qoronği qilib belgilanadi. Kuçga kirişi uçun ilov"
+"ani qayta işga tuşiriş talab qilinadi."
+
+#: src/settings/SettingsNavigationBarPage.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Navigation Bar"
+msgstr "Navigatsiya paneli"
+
+#: src/settings/SettingsNavigationBarPage.qml:27
+#, kde-format
+msgid ""
+"Choose the buttons enabled in the navigation bar. Some of the buttons can be h"
+"idden only in portrait orientation of the browser and are always shown if the "
+"browser is wider than its height."
+msgstr ""
+"Navigatsiya panelida yoqiladigan tugmalarni tanlang. Baʼzi tugmalar faqat brau"
+"zerning portret yönalişida yaşirilişi mumkin va agar brauzer balandligidan ken"
+"groq bölsa, doimo körsatiladi."
+
+#: src/settings/SettingsNavigationBarPage.qml:36
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Main menu in portrait"
+msgstr "Portretda asosiy menyu"
+
+#: src/settings/SettingsNavigationBarPage.qml:42
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Tabs in portrait"
+msgstr "Portretda varaqlar"
+
+#: src/settings/SettingsNavigationBarPage.qml:48
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Go back"
+msgstr "Orqaga qaytiş"
+
+#: src/settings/SettingsNavigationBarPage.qml:54
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Go forward"
+msgstr "Oldinga ötiş"
+
+#: src/settings/SettingsNavigationBarPage.qml:60
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Reload/Stop"
+msgstr "Qayta yuklaş/Töxtatiş"
+
+#: src/settings/SettingsSearchEnginePage.qml:18
+#, kde-format
+msgctxt "@window:title"
+msgid "Search Engines"
+msgstr "Qidiruv tizimlari"
+
+#: src/settings/SettingsSearchEnginePage.qml:21
+#, kde-format
+msgctxt "@label"
+msgid "Custom"
+msgstr "Maxsus"
+
+#: src/settings/SettingsSearchEnginePage.qml:123
+#, kde-format
+msgctxt "@label"
+msgid "Base URL of your preferred search engine"
+msgstr "Afzal körilgan qidiruv tizimingizning asosiy URL manzili"
+
+#: src/settings/SettingsWebApps.qml:73
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove app"
+msgstr "Ilovani olib taşlaş"
+
+#: src/settings/SettingsWebApps.qml:85
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No web apps installed"
+msgstr "Örnatilgan veb-ilovalar yöq"

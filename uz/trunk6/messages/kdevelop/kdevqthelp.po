@@ -1,0 +1,215 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevqthelp\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-06 00:43+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: qthelpconfig.cpp:46
+#, kde-format
+msgid "Qt Compressed Help Files"
+msgstr "Siqilgan Qt yordam fayllari"
+
+#: qthelpconfig.cpp:49
+#, kde-format
+msgctxt "@title:window"
+msgid "Modify Entry"
+msgstr "Yozuvni özgartiriş"
+
+#: qthelpconfig.cpp:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Add New Entry"
+msgstr "Yangi yozuv qöşiş"
+
+#: qthelpconfig.cpp:69
+#, kde-format
+msgid "Name cannot be empty."
+msgstr "Nom böş bölişi mumkin emas."
+
+#: qthelpconfig.cpp:104
+#, kde-format
+msgctxt "@action:button Allow user to get some API documentation with GHNS"
+msgid "Get New Documentation"
+msgstr "Yangi hujjatlarni oliş"
+
+#: qthelpconfig.cpp:120
+#, kde-format
+msgid "The command \"qmake -query\" could not provide a path to a QtHelp file (QCH)."
+msgstr "\"qmake -query\" buyruği QtHelp fayliga (QCH) yölni taqdim eta olmadi."
+
+#: qthelpconfig.cpp:208
+#, kde-format
+msgid "Documentation provided by GHNS"
+msgstr "GHNS tomonidan taqdim etilgan hujjatlar"
+
+#: qthelpconfig.cpp:234
+#, kde-format
+msgid "Qt Compressed Help file is not valid."
+msgstr "Siqilgan Qt yordam fayli yaroqsiz."
+
+#: qthelpconfig.cpp:243
+#, kde-format
+msgid "Documentation already imported"
+msgstr "Hujjatlar allaqaçon import qilingan"
+
+#: qthelpconfig.cpp:295
+#, kde-format
+msgctxt "@title:tab"
+msgid "Qt Help"
+msgstr "Qt Help"
+
+#: qthelpconfig.cpp:300
+#, kde-format
+msgctxt "@title:tab"
+msgid "Configure Qt Help Settings"
+msgstr "Qt Help sozlamalarini sozlaş"
+
+#: qthelpconfig.cpp:325
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Modify"
+msgstr "Özgartiriş"
+
+#: qthelpconfig.cpp:331
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qthelpconfig.cpp:337
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Please uninstall this via GHNS."
+msgstr "Iltimos, buni GHNS orqali olib taşlang."
+
+#. i18n: ectx: property (title), widget (QGroupBox, boxAutoLoad)
+#: qthelpconfig.ui:23
+#, kde-format
+msgctxt "@title:group"
+msgid "Load Qt Help Documentation from System Locations"
+msgstr "Tizim joylaridan Qt Help hujjatlarini yuklaş"
+
+#. i18n: ectx: property (text), widget (QLabel, labelLoadQtApiDocs)
+#: qthelpconfig.ui:29
+#, kde-format
+msgctxt "@option:check"
+msgid "&Load Qt API documentation:"
+msgstr "Qt API hujjatlarini &yuklaş:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelLoadFromDirectory)
+#: qthelpconfig.ui:46
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Load Qt Help files from directory:"
+msgstr "Jilddan Qt Help fayllarini yuklaş:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, boxQchManage)
+#: qthelpconfig.ui:69
+#, kde-format
+msgctxt "@title:group"
+msgid "Install Additional Documentation Files"
+msgstr "Qöşimça hujjat fayllarini örnatiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, qchTable)
+#: qthelpconfig.ui:104
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, qchTable)
+#: qthelpconfig.ui:109
+#, kde-format
+msgctxt "@title:column"
+msgid "Path"
+msgstr "Qöyiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: qthelpconfig.ui:134
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: qthelpconfigeditdialog.ui:17
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Icon:"
+msgstr "Belgi:"
+
+#. i18n: ectx: property (toolTip), widget (KIconButton, qchIcon)
+#: qthelpconfigeditdialog.ui:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select an icon"
+msgstr "Nişonçani tanlang"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: qthelpconfigeditdialog.ui:34
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, qchName)
+#: qthelpconfigeditdialog.ui:41
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enter a name"
+msgstr "Nom kiriting"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, qchName)
+#: qthelpconfigeditdialog.ui:44
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select a name..."
+msgstr "Nom tanlang..."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: qthelpconfigeditdialog.ui:51
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Path:"
+msgstr "Yöl:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, qchRequester)
+#: qthelpconfigeditdialog.ui:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select a Qt Help file..."
+msgstr "Qt Help faylini tanlang..."
+
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, qchRequester)
+#: qthelpconfigeditdialog.ui:67
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select a Qt Help file..."
+msgstr "Qt Help faylini tanlang..."
+
+#: qthelpdocumentation.cpp:384
+#, kde-format
+msgid "Could not find any documentation for '%1'"
+msgstr "'%1' uçun heç qanday hujjat topilmadi"
+
+#: qthelpdocumentation.cpp:478
+#, kde-format
+msgid "%1 Home Page"
+msgstr "%1 boş sahifasi"
+
+#: qthelpqtdoc.cpp:172
+#, kde-format
+msgid "QtHelp"
+msgstr "QtHelp"

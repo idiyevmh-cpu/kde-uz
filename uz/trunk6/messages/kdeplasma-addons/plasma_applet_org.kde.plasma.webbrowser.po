@@ -1,0 +1,205 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.plasma.webbrowser\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-02 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: qml/config.qml:12
+#, kde-format
+msgctxt "@title"
+msgid "General"
+msgstr "Umumiy"
+
+#: qml/config.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: qml/ConfigAppearance.qml:36
+#, kde-format
+msgctxt "@title:group"
+msgid "Icon:"
+msgstr "Belgi:"
+
+#: qml/ConfigAppearance.qml:37
+#, kde-format
+msgctxt "@option:radio"
+msgid "Website's favicon"
+msgstr "Veb-sayt ikonçasi (favicon)"
+
+#: qml/ConfigAppearance.qml:60
+#, kde-format
+msgctxt "@action:button"
+msgid "Change Web Browser's icon"
+msgstr "Veb-brauzer nişonçasini özgartiriş"
+
+#: qml/ConfigAppearance.qml:61
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Current icon is %1. Click to open menu to change the current icon or reset to the default icon."
+msgstr "Joriy nişonça: %1. Joriy nişonçani özgaltiriş yoki standart nişonçaga qaytariș menyusini oçiş uçun bosing."
+
+#: qml/ConfigAppearance.qml:65
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Icon name is \"%1\""
+msgstr "Nişonça nomi: \"%1\""
+
+#: qml/ConfigAppearance.qml:100
+#, kde-format
+msgctxt "@item:inmenu Open icon chooser dialog"
+msgid "Choose…"
+msgstr "Tanlaş…"
+
+#: qml/ConfigAppearance.qml:102
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose an icon for Web Browser"
+msgstr "Veb-brauzer uçun nişonça tanlang"
+
+#: qml/ConfigAppearance.qml:106
+#, kde-format
+msgctxt "@item:inmenu Reset icon to default"
+msgid "Reset to default icon"
+msgstr "Birlamçi belgiga qaytariş"
+
+#: qml/ConfigAppearance.qml:121
+#, kde-format
+msgctxt "@option:check"
+msgid "Display Navigation Bar"
+msgstr "Navigatsiya panelini körsatiş"
+
+#: qml/ConfigGeneral.qml:23
+#, kde-format
+msgctxt "@option:radio"
+msgid "Load last-visited page"
+msgstr "Oxirgi körilgan sahifani yuklaş"
+
+#: qml/ConfigGeneral.qml:27
+#, kde-format
+msgctxt "@title:group"
+msgid "On startup:"
+msgstr "Işga tuşganda:"
+
+#: qml/ConfigGeneral.qml:34
+#, kde-format
+msgctxt "@option:radio"
+msgid "Always load this page:"
+msgstr "Har doim uşbu sahifani yuklaş:"
+
+#: qml/ConfigGeneral.qml:66 qml/main.qml:120
+#, kde-format
+msgctxt "@info"
+msgid "Type a URL"
+msgstr "URL manzilni yozing"
+
+#: qml/ConfigGeneral.qml:77
+#, kde-format
+msgctxt "@title:group"
+msgid "Content scaling:"
+msgstr "Kontentni masştablaş:"
+
+#: qml/ConfigGeneral.qml:81
+#, kde-format
+msgctxt "@option:radio"
+msgid "Fixed scale:"
+msgstr "Qatʼiy masştab:"
+
+#: qml/ConfigGeneral.qml:116
+#, kde-format
+msgctxt "@option:radio"
+msgid "Automatic scaling if width is below"
+msgstr "Kenglik quyidagidan past bölsa avtomatik masştablaş"
+
+#: qml/ConfigGeneral.qml:152
+#, kde-format
+msgctxt "@title:group"
+msgid "Browser Settings:"
+msgstr "Brauzer sozlamalari:"
+
+#: qml/ConfigGeneral.qml:156
+#, kde-format
+msgctxt "@option:radio"
+msgid "Private Browsing"
+msgstr "Maxfiy körib çiqiş"
+
+#: qml/main.qml:75
+#, kde-format
+msgctxt "@action:button"
+msgid "Go Back"
+msgstr "Orqaga qaytiş"
+
+#: qml/main.qml:85
+#, kde-format
+msgctxt "@action:button"
+msgid "Go Forward"
+msgstr "Oldinga"
+
+#: qml/main.qml:96
+#, kde-format
+msgctxt "@action:button"
+msgid "Go Home"
+msgstr "Boş sahifaga"
+
+#: qml/main.qml:101
+#, kde-format
+msgctxt "@action:button accessible description"
+msgid "Open Default URL"
+msgstr "Standart URL manzilni oçiş"
+
+#: qml/main.qml:156
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop Loading This Page"
+msgstr "Sahifani yuklaşni töxtatiş"
+
+#: qml/main.qml:156
+#, kde-format
+msgctxt "@action:button"
+msgid "Reload This Page"
+msgstr "Uşbu sahifani qayta yuklaş"
+
+#: qml/main.qml:170
+#, kde-format
+msgctxt "@action:button keep this widget's pop-up open until explicitly dismissed"
+msgid "Keep open"
+msgstr "Oçiq qoldiriş"
+
+#: qml/main.qml:225
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link in Browser"
+msgstr "Havolani brauzerda oçiş"
+
+#: qml/main.qml:231
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Link Address"
+msgstr "Havola manzilini nusxalaş"
+
+#: qml/main.qml:347
+#, kde-format
+msgctxt "@info:status An unwanted popup was blocked"
+msgid "Popup blocked"
+msgstr "Qalqib çiquvçi oyna bloklandi"
+
+#: qml/main.qml:348
+#, kde-format
+msgctxt "@info:tooltip, %1 is popup url"
+msgid ""
+"Click here to open the following blocked popup:\n"
+"%1"
+msgstr "Quyidagi bloklangan qalqib çiquvçi oynani oçiş uçun bu yerni bosing:\n%1"

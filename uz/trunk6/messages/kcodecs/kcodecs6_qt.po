@@ -1,0 +1,307 @@
+# translation of kdelibs4.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# translation of kdelibs4.po to
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcodecs6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: kcharsets.cpp:150
+msgctxt "KCharsets|@item Text character set"
+msgid "Western European"
+msgstr "Ğarbiy Yevropa"
+
+#: kcharsets.cpp:156
+msgctxt "KCharsets|@item Text character set"
+msgid "Central European"
+msgstr "Markaziy Yevropa"
+
+#: kcharsets.cpp:159
+msgctxt "KCharsets|@item Text character set"
+msgid "Baltic"
+msgstr "Boltiq"
+
+#: kcharsets.cpp:162
+msgctxt "KCharsets|@item Text character set"
+msgid "South-Eastern Europe"
+msgstr "Janubi-şarqiy Yevropa"
+
+#: kcharsets.cpp:165
+msgctxt "KCharsets|@item Text character set"
+msgid "Turkish"
+msgstr "Turkça"
+
+#: kcharsets.cpp:168
+msgctxt "KCharsets|@item Text character set"
+msgid "Cyrillic"
+msgstr "Kirill"
+
+#: kcharsets.cpp:174
+msgctxt "KCharsets|@item Text character set"
+msgid "Chinese Traditional"
+msgstr "Anʼanaviy xitoyça"
+
+#: kcharsets.cpp:177
+msgctxt "KCharsets|@item Text character set"
+msgid "Chinese Simplified"
+msgstr "Soddalaştirilgan xitoyça"
+
+#: kcharsets.cpp:181
+msgctxt "KCharsets|@item Text character set"
+msgid "Korean"
+msgstr "Koreysça"
+
+#: kcharsets.cpp:184
+msgctxt "KCharsets|@item Text character set"
+msgid "Japanese"
+msgstr "Yaponça"
+
+#: kcharsets.cpp:188
+msgctxt "KCharsets|@item Text character set"
+msgid "Greek"
+msgstr "Yunon yozuvi"
+
+#: kcharsets.cpp:191
+msgctxt "KCharsets|@item Text character set"
+msgid "Arabic"
+msgstr "Arab"
+
+#: kcharsets.cpp:194
+msgctxt "KCharsets|@item Text character set"
+msgid "Hebrew"
+msgstr "Ivrit"
+
+#: kcharsets.cpp:199
+msgctxt "KCharsets|@item Text character set"
+msgid "Thai"
+msgstr "Tay"
+
+#: kcharsets.cpp:202
+msgctxt "KCharsets|@item Text character set"
+msgid "Unicode"
+msgstr "Unicode"
+
+#: kcharsets.cpp:208
+msgctxt "KCharsets|@item Text character set"
+msgid "Other"
+msgstr "Boşqa"
+
+#: kcharsets.cpp:471
+#, qt-format
+msgctxt "KCharsets|@item %1 character set, %2 encoding"
+msgid "%1 ( %2 )"
+msgstr "%1 ( %2 )"
+
+#: kcharsets.cpp:473
+#, qt-format
+msgctxt "KCharsets|@item"
+msgid "Other encoding (%1)"
+msgstr "Boşqa kodlaş (%1)"
+
+#: kcharsets.cpp:504
+#, qt-format
+msgctxt "KCharsets|@item Text encoding: %1 character set, %2 encoding"
+msgid "%1 ( %2 )"
+msgstr "%1 ( %2 )"
+
+#: kemailaddress.cpp:508
+msgctxt "QObject|"
+msgid ""
+"The email address you entered is not valid because it contains more than one @.\n"
+"You will not create valid messages if you do not change your address."
+msgstr ""
+"Siz kiritgan e-poçta manzili notöğri, çunki unda bittadan ortiq @ belgisi bor.\n"
+"Agar manzilingizni özgartirmasangiz, töğri xabarlar yarata olmaysiz."
+
+#: kemailaddress.cpp:514
+msgctxt "QObject|"
+msgid ""
+"The email address you entered is not valid because it does not contain a @.\n"
+"You will not create valid messages if you do not change your address."
+msgstr ""
+"Siz kiritgan e-poçta manzili notöğri, çunki unda @ belgisi yöq.\n"
+"Agar manzilingizni özgartirmasangiz, töğri xabarlar yarata olmaysiz."
+
+#: kemailaddress.cpp:520
+msgctxt "QObject|"
+msgid "You have to enter something in the email address field."
+msgstr "E-poçta manzili maydoniga biror narsa kiritişingiz kerak."
+
+#: kemailaddress.cpp:522
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it does not contain a local part."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda mahalliy qism yöq."
+
+#: kemailaddress.cpp:526
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it does not contain a domain part."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda domen qismi yöq."
+
+#: kemailaddress.cpp:530
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it contains unclosed comments/brackets."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda yopilmagan izohlar yoki qavslar bor."
+
+#: kemailaddress.cpp:534
+msgctxt "QObject|"
+msgid "The email address you entered is valid."
+msgstr "Siz kiritgan e-poçta manzili töğri."
+
+#: kemailaddress.cpp:536
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it contains an unclosed angle bracket."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda yopilmagan burçakli qavs bor."
+
+#: kemailaddress.cpp:540
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it contains too many closing angle brackets."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda juda köp yopuvçi burçakli qavslar bor."
+
+#: kemailaddress.cpp:544
+msgctxt "QObject|"
+msgid "The email address you have entered is not valid because it contains an unexpected comma."
+msgstr "Siz kiritgan elektron poçta manzili yaroqsiz, çunki unda kutilmagan vergul mavjud."
+
+#: kemailaddress.cpp:548
+msgctxt "QObject|"
+msgid ""
+"The email address you entered is not valid because it ended unexpectedly.\n"
+"This probably means you have used an escaping type character like a '\\' as the last character in your email address."
+msgstr ""
+"Siz kiritgan e-poçta manzili notöğri, çunki u kutilmaganda tugagan.\n"
+"Bu ehtimol e-poçta manzilingizdagi oxirgi belgi sifatida '\\' kabi ekranlaş belgisini işlatganingizni anglatadi."
+
+#: kemailaddress.cpp:554
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it contains quoted text which does not end."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda tugamagan qöştirnoqli matn bor."
+
+#: kemailaddress.cpp:558
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it does not seem to contain an actual email address, i.e. something of the form joe@example.org."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda haqiqiy e-poçta manzili, yaʼni joe@example.org körinişidagi manzil yöqqa öxşaydi."
+
+#: kemailaddress.cpp:563
+msgctxt "QObject|"
+msgid "The email address you entered is not valid because it contains an illegal character."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda taqiqlangan belgi bor."
+
+#: kemailaddress.cpp:567
+msgctxt "QObject|"
+msgid "The email address you have entered is not valid because it contains an invalid display name."
+msgstr "Siz kiritgan e-poçta manzili notöğri, çunki unda notöğri körinadigan ism bor."
+
+#: kemailaddress.cpp:571
+msgctxt "QObject|"
+msgid ""
+"The email address you entered is not valid because it does not contain a '.'.\n"
+"You will not create valid messages if you do not change your address."
+msgstr ""
+"Siz kiritgan e-poçta manzili notöğri, çunki unda '.' belgisi yöq.\n"
+"Agar manzilingizni özgartirmasangiz, töğri xabarlar yarata olmaysiz."
+
+#: kemailaddress.cpp:577
+msgctxt "QObject|"
+msgid "Unknown problem with email address"
+msgstr "E-poçta manzili bilan nomaʼlum muammo"
+
+#: kemailaddress.cpp:637
+msgctxt "QObject|"
+msgid ""
+"The email address you entered is not valid.\n"
+"It does not seem to contain an actual email address, i.e. something of the form joe@example.org."
+msgstr ""
+"Siz kiritgan e-poçta manzili notöğri.\n"
+"Unda haqiqiy e-poçta manzili, yaʼni joe@example.org körinişidagi manzil yöqqa öxşaydi."
+
+#: kencodingprober.cpp:269 kencodingprober.cpp:310
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: kencodingprober.cpp:271 kencodingprober.cpp:313
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Universal"
+msgstr "Universal"
+
+#: kencodingprober.cpp:273 kencodingprober.cpp:355
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Unicode"
+msgstr "Unicode"
+
+#: kencodingprober.cpp:275 kencodingprober.cpp:325
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Cyrillic"
+msgstr "Kirill"
+
+#: kencodingprober.cpp:277 kencodingprober.cpp:340
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Western European"
+msgstr "Ğarbiy Yevropa"
+
+#: kencodingprober.cpp:279 kencodingprober.cpp:322
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Central European"
+msgstr "Markaziy Yevropa"
+
+#: kencodingprober.cpp:281 kencodingprober.cpp:328
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Greek"
+msgstr "Yunon yozuvi"
+
+#: kencodingprober.cpp:283 kencodingprober.cpp:331
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Hebrew"
+msgstr "Ivrit"
+
+#: kencodingprober.cpp:285 kencodingprober.cpp:337
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Turkish"
+msgstr "Turkça"
+
+#: kencodingprober.cpp:287 kencodingprober.cpp:334
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Japanese"
+msgstr "Yaponça"
+
+#: kencodingprober.cpp:289 kencodingprober.cpp:319
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Baltic"
+msgstr "Boltiq"
+
+#: kencodingprober.cpp:291 kencodingprober.cpp:343
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Chinese Traditional"
+msgstr "Anʼanaviy xitoyça"
+
+#: kencodingprober.cpp:293 kencodingprober.cpp:346
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Chinese Simplified"
+msgstr "Soddalaştirilgan xitoyça"
+
+#: kencodingprober.cpp:295 kencodingprober.cpp:349
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Korean"
+msgstr "Koreysça"
+
+#: kencodingprober.cpp:297 kencodingprober.cpp:352
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Thai"
+msgstr "Tay"
+
+#: kencodingprober.cpp:299 kencodingprober.cpp:316
+msgctxt "KEncodingProber|@item Text character set"
+msgid "Arabic"
+msgstr "Arab"

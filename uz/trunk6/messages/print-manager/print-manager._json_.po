@@ -1,0 +1,52 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: print-manager._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 12:02+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kcm/kcm_printer_manager.json
+msgctxt "X-KDE-Keywords"
+msgid "printers,print,paper,cups,ink,printing,impression,remote printer,internet printer,network printer,ipps,hp jetdirect,ldp,ldr,cups-brf,cups brf,virtual braille brf printer,share printer,add printer"
+msgstr "printerlar,çop etiş,qoğoz,cups,siyoh,bosib çiqariş,masofaviy printer,tarmoq printeri,printer ulaşiş,printer qöşiş"
+
+#: src/kcm/kcm_printer_manager.json src/plasmoid/metadata.json
+msgctxt "Name"
+msgid "Printers"
+msgstr "Printerlar"
+
+#: src/kded/printmanager.json
+msgctxt "Name"
+msgid "Print Manager"
+msgstr "Printer boşqaruvçisi"
+
+#: src/kcm/kcm_printer_manager.json
+msgctxt "Description"
+msgid "Configure your printers"
+msgstr "Printerlaringizni sozlang"
+
+#: src/kded/printmanager.json
+msgctxt "Description"
+msgid "Notify when a new printer is detected, or ink/toner levels are low for a printer"
+msgstr "Yangi printer aniqlanganda yoki siyoh/toner darajasi past bölganda xabar beriş"
+
+#: src/plasmoid/metadata.json
+msgctxt "Description"
+msgid "List print jobs and manage them"
+msgstr "Çop etiş vazifalari röyxati va ularni boşqariş"
+
+#: src/plasmoid/metadata.json
+msgctxt "Authors Name"
+msgid "Daniel Nicoletti"
+msgstr "Daniel Nicoletti"

@@ -1,0 +1,40 @@
+Source text - Tarjima text
+&General - &Umumiy
+If you uncheck this option, the KIO worker will not try to use error correction which can be useful for reading damaged CDs. However, this feature can be problematic in some cases, so you can switch it off here. - Agar uşbu parametrni bekor qilsangiz, KIO işçi şikastlangan CD larni öqişda foydali bölişi mumkin bölgan xatolarni tuzatişdan foydalanişga urinmaydi. Biroq, bu funksiya baʼzi hollarda muammoli bölişi mumkin, şuning uçun uni şu yerda öçirişingiz mumkin.
+Use &error correction when reading the CD - CD ni öqiyotganda &xatolarni tuzatişdan foydalaniş
+&Skip on errors - Xatolarda &ötkazib yuboriş
+Encoder Priority - Kodlovçi ustuvorligi
+Lowest - Eng past
+Normal - Oddiy
+Highest - Eng yuqori
+&Names - &Nomlar
+Album Name - Albom nomi
+The following macros will be expanded: - Quyidagi makroslar kengaytiriladi:
+Year - Yil
+%{albumartist} - %{albumartist}
+%{year} - %{year}
+Genre - Janr
+Album Artist - Albom ijroçisi
+Album Title - Albom sarlavhasi
+%{genre} - %{genre}
+%{albumtitle} - %{albumtitle}
+Name Regular Expression Replacement - Nomni muntazam ifoda bilan almaştiriş
+Selection: - Tanlov:
+Replace with: - Quyidagi bilan almaştiriş:
+Cool artist - example audio file.wav - Ajoyib ijroçi - namuna audio fayl.wav
+Regular expression used on all file names. For example using selection \" \" and replace with \"_\" would replace all the spaces with underlines.\n - Barça fayl nomlarida işlatiladigan muntazam ifoda. Masalan, \" \" tanlovidan foydalanib \"_\" bilan almaştiriş barça böşliqlarni pastki çiziq bilan almaştiradi.\n
+Input: - Kiriş:
+Output: - Çiqiş:
+Example - Misol
+File Name (without extension) - Fayl nomi (kengaytmasiz)
+%{title} - %{title}
+Track Artist - Trek ijroçisi
+Track Title - Trek sarlavhasi
+%{trackartist} - %{trackartist}
+Track Number - Trek raqami
+%{number} - %{number}
+This defines where files will appear in relation to the encoder root, you can use / to create subdirectories. E.g: %{albumartist}/%{albumtitle}  - Bu fayllar kodlovçi ildiziga nisbatan qayerda paydo bölişini belgilaydi, quyi kataloglar yaratiş uçun / belgisidan foydalanişingiz mumkin. Masalan: %{albumartist}/%{albumtitle} 
+File &Location - Fayl &manzili
+Use file location macros - Fayl manzili makroslaridan foydalaniş
+%{albumtitle}/%{albumartist} - %{albumtitle}/%{albumartist}
+%1 Encoder - %1 kodlovçisi

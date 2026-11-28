@@ -1,0 +1,66 @@
+# translation of kmail.po to
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: libmimetreeparser6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/messagepart.cpp:437
+#, kde-format
+msgctxt "display name for an unnamed attachment"
+msgid "Unnamed"
+msgstr "Nomsiz"
+
+#: src/messagepart.cpp:704 src/messagepart.cpp:749 src/messagepart.cpp:988
+#, kde-format
+msgid "Wrong Crypto Plug-In."
+msgstr "Notöğri kripto plagini."
+
+#: src/messagepart.cpp:815 src/messagepart.cpp:1203
+#, kde-format
+msgid "No appropriate crypto plug-in was found."
+msgstr "Mos keladigan kripto plagini topilmadi."
+
+#: src/messagepart.cpp:817
+#, kde-format
+msgctxt "%1 is either 'OpenPGP' or 'S/MIME'"
+msgid "No %1 plug-in was found."
+msgstr "%1 plagini topilmadi."
+
+#: src/messagepart.cpp:820
+#, kde-format
+msgid "Crypto plug-in \"%1\" cannot verify signatures."
+msgstr "\"%1\" kripto plagini imzolarni tekşira olmaydi."
+
+#: src/messagepart.cpp:823
+#, kde-format
+msgid "The message is signed, but the validity of the signature cannot be verified.<br />Reason: %1"
+msgstr "Xabar imzolangan, ammo imzoning haqiqiyligini tekşirib bölmadi.<br />Sabab: %1"
+
+#: src/messagepart.cpp:1205
+#, kde-format
+msgid "Crypto plug-in \"%1\" cannot decrypt messages."
+msgstr "\"%1\" kripto plagini xabarlarni şifrdan çiqara olmaydi."
+
+#: src/messagepart.cpp:1208
+#, kde-format
+msgid "Crypto plug-in \"%1\" could not decrypt the data."
+msgstr "«%1» kripto plagini maʼlumotlarni şifrdan çiqara olmadi."
+
+#: src/messagepart.cpp:1208
+#, kde-format
+msgid "Error: %1"
+msgstr "Xato: %1"

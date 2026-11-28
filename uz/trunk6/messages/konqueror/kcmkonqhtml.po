@@ -1,0 +1,2005 @@
+# translation of kcmkonqhtml.po to
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcmkonqhtml\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: appearance.cpp:39
+#, kde-format
+msgctxt "@title:tab"
+msgid "General"
+msgstr "Umumiy"
+
+#: appearance.cpp:40
+#, kde-format
+msgctxt "@title:tab"
+msgid "Fonts"
+msgstr "Şriftlar"
+
+#: appearance.cpp:41
+#, kde-format
+msgctxt "@title:tab"
+msgid "Stylesheets"
+msgstr "Uslublar jadvallari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, GroupBox3_2)
+#: appearance.cpp:48 css/csscustom.ui:296
+#, kde-format
+msgid "Images"
+msgstr "Rasmlar"
+
+#: appearance.cpp:52
+#, kde-format
+msgid "A&utomatically load images"
+msgstr "Rasmlarni &avtomatik yuklaş"
+
+#: appearance.cpp:53
+#, kde-format
+msgid "<html>If this box is checked, Konqueror will automatically load any images that are embedded in a web page. Otherwise, it will display placeholders for the images, and you can then manually load the images by clicking on the image button.<br />Unless you have a very slow network connection, you will probably want to check this box to enhance your browsing experience.</html>"
+msgstr "<html>Agar uşbu katakça belgilansa, Konqueror veb-sahifaga içiga qöyilgan har qanday rasmlarni avtomatik ravişda yuklaydi. Aks holda, u rasmlar uçun örin egallovçilarni körsatadi va siz rasm tugmasini bosiş orqali rasmlarni qölda yuklaşingiz mumkin.<br />Agar tarmoq ulanişingiz juda sekin bölmasa, köriş tajribangizni yaxşilaş uçun uşbu katakçani belgilaşni xohlaysiz.</html>"
+
+#: appearance.cpp:63
+#, kde-format
+msgid "Dra&w frame around not completely loaded images"
+msgstr "Töliq yuklanmagan rasmlar atrofida ramka &çiziş"
+
+#: appearance.cpp:64
+#, kde-format
+msgid "<html>If this box is checked, Konqueror will draw a frame as a placeholder around images embedded in a web page that are not yet fully loaded.<br />You will probably want to check this box to enhance your browsing experience, especially if have a slow network connection.</html>"
+msgstr "<html>Agar uşbu katakça belgilansa, Konqueror hali töliq yuklanmagan veb-sahifaga qöyilgan rasmlar atrofida örin egallovçi sifatida ramka çizadi.<br />Ayniqsa tarmoq ulanişingiz sekin bölsa, köriş tajribangizni yaxşilaş uçun uşbu katakçani belgilaşni xohlaysiz.</html>"
+
+#: appearance.cpp:74
+#, kde-format
+msgctxt "animations"
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: appearance.cpp:75
+#, kde-format
+msgctxt "animations"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: appearance.cpp:76
+#, kde-format
+msgid "Show Only Once"
+msgstr "Faqat bir marta körsatiş"
+
+#: appearance.cpp:77
+#, kde-format
+msgid "<html>Controls how Konqueror shows animated images:<br /><ul><li><b>Enabled</b>: Show all animations completely.</li><li><b>Disabled</b>: Never show animations, show the starting image only.</li><li><b>Show only once</b>: Show all animations completely but do not repeat them.</li></ul></html>"
+msgstr "<html>Konqueror animatsiyali rasmlarni qanday körsatişini boşqaradi:<br /><ul><li><b>Yoqilgan</b>: Barça animatsiyalarni töliq körsatiş.</li><li><b>Öçirilgan</b>: Heç qaçon animatsiyalarni körsatmaslik, faqat boşlanğiç rasmni körsatiş.</li><li><b>Faqat bir marta körsatiş</b>: Barça animatsiyalarni töliq körsatiş, lekin ularni takrorlamaslik.</li></ul></html>"
+
+#: appearance.cpp:82
+#, kde-format
+msgid "A&nimations:"
+msgstr "A&nimatsiyalar:"
+
+#: appearance.cpp:85 htmlopts.cpp:108
+#, kde-format
+msgctxt "@title:group"
+msgid "Miscellaneous"
+msgstr "Har xil"
+
+#: appearance.cpp:90
+#, kde-format
+msgctxt "underline"
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: appearance.cpp:91
+#, kde-format
+msgctxt "underline"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: appearance.cpp:92
+#, kde-format
+msgid "Only on Hover"
+msgstr "Faqat ustiga olib borilganda"
+
+#: appearance.cpp:93
+#, kde-format
+msgid "Und&erline links:"
+msgstr "Havolalar tagiga &çiziş:"
+
+#: appearance.cpp:96
+#, kde-format
+msgid "<html>Controls how Konqueror handles underlining hyperlinks:<br /><ul><li><b>Enabled</b>: Always underline links</li><li><b>Disabled</b>: Never underline links</li><li><b>Only on Hover</b>: Underline when the mouse is moved over the link</li></ul><br /><i>Note: The site's CSS definitions can override this value.</i></html>"
+msgstr "<html>Konqueror giperhavolalar tagiga çizişni qanday boşqarişini belgilaydi:<br /><ul><li><b>Yoqilgan</b>: Har doim havolalar tagiga çiziş</li><li><b>Öçirilgan</b>: Heç qaçon havolalar tagiga çizmaslik</li><li><b>Faqat ustiga olib borilganda</b>: Siçqonça havola ustiga olib borilganda tagiga çiziş</li></ul><br /><i>Eslatma: Saytning CSS taʼriflari uşbu qiymatni bekor qilişi mumkin.</i></html>"
+
+#: appearance.cpp:105
+#, kde-format
+msgid "When Efficient"
+msgstr "Samarali bölganda"
+
+#: appearance.cpp:106
+#, kde-format
+msgctxt "smooth scrolling"
+msgid "Always"
+msgstr "Har doim"
+
+#: appearance.cpp:107
+#, kde-format
+msgctxt "soft scrolling"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: appearance.cpp:108
+#, kde-format
+msgid "S&mooth scrolling:"
+msgstr "&Ravon aylantiriş:"
+
+#: appearance.cpp:110
+#, kde-format
+msgid "<html>Determines whether Konqueror should use smooth steps to scroll HTML pages, or whole steps:<br /><ul><li><b>Always</b>: Always use smooth steps when scrolling.</li><li><b>Never</b>: Never use smooth scrolling, scroll with whole steps instead.</li><li><b>When Efficient</b>: Only use smooth scrolling on pages where it can be achieved with moderate usage of system resources.</li></ul></html>"
+msgstr "<html>Konqueror HTML sahifalarini aylantirişda ravon qadamlardan yoki butun qadamlardan foydalanişini belgilaydi:<br /><ul><li><b>Har doim</b>: Aylantirişda har doim ravon qadamlardan foydalaniş.</li><li><b>Heç qaçon</b>: Heç qaçon ravon aylantirişdan foydalanmaslik, buning örniga butun qadamlar bilan aylantiriş.</li><li><b>Samarali bölganda</b>: Faqat tizim resurslaridan ölçovli foydalangan holda erişiş mumkin bölgan sahifalarda ravon aylantirişdan foydalaniş.</li></ul></html>"
+
+#: appearance.cpp:128
+#, kde-format
+msgid "Font Si&ze"
+msgstr "Şrift &ölçami"
+
+#: appearance.cpp:131 appearance.cpp:149
+#, kde-format
+msgid "This is the relative font size Konqueror uses to display web sites."
+msgstr "Bu Konqueror veb-saytlarni körsatiş uçun işlatadigan nisbiy şrift ölçamidir."
+
+#: appearance.cpp:135
+#, kde-format
+msgid "M&inimum font size:"
+msgstr "&Minimal şrift ölçami:"
+
+#: appearance.cpp:139
+#, kde-format
+msgid "Konqueror will never display text smaller than this size,<br />overriding any other settings."
+msgstr "Konqueror heç qaçon matnni uşbu ölçamdan kiçikroq körsatmaydi,<br />boşqa barça sozlamalarni bekor qiladi."
+
+#: appearance.cpp:144
+#, kde-format
+msgid "&Medium font size:"
+msgstr "&Örta şrift ölçami:"
+
+#: appearance.cpp:157
+#, kde-format
+msgid "S&tandard font:"
+msgstr "S&tandart şrift:"
+
+#: appearance.cpp:158
+#, kde-format
+msgid "This is the font used to display normal text in a web page."
+msgstr "Bu veb-sahifada oddiy matnni körsatiş uçun işlatiladigan şrift."
+
+#: appearance.cpp:162
+#, kde-format
+msgid "&Fixed font:"
+msgstr "&Belgilangan kenglikdagi şrift:"
+
+#: appearance.cpp:163
+#, kde-format
+msgid "This is the font used to display fixed-width (i.e. non-proportional) text."
+msgstr "Bu belgilangan kenglikdagi (yaʼni proportsional bölmagan) matnni körsatiş uçun işlatiladigan şrift."
+
+#: appearance.cpp:167
+#, kde-format
+msgid "S&erif font:"
+msgstr "S&erif şrift:"
+
+#: appearance.cpp:168
+#, kde-format
+msgid "This is the font used to display text that is marked up as serif."
+msgstr "Bu serif sifatida belgilangan matnni körsatiş uçun işlatiladigan şrift."
+
+#: appearance.cpp:172
+#, kde-format
+msgid "Sa&ns serif font:"
+msgstr "Sa&ns serif şrift:"
+
+#: appearance.cpp:173
+#, kde-format
+msgid "This is the font used to display text that is marked up as sans-serif."
+msgstr "Bu sans-serif sifatida belgilangan matnni körsatiş uçun işlatiladigan şrift."
+
+#: appearance.cpp:177
+#, kde-format
+msgid "C&ursive font:"
+msgstr "Q&ölyozma şrift:"
+
+#: appearance.cpp:178
+#, kde-format
+msgid "This is the font used to display text that is marked up as italic."
+msgstr "Bu kursiv sifatida belgilangan matnni körsatiş uçun işlatiladigan şrift."
+
+#: appearance.cpp:182
+#, kde-format
+msgid "Fantas&y font:"
+msgstr "Fantaz&iya şrifti:"
+
+#: appearance.cpp:183
+#, kde-format
+msgid "This is the font used to display text that is marked up as a fantasy font."
+msgstr "Bu fantaziya şrifti sifatida belgilangan matnni körsatiş uçun işlatiladigan şrift."
+
+#: appearance.cpp:192
+#, kde-format
+msgid "Font &size adjustment for this encoding:"
+msgstr "Uşbu kodlaş uçun şrift &ölçamini moslaş:"
+
+#: appearance.cpp:200 appearance.cpp:394
+#, kde-format
+msgid "Use Language Encoding"
+msgstr "Til kodlaşidan foydalaniş"
+
+#: appearance.cpp:202
+#, kde-format
+msgid "Default encoding:"
+msgstr "Standart kodlaş:"
+
+#: appearance.cpp:204
+#, kde-format
+msgid "Select the default encoding to be used; normally, you will be fine with 'Use language encoding' and should not have to change this."
+msgstr "Işlatiladigan standart kodlaşni tanlang; odatda 'Til kodlaşidan foydalaniş' sizga mos keladi va buni özgartirişingiz şart emas."
+
+#. i18n: ectx: property (title), widget (QGroupBox, cacheEnabled)
+#: cache/cache.ui:17
+#, kde-format
+msgid "&Enable cache"
+msgstr "Keşni &yoqiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, memoryCache)
+#: cache/cache.ui:29
+#, kde-format
+msgid "<html><head/><body><p>Don't store the cache on disk but only in memory.</p><p>Turning this on means that the cache will be cleared when exiting Konqueror</p></body></html>"
+msgstr "<html><head/><body><p>Keşni diskda emas, faqat xotirada saqlaş.</p><p>Buni yoqiş Konqueror’dan çiqilganda keş tozalanadi deganidir</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, memoryCache)
+#: cache/cache.ui:32
+#, kde-format
+msgid "Keep cache in &memory"
+msgstr "Keşni &xotirada saqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: cache/cache.ui:41
+#, kde-format
+msgid "&Cache size"
+msgstr "&Keş ölçami"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cacheSize)
+#: cache/cache.ui:51
+#, kde-format
+msgid "The maximum space on disk or memory the cache can use. When this threshold is reached, old pages will be removed to make space for new ones"
+msgstr "Keş diskda yoki xotirada işlatişi mumkin bölgan maksimal joy. Uşbu çegaraga yetilganda, yangilari uçun joy böşatiş maqsadida eski sahifalar olib taşlanadi"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, cacheSize)
+#: cache/cache.ui:54
+#, kde-format
+msgid "Auto"
+msgstr "Avto"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, cacheSize)
+#: cache/cache.ui:57
+#, kde-format
+msgid " MB"
+msgstr " MB"
+
+#. i18n: ectx: property (toolTip), widget (QGroupBox, useCustomCacheDir)
+#: cache/cache.ui:85
+#, kde-format
+msgid "Use a custom directory to keep the cache"
+msgstr "Keşni saqlaş uçun maxsus jilddan foydalaniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, useCustomCacheDir)
+#: cache/cache.ui:88
+#, kde-format
+msgid "&Custom cache directory"
+msgstr "&Maxsus keş jildi"
+
+#. i18n: ectx: property (text), widget (QLabel, customCachePathLabel)
+#: cache/cache.ui:100
+#, kde-format
+msgid "Cache &Directory"
+msgstr "Keş &jildi"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, customCacheDir)
+#: cache/cache.ui:113
+#, kde-format
+msgid "The custom directory to store cache"
+msgstr "Keşni saqlaş uçun maxsus jild"
+
+#: cookies/kcookiesmain.cpp:33
+#, kde-format
+msgid "&Policy"
+msgstr "&Siyosat"
+
+#: cookies/kcookiesmain.cpp:35
+#, kde-format
+msgid "&Management"
+msgstr "&Boşqariş"
+
+#: cookies/kcookiesmanagement.cpp:46
+#, kde-format
+msgid "End of session"
+msgstr "Seans oxirida"
+
+#: cookies/kcookiesmanagement.cpp:51
+#, kde-format
+msgid "Yes"
+msgstr "Ha"
+
+#. i18n: ectx: property (placeholderText), widget (KTreeWidgetSearchLine, searchLineEdit)
+#: cookies/kcookiesmanagement.ui:20
+#, kde-format
+msgid "Search"
+msgstr "Qidiriş"
+
+#. i18n: ectx: property (toolTip), widget (QTreeWidget, cookiesTreeWidget)
+#: cookies/kcookiesmanagement.ui:27
+#, kde-format
+msgid "Search interactively for domains and hosts"
+msgstr "Domenlar va xostlarni interaktiv qidiriş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, cookiesTreeWidget)
+#: cookies/kcookiesmanagement.ui:43
+#, kde-format
+msgid "Site"
+msgstr "Sayt"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, cookiesTreeWidget)
+#: cookies/kcookiesmanagement.ui:48
+#, kde-format
+msgid "Cookie Name"
+msgstr "Kuki nomi"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbDelete)
+#. i18n: ectx: property (text), widget (QPushButton, deleteButton)
+#: cookies/kcookiesmanagement.ui:56 cookies/kcookiespolicies.ui:190
+#, kde-format
+msgid "D&elete"
+msgstr "&Öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbDeleteAll)
+#. i18n: ectx: property (text), widget (QPushButton, deleteAllButton)
+#: cookies/kcookiesmanagement.ui:63 cookies/kcookiespolicies.ui:197
+#, kde-format
+msgid "Delete A&ll"
+msgstr "&Barçasini öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, configPolicyButton)
+#: cookies/kcookiesmanagement.ui:70
+#, kde-format
+msgid "Configure &Policy..."
+msgstr "&Siyosatni sozlaş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, reloadButton)
+#: cookies/kcookiesmanagement.ui:77
+#, kde-format
+msgid "&Reload List"
+msgstr "Röyxatni &qayta yuklaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, detailsGroupBox)
+#: cookies/kcookiesmanagement.ui:97
+#, kde-format
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#. i18n: ectx: property (text), widget (QLabel, nameLabel)
+#: cookies/kcookiesmanagement.ui:106
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QLabel, valueLabel)
+#: cookies/kcookiesmanagement.ui:129
+#, kde-format
+msgid "Value:"
+msgstr "Qiymati:"
+
+#. i18n: ectx: property (text), widget (QLabel, domainLabel)
+#: cookies/kcookiesmanagement.ui:152
+#, kde-format
+msgid "Domain:"
+msgstr "Domen:"
+
+#. i18n: ectx: property (text), widget (QLabel, patchLabel)
+#: cookies/kcookiesmanagement.ui:175
+#, kde-format
+msgid "Path:"
+msgstr "Yöl:"
+
+#. i18n: ectx: property (text), widget (QLabel, expiresLabel)
+#: cookies/kcookiesmanagement.ui:198
+#, kde-format
+msgid "Expires:"
+msgstr "Muddati tugaydi:"
+
+#. i18n: ectx: property (text), widget (QLabel, secureLabel)
+#: cookies/kcookiesmanagement.ui:221
+#, kde-format
+msgid "Secure:"
+msgstr "Xavfsiz:"
+
+#: cookies/kcookiespolicies.cpp:137
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Cookie Policy"
+msgstr "Kuki siyosatini özgartiriş"
+
+#: cookies/kcookiespolicies.cpp:156
+#, kde-format
+msgctxt "@title:window"
+msgid "New Cookie Policy"
+msgstr "Yangi kuki siyosati"
+
+#: cookies/kcookiespolicies.cpp:189
+#, kde-format
+msgid "<qt>A policy already exists for<center><b>%1</b></center>Do you want to replace it?</qt>"
+msgstr "<qt><center><b>%1</b></center> uçun siyosat allaqaçon mavjud. Uni almaştirişni xohlaysizmi?</qt>"
+
+#: cookies/kcookiespolicies.cpp:193
+#, kde-format
+msgctxt "@title:window"
+msgid "Duplicate Policy"
+msgstr "Takroriy siyosat"
+
+#: cookies/kcookiespolicies.cpp:194
+#, kde-format
+msgid "Replace"
+msgstr "Almaştiriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, cbEnableCookies)
+#: cookies/kcookiespolicies.ui:20
+#, kde-format
+msgid ""
+"<qt>\n"
+"<p>Enable cookie support. Normally you will want to have cookie support enabled and customize it to suit your privacy needs.</p><p>\n"
+"Please note that disabling cookie support might make many web sites unbrowsable.</p>\n"
+"</qt>"
+msgstr "<qt>\n<p>Kuki qöllab-quvvatlovini yoqiş. Odatda siz kuki qöllab-quvvatlovini yoqib, uni maxfiylik ehtiyojlaringizga moslab sozlaşni xohlaysiz.</p><p>\nE’tibor bering, kuki qöllab-quvvatlovini öçiriş köplab veb-saytlarni körib bölmaydigan qilib qöyişi mumkin.</p>\n</qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbEnableCookies)
+#: cookies/kcookiespolicies.ui:23
+#, kde-format
+msgid "Enable coo&kies"
+msgstr "&Kukilarni yoqiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, cbRejectCrossDomainCookies)
+#: cookies/kcookiespolicies.ui:35
+#, kde-format
+msgid ""
+"<qt>\n"
+"Reject the so called third-party cookies. These are cookies that originate from a site other than the one you are currently browsing. For example, if you visit <b>www.foobar.com</b> while this option is on, only cookies that originate from www.foobar.com will be processed per your settings. Cookies from any other site will be rejected. This reduces the chances of site operators compiling a profile about your daily browsing habits.\n"
+"</qt>"
+msgstr "<qt>\nUçinçi tomon kukilari deb ataladigan kukilarni rad etiş. Bular hozirda siz körayotgan saytdan boşqa saytdan kelib çiqadigan kukilardir. Masalan, agar uşbu parametr yoqilgan paytda <b>www.foobar.com</b> saytiga taşrif buyursangiz, faqat www.foobar.com dan kelib çiqadigan kukilar sozlamalaringizga muvofiq qayta işlanadi. Boşqa har qanday saytdan kelgan kukilar rad etiladi. Bu sayt operatorlarining kundalik köriş odatlaringiz haqida profil tuziş ehtimolini kamaytiradi.\n</qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbRejectCrossDomainCookies)
+#: cookies/kcookiespolicies.ui:38
+#, kde-format
+msgid "Only acce&pt cookies from originating server"
+msgstr "Faqat &asl serverdan kelgan kukilarni qabul qiliş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, cbAutoAcceptSessionCookies)
+#: cookies/kcookiespolicies.ui:46
+#, kde-format
+msgid ""
+"<p>\n"
+"Automatically accept temporary cookies meant to expire at the end of the current session. Such cookies will not be stored in your computer's hard drive or storage device. Instead, they are deleted when you close all applications (e.g. your browser) that use them.</p><p><u>NOTE</u> Checking this option overrides your default as well as site specific cookie policies for session cookies.</p>"
+msgstr "<p>\nJoriy seans oxirida amal qiliş muddati tugaydigan vaqtinçalik kukilarni avtomatik qabul qiliş. Bunday kukilar kompyuteringizning qattiq diskida yoki saqlaş qurilmasida saqlanmaydi. Buning örniga, ulardan foydalanadigan barça ilovalarni (masalan, brauzeringizni) yopganingizda ular öçiriladi.</p><p><u>ESLATMA</u> Uşbu parametrni belgilaş seans kukilari uçun standart hamda saytga xos kuki siyosatlaringizni bekor qiladi.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbAutoAcceptSessionCookies)
+#: cookies/kcookiespolicies.ui:49
+#, kde-format
+msgid "Automaticall&y accept session cookies"
+msgstr "Seans kukilarini &avtomatik qabul qiliş"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, bgDefault)
+#: cookies/kcookiespolicies.ui:68
+#, kde-format
+msgid ""
+"<qt>\n"
+"Determines how cookies received from a remote machine will be handled: \n"
+"<ul>\n"
+"<li><b>Ask</b> will cause KDE to ask for your confirmation whenever a server wants to set a cookie.</li>\n"
+"<li><b>Accept</b> will cause cookies to be accepted without prompting you.</li>\n"
+"<li><b>Accept until end of session</b> will cause cookies to be accepted but they will expire at the end of the session.</li>\n"
+"<li><b>Reject</b> will cause the cookiejar to refuse all cookies it receives.</li>\n"
+"</ul><p>\n"
+"<u>NOTE:</u> Domain specific policies, which can be set below, always take precedence over the default policy.</p>\n"
+"</qt>"
+msgstr "<qt>\nMasofaviy maşinadan olingan kukilar qanday qayta işlanişini belgilaydi: \n<ul>\n<li><b>Söraş</b> server kuki örnatmoqçi bölgan har safar KDE sizdan tasdiq söraşiga olib keladi.</li>\n<li><b>Qabul qiliş</b> kukilarni sizdan söramasdan qabul qilişga olib keladi.</li>\n<li><b>Seans oxirigaça qabul qiliş</b> kukilarni qabul qilişga olib keladi, lekin ularning amal qiliş muddati seans oxirida tugaydi.</li>\n<li><b>Rad etiş</b> kukilar omborining (cookiejar) qabul qilingan barça kukilarni rad etişiga olib keladi.</li>\n</ul><p>\n<u>ESLATMA:</u> Quyida belgilanişi mumkin bölgan domenga xos siyosatlar har doim standart siyosatdan ustun turadi.</p>\n</qt>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, bgDefault)
+#: cookies/kcookiespolicies.ui:71
+#, kde-format
+msgid "Default Policy"
+msgstr "Standart siyosat"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPolicyAccept)
+#: cookies/kcookiespolicies.ui:77
+#, kde-format
+msgid "Accep&t all cookies"
+msgstr "Barça kukilarni &qabul qiliş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPolicyAcceptForSession)
+#: cookies/kcookiespolicies.ui:84
+#, kde-format
+msgid "Accept &until end of session"
+msgstr "&Seans oxirigaça qabul qiliş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPolicyAsk)
+#: cookies/kcookiespolicies.ui:91
+#, kde-format
+msgid "Ask &for confirmation"
+msgstr "&Tasdiq söraş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPolicyReject)
+#: cookies/kcookiespolicies.ui:98
+#, kde-format
+msgid "Re&ject all cookies"
+msgstr "Barça kukilarni &rad etiş"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, gbDomainSpecific)
+#: cookies/kcookiespolicies.ui:123
+#, kde-format
+msgid ""
+"<qt>\n"
+"To add a new policy, simply click on the <b>Add...</b> button and supply the necessary information. To change an existing policy, use the <b>Change...</b> button and choose the new policy from the policy dialog box. Clicking on the <b>Delete</b> button will remove the currently selected policy causing the default policy setting to be used for that domain, whereas <b>Delete All</b> will remove all the site specific policies.\n"
+"</qt>"
+msgstr "<qt>\nYangi siyosat qöşiş uçun şunçaki <b>Qöşiş...</b> tugmasini bosing va kerakli maʼlumotlarni kiriting. Mavjud siyosatni özgartiriş uçun <b>Özgartiriş...</b> tugmasidan foydalaning va siyosat oynasidan yangi siyosatni tanlang. <b>Öçiriş</b> tugmasini bosiş hozirda tanlangan siyosatni olib taşlaydi va öşa domen uçun standart siyosat sozlamasi işlatilişiga olib keladi, <b>Barçasini öçiriş</b> esa saytga xos barça siyosatlarni olib taşlaydi.\n</qt>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gbDomainSpecific)
+#: cookies/kcookiespolicies.ui:126
+#, kde-format
+msgid "Site Policy"
+msgstr "Sayt siyosati"
+
+#. i18n: ectx: property (toolTip), widget (KTreeWidgetSearchLine, kListViewSearchLine)
+#: cookies/kcookiespolicies.ui:135
+#, kde-format
+msgid "Search interactively for domains"
+msgstr "Domenlarni interaktiv qidiriş"
+
+#. i18n: ectx: property (placeholderText), widget (KTreeWidgetSearchLine, kListViewSearchLine)
+#: cookies/kcookiespolicies.ui:138
+#, kde-format
+msgid "Search..."
+msgstr "Qidiriş..."
+
+#. i18n: ectx: property (whatsThis), widget (QTreeWidget, policyTreeWidget)
+#: cookies/kcookiespolicies.ui:147
+#, kde-format
+msgid ""
+"<qt>\n"
+"List of sites for which you have set a specific cookie policy. Specific policies override the default policy setting for these sites.\n"
+"</qt>"
+msgstr "<qt>\nSiz maxsus kuki siyosatini belgilagan saytlar röyxati. Maxsus siyosatlar uşbu saytlar uçun standart siyosat sozlamasini bekor qiladi.\n</qt>"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, policyTreeWidget)
+#: cookies/kcookiespolicies.ui:163
+#, kde-format
+msgid "Domain"
+msgstr "Domen"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, policyTreeWidget)
+#: cookies/kcookiespolicies.ui:168 domainlistview.cpp:40
+#, kde-format
+msgid "Policy"
+msgstr "Siyosat"
+
+#. i18n: ectx: property (text), widget (QPushButton, newTemplateBtn)
+#. i18n: ectx: property (text), widget (QPushButton, pbNew)
+#: cookies/kcookiespolicies.ui:176 domainlistview.cpp:48 useragent/useragent.ui:81
+#, kde-format
+msgid "&New..."
+msgstr "Ya&ngi..."
+
+#. i18n: ectx: property (text), widget (QPushButton, pbChange)
+#: cookies/kcookiespolicies.ui:183 domainlistview.cpp:52
+#, kde-format
+msgid "Chan&ge..."
+msgstr "&Özgartiriş..."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, lbDomain)
+#: cookies/kcookiespolicyselectiondlg.ui:22
+#, kde-format
+msgid ""
+"<qt>\n"
+"Enter the host or domain to which this policy applies, e.g. <b>www.kde.org</b> or <b>.kde.org</b>.\n"
+"</qt>"
+msgstr "<qt>\nUşbu siyosat qöllaniladigan xost yoki domenni kiriting, masalan <b>www.kde.org</b> yoki <b>.kde.org</b>.\n</qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, lbDomain)
+#: cookies/kcookiespolicyselectiondlg.ui:25
+#, kde-format
+msgid "Site name:"
+msgstr "Sayt nomi:"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, leDomain)
+#: cookies/kcookiespolicyselectiondlg.ui:38
+#, kde-format
+msgid "Enter the host or domain name, e.g. .kde.org, this policy applies to."
+msgstr "Uşbu siyosat qöllaniladigan xost yoki domen nomini kiriting, masalan .kde.org."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, lbPolicy)
+#. i18n: ectx: property (whatsThis), widget (QComboBox, cbPolicy)
+#: cookies/kcookiespolicyselectiondlg.ui:53
+#: cookies/kcookiespolicyselectiondlg.ui:77
+#, kde-format
+msgid ""
+"<qt>\n"
+"Select the desired policy:\n"
+"<ul>\n"
+"<li><b>Accept</b> - Allows this site to set cookies</li>\n"
+"<li><b>Accept until end of session</b> - Allows this site to set cookies but they will expire at the end of the session.</li>\n"
+"<li><b>Reject</b> - Refuse all cookies sent from this site</li>\n"
+"<li><b>Ask</b> - Prompt when cookies are received from this site</li>\n"
+"</ul>\n"
+"</qt>"
+msgstr "<qt>\nKerakli siyosatni tanlang:\n<ul>\n<li><b>Qabul qiliş</b> - Uşbu saytga kukilarni örnatişga ruxsat beradi</li>\n<li><b>Seans oxirigaça qabul qiliş</b> - Uşbu saytga kukilarni örnatişga ruxsat beradi, lekin ularning amal qiliş muddati seans oxirida tugaydi.</li>\n<li><b>Rad etiş</b> - Uşbu saytdan yuborilgan barça kukilarni rad etiş</li>\n<li><b>Söraş</b> - Uşbu saytdan kukilar olinganda söraş</li>\n</ul>\n</qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, lbPolicy)
+#: cookies/kcookiespolicyselectiondlg.ui:56
+#, kde-format
+msgid "Policy:"
+msgstr "Q&oida:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbPolicy)
+#: cookies/kcookiespolicyselectiondlg.ui:81
+#: domainlistview.cpp:192 policydlg.cpp:63
+#, kde-format
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbPolicy)
+#: cookies/kcookiespolicyselectiondlg.ui:86
+#, kde-format
+msgid "Accept until end of session"
+msgstr "Seans oxirigaça qabul qiliş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbPolicy)
+#: cookies/kcookiespolicyselectiondlg.ui:91
+#: domainlistview.cpp:194 policydlg.cpp:63
+#, kde-format
+msgid "Reject"
+msgstr "Rad etiş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, cbPolicy)
+#: cookies/kcookiespolicyselectiondlg.ui:96
+#: jspolicies.cpp:182
+#, kde-format
+msgid "Ask"
+msgstr "Söraş"
+
+#. i18n: ectx: property (whatsThis), widget (QWidget, CSSConfigWidget)
+#. i18n: ectx: property (whatsThis), widget (QWidget, CSSCustomDialog)
+#: css/cssconfig.ui:14 css/csscustom.ui:13
+#, kde-format
+msgid "<b>Stylesheets</b><p>See http://www.w3.org/Style/CSS for further information on cascading style sheets.</p>"
+msgstr "<b>Uslublar jadvallari</b><p>Kaskadli uslublar jadvallari haqida qöşimça maʼlumot oliş uçun http://www.w3.org/Style/CSS ga qarang.</p>"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, ButtonGroup1)
+#: css/cssconfig.ui:26
+#, kde-format
+msgid "<b>Stylesheets</b><p>Use this groupbox to determine how Konqueror will render style sheets.</p>"
+msgstr "<b>Uslublar jadvallari</b><p>Konqueror uslublar jadvallarini qanday körsatişini aniqlaş uçun uşbu guruh qutisidan foydalaning.</p>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, ButtonGroup1)
+#: css/cssconfig.ui:29
+#, kde-format
+msgid "Stylesheets"
+msgstr "Uslublar jadvallari"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, useDefault)
+#: css/cssconfig.ui:35
+#, kde-format
+msgid "<b>Use default stylesheet</b><p>Select this option to use the default stylesheet.</p>"
+msgstr "<b>Standart uslublar jadvalidan foydalaniş</b><p>Standart uslublar jadvalidan foydalaniş uçun uşbu parametrni tanlang.</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, useDefault)
+#: css/cssconfig.ui:38
+#, kde-format
+msgid "Us&e default stylesheet"
+msgstr "Standart uslublar jadvalidan &foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, useUser)
+#: css/cssconfig.ui:48
+#, kde-format
+msgid "<b>Use user-defined stylesheet</b><p>If this box is checked, Konqueror will try to load a user-defined style sheet as specified in the location below. The style sheet allows you to completely override the way web pages are rendered in your browser. The file specified should contain a valid style sheet (see http://www.w3.org/Style/CSS for further information on cascading style sheets).</p>"
+msgstr "<b>Foydalanuvçi belgilagan uslublar jadvalidan foydalaniş</b><p>Agar uşbu katakça belgilansa, Konqueror quyida körsatilgan joylaşuvda belgilangan foydalanuvçi uslublar jadvalini yuklaşga harakat qiladi. Uslublar jadvali brauzeringizda veb-sahifalar körsatiliş usulini butunlay bekor qiliş imkonini beradi. Körsatilgan fayl yaroqli uslublar jadvalini öz içiga olişi kerak (kaskadli uslublar jadvallari haqida qöşimça maʼlumot uçun http://www.w3.org/Style/CSS ga qarang).</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, useUser)
+#: css/cssconfig.ui:51
+#, kde-format
+msgid "Use &user-defined stylesheet"
+msgstr "&Foydalanuvçi belgilagan uslublar jadvalidan foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, useAccess)
+#: css/cssconfig.ui:103
+#, kde-format
+msgid "<b>Use accessibility stylesheet</b><p>Selecting this option will allow you to define a default font, font size, and font color with a few simple clicks of the mouse. Simply wander over to the Customize... dialog and pick out your desired options.</p>"
+msgstr "<b>Qulaylik uslublar jadvalidan foydalaniş</b><p>Uşbu parametrni tanlaş siçqonçani bir neçta oddiy bosiş bilan standart şrift, şrift ölçami va şrift rangini belgilaş imkonini beradi. Şunçaki Moslaş... oynasiga öting va kerakli parametrlarni tanlang.</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, useAccess)
+#: css/cssconfig.ui:106
+#, kde-format
+msgid "U&se accessibility stylesheet"
+msgstr "Qulaylik uslublar jadvalidan &foydalaniş"
+
+#. i18n: ectx: property (text), widget (QPushButton, customize)
+#: css/cssconfig.ui:146
+#, kde-format
+msgid "Custom&ize..."
+msgstr "&Moslaş..."
+
+#. i18n: ectx: property (title), widget (QGroupBox, customPageBackgroundBox)
+#: css/cssconfig.ui:177
+#, kde-format
+msgid "Custom Page Background"
+msgstr "Maxsus sahifa foni"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, useCustomBackgroundColor)
+#: css/cssconfig.ui:183
+#, kde-format
+msgid "<html><head/><body><p align=\"justify\">Use a custom background color for web pages. This color is used:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li align=\"justify\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">when the background color isn't explicitly set by the page or by a custom stylesheet</li><li align=\"justify\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">before a web page is loaded</li></ul><p align=\"justify\">Setting a custom background color is mostly useful if you use a custom stylesheet which sets a background color for the page (especially a dark color), to avoid a white flash before the page is loaded</p></body></html>"
+msgstr "<html><head/><body><p align=\"justify\">Veb-sahifalar uçun maxsus fon rangidan foydalaniş. Bu rang quyidagi hollarda işlatiladi:</p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li align=\"justify\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">fon rangi sahifa yoki maxsus uslublar jadvali tomonidan aniq belgilanmagan bölsa</li><li align=\"justify\" style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">veb-sahifa yuklanişidan oldin</li></ul><p align=\"justify\">Maxsus fon rangini belgilaş, agar siz sahifa uçun fon rangini (ayniqsa qoronği rangni) belgilaydigan maxsus uslublar jadvalidan foydalansangiz, sahifa yuklanişidan oldingi oq çaqnaşning oldini oliş uçun juda foydalidir</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useCustomBackgroundColor)
+#: css/cssconfig.ui:186
+#, kde-format
+msgid "Use custom &background color"
+msgstr "Maxsus &fon rangidan foydalaniş"
+
+#. i18n: ectx: property (toolTip), widget (KColorButton, customBackgroundColor)
+#: css/cssconfig.ui:196
+#, kde-format
+msgid "<html><head/><body><p>The custom background color to use for web pages</p></body></html>"
+msgstr "<html><head/><body><p>Veb-sahifalar uçun işlatiladigan maxsus fon rangi</p></body></html>"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, addCustomBackgroundToStyleSheet)
+#: css/cssconfig.ui:206
+#, kde-format
+msgid "<html><head/><body><p align=\"justify\">Add to your custom stylesheet (including the accessibility stylesheet) a rule to set all background colors to the custom color you chose above. This avoids the need of setting the background color both in the stylesheet and in the configuration dialog.</p><p align=\"justify\"><span style=\" font-weight:600;\">Notes:</span></p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li align=\"justify\" style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">the rule will be overridden by other rules for background colors in your custom stylesheet following the usual CSS rules</li><li align=\"justify\" style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">the rule isn't actually added to the file containing your custom stylesheet; it's only inserted in the copy Konqueror keeps in memory. This means that if you use the stylesheet in other browsers, you'll need to manually add the rule to it.</li></ul></body></html>"
+msgstr "<html><head/><body><p align=\"justify\">Maxsus uslublar jadvalingizga (qulaylik uslublar jadvalini ham qöşib) barça fon ranglarini yuqorida tanlagan maxsus rangga örnatadigan qoida qöşing. Bu fon rangini ham uslublar jadvalida, ham sozlamalar oynasida belgilaş zaruratini oldini oladi.</p><p align=\"justify\"><span style=\" font-weight:600;\">Eslatmalar:</span></p><ul style=\"margin-top: 0px; margin-bottom: 0px; margin-left: 0px; margin-right: 0px; -qt-list-indent: 1;\"><li align=\"justify\" style=\" margin-top:12px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">qoida odatiy CSS qoidalariga muvofiq maxsus uslublar jadvalingizdagi fon ranglari uçun boşqa qoidalar tomonidan bekor qilinadi</li><li align=\"justify\" style=\" margin-top:0px; margin-bottom:12px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\">qoida haqiqatan ham maxsus uslublar jadvalingizni öz içiga olgan faylga qöşilmaydi; u faqat Konqueror xotirada saqlaydigan nusxaga qöyiladi. Bu şuni anglatadiki, agar uslublar jadvalidan boşqa brauzerlarda foydalansangiz, unga qoidani qölda qöşişingiz kerak böladi.</li></ul></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addCustomBackgroundToStyleSheet)
+#: css/cssconfig.ui:209
+#, kde-format
+msgid "Add custom background color to stylesheet"
+msgstr "Uslublar jadvaliga maxsus fon rangini qöşiş"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, GroupBox7)
+#: css/csscustom.ui:21
+#, kde-format
+msgid "<b>Font family</b><p>A font family is a group of fonts that resemble one another, with family members that are e.g. bold, italic, or any number of the above.</p>"
+msgstr "<b>Şrift oilasi</b><p>Şrift oilasi — bir-biriga öxşaş şriftlar guruhi bölib, oila aʼzolari masalan qalin, kursiv yoki yuqoridagilarning har qanday soni bölişi mumkin.</p>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, GroupBox7)
+#: css/csscustom.ui:24
+#, kde-format
+msgid "Font Family"
+msgstr "Şrift oilasi"
+
+#. i18n: ectx: property (text), widget (QLabel, txtBaseFontFamily)
+#: css/csscustom.ui:30
+#, kde-format
+msgid "Base family:"
+msgstr "Asosiy oila:"
+
+#. i18n: ectx: property (whatsThis), widget (QFontComboBox, fontFamily)
+#: css/csscustom.ui:37
+#, kde-format
+msgid "<p>This is the currently selected font family</p>"
+msgstr "<p>Bu hozirda tanlangan şrift oilasi</p>"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, sameFamily)
+#: css/csscustom.ui:44
+#, kde-format
+msgid "<b>Use same family for all text</b><p>Select this option to override custom fonts everywhere in favor of the base font.</p>"
+msgstr "<b>Barça matn uçun bir xil oiladan foydalaniş</b><p>Asosiy şrift foydasiga hamma joyda maxsus şriftlarni bekor qiliş uçun uşbu parametrni tanlang.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, sameFamily)
+#: css/csscustom.ui:47
+#, kde-format
+msgid "Use same family for all text"
+msgstr "Barça matn uçun bir xil oiladan foydalaniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, GroupBox3)
+#: css/csscustom.ui:57
+#, kde-format
+msgid "Font Size"
+msgstr "Şrift ölçami"
+
+#. i18n: ectx: property (text), widget (QLabel, txtFontsize)
+#: css/csscustom.ui:63
+#, kde-format
+msgid "Base font si&ze:"
+msgstr "Asosiy şrift &ölçami:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:80
+#, kde-format
+msgid "7"
+msgstr "7"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:85
+#, kde-format
+msgid "8"
+msgstr "8"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:90
+#, kde-format
+msgid "9"
+msgstr "9"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:95
+#, kde-format
+msgid "10"
+msgstr "10"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:100
+#, kde-format
+msgid "11"
+msgstr "11"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:105
+#, kde-format
+msgid "12"
+msgstr "12"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:110
+#, kde-format
+msgid "14"
+msgstr "14"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:115
+#, kde-format
+msgid "16"
+msgstr "16"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:120
+#, kde-format
+msgid "20"
+msgstr "20"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:125
+#, kde-format
+msgid "24"
+msgstr "24"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:130
+#, kde-format
+msgid "32"
+msgstr "32"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:135
+#, kde-format
+msgid "48"
+msgstr "48"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, basefontsize)
+#: css/csscustom.ui:140
+#, kde-format
+msgid "64"
+msgstr "64"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, dontScale)
+#: css/csscustom.ui:148
+#, kde-format
+msgid "<b>Use same size for all elements</b><p>Select this option to override custom font sizes in favor of the base font size. All fonts will be displayed in the same size.</p>"
+msgstr "<b>Barça elementlar uçun bir xil ölçamdan foydalaniş</b><p>Asosiy şrift ölçami foydasiga maxsus şrift ölçamlarini bekor qiliş uçun uşbu parametrni tanlang. Barça şriftlar bir xil ölçamda körsatiladi.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dontScale)
+#: css/csscustom.ui:151
+#, kde-format
+msgid "&Use same size for all elements"
+msgstr "Barça elementlar uçun bir xil &ölçamdan foydalaniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, ButtonGroup2)
+#: css/csscustom.ui:161
+#, kde-format
+msgid "Colors"
+msgstr "Ranglar"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, blackOnWhite)
+#: css/csscustom.ui:183
+#, kde-format
+msgid "<b>Black on White</b><p>This is what you normally see.</p>"
+msgstr "<b>Oq fonda qora</b><p>Bu odatda siz köradigan narsa.</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, blackOnWhite)
+#: css/csscustom.ui:186
+#, kde-format
+msgid "&Black on white"
+msgstr "Oq fonda &qora"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, whiteOnBlack)
+#: css/csscustom.ui:196
+#, kde-format
+msgid "<b>White on Black</b><p>This is your classic inverse color scheme.</p>"
+msgstr "<b>Qora fonda oq</b><p>Bu sizning klassik teskari rang sxemangiz.</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, whiteOnBlack)
+#: css/csscustom.ui:199
+#, kde-format
+msgid "&White on black"
+msgstr "Qora fonda &oq"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, customColor)
+#: css/csscustom.ui:206
+#, kde-format
+msgid "<b>Custom</b><p>Select this option to define a custom color for the default font.</p>"
+msgstr "<b>Maxsus</b><p>Standart şrift uçun maxsus rang belgilaş uçun uşbu parametrni tanlang.</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, customColor)
+#: css/csscustom.ui:209
+#, kde-format
+msgid "Cus&tom"
+msgstr "&Maxsus"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, txtBackground)
+#: css/csscustom.ui:219
+#, kde-format
+msgid "<b>Background</b><p>This background color is the one displayed behind the text by default. A background image will override this.</p>"
+msgstr "<b>Fon</b><p>Uşbu fon rangi sukut böyiça matn orqasida körsatiladigan rangdir. Fon rasmi buni bekor qiladi.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, txtBackground)
+#: css/csscustom.ui:222
+#, kde-format
+msgid "Bac&kground:"
+msgstr "&Fon:"
+
+#. i18n: ectx: property (whatsThis), widget (KColorButton, backgroundColorButton)
+#: css/csscustom.ui:238
+#, kde-format
+msgid "<b>Background</b><p>Behind this door lays the ability to choose a custom default background.</p>"
+msgstr "<b>Fon</b><p>Uşbu eşik ortida maxsus standart fonni tanlaş imkoniyati yotadi.</p>"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, sameColor)
+#: css/csscustom.ui:248
+#, kde-format
+msgid "<b>Use same color for all text</b><p>Select this option to apply your chosen color to the default font as well as any custom fonts as specified in a stylesheet.</p>"
+msgstr "<b>Barça matn uçun bir xil rangdan foydalaniş</b><p>Tanlagan rangingizni standart şriftga, şuningdek uslublar jadvalida belgilangan har qanday maxsus şriftlarga qöllaş uçun uşbu parametrni tanlang.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, sameColor)
+#: css/csscustom.ui:251
+#, kde-format
+msgid "Use same color for all text"
+msgstr "Barça matn uçun bir xil rangdan foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, txtForeground)
+#. i18n: ectx: property (whatsThis), widget (KColorButton, foregroundColorButton)
+#: css/csscustom.ui:261 css/csscustom.ui:280
+#, kde-format
+msgid "<b>Foreground color</b><p>The foreground color is the color that the text is drawn in.</p>"
+msgstr "<b>Oldingi plan rangi</b><p>Oldingi plan rangi — matn çiziladigan rang.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, txtForeground)
+#: css/csscustom.ui:264
+#, kde-format
+msgid "&Foreground:"
+msgstr "&Matn rangi:"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, GroupBox3_2)
+#: css/csscustom.ui:293
+#, kde-format
+msgid "<b>Images</b>"
+msgstr "<b>Rasmlar</b>"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, hideImages)
+#: css/csscustom.ui:302
+#, kde-format
+msgid "<b>Suppress images</b><p>Selecting this will prevent Konqueror from loading images.</p>"
+msgstr "<b>Rasmlarni bostiriş</b><p>Buni tanlaş Konqueror’ning rasmlarni yuklaşini oldini oladi.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, hideImages)
+#: css/csscustom.ui:305
+#, kde-format
+msgid "&Suppress images"
+msgstr "Rasmlarni &bostiriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, hideBackground)
+#: css/csscustom.ui:312
+#, kde-format
+msgid "<b>Suppress background images</b><p>Selecting this option will prevent Konqueror from loading background images.</p>"
+msgstr "<b>Fon rasmlarini bostiriş</b><p>Uşbu parametrni tanlaş Konqueror’ning fon rasmlarini yuklaşini oldini oladi.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, hideBackground)
+#: css/csscustom.ui:315
+#, kde-format
+msgid "Suppress background images"
+msgstr "Fon rasmlarini bostiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, previewBox)
+#: css/csscustom.ui:347
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#: css/kcmcss.cpp:57
+#, kde-format
+msgid "<h1>Konqueror Stylesheets</h1> This module allows you to apply your own color and font settings to Konqueror by using stylesheets (CSS). You can either specify options or apply your own self-written stylesheet by pointing to its location.<br /> Note that these settings will always have precedence before all other settings made by the site author. This can be useful to visually impaired people or for web pages that are unreadable due to bad design."
+msgstr "<h1>Konqueror uslublar jadvallari</h1> Uşbu modul uslublar jadvallari (CSS) yordamida Konqueror’ga öz rang va şrift sozlamalaringizni qöllaş imkonini beradi. Siz parametrlarni belgilaşingiz yoki joylaşuvini körsatiş orqali öz yozgan uslublar jadvalingizni qöllaşingiz mumkin.<br /> Eʼtibor bering, uşbu sozlamalar har doim sayt muallifi tomonidan qilingan boşqa barça sozlamalardan ustun turadi. Bu köriş qobiliyati zaif kişilar uçun yoki yomon dizayn tufayli öqib bölmaydigan veb-sahifalar uçun foydali bölişi mumkin."
+
+#: css/kcmcss.cpp:386
+#, kde-format
+msgid ""
+"<html>\n"
+"<head>\n"
+"<style>\n"
+"<!--\n"
+"%1\n"
+"-->\n"
+"</style>\n"
+"</head>\n"
+"<body>\n"
+"<h1>Heading 1</h1>\n"
+"<h2>Heading 2</h2>\n"
+"<h3>Heading 3</h3>\n"
+"\n"
+"<p>User-defined stylesheets allow increased\n"
+"accessibility for visually handicapped\n"
+"people.</p>\n"
+"\n"
+"</body>\n"
+"</html>\n"
+msgstr "<html>\n<head>\n<style>\n<!--\n%1\n-->\n</style>\n</head>\n<body>\n<h1>Sarlavha 1</h1>\n<h2>Sarlavha 2</h2>\n<h3>Sarlavha 3</h3>\n\n<p>Foydalanuvçi belgilagan uslublar jadvallari köriş qobiliyati zaif kişilar uçun qulaylikni oşiradi.</p>\n\n</body>\n</html>\n"
+
+#: domainlistview.cpp:33
+#, kde-format
+msgctxt "@title:group"
+msgid "Do&main-Specific"
+msgstr "&Domenga xos"
+
+#: domainlistview.cpp:40
+#, kde-format
+msgid "Host/Domain"
+msgstr "Xost/Domen"
+
+#: domainlistview.cpp:56
+#, kde-format
+msgid "De&lete"
+msgstr "Ö&çiriş"
+
+#: domainlistview.cpp:60
+#, kde-format
+msgid "&Import..."
+msgstr "&Import qiliş..."
+
+#: domainlistview.cpp:66
+#, kde-format
+msgid "&Export..."
+msgstr "&Eksport qiliş..."
+
+#: domainlistview.cpp:74
+#, kde-format
+msgid "Click on this button to manually add a host or domain specific policy."
+msgstr "Xost yoki domenga xos siyosatni qölda qöşiş uçun uşbu tugmani bosing."
+
+#: domainlistview.cpp:76
+#, kde-format
+msgid "Click on this button to change the policy for the host or domain selected in the list box."
+msgstr "Röyxat qutisida tanlangan xost yoki domen uçun siyosatni özgartiriş uçun uşbu tugmani bosing."
+
+#: domainlistview.cpp:78
+#, kde-format
+msgid "Click on this button to delete the policy for the host or domain selected in the list box."
+msgstr "Röyxat qutisida tanlangan xost yoki domen uçun siyosatni öçiriş uçun uşbu tugmani bosing."
+
+#: domainlistview.cpp:125
+#, kde-format
+msgid "You must first select a policy to be changed."
+msgstr "Özgartirilişi kerak bölgan siyosatni avval tanlaşingiz kerak."
+
+#: domainlistview.cpp:152
+#, kde-format
+msgid "You must first select a policy to delete."
+msgstr "Öçirilişi kerak bölgan siyosatni avval tanlaşingiz kerak."
+
+#: domainlistview.cpp:190 policydlg.cpp:63
+#, kde-format
+msgid "Use Global"
+msgstr "Globaldan foydalaniş"
+
+#: domainlistview.cpp:232
+#, kde-format
+msgctxt "@title:window"
+msgid "New JavaScript Policy"
+msgstr "Yangi JavaScript siyosati"
+
+#: domainlistview.cpp:235
+#, kde-format
+msgctxt "@title:window"
+msgid "Change JavaScript Policy"
+msgstr "JavaScript siyosatini özgartiriş"
+
+#: domainlistview.cpp:239
+#, kde-format
+msgid "JavaScript policy:"
+msgstr "JavaScript siyosati:"
+
+#: domainlistview.cpp:240
+#, kde-format
+msgid "Select a JavaScript policy for the above host or domain."
+msgstr "Yuqoridagi xost yoki domen uçun JavaScript siyosatini tanlang."
+
+#: domainlistview.cpp:242
+#, kde-format
+msgid "Domain-Specific JavaScript Policies"
+msgstr "Domenga xos JavaScript siyosatlari"
+
+#: filteropts.cpp:48
+#, kde-format
+msgid "Enable filters"
+msgstr "Filtrlarni yoqiş"
+
+#: filteropts.cpp:51
+#, kde-format
+msgid "Hide filtered images"
+msgstr "Filtrlangan rasmlarni yaşiriş"
+
+#: filteropts.cpp:58
+#, kde-format
+msgid "Manual Filter"
+msgstr "Qölda filtr"
+
+#: filteropts.cpp:76
+#, kde-format
+msgid "Search:"
+msgstr "Qidiruv:"
+
+#: filteropts.cpp:84
+#, kde-format
+msgid "<qt>Filter expression (e.g. <tt>http://www.example.com/ad/*</tt>, <a href=\"filterhelp\">more information</a>):"
+msgstr "<qt>Filtr ifodasi (masalan, <tt>http://www.example.com/ad/*</tt>, <a href=\"filterhelp\">qöşimça maʼlumot</a>):"
+
+#: filteropts.cpp:100
+#, kde-format
+msgid "Automatic Filter"
+msgstr "Avtomatik filtr"
+
+#: filteropts.cpp:109
+#, kde-format
+msgid "Automatic update interval:"
+msgstr "Avtomatik yangilaniş oraliği:"
+
+#: filteropts.cpp:114
+#, kde-format
+msgid " day"
+msgid_plural " days"
+msgstr[0] " kun"
+msgstr[1] " kun"
+
+#: filteropts.cpp:120
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#: filteropts.cpp:123
+#, kde-format
+msgid "Update"
+msgstr "Yangilaş"
+
+#: filteropts.cpp:126
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: filteropts.cpp:130
+#, kde-format
+msgid "Import..."
+msgstr "Import qiliş..."
+
+#: filteropts.cpp:133
+#, kde-format
+msgid "Export..."
+msgstr "Eksport qiliş..."
+
+#: filteropts.cpp:140
+#, kde-format
+msgid "<qt>More information on <a href=\"importhelp\">import format</a>, <a href=\"exporthelp\">export format</a>"
+msgstr "<qt><a href=\"importhelp\">Import formati</a>, <a href=\"exporthelp\">eksport formati</a> haqida qöşimça maʼlumot"
+
+#: filteropts.cpp:154
+#, kde-format
+msgid "Enable or disable AdBlocK filters. When enabled, a set of URL expressions should be defined in the filter list for blocking to take effect."
+msgstr "AdBlocK filtrlarini yoqiş yoki öçiriş. Yoqilganda, bloklaş kuçga kirişi uçun filtr röyxatida URL ifodalari töplami belgilanişi kerak."
+
+#: filteropts.cpp:156
+#, kde-format
+msgid "When enabled blocked images will be removed from the page completely, otherwise a placeholder 'blocked' image will be used."
+msgstr "Yoqilganda bloklangan rasmlar sahifadan butunlay olib taşlanadi, aks holda örin egallovçi 'bloklangan' rasm işlatiladi."
+
+#: filteropts.cpp:163
+#, kde-format
+msgid "This is the list of URL filters that will be applied to all embedded images and media objects."
+msgstr "Bu barça içiga qöyilgan rasmlar va media obyektlariga qöllaniladigan URL filtrlari röyxatidir."
+
+#: filteropts.cpp:167
+#, kde-format
+msgid "<qt><p>Enter an expression to filter. Filters can be defined as either:<ul><li>a shell-style wildcard, e.g. <tt>http://www.example.com/ads*</tt>, the wildcards <tt>*?[]</tt> may be used</li><li>a full regular expression by surrounding the string with '<tt>/</tt>', e.g. <tt>/\\/(ad|banner)\\./</tt></li></ul><p>Any filter string can be preceded by '<tt>@@</tt>' to whitelist (allow) any matching URL, which takes priority over any blacklist (blocking) filter."
+msgstr "<qt><p>Filtrlaş uçun ifodani kiriting. Filtrlar quyidagilardan biri sifatida belgilanişi mumkin:<ul><li>qobiq uslubidagi jokeri, masalan <tt>http://www.example.com/ads*</tt>, <tt>*?[]</tt> jokerlaridan foydalaniş mumkin</li><li>satrni '<tt>/</tt>' bilan öraş orqali töliq muntazam ifoda, masalan <tt>/\\/(ad|banner)\\./</tt></li></ul><p>Har qanday mos keluvçi URL ni oq röyxatga (ruxsat etilganlarga) qöşiş uçun istalgan filtr satri oldidan '<tt>@@</tt>' qöyilişi mumkin, bu har qanday qora röyxat (bloklovçi) filtrdan ustun turadi."
+
+#: filteropts.cpp:183
+#, kde-format
+msgid "<qt><p>The filter import format is a plain text file. Blank lines, comment lines starting with '<tt>!</tt>' and the header line <tt>[AdBlock]</tt> are ignored. Any other line is added as a filter expression."
+msgstr "<qt><p>Filtr import formati — oddiy matnli fayl. Böş satrlar, '<tt>!</tt>' bilan boşlanadigan izoh satrlari va <tt>[AdBlock]</tt> sarlavha satri eʼtiborsiz qoldiriladi. Boşqa har qanday satr filtr ifodasi sifatida qöşiladi."
+
+#: filteropts.cpp:188
+#, kde-format
+msgid "<qt><p>The filter export format is a plain text file. The file begins with a header line <tt>[AdBlock]</tt>, then all of the filters follow each on a separate line."
+msgstr "<qt><p>Filtr eksport formati — oddiy matnli fayl. Fayl <tt>[AdBlock]</tt> sarlavha satri bilan boşlanadi, söng barça filtrlar har biri alohida satrda keladi."
+
+#: filteropts.cpp:256
+#, kde-format
+msgid "Import Filters"
+msgstr "Filtrlarni import qiliş"
+
+#: filteropts.cpp:300
+#, kde-format
+msgid "Export Filters"
+msgstr "Filtrlarni eksport qiliş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, templates)
+#: filteropts.cpp:563 useragent/useragent.ui:58
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: filteropts.cpp:564
+#, kde-format
+msgid "URL"
+msgstr "URL"
+
+#: generalopts.cpp:54
+#, kde-format
+msgctxt "The user chose to use a custom start page but left the corresponding field empty"
+msgid "Please, insert the custom start page"
+msgstr "Iltimos, maxsus boşlanğiç sahifani kiriting"
+
+#: generalopts.cpp:60
+#, kde-format
+msgctxt "@label:listbox"
+msgid "When a new &window is created"
+msgstr "Yangi &oyna yaratilganda"
+
+#: generalopts.cpp:69
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Show Introduction Page"
+msgstr "Tanişuv sahifasini körsatiş"
+
+#: generalopts.cpp:70
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Show Speed Dial"
+msgstr "Tezkor kirişni körsatiş"
+
+#: generalopts.cpp:71
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Show My Start Page"
+msgstr "Boşlanğiç sahifamni körsatiş"
+
+#: generalopts.cpp:72
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Show Blank Page"
+msgstr "Böş sahifani körsatiş"
+
+#: generalopts.cpp:73
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Show My Bookmarks"
+msgstr "Xatçöplarimni körsatiş"
+
+#: generalopts.cpp:79
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Start Page"
+msgstr "Boşlanğiç sahifani tanlaş"
+
+#: generalopts.cpp:84
+#, kde-format
+msgid "This is the URL of the web page Konqueror will show when starting."
+msgstr "Bu Konqueror işga tuşganda körsatadigan veb-sahifaning URL manzilidir."
+
+#: generalopts.cpp:95
+#, kde-format
+msgid "Home page:"
+msgstr "Boş sahifa:"
+
+#: generalopts.cpp:98
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Home Page"
+msgstr "Boş sahifani tanlaş"
+
+#: generalopts.cpp:103
+#, kde-format
+msgid "This is the URL of the web page where Konqueror will jump to when the \"Home\" button is pressed."
+msgstr "Bu \"Uy\" tugmasi bosilganda Konqueror ötadigan veb-sahifaning URL manzilidir."
+
+#: generalopts.cpp:111
+#, kde-format
+msgid "Default web browser engine:"
+msgstr "Standart veb-brauzer dvigateli:"
+
+#: generalopts.cpp:120
+#, kde-format
+msgid "When splitting a view"
+msgstr "Körinişni bölişda"
+
+#: generalopts.cpp:124
+#, kde-format
+msgid "Always duplicate current view"
+msgstr "Har doim joriy körinişni dublikat qiliş"
+
+#: generalopts.cpp:125
+#, kde-format
+msgid "Duplicate current view only for local files"
+msgstr "Joriy körinişni faqat mahalliy fayllar uçun dublikat qiliş"
+
+#: generalopts.cpp:131
+#, kde-format
+msgid "When starting up, restore state from last time"
+msgstr "Işga tuşganda oxirgi safargi holatni tiklaş"
+
+#: htmlopts.cpp:39
+#, kde-format
+msgid "Boo&kmarks"
+msgstr "&Xatçöplar"
+
+#: htmlopts.cpp:42
+#, kde-format
+msgid "Ask for name and folder when adding bookmarks"
+msgstr "Xatçöplarni qöşişda nom va jildni söraş"
+
+#: htmlopts.cpp:45
+#, kde-format
+msgid "If this box is checked, Konqueror will allow you to change the title of the bookmark and choose a folder in which to store it when you add a new bookmark."
+msgstr "Agar uşbu katakça belgilansa, Konqueror yangi xatçöp qöşganingizda xatçöp sarlavhasini özgartiriş va uni saqlaş uçun jild tanlaş imkonini beradi."
+
+#: htmlopts.cpp:51
+#, kde-format
+msgid "Show only marked bookmarks in bookmark toolbar"
+msgstr "Xatçöplar asboblar panelida faqat belgilangan xatçöplarni körsatiş"
+
+#: htmlopts.cpp:53
+#, kde-format
+msgid "If this box is checked, Konqueror will show only those bookmarks in the bookmark toolbar which you have marked to do so in the bookmark editor."
+msgstr "Agar uşbu katakça belgilansa, Konqueror xatçöplar asboblar panelida faqat xatçöplar muharririda şunday deb belgilagan xatçöplaringizni körsatadi."
+
+#. i18n("Form Com&pletion"), widget());
+#. m_pFormCompletionCheckBox->setCheckable(true);
+#. QFormLayout *laygroup2 = new QFormLayout(m_pFormCompletionCheckBox);
+#: htmlopts.cpp:67
+#, kde-format
+msgid "If this box is checked, Konqueror will remember the data you enter in web forms and suggest it in similar fields for all forms."
+msgstr "Agar uşbu katakça belgilansa, Konqueror veb-formalarga kiritgan maʼlumotlaringizni eslab qoladi va barça formalar uçun öxşaş maydonlarda ularni taklif qiladi."
+
+#: htmlopts.cpp:74
+#, kde-format
+msgid "&Maximum completions:"
+msgstr "&Maksimal töldirişlar:"
+
+#: htmlopts.cpp:76
+#, kde-format
+msgid "Here you can select how many values Konqueror will remember for a form field."
+msgstr "Bu yerda Konqueror forma maydoni uçun neçta qiymatni eslab qolişini tanlaşingiz mumkin."
+
+#: htmlopts.cpp:87
+#, kde-format
+msgid "Mouse Beha&vior"
+msgstr "Siçqonça &xatti-harakati"
+
+#: htmlopts.cpp:90
+#, kde-format
+msgid "M&iddle click opens URL in selection"
+msgstr "Örta tugma bilan bosiş &tanlovdagi URL ni oçadi"
+
+#: htmlopts.cpp:93
+#, kde-format
+msgid "If this box is checked, you can open the URL in the selection by middle clicking on a Konqueror view."
+msgstr "Agar uşbu katakça belgilansa, Konqueror körinişida örta tugma bilan bosiş orqali tanlovdagi URL manzilini oçişingiz mumkin."
+
+#: htmlopts.cpp:97
+#, kde-format
+msgid "Right click goes &back in history"
+msgstr "Öng tugma bilan bosiş tarixda &orqaga qaytadi"
+
+#: htmlopts.cpp:100
+#, kde-format
+msgid "If this box is checked, you can go back in history by right clicking on a Konqueror view. To access the context menu, press the right mouse button and move."
+msgstr "Agar uşbu katakça belgilansa, Konqueror körinişida öng tugma bilan bosiş orqali tarixda orqaga qaytişingiz mumkin. Kontekst menyusiga kiriş uçun siçqonçaning öng tugmasini bosing va harakatlantiring."
+
+#: htmlopts.cpp:115
+#, kde-format
+msgid "Enable Access Ke&y activation with Ctrl key"
+msgstr "Ctrl tugmasi bilan &Tezkor kiriş tugmasini (Access Key) faollaştirişni yoqiş"
+
+#: htmlopts.cpp:116
+#, kde-format
+msgid "Pressing the Ctrl key when viewing webpages activates Access Keys. Unchecking this box will disable this accessibility feature. (Konqueror needs to be restarted for this change to take effect.)"
+msgstr "Veb-sahifalarni körişda Ctrl tugmasini bosiş Tezkor kiriş tugmalarini (Access Keys) faollaştiradi. Uşbu katakçadan belgini olib taşlaş uşbu qulaylik funksiyasini öçiradi. (Uşbu özgariş kuçga kirişi uçun Konqueror’ni qayta işga tuşiriş kerak.)"
+
+#: htmlopts.cpp:121
+#, kde-format
+msgid "Send the DNT header to tell web sites you do not want to be tracked"
+msgstr "Veb-saytlarga kuzatilişni xohlamasligingizni bildiriş uçun DNT sarlavhasini yuboriş"
+
+#: htmlopts.cpp:122
+#, kde-format
+msgid "<p>Check this box if you want to inform a web site that you do not want your web browsing habits tracked.</p><p><strong>Warning:</strong> this header is considered obsolete, so it will likely be ignored by most web pages.</p>"
+msgstr "<p>Veb-saytga veb-köriş odatlaringiz kuzatilişini xohlamasligingizni bildirişni istasangiz, uşbu katakçani belgilang.</p><p><strong>Ogohlantiriş:</strong> uşbu sarlavha eskirgan hisoblanadi, şuning uçun köpçilik veb-sahifalar tomonidan eʼtiborsiz qoldirilişi mumkin.</p>"
+
+#: htmlopts.cpp:126
+#, kde-format
+msgid "Offer to save website passwords"
+msgstr "Veb-sayt parollarini saqlaşni taklif qiliş"
+
+#: htmlopts.cpp:127
+#, kde-format
+msgid "Uncheck this box to prevent being prompted to save website passwords"
+msgstr "Veb-sayt parollarini saqlaş söralişining oldini oliş uçun uşbu katakçadan belgini olib taşlang"
+
+#: htmlopts.cpp:131
+#, kde-format
+msgid "Display online PDF files using WebEngine"
+msgstr "Onlayn PDF fayllarni WebEngine yordamida körsatiş"
+
+#: htmlopts.cpp:132
+#, kde-format
+msgid "Uncheck this box to display online PDF files as configured in System Settings"
+msgstr "Onlayn PDF fayllarni Tizim sozlamalarida sozlanganidek körsatiş uçun uşbu katakçadan belgini olib taşlang"
+
+#: htmlopts.cpp:136
+#, kde-format
+msgid "Always display files from web pages in a new tab"
+msgstr "Veb-sahifalardagi fayllarni har doim yangi varaqda körsatiş"
+
+#: htmlopts.cpp:137
+#, kde-format
+msgid "<p>When showing in Konqueror files from links in web pages, always use a new tab"
+msgstr "<p>Konqueror’da veb-sahifalardagi havolalardan fayllarni körsatayotganda har doim yangi varaqdan foydalaniş"
+
+#: jsopts.cpp:57
+#, kde-format
+msgid "Ena&ble JavaScript globally"
+msgstr "JavaScript’ni &global ravişda yoqiş"
+
+#: jsopts.cpp:58
+#, kde-format
+msgid "Enables the execution of scripts written in ECMA-Script (also known as JavaScript) that can be contained in HTML pages. Note that, as with any browser, enabling scripting languages can be a security problem."
+msgstr "HTML sahifalarda bölişi mumkin bölgan ECMA-Script (JavaScript nomi bilan ham tanilgan) da yozilgan skriptlarning bajarilişini yoqadi. Eʼtibor bering, har qanday brauzerda bölgani kabi skript tillarini yoqiş xavfsizlik muammosi bölişi mumkin."
+
+#: jsopts.cpp:70
+#, kde-format
+msgid "Here you can set specific JavaScript policies for any particular host or domain. To add a new policy, simply click the <i>New...</i> button and supply the necessary information requested by the dialog box. To change an existing policy, click on the <i>Change...</i> button and choose the new policy from the policy dialog box. Clicking on the <i>Delete</i> button will remove the selected policy causing the default policy setting to be used for that domain. The <i>Import</i> and <i>Export</i> button allows you to easily share your policies with other people by allowing you to save and retrieve them from a zipped file."
+msgstr "Bu yerda siz har qanday muayyan xost yoki domen uçun maxsus JavaScript siyosatlarini belgilaşingiz mumkin. Yangi siyosat qöşiş uçun şunçaki <i>Yangi...</i> tugmasini bosing va muloqot oynasi söragan kerakli maʼlumotlarni kiriting. Mavjud siyosatni özgartiriş uçun <i>Özgartiriş...</i> tugmasini bosing va siyosat oynasidan yangi siyosatni tanlang. <i>Öçiriş</i> tugmasini bosiş tanlangan siyosatni olib taşlaydi va öşa domen uçun standart siyosat sozlamasi işlatilişiga olib keladi. <i>Import</i> va <i>Eksport</i> tugmalari siyosatlaringizni arxivlangan faylga saqlaş va undan oliş imkonini berib, ularni boşqa odamlar bilan oson ulaşişga yordam beradi."
+
+#: jsopts.cpp:80
+#, kde-format
+msgid "<p>This box contains the domains and hosts you have set a specific JavaScript policy for. This policy will be used instead of the default policy for enabling or disabling JavaScript on pages sent by these domains or hosts.</p><p>Select a policy and use the controls on the right to modify it.</p>"
+msgstr "<p>Uşbu qutida siz maxsus JavaScript siyosatini belgilagan domenlar va xostlar mavjud. Uşbu siyosat mazkur domenlar yoki xostlar tomonidan yuborilgan sahifalarda JavaScript’ni yoqiş yoki öçiriş uçun standart siyosat örniga işlatiladi.</p><p>Siyosatni tanlang va uni özgartiriş uçun öng tomondagi boşqaruv elementlaridan foydalaning.</p>"
+
+#: jsopts.cpp:87
+#, kde-format
+msgid "Click this button to choose the file that contains the JavaScript policies. These policies will be merged with the existing ones. Duplicate entries are ignored."
+msgstr "JavaScript siyosatlarini öz içiga olgan faylni tanlaş uçun uşbu tugmani bosing. Uşbu siyosatlar mavjudlari bilan birlaştiriladi. Takroriy yozuvlar eʼtiborsiz qoldiriladi."
+
+#: jsopts.cpp:90
+#, kde-format
+msgid "Click this button to save the JavaScript policy to a zipped file. The file, named <b>javascript_policy.tgz</b>, will be saved to a location of your choice."
+msgstr "JavaScript siyosatini arxivlangan faylga saqlaş uçun uşbu tugmani bosing. <b>javascript_policy.tgz</b> nomli fayl siz tanlagan joyga saqlanadi."
+
+#: jsopts.cpp:96
+#, kde-format
+msgid "Global JavaScript Policies"
+msgstr "Global JavaScript siyosatlari"
+
+#: jspolicies.cpp:161
+#, kde-format
+msgid "Open new windows:"
+msgstr "Yangi oynalarni oçiş:"
+
+#: jspolicies.cpp:169 jspolicies.cpp:223 jspolicies.cpp:260 jspolicies.cpp:297
+#: jspolicies.cpp:337
+#, kde-format
+msgid "Use global"
+msgstr "Globaldan foydalaniş"
+
+#: jspolicies.cpp:170 jspolicies.cpp:224 jspolicies.cpp:261 jspolicies.cpp:298
+#: jspolicies.cpp:338
+#, kde-format
+msgid "Use setting from global policy."
+msgstr "Global siyosat sozlamasidan foydalaniş."
+
+#: jspolicies.cpp:176 jspolicies.cpp:230 jspolicies.cpp:267 jspolicies.cpp:304
+#: jspolicies.cpp:344
+#, kde-format
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: jspolicies.cpp:177
+#, kde-format
+msgid "Accept all popup window requests."
+msgstr "Barça qalqib çiquvçi oyna sörovlarini qabul qiliş."
+
+#: jspolicies.cpp:183
+#, kde-format
+msgid "Prompt every time a popup window is requested."
+msgstr "Har safar qalqib çiquvçi oyna söralganda söraş."
+
+#: jspolicies.cpp:188
+#, kde-format
+msgid "Deny"
+msgstr "Rad etiş"
+
+#: jspolicies.cpp:189
+#, kde-format
+msgid "Reject all popup window requests."
+msgstr "Barça qalqib çiquvçi oyna sörovlarini rad etiş."
+
+#: jspolicies.cpp:194
+#, kde-format
+msgid "Smart"
+msgstr "Ixçam"
+
+#: jspolicies.cpp:195
+#, kde-format
+msgid "Accept popup window requests only when links are activated through an explicit mouse click or keyboard operation."
+msgstr "Qalqib çiquvçi oyna sörovlarini faqat havolalar siçqonça bosişi yoki klaviatura amali orqali aniq faollaştirilganda qabul qiliş."
+
+#: jspolicies.cpp:202
+#, kde-format
+msgid "If you disable this, Konqueror will stop interpreting the <i>window.open()</i> JavaScript command. This is useful if you regularly visit sites that make extensive use of this command to pop up ad banners.<br /><br /><b>Note:</b> Disabling this option might also break certain sites that require <i>window.open()</i> for proper operation. Use this feature carefully."
+msgstr "Agar buni öçirsangiz, Konqueror <i>window.open()</i> JavaScript buyruğini talqin qilişni töxtatadi. Agar reklama bannerlarini çiqariş uçun uşbu buyruqdan keng foydalanadigan saytlarga tez-tez taşrif buyursangiz, bu foydali.<br /><br /><b>Eslatma:</b> Uşbu parametrni öçiriş töğri işlaşi uçun <i>window.open()</i> ni talab qiladigan baʼzi saytlarni ham buzişi mumkin. Uşbu funksiyadan ehtiyotkorlik bilan foydalaning."
+
+#: jspolicies.cpp:216
+#, kde-format
+msgid "Resize window:"
+msgstr "Oyna ölçamini özgartiriş:"
+
+#: jspolicies.cpp:231
+#, kde-format
+msgid "Allow scripts to change the window size."
+msgstr "Skriptlarga oyna ölçamini özgartirişga ruxsat beriş."
+
+#: jspolicies.cpp:236 jspolicies.cpp:273 jspolicies.cpp:310 jspolicies.cpp:350
+#, kde-format
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: jspolicies.cpp:237
+#, kde-format
+msgid "Ignore attempts of scripts to change the window size. The web page will <i>think</i> it changed the size but the actual window is not affected."
+msgstr "Skriptlarning oyna ölçamini özgartiriş urinişlarini eʼtiborsiz qoldiriş. Veb-sahifa ölçamni özgartirdim deb <i>öylaydi</i>, lekin haqiqiy oynaga taʼsir qilmaydi."
+
+#: jspolicies.cpp:244
+#, kde-format
+msgid "Some websites change the window size on their own by using <i>window.resizeBy()</i> or <i>window.resizeTo()</i>. This option specifies the treatment of such attempts."
+msgstr "Baʼzi veb-saytlar <i>window.resizeBy()</i> yoki <i>window.resizeTo()</i> dan foydalanib oyna ölçamini özbaşima özgartiradi. Uşbu parametr bunday urinişlarga munosabatni belgilaydi."
+
+#: jspolicies.cpp:253
+#, kde-format
+msgid "Move window:"
+msgstr "Oynani siljitiş:"
+
+#: jspolicies.cpp:268
+#, kde-format
+msgid "Allow scripts to change the window position."
+msgstr "Skriptlarga oyna joylaşuvini özgartirişga ruxsat beriş."
+
+#: jspolicies.cpp:274
+#, kde-format
+msgid "Ignore attempts of scripts to change the window position. The web page will <i>think</i> it moved the window but the actual position is not affected."
+msgstr "Skriptlarning oyna joylaşuvini özgartiriş urinişlarini eʼtiborsiz qoldiriş. Veb-sahifa oynani siljitdim deb <i>öylaydi</i>, lekin haqiqiy joylaşuvga taʼsir qilmaydi."
+
+#: jspolicies.cpp:281
+#, kde-format
+msgid "Some websites change the window position on their own by using <i>window.moveBy()</i> or <i>window.moveTo()</i>. This option specifies the treatment of such attempts."
+msgstr "Baʼzi veb-saytlar <i>window.moveBy()</i> yoki <i>window.moveTo()</i> dan foydalanib oyna joylaşuvini özbaşima özgartiradi. Uşbu parametr bunday urinişlarga munosabatni belgilaydi."
+
+#: jspolicies.cpp:290
+#, kde-format
+msgid "Focus window:"
+msgstr "Oynaga fokus beriş:"
+
+#: jspolicies.cpp:305
+#, kde-format
+msgid "Allow scripts to focus the window."
+msgstr "Skriptlarga oynaga fokus berişga ruxsat beriş."
+
+#: jspolicies.cpp:311
+#, kde-format
+msgid "Ignore attempts of scripts to focus the window. The web page will <i>think</i> it brought the focus to the window but the actual focus will remain unchanged."
+msgstr "Skriptlarning oynaga fokus beriş urinişlarini eʼtiborsiz qoldiriş. Veb-sahifa oynaga fokus berdim deb <i>öylaydi</i>, lekin haqiqiy fokus özgarişsiz qoladi."
+
+#: jspolicies.cpp:319
+#, kde-format
+msgid "Some websites set the focus to their browser window on their own by using <i>window.focus()</i>. This usually leads to the window being moved to the front interrupting whatever action the user was dedicated to at that time. This option specifies the treatment of such attempts."
+msgstr "Baʼzi veb-saytlar <i>window.focus()</i> dan foydalanib öz brauzer oynasiga özbaşima fokus beradi. Bu odatda oynaning oldinga çiqişiga va foydalanuvçi öşa paytda bajarayotgan har qanday amalning uzilişiga olib keladi. Uşbu parametr bunday urinişlarga munosabatni belgilaydi."
+
+#: jspolicies.cpp:330
+#, kde-format
+msgid "Modify status bar text:"
+msgstr "Holat paneli matnini özgartiriş:"
+
+#: jspolicies.cpp:345
+#, kde-format
+msgid "Allow scripts to change the text of the status bar."
+msgstr "Skriptlarga holat paneli matnini özgartirişga ruxsat beriş."
+
+#: jspolicies.cpp:351
+#, kde-format
+msgid "Ignore attempts of scripts to change the status bar text. The web page will <i>think</i> it changed the text but the actual text will remain unchanged."
+msgstr "Skriptlarning holat paneli matnini özgartiriş urinişlarini eʼtiborsiz qoldiriş. Veb-sahifa matnni özgartirdim deb <i>öylaydi</i>, lekin haqiqiy matn özgarişsiz qoladi."
+
+#: jspolicies.cpp:359
+#, kde-format
+msgid "Some websites change the status bar text by setting <i>window.status</i> or <i>window.defaultStatus</i>, thus sometimes preventing displaying the real URLs of hyperlinks. This option specifies the treatment of such attempts."
+msgstr "Baʼzi veb-saytlar <i>window.status</i> yoki <i>window.defaultStatus</i> ni örnatiş orqali holat paneli matnini özgartiradi va şu tariqa ba’zan giperhavolalarning haqiqiy URL manzillarini körsatişga tösqinlik qiladi. Uşbu parametr bunday urinişlarga munosabatni belgilaydi."
+
+#: policydlg.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Domain-Specific Policies"
+msgstr "Domenga xos siyosatlar"
+
+#: policydlg.cpp:47
+#, kde-format
+msgid "&Host or domain name:"
+msgstr "&Xost yoki domen nomi:"
+
+#: policydlg.cpp:55
+#, kde-format
+msgid "Enter the name of a host (like www.kde.org) or a domain, starting with a dot (like .kde.org or .org)"
+msgstr "Xost nomini (masalan, www.kde.org) yoki nuqta bilan boşlanadigan domenni (masalan, .kde.org yoki .org) kiriting"
+
+#: policydlg.cpp:139
+#, kde-format
+msgid "You must first enter a domain name."
+msgstr "Avval domen nomini kiritişingiz kerak."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, TabsOptions)
+#: tabs/tabsoptions.ui:14
+#, kde-format
+msgid "Tabs Behavior"
+msgstr "Varaqlar xatti-harakati"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_4)
+#: tabs/tabsoptions.ui:20
+#, kde-format
+msgid "Aspect"
+msgstr "Köriniş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pDynamicTabbarHide)
+#: tabs/tabsoptions.ui:26
+#, kde-format
+msgid "This will display the tab bar only if there are two or more tabs. Otherwise it will always be displayed."
+msgstr "Bu varaqlar panelini faqat ikkita yoki undan ortiq varaq bölgandagina körsatadi. Aks holda u har doim körsatiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pDynamicTabbarHide)
+#: tabs/tabsoptions.ui:29
+#, kde-format
+msgid "Hide the tab bar when only one tab is open"
+msgstr "Faqat bitta varaq oçiq bölganda varaqlar panelini yaşiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: tabs/tabsoptions.ui:38
+#, kde-format
+msgid "Tab bar position"
+msgstr "Varaqlar paneli joylaşuvi"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, tabbarPosition)
+#: tabs/tabsoptions.ui:48
+#, kde-format
+msgid "Choose where to display the tabs bar"
+msgstr "Varaqlar paneli qayerda körsatilişini tanlang"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, tabbarPosition)
+#: tabs/tabsoptions.ui:52
+#, kde-format
+msgid "Above contents"
+msgstr "Tarkibdan yuqorida"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, tabbarPosition)
+#: tabs/tabsoptions.ui:57
+#, kde-format
+msgid "Below contents"
+msgstr "Tarkibdan pastda"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, tabbarPosition)
+#: tabs/tabsoptions.ui:62
+#, kde-format
+msgid "Left of contents"
+msgstr "Tarkibdan çapda"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, tabbarPosition)
+#: tabs/tabsoptions.ui:67
+#, kde-format
+msgid "Right of contents"
+msgstr "Tarkibdan öngda"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: tabs/tabsoptions.ui:93
+#, kde-format
+msgid "Usage"
+msgstr "Foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pShowMMBInTabs)
+#: tabs/tabsoptions.ui:99
+#, kde-format
+msgid "This will open a new tab instead of a new window in various situations, such as choosing a link or a folder with the middle mouse button."
+msgstr "Bu turli vaziyatlarda, masalan, siçqonçaning örta tugmasi bilan havola yoki jildni tanlaganda yangi oyna örniga yangi varaqni oçadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pShowMMBInTabs)
+#: tabs/tabsoptions.ui:102
+#, kde-format
+msgid "Open &links in new tab instead of in new window"
+msgstr "&Havolalarni yangi oyna örniga yangi varaqda oçiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pPopupsWithinTabs)
+#: tabs/tabsoptions.ui:109
+#, kde-format
+msgid "Whether or not JavaScript popups if allowed shall open in a new tab or in a new window."
+msgstr "Agar ruxsat berilgan bölsa, JavaScript qalqib çiquvçi oynalari yangi varaqda yoki yangi oynada oçilişi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pPopupsWithinTabs)
+#: tabs/tabsoptions.ui:112
+#, kde-format
+msgid "Open pop&ups in new tab instead of in new window"
+msgstr "&Qalqib çiquvçi oynalarni yangi oyna örniga yangi varaqda oçiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pKonquerorTabforExternalURL)
+#: tabs/tabsoptions.ui:119
+#, kde-format
+msgid "When you click a URL in another KDE program or call kfmclient to open a URL, the current desktop will be searched for a non-minimized Konqueror and, if found, the URL opened as a new tab within it. Otherwise a new Konqueror window will be opened with the required URL."
+msgstr "Boşqa KDE dasturida URL manzilini bosganingizda yoki URL manzilini oçiş uçun kfmclient’ni çagirganingizda, joriy iş stolida kiçraytirilmagan Konqueror qidiriladi va agar topilsa, URL unda yangi varaq sifatida oçiladi. Aks holda kerakli URL bilan yangi Konqueror oynasi oçiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pKonquerorTabforExternalURL)
+#: tabs/tabsoptions.ui:122
+#, kde-format
+msgid "Open as tab in existing Konqueror when URL is called externally"
+msgstr "URL taşqaridan çagirilganda mavjud Konqueror’da varaq sifatida oçiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: tabs/tabsoptions.ui:132
+#, kde-format
+msgid "New Tab Behavior"
+msgstr "Yangi varaq xatti-harakati"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pNewTabsInBackground)
+#: tabs/tabsoptions.ui:138
+#, kde-format
+msgid "<html><head/><body><p>This will open a new tab in the background, instead of in the foreground.</p><p>Press <span style=\" font-family:'Fira Code';\">shift</span> when opening a new tab to reverse this behavior</p></body></html>"
+msgstr "<html><head/><body><p>Bu yangi varaqni oldingi planda emas, orqa fonda oçadi.</p><p>Uşbu xatti-harakatni teskari qiliş uçun yangi varaq oçayotganda <span style=\" font-family:'Fira Code';\">shift</span> tugmasini bosing</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pNewTabsInBackground)
+#: tabs/tabsoptions.ui:141
+#, kde-format
+msgid "O&pen new tabs in the background"
+msgstr "Yangi varaqlarni orqa fonda &oçiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pOpenAfterCurrentPage)
+#: tabs/tabsoptions.ui:148
+#, kde-format
+msgid "This will open a new tab opened from a page after the current tab, instead of after the last tab."
+msgstr "Bu sahifadan oçilgan yangi varaqni oxirgi varaqdan keyin emas, joriy varaqdan keyin oçadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pOpenAfterCurrentPage)
+#: tabs/tabsoptions.ui:151
+#, kde-format
+msgid "Open &new tab after current tab"
+msgstr "&Yangi varaqni joriy varaqdan keyin oçiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_newTabEmpty)
+#: tabs/tabsoptions.ui:158
+#, kde-format
+msgid "<html><head/><body><p>Whether to leave the new tab empty or not. If this is unchecked, the new tab will load the same URL loaded when creating a new window</p></body></html>"
+msgstr "<html><head/><body><p>Yangi varaqni böş qoldiriş yoki qoldirmaslik. Agar bu belgilanmagan bölsa, yangi varaq yangi oyna yaratilganda yuklanadigan bir xil URL manzilini yuklaydi</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_newTabEmpty)
+#: tabs/tabsoptions.ui:161
+#, kde-format
+msgid "Leave new tab empty"
+msgstr "Yangi varaqni böş qoldiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: tabs/tabsoptions.ui:171
+#, kde-format
+msgid "Closing"
+msgstr "Yopiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pPermanentCloseButton)
+#: tabs/tabsoptions.ui:177
+#, kde-format
+msgid "This will display close buttons inside each tab."
+msgstr "Bu har bir varaq içida yopiş tugmalarini körsatadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pPermanentCloseButton)
+#: tabs/tabsoptions.ui:180
+#, kde-format
+msgid "&Show close button on tabs"
+msgstr "Varaqlarda yopiş tugmasini &körsatiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pMiddleClickClose)
+#: tabs/tabsoptions.ui:187
+#, kde-format
+msgid "When you click on a tab using the middle mouse button or mouse wheel, it will close that tab."
+msgstr "Siçqonçaning örta tugmasi yoki siçqonça ğildiragi yordamida varaqqa bosganingizda, u öşa varaqni yopadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pMiddleClickClose)
+#: tabs/tabsoptions.ui:190
+#, kde-format
+msgid "Middle-click on a tab to close it"
+msgstr "Varaqni yopiş uçun örta tugma bilan bosiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pTabConfirm)
+#: tabs/tabsoptions.ui:197
+#, kde-format
+msgid "This will ask you whether you are sure you want to close a window when it has multiple tabs opened in it."
+msgstr "Bu oynada bir neçta varaq oçiq bölganda uni yopişni rostdan ham xohlaşingizni söraydi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pTabConfirm)
+#: tabs/tabsoptions.ui:200
+#, kde-format
+msgid "Confirm &when closing windows with multiple tabs"
+msgstr "Bir neçta varaqli oynalarni yopayotganda &tasdiqlaş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_pTabCloseActivatePrevious)
+#: tabs/tabsoptions.ui:207
+#, kde-format
+msgid "When checking this the previous used or opened tab will be activated when you close the current active tab instead of the one right to the current tab."
+msgstr "Buni belgilaganingizda, joriy faol varaqni yopganingizda joriy varaqning öng tomonidagi varaq örniga avval işlatilgan yoki oçilgan varaq faollaştiriladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_pTabCloseActivatePrevious)
+#: tabs/tabsoptions.ui:210
+#, kde-format
+msgid "Activate previously used tab when closing the current tab"
+msgstr "Joriy varaqni yopayotganda avval işlatilgan varaqni faollaştiriş"
+
+#: useragent/useragent.cpp:72
+#, kde-format
+msgctxt "We couldn't retrieve the user agent, so we show it as 'unknown'"
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: useragent/useragent.cpp:210
+#, kde-format
+msgctxt "@title:window Title of dialog to choose name to given to new User Agent"
+msgid "Choose User Agent name"
+msgstr "User Agent nomini tanlang"
+
+#: useragent/useragent.cpp:211
+#, kde-format
+msgctxt "Name of the new User Agent"
+msgid "User Agent name"
+msgstr "User Agent nomi"
+
+#: useragent/useragent.cpp:271
+#, kde-format
+msgid "there are templates with empty names"
+msgstr "böş nomli şablonlar mavjud"
+
+#: useragent/useragent.cpp:276
+#, kde-format
+msgid "there are multiple templates with the same name"
+msgstr "bir xil nomli bir neçta şablonlar mavjud"
+
+#: useragent/useragent.cpp:299
+#, kde-format
+msgctxt "The user gave a custom user agent string an empty or duplicate name"
+msgid "Invalid user agent names:"
+msgstr "Yaroqsiz user agent nomlari:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, customUABox)
+#: useragent/useragent.ui:20
+#, kde-format
+msgid "Existing identifications"
+msgstr "Mavjud identifikatsiyalar"
+
+#. i18n: ectx: property (toolTip), widget (QTreeWidget, templates)
+#. i18n: ectx: property (toolTip), widget (QPushButton, newTemplateBtn)
+#. i18n: ectx: property (toolTip), widget (QPushButton, useTemplateBtn)
+#: useragent/useragent.ui:33 useragent/useragent.ui:78
+#: useragent/useragent.ui:147
+#, kde-format
+msgid "<html><head/><body><p><br/></p></body></html>"
+msgstr "<html><head/><body><p><br/></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, templates)
+#: useragent/useragent.ui:63
+#, kde-format
+msgid "Content"
+msgstr "Tarkib"
+
+#. i18n: ectx: property (text), widget (QPushButton, editTemplateBtn)
+#: useragent/useragent.ui:94
+#, kde-format
+msgid "&Edit..."
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, renameTemplateBtn)
+#: useragent/useragent.ui:107
+#, kde-format
+msgid "&Rename..."
+msgstr "No&mini özgartiriş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, duplicateTemplateBtn)
+#: useragent/useragent.ui:120
+#, kde-format
+msgid "Du&plicate..."
+msgstr "&Dublikat qiliş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, deleteTemplateBtn)
+#: useragent/useragent.ui:133
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, useTemplateBtn)
+#: useragent/useragent.ui:150
+#, kde-format
+msgid "Choose &selected identification"
+msgstr "Tanlangan identifikatsiyani &tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, currentUserAgent)
+#: useragent/useragent.ui:160
+#, kde-format
+msgid "Current user agent"
+msgstr "Joriy user agent"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: useragent/useragent.ui:175
+#, kde-format
+msgid "&Custom identification"
+msgstr "&Maxsus identifikatsiya"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, userAgentString)
+#: useragent/useragent.ui:185
+#, kde-format
+msgid "<html><head/><body><p>The browser identification to use when the default identification is disabled.</p><p>You can enter it manually or start from one in the list below and change it according to your needs.</p></body></html>"
+msgstr "<html><head/><body><p>Standart identifikatsiya öçirilganda işlatiladigan brauzer identifikatsiyasi.</p><p>Uni qölda kiritişingiz yoki quyidagi röyxatdan birortasini tanlab ehtiyojlaringizga qarab özgartirişingiz mumkin.</p></body></html>"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, useDefaultUA)
+#: useragent/useragent.ui:201
+#, kde-format
+msgid "<html><head/><body><p>If checked, disable choosing a custom identification and use the default one</p></body></html>"
+msgstr "<html><head/><body><p>Agar belgilansa, maxsus identifikatsiyani tanlaşni öçiradi va standartidan foydalanadi</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useDefaultUA)
+#: useragent/useragent.ui:204
+#, kde-format
+msgid "Use &default identification"
+msgstr "&Standart identifikatsiyadan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: useragent/useragent.ui:214
+#, kde-format
+msgid "<strong>Current browser identification</strong>"
+msgstr "<strong>Joriy brauzer identifikatsiyasi</strong>"

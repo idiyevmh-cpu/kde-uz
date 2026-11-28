@@ -1,0 +1,267 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kdenlive.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-15 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 17:38+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kdenlive.appdata.xml:11
+msgid "Kdenlive"
+msgstr "Kdenlive"
+
+#. (itstool) path: component/summary
+#: org.kde.kdenlive.appdata.xml:12
+msgid "Video editor"
+msgstr "Video muharriri"
+
+#. (itstool) path: description/p
+#: org.kde.kdenlive.appdata.xml:14
+msgid "Kdenlive is a video editing application with support for many audio and video formats. It offers advanced editing features, a variety of effects and transitions, color correction, audio post-production and subtitling tools. Additionally, it provides the flexibility to render into practically any format of your choice."
+msgstr "Kdenlive köplab audio va video formatlarni qöllab-quvvatlaydigan video tahrirlaş ilovasidir. U ilğor tahrirlaş funksiyalari, turli effektlar va ötişlar, rang tuzatiş, audioni keyingi qayta işlaş hamda subtitrlaş vositalarini taklif etadi. Bundan taşqari, u tanlovingizga köra deyarli istalgan formatga renderlaş moslaşuvçanligini taʼminlaydi."
+
+#. (itstool) path: description/p
+#: org.kde.kdenlive.appdata.xml:15
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:17
+msgid "Nested Sequences"
+msgstr "Içma-iç ketma-ketliklar"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:18
+msgid "Configurable interface and shortcuts"
+msgstr "Sozlanuvçan interfeys va tezkor tugmalar"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:19
+msgid "Scopes: Histogram, Vectorscope, RGB Parade, Waveform and Audio Meter"
+msgstr "Ostsillograflar: Gistogramma, Vektoroskop, RGB Parade, Tölqin şakli va Audio ölçagiç"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:20
+msgid "Proxy editing"
+msgstr "Proksi tahrirlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:21
+msgid "Free online assets and templates"
+msgstr "Bepul onlayn resurslar va andozalar"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:22
+msgid "Motion tracking"
+msgstr "Harakatni kuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:23
+msgid "AI powered tools"
+msgstr "AI asosidagi vositalar"
+
+#. (itstool) path: description/p
+#: org.kde.kdenlive.appdata.xml:29
+msgid "Improvements and new features:"
+msgstr "Yaxşilanişlar va yangi funksiyalar:"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:31
+msgid "Titler: add undo/redo support, copy/paste and image drop"
+msgstr "Sarlavha muharriri: bekor qiliş/qaytariş, nusxalaş/qöşiş va tasvir taşlaş qöllab-quvvatlovi qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:32
+msgid "Titler: allow multiple style in each text block"
+msgstr "Sarlavha muharriri: har bir matn blokida bir neçta uslubga ruxsat berildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:33
+msgid "Titler: relative paths for images"
+msgstr "Sarlavha muharriri: tasvirlar uçun nisbiy yöllar"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:34
+msgid "Project file: improved support for project folder"
+msgstr "Loyiha fayli: loyiha jildi uçun yaxşilangan qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:35 org.kde.kdenlive.appdata.xml:36
+msgid "Project file: relative paths for all media"
+msgstr "Loyiha fayli: barça media uçun nisbiy yöllar"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:37
+msgid "Timeline: add auto duck transition"
+msgstr "Vaqt şkalasi: avto pasaytiriş ötişi qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:38
+msgid "Effects: rescale keyframe positions"
+msgstr "Effektlar: kalit kadrlar joylaşuvini qayta masştablaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:39
+msgid "Performance: multiple notable performance improvements on keyframe operations and undo/redo"
+msgstr "Samaradorlik: kalit kadr amallari va bekor qiliş/qaytarişda bir neçta sezilarli tezlik yaxşilanişlari"
+
+#. (itstool) path: description/p
+#: org.kde.kdenlive.appdata.xml:49
+msgid "Mostly a bugfix and usability release, here are some of the improvements"
+msgstr "Asosan xatolarni tuzatiş va qulaylikni oşiriş relizi, mana baʼzi yaxşilanişlar"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:51
+msgid "Timeline: allow moving tracks up and down"
+msgstr "Vaqt şkalasi: treklarni yuqoriga va pastga siljitiş imkoniyati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:52
+msgid "Timeline: auto add range markers at gaps"
+msgstr "Vaqt şkalasi: böşliqlarda diapazon markerlarini avtomatik qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:53
+msgid "Timeline: add insert clip using its embeded timecode"
+msgstr "Vaqt şkalasi: ömatilgan taymkoddan foydalanib klip qöşiş imkoniyati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:54
+msgid "Timeline: add option to return playhead to start position on stop"
+msgstr "Vaqt şkalasi: töxtatganda ijro kursorini boşlaniş joyiga qaytariş parametri qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:55
+msgid "Timeline: add option to duplicate clip"
+msgstr "Vaqt şkalasi: klipni nusxalaş parametri qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:56
+msgid "Timeline: allow moving clip markers with the mouse"
+msgstr "Vaqt şkalasi: klip markerlarini siçqonça bilan siljitiş imkoniyati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:57
+msgid "Timeline: add option to copy selection to new sequence (without modifying original)"
+msgstr "Vaqt şkalasi: tanlovni yangi ketma-ketlikka nusxalaş parametri qöşildi (aslni özgartirmasdan)"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:58
+msgid "Timeline: switch default transition to dissolve now that it correctly handles alpha"
+msgstr "Vaqt şkalasi: endi alfani töğri qayta işlagani uçun standart ötiş eriş (dissolve) ga ötkazildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:59
+msgid "Audio mixer: shift click to listen to multiple selected tracks in solo mode"
+msgstr "Audio mikşer: solo rejimida bir neçta tanlangan treklarni tinglaş uçun Shift + bosiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:60
+msgid "Effects: add avfilter.curves, allowing to adjust all channels in one effect"
+msgstr "Effektlar: bitta effektda barça kanallarni sozlaş imkonini beruvçi avfilter.curves qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:61
+msgid "Effects: improve gradientmap filter, allowing up to 32 stops in the gradient"
+msgstr "Effektlar: gradientda 32 tagaça nuqtaga ruxsat beruvçi gradientmap filtri yaxşilandi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:62
+msgid "Titler: add copy/paste of items"
+msgstr "Sarlavha muharriri: elementlarni nusxalaş/qöşiş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:63
+msgid "Titler: add snapping to other objects"
+msgstr "Sarlavha muharriri: boqsa obyektlarga yopişiş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:64
+msgid "Titler: add rectangles with rounded corners"
+msgstr "Sarlavha muharriri: yumaloqlangan burçakli töğri törtburçaklar qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:65
+msgid "Titler: when editing a timeline title, allow saving it as a new bin title to easily modify only this one"
+msgstr "Sarlavha muharriri: vaqt şkalasi sarlavhasini tahrirlaşda faqat şunisini oson özgartiriş uçun yangi savatça sarlavhasi sifatida saqlaşga ruxsat berildi"
+
+#. (itstool) path: description/p
+#: org.kde.kdenlive.appdata.xml:141
+msgid "This is the first bugfix release for the 24.02 version. Some of the most noteworthy fixes:"
+msgstr "Bu 24.02 versiyasi uçun birinçi xatolarni tuzatiş relizidir. Eng muhim tuzatişlardan baʼzilari:"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:143
+msgid "Fix distorted font in some parts of the UI"
+msgstr "Interfeysning baʼzi qismlaridagi buzilgan şrift tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:144
+msgid "Fix crash editing gradients in titler"
+msgstr "Sarlavha muharririda gradientlarni tahrirlaşdagi avariya tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:145
+msgid "Fix adding a mix to a grouped clip could move existing cut"
+msgstr "Guruhlangan klipga miks qöşiş mavjud kesimni siljitişi mumkin bölgan xato tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:146
+msgid "Fix moving and deleting a single item in a group"
+msgstr "Guruhdagi bitta elementni siljitiş va öçiriş tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:147
+msgid "Fix crash in spacer tool with grouped subtitles"
+msgstr "Guruhlangan subtitrlar bilan böşliq vositasidagi avariya tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:148
+msgid "Fix multiple issues on sequence clips (incorrectly saving changes, subtitles not duplicated)"
+msgstr "Ketma-ketlik kliplaridagi bir neçta muammolar tuzatildi (özgarişlarni notöğri saqlaş, subtitrlarning nusxalanmasligi)"
+
+#. (itstool) path: ul/li
+#: org.kde.kdenlive.appdata.xml:149
+msgid "Fix multiple issues with subtitles (multiple subtitles tracks not correctly saved or displayed)"
+msgstr "Subtitrlar bilan boğliq bir neçta muammolar tuzatildi (bir neçta subtitr treklari töğri saqlanmasligi yoki körsatilmasligi)"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdenlive.appdata.xml:171
+msgid "Dark theme"
+msgstr "Qoronği mavzu"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdenlive.appdata.xml:175
+msgid "Default interface"
+msgstr "Standart interfeys"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdenlive.appdata.xml:179
+msgid "Color correction"
+msgstr "Rang tuzatiş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdenlive.appdata.xml:183
+msgid "Configurable interface"
+msgstr "Sozlanuvçan interfeys"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdenlive.appdata.xml:187
+msgid "Titling"
+msgstr "Sarlavha yaratiş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdenlive.appdata.xml:191
+msgid "Time remapping and same-track transitions"
+msgstr "Vaqtni qayta taqsimlaş va bir xil trekdagi ötişlar"

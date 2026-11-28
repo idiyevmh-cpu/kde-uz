@@ -1,0 +1,14 @@
+Source text - Tarjima text
+KomoDo - KomoDo
+Work on To-Do lists - Vazifalar röyxatlari bilan işlaş
+KomoDo is a todo manager that uses todo.txt specification. It parses any compliant todo.txt files and turns them into easy to use list of tasks. - KomoDo — todo.txt spetsifikatsiyasidan foydalanadigan vazifalar boşqaruvçisi. U har qanday mos keladigan todo.txt fayllarini tahlil qiladi va ularni foydalanişga qulay vazifalar röyxatiga aylantiradi.
+KomoDo has built-in help for the todo.txt specification, so it's suitable for newcomers too! - KomoDoʼda todo.txt spetsifikatsiyasi uçun içki yordam mavjud, şuning uçun u yangi boşlovçilar uçun ham mos keladi!
+Features - Imkoniyatlar
+Open and create new todo.txt files - Yangi todo.txt fayllarini oçiş va yaratiş
+Add, delete and edit tasks - Vazifalarni qöşiş, öçiriş va tahrirlaş
+Filter and search tasks - Vazifalarni filtrlaş va qidiriş
+Example of KomoDo being used with light colorscheme. - KomoDoʼning yoruğ rang sxemasi bilan işlatilişiga misol.
+Example of KomoDo being used with dark colorscheme. - KomoDoʼning qoronği rang sxemasi bilan işlatilişiga misol.
+Allow markdown style inline links, some parsing fixes, remove monospace font from tasks. - Markdown uslubidagi içki havolalarga ruxsat berildi, baʼzi tahlil tuzatişlari kiritildi, vazifalardan tengehli şrift olib taşlandi.
+Performance improvements to search, added launch arguments, moved help into a docbook, fix loading saved filter. - Qidiruv unumdorligi yaxşilandı, işga tuşiriş argumentlari qöşildi, yordam docbookʼga ötkazildi, saqlangan filtrni yuklaş tuzatildi.
+Initial release of KomoDo, a To-Do list application. - Vazifalar röyxati ilovasi — KomoDoʼning dastlabki relizi.

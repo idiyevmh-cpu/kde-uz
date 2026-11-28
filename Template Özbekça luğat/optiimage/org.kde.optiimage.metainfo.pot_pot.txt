@@ -1,0 +1,12 @@
+Source text - Tarjima text
+OptiImage - OptiImage
+Image optimizer to reduce the size of images - Tasvirlar hajmini kamaytiriş uçun tasvir optimallaştiruvçisi
+Optimize your images with OptiImage, a useful image compressor that supports PNG, JPEG, WebP and SVG file types. - PNG, JPEG, WebP va SVG fayl turlarini qöllab-quvvatlovçi foydali tasvir siqgiçi — OptiImage bilan tasvirlaringizni optimallaştiring.
+It supports both lossless and lossy compression modes with an option whether to keep or not metadata of images. It additionally has a safe mode, where a new image is created instead of overwriting the old one. - U ham yöqotişsiz, ham yöqotişli siqiş rejimlarini qöllab-quvvatlaydi hamda tasvirlar metamaʼlumotlarini saqlab qoliş yoki qolmaslik tanlovini beradi. Bundan taşqari, unda xavfsiz rejim ham mavjud bölib, bunda eski tasvir ustidan yoziş örniga yangi tasvir yaratiladi.
+It uses the following tools: - U quyidagi vositalardan foydalanadi:
+oxipng for PNG images - PNG tasvirlar uçun oxipng
+jpegoptim for JPEG images - JPEG tasvirlar uçun jpegoptim
+scour for SVG images - SVG tasvirlar uçun scour
+cwebp for WebP images - WebP tasvirlar uçun cwebp
+OptiImage main view showing a list of images getting processed - Qayta işlanayotgan tasvirlar röyxatini körsatuvçi OptiImage asosiy körinişi
+Initial release of OptiImage - OptiImageʼning dastlabki relizi

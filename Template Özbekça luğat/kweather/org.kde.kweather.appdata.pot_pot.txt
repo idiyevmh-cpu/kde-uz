@@ -1,0 +1,26 @@
+Source text - Tarjima text
+Weather - Ob-havo
+View real-time weather forecasts - Haqiqiy vaqtdagi ob-havo maʼlumotlarini köriş
+A convergent weather application for Plasma. Has flat and dynamic/animated views for showing forecasts and other information. - Plasma uçun konvergent ob-havo ilovasi. Ob-havo maʼlumotlari va boşqa axborotlarni körsatiş uçun tekis va dinamik/animatsiyali körinişlarga ega.
+Desktop dynamic view - İş stoli dinamik körinişi
+Desktop Welcome Screen - İş stoli xuş kelibsiz ekrani
+Desktop flat view - İş stoli tekis körinişi
+Mobile dynamic view - Mobil dinamik köriniş
+Mobile Welcome Screen - Mobil xuş kelibsiz ekrani
+Mobile flat view - Mobil tekis köriniş
+User interface improvements and bugfixes - Foydalanuvçi interfeysi yaxşilaşlari va xatolarni tuzatiş
+Changes: - Özgarişlar:
+Performance improvements in Dynamic view - Dinamik körinişda unumdorlikni oşiriş
+Dynamic view action bar rewritten to be inline to content - Dinamik köriniş amal paneli kontent bilan bir qatorda bölişi uçun qayta yozildi
+Allow setting non-current location in default forecasts page - Andoza ob-havo sahifasida joriy bölmağan joylaşuvni örnatişga ruxsat beriş
+Added ability to fetch temperature units from system locale - Tizim lokalidan harorat birliklarini oliş imkoniyati qöşildi
+Fixed timezone format not being correctly read for local location time - Mahalliy joylaşuv vaqti uçun vaqt mintaqasi formati töğri öqilmasliği tuzatildi
+Rewrote the weather plasmoid - Ob-havo plazmoidi qayta yozildi
+Use inline page indicator for flat mode forecasts - Tekis rejimdagi ob-havo uçun satr içidagi sahifa körsatkiçidan foydalaniş
+Fix location ordering not persisting - Joylaşuv tartibi saqlanmasliği tuzatildi
+Reworked the locations page to better handle long location names - Uzun joylaşuv nomlarini yaxşiroq qayta işlaş uçun joylaşuvlar sahifasi qayta işlandi
+Add maximum width to dynamic forecast to better deal with widescreen - Keng ekranlar bilan yaxşiroq işlaş uçun dinamik ob-havoga maksimal kenglik qöşildi
+Remove plasmoid (it is being reworked!) - Plazmoid olib taşlandi (u qayta işlanmoqda!)
+Fixed default page not being loaded when new locations are added - Yangi joylaşuvlar qöşilganda andoza sahifa yuklanmasliği tuzatildi
+Unify application settings location - Ilova sozlamalari joylaşuvini birlaştiriş
+Enable qml debugging when in debug mode - Sozlaş rejimida qml sozlaşni yoqiş

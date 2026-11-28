@@ -1,0 +1,127 @@
+# translation of desktop_kdepim.po to Uzbek
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: akregator._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-25 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: configuration/akregator_config_accounts.json
+msgctxt "Name"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: configuration/akregator_config_advanced.json
+msgctxt "Name"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: configuration/akregator_config_appearance.json
+msgctxt "Name"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: configuration/akregator_config_archive.json
+msgctxt "Name"
+msgid "Archive"
+msgstr "Arxiv"
+
+#: configuration/akregator_config_browser.json
+msgctxt "Name"
+msgid "Browser"
+msgstr "Brauzer"
+
+#: configuration/akregator_config_general.json
+msgctxt "Name"
+msgid "General"
+msgstr "Umumiy"
+
+#: configuration/akregator_config_plugins.json
+msgctxt "Name"
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#: configuration/akregator_config_security.json
+msgctxt "Name"
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#: configuration/akregator_config_userfeedback.json
+msgctxt "Name"
+msgid "User Feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi"
+
+#: kontactplugin/akregatorplugin.json
+msgctxt "Name"
+msgid "Feeds"
+msgstr "Tasmalar"
+
+#: src/plugins/miniflux/miniflux_plugin.json
+msgctxt "Name"
+msgid "Miniflux"
+msgstr "Miniflux"
+
+#: configuration/akregator_config_accounts.json
+msgctxt "Description"
+msgid "Configure Online Accounts"
+msgstr "Onlayn hisoblarni sozlaş"
+
+#: configuration/akregator_config_advanced.json
+msgctxt "Description"
+msgid "Advanced Feed Reader Settings"
+msgstr "Tasmani öquvçining qöşimça sozlamalari"
+
+#: configuration/akregator_config_appearance.json
+msgctxt "Description"
+msgid "Configure the Feed Reader Appearance"
+msgstr "Tasmani öquvçi körinişini sozlaş"
+
+#: configuration/akregator_config_archive.json
+msgctxt "Description"
+msgid "Configure Feed Archive"
+msgstr "Tasma arxivini sozlaş"
+
+#: configuration/akregator_config_browser.json
+msgctxt "Description"
+msgid "Configure Internal Browser Component"
+msgstr "Içki brauzer komponentini sozlaş"
+
+#: configuration/akregator_config_general.json
+msgctxt "Description"
+msgid "Configure Feeds"
+msgstr "Tasmalarni sozlaş"
+
+#: configuration/akregator_config_plugins.json
+msgctxt "Description"
+msgid "Configure Plugins"
+msgstr "Plaginlarni sozlaş"
+
+#: configuration/akregator_config_security.json
+msgctxt "Description"
+msgid "Configure Security"
+msgstr "Xavfsizlikni sozlaş"
+
+#: kontactplugin/akregatorplugin.json
+msgctxt "Description"
+msgid "Akregator Plugin"
+msgstr "Akregator plagini"
+
+#: src/plugins/miniflux/miniflux_plugin.json
+msgctxt "Description"
+msgid "Sync feeds from a Miniflux server"
+msgstr "Miniflux serveridan tasmalarni sinxronlaş"
+
+#: src/plugins/miniflux/miniflux_plugin.json
+msgctxt "Authors Name"
+msgid "Blagovest Petrov"
+msgstr "Blagovest Petrov"

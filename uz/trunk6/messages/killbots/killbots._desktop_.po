@@ -1,0 +1,111 @@
+# translation of desktop_kdegames.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: killbots._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-23 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: rulesets/classic.desktop:2 themes/classic.desktop:2
+msgctxt "Name"
+msgid "Classic"
+msgstr "Klassik"
+
+#: rulesets/classic.desktop:66
+msgctxt "Description"
+msgid "<qt><p>The rules used in the original BSD command line version of <tt>robots</tt>.</p><p>Nothing fancy, just the basic game elements: no fastbots, no safe teleports, no pushing junkheaps, and a huge game grid.</p><p>Due to its larger width, it is recommended that you use a theme with narrower tiles to better fit your screen.</p></qt>"
+msgstr "<qt><p><tt>robots</tt> ning asl BSD buyruq satri versiyasida işlatilgan qoidalar.</p><p>Ortiqça narsa yöq, faqat asosiy öyin elementlari: tezkor botlar yöq, xavfsiz teleportlar yöq, axlat uyumlarini suriş yöq va ulkan öyin töri.</p><p>Kengliği katta bölganliği sababli, ekraningizga yaxşiroq siğişi uçun torroq katakli mavzudan foydalaniş tavsiya etiladi.</p></qt>"
+
+#: rulesets/daleks.desktop:2
+msgctxt "Name"
+msgid "Daleks"
+msgstr "Daleklar"
+
+#: rulesets/daleks.desktop:53
+msgctxt "Description"
+msgid "<qt><p>An approximation of the rules used in Daleks, a robots-like game for early Apple computers.</p><p>The hero is allotted one energy each round that can be used to power the sonic screwdriver. All other special features are disabled.</p></qt>"
+msgstr "<qt><p>Dastlabki Apple kompyuterlari uçun robots ga öxşaş Daleks öyinida işlatilgan qoidalarning taqribiy talqini.</p><p>Qahramonga har bir raundda tovuşli burama asbobni quvvatlantiriş uçun işlatilişi mumkin bölgan bitta energiya ajratiladi. Boşqa barça maxsus imkoniyatlar öçirilgan.</p></qt>"
+
+#: rulesets/default.desktop:2 src/org.kde.killbots.desktop:2
+msgctxt "Name"
+msgid "Killbots"
+msgstr "Killbots"
+
+#: rulesets/default.desktop:57
+msgctxt "Description"
+msgid "<qt><p>The default Killbots game type.</p><p>Includes a medium size grid, safe teleports, fast enemies and pushable junkheaps.</p></qt>"
+msgstr "<qt><p>Andoza Killbots öyin turi.</p><p>Örtaça ölçamdagi tör, xavfsiz teleportlar, tezkor duşmanlar va suriladigan axlat uyumlarini öz içiga oladi.</p></qt>"
+
+#: rulesets/easy.desktop:2
+msgctxt "Name"
+msgid "Easy"
+msgstr "Oson"
+
+#: rulesets/easy.desktop:58
+msgctxt "Description"
+msgid "<qt><p>An easier version of the \"Killbots\" game type.</p><p>Includes a bigger game grid prepopulated with junkheaps, a starting stash of energy and an increasing energy cap.</p></qt>"
+msgstr "<qt><p>«Killbots» öyin turining osonroq versiyasi.</p><p>Oldindan axlat uyumlari bilan töldirilgan kattaroq öyin töri, boşlanğiç energiya zaxirasi va ortib boruvçi energiya çegarasini öz içiga oladi.</p></qt>"
+
+#: rulesets/energycrisis.desktop:2
+msgctxt "Name"
+msgid "Energy Crisis"
+msgstr "Energiya inqirozi"
+
+#: rulesets/energycrisis.desktop:54
+msgctxt "Description"
+msgid "The player starts with 30 energy and cannot earn more. How many rounds can you survive and how many points can you collect before your energy and luck run out?"
+msgstr "Öyinçi 30 ta energiya bilan boşlaydi va köproq yiğa olmaydi. Energiyangiz va omadingiz tugaşidan oldin qança raund omon qolişingiz va qança oçko töplaşingiz mumkin?"
+
+#: src/org.kde.killbots.desktop:55
+msgctxt "GenericName"
+msgid "Strategy Game with Robots"
+msgstr "Robotlar bilan strategiya öyini"
+
+#: src/org.kde.killbots.desktop:96
+msgctxt "Comment"
+msgid "A KDE game of killer robots and teleportation."
+msgstr "Qotil robotlar va teleportatsiya haqidagi KDE öyini."
+
+#: themes/classic.desktop:64
+msgctxt "Description"
+msgid "A theme for those who miss the console version"
+msgstr "Konsol versiyasini soğinganlar uçun mavzu"
+
+#: themes/mountainadventure.desktop:2
+msgctxt "Name"
+msgid "Mountain Adventure"
+msgstr "Toğ sarguzaşti"
+
+#: themes/mountainadventure.desktop:52
+msgctxt "Description"
+msgid "Indiana Gnomes battles ghosts and bats on a misty mountainside."
+msgstr "Indiana Gnomlar tumanli toğ yonbağrida arvohlar va körşapalaklar bilan jang qiladi."
+
+#: themes/mummymadness.desktop:2
+msgctxt "Name"
+msgid "Mummy Madness"
+msgstr "Mumiya jinniligi"
+
+#: themes/mummymadness.desktop:51
+msgctxt "Description"
+msgid "Egyptian style theme with mad mummies."
+msgstr "Aqldan ozgan mumiyalar bilan Misr uslubidagi mavzu."
+
+#: themes/robotkill.desktop:2
+msgctxt "Name"
+msgid "Robot Kill"
+msgstr "Robot ölimi"
+
+#: themes/robotkill.desktop:53
+msgctxt "Description"
+msgid "The default Killbots theme."
+msgstr "Andoza Killbots mavzusi."

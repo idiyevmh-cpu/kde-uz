@@ -1,0 +1,127 @@
+# translation of desktop_kdepim.po to Uzbek
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kmail._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-22 16:11+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kmail_config_accessibility.json
+msgctxt "Name"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: src/kmail_config_accounts.json
+msgctxt "Name"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: src/kmail_config_appearance.json
+msgctxt "Name"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: src/kmail_config_composer.json
+msgctxt "Name"
+msgid "Composer"
+msgstr "Bastakor"
+
+#: src/kmail_config_misc.json
+msgctxt "Name"
+msgid "Misc"
+msgstr "Har xil"
+
+#: src/kmail_config_plugins.json
+msgctxt "Name"
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#: src/kmail_config_security.json
+msgctxt "Name"
+msgid "Security"
+msgstr "Xavfsizlik"
+
+#: src/kontactplugin/kmail/kcmkmailsummary.json
+msgctxt "Name"
+msgid "New Messages"
+msgstr "Yangi xabarlar"
+
+#: src/kontactplugin/kmail/kmailplugin.json
+msgctxt "Name"
+msgid "Mail"
+msgstr "Elektron poçta"
+
+#: src/kontactplugin/summary/kcmkontactsummary.json
+msgctxt "Name"
+msgid "Summaries"
+msgstr "Xulosalar"
+
+#: src/kontactplugin/summary/summaryplugin.json
+msgctxt "Name"
+msgid "Summary"
+msgstr "Qisqaça mazmun"
+
+#: src/kmail_config_accessibility.json
+msgctxt "Description"
+msgid "Accessibility settings"
+msgstr "Qulaylik sozlamalari"
+
+#: src/kmail_config_accounts.json
+msgctxt "Description"
+msgid "Setup for Sending and Receiving Messages"
+msgstr "Xabarlarni yuboriş va qabul qiliş sozlamalari"
+
+#: src/kmail_config_appearance.json
+msgctxt "Description"
+msgid "Customize Visual Appearance"
+msgstr "Taşqi körinişni moslaştiriş"
+
+#: src/kmail_config_composer.json
+msgctxt "Description"
+msgid "Message Composer Settings"
+msgstr "Xabar tuzuvçi sozlamalari"
+
+#: src/kmail_config_misc.json
+msgctxt "Description"
+msgid "Settings that don't fit elsewhere"
+msgstr "Boşqa joyga töğri kelmaydigan sozlamalar"
+
+#: src/kmail_config_plugins.json
+msgctxt "Description"
+msgid "Settings Plugins"
+msgstr "Sozlamalar plaginlari"
+
+#: src/kmail_config_security.json
+msgctxt "Description"
+msgid "Security & Privacy Settings"
+msgstr "Xavfsizlik va maxfiylik sozlamalari"
+
+#: src/kontactplugin/kmail/kcmkmailsummary.json
+msgctxt "Description"
+msgid "Mail Summary Setup"
+msgstr "Poçta xulosasi sozlamalari"
+
+#: src/kontactplugin/kmail/kmailplugin.json
+msgctxt "Description"
+msgid "Kontact KMail Plugin"
+msgstr "Kontact KMail plagini"
+
+#: src/kontactplugin/summary/kcmkontactsummary.json
+msgctxt "Description"
+msgid "Summary Selection"
+msgstr "Xulosa tanlovi"
+
+#: src/kontactplugin/summary/summaryplugin.json
+msgctxt "Description"
+msgid "Kontact SummaryView Plugin"
+msgstr "Kontact SummaryView plagini"

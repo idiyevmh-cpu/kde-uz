@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-15 00:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kcm/kcm_autogeneratetext.json
+msgctxt "Name"
+msgid "LLM Backends"
+msgstr "LLM backend lari"
+
+#: src/plugins/text/sharetext/kaichat_sharetextplugin.json
+msgctxt "Name"
+msgid "Share Text"
+msgstr "Matnni ulaşiş"
+
+#: src/plugins/text/webshortcut/kaichat_webshortcuttextplugin.json
+msgctxt "Name"
+msgid "Web Shortcut"
+msgstr "Veb-tezlatkiç"
+
+#: src/plugins/tools/currentdatetime/textautogeneratetext_currentdatetimeplugin.json
+msgctxt "Name"
+msgid "Current Date Time"
+msgstr "Joriy sana va vaqt"
+
+#: src/kcm/kcm_autogeneratetext.json
+msgctxt "Description"
+msgid "Configure LLM Backends"
+msgstr "LLM backend larini moslaş"
+
+#: src/plugins/text/sharetext/kaichat_sharetextplugin.json
+msgctxt "Description"
+msgid "This plugin allows you sharing text."
+msgstr "Uşbu plagin matnni ulaşiş imkonini beradi."
+
+#: src/plugins/text/webshortcut/kaichat_webshortcuttextplugin.json
+msgctxt "Description"
+msgid "This plugin allows you asking on web."
+msgstr "Uşbu plagin vebda söraş imkonini beradi."
+
+#: src/plugins/tools/currentdatetime/textautogeneratetext_currentdatetimeplugin.json
+msgctxt "Description"
+msgid "This tool plugin allows to get current date time."
+msgstr "Uşbu vosita plagini joriy sana va vaqtni oliş imkonini beradi."

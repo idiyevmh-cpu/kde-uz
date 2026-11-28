@@ -1,0 +1,69 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libplasma._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-25 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/desktoptheme/breeze-dark/metadata.json.cmake
+msgctxt "Name"
+msgid "Breeze Dark"
+msgstr "Breeze Dark"
+
+#: src/desktoptheme/breeze-light/metadata.json.cmake
+msgctxt "Name"
+msgid "Breeze Light"
+msgstr "Yoruğ Breeze (Breeze kun)"
+
+#: src/desktoptheme/breeze/metadata.json.cmake
+msgctxt "Name"
+msgid "Breeze"
+msgstr "Breeze"
+
+#: src/desktoptheme/oxygen/metadata.json.cmake
+msgctxt "Name"
+msgid "Oxygen"
+msgstr "Oxygen"
+
+#: src/desktoptheme/breeze-dark/metadata.json.cmake
+msgctxt "Description"
+msgid "Breeze Dark by the KDE VDG"
+msgstr "KDE VDG tomonidan Breeze Dark"
+
+#: src/desktoptheme/breeze-light/metadata.json.cmake
+msgctxt "Description"
+msgid "Breeze Light by the KDE VDG"
+msgstr "KDE VDG tomonidan yaratilgan Yoruğ Breeze"
+
+#: src/desktoptheme/breeze/metadata.json.cmake
+msgctxt "Description"
+msgid "Breeze by the KDE VDG"
+msgstr "KDE VDG tomonidan Breeze"
+
+#: src/desktoptheme/oxygen/metadata.json.cmake
+msgctxt "Description"
+msgid "Theme done in the Oxygen style"
+msgstr "Oxygen uslubida yaratilgan mavzu"
+
+#: src/desktoptheme/breeze-dark/metadata.json.cmake
+#: src/desktoptheme/breeze-light/metadata.json.cmake
+#: src/desktoptheme/breeze/metadata.json.cmake
+msgctxt "Authors Name"
+msgid "KDE Visual Design Group"
+msgstr "KDE Vizual Dizayn Guruhi"
+
+#: src/desktoptheme/oxygen/metadata.json.cmake
+msgctxt "Authors Name"
+msgid "The Oxygen Project"
+msgstr "Oxygen loyihasi"

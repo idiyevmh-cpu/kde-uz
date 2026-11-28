@@ -1,0 +1,82 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaidan._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-12 01:10+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: misc/im.kaidan.kaidan.desktop:9 misc/kaidan.notifyrc:45
+msgctxt "Name"
+msgid "Kaidan"
+msgstr "Kaidan"
+
+#: misc/im.kaidan.kaidan.desktop:47
+msgctxt "GenericName"
+msgid "Jabber IM Client"
+msgstr "Jabber xabar almaşuv mijozi"
+
+#: misc/im.kaidan.kaidan.desktop:86
+msgctxt "Comment"
+msgid "A QtQuick Jabber client"
+msgstr "QtQuick asosidagi Jabber mijozi"
+
+#: misc/im.kaidan.kaidan.desktop:124
+msgctxt "Keywords"
+msgid "chat;messaging;im;jabber;xmpp;qt;network;"
+msgstr "suhbat;xabarlar;im;jabber;xmpp;qt;tarmoq;chat;messaging;"
+
+#: misc/kaidan.notifyrc:8
+msgctxt "Comment"
+msgid "A user-friendly XMPP client for every device"
+msgstr "Har bir qurilma uçun foydalanişga qulay XMPP mijozi"
+
+#: misc/kaidan.notifyrc:85
+msgctxt "Name"
+msgid "New Message"
+msgstr "Yangi xabar"
+
+#: misc/kaidan.notifyrc:121
+msgctxt "Comment"
+msgid "New message received"
+msgstr "Yangi xabar olindi"
+
+#: misc/kaidan.notifyrc:160
+msgctxt "Name"
+msgid "New Subsequent Message"
+msgstr "Yangi navbatdagi xabar"
+
+#: misc/kaidan.notifyrc:192
+msgctxt "Comment"
+msgid "New message received in quick succession to a previous one from the same chat"
+msgstr "Öşa suhbatdagi oldingi xabardan söng darhol yangi xabar keldi"
+
+#: misc/kaidan.notifyrc:227
+msgctxt "Name"
+msgid "Request to share personal data"
+msgstr "Şaxiy maʼlumotlarni ulaşiş sörovi"
+
+#: misc/kaidan.notifyrc:258
+msgctxt "Comment"
+msgid "A contact asks for receiving personal data"
+msgstr "Kontakt şaxsiy maʼlumotlarni olişni söramoqda"
+
+#: misc/kaidan.notifyrc:293
+msgctxt "Name"
+msgid "New Call"
+msgstr "Yangi qönğiroq"
+
+#: misc/kaidan.notifyrc:316
+msgctxt "Comment"
+msgid "New incoming call"
+msgstr "Yangi kiruvçi qönğiroq"

@@ -1,0 +1,293 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevexecute\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: executeplugin.cpp:62
+#, kde-format
+msgctxt "command line arguments to an executable"
+msgid "arguments"
+msgstr "argumentlar"
+
+#: executeplugin.cpp:82
+#, kde-format
+msgid "Couldn't resolve the dependency: %1"
+msgstr "Boğliqlikni hal qilib bölmadi: %1"
+
+#: executeplugin.cpp:140
+#, kde-format
+msgctxt "path to an executable"
+msgid "executable path"
+msgstr "bajariladigan fayl yöli"
+
+#: executeplugin.cpp:194
+#, kde-format
+msgid "external terminal command"
+msgstr "taşqi terminal buyruği"
+
+#: nativeappconfig.cpp:125
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Ask If Running"
+msgstr "Işlayotgan bölsa söraş"
+
+#: nativeappconfig.cpp:126
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Kill All Instances"
+msgstr "Barça nusxalarni töxtatiş"
+
+#: nativeappconfig.cpp:127
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Start Another"
+msgstr "Boşqasini işga tuşiriş"
+
+#: nativeappconfig.cpp:132
+#, kde-format
+msgid "<p>Note: <code>gnome-terminal</code> is only partially supported due to its limitations.</p>"
+msgstr "<p>Eslatma: <code>gnome-terminal</code> öz çeklovlari tufayli faqat qisman qöllab-quvvatlanadi.</p>"
+
+#: nativeappconfig.cpp:182
+#, kde-format
+msgctxt "@title:tab"
+msgid "Configure Native Application"
+msgstr "Mahalliy ilovani sozlaş"
+
+#: nativeappconfig.cpp:192
+#, kde-format
+msgid "Executes Native Applications"
+msgstr "Mahalliy ilovalarni bajaradi"
+
+#: nativeappconfig.cpp:202
+#, kde-format
+msgid "Native Application"
+msgstr "Mahalliy ilova"
+
+#: nativeappconfig.cpp:257
+#, kde-format
+msgid "Compiled Binary"
+msgstr "Kompilyatsiya qilingan ikkilik fayl"
+
+#: nativeappconfig.cpp:338
+#, kde-format
+msgctxt "@title:menu"
+msgid "Project Executables"
+msgstr "Loyihaning bajariladigan fayllari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: nativeappconfig.ui:35
+#, kde-format
+msgctxt "@title:group"
+msgid "Executable"
+msgstr "Bajariladigan fayl"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: nativeappconfig.ui:41
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Project &target:"
+msgstr "Loyiha &maqsadi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: nativeappconfig.ui:81
+#, kde-format
+msgctxt "@label:chooser"
+msgid "E&xecutable:"
+msgstr "&Bajariladigan fayl:"
+
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, executablePath)
+#: nativeappconfig.ui:106
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "executable or /path/to/executable"
+msgstr "bajariladigan fayl yoki /fayl/yöli"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, executablePath)
+#: nativeappconfig.ui:109
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enter the executable name or the absolute path to the executable file"
+msgstr "Bajariladigan fayl nomini yoki unga mutlaq yölni kiriting"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: nativeappconfig.ui:121
+#, kde-format
+msgctxt "@title:group"
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: nativeappconfig.ui:127
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Ar&guments:"
+msgstr "Ar&gumentlar:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, arguments)
+#: nativeappconfig.ui:137
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<html><head/><body><p>Enter arguments to give to the executable.<br/>You can pass arguments containing space characters by putting them in double-quotes.</p></body></html>"
+msgstr "<html><head/><body><p>Bajariladigan faylga beriladigan argumentlarni kiriting.<br/>Böşliq belgilarini öz içiga olgan argumentlarni qöş tirnoq içiga olib uzatişingiz mumkin.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: nativeappconfig.ui:144
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Working &directory:"
+msgstr "Işçi &katalog:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, workingDirectory)
+#: nativeappconfig.ui:154
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select a working directory for the executable"
+msgstr "Bajariladigan fayl uçun işçi katalogni tanlang"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: nativeappconfig.ui:161
+#, kde-format
+msgctxt "@label:chooser"
+msgid "E&nvironment:"
+msgstr "&Muhit:"
+
+#. i18n: ectx: property (toolTip), widget (KDevelop::EnvironmentSelectionWidget, environment)
+#: nativeappconfig.ui:179
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select an environment to be used"
+msgstr "Foydalaniladigan muhitni tanlang"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, runInTerminal)
+#: nativeappconfig.ui:206
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<p>By default applications will be run in the background and only their output will be displayed in a tool view. This makes it impossible to interact with applications requiring user input from a terminal emulator. To run such applications, you should use an external terminal.</p>"
+msgstr "<p>Standart böyiça ilovalar orqa fonda işga tuşiriladi va faqat ularning çiqişi asboblar körinişida körsatiladi. Bu terminal emulyatoridan foydalanuvçi kiritişini talab qiladigan ilovalar bilan özaro aloqa qilişni imkonsiz qiladi. Bunday ilovalarni işga tuşiriş uçun taşqi terminaldan foydalanişingiz kerak.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, runInTerminal)
+#: nativeappconfig.ui:209
+#, kde-format
+msgctxt "@option:check"
+msgid "Use external terminal:"
+msgstr "Taşqi terminaldan foydalaniş:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, terminal)
+#: nativeappconfig.ui:228
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Define the command to execute the external terminal emulator.<br>\n"
+"The path to the executable and its arguments will be appended to this command."
+msgstr "Taşqi terminal emulyatorini işga tuşiriş buyruğini belgilang.<br>\nBajariladigan fayl yöli va uning argumentlari uşbu buyruqqa qöşiladi."
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: nativeappconfig.ui:238
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: nativeappconfig.ui:251
+#, kde-format
+msgctxt "@title:group"
+msgid "Dependencies"
+msgstr "Boğliqliklar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: nativeappconfig.ui:257
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Act&ion:"
+msgstr "&Amal:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, dependencyAction)
+#: nativeappconfig.ui:267
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Specifies the action to take for the dependencies before starting the executable."
+msgstr "Bajariladigan faylni işga tuşirişdan oldin boğliqliklar uçun bajariladigan amalni belgilaydi."
+
+#. i18n: ectx: property (whatsThis), widget (KComboBox, dependencyAction)
+#: nativeappconfig.ui:270
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "The selected action will be run before the executable is started.  This allows there to be parts of a project, upon which the executable does not directly depend, to be built and/or installed before running the application."
+msgstr "Tanlangan amal bajariladigan fayl işga tuşirişdan oldin bajariladi. Bu ilovani işga tuşirişdan oldin bajariladigan fayl töğridan-töğri boğliq bölmagan loyiha qismlarini yiğiş va/yoki örnatiş imkonini beradi."
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dependencyAction)
+#: nativeappconfig.ui:277
+#, kde-format
+msgctxt "@item:inlistbox dependency action"
+msgid "Do Nothing"
+msgstr "Heç narsa qilmaslik"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dependencyAction)
+#: nativeappconfig.ui:282
+#, kde-format
+msgctxt "@item:inlistbox dependency action"
+msgid "Build"
+msgstr "Quriş"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, dependencyAction)
+#: nativeappconfig.ui:287
+#, kde-format
+msgctxt "@item:inlistbox dependency action"
+msgid "Build and Install"
+msgstr "Yiğiş va örnatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: nativeappconfig.ui:295
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Targets:"
+msgstr "Maqsadlar:"
+
+#: nativeappjob.cpp:39
+#, kde-format
+msgid "No environment profile specified, looks like a broken configuration, please check run configuration '%1'. Using default environment profile."
+msgstr "Muhit profili körsatilmagan, sozlama buzilganga öxşaydi, iltimos '%1' işga tuşiriş sozlamasini tekşiring. Standart muhit profilidan foydalanilmoqda."
+
+#: nativeappjob.cpp:153
+#, kde-format
+msgctxt "@title:window"
+msgid "Job Already Running"
+msgstr "Vazifa allaqaçon işlamoqda"
+
+#: nativeappjob.cpp:154
+#, kde-format
+msgid "'%1' is already being executed."
+msgstr "'%1' allaqaçon bajarilmoqda."
+
+#: nativeappjob.cpp:156
+#, kde-format
+msgctxt "@action:button"
+msgid "Kill All Instances"
+msgstr "Barça nusxalarni töxtatiş"
+
+#: nativeappjob.cpp:157
+#, kde-format
+msgctxt "@action:button"
+msgid "Start Another"
+msgstr "Boşqasini işga tuşiriş"
+
+#: nativeappjob.cpp:160
+#, kde-format
+msgctxt "@option:check"
+msgid "Remember choice"
+msgstr "Tanlovni eslab qoliş"

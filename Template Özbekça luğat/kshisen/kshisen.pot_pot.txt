@@ -1,0 +1,76 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Select a tile - Toşni tanlang
+Time: 0:00:00 - Vaqt: 0:00:00
+Removed: 0/0 - Olib taşlandi: 0/0
+Cheat mode - Ğirrom rejim
+Play Sounds - Tovuşlarni çaliş
+%1:%2:%3 - %1:%2:%3
+Gravity - Gravitatsiya
+Yes - Ha
+No - Yöq
+\nYou could have been in the high scores\nif you did not use Undo or Hint.\nTry without them next time. - \nAgar Bekor qiliş yoki Maslahatdan foydalanmaganingizda,\nrekordlar jadvaliga kirişingiz mumkin edi.\nKeyingi safar ularsiz urinib köring.
+End of Game - Öyin tugadi
+Congratulations!\nYou made it into the hall of fame. - Tabriklaymiz!\nSiz şon-şuhrat zaliga kirdingiz.
+You made it in %1 - Siz buni %1 da uddaladingiz
+Your time: %1:%2:%3 %4 - Vaqtingiz: %1:%2:%3 %4
+(Paused)  - (Pauzada) 
+Removed: %1/%2  - Olib taşlandi: %1/%2 
+Select a matching tile - Mos keladigan toşni tanlang
+Select the move you want by clicking on the blue line - Kök çiziqni bosib kerakli yurişni tanlang
+This tile did not match the one you selected - Bu toş siz tanlagan toşga mos kelmadi
+You cannot make this move - Bu yurişni qila olmaysiz
+General - Umumiy
+An error occurred when loading the default tile set.\nPlease install the KMahjongg library. - Standart toşlar töplamini yuklaşda xatolik yuz berdi.\nIltimos, KMahjongg kutubxonasini örnating.
+Error Loading Tiles - Toşlarni yuklaşda xatolik
+An error occurred when loading the tile set %1. The default tile set has been loaded. - %1 toşlar töplamini yuklaşda xatolik yuz berdi. Standart toşlar töplami yuklandi.
+An error occurred when loading the tile set %1. The default tile set could also not be loaded.\nPlease install the KMahjongg library. - %1 toşlar töplamini yuklaşda xatolik yuz berdi. Standart toşlar töplamini ham yuklab bölmadi.\nIltimos, KMahjongg kutubxonasini örnating.
+An error occurred when loading the default background.\nPlease install the KMahjongg library. - Standart fonni yuklaşda xatolik yuz berdi.\nIltimos, KMahjongg kutubxonasini örnating.
+An error occurred when loading the background %1. The default background has been loaded. - %1 fonini yuklaşda xatolik yuz berdi. Standart fon yuklandi.
+An error occurred when loading the background %1. The default background could also not be loaded.\nPlease install the KMahjongg library. - %1 fonini yuklaşda xatolik yuz berdi. Standart fonni ham yuklab bölmadi.\nIltimos, KMahjongg kutubxonasini örnating.
+Game Paused\nClick to resume game. - Öyin pauzada\nÖyinni davom ettiriş uçun bosing.
+Game Stuck\nNo more moves possible. - Öyin töxtab qoldi\nBoşqa yurişlar mavjud emas.
+Game Over\nClick to start a new game. - Öyin tugadi\nYangi öyin boşlaş uçun bosing.
+The tile set to use. - Foydalaniladigan toşlar töplami.
+The background to use. - Foydalaniladigan fon.
+Main Toolbar - Asosiy asboblar paneli
+Shisen-Sho - Shisen-Sho
+A game similar to Mahjongg - Mahjonggʼga öxşaş öyin
+Copyright 1997 Mario Weilguni - Mualliflik huquqi 1997 Mario Weilguni
+Frederik Schwarzer - Frederik Schwarzer
+Current Maintainer - Joriy taʼminotçi
+Dave Corrie - Dave Corrie
+Former Maintainer - Avvalgi taʼminotçi
+Mario Weilguni - Mario Weilguni
+Original Author - Asl muallif
+Mauricio Piacentini - Mauricio Piacentini
+KMahjonggLib integration for KDE4 - KDE4 uçun KMahjonggLib integratsiyasi
+Jason Lane - Jason Lane
+Added 'tiles removed' counter<br/>Tile smooth-scaling and window resizing - 'Olib taşlangan toşlar' hisoblagiçi qöşildi<br/>Toşlarni ravon masştablaş va oyna ölçamini özgartiriş
+Thanks also to everyone who should be listed here but is not! - Şuningdek, bu yerda qayd etilişi kerak bölgan, ammo röyxatga kirmay qolgan barçaga rahmat!
+<b>Gravity</b><p>Checking this makes the game even harder: If a tile is removed, all tiles lying above it will fall down one step.</p> - <b>Gravitatsiya</b><p>Buni belgilaş öyinni yanada qiyinlaştiradi: agar toş olib taşlansa, uning ustidagi barça toşlar bir poğona pastga tuşadi.</p>
+<b>Create solvable games only</b><p>If checked, you will only be presented with games that are possible to solve.</p><p>Note: Even in solvable games you can fail to complete if you remove the tiles in the wrong order.</p> - <b>Faqat yeçimi bor öyinlarni yaratiş</b><p>Agar belgilansa, sizga faqat yeçiş mumkin bölgan öyinlar taqdim etiladi.</p><p>Eslatma: hatto yeçimi bor öyinlarda ham toşlarni notöğri tartibda olib taşlasangiz, öyinni yakunlay olmasligingiz mumkin.</p>
+Create solvable games only - Faqat yeçimi bor öyinlarni yaratiş
+<b>Show message if board can no longer be solved</b><p>Checking this makes the game show a message to abort the game in case there are no possible moves left to win the game.</p> - <b>Taxtani endi yeçib bölmasa xabar körsatiş</b><p>Buni belgilaş öyinda yutiş uçun boşqa yuriş qolmaganda öyinni töxtatiş haqida xabar körsatişni yoqadi.</p>
+Show message if board can no longer be solved - Taxtani endi yeçib bölmasa xabar körsatiş
+<b>Use Chinese style: any flower match any flower, any season match any season</b><p>Use the traditional rules for matching the tiles. Previous version of the game used to allow only exact tiles matches, which is inconsistent with Mah-jongg rules. It is recommended to keep this option checked.</p> - <b>Xitoy uslubidan foydalaniş: har qanday gul har qanday gulga, har qanday fasl har qanday faslga mos keladi</b><p>Toşlarni moslaştirişda anʼanaviy qoidalardan foydalaning. Öyinning avvalgi versiyasi faqat bir xil toşlarga ruxsat berar edi, bu esa Mah-jongg qoidalariga mos kelmaydi. Uşbu parametrni belgilangan holda qoldiriş tavsiya etiladi.</p>
+Use Chinese style: any flower match any flower, any season match any season - Xitoy uslubidan foydalaniş: har qanday gul har qanday gulga, har qanday fasl har qanday faslga mos keladi
+<b>Tiles can slide, but you can connect only in 2 lines instead of 3</b><p>This option changes the rules to the point where it almost becomes a completely different game. When it is active, you can only remove the tiles if they can be connected by a line consisting of only two segments instead of the customary three. However, you are allowed to slide the tiles on the board, if the row or column where they are placed has some empty space. To make a sliding move, you have to click on the tile containing the column or row that can slide, and then on the matching tile. If there are two possible sliding moves, you will have to click on one of the two connecting lines to choose your preferred move.</p> - <b>Toşlar surilişi mumkin, ammo 3 ta örniga faqat 2 ta çiziq bilan ulay olasiz</b><p>Bu parametr qoidalarni şunçalik özgartiradiki, u deyarli butunlay boşqa öyinga aylanadi. U faol bölganda, toşlarni odatiy uçta örniga faqat ikkita kesmadan iborat çiziq bilan ulaş mumkin bölgan taqdirdagina olib taşlaşingiz mumkin. Biroq agar qator yoki ustunda böş joy bölsa, taxtadagi toşlarni surişga ruxsat beriladi. Suriş yurişini qiliş uçun surilişi mumkin bölgan ustun yoki qatordagi toşni, söngra mos toşni bosişingiz kerak. Agar ikkita mumkin bölgan suriş yurişi bölsa, maʼqul yurişni tanlaş uçun ikkita ulovçi çiziqdan birini bosişingiz kerak böladi.</p>
+Tiles can slide, but you can connect only in 2 lines instead of 3 - Toşlar surilişi mumkin, ammo 3 ta örniga faqat 2 ta çiziq bilan ulay olasiz
+<b>Board Difficulty</b><p>The slider controls the difficulty of the board from Easy to Hard.</p> - <b>Taxta qiyinligi</b><p>Sürgiç taxta qiyinligini Osondan Qiyinğaça boşqaradi.</p>
+Board Difficulty - Taxta qiyinligi
+Easy - Oson
+Hard - Qiyin
+<b>Piece Removal Speed</b><p>Adjusting this slider alters the speed at which the pieces are removed from the screen after a match has been made.</p> - <b>Toşlarni olib taşlaş tezligi</b><p>Uşbu sürgiçni sozlaş moslik topilgandan söng toşlarning ekrandan olib taşlaniş tezligini özgartiradi.</p>
+Piece Removal Speed - Toşlarni olib taşlaş tezligi
+Slow - Sekin
+Fast - Tez
+<b>Board Size</b><p>This slider allows you to change the number of tiles on the board. The more tiles you have, the harder (and longer) the game will be.</p> - <b>Taxta ölçami</b><p>Uşbu sürgiç taxtadagi toşlar sonini özgartiriş imkonini beradi. Toşlar qança köp bölsa, öyin şunçalik qiyin (va uzoq) böladi.</p>
+Board Size - Taxta ölçami
+14x6 - 14x6
+16x9 - 16x9
+18x8 - 18x8
+24x12 - 24x12
+26x14 - 26x14
+30x16 - 30x16

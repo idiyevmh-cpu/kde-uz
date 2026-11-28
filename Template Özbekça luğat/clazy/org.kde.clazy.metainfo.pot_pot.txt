@@ -1,0 +1,188 @@
+Source text - Tarjima text
+Clazy - Clazy
+A Clang compiler plugin which emits warnings related to Qt best practices - Qt ning eng yaxşi amaliyotlariga oid ogohlantirişlar çiqaruvçi Clang kompilyator plagini
+Clazy is a clang compiler plugin which emits warnings related to Qt best practices. - Clazy — Qt ning eng yaxşi amaliyotlariga oid ogohlantirişlar çiqaruvçi clang kompilyator plagini.
+This release fixes the following bug: - Uşbu çiqariş quyidagi xatoni tuzatadi:
+fully-qualified-moc-types: Fix false positive regression for pointer/reference types in generics. - fully-qualified-moc-types: Jeneriklarda körsatkiç/havola turlari uçun yolğon musbat regressiyani tuzatiş.
+This is a patch release to fix QtCreator integration issues and - Bu QtCreator integratsiyasi muammolarini va
+compatibility with new Qt versions. This release supports LLVM versions 19 to 21. - yangi Qt versiyalari bilan moslikni tuzatuvçi yamov çiqarişidir. Uşbu çiqariş LLVM ning 19 dan 21 gaça bölgan versiyalarini qöllab-quvvatlaydi.
+This release fixes the following bugs: - Uşbu çiqariş quyidagi xatolarni tuzatadi:
+Diagnostics are always emitted even if they contain no fixit. This is used - Diagnostika hatto fixit mavjud bölmasa ham doim çiqariladi. Bu
+for integration in IDEs where the clazy process writes a YAML file containing - clazy jarayoni xabarlar, oraliqlar va ixtiyoriy fixit larni öz içiga olgan YAML faylini yozadigan IDE larga
+the messages, ranges and optionally fixits - integratsiya qiliş uçun işlatiladi
+Adjust readlock-detaching check to work properly with Qt 6.11 changes - readlock-detaçing tekşiruvini Qt 6.11 özgarişlari bilan töğri işlaşi uçun moslaştiriş
+Fix non-pod-static check emitting warning for each entry of a container - Konteynerning har bir yozuvi uçun ogohlantiriş çiqarayotgan non-pod-static tekşiruvini tuzatiş
+Fix use-arrow-operator-instead-of-data emitting false positive when value is casted - Qiymat turi özgarganda yolğon musbat natija berayotgan use-arrow-operator-instead-of-data ni tuzatiş
+Do not whitelist QVariant for detaching-temporary. QVariant::toString will provide a QString that is not detached - detaçing-temporary uçun QVariant ni oq röyxatga qöşmaslik. QVariant::toString ajratilmagan QString taqdim etadi
+detaching-temporary properly checks conditions when more than two method calls are chained - İkkitadan ortiq metod çaqiruvlari zanjirlanganda detaçing-temporary şartlarni töğri tekşiradi
+Fixits for detaching-temporary/detaching-member are more reliable with fixit ranges for operator calls - Operator çaqiruvlari uçun fixit oraliqlari bilan detaçing-temporary/detaçing-member uçun fixit lar işonçliroq
+When using QT_NAMESPACE, clazy properly handles Qt classes being in this specific namespace - QT_NAMESPACE işlatilganda clazy uşbu maxsus nomlar fazosidagi Qt sinflarini töğri qayta işlaydi
+Fix wrong replacement method for QMap::operator[] - QMap::operator[] uçun notöğri almaştiriş metodini tuzatiş
+Make project compile with LLVM22. qhash-namespace, fully-qualified-moc-types, old-style-connect tests are fixed - Loyihani LLVM22 bilan kompilyatsiya qiliş. qhash-namespace, fully-qualified-moc-types, old-style-connect testlari tuzatildi
+Move qstring-ref to manuallevel since it is not compatible with Qt6 - Qt6 bilan mos kelmaganligi sababli qstring-ref ni manuallevel ga ötkaziş
+This release adds the following feature: - Uşbu çiqariş quyidagi imkoniyatni qöşadi:
+New checks: - compare-member-check: Checks whether comparison operators do not use all member variables of a class. - Yangi tekşiruvlar: - compare-member-check: Soliştiş operatorlari sinfning barça aʼzo özgaruvçilaridan foydalanmasligini tekşiradi.
+C++20 is now required for compilation - Endi kompilyatsiya uçun C++20 talab qilinadi
+qt6-\\* porting checks are removed - qt6-\\* portlaş tekşiruvlari olib taşlandi
+unused-result-check: Fix crash when method decleration can not be resolved - unused-result-check: Metod eʼlonini aniqlab bölmaganda yuz beradigan nosozlikni tuzatiş
+use-chrono-in-qtimer: Fix crash when using precompiled headers - use-çrono-in-qtimer: Oldindan kompilyatsiya qilingan sarlavhalardan foydalanganda yuz beradigan nosozlikni tuzatiş
+qt6-qhash-signature: Adapt check to use more proper logic for casts and fix crash in edgecases - qt6-qhash-signature: Turlarni özgartiriş uçun töğriroq mantiqdan foydalanişga moslaştiriş va çetki holatlardagi nosozlikni tuzatiş
+Ensure that clang21 works properly with clazy and produces same line/letter number as before (mismatches with operator calls) - clang21 clazy bilan töğri işlaşini va avvalgidek bir xil qator/harf raqamini berişini taʼminlaş (operator çaqiruvlaridagi mos kelmasliklar)
+non-pod-global-static: Fix false positive with Q_IMPORT_PLUGIN in Qt-6.10 - non-pod-global-static: Qt-6.10 da Q_IMPORT_PLUGIN bilan yolğon musbat natijani tuzatiş
+This release adds the following features: - Uşbu çiqariş quyidagi imkoniyatlarni qöşadi:
+Clazy can finally be integrated into clang-tidy - one command to rule - Clazy nihoyat clang-tidy ga integratsiya qilinişi mumkin — hammasini boşqariş uçun bitta buyruq
+them all! All checks can be enabled using \"clazy-&lt;checkname&gt;\". For example: - Barça tekşiruvlarni \"clazy-&lt;tekşiruv_nomi&gt;\" yordamida yoqiş mumkin. Masalan:
+`clazy-qstring-arg,clazy-qfileinfo-exists`, enabling all checks using - `clazy-qstring-arg,clazy-qfileinfo-exists`, `clazy-*` yordamida barça tekşiruvlarni yoqiş
+`clazy-*` will also enable manual checks. It is recommended to be more granular. - qölda bajariladigan tekşiruvlarni ham yoqadi. Aniqroq tanlaş tavsiya etiladi.
+The plugin can be loaded using `-load=ClazyClangTidy.so`, for this, the plugin - Plaginni `-load=ClazyClangTidy.so` yordamida yuklaş mumkin, buning uçun plagin
+must be in the LD_LIBRARY_PATH. Otherwise, an absolute path may be specified. - LD_LIBRARY_PATH da bölişi kerak. Aks holda mutlaq yöl körsatilişi mumkin.
+isempty-vs-count now provides fixits for all scenarios. Also, cases where - isempty-vs-count endi barça ssenariylar uçun fixit larni taqdim etadi. Şuningdek,
+the length is compared using \"== 0\", \"&lt; 1\", \"&gt; 0\" are now reported and have fixits. - uzunlik \"== 0\", \"&lt; 1\", \"&gt; 0\" yordamida soliştiş holatlari ham endi xabar qilinadi va fixit larga ega.
+qt6-\\* Porting checks are considered deprecated now and will be removed in the next release of clazy - qt6-\\* portlaş tekşiruvlari endi eskirgan deb hisoblanadi va clazy ning keyingi çiqarişida olib taşlanadi
+detaching-temporary and detaching-member checks provide fixits for methods that have const coutnerparts - detaçing-temporary va detaçing-member tekşiruvlari const muqobillariga ega metodlar uçun fixit larni taqdim etadi
+NOLINT/NOLINTNEXTLINE/NOLINTBEGIN/NOLINTEND all work in clazy now as - NOLINT/NOLINTNEXTLINE/NOLINTBEGIN/NOLINTEND barçasi endi clazy da kutilganidek
+expected. Individual clazy checks can be disabled when using a \"clazy-\" - işlaydi. \"clazy-\" prefiksidan foydalanganda alohida clazy tekşiruvlarini öçiriş mumkin.
+prefix. For example \"NOLINTNEXTLINE(clazy-qfileinfo-exists, clazy-qstring-arg)\" - Masalan \"NOLINTNEXTLINE(clazy-qfileinfo-exists, clazy-qstring-arg)\"
+install-event-filter: Fix crash when there is no child at the given depth. BUG: 464372 - install-event-filter: Berilgan çuqurlikda quyi element bölmaganda yuz beradigan nosozlikni tuzatiş. BUG: 464372
+fully-qualified-moc-types: Fix enum/enum class not being evaluated. BUG: 423780 - fully-qualified-moc-types: enum/enum class baholanmasligini tuzatiş. BUG: 423780
+Fixed crash in qstring-comparison-to-implicit-char. BUG: 502458 - qstring-comparison-to-implicit-çar dagi nosozlik tuzatildi. BUG: 502458
+Fixed crash when fully-qualified-moc-types encounters signals with expressions like \"std::bitset&lt;int(8)&gt;\" - fully-qualified-moc-types \"std::bitset&lt;int(8)&gt;\" kabi ifodali signallarga duç kelganda yuz beradigan nosozlik tuzatildi
+Fixed crash in qvariant-template-instantiation - qvariant-template-instantiation dagi nosozlik tuzatildi
+New checks: - Yangi tekşiruvlar:
+readlock-detaching - readlock-detaçing
+Update minimum Clang/LLVM to 19 - Minimal Clang/LLVM ni 19 ga yangilaş
+`clazy-standalone --version` contains git version ( output of `git describe`) if it is not a tagged commit - `clazy-standalone --version` agar teglangan kommit bölmasa git versiyasini (`git describe` natijasini) öz içiga oladi
+Added missing methods to checks for detaching temporary/member lists or maps - Vaqtinçalık/aʼzo röyxatlar yoki xaritalarni ajratiş tekşiruvlariga yetişmayotgan metodlar qöşildi
+Clazy warnings for the following line can be disabled, for example: clazy:exclude-next-line=check1,check2 - Keyingi qator uçun Clazy ogohlantirişlarini öçiriş mumkin, masalan: clazy:exclude-next-line=check1,check2
+Support for compilation against Clang 20 - Clang 20 bilan kompilyatsiyani qöllab-quvvatlaş
+increase verbosity of some warning messages - baʼzi ogohlantiriş xabarlarining batafsilligini oşiriş
+checks `function-args-by-value` and `function-args-by-ref`: add function name and parameter name to warning message - `function-args-by-value` va `function-args-by-ref` tekşiruvlari: ogohlantiriş xabariga funksiya nomi va parametr nomini qöşiş
+checks `unused-non-trivial-variable` and `non-pod-global-static`: add variable name to warning message - `unused-non-trivial-variable` va `non-pod-global-static` tekşiruvlari: ogohlantiriş xabariga özgaruvçi nomini qöşiş
+qbytearray-conversion-to-c-style - qbytearray-conversion-to-c-style
+New Checks: - Yangi tekşiruvlar:
+used-qunused-variable - used-qunused-variable
+qstring-arg check provides a fix-it - qstring-arg tekşiruvi fix-it taqdim etadi
+Fixed unused-non-trivial-variable to not warn when [[maybe_unused]] set - [[maybe_unused]] örnatilganda unused-non-trivial-variable ogohlantirmasligi tuzatildi
+Fixed qstring-arg for upcoming Qt 6.9 - Kutilayotgan Qt 6.9 uçun qstring-arg tuzatildi
+Fixed fully-qualified-moc-types false positive for const modifiers of generic arguments - Jenerik argumentlarning const modifikatorlari uçun fully-qualified-moc-types yolğon musbat natijasi tuzatildi
+Silence false positive non-pod-global-static warning for QML module initialization - QML modulini işga tayyorlaş uçun yolğon musbat non-pod-global-static ogohlantirişini öçiriş
+Fix function-args-by-value false positive that would cause compile error - Kompilyatsiya xatosiga olib keladigan function-args-by-value yolğon musbat natijasini tuzatiş
+in copy constructors, assignment operators and equal checks - nusxalaş konstruktorlarida, tayinlaş operatorlarida va tenglik tekşiruvlarida
+False positives for `Q_EMIT(someSignal())` are now fixed - `Q_EMIT(someSignal())` uçun yolğon musbat natijalar endi tuzatildi
+qt-keyword-emit - qt-keyword-emit
+sanitize-inline-keyword - sanitize-inline-keyword
+use-arrow-operator-instead-of-data - use-arrow-operator-instead-of-data
+use-static-qregularexpression - use-static-qregularexpression
+unexpected-flag-enumerator-value - unexpected-flag-enumerator-value
+Removed inefficient-qlist check (Fixed in Qt6) - inefficient-qlist tekşiruvi olib taşlandi (Qt6 da tuzatilgan)
+Requires C++17 - C++17 talab qiladi
+Bugfixes: - Xatolarni tuzatişlar:
+Fixed a -Wclazy-lambda-in-connect false-positive - -Wclazy-lambda-in-connect yolğon musbat natijasi tuzatildi
+Fixed crash in copyable-polymorphic when PCH was enabled - PCH yoqilganda copyable-polymorphic dagi nosozlik tuzatildi
+Fixed clazy slowdown introduced in 1.8. I can be up to 4x faster now. - 1.8 da paydo bölgan clazy sekinlaşişi tuzatildi. Endi u 4 baravar tezroq işlaşi mumkin.
+range-loop was split in range-loop-detach and range-loop-reference - range-loop endi range-loop-detaç va range-loop-reference ga bölindi
+Fixed -Wclazy-connect-non-signal false positives - -Wclazy-connect-non-signal yolğon musbat natijalari tuzatildi
+qt6-qhash-signature - qt6-qhash-signature
+qt6-header-fixes - qt6-header-fixes
+qt6-deprecated-api-fixes - qt6-deprecated-api-fixes
+use-chrono-in-qtimer - use-çrono-in-qtimer
+fixit for missing-qobject-macro - missing-qobject-macro uçun fixit
+overloaded signal - qayta yuklangan signal
+invalid JNI signatures - yaroqsiz JNI imzolari
+qstring-comparison-to-implicit-char - qstring-comparison-to-implicit-çar
+qt6-qlatin1string-to-u - qt6-qlatin1string-to-u
+heap-allocated-small-trivial-type: less false-positives - heap-allocated-small-trivial-type: kamroq yolğon musbat natijalar
+connect-non-signal: Fix case where it didn't find the pmf - connect-non-signal: pmf ni topa olmagan holatni tuzatiş
+qstring-arg warns when using QLatin1String::arg(int), as it casts to QChar - QLatin1String::arg(int) işlatilganda qstring-arg ogohlantiradi, çunki u QChar ga aylanadi
+Building clazy itself is 30% faster - clazy ning özini yiğış 30% tezroq
+heap-allocated-small-trivial-type - heap-allocated-small-trivial-type
+signal-with-return-value - signal-with-return-value
+qproperty-type-mismatch, contributed by Jean-Michaël Celerier - qproperty-type-mismatç, Jean-Miçaël Celerier tomonidan qöşilgan
+Removed level3. Moved all level3 checks to manual level. Doesn't make sense to enable all of them. - level3 olib taşlandi. Barça level3 tekşiruvlari qölda bajariladigan darajaga ötkazildi. Ularning barçasini yoqişdan maʼno yöq.
+Each one must be carefully considered. - Har biri diqqat bilan körib çiqilişi kerak.
+Minimum LLVM was bumped to 5.0 - Minimal LLVM 5.0 ga kötarildi
+Clazy no longer rewrites files directly, to avoid races when parallel invocations change the same header. - Clazy endi fayllarni töğridan-töğri qayta yozmaydi, çunki parallel çaqiruvlar bir xil sarlavhani özgartirganda poyga holatlarini oldini oliş kerak.
+Clazy now exports a yaml file with the replacements, to be applied with clang-apply-replacements. - Clazy endi clang-apply-replacements bilan qöllaş uçun almaştirişlar bilan yaml faylini eksport qiladi.
+The same way other clang tooling does it. - Xuddi bošqa clang vositalari kabi.
+The way to enable code rewrite is now: -Xclang -plugin-arg-clazy -Xclang export-fixes for clang - Kodni qayta yozişni yoqiş usuli endi: clang uçun -Xclang -plugin-arg-clazy -Xclang export-fixes
+or -export-fixes=somefile.yaml for clazy-standalone - yoki clazy-standalone uçun -export-fixes=somefile.yaml
+All other fixit arguments and fixit env variables were removed - Bošqa barça fixit argumentlari va fixit muhit özgaruvçilari olib taşlandi
+Thanks to Christian Gagneraud for contributing the fixit yaml exporter! - Fixit yaml eksportçisini qöşgani uçun Çristian Gagneraud ga rahmat!
+Fixed regressions with LLVM 9.0 - LLVM 9.0 bilan regressiyalar tuzatildi
+Fixit infrastructure was overhauled - Fixit infratuzilmasi tubdan qayta işlandi
+ifndef-define-typo - ifndef-define-typo
+lowercase-qml-type-name - lowercase-qml-type-name
+qrequiredresult-candidates - qrequiredresult-candidates
+New Fixits: - Yangi fixit lar:
+range-loop now supports adding missing refs or const-ref - range-loop endi yetişmayotgan ref yoki const-ref qöşişni qöllab-quvvatlaydi
+range-loop now supports adding qAsConst() - range-loop endi qAsConst() qöşişni qöllab-quvvatlaydi
+function-args-by-ref now adding missing refs or const-ref (experimental) - function-args-by-ref endi yetişmayotgan ref yoki const-ref qöşadi (tajribaviy)
+Introduced CLAZY_FIXIT_SUFFIX env variable - CLAZY_FIXIT_SUFFIX muhit özgaruvçisi joriy etildi
+Removed support for the obscure -DCLAZY_BUILD_UTILS_LIB to simplify the CMakeLists.txt - CMakeLists.txt ni soddalaştiriş uçun kam işlatiladigan -DCLAZY_BUILD_UTILS_LIB ni qöllab-quvvatlaş olib taşlandi
+Renamed the clazy plugin from ClangLazy.so to ClazyPlugin.so - Clazy plaginining nomi ClangLazy.so dan ClazyPlugin.so ga özgartirildi
+fully-qualified-moc-types now warns for slot/invokable return values too. They need to be fully qualified for QML. - fully-qualified-moc-types endi slot/invokable qaytariş qiymatlari uçun ham ogohlantiradi. Ular QML uçun töliq kvalifikatsiyalangan bölişi kerak.
+Fixed a crash (clang assert) in raw-environment-function - raw-environment-function dagi nosozlik (clang assert) tuzatildi
+connect-by-name - connect-by-name
+skipped-base-method - skipped-base-method
+qstring-varargs - qstring-varargs
+fully-qualified-moc-types - fully-qualified-moc-types
+qt-keywords, with fixit included - qt-keywords, fixit bilan birga
+qhash-with-char-pointer-key - qhash-with-çar-pointer-key
+wrong-qevent-cast - wrong-qevent-cast
+static-pmf - static-pmf
+raw-environment-function - raw-environment-function
+empty-qstringliteral - empty-qstringliteral
+auto-unexpected-qstringbuilder now also warns for lambdas returning QStringBuilder - auto-unexpected-qstringbuilder endi QStringBuilder qaytaruvçi lyambdalar uçun ham ogohlantiradi
+performance optimizations - samaradorlik optimizatsiyalari
+Added -header-filter=&lt;regex&gt; option to clazy-standalone. Only headers matching the regexp will - clazy-standalone ga -header-filter=&lt;regex&gt; parametri qöşildi. Faqat regexp ga mos keladigan sarlavhalarda
+have warnings, besides the .cpp file from the translation unit, which is never filtered out. - ogohlantirişlar böladi (tarjima birligidagi .cpp faylidan taşqari, u heç qaçon filtrlanmaydi).
+Added -ignore-dirs=&lt;regex&gt; option to clazy-standalone, and its CLAZY_IGNORE_DIRS env variable equivalent. - clazy-standalone ga -ignore-dirs=&lt;regex&gt; parametri va uning CLAZY_IGNORE_DIRS muhit özgaruvçisi ekvivalenti qöşildi.
+Added CLAZY_HEADER_FILTER env variable which adds above functionality to both clazy and clazy-standalone - Yuqoridagi funksiyani ham clazy, ham clazy-standalone ga qöşadigan CLAZY_HEADER_FILTER muhit özgaruvçisi qöşildi
+unused-non-trivial-variable got unused-non-trivial-variable-no-whitelist option - unused-non-trivial-variable ga unused-non-trivial-variable-no-whitelist parametri qöşildi
+unused-non-trivial-variable got user-blacklist and user-whitelist support - unused-non-trivial-variable ga user-blacklist va user-whitelist qöllab-quvvatlaşi qöşildi
+container-inside-loop is now a manual check instead of level2 - container-inside-loop endi level2 örniga qölda bajariladigan tekşiruv
+HiddenLevel was renamed to ManualLevel - HiddenLevel nomi ManualLevel ga özgartirildi
+connect-3arg-lambda now warns when passing a lambda to QTimer::singleShot() or QMenu::addAction() - connect-3arg-lambda endi QTimer::singleŞot() yoki QMenu::addAction() ga kontekst obyekti olmadan
+without a context object - lyambda uzatilganda ogohlantiradi
+old-style-connect warns for QMenu::addAction() and QMessageBox::open() too now - old-style-connect endi QMenu::addAction() va QMessageBox::open() uçun ham ogohlantiradi
+thread-with-slots - thread-with-slots
+connect-3arg-lambda - connect-3arg-lambda
+qproperty-without-notify - qproperty-without-notify
+virtual-signal - virtual-signal
+overridden-signal - overridden-signal
+qhash-namespace - qhash-namespace
+const-signal-or-slot - const-signal-or-slot
+lambda-unique-connection - lambda-unique-connection
+missing-qobject-macro is now a level2 check, instead of level1. Because, people can omit Q_OBJECT intentionally. - missing-qobject-macro endi level1 örniga level2 tekşiruvi. Çunki odamlar Q_OBJECT ni ataylab tuşirib qoldirişi mumkin.
+Added -only-qt option, which will make clazy bailout early on non-Qt files. For this purpose, the definition of a Qt file is whenever -DQT_CORE_LIB is passed, which is usually the case in most build systems. - -only-qt parametri qöşildi, u clazy ning Qt bölmagan fayllardan erta çiqişiga imkon beradi. Bu maqsadda Qt fayli -DQT_CORE_LIB uzatilgan har qanday fayl hisoblanadi, bu köpinça aksariyat yiğış tizimlarida şunday.
+Added -qt-developer option, when building Qt with clazy it will honour specific guidelines for Qt, which are not many right now but the list will grow. - -qt-developer parametri qöşildi, clazy bilan Qt ni yiğayotganda u Qt uçun maxsus yöriqnomalarga amal qiladi, hozirça ular köp emas, lekin röyxat kengayadi.
+install-event-filter - install-event-filter
+qcolor-from-literal - qcolor-from-literal
+strict-iterators - strict-iterators
+connect-not-normalized - connect-not-normalized
+clazy-standalone executable. Allows to run clazy against a JSON compilation database instead of as a plugin. clang-tidy doesn't support loading external modules (https://github.com/llvm/llvm-project/issues/32086) so this is a good workaround. - clazy-standalone bajariluvçi fayli. Clazy ni plagin sifatida emas, JSON kompilyatsiya maʼlumotlar bazasiga qarşi işga tuşiriş imkonini beradi. clang-tidy taşqi modullarni yuklaşni qöllab-quvvatlamaydi (https://github.com/llvm/llvm-project/issues/32086), şuning uçun bu yaxşi yeçim.
+qt-compat mode. Allows to disable Qt5 specific checks by passing -Xclang -plugin-arg-clazy -Xclang qt4-compat - qt-compat rejimi. -Xclang -plugin-arg-clazy -Xclang qt4-compat ni uzatiş orqali Qt5 ga xos tekşiruvlarni öçiriş imkonini beradi
+returning-data-from-temporary now checks for temporary QByteArrays casting to char* when returned - returning-data-from-temporary endi qaytarilganda çar* ga aylanadigan vaqtinçalık QByteArray larni tekşiradi
+returning-data-from-temporary now checks for assignment too, not only return statements - returning-data-from-temporary endi faqat return operatorlarini emas, tayinlaşlarni ham tekşiradi
+unused-non-trivial-variable now warns for unused QList, QVector and many more types - unused-non-trivial-variable endi işlatilmagan QList, QVector va bošqa köplab turlar uçun ogohlantiradi
+ASTMatchers based checks are now supported - ASTMatchers ga asoslangan tekşiruvlar endi qöllab-quvvatlanadi
+clang 3.7 was dropped due to ASTMatchers source incompatibilities. - ASTMatchers manba nomutanosibliklari sababli clang 3.7 ni qöllab-quvvatlaş töxtatildi.
+Use clazy v1.1 for clang &gt;= 3.6 support - clang &gt;= 3.6 ni qöllab-quvvatlaş uçun clazy v1.1 dan foydalaning
+clazylib.so no longer gets built by default, only the plugin (ClangLazy.so) gets built. Pass -DCLAZY_BUILD_UTILS_LIB=ON to enable the utils library if you're developing tools using clazy's convenience functions, which you're probably not. - clazylib.so endi standart böyiça yiğilmaydi, faqat plagin (ClangLazy.so) yiğiladi. Agar clazy ning qulay funksiyalaridan foydalanib vositalar işlab çiqayotgan bölsangiz, utils kutubxonasini yoqiş uçun -DCLAZY_BUILD_UTILS_LIB=ON ni uzating.
+CLAZY_INSTALL_NO_HEADERS option was removed. Either install the utils library and headers or nothing at all. By default nothing is installed, except the plugin and man pages. - CLAZY_INSTALL_NO_HEADERS parametri olib taşlandi. Utils kutubxonasi va sarlavhalarni örnating yoki umuman heç narsa örnatmang. Standart böyiça plagin va man sahifalaridan taşqari heç narsa örnatilmaydi.
+macOS and Windows support - macOS va Windows ni qöllab-quvvatlaş
+child-event-qobject-cast - çild-event-qobject-cast
+ctor-missing-parent-argument - ctor-missing-parent-argument
+returning-data-from-temporary - returning-data-from-temporary
+qt-macros - qt-macros
+base-class-event - base-class-event
+connect-non-signal - connect-non-signal
+incorrect-emit - incorrect-emit
+tr-non-literal - tr-non-literal
+Fixes against: - Quyidagilarga qarşi tuzatişlar:
+clang 4.0 - clang 4.0
+Qt 5.9 - Qt 5.9
+Notes: - Eslatmalar:
+60% performance improvement - Samaradorlikni 60% oşiriş
+Fixed many false positives - Köplab yolğon musbat natijalar tuzatildi
+First release - Birinçi çiqariş

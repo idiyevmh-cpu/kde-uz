@@ -1,0 +1,25 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Decrypt - Şifrdan çiqariş
+Encrypt - Şifrlaş
+Encryption operation failed. Please check whether the <application>gpg-agent</application> process is running. - Şifrlaş amali amalga oşmadi. Iltimos, <application>gpg-agent</application> jarayoni işlayotganligini tekşiring.
+Decryption operation failed. Please check whether the decryption key is correct.<nl/>You should also check whether the <application>gpg-agent</application> process is running. - Şifrdan çiqariş amali amalga oşmadi. Iltimos, şifrdan çiqariş kaliti töğri ekanligini tekşiring.<nl/>Şuningdek, <application>gpg-agent</application> jarayoni işlayotganligini ham tekşirişingiz kerak.
+Could not decrypt the following ciphertexts.<nl/>Please check whether the decryption key is correct. - Quyidagi şifrlangan matnlarni şifrdan çiqarib bölmadi.<nl/>Iltimos, şifrdan çiqariş kaliti töğri ekanligini tekşiring.
+Asking Passphrase - Maxfiy ibora söralmoqda
+Please supply a password or passphrase to be used as encryption key. - Iltimos, şifrlaş kaliti sifatida işlatiladigan parol yoki maxfiy iborani kiriting.
+Please supply a password or passphrase to be used as decryption key. - Iltimos, şifrdan çiqariş kaliti sifatida işlatiladigan parol yoki maxfiy iborani kiriting.
+Encrypting - Şifrlanmoqda
+Plaintext - Oçiq matn
+Ciphertext - Şifrlangan matn
+Decrypting - Şifrdan çiqarilmoqda
+Ciphertext - Şifrlangan matn
+Plaintext - Oçiq matn
+GPG Symmetric Encryption Frontend - GPG simmetrik şifrlaş interfeysi
+Encrypt/decrypt one ore more files using GPG symmetric encryption. - GPG simmetrik şifrlaş yordamida bir yoki bir neçta faylni şifrlaş/şifrdan çiqariş.
+(c) 2017 Elvis Angelaccio - (c) 2017 Elvis Angelaccio
+Elvis Angelaccio - Elvis Angelaccio
+List of files to encrypt or decrypt. - Şifrlanadigan yoki şifrdan çiqariladigan fayllar röyxati.
+Encrypt the given list of files (this is the default if there are no other options). - Berilgan fayllar röyxatini şifrlaş (boşqa parametrlar bölmasa, bu standart amaldir).
+Decrypt the given list of files. - Berilgan fayllar röyxatini şifrdan çiqariş.
+Error: either --encrypt or --decrypt, not both. - Xatolik: --encrypt yoki --decrypt dan faqat bittasini tanlang, ikkalasini emas.

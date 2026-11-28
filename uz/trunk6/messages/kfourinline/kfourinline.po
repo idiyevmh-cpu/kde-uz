@@ -1,0 +1,872 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kfourinline\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-28 00:39+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#, kde-format
+msgctxt "default name of first player"
+msgid "Player 1"
+msgstr "1-öyinçi"
+
+#, kde-format
+msgctxt "default name of second player"
+msgid "Player 2"
+msgstr "2-öyinçi"
+
+#, kde-format
+msgctxt "Player 0 color"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#, kde-format
+msgctxt "Player 0 color"
+msgid "Yellow"
+msgstr "Sariq"
+
+#, kde-format
+msgctxt "Player 1 color"
+msgid "Red"
+msgstr "Qizil"
+
+#: chatdlg.cpp:33
+#, kde-format
+msgctxt "@title:window"
+msgid "Chat Dlg"
+msgstr "Çat oynasi"
+
+#: chatdlg.cpp:48
+#, kde-format
+msgctxt "@title:group"
+msgid "Chat"
+msgstr "Muloqot (Çat)"
+
+#: chatdlg.cpp:54
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure…"
+msgstr "Moslaş…"
+
+#: displayintro.cpp:71
+#, kde-format
+msgctxt "@title:group"
+msgid "Quick Launch"
+msgstr "Tezkor işga tuşiriş"
+
+#: displayintro.cpp:77
+#, kde-format
+msgctxt "@label Ask player who should start game"
+msgid "Who starts?"
+msgstr "Kim boşlaydi?"
+
+#: displayintro.cpp:80
+#, kde-format
+msgctxt "@label Ask player which color he wants to play"
+msgid "Your color?"
+msgstr "Sizning rangingiz?"
+
+#: displayintro.cpp:124
+#, kde-format
+msgctxt "@action:button quick start - player versus AI level easy"
+msgid "Easy Game"
+msgstr "Oson öyin"
+
+#: displayintro.cpp:130
+#, kde-format
+msgctxt "@action:button quick start - player versus AI level normal"
+msgid "Normal Game"
+msgstr "Oddiy öyin"
+
+#: displayintro.cpp:136
+#, kde-format
+msgctxt "@action:button quick start - player versus AI level hard"
+msgid "Hard Game"
+msgstr "Qiyin öyin"
+
+#: displayintro.cpp:142
+#, kde-format
+msgctxt "@action:button quick start - player versus player"
+msgid "Two Player Game"
+msgstr "Ikki öyinçili öyin"
+
+#: kchatdialog.cpp:80
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Chat"
+msgstr "Çatni sozlaş"
+
+#: kchatdialog.cpp:92 kchatdialog.cpp:114
+#, kde-format
+msgctxt "@action:button"
+msgid "Name Font…"
+msgstr "Ism şrifti…"
+
+#: kchatdialog.cpp:95 kchatdialog.cpp:117
+#, kde-format
+msgctxt "@action:button"
+msgid "Text Font…"
+msgstr "Matn şrifti…"
+
+#: kchatdialog.cpp:104
+#, kde-format
+msgid "Player: "
+msgstr "Öyinçi: "
+
+#: kchatdialog.cpp:106
+#, kde-format
+msgid "This is a player message"
+msgstr "Bu öyinçi xabari"
+
+#: kchatdialog.cpp:112
+#, kde-format
+msgid "System Messages - Messages directly sent from the game"
+msgstr "Tizim xabarlari - Töğridan-töğri öyindan yuborilgan xabarlar"
+
+#: kchatdialog.cpp:126
+#, kde-format
+msgid "--- Game: "
+msgstr "--- Öyin: "
+
+#: kchatdialog.cpp:128
+#, kde-format
+msgid "This is a system message"
+msgstr "Bu tizim xabari"
+
+#: kchatdialog.cpp:132
+#, kde-format
+msgid "Maximum number of messages (-1 = unlimited):"
+msgstr "Maksimal xabarlar soni (-1 = çeklanmagan):"
+
+#. i18n: ectx: Menu (game)
+#: kfourinlineui.rc:10
+#, kde-format
+msgid "&Game"
+msgstr "&Öyin"
+
+#. i18n: ectx: Menu (settings)
+#: kfourinlineui.rc:18
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kfourinlineui.rc:24
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: kgameconnectdialog.cpp:63
+#, kde-format
+msgctxt "@option:radio"
+msgid "Create a network game"
+msgstr "Tarmoq öyinini yaratiş"
+
+#: kgameconnectdialog.cpp:66
+#, kde-format
+msgctxt "@option:radio"
+msgid "Join a network game"
+msgstr "Tarmoq öyiniga qöşiliş"
+
+#: kgameconnectdialog.cpp:72
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Game name:"
+msgstr "Öyin nomi:"
+
+#: kgameconnectdialog.cpp:74
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Network games:"
+msgstr "Tarmoq öyinlari:"
+
+#: kgameconnectdialog.cpp:84
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Port to connect to:"
+msgstr "Ulaniş porti:"
+
+#: kgameconnectdialog.cpp:90
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Host to connect to:"
+msgstr "Ulaniş xosti:"
+
+#: kgameconnectdialog.cpp:95
+#, kde-format
+msgctxt "@action:button"
+msgid "&Start Network"
+msgstr "Tarmoqni &boşlaş"
+
+#: kgamedebugdialog.cpp:118
+#, kde-format
+msgctxt "@title:window"
+msgid "KGame Debug Dialog"
+msgstr "KGame sozlaş muloqot oynasi"
+
+#: kgamedebugdialog.cpp:140
+#, kde-format
+msgid "Debug &KGame"
+msgstr "&KGame ni sozlaş"
+
+#: kgamedebugdialog.cpp:162 kgamedebugdialog.cpp:215
+#, kde-format
+msgid "Update"
+msgstr "Yangilaş"
+
+#: kgamedebugdialog.cpp:167
+#, kde-format
+msgid "KGame Pointer"
+msgstr "KGame körsatkiçi"
+
+#: kgamedebugdialog.cpp:168
+#, kde-format
+msgid "Game ID"
+msgstr "Öyin ID si"
+
+#: kgamedebugdialog.cpp:169
+#, kde-format
+msgid "Game Cookie"
+msgstr "Öyin kukisi"
+
+#: kgamedebugdialog.cpp:170
+#, kde-format
+msgid "Is Master"
+msgstr "Boşqaruvçimi"
+
+#: kgamedebugdialog.cpp:171
+#, kde-format
+msgid "Is Admin"
+msgstr "Administratormi"
+
+#: kgamedebugdialog.cpp:172
+#, kde-format
+msgid "Is Offering Connections"
+msgstr "Ulanişlarni taklif qilmoqdami"
+
+#: kgamedebugdialog.cpp:173
+#, kde-format
+msgid "Game Status"
+msgstr "Öyin holati"
+
+#: kgamedebugdialog.cpp:174
+#, kde-format
+msgid "Game is Running"
+msgstr "Öyin işlamoqda"
+
+#: kgamedebugdialog.cpp:175
+#, kde-format
+msgid "Maximal Players"
+msgstr "Maksimal öyinçilar"
+
+#: kgamedebugdialog.cpp:176
+#, kde-format
+msgid "Minimal Players"
+msgstr "Minimal öyinçilar"
+
+#: kgamedebugdialog.cpp:177
+#, kde-format
+msgid "Players"
+msgstr "Öyinçilar"
+
+#: kgamedebugdialog.cpp:183
+#, kde-format
+msgid "Debug &Players"
+msgstr "&Öyinçilarni sozlaş"
+
+#: kgamedebugdialog.cpp:193
+#, kde-format
+msgid "Available Players"
+msgstr "Mavjud öyinçilar"
+
+#: kgamedebugdialog.cpp:219
+#, kde-format
+msgid "Player Pointer"
+msgstr "Öyinçi körsatkiçi"
+
+#: kgamedebugdialog.cpp:220
+#, kde-format
+msgid "Player ID"
+msgstr "Öyinçi ID si"
+
+#: kgamedebugdialog.cpp:221
+#, kde-format
+msgid "Player Name"
+msgstr "Öyinçi ismi"
+
+#: kgamedebugdialog.cpp:222
+#, kde-format
+msgid "Player Group"
+msgstr "Öyinçi guruhi"
+
+#: kgamedebugdialog.cpp:223
+#, kde-format
+msgid "Player User ID"
+msgstr "Öyinçi foydalanuvçi ID si"
+
+#: kgamedebugdialog.cpp:224
+#, kde-format
+msgid "My Turn"
+msgstr "Mening navbatim"
+
+#: kgamedebugdialog.cpp:225
+#, kde-format
+msgid "Async Input"
+msgstr "Asinxron kiritiş"
+
+#: kgamedebugdialog.cpp:226
+#, kde-format
+msgid "KGame Address"
+msgstr "KGame manzili"
+
+#: kgamedebugdialog.cpp:227
+#, kde-format
+msgid "Player is Virtual"
+msgstr "Öyinçi virtualmi"
+
+#: kgamedebugdialog.cpp:228
+#, kde-format
+msgid "Player is Active"
+msgstr "Öyinçi faolmi"
+
+#: kgamedebugdialog.cpp:229
+#, kde-format
+msgid "RTTI"
+msgstr "RTTI"
+
+#: kgamedebugdialog.cpp:230
+#, kde-format
+msgid "Network Priority"
+msgstr "Tarmoq ustuvorligi"
+
+#: kgamedebugdialog.cpp:236
+#, kde-format
+msgid "Debug &Messages"
+msgstr "&Xabarlarni sozlaş"
+
+#: kgamedebugdialog.cpp:251
+#, kde-format
+msgid "&>>"
+msgstr "&>>"
+
+#: kgamedebugdialog.cpp:255
+#, kde-format
+msgid "&<<"
+msgstr "&<<"
+
+#: kgamedebugdialog.cpp:259
+#, kde-format
+msgid "Do not show IDs:"
+msgstr "ID larni körsatmaslik:"
+
+#: kgamedebugdialog.cpp:328
+#, kde-format
+msgid "NULL pointer"
+msgstr "NULL körsatkiç"
+
+#: kgamedebugdialog.cpp:338 kgamedebugdialog.cpp:339 kgamedebugdialog.cpp:340
+#: kgamedebugdialog.cpp:342 kgamedebugdialog.cpp:395 kgamedebugdialog.cpp:396
+#: kgamedebugdialog.cpp:399 kgamedebugdialog.cpp:400
+#, kde-format
+msgid "True"
+msgstr "Rost"
+
+#: kgamedebugdialog.cpp:338 kgamedebugdialog.cpp:339 kgamedebugdialog.cpp:340
+#: kgamedebugdialog.cpp:342 kgamedebugdialog.cpp:395 kgamedebugdialog.cpp:396
+#: kgamedebugdialog.cpp:399 kgamedebugdialog.cpp:400
+#, kde-format
+msgid "False"
+msgstr "Yolğon"
+
+#: kgamedebugdialog.cpp:354 kgamedebugdialog.cpp:412
+#, kde-format
+msgid "Clean"
+msgstr "Toza"
+
+#: kgamedebugdialog.cpp:357 kgamedebugdialog.cpp:415
+#, kde-format
+msgid "Dirty"
+msgstr "Iflos"
+
+#: kgamedebugdialog.cpp:360 kgamedebugdialog.cpp:418
+#, kde-format
+msgid "Local"
+msgstr "Mahalliy"
+
+#: kgamedebugdialog.cpp:364 kgamedebugdialog.cpp:422
+#, kde-format
+msgid "Undefined"
+msgstr "Noaniq"
+
+#: kgamedebugdialog.cpp:507
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: kgamedialog.cpp:92
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Network"
+msgstr "&Tarmoq"
+
+#: kgamedialogconfig.cpp:124
+#, kde-format
+msgctxt "@action:button"
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: kgamedialogconfig.cpp:128
+#, kde-format
+msgctxt "@title:group"
+msgid "Network Configuration"
+msgstr "Tarmoq konfiguratsiyasi"
+
+#: kgamedialogconfig.cpp:187
+#, kde-format
+msgid "Cannot connect to the network"
+msgstr "Tarmoqqa ulanib bölmadi"
+
+#: kgamedialogconfig.cpp:193
+#, kde-format
+msgid "Network status: No Network"
+msgstr "Tarmoq holati: Tarmoq yöq"
+
+#: kgamedialogconfig.cpp:199
+#, kde-format
+msgid "Network status: You are MASTER"
+msgstr "Tarmoq holati: Siz BOŞQARUVÇIsiz"
+
+#: kgamedialogconfig.cpp:201
+#, kde-format
+msgid "Network status: You are connected"
+msgstr "Tarmoq holati: Siz ulangansiz"
+
+#: kwin4.cpp:75
+#, kde-format
+msgid "Installation error: No theme list found."
+msgstr "Örnatiş xatosi: Mavzular röyxati topilmadi."
+
+#: kwin4.cpp:102
+#, kde-format
+msgid "Installation error: No AI engine found. Continue without AI."
+msgstr "Örnatiş xatoligi: SI dvigateli topilmadi. SI siz davom ettirilmoqda."
+
+#: kwin4.cpp:117
+#, kde-format
+msgid "Installation error: Theme file error."
+msgstr "Örnatiş xatosi: Mavzu fayli xatosi."
+
+#: kwin4.cpp:267
+#, kde-format
+msgid "Ends a currently played game. No winner will be declared."
+msgstr "Hozir öynalayotgan öyinni yakunlaydi. Ğolib eʼlon qilinmaydi."
+
+#: kwin4.cpp:272
+#, kde-format
+msgctxt "@action"
+msgid "Configure Network…"
+msgstr "Tarmoqni sozlaş…"
+
+#: kwin4.cpp:276
+#, kde-format
+msgctxt "@action"
+msgid "Network Chat"
+msgstr "Tarmoq çati"
+
+#: kwin4.cpp:281
+#, kde-format
+msgctxt "@action"
+msgid "Show Statistics"
+msgstr "Statistikani körsatiş"
+
+#: kwin4.cpp:283
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show statistics"
+msgstr "Statistikani körsatiş"
+
+#: kwin4.cpp:295
+#, kde-format
+msgctxt "@title:menu"
+msgid "Theme"
+msgstr "Mavzu"
+
+#: kwin4.cpp:306
+#, kde-format
+msgid "Debug KGame"
+msgstr "KGame ni sozlaş"
+
+#: kwin4.cpp:329
+#, kde-format
+msgid "Welcome to Four Wins"
+msgstr "Four Wins ga xuş kelibsiz"
+
+#: kwin4.cpp:485 kwin4.cpp:638
+#, kde-format
+msgctxt "@info"
+msgid "Game running…"
+msgstr "Öyin davom etmoqda…"
+
+#: kwin4.cpp:599
+#, kde-format
+msgid "No game  "
+msgstr "Öyin yöq  "
+
+#: kwin4.cpp:601 kwin4.cpp:603
+#, kde-format
+msgid " %1 - %2 "
+msgstr " %1 - %2 "
+
+#: kwin4.cpp:605
+#, kde-format
+msgid "Nobody  "
+msgstr "Heç kim  "
+
+#: kwin4.cpp:627
+#, kde-format
+msgid "The network game ended!\n"
+msgstr "Tarmoq öyini yakunlandi!\n"
+
+#: kwin4.cpp:648
+#, kde-format
+msgid "The game is drawn. Please restart next round."
+msgstr "Öyin durang bilan tugadi. Iltimos, keyingi raundni qayta boşlang."
+
+#: kwin4.cpp:655
+#, kde-format
+msgid "%1 won the game. Please restart next round."
+msgstr "%1 öyinda ğalaba qozondi. Iltimos, keyingi raundni qayta boşlang."
+
+#: kwin4.cpp:660
+#, kde-format
+msgid " Game ended. Please restart next round."
+msgstr " Öyin yakunlandi. Iltimos, keyingi raundni qayta boşlang."
+
+#: kwin4.cpp:679
+#, kde-format
+msgctxt "@title:window"
+msgid "Network Configuration"
+msgstr "Tarmoq konfiguratsiyasi"
+
+#: kwin4.cpp:690
+#, kde-format
+msgctxt "@option:radio"
+msgid "Black should be played by remote player"
+msgstr "Qorani masofaviy öyinçi öynaşi kerak"
+
+#: kwin4.cpp:691
+#, kde-format
+msgctxt "@option:radio"
+msgid "Red should be played by remote player"
+msgstr "Qizilni masofaviy öyinçi öynaşi kerak"
+
+#: kwin4.cpp:788
+#, kde-format
+msgctxt "@title:tab"
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: label, entry (port), group (Parameter)
+#: kwin4.kcfg:10
+#, kde-format
+msgid "Network connection port"
+msgstr "Tarmoq ulaniş porti"
+
+#. i18n: ectx: label, entry (gamename), group (Parameter)
+#: kwin4.kcfg:14
+#, kde-format
+msgid "Game name"
+msgstr "Öyin nomi"
+
+#. i18n: ectx: label, entry (host), group (Parameter)
+#: kwin4.kcfg:17
+#, kde-format
+msgid "Network connection host"
+msgstr "Tarmoq ulaniş xosti"
+
+#. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_level)
+#. i18n: ectx: label, entry (level), group (Parameter)
+#: kwin4.kcfg:21 settings.ui:26
+#, kde-format
+msgid "Change the strength of the computer player."
+msgstr "Kompyuter öyinçisining kuçini özgartiriş."
+
+#. i18n: ectx: label, entry (Name1), group (Parameter)
+#: kwin4.kcfg:28
+#, kde-format
+msgid "Player 1 name"
+msgstr "1-öyinçi ismi"
+
+#. i18n: ectx: label, entry (Name2), group (Parameter)
+#: kwin4.kcfg:35
+#, kde-format
+msgid "Player 2 name"
+msgstr "2-öyinçi ismi"
+
+#: main.cpp:73
+#, kde-format
+msgid "KFourInLine"
+msgstr "KFourInLine"
+
+#: main.cpp:75
+#, kde-format
+msgid "KFourInLine: Two player board game"
+msgstr "KFourInLine: Ikki öyinçili stol öyini"
+
+#: main.cpp:77
+#, kde-format
+msgid "(c) 1995-2007, Martin Heni"
+msgstr "(c) 1995-2007, Martin Heni"
+
+#: main.cpp:78
+#, kde-format
+msgid "Martin Heni"
+msgstr "Martin Heni"
+
+#: main.cpp:78
+#, kde-format
+msgid "Game design and code"
+msgstr "Öyin dizayni va kodi"
+
+#: main.cpp:79
+#, kde-format
+msgid "Johann Ollivier Lapeyre"
+msgstr "Johann Ollivier Lapeyre"
+
+#: main.cpp:79 main.cpp:80
+#, kde-format
+msgid "Graphics"
+msgstr "Grafika"
+
+#: main.cpp:80
+#, kde-format
+msgid "Eugene Trounev"
+msgstr "Eugene Trounev"
+
+#: main.cpp:81
+#, kde-format
+msgid "Benjamin Meyer"
+msgstr "Benjamin Meyer"
+
+#: main.cpp:81
+#, kde-format
+msgid "Code Improvements"
+msgstr "Kod yaxşilaşlari"
+
+#: main.cpp:89
+#, kde-format
+msgid "Enter debug level"
+msgstr "Sozlaş darajasini kiriting"
+
+#: main.cpp:90
+#, kde-format
+msgid "Skip intro animation"
+msgstr "Kiriş animatsiyasini ötkazib yuboriş"
+
+#: main.cpp:91
+#, kde-format
+msgid "Run game in demo (autoplay) mode"
+msgstr "Öyinni namoyiş (avto-öyin) rejimida işga tuşiriş"
+
+#: scoresprite.cpp:158
+#, kde-format
+msgctxt "computer level"
+msgid "Level %1"
+msgstr "%1-bosqiç"
+
+#. i18n: ectx: property (title), widget (QGroupBox, Difficulty)
+#: settings.ui:20
+#, kde-format
+msgid "Computer Difficulty"
+msgstr "Kompyuter qiyinligi"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: settings.ui:53
+#, kde-format
+msgid "Easy"
+msgstr "Oson"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: settings.ui:60
+#, kde-format
+msgid "Hard"
+msgstr "Qiyin"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_learning)
+#: settings.ui:72
+#, kde-format
+msgid "Use AI learning"
+msgstr "SI örganişidan foydalaniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, Player1)
+#: settings.ui:95
+#, kde-format
+msgid "Red"
+msgstr "Qizil"
+
+#. i18n: ectx: property (text), widget (QLabel, nameLabel1)
+#. i18n: ectx: property (text), widget (QLabel, nameLabel2)
+#: settings.ui:103 settings.ui:217
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_startcolourred)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_startcolouryellow)
+#: settings.ui:113 settings.ui:227
+#, kde-format
+msgid "Starting Player"
+msgstr "Boşlovçi öyinçi"
+
+#. i18n: ectx: property (text), widget (QLabel, playerLabel1)
+#. i18n: ectx: property (text), widget (QLabel, playerLabel2)
+#: settings.ui:146 settings.ui:257
+#, kde-format
+msgid "Player:"
+msgstr "Öyinçi:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_input0mouse)
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_input1mouse)
+#: settings.ui:153 settings.ui:264
+#, kde-format
+msgid "Human with Mouse"
+msgstr "Siçqonçali odam"
+
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_input0key)
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_input1key)
+#: settings.ui:166 settings.ui:274
+#, kde-format
+msgid "Human with Keyboard"
+msgstr "Klaviaturali odam"
+
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_input0ai)
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_input1ai)
+#: settings.ui:176 settings.ui:281
+#, kde-format
+msgid "Computer"
+msgstr "Kompyuter"
+
+#. i18n: ectx: property (title), widget (QGroupBox, Player2)
+#: settings.ui:209
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, Statistics)
+#: statistics.ui:13
+#, kde-format
+msgid "Statistics"
+msgstr "Statistika"
+
+#. i18n: ectx: property (text), widget (QLabel, p1_name)
+#: statistics.ui:51 statuswidget.ui:107
+#, kde-format
+msgid "Player 1"
+msgstr "1-öyinçi"
+
+#. i18n: ectx: property (text), widget (QLabel, Name)
+#: statistics.ui:58
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, won)
+#: statistics.ui:68
+#, kde-format
+msgid "Won"
+msgstr "Yutilgan"
+
+#. i18n: ectx: property (text), widget (QLabel, lost)
+#: statistics.ui:81
+#, kde-format
+msgid "Lost"
+msgstr "Yutqazilgan"
+
+#. i18n: ectx: property (text), widget (QLabel, sum)
+#: statistics.ui:97
+#, kde-format
+msgid "Sum"
+msgstr "Jami"
+
+#. i18n: ectx: property (text), widget (QLabel, aborted)
+#: statistics.ui:107
+#, kde-format
+msgid "Aborted"
+msgstr "Töxtatib qöyilgan"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton1)
+#: statistics.ui:122
+#, kde-format
+msgid "Clear All Statistics"
+msgstr "Barça statistikani tozalaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, pushButton2)
+#: statistics.ui:145
+#, kde-format
+msgid "&Close"
+msgstr "&Yopiş"
+
+#. i18n: ectx: property (text), widget (QLabel, p2_name)
+#: statistics.ui:157 statuswidget.ui:214
+#, kde-format
+msgid "Player 2"
+msgstr "2-öyinçi"
+
+#. i18n: ectx: property (text), widget (QLabel, drawn)
+#: statistics.ui:167
+#, kde-format
+msgid "Drawn"
+msgstr "Durang"
+
+#. i18n: ectx: property (text), widget (QLabel, wins)
+#: statuswidget.ui:57
+#, kde-format
+msgid "W"
+msgstr "Vt"
+
+#. i18n: ectx: property (text), widget (QLabel, draws)
+#: statuswidget.ui:67
+#, kde-format
+msgid "D"
+msgstr "D"
+
+#. i18n: ectx: property (text), widget (QLabel, loses)
+#: statuswidget.ui:77
+#, kde-format
+msgid "L"
+msgstr "L"
+
+#. i18n: ectx: property (text), widget (QLabel, num)
+#: statuswidget.ui:87
+#, kde-format
+msgid "No"
+msgstr "Yöq"
+
+#. i18n: ectx: property (text), widget (QLabel, bk)
+#: statuswidget.ui:97
+#, kde-format
+msgid "Bk"
+msgstr "Orq"

@@ -1,0 +1,62 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.gwenview.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.gwenview.appdata.xml:9
+msgid "Gwenview"
+msgstr "Gwenview"
+
+#. (itstool) path: component/summary
+#: org.kde.gwenview.appdata.xml:10
+msgid "Image Viewer"
+msgstr "Rasmlarni köruvçi"
+
+#. (itstool) path: description/p
+#: org.kde.gwenview.appdata.xml:12
+msgid "Gwenview is a fast and easy to use image viewer by KDE, ideal for browsing and displaying a collection of images."
+msgstr "Gwenview — bu KDE tomonidan yaratilgan tezkor va qulay rasm köruvçi dastur bölib, rasmlar töplamini varaqlaş va köriş uçun juda qulay."
+
+#. (itstool) path: description/p
+#: org.kde.gwenview.appdata.xml:15
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.gwenview.appdata.xml:17
+msgid "Simple image editing: rotate, crop, resize, mirror, flip, reduce red eye, and adjust brightness, contrast, or gamma"
+msgstr "Rasmlarni oddiy tahrirlaş: aylantiriş, qirqiş, ölçamini özgartiriş, akslantiriş, töntariş, qizil köz effektini yöqotiş hamda yorqinlik, kontrast va gammani sozlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.gwenview.appdata.xml:18
+msgid "Annotate and mark up images with arrows, shapes, text boxes, image stamps, and more"
+msgstr "Strelkalar, şakllar, matnli bloklar, muhrlar va boşqalar yordamida rasmlarga izoh qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.gwenview.appdata.xml:19
+msgid "Basic file management actions such as copy, move, delete, and others"
+msgstr "Nusxalaş, köçiriş, öçiriş kabi asosiy fayl boşqaruvi amallari"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.gwenview.appdata.xml:29
+msgid "Main application window displaying an image and controls on the left"
+msgstr "Asosiy ilova oynasida rasm va çap tomonda boşqaruv vositalari aks etgan"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.gwenview.appdata.xml:33
+msgid "Use Gwenview to manage your image collection"
+msgstr "Rasmlar töplamingizni boşqariş uçun Gwenview dasturidan foydalaning"

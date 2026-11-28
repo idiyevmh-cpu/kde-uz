@@ -1,0 +1,104 @@
+Source text - Tarjima text
+KDebugSettings - KDebugSettings
+Configure debug settings - Sozlaş parametrlarini sozlaş
+(c) 2015-%1 kdebugsettings authors - (c) 2015-%1 kdebugsettings mualliflari
+Laurent Montel - Laurent Montel
+Maintainer - Qöllab-quvvatlovçi
+List of categories: - Toifalar röyxati:
+Impossible to change debug mode - Sozlaş rejimini özgartiriş imkonsiz
+--debug-mode requires at least one logging category name. - --debug-mode kamida bitta jurnallaş toifasi nomini talab qiladi.
+Enable QStandardPaths test mode, i.e. read/write settings used by unittests - QStandardPaths sinov rejimini yoqiş, yaʼni modul testlari tomonidan işlatiladigan öqiş/yoziş sozlamalari
+Show categories list. - Toifalar röyxatini körsatiş.
+Activate full debug for all modules. - Barça modullar uçun töliq sozlaşni faollaştiriş.
+Disable full debug for all modules. - Barça modullar uçun töliq sozlaşni öçiriş.
+Change debug mode as console (in console) - Sozlaş rejimini konsol sifatida özgartiriş (konsolda)
+Specify logging category name that you want to change debug mode (in console) - Sozlaş rejimini özgartirmoqçi bölgan jurnallaş toifasi nomini körsating (konsolda)
+Full Debug - Töliq sozlaş
+Info - Maʼlumot
+Warning - Ogohlantiriş
+Critical - Kritik
+Off - Öçirilgan
+Undefined - Aniqlanmagan
+Category name: %1 - Toifa nomi: %1
+Identifier: %1 - Identifikator: %1
+Default Severity: %1 - Andoza jiddiylik: %1
+All Debug Messages - Barça sozlaş xabarlari
+Info Messages - Maʼlumot xabarlari
+Warning Messages - Ogohlantiriş xabarlari
+Debug Messages - Sozlaş xabarlari
+Critical Messages - Kritik xabarlar
+No Debug Messages - Sozlaş xabarlari yöq
+Custom Rules - Maxsus qoidalar
+Add Rule… - Qoida qöşiş…
+Edit Rule… - Qoidani tahrirlaş…
+Remove Rule - Qoidani olib taşlaş
+Remove Rule - Qoidani olib taşlaş
+Are you sure you want to remove rule ? - Haqiqatan ham qoidani olib taşlaşni xohlaysizmi ?
+Edit Custom Rule - Maxsus qoidani tahrirlaş
+Create Custom Rule - Maxsus qoida yaratış
+Save - Saqlaş
+Category: - Toifa:
+Type: - Turi:
+Enabled - Yoqilgan
+Rules Settings with Environment Variable - Muhit özgaruvçisi bilan qoidalar sozlamalari
+No rules have been defined in the environment variable "QT_LOGGING_RULES". - «QT_LOGGING_RULES» muhit özgaruvçisida heç qanday qoida aniqlanmagan.
+KDE Application Rules - KDE ilovasi qoidalari
+Show KDE Application Categories - KDE ilovasi toifalarini körsatiş
+Show Custom Categories - Maxsus toifalarni körsatiş
+Show Environment Categories - Muhit toifalarini körsatiş
+A custom rule '*=true' or '*=false' is present, which may override more specific rules. It is better to remove it. - '*=true' yoki '*=false' maxsus qoidasi mavjud bölib, u aniqroq qoidalarni bekor qilişi mumkin. Uni olib taşlagan maʼqul.
+Add custom rule - Maxsus qoida qöşiş
+Edit custom rule - Maxsus qoidani tahrirlaş
+Enable - Yoqiş
+Add Rule… - Qoida qöşiş…
+Edit Rule - Qoidani tahrirlaş
+Remove Rule - Qoidani olib taşlaş
+Do you want to remove this rule? - Uşbu qoidani olib taşlaşni xohlaysizmi?
+Edit… - Tahrirlaş…
+Remove… - Olib taşlaş…
+Search… - Qidiriş…
+Add… - Qöşiş…
+These rules cannot be edited with this application. You need to set them in QT_LOGGING_RULES variable directly. - Uşbu qoidalarni bu ilova yordamida tahrirlab bölmaydi. Ularni töğridan-töğri QT_LOGGING_RULES özgaruvçisida örnatişingiz kerak.
+Current rules: - Joriy qoidalar:
+Manage Group - Guruhni boşqariş
+Export Group - Guruhni eksport qiliş
+Group exported to %1 - Guruh %1 ga eksport qilindi
+Impossible to export group '%2' to '%1' - «%2» guruhini «%1» ga eksport qilib bölmadi
+Rename Group - Guruh nomini özgartiriş
+New Name: - Yangi nom:
+Impossible to rename group as '%1'. - Guruh nomini «%1» ga özgartirib bölmadi.
+Rename Group… - Guruh nomini özgartiriş…
+Export Group… - Guruhni eksport qiliş…
+Remove Groups - Guruhlarni olib taşlaş
+Impossible to remove '%1' - «%1» ni olib taşlab bölmadi
+Remove Group - Guruhni olib taşlaş
+Enable All Debug - Barça sozlaşni yoqiş
+Turn Off Debug - Sozlaşni öçiriş
+Turn Off All Messages - Barça xabarlarni öçiriş
+KDE Application - KDE ilovasi
+Custom Rules - Maxsus qoidalar
+Rules Settings With Environment Variable - Muhit özgaruvçisi bilan qoidalar sozlamalari
+Preview… - Oldindan köriş…
+Save As… - Boşqa nom bilan saqlaş…
+Insert… - Qöyiş…
+'%1' cannot be opened. Please verify it. - «%1» ni oçib bölmaydi. Iltimos, uni tekşiring.
+Insert Categories - Toifalarni qöyiş
+Categories Files - Toifalar fayllari
+Categories from file '%1' inserted. - «%1» faylidan toifalar qöyildi.
+Insert Categories - Toifalarni qöyiş
+Group Name - Guruh nomi
+Name: - Nomi:
+<b>'%1'</b> is already used as a group name.\nPlease save as another name. - <b>«%1»</b> allaqaçon guruh nomi sifatida işlatilgan.\nIltimos, boşqa nom bilan saqlang.
+Can not save as empty name. Please use a new one. - Böş nom bilan saqlab bölmaydi. Iltimos, yangi nomdan foydalaning.
+Save As - Boşqa nom bilan saqlaş
+KDebugSettings File (*.kdebugsettingsrules) - KDebugSettings fayli (*.kdebugsettingsrules)
+Load Debug Settings Files - Sozlaş parametrlari fayllarini yuklaş
+Load Group - Guruhni yuklaş
+Manage Group - Guruhni boşqariş
+Load… - Yuklaş…
+Load From File… - Fayldan yuklaş…
+Preview Generated File - Yaratilgan faylni oldindan köriş
+qtlogging.ini was changed. Do you want to reload it? - qtlogging.ini özgartirildi. Uni qayta yuklaşni xohlaysizmi?
+Reload - Qayta yuklaş
+Save As File… - Fayl sifatida saqlaş…
+Save As Group… - Guruh sifatida saqlaş…

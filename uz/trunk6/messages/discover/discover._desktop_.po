@@ -1,0 +1,128 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: discover._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-23 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: discover/org.kde.discover.desktop.cmake:2
+#: notifier/org.kde.discover.notifier.desktop.cmake:2
+msgctxt "Name"
+msgid "Discover"
+msgstr "Discover"
+
+#: discover/org.kde.discover.desktop.cmake:62
+msgctxt "Comment"
+msgid "Install and remove apps and add-ons"
+msgstr "Ilovalar va qöşimçalarni örnatiş hamda öçiriş"
+
+#: discover/org.kde.discover.desktop.cmake:118
+msgctxt "GenericName"
+msgid "Software Center"
+msgstr "Dasturiy taʼminot markazi"
+
+#: discover/org.kde.discover.desktop.cmake:180
+msgctxt "Keywords"
+msgid "program;software;store;repository;package;add;install;uninstall;remove;update;apps;applications;games;flatpak;snap;addons;add-ons;firmware;"
+msgstr "dastur;dasturlar;dökoni;ombor;paket;qöşiş;örnatiş;öçiriş;yangilaş;ilovalar;öyinlar;flatpak;snap;qöşimçalar;mikrodastur;"
+
+#: discover/org.kde.discover.desktop.cmake:231
+msgctxt "Name"
+msgid "See Available Updates"
+msgstr "Mavjud yangilanişlarni köriş"
+
+#: libdiscover/backends/AlpineApkBackend/org.kde.discover.alpineapkbackend.actions:2
+msgctxt "Name"
+msgid "Package management"
+msgstr "Paketlarni boşqariş"
+
+#: libdiscover/backends/AlpineApkBackend/org.kde.discover.alpineapkbackend.actions:52
+msgctxt "Description"
+msgid "Install/remove/upgrade packages"
+msgstr "Paketlarni örnatiş/öçiriş/yangilaş"
+
+#: libdiscover/backends/SnapBackend/libsnapclient/org.kde.discover.libsnapclient.actions:2
+msgctxt "Name"
+msgid "Snap login action"
+msgstr "Snap tizimiga kiriş amali"
+
+#: libdiscover/backends/SnapBackend/libsnapclient/org.kde.discover.libsnapclient.actions:61
+msgctxt "Description"
+msgid "Allows snap front-ends to log in"
+msgstr "Snap interfeyslariga tizimga kirişga ruxsat beradi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:4
+msgctxt "Comment"
+msgid "Discover"
+msgstr "Discover"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:66
+msgctxt "Name"
+msgid "Updates Are Available"
+msgstr "Yangilanişlar mavjud"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:126
+msgctxt "Comment"
+msgid "Updates Available"
+msgstr "Yangilanişlar bor"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:189
+msgctxt "Name"
+msgid "Successful Offline Update"
+msgstr "Oflayn yangilaniş muvaffaqiyatli yakunlandi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:247
+msgctxt "Comment"
+msgid "System updated successfully"
+msgstr "Tizim muvaffaqiyatli yangilandi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:309
+msgctxt "Name"
+msgid "Failed Offline Update"
+msgstr "Oflayn yangilaniş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:367
+msgctxt "Comment"
+msgid "System update failed"
+msgstr "Tizimni yangilaş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:429
+msgctxt "Name"
+msgid "Repair Started"
+msgstr "Tuzatiş başlandi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:486
+msgctxt "Name"
+msgid "Repaired Successfully"
+msgstr "Muvaffaqiyatli tuzatildi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:544
+msgctxt "Name"
+msgid "Repair Failed"
+msgstr "Tuzatiş muvaffaqiyatsiz tugadi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:602
+msgctxt "Comment"
+msgid "Repair failure after offline update"
+msgstr "Oflayn yangilanişdan söng tuzatiş muvaffaqiyatsiz böldi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:664
+msgctxt "Name"
+msgid "Restart is Required"
+msgstr "Qayta işga tuşiriş talab qilinadi"
+
+#: libdiscover/resources/discoverabstractnotifier.notifyrc:727
+msgctxt "Name"
+msgid "Upgrade available"
+msgstr "Tizim yangilanişi (upgrade) mavjud"

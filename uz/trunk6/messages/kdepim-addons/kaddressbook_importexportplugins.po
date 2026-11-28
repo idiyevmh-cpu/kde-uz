@@ -1,0 +1,683 @@
+# translation of kaddressbook.po to
+# Copyright (C) 2004, 2005, 2006 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2005, 2006.
+# Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kaddressbook_importexportplugins\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 18:30+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: csv/csvimportexportplugininterface.cpp:36
+#, kde-format
+msgid "Export CSV file…"
+msgstr "CSV faylini eksport qiliş…"
+
+#: csv/csvimportexportplugininterface.cpp:37
+#, kde-format
+msgid "Export contacts to a file in comma separated value format."
+msgstr "Kontaktlarni vergul bilan ajratilgan qiymatlar formatidagi faylga eksport qiliş."
+
+#: csv/csvimportexportplugininterface.cpp:42
+#, kde-format
+msgid "Import CSV file…"
+msgstr "CSV faylini import qiliş…"
+
+#: csv/csvimportexportplugininterface.cpp:43
+#, kde-format
+msgid "Import contacts from a file in comma separated value format."
+msgstr "Kontaktlarni vergul bilan ajratilgan qiymatlar formatidagi fayldan import qiliş."
+
+#: csv/csvimportexportplugininterface.cpp:148
+#: gmx/gmximportexportplugininterface.cpp:85
+#: ldif/ldifimportexportplugininterface.cpp:127
+#: vcards/vcardimportexportplugininterface.cpp:346
+#, kde-format
+msgid "Which contact do you want to export?"
+msgstr "Qaysi kontaktni eksport qilmoqçisiz?"
+
+#: csv/csvimportexportplugininterface.cpp:158
+#: gmx/gmximportexportplugininterface.cpp:95
+#: ldif/ldifimportexportplugininterface.cpp:137
+#: vcards/vcardimportexportplugininterface.cpp:358
+#, kde-format
+msgid "You have not selected any contacts to export."
+msgstr "Eksport qiliş uçun birorta ham kontakt tanlamadingiz."
+
+#: csv/csvimportexportplugininterface.cpp:187
+#: gmx/gmximportexportplugininterface.cpp:129
+#: ldif/ldifimportexportplugininterface.cpp:158
+#, kde-format
+msgid "<qt>Unable to open file <b>%1</b></qt>"
+msgstr "<qt><b>%1</b> faylini oçib bölmadi</qt>"
+
+#: csv/csvimportexportplugininterface.cpp:199
+#: gmx/gmximportexportplugininterface.cpp:144
+#: ldif/ldifimportexportplugininterface.cpp:188
+#, kde-format
+msgid "<qt>Unable to open file <b>%1</b>.</qt>"
+msgstr "<qt><b>%1</b> faylini oçib bölmadi.</qt>"
+
+#: csv/import/csvimportdialog.cpp:169
+#, kde-format
+msgctxt "@title:window"
+msgid "CSV Import Dialog"
+msgstr "CSV import muloqot oynasi"
+
+#: csv/import/csvimportdialog.cpp:224
+#, kde-format
+msgctxt "@label"
+msgid "Importing contacts"
+msgstr "Kontaktlar import qilinmoqda"
+
+#: csv/import/csvimportdialog.cpp:295
+#, kde-format
+msgctxt "@label"
+msgid "File to import:"
+msgstr "Import qilinadigan fayl:"
+
+#: csv/import/csvimportdialog.cpp:303
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select a csv file to import"
+msgstr "Import qiliş uçun CSV faylini tanlang"
+
+#: csv/import/csvimportdialog.cpp:305
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Click this button to start a file chooser that will allow you to select a csv file to import."
+msgstr "Import qiliş uçun CSV faylini tanlaş imkonini beruvçi fayl tanlagiçni işga tuşiriş uçun uşbu tugmani bosing."
+
+#: csv/import/csvimportdialog.cpp:312
+#, kde-format
+msgctxt "@title:group"
+msgid "Delimiter"
+msgstr "Ajratuvçi"
+
+#: csv/import/csvimportdialog.cpp:322
+#, kde-format
+msgctxt "@option:radio Field separator"
+msgid "Comma"
+msgstr "Vergul"
+
+#: csv/import/csvimportdialog.cpp:323
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the field separator to a comma"
+msgstr "Maydon ajratuvçisini vergul qilib belgilaş"
+
+#: csv/import/csvimportdialog.cpp:324
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select this option if your csv file uses the comma as a field separator."
+msgstr "Agar CSV faylingiz maydon ajratuvçisi sifatida verguldan foydalansa, uşbu parametrni tanlang."
+
+#: csv/import/csvimportdialog.cpp:329
+#, kde-format
+msgctxt "@option:radio Field separator"
+msgid "Semicolon"
+msgstr "Nuqtali vergul"
+
+#: csv/import/csvimportdialog.cpp:330
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the field separator to a semicolon"
+msgstr "Maydon ajratuvçisini nuqtali vergul qilib belgilaş"
+
+#: csv/import/csvimportdialog.cpp:331
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select this option if your csv file uses the semicolon as a field separator."
+msgstr "Agar CSV faylingiz maydon ajratuvçisi sifatida nuqtali verguldan foydalansa, uşbu parametrni tanlang."
+
+#: csv/import/csvimportdialog.cpp:335
+#, kde-format
+msgctxt "@option:radio Field separator"
+msgid "Tabulator"
+msgstr "Tabulyator"
+
+#: csv/import/csvimportdialog.cpp:336
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the field separator to a tab character"
+msgstr "Maydon ajratuvçisini tabulyatsiya belgisi qilib belgilaş"
+
+#: csv/import/csvimportdialog.cpp:337
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select this option if your csv file uses the tab character as a field separator."
+msgstr "Agar CSV faylingiz maydon ajratuvçisi sifatida tabulyatsiya belgisidan foydalansa, uşbu parametrni tanlang."
+
+#: csv/import/csvimportdialog.cpp:341
+#, kde-format
+msgctxt "@option:radio Field separator"
+msgid "Space"
+msgstr "Böş joy"
+
+#: csv/import/csvimportdialog.cpp:342
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the field separator to a space character"
+msgstr "Maydon ajratuvçisini böşliq belgisi qilib belgilaş"
+
+#: csv/import/csvimportdialog.cpp:343
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select this option if your csv file uses the space character as a field separator."
+msgstr "Agar CSV faylingiz maydon ajratuvçisi sifatida böşliq belgisidan foydalansa, uşbu parametrni tanlang."
+
+#: csv/import/csvimportdialog.cpp:347
+#, kde-format
+msgctxt "@option:radio Custom field separator"
+msgid "Other"
+msgstr "Boşqa"
+
+#: csv/import/csvimportdialog.cpp:348
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the field separator to a custom character"
+msgstr "Maydon ajratuvçisini maxsus belgi qilib belgilaş"
+
+#: csv/import/csvimportdialog.cpp:350
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Select this option if to use some other character as the field delimiter for the data in your csv file."
+msgstr "Agar CSV faylingizdagi maʼlumotlar uçun maydon ajratuvçisi sifatida başqa biror belgidan foydalanilsa, uşbu parametrni tanlang."
+
+#: csv/import/csvimportdialog.cpp:356
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the custom delimiter character"
+msgstr "Maxsus ajratuvçi belgisini belgilaş"
+
+#: csv/import/csvimportdialog.cpp:358
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Enter a custom character to use as the delimiter character. If you enter more than 1 character, only the first will be used and the remaining characters will be ignored."
+msgstr "Ajratuvçi belgi sifatida işlatiladigan maxsus belgini kiriting. Agar 1 tadan köp belgi kiritsangiz, faqat birinçisi işlatiladi va qolgan belgilar eʼtiborsiz qoldiriladi."
+
+#: csv/import/csvimportdialog.cpp:364
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Text quote:"
+msgstr "Matn qöştirnoği:"
+
+#: csv/import/csvimportdialog.cpp:370
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the quote character"
+msgstr "Qöştirnoq belgisini tanlang"
+
+#: csv/import/csvimportdialog.cpp:372
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose the character that your csv data uses to \"quote\" the field delimiter if that character happens to occur within the data.  For example, if the comma is the field delimiter, then any comma occurring with the data will be \"quoted\" by the character specified here."
+msgstr "Agar maydon ajratuvçisi maʼlumotlar içida uçrab qolsa, CSV maʼlumotlaringiz uni \"qöştirnoqqa oliş\" uçun işlatadigan belgini tanlang. Masalan, agar vergul maydon ajratuvçisi bölsa, maʼlumotlar içida uçragan har qanday vergul bu yerda körsatilgan belgi bilan \"qöştirnoqqa olinadi\"."
+
+#: csv/import/csvimportdialog.cpp:377
+#, kde-format
+msgctxt "@item:inlistbox Quote character option"
+msgid "\""
+msgstr "\""
+
+#: csv/import/csvimportdialog.cpp:378
+#, kde-format
+msgctxt "@item:inlistbox Quote character option"
+msgid "'"
+msgstr "'"
+
+#: csv/import/csvimportdialog.cpp:379
+#, kde-format
+msgctxt "@item:inlistbox Quote character option"
+msgid "None"
+msgstr "Yöq"
+
+#: csv/import/csvimportdialog.cpp:383
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Date format:"
+msgstr "Sana formati:"
+
+#: csv/import/csvimportdialog.cpp:391
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "<para><list><item>y: year with 2 digits</item><item>Y: year with 4 digits</item><item>m: month with 1 or 2 digits</item><item>M: month with 2 digits</item><item>d: day with 1 or 2 digits</item><item>D: day with 2 digits</item><item>H: hours with 2 digits</item><item>I: minutes with 2 digits</item><item>S: seconds with 2 digits</item></list></para>"
+msgstr "<para><list><item>y: 2 raqamli yil</item><item>Y: 4 raqamli yil</item><item>m: 1 yoki 2 raqamli oy</item><item>M: 2 raqamli oy</item><item>d: 1 yoki 2 raqamli kun</item><item>D: 2 raqamli kun</item><item>H: 2 raqamli soat</item><item>I: 2 raqamli daqiqa</item><item>S: 2 raqamli soniya</item></list></para>"
+
+#: csv/import/csvimportdialog.cpp:402
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid "<para>Specify a format to use for dates included in your csv data. Use the following sequences to help you define the format:</para><para><list><item>y: year with 2 digits</item><item>Y: year with 4 digits</item><item>m: month with 1 or 2 digits</item><item>M: month with 2 digits</item><item>d: day with 1 or 2 digits</item><item>D: day with 2 digits</item><item>H: hours with 2 digits</item><item>I: minutes with 2 digits</item><item>S: seconds with 2 digits</item></list></para><para>Example: \"Y-M-D\" corresponds to a date like \"2012-01-04\"</para>"
+msgstr "<para>CSV maʼlumotlaringizga kiritilgan sanalar uçun işlatiladigan formatni körsating. Formatni belgilaşda quyidagi ketma-ketliklardan foydalaning:</para><para><list><item>y: 2 raqamli yil</item><item>Y: 4 raqamli yil</item><item>m: 1 yoki 2 raqamli oy</item><item>M: 2 raqamli oy</item><item>d: 1 yoki 2 raqamli kun</item><item>D: 2 raqamli kun</item><item>H: 2 raqamli soat</item><item>I: 2 raqamli daqiqa</item><item>S: 2 raqamli soniya</item></list></para><para>Misol: \"Y-M-D\" formati \"2012-01-04\" kabi sanaga mos keladi</para>"
+
+#: csv/import/csvimportdialog.cpp:418
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Text codec:"
+msgstr "Matn kodeki:"
+
+#: csv/import/csvimportdialog.cpp:424
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select the text codec"
+msgstr "Matn kodekini tanlang"
+
+#: csv/import/csvimportdialog.cpp:425
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose the character encoding of the data in your csv file."
+msgstr "CSV faylingizdagi maʼlumotlarning belgilar kodlaşini tanlang."
+
+#: csv/import/csvimportdialog.cpp:429
+#, kde-format
+msgctxt "@option:check"
+msgid "Skip first row of file"
+msgstr "Faylning birinçi satrini ötkazib yuboriş"
+
+#: csv/import/csvimportdialog.cpp:431
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Skip first row of csv file when importing"
+msgstr "Import qilişda CSV faylning birinçi satrini ötkazib yuboriş"
+
+#: csv/import/csvimportdialog.cpp:433
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want the import to skip over the first row of the csv data. In many cases, the first line of a csv file will be a comment line describing the order of the data fields included in the file."
+msgstr "Import qilişda CSV maʼlumotlarining birinçi satrini ötkazib yuborişni xohlasangiz, uşbu katakçani belgilang. Köp hollarda CSV faylning birinçi satri faylga kiritilgan maʼlumot maydonlari tartibini tavsiflovçi izoh satri böladi."
+
+#: csv/import/csvimportdialog.cpp:449
+#, kde-format
+msgctxt "@action:button"
+msgid "Apply Template…"
+msgstr "Andozani qöllaş…"
+
+#: csv/import/csvimportdialog.cpp:450
+#, kde-format
+msgctxt "@action:button"
+msgid "Save Template…"
+msgstr "Andozani saqlaş…"
+
+#: csv/import/csvimportdialog.cpp:471
+#, kde-format
+msgctxt "@item:inlistbox Codec setting"
+msgid "Local (%1)"
+msgstr "Mahalliy (%1)"
+
+#: csv/import/csvimportdialog.cpp:472
+#, kde-format
+msgctxt "@item:inlistbox Codec setting"
+msgid "Latin1"
+msgstr "Latin1"
+
+#: csv/import/csvimportdialog.cpp:473
+#, kde-format
+msgctxt "@item:inlistbox Codec setting"
+msgid "Unicode"
+msgstr "Unicode"
+
+#: csv/import/csvimportdialog.cpp:474
+#, kde-format
+msgctxt "@item:inlistbox Codec setting"
+msgid "Microsoft Unicode"
+msgstr "Microsoft Unicode"
+
+#: csv/import/csvimportdialog.cpp:575
+#, kde-format
+msgctxt "@info:status"
+msgid "You must assign at least one column."
+msgstr "Kamida bitta ustunni tayinlaşingiz kerak."
+
+#: csv/import/csvimportdialog.cpp:585
+#, kde-format
+msgctxt "@label"
+msgid "There are no templates available yet."
+msgstr "Hozirça mavjud andozalar yöq."
+
+#: csv/import/csvimportdialog.cpp:585
+#, kde-format
+msgctxt "@title:window"
+msgid "No templates available"
+msgstr "Mavjud andozalar yöq"
+
+#: csv/import/csvimportdialog.cpp:650
+#, kde-format
+msgctxt "@title:window"
+msgid "Template Name"
+msgstr "Andoza nomi"
+
+#: csv/import/csvimportdialog.cpp:650
+#, kde-format
+msgctxt "@info"
+msgid "Please enter a name for the template:"
+msgstr "Andoza uçun nom kiriting:"
+
+#: csv/import/csvimportdialog.cpp:700
+#, kde-format
+msgctxt "@info:status"
+msgid "Cannot open input file."
+msgstr "Kiriş faylini oçib bölmadi."
+
+#: csv/import/qcsvreader.cpp:92
+#, kde-format
+msgid "Device is not open"
+msgstr "Qurilma oçiq emas"
+
+#: csv/import/templateselectiondialog.cpp:183
+#, kde-format
+msgctxt "@label"
+msgid "Do you really want to delete template '%1'?"
+msgstr "Rostdan ham '%1' andozasini öçirmoqçimisiz?"
+
+#: csv/import/templateselectiondialog.cpp:204
+#, kde-format
+msgctxt "@title:window"
+msgid "Template Selection"
+msgstr "Andozani tanlaş"
+
+#: csv/import/templateselectiondialog.cpp:207
+#, kde-format
+msgctxt "@info"
+msgid "Please select a template, that matches the CSV file:"
+msgstr "CSV fayliga mos keladigan andozani tanlang:"
+
+#: gmx/gmximportexportplugininterface.cpp:30
+#, kde-format
+msgid "GMX address book file (*.gmxa)"
+msgstr "GMX manzillar daftari fayli (*.gmxa)"
+
+#: gmx/gmximportexportplugininterface.cpp:45
+#, kde-format
+msgid "Import GMX file…"
+msgstr "GMX faylini import qiliş…"
+
+#: gmx/gmximportexportplugininterface.cpp:46
+#, kde-format
+msgid "Import contacts from a GMX address book file."
+msgstr "GMX manzillar daftari faylidan kontaktlarni import qiliş."
+
+#: gmx/gmximportexportplugininterface.cpp:51
+#, kde-format
+msgid "Export GMX file…"
+msgstr "GMX faylini eksport qiliş…"
+
+#: gmx/gmximportexportplugininterface.cpp:52
+#, kde-format
+msgid "Export contacts to a GMX address book file."
+msgstr "Kontaktlarni GMX manzillar daftari fayliga eksport qiliş."
+
+#: gmx/gmximportexportplugininterface.cpp:438
+#: ldif/ldifimportexportplugininterface.cpp:84
+#: windows-contacts/importwindowcontact.cpp:27
+#, kde-format
+msgid "<qt>Unable to open <b>%1</b> for reading.</qt>"
+msgstr "<qt><b>%1</b> ni öqiş uçun oçib bölmadi.</qt>"
+
+#: gmx/gmximportexportplugininterface.cpp:451
+#, kde-format
+msgid "%1 is not a GMX address book file."
+msgstr "%1 — GMX manzillar daftari fayli emas."
+
+#: ldap/ldapimportexportplugininterface.cpp:26
+#, kde-format
+msgid "Import From LDAP server…"
+msgstr "LDAP serveridan import qiliş…"
+
+#: ldap/ldapimportexportplugininterface.cpp:27
+#, kde-format
+msgid "Import contacts from an LDAP server."
+msgstr "LDAP serveridan kontaktlarni import qiliş."
+
+#: ldif/ldifimportexportplugininterface.cpp:40
+#, kde-format
+msgid "Import LDIF file…"
+msgstr "LDIF faylini import qiliş…"
+
+#: ldif/ldifimportexportplugininterface.cpp:41
+#, kde-format
+msgid "Import contacts from an LDIF file."
+msgstr "LDIF faylidan kontaktlarni import qiliş."
+
+#: ldif/ldifimportexportplugininterface.cpp:46
+#, kde-format
+msgid "Export LDIF file…"
+msgstr "LDIF faylini eksport qiliş…"
+
+#: ldif/ldifimportexportplugininterface.cpp:47
+#, kde-format
+msgid "Export contacts to an LDIF file."
+msgstr "Kontaktlarni LDIF fayliga eksport qiliş."
+
+#: ldif/ldifimportexportplugininterface.cpp:110
+#, kde-format
+msgid "LDif Files"
+msgstr "LDIF fayllari"
+
+#: ldif/ldifimportexportplugininterface.cpp:148
+#, kde-format
+msgid "LDif Files (*.ldif)"
+msgstr "LDIF fayllari (*.ldif)"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:23
+#, kde-format
+msgctxt "@title:group"
+msgid "Fields to be exported"
+msgstr "Eksport qilinadigan maydonlar"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:30
+#, kde-format
+msgctxt "@option:check"
+msgid "Private fields"
+msgstr "Şaxsiy maydonlar"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:31
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Export private fields"
+msgstr "Şaxsiy maydonlarni eksport qiliş"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:33
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want to export the contact's private fields to the vCard output file."
+msgstr "Agar kontaktning şaxsiy maydonlarini vCard çiqiş fayliga eksport qilişni xohlasangiz, uşbu katakçani belgilang."
+
+#: vcards/engine/vcardexportselectionwidget.cpp:37
+#, kde-format
+msgctxt "@option:check"
+msgid "Business fields"
+msgstr "Iş maydonlari"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:38
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Export business fields"
+msgstr "Iş maydonlarini eksport qiliş"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:40
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want to export the contact's business fields to the vCard output file."
+msgstr "Agar kontaktning iş maydonlarini vCard çiqiş fayliga eksport qilişni xohlasangiz, uşbu katakçani belgilang."
+
+#: vcards/engine/vcardexportselectionwidget.cpp:44
+#, kde-format
+msgctxt "@option:check"
+msgid "Other fields"
+msgstr "Başqa maydonlar"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:45
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Export other fields"
+msgstr "Başqa maydonlarni eksport qiliş"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:47
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want to export the contact's other fields to the vCard output file."
+msgstr "Agar kontaktning başqa maydonlarini vCard çiqiş fayliga eksport qilişni xohlasangiz, uşbu katakçani belgilang."
+
+#: vcards/engine/vcardexportselectionwidget.cpp:51
+#, kde-format
+msgctxt "@option:check"
+msgid "Encryption keys"
+msgstr "Şifrlaş kalitlari"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:52
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Export encryption keys"
+msgstr "Şifrlaş kalitlarini eksport qiliş"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:54
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want to export the contact's encryption keys to the vCard output file."
+msgstr "Agar kontaktning şifrlaş kalitlarini vCard çiqiş fayliga eksport qilişni xohlasangiz, uşbu katakçani belgilang."
+
+#: vcards/engine/vcardexportselectionwidget.cpp:58
+#, kde-format
+msgctxt "@option:check"
+msgid "Pictures"
+msgstr "Rasmlar"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:59
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Export pictures"
+msgstr "Rasmlarni eksport qiliş"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:61
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want to export the contact's picture to the vCard output file."
+msgstr "Agar kontaktning rasmini vCard çiqiş fayliga eksport qilişni xohlasangiz, uşbu katakçani belgilang."
+
+#: vcards/engine/vcardexportselectionwidget.cpp:65
+#, kde-format
+msgctxt "@title:group"
+msgid "Export options"
+msgstr "Eksport parametrlari"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:71
+#, kde-format
+msgctxt "@option:check"
+msgid "Display name as full name"
+msgstr "Körsatiladigan nomni töliq ism sifatida"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:72
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Export display name as full name"
+msgstr "Körsatiladigan nomni töliq ism sifatida eksport qiliş"
+
+#: vcards/engine/vcardexportselectionwidget.cpp:74
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Check this box if you want to export the contact's display name in the vCard's full name field.  This may be required to get the name shown correctly in GMail or Android."
+msgstr "Agar kontaktning körsatiladigan nomini vCard'ning töliq ism maydoniga eksport qilişni xohlasangiz, uşbu katakçani belgilang. Bu nom GMail yoki Android'da töğri körsatilişi uçun talab qilinişi mumkin."
+
+#: vcards/engine/vcardviewerdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Import vCard"
+msgstr "vCard import qiliş"
+
+#: vcards/engine/vcardviewerdialog.cpp:53
+#, kde-format
+msgctxt "@info"
+msgid "Do you want to import this contact into your address book?"
+msgstr "Uşbu kontaktni manzillar daftaringizga import qilmoqçimisiz?"
+
+#: vcards/engine/vcardviewerdialog.cpp:63
+#, kde-format
+msgctxt "@action:button"
+msgid "Import All…"
+msgstr "Barçasini import qiliş…"
+
+#: vcards/vcardimportexportplugininterface.cpp:44
+#, kde-format
+msgid "Import vCard…"
+msgstr "vCard import qiliş…"
+
+#: vcards/vcardimportexportplugininterface.cpp:45
+#, kde-format
+msgid "Import contacts from a vCard file."
+msgstr "vCard faylidan kontaktlarni import qiliş."
+
+#: vcards/vcardimportexportplugininterface.cpp:52
+#, kde-format
+msgid "Export contacts to a vCard file."
+msgstr "Kontaktlarni vCard fayliga eksport qiliş."
+
+#: vcards/vcardimportexportplugininterface.cpp:53
+#, kde-format
+msgid "Export vCard…"
+msgstr "vCard eksport qiliş…"
+
+#: vcards/vcardimportexportplugininterface.cpp:85
+#, kde-format
+msgid "vCard (*.vcf *.vcard *.vct *.gcrd);;All files (*)"
+msgstr "vCard (*.vcf *.vcard *.vct *.gcrd);;Barça fayllar (*)"
+
+#: vcards/vcardimportexportplugininterface.cpp:86
+#, kde-format
+msgctxt "@title:window"
+msgid "Select vCard to Import"
+msgstr "Import qiliş uçun vCard tanlang"
+
+#: vcards/vcardimportexportplugininterface.cpp:97
+#, kde-format
+msgctxt "@title:window"
+msgid "vCard Import Failed"
+msgstr "vCard import qiliş muvaffaqiyatsiz tugadi"
+
+#: vcards/vcardimportexportplugininterface.cpp:111
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>Unable to access vCard:</para><para>%1</para>"
+msgstr "<para>vCard'ga kirib bölmadi:</para><para>%1</para>"
+
+#: vcards/vcardimportexportplugininterface.cpp:401
+#, kde-format
+msgctxt "@info"
+msgid "You have selected a list of contacts, shall they be exported to several files?"
+msgstr "Siz kontaktlar röyxatini tanladingiz, ular bir neçta faylga eksport qilinsinmi?"
+
+#: vcards/vcardimportexportplugininterface.cpp:404
+#, kde-format
+msgctxt "@action:button"
+msgid "Export to One File"
+msgstr "Bitta faylga eksport qiliş"
+
+#: vcards/vcardimportexportplugininterface.cpp:405
+#, kde-format
+msgctxt "@action:button"
+msgid "Export to Several Files"
+msgstr "Bir neçta faylga eksport qiliş"
+
+#: windows-contacts/windowscontactimportexportplugininterface.cpp:29
+#, kde-format
+msgid "Import Windows Contact file…"
+msgstr "Windows Contact faylini import qiliş…"
+
+#: windows-contacts/windowscontactimportexportplugininterface.cpp:30
+#, kde-format
+msgid "Import contacts from windows contact file."
+msgstr "Windows Contact faylidan kontaktlarni import qiliş."
+
+#: windows-contacts/windowscontactimportexportplugininterface.cpp:68
+#, kde-format
+msgid "Windows Contact file (*.contact)"
+msgstr "Windows Contact fayli (*.contact)"

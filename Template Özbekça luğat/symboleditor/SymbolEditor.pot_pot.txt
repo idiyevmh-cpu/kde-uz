@@ -1,0 +1,130 @@
+Source text - Tarjima text
+Move To - Köçiriş
+Draw To - Çiziş
+Cubic To - Kubik egri çiziş
+Add Rectangle - Törtburçak qöşiş
+Add Ellipse - Ellips qöşiş
+Move point - Nuqtani köçiriş
+Update Symbol - Belgini yangilaş
+Import Library - Kutubxonani import qiliş
+Rotate Left - Çapga buriş
+Rotate Right - Öngga buriş
+Flip Horizontal - Gorizontal ağdariş
+Flip Vertical - Vertikal ağdariş
+Scale to Preferred Size - Afzal körilgan ölçamga masştablaş
+Change Fill State - Töldiriş holatini özgartiriş
+Change Fill Rule - Töldiriş qoidasini özgartiriş
+Change Cap Style - Çet uslubini özgartiriş
+Change Join Style - Biriktiriş uslubini özgartiriş
+Delete Symbol - Belgini öçiriş
+Increase Line Width - Çiziq qalinligini oşiriş
+Decrease Line Width - Çiziq qalinligini kamaytiriş
+Add Symbols - Belgilar qöşiş
+Add Character - Belgi qöşiş
+Select a new starting position. - Yangi boşlanğiç joylaşuvni tanlang.
+Select the line end point. - Çiziqning oxirgi nuqtasini tanlang.
+Select the first control point. - Birinçi boşqaruv nuqtasini tanlang.
+Select the second control point. - Ikkinçi boşqaruv nuqtasini tanlang.
+Select the end point - Oxirgi nuqtani tanlang
+Select the first corner. - Birinçi burçakni tanlang.
+Select the second corner. - Ikkinçi burçakni tanlang.
+Select the first corner of the bounding rectangle. - Çegaralovçi törtburçakning birinçi burçagini tanlang.
+Select the second corner of the bounding rectangle. - Çegaralovçi törtburçakning ikkinçi burçagini tanlang.
+Double click a character to insert into the editor. - Tahrirlovçiga qöyiş uçun belgi ustiga ikki marta bosing.
+Tried to read past the end of the data - Maʼlumotlar oxiridan taşqarini öqişga urinildi
+Tried to read corrupted data - Buzilgan maʼlumotlarni öqişga urinildi
+Undefined status message %1 - Aniqlanmagan holat xabari %1
+Failed to write to the device - Qurilmaga yozib bölmadi
+SymbolEditor - SymbolEditor
+A cross stitch symbol editor. - Xoçsimon tikiş belgilari tahrirlovçisi.
+(c)2011-2019 Stephen Allewell - (c)2011-2019 Stephen Allewell
+Project Lead - Loyiha rahbari
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Untitled - Nomsiz
+Editor - Tahrirlovçi
+Library - Kutubxona
+Save changes to the symbol? - Belgiga kiritilgan özgartirişlar saqlansinmi?
+Save changes to the library? - Kutubxonaga kiritilgan özgartirişlar saqlansinmi?
+Open file - Faylni oçiş
+Cross Stitch Symbols (*.sym) - Xoçsimon tikiş belgilari (*.sym)
+This doesn't appear to be a valid symbol file - Bu yaroqli belgi fayliga öxşamaydi
+Version %1 of the library file is not supported in this version of SymbolEditor - Kutubxona faylining %1-versiyasi SymbolEditor ning uşbu versiyasida qöllab-quvvatlanmaydi
+Version %1 of the symbol is not supported in this version of SymbolEditor - Belgining %1-versiyasi SymbolEditor ning uşbu versiyasida qöllab-quvvatlanmaydi
+Failed to read the library\n%1 - Kutubxonani öqib bölmadi\n%1
+The url %1 is invalid - %1 URL manzili yaroqsiz
+Failed to write the library\n%1 - Kutubxonani yozib bölmadi\n%1
+Failed to open the file %1\n%2 - %1 faylini oçib bölmadi\n%2
+Save As... - Boşqa nom bilan saqlaş...
+Import library - Kutubxonani import qiliş
+Undo %1 - %1 ni bekor qiliş
+Redo %1 - %1 ni qaytarış
+%1 Library - %1 kutubxonasi
+%1 Editor - %1 tahrirlovçisi
+Editor - Tahrirlovçi
+Imports another library appending the symbols it contains to the current library. - Undagi belgilarni joriy kutubxonaga qöşib, boşqa kutubxonani import qiladi.
+Save Symbol - Belgini saqlaş
+Save the symbol to the library. If this is a new symbol, subsequent saves will create additional symbols in the library. If the symbol was selected from the library to edit then saving will update that symbol in the library. - Belgini kutubxonaga saqlaş. Agar bu yangi belgi bölsa, keyingi saqlaşlar kutubxonada qöşimça belgilar yaratadi. Agar belgi tahrirlaş uçun kutubxonadan tanlangan bölsa, saqlaş kutubxonadagi uşbu belgini yangilaydi.
+Save Symbol as New - Belgini yangi sifatida saqlaş
+Save the current symbol as a new one in the library. Subsequent saves will update the new symbol. - Joriy belgini kutubxonada yangisi sifatida saqlaş. Keyingi saqlaşlar yangi belgini yangilaydi.
+Fill Path - Yölni töldiriş
+Enable path filling. The path defines the closed boundary of the shape and the path is filled with the selected fill method. - Yölni töldirişni yoqiş. Yöl şaklning yopiq çegarasini belgilaydi va yöl tanlangan töldiriş usuli bilan töldiriladi.
+Odd Even Fill - Toq-juft töldiriş
+The Odd Even fill method will fill alternate areas of the symbol. - Toq-juft töldiriş usuli belgining navbatma-navbat joylaşgan qismlarini töldiradi.
+Winding Fill - Örama töldiriş
+The Winding fill method will fill the complete interior of the path. - Örama töldiriş usuli yölning töliq içki qismini töldiradi.
+Flat Cap - Tekis uç
+The Flat Cap end type provides a square end that stops at the end point of the line.\n\nThis is only applicable to non-filled paths. - Tekis uç turi çiziqning oxirgi nuqtasida töxtaydigan kvadrat uçni taʼminlaydi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Square Cap - Kvadrat uç
+The Square Cap end type provides a square end that projects beyond the end point of the line by half the line width.\n\nThis is only applicable to non-filled paths. - Kvadrat uç turi çiziqning oxirgi nuqtasidan çiziq qalinligining yarmigaça çiqib turadigan kvadrat uçni taʼminlaydi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Round Cap - Dumaloq uç
+The Round Cap end type provides a round end that projects beyond the end point of the line with a radius of half the line width.\n\nThis is only applicable to non-filled paths. - Dumaloq uç turi çiziqning oxirgi nuqtasidan çiziq qalinligining yarmiga teng radiusda çiqib turadigan dumaloq uçni taʼminlaydi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Bevel Join - Qiyşiq biriktiriş
+The Bevel Join provides a beveled corner between two lines.\n\nThis is only applicable to non-filled paths. - Qiyşiq biriktiriş ikki çiziq orasida qiyşiq burçak hosil qiladi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Miter Join - Ötkir biriktiriş
+The Miter Join provides a mitered corner between two lines.\n\nThis is only applicable to non-filled paths. - Ötkir biriktiriş ikki çiziq orasida ötkir burçak hosil qiladi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Round Join - Dumaloq biriktiriş
+The Round Join provides a rounded corner between two lines using a radius of half the line width.\n\nThis is only applicable to non-filled paths. - Dumaloq biriktiriş çiziq qalinligining yarmiga teng radiusdan foydalanib ikki çiziq orasida yumaloq burçak hosil qiladi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Increases the line width.\n\nThis is only applicable to non-filled paths. - Çiziq qalinligini oşiradi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Decreases the line width.\n\nThis is only applicable to non-filled paths. - Çiziq qalinligini kamaytiradi.\n\nBu faqat töldirilmagan yöllarga qöllaniladi.
+Move the current point to a new position. This implicitly closes any existing sub path, starting a new one. - Joriy nuqtani yangi joyga köçiriş. Bu mavjud har qanday quyi yölni yopib, yangisini boşlaydi.
+Add a straight line from the current position to a defined end point. The end point becomes the new current position. - Joriy joylaşuvdan belgilangan oxirgi nuqtagaça töğri çiziq qöşiş. Oxirgi nuqta yangi joriy joylaşuvga aylanadi.
+Add a cubic bezier curve from the current position using two control points and an end point. The end point becomes the new current position. - Ikkita boşqaruv nuqtasi va oxirgi nuqtadan foydalanib joriy joylaşuvdan kubik Bezye egrisini qöşiş. Oxirgi nuqta yangi joriy joylaşuvga aylanadi.
+Rectangle - Törtburçak
+Add a rectangle as a separate sub path defined by two points representing the opposite corners. - Qarama-qarşi burçaklarni ifodalovçi ikkita nuqta bilan belgilangan alohida quyi yöl sifatida törtburçak qöşiş.
+Ellipse - Ellips
+Add an ellipse as a separate sub path defined by a bounding rectangle represented by two opposite corners. - Ikkita qarama-qarşi burçak bilan ifodalangan çegaralovçi törtburçak orqali belgilangan alohida quyi yöl sifatida ellips qöşiş.
+Insert Character - Belgi qöyiş
+Allows selection of a character from any font to be inserted as a closed sub path. The inserted character will overwrite any existing path, but additional sub paths may be added to the character. - Yopiq quyi yöl sifatida qöyiş uçun har qanday şriftdan belgi tanlaş imkonini beradi. Qöyilgan belgi mavjud har qanday yölni ustidan yozadi, lekin belgiga qöşimça quyi yöllar qöşilişi mumkin.
+Rotate all the points of a path counter-clockwise 90 degrees around the center of the editor. - Yölning barça nuqtalarini tahrirlovçi markazi atrofida soat strelkasiga qarşi 90 darajaga buriş.
+Rotate all the points of a path clockwise 90 degrees around the center point of the editor. - Yölning barça nuqtalarini tahrirlovçi markazi atrofida soat strelkasi böylab 90 darajaga buriş.
+Flip all the points of the path horizontally about the vertical center of the editor. - Yölning barça nuqtalarini tahrirlovçining vertikal markazi böyiça gorizontal ağdariş.
+Flip all the points of the path vertically about the horizontal center of the editor. - Yölning barça nuqtalarini tahrirlovçining gorizontal markazi böyiça vertikal ağdariş.
+Scale the current symbol so that it fits within the preferred size of a symbol. - Joriy belgini belgining afzal körilgan ölçamiga siğadigan qilib masştablaş.
+Enable Snap - Tortişni yoqiş
+Enable snapping of points to guide intersections or to the grid. - Nuqtalarning yöriqçiziq kesişmalariga yoki törga tortilişini yoqiş.
+Enable Guides - Yöriqçiziqlarni yoqiş
+Enable the generation of guide intersections. - Yöriqçiziq kesişmalarini yaratışni yoqiş.
+The number of elements in a grid. - Tördagi elementlar soni.
+The size in pixels of a grid element. - Tör elementining pikseldagi ölçami.
+The number of elements in a group. - Guruhdagi elementlar soni.
+The size of a point in pixels. - Nuqtaning pikseldagi ölçami.
+The distance to check within the range of a point. - Nuqta doirasida tekşiriladigan masofa.
+The number of cell elements used for the border. - Çegara uçun işlatiladigan katak elementlari soni.
+The color of the preferred size rectangle - Afzal körilgan ölçam törtburçagining rangi
+The color of the guide lines - Yöriqçiziqlar rangi
+Whether to use a simplified range of angles to test - Tekşiriş uçun soddalaştirilgan burçaklar oraliğidan foydalaniş yoki foydalanmaslik
+&Tools - &Asboblar
+&Rendering - &Renderlaş
+Tool Toolbar - Asboblar paneli
+Rendering Toolbar - Renderlaş asboblar paneli
+Editor Configuration Page - Tahrirlovçi konfiguratsiya sahifasi
+Grid elements - Tör elementlari
+Element size - Element ölçami
+Element grouping - Elementlarni guruhlaş
+Point size - Nuqta ölçami
+Snap threshold - Tortiş çegarasi
+Border size - Çegara ölçami
+Preferred size box color - Afzal körilgan ölçam qutisi rangi
+Guide line color - Yöriqçiziq rangi
+Simplified guide lines - Soddalaştirilgan yöriqçiziqlar

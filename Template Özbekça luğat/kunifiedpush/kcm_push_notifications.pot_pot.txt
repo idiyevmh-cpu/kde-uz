@@ -1,0 +1,37 @@
+Source text - Tarjima text
+The operation timed out. - Amal vaqti tugadi.
+Push notification self-test. - Push-bildirişnomani öz-özini sinaş.
+Could not obtain push notification endpoint. - Push-bildirişnoma oxirgi nuqtasini olib bölmadi.
+Received notification does not have the expected content. - Qabul qilingan bildirişnoma kutilgan tarkibga ega emas.
+There is no push notification service running! - Heç qanday push-bildirişnoma xizmati işlamayapti!
+There is a 3rd party push notification service running. Push notifications are available, but cannot be configured here. - Uçinçi tomon push-bildirişnoma xizmati işlamoqda. Push-bildirişnomalar mavjud, biroq ularni şu yerda sozlab bölmaydi.
+<b>Online</b><br>Connected to the push notification server and operational. - <b>Onlayn</b><br>Push-bildirişnomalar serveriga ulangan va işçi holatda.
+<b>Idle</b><br>There are no applications using push notifications. - <b>Kutiş holatida</b><br>Push-bildirişnomalardan foydalanayotgan ilovalar yöq.
+<b>Offline</b><br>Network connection to the server could not be established (%1). - <b>Oflayn</b><br>Serverga tarmoq ulanişini örnatib bölmadi (%1).
+<b>Offline</b><br>Network connection to the server could not be established. - <b>Oflayn</b><br>Serverga tarmoq ulanişini örnatib bölmadi.
+<b>Offline</b><br>Could not authenticate at the server (%1). - <b>Oflayn</b><br>Serverda autentifikatsiyadan ötib bölmadi (%1).
+<b>Offline</b><br>Could not authenticate at the server. - <b>Oflayn</b><br>Serverda autentifikatsiyadan ötib bölmadi.
+<b>Offline</b><br>Push notifications are not set up yet. - <b>Oflayn</b><br>Push-bildirişnomalar hali sozlanmagan.
+Push provider: - Push-provayder:
+URL: - URL:
+Client token: - Mijoz tokeni:
+User name: - Foydalanuvçi nomi:
+Authenticate - Tasdiqlaş
+Note that ntfy.sh is rate-limiting applications. It will therefore not work with applications with a larger amount of users, such as public Matrix or Mastodon instances. - Şuni yodda tutingki, ntfy.sh ilovalarga sörovlar çegarasini qöllaydi. Şu sababli u ommaviy Matrix yoki Mastodon nusxalari kabi köp foydalanuvçili ilovalar bilan işlamaydi.
+Authentication method: - Autentifikatsiya usuli:
+None - Yöq
+Password - Parol
+Token - Token
+Username: - Foydalanuvçi nomi:
+Password: - Parol:
+Token: - Token:
+Push notifications are working correctly. - Push-bildirişnomalar töğri işlamoqda.
+Push notification test failed. - Push-bildirişnoma sinovi amalga oşmadi.
+Registering with push server… - Push-serverda röyxatdan ötilmoqda…
+Sending push notification… - Push-bildirişnoma yuborilmoqda…
+Waiting to receive push notification… - Push-bildirişnomani qabul qiliş kutilmoqda…
+Test - Sinov
+Applications - Ilovalar
+Unregister application from push notifications - Ilovani push-bildirişnomalardan röyxatdan çiqariş
+Unregister Application - Ilovani röyxatdan çiqariş
+Are you sure you want to unregister '%1'? - Haqiqatan ham '%1' ni röyxatdan çiqarmoqçimisiz?

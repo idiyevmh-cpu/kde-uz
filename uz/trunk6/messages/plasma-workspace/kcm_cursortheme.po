@@ -1,0 +1,255 @@
+# translation of kcminput.po to Uzbek
+# Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_cursortheme\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 01:04+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. i18n: ectx: label, entry (cursorTheme), group (Mouse)
+#: cursorthemesettings.kcfg:9
+#, kde-format
+msgid "Name of the current pointer theme"
+msgstr "Joriy kursor mavzusining nomi"
+
+#. i18n: ectx: label, entry (cursorSize), group (Mouse)
+#: cursorthemesettings.kcfg:13
+#, kde-format
+msgid "Current pointer size"
+msgstr "Kursorning joriy ölçami"
+
+#: kcmcursortheme.cpp:372
+#, kde-format
+msgid "Unable to create a temporary file."
+msgstr "Vaqtinçalik fayl yaratib bölmadi."
+
+#: kcmcursortheme.cpp:383
+#, kde-format
+msgid "Unable to download the icon theme archive: %1"
+msgstr "Belgilar mavzusi arxivini yuklab olib bölmadi: %1"
+
+#: kcmcursortheme.cpp:397
+#, kde-format
+msgctxt "@info"
+msgid "Unable to open the icon theme archive."
+msgstr "Belgilar mavzusi arxivini oçib bölmadi."
+
+#: kcmcursortheme.cpp:417
+#, kde-format
+msgid "The file is not a valid icon theme archive."
+msgstr "Fayl yaroqli belgilar mavzusi arxivi emas."
+
+#: kcmcursortheme.cpp:424
+#, kde-format
+msgid "Failed to create 'icons' folder."
+msgstr "'icons' jildini yaratib bölmadi."
+
+#: kcmcursortheme.cpp:433
+#, kde-format
+msgid "A theme named %1 already exists in your icon theme folder. Do you want replace it with this one?"
+msgstr "Belgilar mavzusi jildingizda %1 nomli mavzu allaqaçon mavjud. Uni yangi mavzu bilan almaştirasizmi?"
+
+#: kcmcursortheme.cpp:437
+#, kde-format
+msgid "Overwrite Theme?"
+msgstr "Mavzu ustiga yozilsinmi?"
+
+#: kcmcursortheme.cpp:461
+#, kde-format
+msgid "Theme installed successfully."
+msgstr "Mavzu muvaffaqiyatli örnatildi."
+
+#. i18n: ectx: label, entry (cursorTimeout), group (BusyCursorSettings)
+#. i18n: ectx: label, entry (taskbarTimeout), group (TaskbarButtonSettings)
+#: launchfeedbacksettings.kcfg:19 launchfeedbacksettings.kcfg:33
+#, kde-format
+msgid "Timeout in seconds"
+msgstr "Kutiş vaqti (soniyalarda)"
+
+#: plasma-apply-cursortheme.cpp:37
+#, kde-format
+msgid "This tool allows you to set the mouse pointer theme for the current Plasma session, without accidentally setting it to one that is either not available, or which is already set."
+msgstr "Uşbu vosita joriy Plasma seansi uçun siçqonça kursori mavzusini tasodifan mavjud bölmagan yoki allaqaçon örnatilgan mavzuga örnatib qöymasdan belgilaş imkonini beradi."
+
+#: plasma-apply-cursortheme.cpp:41
+#, kde-format
+msgid "The name of the pointer theme you wish to set for your current Plasma session (passing a full path will only use the last part of the path)"
+msgstr "Joriy Plasma seansi uçun örnatmoqçi bölgan kursor mavzusining nomi (töliq yöl uzatilganda yölning faqat oxirgi qismi işlatiladi)"
+
+#: plasma-apply-cursortheme.cpp:42
+#, kde-format
+msgid "Show all the themes available on the system (and which is the current theme)"
+msgstr "Tizimda mavjud bölgan barça mavzularni körsatiş (va ulardan qaysi biri joriy mavzu ekanligini)"
+
+#: plasma-apply-cursortheme.cpp:43
+#, kde-format
+msgid "Use a specific size, rather than the theme default size"
+msgstr "Mavzuning standart ölçami örniga muayyan ölçamdan foydalaniş"
+
+#: plasma-apply-cursortheme.cpp:64
+#, kde-format
+msgid "The requested theme “%1” is already set as the theme for the current Plasma session."
+msgstr "Söralgan “%1” mavzusi allaqaçon joriy Plasma seansi uçun mavzu sifatida örnatilgan."
+
+#: plasma-apply-cursortheme.cpp:75
+#, kde-format
+msgid "Successfully applied the mouse pointer theme %1 to your current Plasma session"
+msgstr "%1 siçqonça kursori mavzusi joriy Plasma seansingizga muvaffaqiyatli qöllanildi"
+
+#: plasma-apply-cursortheme.cpp:77
+#, kde-format
+msgid "You have to restart the Plasma session for your newly applied mouse pointer theme to display correctly."
+msgstr "Yangi qöllanilgan siçqonça kursori mavzusi töğri körinişi uçun Plasma seansini qayta işga tuşirişingiz kerak."
+
+#: plasma-apply-cursortheme.cpp:87
+#, kde-format
+msgid "Could not find theme “%1”. The theme should be one of the following options: %2"
+msgstr "“%1” mavzusi topilmadi. Mavzu quyidagi variantlardan biri bölişi kerak: %2"
+
+#: plasma-apply-cursortheme.cpp:95
+#, kde-format
+msgid "You have the following mouse pointer themes on your system:"
+msgstr "Tizimingizda quyidagi siçqonça kursori mavzulari mavjud:"
+
+#: plasma-apply-cursortheme.cpp:100
+#, kde-format
+msgid "(Current theme for this Plasma session)"
+msgstr "(Uşbu Plasma seansi uçun joriy mavzu)"
+
+#: ui/Delegate.qml:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove pointer theme"
+msgstr "Kursor mavzusini olib taşlaş"
+
+#: ui/Delegate.qml:50
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete the active pointer theme"
+msgstr "Faol kursor mavzusini öçirib bölmaydi"
+
+#: ui/Delegate.qml:52
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cannot delete system-installed pointer themes"
+msgstr "Tizim tomonidan örnatilgan kursor mavzularini öçirib bölmaydi"
+
+#: ui/Delegate.qml:60
+#, kde-format
+msgid "Don’t delete this pointer theme"
+msgstr "Uşbu kursor mavzusini öçirmaslik"
+
+#: ui/LaunchFeedbackDialog.qml:16
+#, kde-format
+msgctxt "@title"
+msgid "Launch Feedback"
+msgstr "Işga tuşiriş indikatori"
+
+#: ui/LaunchFeedbackDialog.qml:27
+#, kde-format
+msgctxt "@info:usagetip"
+msgid "Configure the animations played while an application is launching."
+msgstr "Ilova işga tuşayotganda ijro etiladigan animatsiyalarni sozlaş."
+
+#: ui/LaunchFeedbackDialog.qml:49
+#, kde-format
+msgctxt "@label"
+msgid "Pointer feedback:"
+msgstr "Kursor indikatori:"
+
+#: ui/LaunchFeedbackDialog.qml:50
+#, kde-format
+msgctxt "@option:radio No pointer feedback when launching apps"
+msgid "None"
+msgstr "Yöq"
+
+#: ui/LaunchFeedbackDialog.qml:59
+#, kde-format
+msgctxt "@option:radio"
+msgid "Static"
+msgstr "Statik"
+
+#: ui/LaunchFeedbackDialog.qml:68
+#, kde-format
+msgctxt "@option:radio"
+msgid "Blinking"
+msgstr "Miltillovçi"
+
+#: ui/LaunchFeedbackDialog.qml:77
+#, kde-format
+msgctxt "@option:radio"
+msgid "Bouncing"
+msgstr "Sakrovçi"
+
+#: ui/LaunchFeedbackDialog.qml:92
+#, kde-format
+msgctxt "@label"
+msgid "Task Manager feedback:"
+msgstr "Vazifalar menejeri indikatori:"
+
+#: ui/LaunchFeedbackDialog.qml:94
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable animation"
+msgstr "Animatsiyani yoqiş"
+
+#: ui/LaunchFeedbackDialog.qml:113
+#, kde-format
+msgctxt "@label"
+msgid "Stop animations after:"
+msgstr "Animatsiyani töxtatiş vaqti:"
+
+#: ui/LaunchFeedbackDialog.qml:127 ui/LaunchFeedbackDialog.qml:139
+#, kde-format
+msgid "%1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "%1 soniya"
+msgstr[1] "%1 soniya"
+
+#: ui/main.qml:106 ui/main.qml:144
+#, kde-format
+msgid "Size: %1"
+msgstr "Ölçami: %1"
+
+#: ui/main.qml:153
+#, kde-format
+msgctxt "@action:button"
+msgid "&Configure Launch Feedback…"
+msgstr "&Işga tuşiriş indikatorini sozlaş…"
+
+#: ui/main.qml:168
+#, kde-format
+msgid "&Install from File…"
+msgstr "&Fayldan örnatiş…"
+
+#: ui/main.qml:174
+#, kde-format
+msgid "&Get New…"
+msgstr "&Yangisini oliş…"
+
+#: ui/main.qml:188
+#, kde-format
+msgid "Open Theme"
+msgstr "Mavzuni oçiş"
+
+#: ui/main.qml:190
+#, kde-format
+msgid "Pointer Theme Files (*.tar.gz *.tar.bz2)"
+msgstr "Kursor mavzusi fayllari (*.tar.gz *.tar.bz2)"
+
+#: xcursor/xcursortheme.cpp:56
+#, kde-format
+msgctxt "@info The argument is the list of available sizes (in pixel). Example: 'Available sizes: 24' or 'Available sizes: 24, 36, 48'"
+msgid "(Available sizes: %1)"
+msgstr "(Mavjud ölçamlar: %1)"

@@ -1,0 +1,82 @@
+# translation of libkdepim.po to Uzbek
+# Copyright (C) 2003, 2004, 2006 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: libkdepim6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-07 00:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: multiplyingline/multiplyinglineview_p.cpp:63
+#, kde-format
+msgid "We can not add more recipients. We have reached maximum recipients"
+msgstr "Boşqa qabul qiluvçilarni qöşa olmaymiz. Maksimal qabul qiluvçilar soniga yetildi"
+
+#: progresswidget/progressdialog.cpp:226 progresswidget/statusbarprogresswidget.cpp:73
+#, kde-format
+msgctxt "Percent value; %p is the value, % is the percent sign"
+msgid "%p%"
+msgstr "%p%"
+
+#: progresswidget/progressdialog.cpp:233
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cancel this operation."
+msgstr "Bu amalni bekor qiliş."
+
+#: progresswidget/progressmanager.cpp:111
+#, kde-format
+msgid "Aborting…"
+msgstr "Bekor qilinmoqda…"
+
+#: progresswidget/ssllabel.cpp:40
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Connection is encrypted"
+msgstr "Ulaniş şifrlangan"
+
+#: progresswidget/ssllabel.cpp:45
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Connection is unencrypted"
+msgstr "Ulaniş şifrlanmagan"
+
+#: progresswidget/statusbarprogresswidget.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open detailed progress dialog"
+msgstr "Batafsil jarayon muloqot oynasini oçiş"
+
+#: progresswidget/statusbarprogresswidget.cpp:271
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show detailed progress window"
+msgstr "Batafsil jarayon oynasini körsatiş"
+
+#: progresswidget/statusbarprogresswidget.cpp:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide detailed progress window"
+msgstr "Batafsil jarayon oynasini yaşiriş"
+
+#: widgets/kwidgetlister.cpp:93
+#, kde-format
+msgctxt "more widgets"
+msgid "More"
+msgstr "Köproq"
+
+#: widgets/kwidgetlister.cpp:98
+#, kde-format
+msgctxt "fewer widgets"
+msgid "Fewer"
+msgstr "Kamroq"

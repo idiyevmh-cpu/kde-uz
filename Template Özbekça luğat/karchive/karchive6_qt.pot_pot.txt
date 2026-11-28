@@ -1,0 +1,95 @@
+Source text - Tarjima text
+Could not get underlying device - Asosiy qurilmani olib bölmadi
+Read header failed - Sarlavhani öqiş amalga oşmadi
+Check signature failed - Imzoni tekşiriş amalga oşmadi
+Bad CRC - Notöğri CRC
+Next header size is too big - Keyingi sarlavha ölçami juda katta
+Next header size is less than zero - Keyingi sarlavha ölçami noldan kiçik
+Failed read next header size; should read %1, read %2 - Keyingi sarlavha ölçamini öqib bölmadi; %1 öqilişi kerak edi, %2 öqildi
+Bad next header CRC - Keyingi sarlavha CRC si notöğri
+Error in header - Sarlavhada xatolik
+Password needed for this archive - Bu arxiv uçun parol kerak
+Wrong header type - Sarlavha turi notöğri
+Not implemented - Amalga oşirilmagan
+Error while reading main streams information - Asosiy oqimlar maʼlumotini öqişda xatolik
+Error while reading header - Sarlavhani öqişda xatolik
+Archive has %1 files which is more than the supported amount (%2) - Arxivda %1 ta fayl bor, bu qöllab-quvvatlanadigan miqdordan (%2) köp
+Error reading modification time - Özgarış vaqtini öqişda xatolik
+Error reading MTime - MTime ni öqişda xatolik
+Invalid - Yaroqsiz
+Read size failed (checkRecordsSize: %1, d->pos - ppp: %2, size: %3) - Ölçamni öqiş amalga oşmadi (checkRecordsSize: %1, d->pos - ppp: %2, size: %3)
+contents - tarkib
+Write error - Yoziş xatoligi
+Failed while encoding header - Sarlavhani kodlaşda xatolik
+No file currently selected - Hozirda heç qanday fayl tanlanmagan
+Application error: 7-Zip file must be open before being written into - Ilova xatoligi: yozişdan oldin 7-Zip fayli oçiq bölişi kerak
+Application error: attempted to write into non-writable 7-Zip file - Ilova xatoligi: yozib bölmaydigan 7-Zip fayliga yozişga urinildi
+Cannot write to AR file - AR fayliga yozib bölmaydi
+Unsupported mode %1 - Qöllab-quvvatlanmaydigan rejim: %1
+Invalid main magic - Asosiy sehrli son (magic) notöğri
+Invalid magic - Sehrli son (magic) notöğri
+Invalid size - Ölçam notöğri
+Invalid longfilename reference - Uzoq fayl nomi havolasi notöğri
+Invalid longfilename position reference - Uzoq fayl nomi pozitsiyasi havolasi notöğri
+No filename or device was specified - Fayl nomi yoki qurilma körsatilmagan
+Could not open device in mode %1 - Qurilmani %1 rejimida oçib bölmadi
+QSaveFile creation for %1 failed: %2 - %1 uçun QSaveFile yaratiş amalga oşmadi: %2
+Unsupported mode %1 - Qöllab-quvvatlanmaydigan rejim: %1
+Archive already closed - Arxiv allaqaçon yopilgan
+%1 doesn't exist or is not a regular file. - %1 mavjud emas yoki oddiy fayl emas.
+Failed accessing the file %1 for adding to the archive. The error was: %2 - Arxivga qöşiş uçun %1 fayliga kirib bölmadi. Xatolik: %2
+Couldn't open file %1: %2 - %1 faylini oçib bölmadi: %2
+Directory %1 does not exist - %1 katalogi mavjud emas
+Writing failed: %1 - Yoziş amalga oşmadi: %1
+Unknown error - Nomaʼlum xatolik
+Could not write. Partition full? - Yozib bölmadi. Qism tölib qolganmi?
+Cannot write to RCC file - RCC fayliga yozib bölmaydi
+Unsupported mode %1 - Qöllab-quvvatlanmaydigan rejim: %1
+Failed to register resource %1 under prefix %2 - %1 resursini %2 prefiksi ostida röyxatdan ötkazib bölmadi
+File %1 does not exist - %1 fayli mavjud emas
+Archive %1 is corrupt - %1 arxivi buzilgan
+Disk full - Disk tölgan
+Could not get underlying device - Asosiy qurilmani olib bölmadi
+Could not read tar header - tar sarlavhasini öqib bölmadi
+Failed to write back temp file: %1 - Vaqtinça faylni qayta yozib bölmadi: %1
+Couldn't write end of archive: %1 - Arxiv oxirini yozib bölmadi: %1
+Couldn't write alignment: %1 - Tekislaşni yozib bölmadi: %1
+Couldn't write long link: %1 - Uzoq havolani yozib bölmadi: %1
+Application error: TAR file must be open before being written into - Ilova xatoligi: yozişdan oldin TAR fayli oçiq bölişi kerak
+Application error: attempted to write into non-writable 7-Zip file - Ilova xatoligi: yozib bölmaydigan 7-Zip fayliga yozişga urinildi
+Application limitation: Can not add file larger than %1 bytes - Ilova çeklovi: %1 baytdan katta faylni qöşib bölmaydi
+Failed to write header: %1 - Sarlavhani yozib bölmadi: %1
+Application error: attempted to write into non-writable TAR file - Ilova xatoligi: yozib bölmaydigan TAR fayliga yozişga urinildi
+Invalid ZIP file. Unexpected end of file. (Error code: %1) - Notöğri ZIP fayli. Faylning kutilmagan oxiri. (Xatolik kodi: %1)
+Invalid ZIP file. Negative name length - Notöğri ZIP fayli. Nom uzunligi manfiy
+Invalid ZIP file. Name not completely read (#2) - Notöğri ZIP fayli. Nom töliq öqilmadi (#2)
+Invalid ZIP File. Broken ExtraField. - Notöğri ZIP fayli. ExtraField buzilgan.
+Could not seek to next header token - Keyingi sarlavha tokeniga ötib bölmadi
+Invalid ZIP file. Unexpected end of file. (#5) - Notöğri ZIP fayli. Faylning kutilmagan oxiri. (#5)
+Could not seek to file compressed size - Faylning siqilgan ölçamiga ötib bölmadi
+Invalid ZIP file. Unexpected end of file. (#1) - Notöğri ZIP fayli. Faylning kutilmagan oxiri. (#1)
+Invalid ZIP file, central entry too short (not long enough for valid entry) - Notöğri ZIP fayli, markaziy yozuv juda qisqa (yaroqli yozuv uçun yetarliça uzun emas)
+Invalid ZIP file, file path name length is zero - Notöğri ZIP fayli, fayl yöli nomi uzunligi nolga teng
+Invalid ZIP file, unable to read %1 + %2 bytes for filename and extra data at offset %3 - Notöğri ZIP fayli, %3 siljişda fayl nomi va qöşimça maʼlumotlar uçun %1 + %2 baytni öqib bölmadi
+Invalid ZIP file, inconsistent Local Header Offset in Central Directory at %1 - Notöğri ZIP fayli, %1 da markaziy katalogdagi mahalliy sarlavha siljişi mos emas
+Invalid ZIP file, found empty entry name - Notöğri ZIP fayli, böş yozuv nomi topildi
+File %1 is in folder %2, but %3 is actually a file. - %1 fayli %2 jildida, ammo %3 aslida fayldir.
+Could not seek to next entry - Keyingi yozuvga ötib bölmadi
+Not a ZIP file, no Local File Header found. - ZIP fayl emas, mahalliy fayl sarlavhasi topilmadi.
+Invalid ZIP file. Unrecognized header at offset %1 - Notöğri ZIP fayli. %1 siljişda tanilmagan sarlavha
+Could not seek to next file header: %1 - Keyingi fayl sarlavhasiga ötib bölmadi: %1
+Could not write file header: %1 - Fayl sarlavhasini yozib bölmadi: %1
+Could not seek to Zip64 extra field: %1 - Zip64 qöşimça maydoniga ötib bölmadi: %1
+Could not write Zip64 compressed size: %1 - Zip64 siqilgan ölçamini yozib bölmadi: %1
+Could not write Zip64 EOCD record: %1 - Zip64 EOCD yozuvini yozib bölmadi: %1
+Could not write Zip64 EOCD locator: %1 - Zip64 EOCD lokatorini yozib bölmadi: %1
+Could not write central dir record: %1 - Markaziy katalog yozuvini yozib bölmadi: %1
+Application error: ZIP file must be open before being written into - Ilova xatoligi: yozişdan oldin ZIP fayli oçiq bölişi kerak
+Application error: attempted to write into non-writable ZIP file - Ilova xatoligi: yozib bölmaydigan ZIP fayliga yozişga urinildi
+Cannot create a device. Disk full? - Qurilma yaratib bölmadi. Disk tölganmi?
+Cannot seek in ZIP file. Disk full? - ZIP faylida siljib bölmadi. Disk tölganmi?
+Could not write to the archive. Disk full? - Arxivga yozib bölmadi. Disk tölganmi?
+Could not open compression device: %1 - Siqiş qurilmasini oçib bölmadi: %1
+No file or device - Fayl yoki qurilma yöq
+Error writing data chunk: %1 - Maʼlumot bölagini yozişda xatolik: %1
+Error writing data: %1 - Maʼlumotlarni yozişda xatolik: %1

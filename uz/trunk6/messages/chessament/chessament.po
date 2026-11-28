@@ -1,0 +1,1466 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: chessament\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-15 01:02+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: byesmodel.cpp:85
+#, kde-format
+msgctxt "Pieces Color · Player Name"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+#: controller.cpp:200
+#, kde-format
+msgid "Couldn’t export tournament."
+msgstr "Turnirni eksport qilib bölmadi."
+
+#: documents.cpp:23
+#, kde-format
+msgctxt "@title"
+msgid "Starting Rank"
+msgstr "Boşlanğiç reyting"
+
+#: documents.cpp:62
+#, kde-format
+msgctxt "@title %1 is a number"
+msgid "Round %1 Pairings"
+msgid_plural "Round %1 Pairings"
+msgstr[0] "%1-tur juftliklari"
+msgstr[1] "%1-tur juftliklari"
+
+#: documents.cpp:103
+#, kde-format
+msgctxt "@title"
+msgid "Standings After Round %1"
+msgid_plural "Standings After Round %1"
+msgstr[0] "%1-turdan keyingi jadval"
+msgstr[1] "%1-turdan keyingi jadval"
+
+#: documents.cpp:105
+#, kde-format
+msgctxt "@title"
+msgid "Provisional Standings After Round %1"
+msgid_plural "Provisional Standings After Round %1"
+msgstr[0] "%1-turdan keyingi dastlabki jadval"
+msgstr[1] "%1-turdan keyingi dastlabki jadval"
+
+#: documents.cpp:109
+#, kde-format
+msgctxt "@title"
+msgid "Final Standings"
+msgstr "Yakuniy natijalar"
+
+#: documents.cpp:111
+#, kde-format
+msgctxt "@title"
+msgid "Provisional Final Standings"
+msgstr "Dastlabki yakuniy jadval"
+
+#: main.cpp:59
+#, kde-format
+msgid "© 2024–2026 Manuel Alcaraz Zambrano"
+msgstr "© 2024–2026 Manuel Alcaraz Zambrano"
+
+#: main.cpp:61
+#, kde-format
+msgctxt "@info:credit"
+msgid "Manuel Alcaraz Zambrano"
+msgstr "Manuel Alcaraz Zambrano"
+
+#: main.cpp:62
+#, kde-format
+msgctxt "@info:credit"
+msgid "Author & Maintainer"
+msgstr "Muallif va saqlovçi"
+
+#: main.cpp:65
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: main.cpp:65
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: main.cpp:67
+#, kde-format
+msgid "Swiss-system chess tournament pairing engine."
+msgstr "Şveysarça tizimdagi şaxmat turniri juftlaş dvigateli."
+
+#: main.cpp:78
+#, kde-format
+msgctxt "Command line option description"
+msgid "Import Tournament Report File."
+msgstr "Turnir hisoboti faylini import qiliş."
+
+#: main.cpp:81
+#, kde-format
+msgctxt "@info:shell Command line option description"
+msgid "Event to open."
+msgstr "Oçiladigan tadbir."
+
+#: main.cpp:100
+#, kde-format
+msgctxt "@info:shell"
+msgid "Error: Can’t open an event when importing a TRF"
+msgstr "Xato: TRF import qilinayotganda tadbirni oçib bölmaydi"
+
+#: main.cpp:109
+#, kde-format
+msgctxt "@info:shell"
+msgid "Error: Can’t open more than one event"
+msgstr "Xato: Birdan ortiq tadbirni oçib bölmaydi"
+
+#: pairingmodel.cpp:108
+#, kde-format
+msgctxt "@title:column Board Number"
+msgid "Board"
+msgstr "Taxta"
+
+#: pairingmodel.cpp:110
+#, kde-format
+msgctxt "@title:column White Player Starting Rank Number"
+msgid "№"
+msgstr "№"
+
+#: pairingmodel.cpp:112
+#, kde-format
+msgctxt "@title:column Name of the White Player"
+msgid "White Player"
+msgstr "Oq donalar öyinçisi"
+
+#: pairingmodel.cpp:114
+#, kde-format
+msgctxt "@title:column Game Result"
+msgid "Result"
+msgstr "Natija"
+
+#: pairingmodel.cpp:116
+#, kde-format
+msgctxt "@title:column Name of the Black Player"
+msgid "Black Player"
+msgstr "Qora donalar öyinçisi"
+
+#: pairingmodel.cpp:118
+#, kde-format
+msgctxt "@title:column Black Player Starting Rank Number"
+msgid "№"
+msgstr "№"
+
+#: playersmodel.cpp:218 standingsmodel.cpp:94
+#, kde-format
+msgctxt "@title:column Player Starting Rank Number"
+msgid "№"
+msgstr "№"
+
+#: playersmodel.cpp:220 standingsmodel.cpp:96
+#, kde-format
+msgctxt "@title:column Player Title"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: playersmodel.cpp:222 standingsmodel.cpp:98
+#, kde-format
+msgctxt "@title:column Player Name"
+msgid "Name"
+msgstr "Nomi"
+
+#: playersmodel.cpp:224
+#, kde-format
+msgctxt "@title:column Player Rating"
+msgid "Rating"
+msgstr "Baho böyiça"
+
+#: playersmodel.cpp:226
+#, kde-format
+msgctxt "@title:column Player National Rating"
+msgid "National Rating"
+msgstr "Milliy reyting"
+
+#: playersmodel.cpp:228
+#, kde-format
+msgctxt "@title:column"
+msgid "Player ID"
+msgstr "Öyinçi ID si"
+
+#: playersmodel.cpp:230
+#, kde-format
+msgctxt "@title:column Player National ID"
+msgid "National ID"
+msgstr "Milliy ID"
+
+#: playersmodel.cpp:232
+#, kde-format
+msgctxt "@title:column"
+msgid "Birth date"
+msgstr "Tuğilgan sana"
+
+#: playersmodel.cpp:234
+#, kde-format
+msgctxt "@title:column Player Federation"
+msgid "Federation"
+msgstr "Federatsiya"
+
+#: playersmodel.cpp:236
+#, kde-format
+msgctxt "@title:column Player Origin"
+msgid "Origin"
+msgstr "Kelib çiqişi"
+
+#: playersmodel.cpp:238
+#, kde-format
+msgctxt "@title:column Player Gender"
+msgid "Gender"
+msgstr "Jinsi"
+
+#: qml/AddPlayerDialog.qml:19
+msgctxt "@title:window"
+msgid "Add player"
+msgstr "Öyinçi qöşiş"
+
+#: qml/AddPlayerDialog.qml:48
+msgctxt "@label:textbox"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: qml/AddPlayerDialog.qml:55
+msgctxt "@label:textbox"
+msgid "Name"
+msgstr "Nomi"
+
+#: qml/AddPlayerDialog.qml:96
+msgctxt "@label:textbox"
+msgid "Rating"
+msgstr "Baho böyiça"
+
+#: qml/AddPlayerDialog.qml:103
+msgctxt "@label:textbox"
+msgid "National rating"
+msgstr "Milliy reyting"
+
+#: qml/AddPlayerDialog.qml:110
+msgctxt "@label:textbox"
+msgid "Player ID"
+msgstr "Öyinçi ID si"
+
+#: qml/AddPlayerDialog.qml:111 qml/AddPlayerDialog.qml:117
+#: qml/AddPlayerDialog.qml:123 qml/AddPlayerDialog.qml:129
+#: qml/AddPlayerDialog.qml:135 qml/AddPlayerDialog.qml:141
+msgid "Optional"
+msgstr "Ixtiyoriy"
+
+#: qml/AddPlayerDialog.qml:116
+msgctxt "@label:textbox Player National ID"
+msgid "National ID"
+msgstr "Milliy ID"
+
+#: qml/AddPlayerDialog.qml:122
+msgctxt "@label:textbox"
+msgid "Birth date"
+msgstr "Tuğilgan sana"
+
+#: qml/AddPlayerDialog.qml:128 tournament/qml/SettingsInformationPage.qml:44
+msgctxt "@label:textbox"
+msgid "Federation"
+msgstr "Federatsiya"
+
+#: qml/AddPlayerDialog.qml:134
+msgctxt "@label:textbox"
+msgid "Origin"
+msgstr "Kelib çiqişi"
+
+#: qml/AddPlayerDialog.qml:140
+msgctxt "@label:textbox Player Gender"
+msgid "Gender"
+msgstr "Jinsi"
+
+#: qml/ChessamentActions.qml:18
+msgctxt "@title"
+msgid "Chessament"
+msgstr "Chessament"
+
+#: qml/ChessamentActions.qml:24
+msgctxt "@action:inmenu"
+msgid "New tournament…"
+msgstr "Yangi turnir…"
+
+#: qml/ChessamentActions.qml:39
+msgctxt "@action:inmenu"
+msgid "Import tournament report…"
+msgstr "Turnir hisobotini import qiliş…"
+
+#: qml/ChessamentActions.qml:46
+msgctxt "@action:inmenu"
+msgid "Export tournament report…"
+msgstr "Turnir hisobotini eksport qiliş…"
+
+#: qml/ChessamentActions.qml:52 qml/components/MenuBar.qml:118
+msgctxt "@title:menu"
+msgid "Tournament"
+msgstr "Turnir"
+
+#: qml/ChessamentActions.qml:58
+msgctxt "@action:intoolbar"
+msgid "Add Player…"
+msgstr "Öyinçi qöşiş…"
+
+#: qml/ChessamentActions.qml:65
+msgctxt "@action:intoolbar"
+msgid "Print…"
+msgstr "Çop etiş…"
+
+#: qml/ChessamentActions.qml:72
+msgctxt "@action Update players ratings"
+msgid "Update ratings…"
+msgstr "Reytinglarni yangilaş…"
+
+#: qml/ChessamentActions.qml:78
+msgctxt "@title:menu"
+msgid "Pairings"
+msgstr "Juftliklar"
+
+#: qml/ChessamentActions.qml:83
+msgctxt "@option:check"
+msgid "Hide finished games"
+msgstr "Yakunlangan öyinlarni yaşiriş"
+
+#: qml/ChessamentActions.qml:90 qml/components/MenuBar.qml:146
+msgctxt "@title:menu"
+msgid "Help"
+msgstr "Yordam"
+
+#: qml/components/ArbiterDelegate.qml:34
+msgctxt "@item:inlistbox Chief Arbiter"
+msgid "Chief"
+msgstr "Boş hakam"
+
+#: qml/components/ArbiterDelegate.qml:38
+msgctxt "@item:inlistbox Deputy Chief Arbiter"
+msgid "Deputy Chief"
+msgstr "Boş hakam örinbosari"
+
+#: qml/components/ArbiterDelegate.qml:42
+msgctxt "@item:inlistbox"
+msgid "Arbiter"
+msgstr "Hakam"
+
+#: qml/components/ArbiterDelegate.qml:53
+msgctxt "@info:placeholder Arbiter's Title"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: qml/components/ArbiterDelegate.qml:60
+msgctxt "@info:placeholder Arbiter's Name"
+msgid "Name"
+msgstr "Nomi"
+
+#: qml/components/ArbiterDelegate.qml:67
+msgctxt "@info:placeholder Arbiter's ID"
+msgid "ID"
+msgstr "ID"
+
+#: qml/components/ArbiterDelegate.qml:72 qml/components/ArbiterDelegate.qml:78
+msgctxt "@action:button"
+msgid "Delete Arbiter"
+msgstr "Hakamni öçiriş"
+
+#: qml/components/MenuBar.qml:29
+msgctxt "@title:menu"
+msgid "File"
+msgstr "Fayl"
+
+#: qml/components/MenuBar.qml:49 qml/components/MenuBar.qml:64
+#: qml/NewTournamentDialog.qml:51
+msgctxt "@label:listbox"
+msgid "Chessament event (*.chessament)"
+msgstr "Chessament tadbiri (*.chessament)"
+
+#: qml/components/MenuBar.qml:77 qml/components/MenuBar.qml:92
+msgctxt "@label:listbox"
+msgid "TRF files (*.trf *.txt)"
+msgstr "TRF fayllari (*.trf *.txt)"
+
+#: qml/components/MenuBar.qml:109
+msgctxt "@title:menu"
+msgid "View"
+msgstr "Köriniş"
+
+#: qml/components/MenuBar.qml:132
+msgctxt "@title:menu"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/components/TiebreakDelegate.qml:33
+#: qml/components/TiebreakDelegate.qml:38
+msgctxt "@action:button"
+msgid "Configure tiebreak"
+msgstr "Tay-breykni moslaş"
+
+#: qml/components/TiebreakDelegate.qml:54
+msgctxt "@action:button Move tiebreak up"
+msgid "Move Up"
+msgstr "Yuqoriga köçiriş"
+
+#: qml/components/TiebreakDelegate.qml:59
+msgctxt "@action:button Move tiebreak up"
+msgid "Move up"
+msgstr "Yuqoriga köçiriş"
+
+#: qml/components/TiebreakDelegate.qml:66
+msgctxt "@action:button Move tiebreak down"
+msgid "Move Down"
+msgstr "Oynani joyidan köçiriş"
+
+#: qml/components/TiebreakDelegate.qml:71
+msgctxt "@action:button Move tiebreak down"
+msgid "Move down"
+msgstr "Pastga köçiriş"
+
+#: qml/components/TiebreakDelegate.qml:78
+msgctxt "@action:button"
+msgid "Delete Tiebreak"
+msgstr "Tay-breykni öçiriş"
+
+#: qml/components/TiebreakDelegate.qml:83
+msgctxt "@action:button"
+msgid "Delete tiebreak"
+msgstr "Tay-breykni öçiriş"
+
+#: qml/components/TimeControlDelegate.qml:37
+msgctxt "@label:textbox Number of moves"
+msgid "Moves"
+msgstr "Yurişlar"
+
+#: qml/components/TimeControlDelegate.qml:51
+msgctxt "@label:textbox Time control period time"
+msgid "Time (minutes)"
+msgstr "Vaqt (daqiqa)"
+
+#: qml/components/TimeControlDelegate.qml:65
+msgctxt "@label:textbox Time control period increment (per second)"
+msgid "Increment (seconds)"
+msgstr "Qöşiliş (soniya)"
+
+#: qml/components/TimeControlDelegate.qml:77
+msgctxt "@action:button Delete time control period"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/DeletePairingsDialog.qml:17
+msgctxt "@title"
+msgid "Remove pairings"
+msgstr "Juftliklarni olib taşlaş"
+
+#: qml/DeletePairingsDialog.qml:25
+msgctxt "@action:check"
+msgid "Keep byes"
+msgstr "Böş öyinlarni (bye) saqlaş"
+
+#: qml/DeletePairingsDialog.qml:33
+msgctxt "@action:button Remove pairings"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/DeletePlayerDialog.qml:19
+msgctxt "@title"
+msgid "Delete Player"
+msgstr "Öyinçini öçiriş"
+
+#: qml/DeletePlayerDialog.qml:20
+msgctxt "@label"
+msgid "Permanently delete player “%1”?"
+msgstr "“%1” öyinçisini butunlay öçirişni istaysizmi?"
+
+#: qml/DeletePlayerDialog.qml:26
+msgctxt "@action:button Delete Player"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/Main.qml:20
+msgctxt "@title:window"
+msgid "%1 — Chessament"
+msgstr "%1 — Chessament"
+
+#: qml/Main.qml:20
+msgctxt "@title:window"
+msgid "Chessament"
+msgstr "Chessament"
+
+#: qml/Main.qml:56 settings/AddRatingListDialog.qml:61
+msgctxt "@title"
+msgid "Error"
+msgstr "Xato"
+
+#: qml/NewTournamentDialog.qml:17
+msgctxt "@title"
+msgid "New tournament"
+msgstr "Yangi turnir"
+
+#: qml/NewTournamentDialog.qml:30
+msgctxt "@label:textbox tournament name"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: qml/NewTournamentDialog.qml:34
+msgctxt "@label"
+msgid "Format"
+msgstr "Format qiliş"
+
+#: qml/NewTournamentDialog.qml:35
+msgctxt "@label"
+msgid "Swiss system"
+msgstr "Şveysarça tizim"
+
+#: qml/NewTournamentDialog.qml:40
+msgctxt "@label"
+msgid "Number of rounds"
+msgstr "Turlar soni"
+
+#: qml/PairingsPage.qml:51 qml/PlayersPage.qml:47 qml/StandingsPage.qml:54
+msgctxt "@label:listbox"
+msgid "PDF document (*.pdf)"
+msgstr "PDF hujjati (*.pdf)"
+
+#: qml/PairingsPage.qml:76 qml/PlayersPage.qml:141 qml/StandingsPage.qml:69
+msgctxt "@action:intoolbar"
+msgid "Export as PDF…"
+msgstr "PDF sifatida eksport qiliş…"
+
+#: qml/PairingsPage.qml:86 qml/PairingsPage.qml:91
+msgid "Round %1"
+msgid_plural "Round %1"
+msgstr[0] "%1-tur"
+msgstr[1] "%1-tur"
+
+#: qml/PairingsPage.qml:103
+msgctxt "@action:intoolbar"
+msgid "Remove pairings of this and following rounds…"
+msgstr "Uşbu va keyingi turlar juftliklarini olib taşlaş…"
+
+#: qml/PairingsPage.qml:117
+msgctxt "@info"
+msgid "The tournament hasn’t started yet."
+msgstr "Turnir hali boşlanmagan."
+
+#: qml/PairingsPage.qml:117
+msgctxt "@info"
+msgid "Round %1 has finished."
+msgid_plural "Round %1 has finished."
+msgstr[0] "%1-tur yakunlandi."
+msgstr[1] "%1-tur yakunlandi."
+
+#: qml/PairingsPage.qml:121
+msgctxt "@action:button"
+msgid "Pair Round %1…"
+msgid_plural "Pair Round %1…"
+msgstr[0] "%1-turni juftlaş…"
+msgstr[1] "%1-turni juftlaş…"
+
+#: qml/PairingsPage.qml:165
+msgctxt "@info:placeholder"
+msgid "No pairings for Round %1 yet"
+msgid_plural "No pairings for Round %1 yet"
+msgstr[0] "%1-tur uçun hali juftliklar yöq"
+msgstr[1] "%1-tur uçun hali juftliklar yöq"
+
+#: qml/PairingsPage.qml:167
+msgctxt "@info:placeholder"
+msgid "All games of Round %1 have finished"
+msgid_plural "All games of Round %1 have finished"
+msgstr[0] "%1-turning barça öyinlari yakunlandi"
+msgstr[1] "%1-turning barça öyinlari yakunlandi"
+
+#: qml/PairRoundDialog.qml:21
+msgctxt "@title %1 is a number >= 1"
+msgid "Pair Round %1"
+msgid_plural "Pair Round %1"
+msgstr[0] "%1-turni juftlaş"
+msgstr[1] "%1-turni juftlaş"
+
+#: qml/PairRoundDialog.qml:29
+msgctxt "@info"
+msgid "All players will be paired."
+msgstr "Barça öyinçilar juftlanadi."
+
+#: qml/PairRoundDialog.qml:29
+msgctxt "@info %1 is a number"
+msgid "The following player won’t be paired: %2"
+msgid_plural "The following %1 players won’t be paired: %2"
+msgstr[0] "Quyidagi öyinçi juftlanmaydi: %2"
+msgstr[1] "Quyidagi %1 ta öyinçi juftlanmaydi: %2"
+
+#: qml/PairRoundDialog.qml:39
+msgctxt "@option:check"
+msgid "Sort players"
+msgstr "Öyinçilarni saralaş"
+
+#: qml/PairRoundDialog.qml:46
+msgctxt "@label:listbox"
+msgid "First player color:"
+msgstr "Birinçi öyinçi rangi:"
+
+#: qml/PairRoundDialog.qml:54
+msgctxt "@item:inlistbox As in 'Random color'"
+msgid "Random"
+msgstr "Tasodifiy"
+
+#: qml/PairRoundDialog.qml:58 tournament/pairing.h:78
+#, kde-format
+msgctxt "@item:inlistbox As in 'White pieces'"
+msgid "White"
+msgstr "Oq"
+
+#: qml/PairRoundDialog.qml:62 tournament/pairing.h:80
+#, kde-format
+msgctxt "@item:inlistbox As in 'Black pieces'"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: qml/player/PlayerDetails.qml:17
+msgctxt "@title:window"
+msgid "Details of player “%1”"
+msgstr "“%1” öyinçisi tafsilotlari"
+
+#: qml/player/PlayerDetails.qml:22
+msgctxt "@action:button"
+msgid "Pairings"
+msgstr "Juftliklar"
+
+#: qml/player/PlayerPairingsPage.qml:21
+msgctxt "@title"
+msgid "Pairings"
+msgstr "Juftliklar"
+
+#: qml/player/PlayerPairingsPage.qml:26
+msgctxt ""
+"@action:button Removes all the voluntary byes of the player for the upcoming r"
+"ounds"
+msgid "Reinstate Player"
+msgstr "Öyinçini tiklaş"
+
+#: qml/player/PlayerPairingsPage.qml:35
+msgctxt ""
+"@action:button Sets a zero-point bye for all remaining rounds for the player"
+msgid "Retire Player"
+msgstr "Öyinçini çetlaş"
+
+#: qml/player/PlayerPairingsPage.qml:55
+msgctxt "@item:inlistbox Available to play"
+msgid "Available"
+msgstr "Mavjud"
+
+#: qml/player/PlayerPairingsPage.qml:92 tournament/qml/SettingsFormatPage.qml:45
+msgctxt "@title:group"
+msgid "Pairings"
+msgstr "Juftliklar"
+
+#: qml/player/PlayerPairingsPage.qml:117
+msgctxt "@info:label"
+msgid "Round %1"
+msgid_plural "Round %1"
+msgstr[0] "%1-tur"
+msgstr[1] "%1-tur"
+
+#: qml/PlayersPage.qml:120
+msgctxt "@action:intoolbar Open player details"
+msgid "Details…"
+msgstr "Tafsilotlar…"
+
+#: qml/PlayersPage.qml:126
+msgctxt "@action:intoolbar"
+msgid "Sort Players…"
+msgstr "Öyinçilarni saralaş…"
+
+#: qml/PlayersPage.qml:157
+msgctxt "@action:inmenu"
+msgid "Open Player Details"
+msgstr "Öyinçi tafsilotlarini oçiş"
+
+#: qml/PlayersPage.qml:163
+msgctxt "@action:inmenu"
+msgid "Delete Player…"
+msgstr "Öyinçini öçiriş…"
+
+#: qml/PlayersPage.qml:183
+msgctxt "@info:placeholder"
+msgid "No players found"
+msgstr "Öyinçilar topilmadi"
+
+#: qml/PlayersPage.qml:183
+msgctxt "@info:placeholder"
+msgid "No players yet"
+msgstr "Hali öyinçilar yöq"
+
+#: qml/PlayersPage.qml:187
+msgctxt "@action:button"
+msgid "Add Player…"
+msgstr "Öyinçi qöşiş…"
+
+#: qml/PlayersPage.qml:206
+msgctxt "@info:status Number of players"
+msgid "1 player"
+msgid_plural "%1 players"
+msgstr[0] "1 ta öyinçi"
+msgstr[1] "%1 ta öyinçi"
+
+#: qml/PlayersPage.qml:207
+msgctxt "@info:status Number of rated players"
+msgid "1 rated"
+msgid_plural "%1 rated"
+msgstr[0] "1 ta reytingli"
+msgstr[1] "%1 ta reytingli"
+
+#: qml/PlayersPage.qml:209
+msgctxt "@info:status Total number of players (Number of players rated)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/ResultsFooter.qml:103
+msgctxt "@action:intoolbar Other game results"
+msgid "Other"
+msgstr "Boşqa"
+
+#: qml/Sidebar.qml:49
+msgid "Players"
+msgstr "Öyinçilar"
+
+#: qml/Sidebar.qml:57
+msgid "Pairings"
+msgstr "Juftliklar"
+
+#: qml/Sidebar.qml:65
+msgid "Standings"
+msgstr "Natijalar"
+
+#: qml/Sidebar.qml:84
+msgctxt "@action:button"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/SortPlayersDialog.qml:18
+msgctxt "@title"
+msgid "Sort Players"
+msgstr "Öyinçilarni saralaş"
+
+#: qml/SortPlayersDialog.qml:27
+msgctxt "@info"
+msgid ""
+"Changing the initial ranking after the fourth round has been paired is not all"
+"owed in official tournaments."
+msgstr ""
+"Rasmiy turnirlarda törtinçi tur juftlangandan keyin dastlabki reytingni özgart"
+"irişga ruxsat berilmaydi."
+
+#: qml/StandingsPage.qml:82 qml/StandingsPage.qml:92
+msgctxt "@item:inlistbox"
+msgid "Final Standings"
+msgstr "Yakuniy natijalar"
+
+#: qml/StandingsPage.qml:84 qml/StandingsPage.qml:94
+msgctxt "@item:inlistbox Standings After Round %1"
+msgid "After Round %1"
+msgid_plural "After Round %1"
+msgstr[0] "%1-turdan keyin"
+msgstr[1] "%1-turdan keyin"
+
+#: qml/StandingsPage.qml:141
+msgctxt "@info:placeholder"
+msgid "No standings yet"
+msgstr "Hali jadval yöq"
+
+#: qml/UpdateRatingsDialog.qml:18
+msgctxt "@title"
+msgid "Update Ratings"
+msgstr "Reytinglarni yangilaş"
+
+#: qml/UpdateRatingsDialog.qml:26
+msgctxt "@info"
+msgid "No rating lists available."
+msgstr "Reyting röyxatlari mavjud emas."
+
+#: qml/UpdateRatingsDialog.qml:34
+msgctxt "@label:listbox"
+msgid "Choose a rating list:"
+msgstr "Reyting röyxatini tanlang:"
+
+#: qml/UpdateRatingsDialog.qml:45
+msgctxt "@action:button Update players ratings"
+msgid "Update"
+msgstr "Yangilaş"
+
+#: qml/WelcomePage.qml:19
+msgctxt "@title"
+msgid "Welcome to Chessament"
+msgstr "Chessament ga xuş kelibsiz"
+
+#: qml/WelcomePage.qml:20
+msgctxt "@info"
+msgid "Chessament is a chess tournament manager"
+msgstr "Chessament — şaxmat turnirlari boşqaruvçisi"
+
+#: searchplayersmodel.cpp:41
+#, kde-format
+msgctxt "%1 is the player's rating"
+msgid "Rating: %1"
+msgstr "Reyting: %1"
+
+#: searchplayersmodel.cpp:43
+#, kde-format
+msgctxt "%1 is the player's rating, %2 is the player's origin"
+msgid "Rating: %1 · %2"
+msgstr "Reyting: %1 · %2"
+
+#: settings/AccountsPage.qml:19
+msgctxt "@title"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: settings/AccountsPage.qml:22
+msgctxt "@title:group"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: settings/AccountsPage.qml:43
+msgctxt "@action:button"
+msgid "Logout"
+msgstr "Tizimdan çiqiş"
+
+#: settings/AccountsPage.qml:54
+msgctxt "@action:button"
+msgid "Add Account"
+msgstr "Hisob qöşiş"
+
+#: settings/AddAccountDialog.qml:16
+msgctxt "@title"
+msgid "Add Account"
+msgstr "Hisob qöşiş"
+
+#: settings/AddAccountDialog.qml:24
+msgctxt "@label:textbox"
+msgid "Server URL"
+msgstr "Server URL manzili"
+
+#: settings/AddAccountDialog.qml:35
+msgctxt "@action:button"
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: settings/AddRatingListDialog.qml:64
+msgctxt "@title:window"
+msgid "Importing Rating List"
+msgstr "Reyting röyxati import qilinmoqda"
+
+#: settings/AddRatingListDialog.qml:67
+msgctxt "@title:window"
+msgid "Rating List Imported"
+msgstr "Reyting röyxati import qilindi"
+
+#: settings/AddRatingListDialog.qml:69
+msgctxt "@title:window"
+msgid "Add Rating List"
+msgstr "Reyting röyxatini qöşiş"
+
+#: settings/AddRatingListDialog.qml:88
+msgctxt "@label:listbox"
+msgid "All Supported Files (*.zip *.xls)"
+msgstr "Barça qöllab-quvvatlanadigan fayllar (*.zip *.xls)"
+
+#: settings/AddRatingListDialog.qml:95
+msgctxt "@info:label"
+msgid "Name"
+msgstr "Nomi"
+
+#: settings/AddRatingListDialog.qml:100
+msgctxt "@info:label"
+msgid "Rating list file or URL"
+msgstr "Reyting röyxati fayli yoki URL manzili"
+
+#: settings/AddRatingListDialog.qml:103
+msgctxt "@action:button"
+msgid "Select file"
+msgstr "Faylni tanlaş"
+
+#: settings/AddRatingListDialog.qml:115
+msgctxt "@label:listbox"
+msgid "File format"
+msgstr "Fayl formati"
+
+#: settings/AddRatingListDialog.qml:119
+msgctxt "@item:inlistbox"
+msgid "International Chess Federation"
+msgstr "Xalqaro Şaxmat Federatsiyasi (FIDE)"
+
+#: settings/AddRatingListDialog.qml:123
+msgctxt "@item:inlistbox"
+msgid "Andalusian Chess Federation"
+msgstr "Andalusiya Şaxmat Federatsiyasi"
+
+#: settings/AddRatingListDialog.qml:127
+msgctxt "@item:inlistbox"
+msgid "Catalan Chess Federation"
+msgstr "Kataloniya Şaxmat Federatsiyasi"
+
+#: settings/AddRatingListDialog.qml:166
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Import qiliş"
+
+#: settings/ChessamentConfigurationView.qml:19
+msgctxt "@action:button"
+msgid "General"
+msgstr "Umumiy"
+
+#: settings/ChessamentConfigurationView.qml:25
+msgctxt "@action:button"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: settings/ChessamentConfigurationView.qml:32
+msgctxt "@action:button"
+msgid "Rating Lists"
+msgstr "Reyting röyxatlari"
+
+#: settings/DeleteRatingListDialog.qml:24
+msgctxt "@title"
+msgid "Delete Rating List"
+msgstr "Reyting röyxatini öçiriş"
+
+#: settings/DeleteRatingListDialog.qml:53
+msgctxt "@label"
+msgid "Permanently delete rating list “%1”?"
+msgstr "“%1” reyting röyxatini butunlay öçirişni istaysizmi?"
+
+#: settings/DeleteRatingListDialog.qml:62
+msgctxt "@action:button Delete Rating List"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: settings/GeneralPage.qml:14
+msgctxt "@title"
+msgid "General"
+msgstr "Umumiy"
+
+#: settings/GeneralPage.qml:17
+msgctxt "@title:group"
+msgid "General"
+msgstr "Umumiy"
+
+#: settings/GeneralPage.qml:22
+msgctxt "@option:check"
+msgid "Automatically open exported PDF files"
+msgstr "Eksport qilingan PDF fayllarini avtomatik oçiş"
+
+#: settings/GeneralPage.qml:32
+msgctxt "@title:group"
+msgid "Result Entry"
+msgstr "Natija kiritiş"
+
+#: settings/GeneralPage.qml:37
+msgctxt "@option:radio"
+msgid "Use 1-2-3 keys"
+msgstr "1-2-3 tugmalaridan foydalaniş"
+
+#: settings/GeneralPage.qml:48
+msgctxt "@option:radio"
+msgid "Use 1-5-0 keys"
+msgstr "1-5-0 tugmalaridan foydalaniş"
+
+#: settings/RatingListsPage.qml:19 settings/RatingListsPage.qml:22
+msgctxt "@title"
+msgid "Rating Lists"
+msgstr "Reyting röyxatlari"
+
+#: settings/RatingListsPage.qml:27
+msgctxt "@info:status"
+msgid "No rating lists yet."
+msgstr "Hali reyting röyxatlari yöq."
+
+#: settings/RatingListsPage.qml:47
+msgctxt "@action:button"
+msgid "Delete Rating List"
+msgstr "Reyting röyxatini öçiriş"
+
+#: settings/RatingListsPage.qml:59
+msgctxt "@action:button"
+msgid "Delete rating list"
+msgstr "Reyting röyxatini öçiriş"
+
+#: settings/RatingListsPage.qml:69
+msgctxt "@action:button"
+msgid "Add rating list"
+msgstr "Reyting röyxatini qöşiş"
+
+#: standingsmodel.cpp:92
+#, kde-format
+msgctxt "@title:column Player Ranking"
+msgid "Rank"
+msgstr "Örin"
+
+#: timecontrolmodel.cpp:38
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Blitz."
+msgstr "Vaqt nazorati: Blits."
+
+#: timecontrolmodel.cpp:40
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Rapid."
+msgstr "Vaqt nazorati: Rapid."
+
+#: timecontrolmodel.cpp:42
+#, kde-format
+msgctxt "@info"
+msgid "The time control is Standard."
+msgstr "Vaqt nazorati: Standart."
+
+#: tournament/event.cpp:166 tournament/event.cpp:175
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The file is not a <application>Chessament</application> event."
+msgstr "Fayl <application>Chessament</application> tadbiri emas."
+
+#: tournament/federations.h:175
+msgctxt "FIDE Federation"
+msgid "Scotland"
+msgstr "Şotlandiya"
+
+#: tournament/federations.h:203
+msgctxt "FIDE Federation"
+msgid "Chinese Taipei"
+msgstr "Xitoy Taypeyi"
+
+#: tournament/federations.h:217
+msgctxt "FIDE Federation"
+msgid "Wales"
+msgstr "Uels"
+
+#: tournament/pairing.h:312 tournament/pairing.h:328 tournament/pairing.h:332
+#, kde-format
+msgctxt "@item Game result: draw"
+msgid "½"
+msgstr "½"
+
+#: tournament/pairing.h:316
+#, kde-format
+msgctxt "@item Game result: win by forfeit"
+msgid "+"
+msgstr "+"
+
+#: tournament/pairing.h:318
+#, kde-format
+msgctxt "@item Game result: lost by forfeit"
+msgid "-"
+msgstr "-"
+
+#: tournament/pairing.h:321
+#, kde-format
+msgctxt ""
+"@item Game result. %1 is the points obtained, but the game is unrated. The 'U'"
+" is the initial for 'Unrated'"
+msgid "%1U"
+msgstr "%1U"
+
+#: tournament/pairing.h:325 tournament/pairing.h:329
+#, kde-format
+msgctxt ""
+"@item Game result: %1 is the points obtained, but the game is unrated. The 'U'"
+" is the initial for 'Unrated'"
+msgid "%1U"
+msgstr "%1U"
+
+#: tournament/pairing.h:333 tournament/pairing.h:337 tournament/pairing.h:341
+#, kde-format
+msgctxt "@item Game result, %1 is the points awarded for the bye"
+msgid "Bye (%1)"
+msgstr "Böş öyin (%1)"
+
+#: tournament/pairing.h:344
+#, kde-format
+msgctxt "@item Game result: pairing-allocated bye. Keep it short"
+msgid "Bye (Pairing)"
+msgstr "Böş öyin (Juftlaş)"
+
+#: tournament/pairingengine.cpp:28
+#, kde-format
+msgctxt "bbpPairings is the name of a program, should not be translated"
+msgid "The pairing engine bbpPairings could not be found. Is it installed?"
+msgstr "bbpPairings juftlaş dvigateli topilmadi. U örnatilganmi?"
+
+#: tournament/pairingengine.cpp:36
+#, kde-format
+msgid "Could not create temporary file."
+msgstr "Vaqtinçalik fayl yaratib bölmadi."
+
+#: tournament/pairingengine.cpp:61
+#, kde-format
+msgctxt "@info"
+msgid "No valid pairing exists."
+msgstr "Töğri juftlik mavjud emas."
+
+#: tournament/pairingengine.cpp:64
+#, kde-format
+msgctxt "bbpPairings is the name of a program, should not be translated"
+msgid "bbpPairings terminated with a non zero exit code: %1"
+msgstr "bbpPairings noldan farqli çiqiş kodi bilan yakunlandi: %1"
+
+#: tournament/pairingengine.cpp:81 tournament/trf/reader.cpp:243
+#, kde-format
+msgid "Invalid pairing “%1”."
+msgstr "Yaroqsiz juftlik “%1”."
+
+#: tournament/pairingengine.cpp:87 tournament/pairingengine.cpp:91
+#: tournament/pairingengine.cpp:95 tournament/pairingengine.cpp:99
+#: tournament/trf/reader.cpp:256
+#, kde-format
+msgid "Invalid player “%1” on pairing “%2”."
+msgstr "“%2” juftligida yaroqsiz “%1” öyinçisi."
+
+#: tournament/qml/AddTiebreakDialog.qml:22
+msgctxt "@title:window"
+msgid "Add Tiebreak"
+msgstr "Tay-breyk qöşiş"
+
+#: tournament/qml/SettingsCalendarPage.qml:17
+msgctxt "@title"
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: tournament/qml/SettingsCalendarPage.qml:32
+msgctxt "round number"
+msgid "Round %1"
+msgid_plural "Round %1"
+msgstr[0] "%1-tur"
+msgstr[1] "%1-tur"
+
+#: tournament/qml/SettingsDialog.qml:19
+msgctxt "@action:button"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: tournament/qml/SettingsDialog.qml:30
+msgctxt "@action:button"
+msgid "Format"
+msgstr "Format qiliş"
+
+#: tournament/qml/SettingsDialog.qml:41
+msgctxt "@action:button"
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: tournament/qml/SettingsFormatPage.qml:20
+msgctxt "@title"
+msgid "Format"
+msgstr "Format qiliş"
+
+#: tournament/qml/SettingsFormatPage.qml:23
+msgctxt "@title:group"
+msgid "Format"
+msgstr "Format qiliş"
+
+#: tournament/qml/SettingsFormatPage.qml:27
+msgid "Swiss system"
+msgstr "Şveysarça tizim"
+
+#: tournament/qml/SettingsFormatPage.qml:31
+msgid "Rounds"
+msgstr "Raundlar"
+
+#: tournament/qml/SettingsFormatPage.qml:49
+msgid "Pairing engine"
+msgstr "Juftlaş dvigateli"
+
+#: tournament/qml/SettingsFormatPage.qml:50
+msgid "bbpPairings"
+msgstr "bbpPairings"
+
+#: tournament/qml/SettingsFormatPage.qml:56
+msgctxt "@title:group"
+msgid "Time Control"
+msgstr "Vaqt nazorati"
+
+#: tournament/qml/SettingsFormatPage.qml:60
+msgctxt "@action:button Add time control period"
+msgid "Add Period"
+msgstr "Davr qöşiş"
+
+#: tournament/qml/SettingsFormatPage.qml:89
+msgctxt "@title:group"
+msgid "Tiebreaks"
+msgstr "Tay-breyklar"
+
+#: tournament/qml/SettingsFormatPage.qml:93
+msgctxt "@info:status"
+msgid "No tiebreaks set up yet."
+msgstr "Hali tay-breyklar örnatilmagan."
+
+#: tournament/qml/SettingsFormatPage.qml:120
+msgctxt "@action:button"
+msgid "Add Tiebreak"
+msgstr "Tay-breyk qöşiş"
+
+#: tournament/qml/SettingsInformationPage.qml:19
+msgctxt "@title"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: tournament/qml/SettingsInformationPage.qml:22
+msgctxt "@title:group"
+msgid "Basic details"
+msgstr "Asosiy tafsilotlar"
+
+#: tournament/qml/SettingsInformationPage.qml:27
+msgctxt "@label:textbox"
+msgid "Tournament name"
+msgstr "Turnir nomi"
+
+#: tournament/qml/SettingsInformationPage.qml:35
+msgctxt "@label:textbox"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: tournament/qml/SettingsInformationPage.qml:53
+msgctxt "@title:group"
+msgid "Arbiters"
+msgstr "Hakamlar"
+
+#: tournament/qml/SettingsInformationPage.qml:57
+msgctxt "@action:button"
+msgid "Add Arbiter"
+msgstr "Hakam qöşiş"
+
+#: tournament/qml/SettingsInformationPage.qml:64
+msgctxt "@info:status"
+msgid "No arbiters yet."
+msgstr "Hali hakamlar yöq."
+
+#: tournament/qml/TiebreakDialog.qml:18
+msgctxt "@title:window"
+msgid "Edit Tiebreak"
+msgstr "Tay-breykni tahrirlaş"
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:192
+#: tournament/ratinglists/ratinglistsmanager.cpp:226
+#, kde-format
+msgctxt "@info"
+msgid "Could not open file."
+msgstr "Faylni oçib bölmadi."
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:209
+#, kde-format
+msgctxt "@info:progress"
+msgid "Imported one player."
+msgid_plural "Imported %1 players."
+msgstr[0] "1 ta öyinçi import qilindi."
+msgstr[1] "%1 ta öyinçi import qilindi."
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:221
+#, kde-format
+msgctxt "@info"
+msgid "Could not open file: the file does not exist."
+msgstr "Faylni oçib bölmadi: fayl mavjud emas."
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:242
+#, kde-format
+msgctxt "@info:progress"
+msgid "Downloading file…"
+msgstr "Fayl yuklab olinmoqda…"
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:258
+#, kde-format
+msgctxt ""
+"@info:progress %1 & %2 are the file download progress (received / total), %3 i"
+"s the download percentage"
+msgid ""
+"Downloading file…\n"
+"%1 / %2 (%3%)"
+msgstr ""
+"Fayl yuklab olinmoqda…\n"
+"%1 / %2 (%3%)"
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:270
+#, kde-format
+msgctxt "@info"
+msgid "Could not download rating list: %1"
+msgstr "Reyting röyxatini yuklab olib bölmadi: %1"
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:282
+#, kde-format
+msgctxt "@info"
+msgid "Could not download rating list from %1 (unsupported protocol)."
+msgstr ""
+"%1 dan reyting röyxatini yuklab olib bölmadi (qöllab-quvvatlanmaydigan protoko"
+"l)."
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:298
+#, kde-format
+msgctxt "@info"
+msgid "Could not extract file."
+msgstr "Faylni ajratib olib bölmadi."
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:303
+#: tournament/ratinglists/ratinglistsmanager.cpp:308
+#: tournament/ratinglists/ratinglistsmanager.cpp:329
+#, kde-format
+msgctxt "@info"
+msgid "File format not supported."
+msgstr "Fayl formati qöllab-quvvatlanmaydi."
+
+#: tournament/ratinglists/ratinglistsmanager.cpp:519
+#, kde-format
+msgctxt "@info:progress"
+msgid "Saved 1 player."
+msgid_plural "Saved %1 players."
+msgstr[0] "1 ta öyinçi saqlandi."
+msgstr[1] "%1 ta öyinçi saqlandi."
+
+#: tournament/tiebreaks/aob.h:23 tournament/tournament.cpp:540
+#, kde-format
+msgctxt "Tiebreak"
+msgid "Average Buchholz of Opponents"
+msgstr "Raqiblarning örtaça Buxgolsi"
+
+#: tournament/tiebreaks/buchholz.h:25 tournament/tournament.cpp:516
+#, kde-format
+msgctxt "Buchholz tiebreak"
+msgid "Buchholz"
+msgstr "Buxgols"
+
+#: tournament/tiebreaks/buchholz.h:27
+#, kde-format
+msgctxt "Buchholz N tiebreak, N is a number < 0"
+msgid "Buchholz %1"
+msgid_plural "Buchholz %1"
+msgstr[0] "Buxgols %1"
+msgstr[1] "Buxgols %1"
+
+#: tournament/tiebreaks/bwg.h:22 tournament/tournament.cpp:536
+#, kde-format
+msgctxt "Tiebreak"
+msgid "Number of Games Won with Black (over the board)"
+msgstr "Qora donalar bilan yutilgan öyinlar soni (taxtada)"
+
+#: tournament/tiebreaks/dummy.h:23
+#, kde-format
+msgctxt "@info"
+msgid "Unsupported tiebreak"
+msgstr "Qöllab-quvvatlanmaydigan tay-breyk"
+
+#: tournament/tiebreaks/numberwins.h:22 tournament/tournament.cpp:520
+#, kde-format
+msgctxt "Number of Wins tiebreak"
+msgid "Number of Wins"
+msgstr "Ğalabalar soni"
+
+#: tournament/tiebreaks/playedblack.h:22 tournament/tournament.cpp:532
+#, kde-format
+msgctxt "Number of Games Played with Black (over the board) tiebreak"
+msgid "Number of Games Played with Black (over the board)"
+msgstr "Qora donalar bilan öynalgan öyinlar soni (taxtada)"
+
+#: tournament/tiebreaks/points.h:22 tournament/tiebreaks/points.h:27
+#: tournament/tournament.cpp:512
+#, kde-format
+msgctxt "Game points"
+msgid "Points"
+msgstr "Oçkolar"
+
+#: tournament/tiebreaks/progressive.h:22 tournament/tournament.cpp:544
+#, kde-format
+msgctxt "Progressive Scores tiebreak"
+msgid "Progressive"
+msgstr "Progressiv"
+
+#: tournament/tiebreaks/rep.h:22 tournament/tournament.cpp:552
+#, kde-format
+msgctxt "Tiebreak"
+msgid "Rounds one Elected to Play"
+msgstr "Öynaş uçun tanlangan turlar"
+
+#: tournament/tiebreaks/sb.cpp:15
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Exclude the lowest scores:"
+msgstr "Eng past natijalarni istisno qiliş:"
+
+#: tournament/tiebreaks/sb.cpp:36
+#, kde-format
+msgctxt "@info"
+msgid "Unsupported tiebreak option “%1”"
+msgstr "Qöllab-quvvatlanmaydigan tay-breyk parametri “%1”"
+
+#: tournament/tiebreaks/sb.h:58 tournament/tournament.cpp:548
+#, kde-format
+msgctxt "Tiebreak"
+msgid "Sonneborn-Berger"
+msgstr "Zonneborn-Berger"
+
+#: tournament/tiebreaks/sb.h:60
+#, kde-format
+msgctxt "Tiebreak modifier, N is a number < 0"
+msgid "Sonneborn-Berger %1"
+msgid_plural "Sonneborn-Berger %1"
+msgstr[0] "Zonneborn-Berger %1"
+msgstr[1] "Zonneborn-Berger %1"
+
+#: tournament/tiebreaks/won.h:23 tournament/tournament.cpp:527
+#, kde-format
+msgctxt ""
+"Number of Games Won (over the board) tiebreak. Different from the 'Number of W"
+"ins' tiebreak, which includes games won by forfeit."
+msgid "Number of Games Won (over the board)"
+msgstr "Yutilgan öyinlar soni (taxtada)"
+
+#: tournament/tournament.cpp:977
+#, kde-format
+msgid "An error ocurred while pairing the round: %1"
+msgstr "Turni juftlaşda xato yuz berdi: %1"
+
+#: tournament/tournament.cpp:1202
+#, kde-format
+msgid "Couldn’t open file"
+msgstr "Faylni oçib bölmadi"
+
+#: tournament/trf/reader.cpp:54 tournament/trf/reader.cpp:61
+#, kde-format
+msgid "Player “%1” not found."
+msgstr "“%1” öyinçisi topilmadi."
+
+#: tournament/trf/reader.cpp:67
+#, kde-format
+msgid "Unknown result on pairing “%1” with “%2”."
+msgstr "“%1” va “%2” juftligida nomaʼlum natija."
+
+#: tournament/trf/reader.cpp:189
+#, kde-format
+msgctxt "@info"
+msgid "Date “%1” is invalid."
+msgstr "“%1” sanasi yaroqsiz."
+
+#: tournament/trf/reader.cpp:263
+#, kde-format
+msgid "Unknown result “%1” on pairing “%2”."
+msgstr "“%2” juftligida nomaʼlum natija “%1”."
+
+#: tournament/trf/reader.cpp:266
+#, kde-format
+msgid "Pairing “%1” has no opponent."
+msgstr "“%1” juftligida raqib yöq."

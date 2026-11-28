@@ -1,0 +1,34 @@
+Source text - Tarjima text
+No S3 profiles configured - Heç qanday S3 profili sozlanmagan
+Add a profile to connect to an S3-compatible storage backend - S3-mos saqlovçi tizimga ulaniş uçun profil qöşing
+Add Profile… - Profil qöşiş…
+Default AWS endpoint - Standart AWS oxirgi nuqtasi
+Edit - Tahrirlaş
+Delete - Öçiriş
+Add S3 Profile - S3 profilini qöşiş
+Edit S3 Profile - S3 profilini tahrirlaş
+Add - Qöşiş
+Save - Saqlaş
+Name: - Nomi:
+e.g., My S3 Storage - masalan, Mening S3 saqlovçim
+Endpoint URL: - Oxirgi nuqta URL manzili:
+e.g., https://s3.example.com - masalan, https://s3.example.com
+Region: - Mintaqa:
+e.g., us-east-1, auto - masalan, us-east-1, auto
+Authentication - Autentifikatsiya
+AWS Profile: - AWS profili:
+Profile from ~/.aws/credentials - ~/.aws/credentials faylidagi profil
+Advanced - Qöşimça
+Use path-style S3 URLs - Yöl uslubidagi S3 URL manzillaridan foydalaniş
+Delete Profile - Profilni öçiriş
+Are you sure you want to delete the profile "%1"? - Haqiqatan ham "%1" profilini öçirmoqçimisiz?
+Invalid S3 URI, bucket name is missing from the host.<nl/>A valid S3 URI must be written in the form: <link>s3://bucket/key</link> - Notöğri S3 URI, xostda paqir (bucket) nomi yöq.<nl/>Töğri S3 URI quyidagi körinişda yozilişi kerak: <link>s3://bucket/key</link>
+Could not copy %1 to %2 - %1 ni %2 ga nusxalab bölmadi
+%1 changed while it was copied to %2. - %1 ni %2 ga nusxalaş jarayonida u özgartirildi.
+Could not find S3 buckets, please check your AWS configuration. - S3 paqirlari (buckets) topilmadi, iltimos, AWS konfiguratsiyangizni tekşiring.
+Cannot copy between different S3 profiles. Copy the file locally first. - Turli S3 profillari orasida nusxalab bölmaydi. Avval faylni mahalliy xotiraga nusxalang.
+Cannot rename between different S3 profiles. - Turli S3 profillari orasida qayta nomlab bölmaydi.
+Some source files could not be deleted after renaming. The renamed folder may still contain leftover files. - Qayta nomlangandan söng baʼzi manba fayllarini öçirib bölmadi. Qayta nomlangan jildda hali ham qoldiq fayllar bölişi mumkin.
+Could not retrieve the complete file listing. Some files may not be shown. - Töliq fayllar röyxatini olib bölmadi. Baʼzi fayllar körsatilmasligi mumkin.
+and %1 more object - va yana %1 ta obyekt
+Failed to delete %1 of %2 objects. Affected keys: %3 - %2 ta obyektdan %1 tasini öçirib bölmadi. Taʼsirlangan kalitlar: %3

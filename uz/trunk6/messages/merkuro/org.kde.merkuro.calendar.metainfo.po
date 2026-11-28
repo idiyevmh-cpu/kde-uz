@@ -1,0 +1,87 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.merkuro.calendar.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.merkuro.calendar.metainfo.xml:10
+msgid "Merkuro Calendar"
+msgstr "Merkuro taqvimi"
+
+#. (itstool) path: component/summary
+#: org.kde.merkuro.calendar.metainfo.xml:11
+msgid "Manage your tasks and events with speed and ease"
+msgstr "Vazifalar va tadbirlaringizni tez va oson boşqaring"
+
+#. (itstool) path: description/p
+#: org.kde.merkuro.calendar.metainfo.xml:18
+msgid "Merkuro Calendar is a calendar application that allows you to manage your tasks and events. Kalendar supports both local calendars as well as a multitude of online calendars: Nextcloud, Google® Calendar, Outlook®, Caldav, and many more."
+msgstr "Merkuro Calendar — vazifalar va tadbirlarni boşqariş imkonini beruvçi taqvim ilovasi. U ham mahalliy taqvimlarni, ham köplab onlayn taqvimlarni qöllab-quvvatlaydi: Nextcloud, Google® Calendar, Outlook®, CalDAV va boşqalar."
+
+#. (itstool) path: description/p
+#: org.kde.merkuro.calendar.metainfo.xml:19
+msgid "Merkuro gives you many ways to interact with your events. The month view provides an overview of the entire month; the week view presents a detailed hour-by-hour overview of your week; and the schedule view lists all of your upcoming events so that you can easily and quickly plan ahead."
+msgstr "Merkuro tadbirlar bilan işlaşning köplab usullarini taqdim etadi: oylik köriniş, soatbay haftalik köriniş va rejalaştirişni osonlaştiradigan jadval körinişi."
+
+#. (itstool) path: description/p
+#: org.kde.merkuro.calendar.metainfo.xml:20
+msgid "A tasks view is also available, making it possible for you to manage your tasks and subtasks with Merkuro's powerful tree view and its customisable filtering capabilities."
+msgstr "Vazifalar körinişi ham mavjud bölib, u Merkuro'ning kuçli daraxtsimon körinişi va sozlanadigan filtrlari yordamida vazifalar hamda kiçik vazifalarni boşqariş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.merkuro.calendar.metainfo.xml:21
+msgid "Merkuro was built with the idea to be usable on desktop, on mobile and everything in between."
+msgstr "Merkuro iş stoli, mobil qurilmalar va ular orasidagi barça qurilmalarda qulay foydalaniş ğoyasi bilan yaratilgan."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.merkuro.calendar.metainfo.xml:34
+msgid "Month View"
+msgstr "Oy körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.merkuro.calendar.metainfo.xml:38
+msgid "Week View"
+msgstr "Hafta körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.merkuro.calendar.metainfo.xml:42
+msgid "Schedule View"
+msgstr "Jadval körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.merkuro.calendar.metainfo.xml:46
+msgid "Task View"
+msgstr "Vazifa körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.merkuro.calendar.metainfo.xml:50
+msgid "Mobile"
+msgstr "Games Library - Mobil — Öyinlar kutubxonasi"
+
+#. (itstool) path: ul/li
+#: org.kde.merkuro.calendar.metainfo.xml:63
+msgid "Send invitations to attendees when creating events and choose the organizer from your mail identities."
+msgstr "Tadbirlar yaratişda iştirokçilarga taklifnomalar yuboring va poçta şaxslaringizdan taşkilotçini tanlang."
+
+#. (itstool) path: ul/li
+#: org.kde.merkuro.calendar.metainfo.xml:64
+msgid "Complete attendee names and email addresses from your contacts when editing events."
+msgstr "Tadbirlarni tahrirlaşda kontaktlaringizdan iştirokçilarning ismlari va elektron poçta manzillarini avtomatik töldiring."
+
+#. (itstool) path: ul/li
+#: org.kde.merkuro.calendar.metainfo.xml:65
+msgid "Restore location search and maps in the event editor."
+msgstr "Tadbir muharririda joylaşuv qidiruvi va xaritalarni tiklaş."

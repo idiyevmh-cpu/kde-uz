@@ -1,0 +1,51 @@
+# translation of desktop_kdesdk.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kapptemplate._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-16 00:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/application/kapptemplate.knsrc:2
+msgctxt "Name"
+msgid "Application Templates (SDK)"
+msgstr "Ilova şablonlari (SDK)"
+
+#: src/application/org.kde.kapptemplate.desktop:8
+msgctxt "GenericName"
+msgid "App Code Template Generator"
+msgstr "Ilova kodi şablonlarini yaratuvçi"
+
+#: src/application/org.kde.kapptemplate.desktop:48
+msgctxt "Name"
+msgid "KAppTemplate"
+msgstr "KAppTemplate"
+
+#: src/templates/C++/kde-frameworks6/kde-frameworks6.kdevtemplate:2
+msgctxt "Name"
+msgid "C++ KDE Frameworks"
+msgstr "C++ KDE Frameworks"
+
+#: src/templates/C++/kde-frameworks6/kde-frameworks6.kdevtemplate:45
+msgctxt "Comment"
+msgid "A KDE Frameworks 6 GUI Application in C++"
+msgstr "C++ da KDE Frameworks 6 grafik ilovasi"
+
+#: src/templates/C++/kde-frameworks6-simple/kde-frameworks6-simple.kdevtemplate:2
+msgctxt "Name"
+msgid "Minimal C++ KDE Frameworks"
+msgstr "Minimal C++ KDE Frameworks"
+
+#: src/templates/C++/kde-frameworks6-simple/kde-frameworks6-simple.kdevtemplate:46
+msgctxt "Comment"
+msgid "A very basic KDE Frameworks 6 GUI Application in C++"
+msgstr "C++ da juda oddiy KDE Frameworks 6 grafik ilovasi"

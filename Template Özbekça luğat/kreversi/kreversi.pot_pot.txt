@@ -1,0 +1,134 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Blue - Kök
+Red - Qizil
+Black - Qora
+White - Oq
+Score - Hisob
+Mean Score - Örtaça hisob
+Best Score - Eng yaxşi hisob
+Elapsed Time - Ötgan vaqt
+Best &Scores - Eng yaxşi &hisoblar
+&Players - &Öyinçilar
+Statistics - Statistika
+Histogram - Gistogramma
+View world-wide highscores - Umumjahon rekordlarini köriş
+View world-wide players - Umumjahon öyinçilarini köriş
+Highscores - Rekordlar
+Winner - Ğolib
+Won Games - Yutilgan öyinlar
+Configure Highscores - Rekordlarni sozlaş
+Main - Asosiy
+Nickname: - Taxallus:
+Comment: - Izoh:
+World-wide highscores enabled - Umumjahon rekordlari yoqilgan
+Advanced - Kengaytirilgan
+Registration Data - Röyxatdan ötiş maʼlumotlari
+Key: - Kalit:
+Remove - Olib taşlaş
+This will permanently remove your registration key. You will not be able to use the currently registered nickname anymore. - Bu röyxatdan ötiş kalitingizni butunlay olib taşlaydi. Endi hozirda röyxatdan ötgan taxallusdan foydalana olmaysiz.
+Please choose a non empty nickname. - Iltimos, böş bölmağan taxallus tanlang.
+Nickname already in use. Please choose another one - Taxallus allaqaçon işlatilmoqda. Iltimos, boşqasini tanlang
+Enter Your Nickname - Taxallusingizni kiriting
+Congratulations, you have won! - Tabriklaymiz, siz yutdingiz!
+Enter your nickname: - Taxallusingizni kiriting:
+Do not ask again. - Boşqa söramaslik.
+anonymous - anonim
+Games Count - Öyinlar soni
+Comment - Izoh
+Undefined error. - Aniqlanmagan xato.
+Missing argument(s). - Argument(lar) yetişmayapti.
+Invalid argument(s). - Yaroqsiz argument(lar).
+Unable to connect to MySQL server. - MySQL serveriga ulanib bölmadi.
+Unable to select database. - Maʼlumotlar bazasini tanlab bölmadi.
+Error on database query. - Maʼlumotlar bazasi sörövida xatolik.
+Error on database insert. - Maʼlumotlar bazasiga qöyişda xatolik.
+Nickname already registered. - Taxallus allaqaçon röyxatdan ötgan.
+Nickname not registered. - Taxallus röyxatdan ötmagan.
+Invalid key. - Yaroqsiz kalit.
+Invalid submit key. - Yaroqsiz yuboriş kaliti.
+Invalid level. - Yaroqsiz daraja.
+Invalid score. - Yaroqsiz hisob.
+Unable to contact world-wide highscore server - Umumjahon rekordlar serveri bilan boğlanib bölmadi
+Unable to open temporary file. - Vaqtinçalık faylni oçib bölmadi.
+Server URL: %1 - Server URL manzili: %1
+Message from World-Wide High Scores Server - Umumjahon rekordlar serveridan xabar
+Invalid answer from world-wide highscores server. - Umumjahon rekordlar serveridan notöğri javob.
+Raw message: %1 - Xom xabar: %1
+Invalid answer from world-wide highscores server (missing item: %1). - Umumjahon rekordlar serveridan notöğri javob (yetişmayotgan element: %1).
+all - barçasi
+Select player: - Öyinçini tanlang:
+Total: - Jami:
+Won: - Yutilgan:
+Lost: - Yutqazilgan:
+Draw: - Durang:
+Current: - Joriy:
+Max won: - Maks. yutilgan:
+Max lost: - Maks. yutqazilgan:
+Game Counts - Öyinlar soni
+Trends - Tendensiyalar
+From - Dan
+To - Gaça
+Count - Soni
+Percent - Foiz
+The speed of the animations. - Animatsiyalar tezligi.
+Whether to play competitively in contrast to casually. - Oddiy öyindan farqli ölaroq raqobatbardoş öynaş yoki öynamaslik.
+Whether to use colored chips instead of black and white ones. - Qora va oq fişkalar örniga rangli fişkalardan foydalaniş yoki foydalanmaslik.
+&View - &Köriniş
+&Settings - &Sozlamalar
+Main Toolbar - Asosiy asboblar paneli
+Red can not perform any move. It is blue turn again. - Qizil heç qanday yuriş qila olmaydi. Yana kökning navbati.
+White can not perform any move. It is black turn again. - Oq heç qanday yuriş qila olmaydi. Yana qoraning navbati.
+Blue can not perform any move. It is red turn again. - Kök heç qanday yuriş qila olmaydi. Yana qizilning navbati.
+Black can not perform any move. It is white turn again. - Qora heç qanday yuriş qila olmaydi. Yana oqning navbati.
+KReversi - KReversi
+KDE Reversi Board Game - KDE Reversi stol öyini
+(c) 1997-2000, Mario Weilguni\n(c) 2004-2006, Inge Wallin\n(c) 2006, Dmitry Suzdalev - (c) 1997-2000, Mario Weilguni\n(c) 2004-2006, Inge Wallin\n(c) 2006, Dmitry Suzdalev
+Mario Weilguni - Mario Weilguni
+Original author - Asl muallif
+Inge Wallin - Inge Wallin
+Dmitry Suzdalev - Dmitry Suzdalev
+Game rewrite for KDE4. Current maintainer. - Öyinni KDE4 uçun qayta yoziş. Joriy qöllab-quvvatlovçi.
+Simon Hürlimann - Simon Hürlimann
+Action refactoring - Amallarni refaktoring qiliş
+Mats Luthman - Mats Luthman
+Game engine, ported from his JAVA applet. - Öyin dvigateli, uning JAVA apletidan port qilingan.
+Arne Klaassen - Arne Klaassen
+Original raytraced chips. - Asl reytrasingli fişkalar.
+Mauricio Piacentini - Mauricio Piacentini
+Vector chips and background for KDE4. - KDE4 uçun vektorli fişkalar va orqa fon.
+Brian Croom - Brian Croom
+Port rendering code to KGameRenderer - Renderlaş kodini KGameRenderer ga port qiliş
+Denis Kuplyakov - Denis Kuplyakov
+Port rendering code to QML, redesign and a lot of improvements - Renderlaş kodini QML ga port qiliş, qayta dizayn va köplab yaxşilaşlar
+Start with demo game playing - Namoyiş öyinini öynaş bilan boşlaş
+Press start game! - Öyinni boşlaşni bosing!
+Move History - Yurişlar tarixi
+Show Last Move - Oxirgi yurişni körsatiş
+Show Legal Moves - Ruxsat etilgan yurişlarni körsatiş
+Animation Speed - Animatsiya tezligi
+Slow - Sekin
+Normal - Oddiy
+Fast - Tez
+Use Colored Chips - Rangli fişkalardan foydalaniş
+Show Move History - Yurişlar tarixini körsatiş
+Game is drawn! - Öyin durang bilan tugadi!
+You win! - Siz yutdingiz!
+You have lost! - Siz yutqazdingiz!
+%1 has won! - %1 yutdi!
+\n%1: %2 - \n%1: %2
+Game Over - Öyin tugadi
+GAME OVER - ÖYİN TUGADI
+%1: %2 - %1: %2
+%1 turn - %1-navbat
+%1's turn - %1 ning navbati
+Computer - Kompyuter
+New game - Yangi öyin
+Start Game - Öyinni boşlaş
+Let's start playing! - Qani, öynaşni boşlaymiz!
+Quit - Çiqiş
+Quit KReversi - KReversi dan çiqiş
+Name: - Ismi:
+Skill level: - Mahorat darajasi:
+VS - QARŞI

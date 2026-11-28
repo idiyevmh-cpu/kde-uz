@@ -1,0 +1,213 @@
+# translation of desktop_kdebase.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: systemsettings._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-15 00:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/kdesystemsettings.desktop:9
+msgctxt "GenericName"
+msgid "KDE System Settings"
+msgstr "KDE tizim sozlamalari"
+
+#: app/kdesystemsettings.desktop:78
+msgctxt "Name"
+msgid "KDE System Settings"
+msgstr "KDE tizim sozlamalari"
+
+#: app/kdesystemsettings.desktop:148
+msgctxt "Comment"
+msgid "Configure KDE Plasma’s behavior and appearance"
+msgstr "KDE Plasma'ning xulq-atvori va taşqi körinişini sozlaş"
+
+#: app/kdesystemsettings.desktop:205 app/systemsettings.desktop:250
+msgctxt "Keywords"
+msgid "systemsettings"
+msgstr "tizimsozlamalari;sozlamalar;"
+
+#: app/systemsettings.desktop:14
+msgctxt "GenericName"
+msgid "System Settings"
+msgstr "Tizim sozlamalari"
+
+#: app/systemsettings.desktop:103
+msgctxt "Name"
+msgid "System Settings"
+msgstr "Tizim sozlamalari"
+
+#: app/systemsettings.desktop:196
+msgctxt "Comment"
+msgid "Configure the system’s behavior and appearance"
+msgstr "Tizimning xulq-atvori va körinişini sozlaş"
+
+#: app/systemsettings.desktop:307
+msgctxt "Name"
+msgid "Global Theme"
+msgstr "Global mavzu"
+
+#: app/systemsettings.desktop:372
+msgctxt "Name"
+msgid "Users"
+msgstr "Foydalanuvçilar"
+
+#: app/systemsettings.desktop:440
+msgctxt "Name"
+msgid "Screen Locking"
+msgstr "Ekranni qulflaş"
+
+#: app/systemsettings.desktop:507
+msgctxt "Name"
+msgid "Power Management"
+msgstr "Quvvat boşqaruvi"
+
+#: app/systemsettings.desktop:594
+msgctxt "Name"
+msgid "Display Configuration"
+msgstr "Displeyni sozlaş"
+
+#: categories/hidden.desktop:6
+msgctxt "Name"
+msgid "Hidden"
+msgstr "Yaşirin"
+
+#: categories/settings-appearance.desktop:8
+msgctxt "Name"
+msgid "Appearance & Style"
+msgstr "Taşqi köriniş va uslub"
+
+#: categories/settings-appearance-font.desktop:8
+msgctxt "Name"
+msgid "Text & Fonts"
+msgstr "Matn va şriftlar"
+
+#: categories/settings-appearance-themes.desktop:9
+msgctxt "Name"
+msgid "Colors & Themes"
+msgstr "Ranglar va mavzular"
+
+#: categories/settings-applications-defaults.desktop:8
+msgctxt "Name"
+msgid "Default Applications"
+msgstr "Standart ilovalar"
+
+#: categories/settings-applications.desktop:8
+msgctxt "Name"
+msgid "Apps & Windows"
+msgstr "Ilovalar va oynalar"
+
+#: categories/settings-applications-permissions.desktop:8
+msgctxt "Name"
+msgid "Application Permissions"
+msgstr "Ilova ruxsatlari"
+
+#: categories/settings-hardware.desktop:8
+msgctxt "Name"
+msgid "Connected Devices"
+msgstr "Ulangan qurilmalar"
+
+#: categories/settings-hardware-display.desktop:8
+msgctxt "Name"
+msgid "Display & Monitor"
+msgstr "Displey va monitor"
+
+#: categories/settings-hardware-display.desktop:66
+msgctxt "Comment"
+msgid "Display Settings"
+msgstr "Displeyning moslamalari"
+
+#: categories/settings-hardware-input.desktop:8
+msgctxt "Name"
+msgid "Input & Output"
+msgstr "Kiritiş va çiqariş"
+
+#: categories/settings-hardware-input-pointing-devices.desktop:10
+msgctxt "Name"
+msgid "Mouse & Touchpad"
+msgstr "Siçqonça va sensorli panel (taçpad)"
+
+#: categories/settings-hardware-input-touchscreen.desktop:8
+msgctxt "Name"
+msgid "Touchscreen"
+msgstr "Sensorli ekran"
+
+#: categories/settings-hardware-keyboard.desktop:8
+msgctxt "Name"
+msgid "Keyboard"
+msgstr "Tugmatag"
+
+#: categories/settings-hardware-multimedia.desktop:8
+msgctxt "Name"
+msgid "Multimedia"
+msgstr "Multimedia"
+
+#: categories/settings-hardware-removable-storage.desktop:8
+msgctxt "Name"
+msgid "Disks & Cameras"
+msgstr "Disklar va kameralar"
+
+#: categories/settings-network.desktop:8
+msgctxt "Name"
+msgid "Networking"
+msgstr "Tarmoq bilan işlaş"
+
+#: categories/settings-network-networksettings.desktop:8
+msgctxt "Name"
+msgid "Wi-Fi & Internet"
+msgstr "Wi-Fi va Internet"
+
+#: categories/settings-personalization.desktop:8
+msgctxt "Name"
+msgid "Personalization"
+msgstr "Şaxsiylaştiriş"
+
+#: categories/settings-regionalsettings.desktop:8
+msgctxt "Name"
+msgid "Language & Time"
+msgstr "Til va vaqt"
+
+#: categories/settings-root-category.desktop:8
+msgctxt "Name"
+msgid "Root"
+msgstr "Root (Maʼmur)"
+
+#: categories/settings-security-privacy.desktop:8
+msgctxt "Name"
+msgid "Security & Privacy"
+msgstr "Xavfsizlik va maxfiylik"
+
+#: categories/settings-system-administration.desktop:8
+msgctxt "Name"
+msgid "System"
+msgstr "Tizim"
+
+#: categories/settings-workspace.desktop:8
+msgctxt "Name"
+msgid "Workspace"
+msgstr "Iş maydoni"
+
+#: categories/settings-workspace-search.desktop:8
+msgctxt "Name"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: categories/settings-workspace-session.desktop:8
+msgctxt "Name"
+msgid "Session"
+msgstr "Seans"
+
+#: categories/settings-workspace-windowmanagement.desktop:8
+msgctxt "Name"
+msgid "Window Management"
+msgstr "Oynalarni boşqariş"

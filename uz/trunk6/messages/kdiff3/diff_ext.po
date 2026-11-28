@@ -1,0 +1,122 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: diff_ext\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-08 00:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: diff_ext.cpp:209
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Compare with %1"
+msgstr "%1 bilan soliştiriş"
+
+#: diff_ext.cpp:210
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Merge with %1"
+msgstr "%1 bilan birlaştiriş"
+
+#: diff_ext.cpp:215
+msgctxt "Contexualmenu option"
+msgid "3-way merge with base"
+msgstr "Asos bilan 3 tomonlama birlaştiriş"
+
+#: diff_ext.cpp:218
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Save '%1' for later"
+msgstr "'%1' ni keyinroq uçun saqlaş"
+
+#: diff_ext.cpp:232
+msgctxt "Contexualmenu option"
+msgid "Compare with ..."
+msgstr "Bilan soliştiriş ..."
+
+#: diff_ext.cpp:235
+msgctxt "Contexualmenu option"
+msgid "Clear list"
+msgstr "Röyxatni tozalaş"
+
+#: diff_ext.cpp:240
+msgctxt "Contexualmenu option"
+msgid "Compare"
+msgstr "Soliştiriş"
+
+#: diff_ext.cpp:244
+msgctxt "Contexualmenu option"
+msgid "3 way comparison"
+msgstr "3 tomonlama soliştiriş"
+
+#: diff_ext.cpp:250
+msgctxt "Contexualmenu option"
+msgid "About Diff-Ext ..."
+msgstr "Diff-Ext haqida ..."
+
+#: diff_ext.cpp:322
+msgid ""
+"Diff-Ext Copyright ©2003-2006, Sergey Zorin. All rights reserved.\n"
+msgstr "Diff-Ext Mualliflik huquqi ©2003-2006, Sergey Zorin. Barça huquqlar himoyalangan.\n"
+
+#: diff_ext.cpp:323
+msgid ""
+"This software is distributable under the BSD-2-Clause license.\n"
+msgstr "Uşbu dastur BSD-2-Clause litsenziyasi ostida tarqatiladi.\n"
+
+#: diff_ext.cpp:324
+msgid ""
+"Some extensions for KDiff3 ©2006-2013 by Joachim Eibl.\n"
+msgstr "KDiff3 uçun baʼzi kengaytmalar ©2006-2013 Joachim Eibl.\n"
+
+#: diff_ext.cpp:325
+msgid ""
+"Homepage for Diff-Ext: http://diff-ext.sourceforge.net\n"
+msgstr "Diff-Ext boş sahifasi: http://diff-ext.sourceforge.net\n"
+
+#: diff_ext.cpp:326
+msgid "About Diff-Ext for KDiff3 (64 Bit)"
+msgstr "KDiff3 uçun Diff-Ext (64-bit) haqida"
+
+#: diff_ext.cpp:355
+msgctxt "Contexualmenu option"
+msgid "Compare selected files"
+msgstr "Tanlangan fayllarni soliştiriş"
+
+#: diff_ext.cpp:361 diff_ext.cpp:379
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Compare '%1' with '%2'"
+msgstr "'%1' ni '%2' bilan soliştiriş"
+
+#: diff_ext.cpp:366
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Save '%1' for later operation"
+msgstr "'%1' ni keyingi amal uçun saqlaş"
+
+#: diff_ext.cpp:425
+msgid "Could not start KDiff3. Please rerun KDiff3 installation."
+msgstr "KDiff3'ni işga tuşirib bölmadi. Iltimos, KDiff3 örnatişini qayta bajaring."
+
+#: diff_ext.cpp:426
+msgid "Command"
+msgstr "Buyruq"
+
+#: diff_ext.cpp:427
+msgid "CommandLine"
+msgstr "Buyruq satri"
+
+#: diff_ext.cpp:428
+msgid "Diff-Ext For KDiff3"
+msgstr "KDiff3 uçun Diff-Ext"

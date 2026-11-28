@@ -1,0 +1,203 @@
+# translation of desktop_kdebase.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: konsole._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: desktop/konsole.notifyrc:4
+msgctxt "Comment"
+msgid "Konsole"
+msgstr "Konsole"
+
+#: desktop/konsole.notifyrc:97
+msgctxt "Name"
+msgid "Bell in Focused Session"
+msgstr "Faol seansda tovuşli signal (qönğiroq)"
+
+#: desktop/konsole.notifyrc:150
+msgctxt "Comment"
+msgid "Bell emitted within a focused session"
+msgstr "Faol seans içida tovuşli signal berildi"
+
+#: desktop/konsole.notifyrc:206
+msgctxt "Name"
+msgid "Bell in Non-Focused Session"
+msgstr "Nofaol seansda tovuşli signal"
+
+#: desktop/konsole.notifyrc:259
+msgctxt "Comment"
+msgid "Bell emitted within a non-focused session"
+msgstr "Nofaol seans içida tovuşli signal berildi"
+
+#: desktop/konsole.notifyrc:316
+msgctxt "Name"
+msgid "Activity in Non-Focused Monitored Session"
+msgstr "Nofaol kuzatilayotgan seansdagi faollik"
+
+#: desktop/konsole.notifyrc:369
+msgctxt "Comment"
+msgid "Activity detected in a non-focused monitored session"
+msgstr "Nofaol kuzatuv seansida faollik aniqlandi"
+
+#: desktop/konsole.notifyrc:425
+msgctxt "Name"
+msgid "Activity in Monitored Session"
+msgstr "Kuzatilayotgan seansdagi faollik"
+
+#: desktop/konsole.notifyrc:507
+msgctxt "Comment"
+msgid "Activity detected in a monitored session"
+msgstr "Kuzatuv seansida faollik aniqlandi"
+
+#: desktop/konsole.notifyrc:596
+msgctxt "Name"
+msgid "Silence in Non-Focused Monitored Session"
+msgstr "Nofaol kuzatilayotgan seansdagi sukunat"
+
+#: desktop/konsole.notifyrc:649
+msgctxt "Comment"
+msgid "Silence detected in a non-focused monitored session"
+msgstr "Nofaol kuzatuv seansida sukunat (harakatsizlik) aniqlandi"
+
+#: desktop/konsole.notifyrc:705
+msgctxt "Name"
+msgid "Silence in Monitored Session"
+msgstr "Kuzatilayotgan seansdagi sukunat"
+
+#: desktop/konsole.notifyrc:787
+msgctxt "Comment"
+msgid "Silence detected in a monitored session"
+msgstr "Kuzatuv seansida sukunat aniqlandi"
+
+#: desktop/konsole.notifyrc:876
+msgctxt "Name"
+msgid "Process finished in Non-Focused Monitored Session"
+msgstr "Nofaol kuzatuv seansida jarayon tugadi"
+
+#: desktop/konsole.notifyrc:928
+msgctxt "Comment"
+msgid "Process finished in a non-focused monitored session"
+msgstr "Nofaol kuzatilayotgan seansda jarayon yakunlandi"
+
+#: desktop/konsole.notifyrc:983
+msgctxt "Name"
+msgid "Process finished in Monitored Session"
+msgstr "Kuzatuv seansida jarayon tugadi"
+
+#: desktop/konsole.notifyrc:1035
+msgctxt "Comment"
+msgid "Process finished in a monitored session"
+msgstr "Kuzatilayotgan seansda jarayon yakunlandi"
+
+#: desktop/konsole.notifyrc:1090
+msgctxt "Name"
+msgid "Session Finished With Non-Zero Status"
+msgstr "Seans nolga teng bölmagan xatolik holati bilan tugadi"
+
+#: desktop/konsole.notifyrc:1175
+msgctxt "Comment"
+msgid "A session has exited with non-zero status"
+msgstr "Seans noldan farqli holat kodi bilan yakunlandi"
+
+#: desktop/konsole.notifyrc:1266
+msgctxt "Name"
+msgid "Process Triggered a Notification in a Focused Session"
+msgstr "Jarayon faol seansda bildirişnoma çiqardi"
+
+#: desktop/konsole.notifyrc:1313
+msgctxt "Comment"
+msgid "Notification emitted by a process in a focused session"
+msgstr "Faol seansdagi jarayon tomonidan bildirişnoma yuborildi"
+
+#: desktop/konsole.notifyrc:1363
+msgctxt "Name"
+msgid "Process Triggered a Notification in a Non-Focused Session"
+msgstr "Jarayon nofaol seansda bildirişnoma çiqardi"
+
+#: desktop/konsole.notifyrc:1410
+msgctxt "Comment"
+msgid "Notification emitted by a process in a non-focused session"
+msgstr "Nofaol seansdagi jarayon tomonidan bildirişnoma yuborildi"
+
+#: desktop/konsole.notifyrc:1460
+msgctxt "Name"
+msgid "Shell prompt triggered a notification in a non-focused session"
+msgstr "Buyruq qobiği taklifi nofaol seansda bildirişnoma çiqardi"
+
+#: desktop/konsole.notifyrc:1507
+msgctxt "Comment"
+msgid "Shell prompt triggered a notification in a non-focused session"
+msgstr "Buyruq qobiği taklifi nofaol seansda bildirişnoma çiqardi"
+
+#: desktop/konsole.notifyrc:1557
+msgctxt "Name"
+msgid "Shell prompt triggered a notification"
+msgstr "Buyruq qobiği taklifi bildirişnoma çiqardi"
+
+#: desktop/konsole.notifyrc:1604
+msgctxt "Comment"
+msgid "Shell prompt triggered a notification"
+msgstr "Buyruq qobiği taklifi bildirişnoma çiqardi"
+
+#: desktop/konsolepart.desktop:15 desktop/terminalemulator.desktop:6
+msgctxt "Name"
+msgid "Terminal Emulator"
+msgstr "Terminal emulyatori"
+
+#: desktop/konsolepart.desktop:107 desktop/org.kde.konsole.desktop:233
+msgctxt "Comment"
+msgid "Use the command line"
+msgstr "Buyruq satridan foydalaniş"
+
+#: desktop/konsolerun.desktop:13
+msgctxt "Name"
+msgid "Run In Konsole"
+msgstr "Konsole içida işga tuşiriş"
+
+#: desktop/konsolerun.desktop:72
+msgctxt "Comment"
+msgid "Run within Konsole"
+msgstr "Konsole oynasida bajariş"
+
+#: desktop/org.kde.konsole.desktop:16
+msgctxt "Keywords"
+msgid "terminal;console;script;run;execute;command;command-line;commandline;cli;bash;sh;shell;zsh;cmd;command prompt;xterm;tty;pty;fish;konsole"
+msgstr "terminal;konsol;skript;işga tuşiriş;bajariş;buyruq;buyruq satri;cli;bash;sh;shell;zsh;xterm;tty;fish;konsole;"
+
+#: desktop/org.kde.konsole.desktop:51
+msgctxt "Name"
+msgid "Konsole"
+msgstr "Konsole"
+
+#: desktop/org.kde.konsole.desktop:145
+msgctxt "GenericName"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: desktop/org.kde.konsole.desktop:269
+msgctxt "Name"
+msgid "Open New Window"
+msgstr "Yangi oyna oçiş"
+
+#: desktop/org.kde.konsole.desktop:307
+msgctxt "Name"
+msgid "Open New Tab"
+msgstr "Yangi içki varaq oçiş"
+
+#: desktop/terminalemulator.desktop:98
+msgctxt "Comment"
+msgid "Command line access"
+msgstr "Buyruq satriga kiriş"

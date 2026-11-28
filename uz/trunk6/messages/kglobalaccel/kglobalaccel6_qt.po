@@ -1,0 +1,50 @@
+# translation of kdelibs4.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# translation of kdelibs4.po to
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kglobalaccel6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: kglobalaccel.cpp:598
+#, qt-format
+msgctxt "KGlobalAccel|"
+msgid "The '%1' key combination is registered by application %2 for action %3."
+msgstr "'%1' tugmalar birikmasi %2 ilovasi tomonidan %3 amali uçun röyxatga olingan."
+
+#: kglobalaccel.cpp:602
+#, qt-format
+msgctxt "KGlobalAccel|"
+msgid ""
+"In context '%1' for action '%2'\n"
+msgstr "'%2' amali uçun '%1' kontekstida\n"
+
+#: kglobalaccel.cpp:604
+#, qt-format
+msgctxt "KGlobalAccel|"
+msgid ""
+"The '%1' key combination is registered by application %2.\n"
+"%3"
+msgstr "'%1' tugmalar birikmasi %2 ilovasi tomonidan röyxatdan ötkazilgan.\n%3"
+
+#: kglobalaccel.cpp:607
+msgctxt "KGlobalAccel|"
+msgid "Conflict With Registered Global Shortcut"
+msgstr "Röyxatga olingan global tezkor tugma bilan töqnaşuv (ziddiyat)"
+
+#: kglobalaccel.cpp:612
+msgctxt "KGlobalAccel|"
+msgid "Reassign"
+msgstr "Qayta tayinlaş"

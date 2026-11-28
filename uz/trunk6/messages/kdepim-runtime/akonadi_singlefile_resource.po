@@ -1,0 +1,268 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: akonadi_singlefile_resource\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. i18n: ectx: property (toolTip), widget (QTabWidget, tabWidget)
+#: settingsdialog.ui:29
+#, kde-format
+msgid "Directory settings of the resource."
+msgstr "Resursning katalog sozlamalari."
+
+#. i18n: ectx: property (whatsThis), widget (QTabWidget, tabWidget)
+#: settingsdialog.ui:32
+#, kde-format
+msgid "Select settings of the directory whose contents should be represented by this resource."
+msgstr "Tarkibi uşbu resurs tomonidan taqdim etilişi kerak bölgan katalog sozlamalarini tanlang."
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: settingsdialog.ui:39
+#, kde-format
+msgid "Directory"
+msgstr "Katalog"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: settingsdialog.ui:45
+#, kde-format
+msgid "Directory Name"
+msgstr "Katalog nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: settingsdialog.ui:53
+#, kde-format
+msgid "Director&y:"
+msgstr "&Katalog:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: settingsdialog.ui:68
+#, kde-format
+msgid "Select the directory whose contents should be represented by this resource. If the directory does not exist, it will be created."
+msgstr "Tarkibi uşbu resurs tomonidan taqdim etilişi kerak bölgan katalogni tanlang. Agar katalog mavjud bölmasa, u yaratiladi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: settingsdialog.ui:81
+#, kde-format
+msgid "Access Rights"
+msgstr "Kiriş huquqlari"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ReadOnly)
+#: settingsdialog.ui:87
+#, kde-format
+msgid "If read-only mode is enabled, no changes will be written to the directory selected above."
+msgstr "Agar faqat öqiş rejimi yoqilgan bölsa, yuqorida tanlangan katalogga heç qanday özgarişlar yozilmaydi."
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ReadOnly)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: settingsdialog.ui:90 settingsdialog.ui:100
+#, kde-format
+msgid "If read-only mode is enabled, no changes will be written to the directory selected above. Read-only mode will be automatically enabled if you do not have write access to the directory."
+msgstr "Agar faqat öqiş rejimi yoqilgan bölsa, yuqorida tanlangan katalogga heç qanday özgarişlar yozilmaydi. Agar katalogga yoziş huquqingiz bölmasa, faqat öqiş rejimi avtomatik ravişda yoqiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ReadOnly)
+#: settingsdialog.ui:93 singlefileresourceconfigwidget_desktop.ui:92
+#, kde-format
+msgid "Read only"
+msgstr "Faqat öqiş uçun"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: settingsdialog.ui:127
+#, kde-format
+msgid "Tuning"
+msgstr "Sozlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: settingsdialog.ui:133
+#, kde-format
+msgid "The options on this page allow you to change parameters that balance data safety and consistency against performance. In general you should be careful with changing anything here, the defaults are good enough in most cases."
+msgstr "Uşbu sahifadagi parametrlar maʼlumotlar xavfsizligi va izçilligini unumdorlik bilan muvozanatlaştiradigan parametrlarni özgartiriş imkonini beradi. Umuman olganda, bu yerda biror narsani özgartirişda ehtiyot bölişingiz kerak, aksariyat hollarda standart qiymatlar yetarliça yaxşi."
+
+#. i18n: ectx: property (text), widget (QLabel, autosaveLabel)
+#: settingsdialog.ui:145
+#, kde-format
+msgid "Autosave delay:"
+msgstr "Avtosaqlaş keçikişi:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_AutosaveInterval)
+#: settingsdialog.ui:152
+#, kde-format
+msgid "Autosave interval time (in minutes)."
+msgstr "Avtosaqlaş oraliği vaqti (daqiqalarda)."
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, kcfg_AutosaveInterval)
+#: settingsdialog.ui:155
+#, kde-format
+msgid "Select autosave interval time for the resource data (in minutes)."
+msgstr "Resurs maʼlumotlari uçun avtosaqlaş oraliği vaqtini tanlang (daqiqalarda)."
+
+#: singlefileresource.h:72
+#, kde-format
+msgid "No file selected."
+msgstr "Heç qanday fayl tanlanmagan."
+
+#: singlefileresource.h:74
+#, kde-format
+msgid "The resource not configured yet"
+msgstr "Resurs hali sozlanmagan"
+
+#: singlefileresource.h:106 singlefileresource.h:135 singlefileresource.h:230
+#: singlefileresourcebase.cpp:280 singlefileresourcebase.cpp:298
+#, kde-format
+msgctxt "@info:status"
+msgid "Ready"
+msgstr "Tayyor"
+
+#: singlefileresource.h:108
+#, kde-format
+msgid "Could not create file '%1'."
+msgstr "'%1' faylini yaratib bölmadi."
+
+#: singlefileresource.h:122
+#, kde-format
+msgid "Could not read file '%1'"
+msgstr "'%1' faylini öqib bölmadi"
+
+#: singlefileresource.h:143
+#, kde-format
+msgid "Another download is still in progress."
+msgstr "Boşqa yuklab oliş hali ham davom etmoqda."
+
+#: singlefileresource.h:153 singlefileresource.h:244
+#, kde-format
+msgid "Another file upload is still in progress."
+msgstr "Boşqa faylni yuklaş hali ham davom etmoqda."
+
+#: singlefileresource.h:171
+#, kde-format
+msgid "Downloading remote file."
+msgstr "Masofaviy fayl yuklab olinmoqda."
+
+#: singlefileresource.h:194
+#, kde-format
+msgid "Trying to write to a read-only file: '%1'."
+msgstr "Faqat öqiş uçun möljallangan faylga yozişga urinilmoqda: '%1'."
+
+#: singlefileresource.h:206
+#, kde-format
+msgid "No file specified."
+msgstr "Fayl körsatilmagan."
+
+#: singlefileresource.h:234
+#, kde-format
+msgid "A download is still in progress."
+msgstr "Yuklab oliş hali ham davom etmoqda."
+
+#: singlefileresource.h:274
+#, kde-format
+msgid "Uploading cached file to remote location."
+msgstr "Keşlangan fayl masofaviy joyga yuklanmoqda."
+
+#: singlefileresourcebase.cpp:239
+#, kde-format
+msgid "The file '%1' was changed on disk. As a precaution, a backup of its previous contents has been created at '%2'."
+msgstr "'%1' fayli diskda özgargan. Ehtiyot çorasi sifatida uning oldingi tarkibining zaxira nusxasi '%2' manzilida yaratildi."
+
+#: singlefileresourcebase.cpp:271
+#, kde-format
+msgid "Could not load file '%1'."
+msgstr "'%1' faylini yuklab bölmadi."
+
+#: singlefileresourcebase.cpp:287
+#, kde-format
+msgid "Could not save file '%1'."
+msgstr "'%1' faylini saqlab bölmadi."
+
+#: singlefileresourceconfigbase.h:30
+#, kde-format
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: singlefileresourceconfigwidget_desktop.ui:39
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#. i18n: ectx: property (text), widget (QLabel, filenameLabel)
+#: singlefileresourceconfigwidget_desktop.ui:47
+#, kde-format
+msgid "File or URL:"
+msgstr "Fayl yoki URL:"
+
+#. i18n: ectx: property (text), widget (QLabel, pathLabel)
+#: singlefileresourceconfigwidget_desktop.ui:66
+#, kde-format
+msgid "Select a local file or a remote URL to download a file from. A new local file will be created if it doesn't exist."
+msgstr "Faylni yuklab oliş uçun mahalliy fayl yoki masofaviy URL manzilni tanlang. Agar u mavjud bölmasa, yangi mahalliy fayl yaratiladi."
+
+#. i18n: ectx: property (text), widget (QLabel, displayNameLabel)
+#: singlefileresourceconfigwidget_desktop.ui:79
+#, kde-format
+msgid "Display Name:"
+msgstr "Körsatiladigan nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, readOnlyLabel)
+#: singlefileresourceconfigwidget_desktop.ui:108
+#, kde-format
+msgid "When read-only mode is enabled, no changes will be written. Read-only mode is automatically enabled when the selected file does not support write access or when displaying a calendar from remote URL."
+msgstr "Faqat öqiş rejimi yoqilganda heç qanday özgariş yozilmaydi. Tanlangan fayl yoziş ruxsatini qöllab-quvvatlamaganda yoki masofaviy URL manzildan taqvim körsatilayotganda faqat öqiş rejimi avtomatik yoqiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_MonitorFile)
+#: singlefileresourceconfigwidget_desktop.ui:121
+#, kde-format
+msgid "Monitor for &changes"
+msgstr "Özgarişlarni &kuzatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, monitoringLabel)
+#: singlefileresourceconfigwidget_desktop.ui:134
+#, kde-format
+msgid "Changes made by other applications will reload the file when monitoring is enabled. Backups will be created to avoid conflicts when possible. Monitoring is not available for remote URLs."
+msgstr "Kuzatiş yoqilganda boşqa ilovalar tomonidan kiritilgan özgarişlar faylni qayta yuklaydi. Iloji bölganda ziddiyatlarning oldini oliş uçun zaxira nusxalar yaratiladi. Masofaviy URL manzillar uçun kuzatiş mavjud emas."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PeriodicUpdate)
+#: singlefileresourceconfigwidget_desktop.ui:149
+#, kde-format
+msgid "Automatically &update every"
+msgstr "Har bir ... da avtomatik &yangilaş"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_UpdatePeriod)
+#: singlefileresourceconfigwidget_desktop.ui:159
+#, kde-format
+msgid " minutes"
+msgstr " daqiqa"
+
+#. i18n: ectx: property (text), widget (QLabel, periodicUpdateLabel)
+#: singlefileresourceconfigwidget_desktop.ui:193
+#, kde-format
+msgid "Periodically updates the file. Can be used when monitoring is not available (e.g. for remote calendars)."
+msgstr "Faylni muntazam yangilaydi. Kuzatiş mavjud bölmaganda (masalan, masofaviy taqvimlar uçun) işlatilişi mumkin."
+
+#: singlefileresourceconfigwidgetbase.cpp:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "A file path or URL containing the calendar file. Once created, this location cannot be modified."
+msgstr "Taqvim faylini öz içiga olgan fayl yöli yoki URL manzil. Yaratilgandan söng, uşbu joylaşuvni özgartirib bölmaydi."
+
+#: singlefileresourceconfigwidgetbase.cpp:37
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid "Enter the path or URL to a file containing a valid calendar file. <para><note> Unfortunately, this path cannot be changed once the resource is created. To change the location, delete this resource and then create a new one with the updated path.</note></para>"
+msgstr "Yaroqli taqvim faylini öz içiga olgan faylga yöl yoki URL manzilni kiriting. <para><note> Afsuski, resurs yaratilgandan söng uşbu yölni özgartirib bölmaydi. Joylaşuvni özgartiriş uçun uşbu resursni öçiring va keyin yangilangan yöl bilan yangisini yarating.</note></para>"
+
+#: singlefileresourceconfigwidgetbase.cpp:143
+#, kde-format
+msgctxt "@info:status"
+msgid "Checking file information…"
+msgstr "Fayl maʼlumotlari tekşirilmoqda…"

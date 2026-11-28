@@ -1,0 +1,162 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.smb4k.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.smb4k.appdata.xml:10
+msgid "Smb4K"
+msgstr "Smb4K"
+
+#. (itstool) path: component/summary
+#: org.kde.smb4k.appdata.xml:11
+msgid "Discover and mount SAMBA and Windows shares over the network"
+msgstr "Tarmoq orqali SAMBA va Windows umumiy resurslarini topiş va ulaş"
+
+#. (itstool) path: description/p
+#: org.kde.smb4k.appdata.xml:13
+msgid "Smb4K is an advanced network neighborhood browser and Samba share mounting utility. It is based on the KDE Frameworks, QtKeychain, Samba's client library (libsmbclient) and, optionally, the KDSoap WS-Discovery client. It scans your network neighborhood for all available workgroups, servers and shares and can mount all desired shares to your local file system."
+msgstr "Smb4K — ilğor tarmoq muhiti brauzeri va Samba umumiy resurslarini ulaş vositasi. U KDE Frameworks, QtKeyçain, libsmbclient va ixtiyoriy ravişda KDSoap WS-Discovery asosida işlaydi hamda tarmoqdagi barça işçi guruhlar, serverlar va resurslarni skanerlab, mahalliy fayl tizimiga ulaydi."
+
+#. (itstool) path: description/p
+#: org.kde.smb4k.appdata.xml:16
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:20
+msgid "Scanning for (active) workgroups, hosts, and shares using Samba's client library, DNS Service Discovery (DNS-SD) and, optionally, Web Services Dynamic Discovery (WS-Discovery)"
+msgstr "Samba mijoz kutubxonasi, DNS-SD va WS-Discovery yordamida faol işçi guruhlar, xostlar va umumiy resurslarni skanerlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:21
+msgid "Support of the CIFS and SMB3 file system under Linux as well as the SMBFS file system under BSD"
+msgstr "Linux'da CIFS va SMB3 hamda BSD'da SMBFS fayl tizimlarini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:22
+msgid "Mounting and unmounting of shares"
+msgstr "Umumiy resurslarni ulaş va uziş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:23
+msgid "Access to the files of a mounted share using a file manager or terminal"
+msgstr "Fayl boşqaruvçisi yoki terminal orqali ulangan resurs fayllariga kiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:24
+msgid "Auto-detection of external mounts and unmounts"
+msgstr "Taşqi ulaniş va uzilişlarni avtomatik aniqlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:25
+msgid "Remounting of previously used shares on program start"
+msgstr "Dastur işga tuşganda avval işlatilgan resurslarni qayta ulaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:26
+msgid "Miscellaneous information about remote network items and mounted shares"
+msgstr "Masofaviy tarmoq elementlari va ulangan resurslar haqida turli maʼlumotlar"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:27
+msgid "Network search"
+msgstr "Tarmoqda qidiruv"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:28
+msgid "Preview of the contents of a remote share"
+msgstr "Masofaviy resurs tarkibini oldindan köriş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:29
+msgid "Default login"
+msgstr "Standart kiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:30
+msgid "Special handling of home shares"
+msgstr "Uy resurslarini maxsus qayta işlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:31
+msgid "Ability to bookmark favorite shares"
+msgstr "Sevimli resurslarni xatçöplarga qöşiş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:32
+msgid "System tray widget"
+msgstr "Tizim patnisi vidjeti"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:33
+msgid "Support of advanced mount options"
+msgstr "Kengaytirilgan ulaş parametrlarini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:34
+msgid "Support of printer shares"
+msgstr "Umumiy printerlarni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:35
+msgid "Support of several secure storage solutions for the login credentials via QtKeychain"
+msgstr "QtKeyçain orqali kiriş maʼlumotlarini xavfsiz saqlaş yeçimlarini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:36
+msgid "Synchronization of a remote share with a local copy and vice versa"
+msgstr "Masofaviy resursni mahalliy nusxa bilan sinxronlaş va aksinça"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:37
+msgid "Ability to define custom settings for individual servers and shares"
+msgstr "Alohida serverlar va resurslar uçun maxsus sozlamalar belgilaş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:38
+msgid "Hardware support through the Solid device integration framework, the KDBusAddons convenience classes and the Qt Network module"
+msgstr "Solid, KDBusAddons va Qt Network moduli orqali apparat taʼminoti qöllab-quvvatlovi"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:39
+msgid "Wake-On-LAN capabilities"
+msgstr "Wake-On-LAN imkoniyatlari"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:40
+msgid "Plasmoid for desktop integration"
+msgstr "Iş stoli integratsiyasi uçun plazmoid"
+
+#. (itstool) path: ul/li
+#: org.kde.smb4k.appdata.xml:41
+msgid "Profiles for different network neighborhood setups"
+msgstr "Turli tarmoq muhiti sozlamalari uçun profillar"
+
+#. (itstool) path: description/p
+#: org.kde.smb4k.appdata.xml:43
+msgid "If you are working in a Windows dominated network environment, you may want to install this application to be able to easily access the provided Windows shares."
+msgstr "Agar Windows ustunlik qiladigan tarmoq muhitida işlasangiz, taqdim etilgan Windows resurslariga oson kiriş uçun uşbu ilovani örnatişingiz mumkin."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.smb4k.appdata.xml:49
+msgid "The main window"
+msgstr "Asosiy oyna"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.smb4k.appdata.xml:53
+msgid "The plasmoid"
+msgstr "Plazmoid"

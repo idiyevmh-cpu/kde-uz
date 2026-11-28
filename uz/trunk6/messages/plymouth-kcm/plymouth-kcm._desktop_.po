@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plymouth-kcm._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kcmplymouth_actions.actions:2
+msgctxt "Name"
+msgid "Plymouth Control Module"
+msgstr "Plymouth boşqaruv moduli"
+
+#: src/kcmplymouth_actions.actions:55
+msgctxt "Name"
+msgid "Save the Plymouth Theme"
+msgstr "Plymouth mavzusini saqlaş"
+
+#: src/kcmplymouth_actions.actions:105
+msgctxt "Description"
+msgid "Authenticate to change the boot splash screen."
+msgstr "Yuklaniş ekranini özgartiriş uçun tasdiqlang."
+
+#: src/kcmplymouth_actions.actions:152
+msgctxt "Name"
+msgid "Install a new Plymouth Theme"
+msgstr "Yangi Plymouth mavzusini örnatiş"
+
+#: src/kcmplymouth_actions.actions:201
+msgctxt "Description"
+msgid "Authenticate to install a Plymouth theme."
+msgstr "Plymouth mavzusini örnatiş uçun tasdiqlang."
+
+#: src/kcmplymouth_actions.actions:248
+msgctxt "Name"
+msgid "Uninstall a new Plymouth Theme"
+msgstr "Plymouth mavzusini öçiriş"
+
+#: src/kcmplymouth_actions.actions:297
+msgctxt "Description"
+msgid "Authenticate to uninstall a Plymouth theme."
+msgstr "Plymouth mavzusini öçiriş uçun tasdiqlang."
+
+#: src/plymouth.knsrc:2
+msgctxt "Name"
+msgid "Boot Splash Screens"
+msgstr "Yuklaniş ekranlari"

@@ -1,0 +1,192 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kclock.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kclock.appdata.xml:12
+msgid "Clock"
+msgstr "Soat"
+
+#. (itstool) path: component/summary
+#: org.kde.kclock.appdata.xml:13
+msgid "Keep time and set alarms"
+msgstr "Vaqtni kuzating va budilniklar örnating"
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:18
+msgid "A universal clock application for desktop and mobile. Clock includes a stopwatch and a world clock, and allows you to set multiple alarms and timers."
+msgstr "Iş stoli va mobil qurilmalar uçun universal soat ilovasi. Soat sekundomer va dunyo soatini öz içiga oladi hamda bir neçta budilnik va taymerlarni örnatiş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:19
+msgid "It contains alarm, timer, stopwatch and timezone functionalities. Alarms and timers are able to wake the device from suspend on Plasma."
+msgstr "Unda budilnik, taymer, sekundomer va vaqt mintaqasi funksiyalari mavjud. Budilniklar va taymerlar Plasma da qurilmani uyqu rejimidan uyğota oladi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:32
+msgid "Mobile view"
+msgstr "Mobil köriniş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:36
+msgid "Desktop view"
+msgstr "Iş stoli körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:40
+msgid "Timers page"
+msgstr "Taymerlar sahifasi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:44
+msgid "Timer page"
+msgstr "Taymer sahifasi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:48
+msgid "Stopwatch page"
+msgstr "Sekundomer sahifasi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kclock.appdata.xml:52
+msgid "Alarms page"
+msgstr "Budilniklar sahifasi"
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:118
+msgid "New features and bugfixes in this release:"
+msgstr "Uşbu çiqarişdagi yangi imkoniyatlar va xato tuzatişlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:120
+msgid "Fixed timer add one minute button."
+msgstr "Taymerga bir daqiqa qöşiş tugmasi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:121
+msgid "Switched to tab bar based sidebar (similar to bottom navigation bar)."
+msgstr "Varaqlar paneliga asoslangan yon panelga ötildi (pastki navigatsiya paneliga öxşaş)."
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:138
+msgid "Support for background daemon when using flatpak"
+msgstr "Flatpak işlatilganda fon demoni uçun qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:139
+msgid "Fix excessive log generation on non-Plasma system"
+msgstr "Plasma bölmagan tizimda ortiqça jurnal yaratilişini tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:147
+msgid "Fix \"Clock daemon not found\" popup message"
+msgstr "\"Soat demoni topilmadi\" qalqib çiquvçi xabarini tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:148
+msgid "Various bugfixes and user interface improvements"
+msgstr "Turli xato tuzatişlari va foydalanuvçi interfeysini yaxşilaşlar"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:149
+msgid "Add a sound picker component for listing alarm sounds"
+msgstr "Budilnik tovuşlarini röyxatga oliş uçun tovuş tanlagiç komponentini qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:150
+msgid "Start snooze only after button is pressed"
+msgstr "Keyinga qoldirişni faqat tugma bosilgandan keyin boşlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:151
+msgid "Fix alarms not working on PinePhone"
+msgstr "PinePhone da budilniklar işlamasligini tuzatiş"
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:157 org.kde.kclock.appdata.xml:174
+msgid "Changes:"
+msgstr "Özgarişlar:"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:159
+msgid "Kirigami's bottom navigation bar component is now used for mobile"
+msgstr "Mobil uçun endi Kirigami ning pastki navigatsiya paneli komponenti işlatilmoqda"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:160
+msgid "A Plasma style sidebar is now used on desktop"
+msgstr "Iş stolida endi Plasma uslubidagi yon panel işlatilmoqda"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:161
+msgid "The system tray item now only shows when alarms are pending"
+msgstr "Tizim patnisi elementi endi faqat kutilayotgan budilniklar mavjud bölganda körsatiladi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:162
+msgid "The daemon automatically stops if no alarms and timers are pending"
+msgstr "Agar kutilayotgan budilniklar va taymerlar bölmasa, demon avtomatik ravişda töxtaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:163
+msgid "Action bars are now used on the timer and alarms forms page"
+msgstr "Taymer va budilniklar şakllari sahifasida endi amal panellari işlatilmoqda"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:164
+msgid "The settings button has been moved to the top actions bar"
+msgstr "Moslamalar tugmasi yuqori amallar paneliga köçirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:176
+msgid "Watch DBus for PowerDevil, so wake from suspend always works if PowerDevil is found"
+msgstr "PowerDevil uçun DBus ni kuzatiş, şunda agar PowerDevil topilsa uyqudan uyğoniş doim işlaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:177
+msgid "Use consistent dialog style on the settings page"
+msgstr "Moslamalar sahifasida izçil muloqot oynasi uslubidan foydalaniş"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:178
+msgid "After editing an alarm, the alarm now automatically is activated"
+msgstr "Budilnik tahrirlangandan söng endi u avtomatik ravişda faollaştiriladi"
+
+#. (itstool) path: description/p
+#: org.kde.kclock.appdata.xml:185
+msgid "New features and bugfixes:"
+msgstr "Yangi imkoniyatlar va xato tuzatişlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:187
+msgid "Added the ability to set timer presets"
+msgstr "Taymer andozalarini belgilaş imkoniyati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:188
+msgid "Added ability to increase timer duration by 1m as timer is running"
+msgstr "Taymer işlayotgan vaqtda uning davomiyligini 1 daqiqaga oşiriş imkoniyati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:189
+msgid "Fixed multiple alarm sounds and notifications being played for one alarm"
+msgstr "Bitta budilnik uçun bir neçta budilnik tovuşlari va bildirişnomalari ijro etilişi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kclock.appdata.xml:190
+msgid "Fixed errors that prevented the application from working in a Flatpak"
+msgstr "Ilovaning Flatpak da işlaşiga tösqinlik qilgan xatolar tuzatildi"

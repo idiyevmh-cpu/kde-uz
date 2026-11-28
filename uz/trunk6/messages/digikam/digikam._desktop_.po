@@ -1,0 +1,935 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: digikam._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:12+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: core/app/main/digikam.notifyrc:4
+msgctxt "Comment"
+msgid "digiKam"
+msgstr "digiKam"
+
+#: core/app/main/digikam.notifyrc:59
+msgctxt "Name"
+msgid "Download complete"
+msgstr "Yuklab oliş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:113
+msgctxt "Comment"
+msgid "A download from a camera or other device has finished."
+msgstr "Kameradan yoki boşqa qurilmadan yuklab oliş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:169
+msgctxt "Name"
+msgid "Save file complete"
+msgstr "Faylni saqlaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:221
+msgctxt "Comment"
+msgid "A file from image editor is saved."
+msgstr "Rasm muharriridan fayl saqlandi."
+
+#: core/app/main/digikam.notifyrc:276
+msgctxt "Name"
+msgid "Batch queue completed"
+msgstr "Ommaviy navbat yakunlandi"
+
+#: core/app/main/digikam.notifyrc:326
+msgctxt "Comment"
+msgid "A queue in the batch queue manager has been completed."
+msgstr "Ommaviy navbat menejeridagi navbat yakunlandi."
+
+#: core/app/main/digikam.notifyrc:378
+msgctxt "Name"
+msgid "Update of fingerprint database complete"
+msgstr "Barmoq izlari maʼlumotlar bazasini yangilaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:428
+msgctxt "Comment"
+msgid "The update of the fingerprint database has been completed."
+msgstr "Barmoq izlari maʼlumotlar bazasini yangilaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:481
+msgctxt "Name"
+msgid "Update of thumbnails database complete"
+msgstr "Miniatyuralar maʼlumotlar bazasini yangilaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:531
+msgctxt "Comment"
+msgid "The update of the thumbnails database has been completed."
+msgstr "Miniatyuralar maʼlumotlar bazasini yangilaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:584
+msgctxt "Name"
+msgid "Synchronization of images' metadata with database completed"
+msgstr "Rasmlar metamaʼlumotlarini maʼlumotlar bazasi bilan sinxronlaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:633
+msgctxt "Comment"
+msgid "The synchronization of the images' metadata with the database has been completed."
+msgstr "Rasmlar metamaʼlumotlarini maʼlumotlar bazasi bilan sinxronlaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:685
+msgctxt "Name"
+msgid "Update of detected faces database complete"
+msgstr "Aniqlangan yuzlar maʼlumotlar bazasini yangilaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:734
+msgctxt "Comment"
+msgid "The update of the detected faces database has completed."
+msgstr "Aniqlangan yuzlar maʼlumotlar bazasini yangilaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:786
+msgctxt "Name"
+msgid "Update of duplicates items in database complete"
+msgstr "Maʼlumotlar bazasidagi dublikat elementlarni yangilaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:834
+msgctxt "Comment"
+msgid "The update of the duplicates items in database has completed."
+msgstr "Maʼlumotlar bazasidagi dublikat elementlarni yangilaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:885
+msgctxt "Name"
+msgid "Find of new items in database complete"
+msgstr "Maʼlumotlar bazasida yangi elementlarni topiş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:933
+msgctxt "Comment"
+msgid "The scan of the new items in database has completed."
+msgstr "Maʼlumotlar bazasida yangi elementlarni skanerlaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:984
+msgctxt "Name"
+msgid "Removal of all tags from items complete"
+msgstr "Elementlardan barça teglarni olib taşlaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:1019
+msgctxt "Comment"
+msgid "The removal of all tags from items has been completed."
+msgstr "Elementlardan barça teglarni olib taşlaş yakunlandi."
+
+#: core/app/main/digikam.notifyrc:1058
+msgctxt "Name"
+msgid "Object detection and image auto-tagging complete"
+msgstr "Obyektni aniqlaş va rasmni avto-teglaş yakunlandi"
+
+#: core/app/main/digikam.notifyrc:1078
+msgctxt "Comment"
+msgid "The Object detection and image auto-tagging has been completed."
+msgstr "Obyektni aniqlaş va rasmni avto-teglaş yakunlandi."
+
+#: core/app/main/org.kde.digikam.desktop:7
+msgctxt "Name"
+msgid "digiKam"
+msgstr "digiKam"
+
+#: core/app/main/org.kde.digikam.desktop:65
+msgctxt "GenericName"
+msgid "Photo Management Program"
+msgstr "Fotosuratlarni boşqariş dasturi"
+
+#: core/app/main/org.kde.digikam.desktop:121
+#: core/showfoto/main/org.kde.showfoto.desktop:112
+msgctxt "Comment"
+msgid "Manage your photographs like a professional with the power of open source"
+msgstr "Oçiq kod kuçi bilan fotosuratlaringizni professional kabi boşqaring"
+
+#: core/data/applications/affinityphoto.desktop:3
+msgctxt "Name"
+msgid "Affinity Photo Editor"
+msgstr "Affinity Photo Editor"
+
+#: core/data/applications/art.desktop:3
+msgctxt "Name"
+msgid "ART (Another RAW Therapee)"
+msgstr "ART (Another RAW Therapee)"
+
+#: core/data/applications/darktable.desktop:3
+msgctxt "Name"
+msgid "Darktable"
+msgstr "Darktable"
+
+#: core/data/applications/dxo6.desktop:3
+msgctxt "Name"
+msgid "DxO Photolab 6"
+msgstr "DxO Photolab 6"
+
+#: core/data/applications/dxo7.desktop:3
+msgctxt "Name"
+msgid "DxO Photolab 7"
+msgstr "DxO Photolab 7"
+
+#: core/data/applications/faststone.desktop:3
+msgctxt "Name"
+msgid "FastStone Image Viewer"
+msgstr "FastStone Image Viewer"
+
+#: core/data/applications/gimp210.desktop:3
+msgctxt "Name"
+msgid "Gimp"
+msgstr "Gimp"
+
+#: core/data/applications/irfanview32.desktop:3
+msgctxt "Name"
+msgid "Irfan View 32-bit"
+msgstr "Irfan View 32-bit"
+
+#: core/data/applications/irfanview64.desktop:3
+msgctxt "Name"
+msgid "Irfan View 64-bit"
+msgstr "Irfan View 64-bit"
+
+#: core/data/applications/mspaint.desktop:3
+msgctxt "Name"
+msgid "Microsoft Paint"
+msgstr "Microsoft Paint"
+
+#: core/data/applications/pspro2023.desktop:3
+msgctxt "Name"
+msgid "Corel PaintShop Pro 2023 (64-bit)"
+msgstr "Corel PaintShop Pro 2023 (64-bit)"
+
+#: core/data/applications/rawtherapee.desktop:3
+msgctxt "Name"
+msgid "RawTherapee"
+msgstr "RawTherapee"
+
+#: core/data/applications/showfoto.desktop:3
+#: core/showfoto/main/org.kde.showfoto.desktop:2
+msgctxt "Name"
+msgid "showFoto"
+msgstr "showFoto"
+
+#: core/data/applications/vlc.desktop:3
+msgctxt "Name"
+msgid "VLC media player"
+msgstr "VLC media player"
+
+#: core/data/applications/wmplayer.desktop:3
+msgctxt "Name"
+msgid "Windows Media Player"
+msgstr "Windows Media Player"
+
+#: core/data/applications/xnview.desktop:3
+msgctxt "Name"
+msgid "XnView"
+msgstr "XnView"
+
+#: core/data/applications/xnviewmp.desktop:3
+msgctxt "Name"
+msgid "XnView MP"
+msgstr "XnView MP"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:87
+msgctxt "Name"
+msgid "Blue curves"
+msgstr "Kök egri çiziqlar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:44
+msgctxt "Comment"
+msgid "A stylised theme"
+msgstr "Uslublaştirilgan mavzu"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:131
+msgctxt "Name"
+msgid "Vincent Deroo Blanquart"
+msgstr "Vincent Deroo Blanquart"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:175
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:315
+msgctxt "Name"
+msgid "Gallery Introduction"
+msgstr "Galereya kirişi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/bluecurved/bluecurved.desktop:223
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:181
+msgctxt "Name"
+msgid "Thumbnails per row"
+msgstr "Har bir qatordagi miniatyuralar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:131
+msgctxt "Name"
+msgid "Blue Frames"
+msgstr "Kök ramkalar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:44
+msgctxt "Comment"
+msgid "A theme variation based Frames theme"
+msgstr "Ramkalar mavzusiga asoslangan mavzu varianti"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/blueframes/blueframes.desktop:86
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:88
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:88
+msgctxt "Name"
+msgid "Elizabeth Marmorstein"
+msgstr "Elizabeth Marmorstein"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:90
+msgctxt "Name"
+msgid "Classic"
+msgstr "Klassik"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:46
+msgctxt "Comment"
+msgid "A port of the old HTML Export plugin theme"
+msgstr "Eski HTML eksport plagini mavzusining porti"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:136
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:87
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:88
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:89
+msgctxt "Name"
+msgid "Aurélien Gâteau"
+msgstr "Aurélien Gâteau"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:230
+msgctxt "Name"
+msgid "Background Color"
+msgstr "Qöşimça orqa fon rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:279
+msgctxt "Name"
+msgid "Foreground Color"
+msgstr "Old plan rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:328
+msgctxt "Name"
+msgid "Font Size"
+msgstr "Şrift ölçami"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:379
+msgctxt "Name"
+msgid "Image Border Size"
+msgstr "Rasm çegarasi ölçami"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:430
+msgctxt "Name"
+msgid "Image Border Color"
+msgstr "Rasm çegarasi rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:479
+msgctxt "Name"
+msgid "Link Color"
+msgstr "Havola rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/classic/classic.desktop:527
+msgctxt "Name"
+msgid "Visited Link Color"
+msgstr "Körilgan havola rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:133
+msgctxt "Name"
+msgid "Clean Frames"
+msgstr "Toza ramkalar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:45
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:45
+msgctxt "Comment"
+msgid "A frame theme based on Ruediger Bente's frame theme"
+msgstr "Ruediger Bente ning ramka mavzusiga asoslangan ramka mavzusi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/cleanframes/cleanframes.desktop:178
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:413
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:211
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:133
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:297
+msgctxt "Name"
+msgid "Style"
+msgstr "Uslub"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:133
+msgctxt "Name"
+msgid "Date Frames"
+msgstr "Sana ramkalari"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:178
+msgctxt "Name"
+msgid "Thumbnail Background"
+msgstr "Miniatyura orqa foni"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:225
+msgctxt "Name"
+msgid "Image Background (contrasting)"
+msgstr "Rasm orqa foni (kontrastli)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:270
+msgctxt "Name"
+msgid "Nav Bar Background (dark)"
+msgstr "Navigatsiya paneli orqa foni (töq)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:362
+msgctxt "Name"
+msgid "Caption Date Format (see xsltsl.sourceforge.net/date-time.html)"
+msgstr "Sarlavha sana formati (xsltsl.sourceforge.net/date-time.html ga qarang)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:401
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:483
+msgctxt "Comment"
+msgid "XSL Date Format String: Use the syntax given at xsltsl.sourceforge.net/date-time.html"
+msgstr "XSL sana formati satri: xsltsl.sourceforge.net/date-time.html da berilgan sintaksisdan foydalaning"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/dateframes/dateframes.desktop:440
+msgctxt "Name"
+msgid "Image List Date Format"
+msgstr "Rasm röyxati sana formati"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:3
+msgctxt "Comment"
+msgid "Yet another simple theme. Clean look with more image details."
+msgstr "Yana bir oddiy mavzu. Köproq rasm tafsilotlari bilan toza köriniş."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:44
+msgctxt "Name"
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:89
+msgctxt "Name"
+msgid "Gianluca Urgese"
+msgstr "Gianluca Urgese"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:133
+msgctxt "Name"
+msgid "Details screenshot"
+msgstr "Tafsilotlar skrinşoti"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/details/details.desktop:178
+msgctxt "Name"
+msgid "Footer information"
+msgstr "Pastki kolontitul maʼlumoti"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:126
+msgctxt "Name"
+msgid "Elegant"
+msgstr "Nafis"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:43
+msgctxt "Comment"
+msgid "Based on the \"Simple\" theme. Uses Lytebox by Markus F. Hay to display the images in a slideshow."
+msgstr "«Oddiy» mavzusiga asoslangan. Rasmlarni slayd-şouda körsatiş uçun Markus F. Hay ning Lytebox idan foydalanadi."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:84
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:80
+msgctxt "Name"
+msgid "Wojciech Jarosz"
+msgstr "Wojciech Jarosz"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:169
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:165
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:122
+msgctxt "Name"
+msgid "Author"
+msgstr "Muallif"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:215
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:268
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:172
+msgctxt "Name"
+msgid "Images per page"
+msgstr "Har bir sahifadagi rasmlar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:260
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:313
+msgctxt "Name"
+msgid "Page links location"
+msgstr "Sahifa havolalari joylaşuvi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:311
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:497
+msgctxt "Name"
+msgid "Use LyteBox"
+msgstr "LyteBox dan foydalaniş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:359
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:545
+msgctxt "Name"
+msgid "LyteBox Slideshow Interval"
+msgstr "LyteBox slayd-şou intervali"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:468
+msgctxt "Name"
+msgid "Custom Background Color"
+msgstr "Maxsus orqa fon rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:513
+msgctxt "Name"
+msgid "Custom Foreground Color"
+msgstr "Maxsus oldingi fon rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:558
+msgctxt "Name"
+msgid "Custom Link Color"
+msgstr "Maxsus havola rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:603
+msgctxt "Name"
+msgid "Custom Hover Link Color"
+msgstr "Kursor ustidagi maxsus havola rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:648
+msgctxt "Name"
+msgid "Custom Visited Link Color"
+msgstr "Körilgan maxsus havola rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:693
+msgctxt "Name"
+msgid "Custom Frame Color"
+msgstr "Maxsus ramka rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:737
+msgctxt "Name"
+msgid "Custom Frame Border Color"
+msgstr "Maxsus ramka çegarasi rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:781
+msgctxt "Name"
+msgid "Custom Selected Frame Color"
+msgstr "Tanlangan maxsus ramka rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/elegant/elegant.desktop:825
+msgctxt "Name"
+msgid "Custom Selected Frame Border Color"
+msgstr "Tanlangan maxsus ramka çegarasi rangi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:132
+msgctxt "Name"
+msgid "Floating Cards"
+msgstr "Suzuvçi kartalar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:45
+msgctxt "Comment"
+msgid "A dark theme with floating thumbnail/description cards. Fast navigation through the gallery."
+msgstr "Suzuvçi miniatyura/tavsif kartalariga ega töq mavzu. Galereya böylab tezkor navigatsiya."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:88
+msgctxt "Name"
+msgid "Jiří Boháč"
+msgstr "Jiří Boháç"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:180
+msgctxt "Name"
+msgid "Keyboard & swipe navigation"
+msgstr "Klaviatura va suriş navigatsiyasi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/floatingcards/floatingcards.desktop:236
+msgctxt "Name"
+msgid "Preload"
+msgstr "Oldindan yuklaş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:133
+msgctxt "Name"
+msgid "Frames"
+msgstr "Ramkalar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:45
+msgctxt "Comment"
+msgid "A frame theme"
+msgstr "Ramka mavzusi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/frames/frames.desktop:89
+msgctxt "Name"
+msgid "Ruediger Bente"
+msgstr "Ruediger Bente"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:120
+msgctxt "Name"
+msgid "HTML5 Responsive"
+msgstr "Moslaşuvçan HTML5"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:42
+msgctxt "Comment"
+msgid "Generates a gallery using responsive HTML5 and CSS3 and UTF-8 encoding. Optionally uses PhotoSwipe by Dmitry Semenov to display the images."
+msgstr "Moslaşuvçan HTML5, CSS3 va UTF-8 kodlaşdan foydalanib galereya yaratadi. Ixtiyoriy ravişda rasmlarni körsatiş uçun Dmitry Semenov ning PhotoSwipe idan foydalanadi."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:81
+msgctxt "Name"
+msgid "Bobulous"
+msgstr "Bobulous"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:364
+msgctxt "Name"
+msgid "Top pagination mode"
+msgstr "Yuqori sahifalaş rejimi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:409
+msgctxt "Name"
+msgid "Bottom pagination mode"
+msgstr "Pastki sahifalaş rejimi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:454
+msgctxt "Name"
+msgid "Use PhotoSwipe"
+msgstr "PhotoSwipe dan foydalaniş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:500
+msgctxt "Name"
+msgid "PhotoSwipe Background Opacity"
+msgstr "PhotoSwipe orqa fon şaffofligi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:544
+msgctxt "Name"
+msgid "PhotoSwipe sharing button"
+msgstr "PhotoSwipe ulaşiş tugmasi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:590
+msgctxt "Name"
+msgid "Add jiggle"
+msgstr "Titraş qöşiş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/html5responsive/html5responsive.desktop:634
+msgctxt "Name"
+msgid "Show GPS data"
+msgstr "GPS maʼlumotlarini körsatiş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:132
+msgctxt "Name"
+msgid "Matrix"
+msgstr "Matrix"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/matrix/matrix.desktop:44
+msgctxt "Comment"
+msgid "Show your photos with Matrix style"
+msgstr "Fotosuratlaringizni Matritsa uslubida körsatiş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:3
+msgctxt "Comment"
+msgid "Yet another nice theme. Very simple and clean look with \"calligraphics\" icons."
+msgstr "Yana bir yoqimli mavzu. «Calligraphics» nişonçalari bilan juda oddiy va toza köriniş."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:45
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:132
+msgctxt "Name"
+msgid "S0"
+msgstr "S0"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/s0/s0.desktop:88
+msgctxt "Name"
+msgid "Petr Vaněk"
+msgstr "Petr Vaněk"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:3
+msgctxt "Name"
+msgid "Simple Rounded"
+msgstr "Oddiy yumaloqlangan"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:43
+msgctxt "Comment"
+msgid "A theme with rounded corners and page support on big galeries"
+msgstr "Yumaloqlangan burçaklar va katta galereyalarda sahifa qöllab-quvvatloviga ega mavzu"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:84
+msgctxt "Name"
+msgid "Franz Dietrich"
+msgstr "Franz Dietrich"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:126
+msgctxt "Name"
+msgid "Title Bar"
+msgstr "Sarlavha satri"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:219
+msgctxt "Name"
+msgid "Name of the Homepage"
+msgstr "Boş sahifa nomi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:264
+msgctxt "Name"
+msgid "Url to the Homepage"
+msgstr "Boş sahifa URL manzili"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:309
+msgctxt "Name"
+msgid "Background"
+msgstr "Orqa fon"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:354
+msgctxt "Name"
+msgid "Content background"
+msgstr "Tarkib orqa foni"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:398
+msgctxt "Name"
+msgid "Icon background"
+msgstr "Nişonça orqa foni"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:442
+msgctxt "Name"
+msgid " Background of the navigation"
+msgstr " Navigatsiya orqa foni"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:485
+msgctxt "Name"
+msgid "Thumbnail border"
+msgstr "Miniatyura çegarasi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:529
+msgctxt "Name"
+msgid "Links"
+msgstr "Havolalar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simplerounded/simplerounded.desktop:575
+msgctxt "Name"
+msgid "Simple Rounded Shapes"
+msgstr "Oddiy yumaloqlangan şakllar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:186
+msgctxt "Name"
+msgid "Simple"
+msgstr "Oddiy"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simple/simple.desktop:44
+msgctxt "Comment"
+msgid "A simple and light theme"
+msgstr "Oddiy va yorug' mavzu"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:217
+msgctxt "Name"
+msgid "Simple Slideshow"
+msgstr "Oddiy slayd-şou"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:42
+msgctxt "Comment"
+msgid "A slideshow designed for a kiosk-mode display. Generated from a simple template with javascript and css embedded into a single index.html file."
+msgstr "Kiosk-rejim displeyi uçun möljallangan slayd-şou. Yagona index.html fayliga joylaştirilgan javascript va css bilan oddiy andozadan yaratilgan."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:81
+msgctxt "Name"
+msgid "Simon Kuss"
+msgstr "Simon Kuss"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:122
+msgctxt "Name"
+msgid "Time between slides (seconds)"
+msgstr "Slaydlar örtasidagi vaqt (soniya)"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/simpleslides/simpleslides.desktop:167
+msgctxt "Name"
+msgid "Location of controls"
+msgstr "Boşqaruv elementlari joylaşuvi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:3
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:134
+msgctxt "Name"
+msgid "Snow"
+msgstr "Qor"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/snow/snow.desktop:45
+msgctxt "Comment"
+msgid "A perfect match for your mountain holidays"
+msgstr "Toğ taʼtillaringiz uçun ajoyib moslik"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:2
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:599
+msgctxt "Name"
+msgid "Vanilla"
+msgstr "Vanil"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:41
+msgctxt "Comment"
+msgid "This theme is based on the look of Adobe Lightroom's HTML export. It has a simple but usable grid layout and comes with various color presets."
+msgstr "Uşbu mavzu Adobe Lightroom ning HTML eksport körinişiga asoslangan. U oddiy, ammo qulay tör joylaşuviga ega va turli rang andozalari bilan birga keladi."
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:168
+msgctxt "Name"
+msgid "Author Email"
+msgstr "Muallif elektron poçtasi"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:211
+msgctxt "Name"
+msgid "Rows per page"
+msgstr "Har bir sahifadagi qatorlar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:254
+msgctxt "Name"
+msgid "Columns per page"
+msgstr "Har bir sahifadagi ustunlar"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:362
+msgctxt "Name"
+msgid "Show image numbers"
+msgstr "Rasm raqamlarini körsatiş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:409
+msgctxt "Name"
+msgid "Add drop shadow"
+msgstr "Soya qöşiş"
+
+#: core/dplugins/generic/tools/htmlgallery/themes/vanilla/vanilla.desktop:454
+msgctxt "Name"
+msgid "Thumbnail margin"
+msgstr "Miniatyura çetki boşliği"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_10.5x14.8cm.desktop:3
+msgctxt "Name"
+msgid "10.5x14.8 cm (1 photo)"
+msgstr "10.5x14.8 sm (1 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_10x15cm.desktop:3
+msgctxt "Name"
+msgid "10x15 cm (1 photo)"
+msgstr "10x15 sm (1 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_20x25cm.desktop:3
+msgctxt "Name"
+msgid "20x25 cm (1 photo)"
+msgstr "20x25 sm (1 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_4x6_2_photos_2x3.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (1 photo 4 x 6\" and 2 photos 2 x 3\")"
+msgstr "6 x 8\" (1 ta surat 4 x 6\" va 2 ta surat 2 x 3\")"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_5x7_corner.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (1 photo 5 x 7\" corner)"
+msgstr "6 x 8\" (1 ta surat 5 x 7\" burçak)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_8x10.desktop:3
+msgctxt "Name"
+msgid "8 x 10\" (1 photo)"
+msgstr "8 x 10\" (1 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/1_photo_9x13cm.desktop:3
+msgctxt "Name"
+msgid "9x13 cm (1 photo)"
+msgstr "9x13 sm (1 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/2_photos_13x18cm.desktop:3
+msgctxt "Name"
+msgid "13x18 cm (2 photos)"
+msgstr "13x18 sm (2 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/2_photos_4x6.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (2 photos 4 x 6\")"
+msgstr "6 x 8\" (2 ta surat 4 x 6\")"
+
+#: core/dplugins/generic/tools/printcreator/templates/2_photos_5x7.desktop:3
+msgctxt "Name"
+msgid "5 x 7\" (2 photos)"
+msgstr "5 x 7\" (2 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/3_photos_10x15cm.desktop:3
+msgctxt "Name"
+msgid "10x15 cm (3 photos)"
+msgstr "10x15 sm (3 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/3_photos_4x6.desktop:3
+msgctxt "Name"
+msgid "4 x 6\" (3 photos)"
+msgstr "4 x 6\" (3 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_10x13.33cm.desktop:3
+msgctxt "Name"
+msgid "10x13.33 cm (4 photos)"
+msgstr "10x13.33 sm (4 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_2.5x3.5.desktop:3
+msgctxt "Name"
+msgid "6 x 8\" (4 photos 2.5 x 3.5\")"
+msgstr "6 x 8\" (4 ta surat 2.5 x 3.5\")"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_3.5x5.desktop:3
+msgctxt "Name"
+msgid "3.5 x 5\" (4 photos)"
+msgstr "3.5 x 5\" (4 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_4.5x5cm.desktop:3
+msgctxt "Name"
+msgid "Passport photos - 4.5x5cm (4 photos)"
+msgstr "Pasport suratlari - 4.5x5sm (4 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4_photos_9x13cm.desktop:3
+msgctxt "Name"
+msgid "9x13 cm (4 photos)"
+msgstr "9x13 sm (4 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/4x6Album.desktop:3
+msgctxt "Name"
+msgid "4 x 6\" Album"
+msgstr "4 x 6\" Albom"
+
+#: core/dplugins/generic/tools/printcreator/templates/6_photos_3.5x4.5cm.desktop:3
+msgctxt "Name"
+msgid "Passport photos UK - 3.5x4.5cm (6 photos)"
+msgstr "Pasport suratlari BK - 3.5x4.5sm (6 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/6_photos_3.5x4cm.desktop:3
+msgctxt "Name"
+msgid "Passport photos - 3.5x4cm (6 photos)"
+msgstr "Pasport suratlari - 3.5x4sm (6 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/8_photos_6x9cm.desktop:3
+msgctxt "Name"
+msgid "6x9 cm (8 photos)"
+msgstr "6x9 sm (8 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album_10x15cm.desktop:3
+msgctxt "Name"
+msgid "10x15 cm Album"
+msgstr "10x15 sm Albom"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album_11.5x15cm.desktop:3
+msgctxt "Name"
+msgid "11.5x15 cm Album"
+msgstr "11.5x15 sm Albom"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album-Collage1.desktop:3
+msgctxt "Name"
+msgid "Album Collage 2 (6 photos)"
+msgstr "Albom kollaji 2 (6 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/Album-Collage.desktop:3
+msgctxt "Name"
+msgid "Album Collage 1 (9 photos)"
+msgstr "Albom kollaji 1 (9 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/FullPage.desktop:3
+msgctxt "Name"
+msgid "Full page"
+msgstr "Töliq sahifa"
+
+#: core/dplugins/generic/tools/printcreator/templates/Photoframe.desktop:3
+msgctxt "Name"
+msgid "Photoframe (5 photos)"
+msgstr "Fotoramka (5 ta surat)"
+
+#: core/dplugins/generic/tools/printcreator/templates/Thumbnails_5x4.desktop:3
+msgctxt "Name"
+msgid "Thumbnails 5x4 photos"
+msgstr "Miniatyuralar 5x4 surat"
+
+#: core/dplugins/generic/tools/printcreator/templates/Thumbnails_6x5.desktop:3
+msgctxt "Name"
+msgid "Thumbnails 6x5 photos"
+msgstr "Miniatyuralar 6x5 surat"
+
+#: core/showfoto/main/org.kde.showfoto.desktop:58
+msgctxt "GenericName"
+msgid "Photo Viewer and Editor"
+msgstr "Fotosuratlarni köruvçi va muharrir"

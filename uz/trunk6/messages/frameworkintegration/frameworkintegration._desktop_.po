@@ -1,0 +1,242 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: frameworkintegration._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-08 00:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: plasma_workspace.notifyrc:3
+msgctxt "Comment"
+msgid "System Notifications"
+msgstr "Tizim bildirişnomalari"
+
+#: plasma_workspace.notifyrc:50
+msgctxt "Name"
+msgid "Trash: Emptied"
+msgstr "Çiqindilar qutisi: Tozalandi"
+
+#: plasma_workspace.notifyrc:106
+msgctxt "Comment"
+msgid "The trash has been emptied"
+msgstr "Çiqindilar qutisi tozalandi"
+
+#: plasma_workspace.notifyrc:166
+msgctxt "Name"
+msgid "Textcompletion: Rotation"
+msgstr "Matnni töldiriş: Aylaniş"
+
+#: plasma_workspace.notifyrc:221
+msgctxt "Comment"
+msgid "The end of the list of matches has been reached"
+msgstr "Mosliklar röyxatining oxiriga yetildi"
+
+#: plasma_workspace.notifyrc:280
+msgctxt "Name"
+msgid "Textcompletion: No Match"
+msgstr "Matnni töldiriş: Moslik yöq"
+
+#: plasma_workspace.notifyrc:335
+msgctxt "Comment"
+msgid "No matching completion was found"
+msgstr "Mos keluvçi töldiriş topilmadi"
+
+#: plasma_workspace.notifyrc:394
+msgctxt "Name"
+msgid "Textcompletion: Partial Match"
+msgstr "Matnni töldiriş: Qisman moslik"
+
+#: plasma_workspace.notifyrc:449
+msgctxt "Comment"
+msgid "There is more than one possible match"
+msgstr "Bittadan ortiq mumkin bölgan moslik mavjud"
+
+#: plasma_workspace.notifyrc:509
+msgctxt "Name"
+msgid "Fatal Error"
+msgstr "Jiddiy xatolik"
+
+#: plasma_workspace.notifyrc:567
+msgctxt "Comment"
+msgid "There was a serious error causing the program to exit"
+msgstr "Dasturning çiqişiga sabab bölgan jiddiy xatolik yuz berdi"
+
+#: plasma_workspace.notifyrc:627
+msgctxt "Name"
+msgid "Notification"
+msgstr "Bildirişnoma"
+
+#: plasma_workspace.notifyrc:685
+msgctxt "Comment"
+msgid "Something special happened in the program"
+msgstr "Dasturda alohida hodisa yuz berdi"
+
+#: plasma_workspace.notifyrc:744
+msgctxt "Name"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: plasma_workspace.notifyrc:802
+msgctxt "Comment"
+msgid "There was an error in the program which may cause problems"
+msgstr "Dasturda muammolarga olib kelişi mumkin bölgan xatolik yuz berdi"
+
+#: plasma_workspace.notifyrc:862
+msgctxt "Name"
+msgid "Catastrophe"
+msgstr "Favqulodda xatolik (Halokat)"
+
+#: plasma_workspace.notifyrc:919
+msgctxt "Comment"
+msgid "A very serious error occurred, at least causing the program to exit"
+msgstr "Juda jiddiy xatolik yuz berdi, bu kamida dasturning yopilişiga olib keldi"
+
+#: plasma_workspace.notifyrc:978
+msgctxt "Name"
+msgid "Application Crash"
+msgstr "Ilova qulaşi"
+
+#: plasma_workspace.notifyrc:1031
+msgctxt "Comment"
+msgid "An application just closed unexpectedly"
+msgstr "Ilova kutilmaganda yopildi"
+
+#: plasma_workspace.notifyrc:1086
+msgctxt "Name"
+msgid "Login"
+msgstr "Kiriş"
+
+#: plasma_workspace.notifyrc:1143
+msgctxt "Comment"
+msgid "A new session is starting"
+msgstr "Yangi seans boşlanmoqda"
+
+#: plasma_workspace.notifyrc:1202
+msgctxt "Name"
+msgid "Logout"
+msgstr "Tizimdan çiqiş"
+
+#: plasma_workspace.notifyrc:1259
+msgctxt "Comment"
+msgid "Session is exiting"
+msgstr "Seans yakunlanmoqda"
+
+#: plasma_workspace.notifyrc:1320
+msgctxt "Name"
+msgid "Logout Canceled"
+msgstr "Çiqiş bekor qilindi"
+
+#: plasma_workspace.notifyrc:1376
+msgctxt "Comment"
+msgid "Plasma logout was canceled"
+msgstr "Plasmaʼdan çiqiş bekor qilindi"
+
+#: plasma_workspace.notifyrc:1435
+msgctxt "Name"
+msgid "Print Error"
+msgstr "Çap etişda xatolik"
+
+#: plasma_workspace.notifyrc:1493
+msgctxt "Comment"
+msgid "A print error has occurred"
+msgstr "Çap etişda xatolik yuz berdi"
+
+#: plasma_workspace.notifyrc:1553
+msgctxt "Name"
+msgid "Information Message"
+msgstr "Maʼlumot xabari"
+
+#: plasma_workspace.notifyrc:1610
+msgctxt "Comment"
+msgid "An information message is being shown"
+msgstr "Maʼlumot xabari körsatilmoqda"
+
+#: plasma_workspace.notifyrc:1670
+msgctxt "Name"
+msgid "Warning Message"
+msgstr "Ogohlantiriş xabari"
+
+#: plasma_workspace.notifyrc:1727
+msgctxt "Comment"
+msgid "A warning message is being shown"
+msgstr "Ogohlantiriş xabari körsatilmoqda"
+
+#: plasma_workspace.notifyrc:1787
+msgctxt "Name"
+msgid "Critical Message"
+msgstr "Jiddiy xatolik xabari"
+
+#: plasma_workspace.notifyrc:1844
+msgctxt "Comment"
+msgid "A critical message is being shown"
+msgstr "Jiddiy xatolik xabari körsatilmoqda"
+
+#: plasma_workspace.notifyrc:1904
+msgctxt "Name"
+msgid "Question"
+msgstr "Breeze Settings - Savol - Breeze sozlamalari"
+
+#: plasma_workspace.notifyrc:1962
+msgctxt "Comment"
+msgid "A question is being asked"
+msgstr "Savol berilmoqda"
+
+#: plasma_workspace.notifyrc:2023
+msgctxt "Name"
+msgid "Beep"
+msgstr "Tovuşli signal"
+
+#: plasma_workspace.notifyrc:2080
+msgctxt "Comment"
+msgid "Sound bell"
+msgstr "Ovozli qönğiroq"
+
+#: plasma_workspace.notifyrc:2139
+msgctxt "Name"
+msgid "Widget failed to install"
+msgstr "Vidjetni örnatib bölmadi"
+
+#: plasma_workspace.notifyrc:2192
+msgctxt "Comment"
+msgid "A widget could not be installed"
+msgstr "Vidjetni örnatib bölmadi"
+
+#: plasma_workspace.notifyrc:2248
+msgctxt "Name"
+msgid "Widget deleted"
+msgstr "Vidjet öçirildi"
+
+#: plasma_workspace.notifyrc:2303
+msgctxt "Comment"
+msgid "A widget has been deleted"
+msgstr "Vidjet öçirildi"
+
+#: plasma_workspace.notifyrc:2361
+msgctxt "Name"
+msgid "Device plugged in"
+msgstr "Qurilma ulandi"
+
+#: plasma_workspace.notifyrc:2407
+msgctxt "Comment"
+msgid "A device was plugged in"
+msgstr "Qurilma ulandi"
+
+#: plasma_workspace.notifyrc:2458
+msgctxt "Name"
+msgid "Device unplugged"
+msgstr "Qurilma uzildi"
+
+#: plasma_workspace.notifyrc:2504
+msgctxt "Comment"
+msgid "A device was unplugged"
+msgstr "Qurilma uzildi"

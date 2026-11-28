@@ -1,0 +1,84 @@
+Source text - Tarjima text
+Constant Bitrate - Doimiy bitreyt
+Variable Bitrate - Özgaruvçan bitreyt
+Stereo Mode - Stereo rejimi
+Quality - Sifat
+Byte Swap - Baytlarni almaştiriş
+Copyrighted - Mualliflik huquqi bilan himoyalangan
+Original - Asl nusxa
+ISO Encoding - ISO kodlaş
+Error protection - Xatodan himoya
+Write ID3 Tag - ID3 tegini yoziş
+Constant Bitrate Settings - Doimiy bitreyt moslamalari
+Minimal bitrate - Minimal bitreyt
+Minimal Value is a hard limit - Minimal qiymat qatʼiy çegara hisoblanadi
+Maximal bitrate - Maksimal bitreyt
+Average bitrate - Örtaça bitreyt
+Write Xing VBR tag - Xing VBR tegini yoziş
+Minimal bitrate value - Minimal bitreyt qiymati
+Maximal bitrate value - Maksimal bitreyt qiymati
+Average bitrate value - Örtaça bitreyt qiymati
+Enable the lowpass filter - Past çastotalar filtrini yoqiş
+Value of the cutoff frequency for the lowpass filter - Past çastotalar filtri uçun kesim çastotasi qiymati
+Enable the highpass filter - Yuqori çastotalar filtrini yoqiş
+Value of the cutoff frequency for the highpass filter - Yuqori çastotalar filtri uçun kesim çastotasi qiymati
+Lowpass filter width - Past çastotalar filtri kengligi
+Lowpass filter width value - Past çastotalar filtri kengligi qiymati
+Highpass filter width - Yuqori çastotalar filtri kengligi
+Filter Settings - Filtr moslamalari
+ Hz -  Hz
+Low&pass filter width - Past çastotalar filtri &kengligi
+Apply &highpass filter below - Quyidan pastda &yuqori çastotalar filtrini qöllaş
+Highpa&ss filter width - Yuqori çastotalar filtri keng&ligi
+Apply &lowpass filter above - Quyidan yuqorida &past çastotalar filtrini qöllaş
+Variable Bitrate Settings - Özgaruvçan bitreyt moslamalari
+This selects the minimal bitrate used for encoding. - Bu kodlaş uçun işlatiladigan minimal bitreytni tanlaydi.
+Minimal &bitrate: - Minimal &bitreyt:
+32 kbs - 32 kbs
+40 kbs - 40 kbs
+48 kbs - 48 kbs
+56 kbs - 56 kbs
+64 kbs - 64 kbs
+80 kbs - 80 kbs
+96 kbs - 96 kbs
+112 kbs - 112 kbs
+128 kbs - 128 kbs
+160 kbs - 160 kbs
+192 kbs - 192 kbs
+224 kbs - 224 kbs
+256 kbs - 256 kbs
+320 kbs - 320 kbs
+This selects the average bitrate used for encoding. - Bu kodlaş uçun işlatiladigan örtaça bitreytni tanlaydi.
+Avera&ge bitrate: - Örta&ça bitreyt:
+This selects the maximal bitrate used for encoding. - Bu kodlaş uçun işlatiladigan maksimal bitreytni tanlaydi.
+Maximal bi&trate: - Maksimal bi&treyt:
+This writes additional information related to VBR as introduced by Xing. - Bu Xing tomonidan joriy etilgan VBR ga oid qöşimça maʼlumotlarni yozadi.
+Write &Xing VBR tag - &Xing VBR tegini yoziş
+Minimal &value is a hard limit - Minimal &qiymat qatʼiy çegara
+Options - Parametrlar
+Mark MP3 file as copyrighted - MP3 faylni mualliflik huquqi bilan himoyalangan deb belgilaş
+Mark MP3 file as copyrighted. - MP3 faylni mualliflik huquqi bilan himoyalangan deb belgilaş.
+Cop&yrighted - Mualliflik &huquqi bilan himoyalangan
+Mark MP3 file as an original - MP3 faylni asl nusxa deb belgilaş
+Mark MP3 file as an original. - MP3 faylni asl nusxa deb belgilaş.
+Origi&nal - Asl &nusxa
+Try to use strict ISO encoding - Qatʼiy ISO kodlaşdan foydalanişga uriniş
+&ISO encoding - &ISO kodlaş
+&Error protection - &Xatodan himoya
+If checked and if cddb support is available, an id3 tag will be appended - Agar belgilansa va CDDB qöllab-quvvatlaşi mavjud bölsa, ID3 tegi qöşiladi
+&Write ID3 tag - ID3 tegini &yoziş
+Bi&trate: - Bi&treyt:
+The higher the bitrate, the better the quality and the larger the file. - Bitreyt qançalik yuqori bölsa, sifat şunça yaxşi va fayl şunça katta böladi.
+Encoding Method - Kodlaş usuli
+Bitrate: - Bitreyt:
+Co&nstant - &Doimiy
+Variab&le - Özgaruv&çan
+Audio channels: - Audio kanallar:
+This option controls whether MP3 files are recorded with one or two channels. Note that choosing <i>\"Mono\"</i> reduces file size, but also kills the stereo signal. - Uşbu parametr MP3 fayllarning bir yoki ikki kanal bilan yozilişini boşqaradi. <i>\"Mono\"</i> ni tanlaş fayl ölçamini kamaytiradi, ammo stereo signalni yöq qilişini unutmang.
+Stereo - Stereo
+Joint Stereo - Birgalikdagi stereo
+Dual Channel - İkki kanalli
+Mono - Mono
+Quality: - Sifat:
+Low - Past
+High - Yuqori

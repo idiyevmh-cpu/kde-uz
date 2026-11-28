@@ -1,0 +1,1292 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: smb4k\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 00:57+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: helpers/smb4kmounthelper.cpp:66
+#, kde-format
+msgid "The computer is not online."
+msgstr "Kompyuter tarmoqqa ulanmagan."
+
+#: helpers/smb4kmounthelper.cpp:75
+#, kde-format
+msgid "Could not create mount point for share %1."
+msgstr "%1 umumiy resursi uçun ulaniş nuqtasini yaratib bölmadi."
+
+#: helpers/smb4kmounthelper.cpp:79 helpers/smb4kmounthelper.cpp:194
+#, kde-format
+msgid "The mount point %1 is illegal."
+msgstr "%1 ulaniş nuqtasi nötöğri."
+
+#: helpers/smb4kmounthelper.cpp:85
+#, kde-format
+msgid "The mount command could not be found."
+msgstr "mount buyruği topilmadi."
+
+#: helpers/smb4kmounthelper.cpp:91
+#, kde-format
+msgid "Forbidden mount options were passed."
+msgstr "Taqiqlangan ulaniş parametrlari uzatildi."
+
+#: helpers/smb4kmounthelper.cpp:141
+#, kde-format
+msgid "There is something wrong with the provided Kerberos ticket."
+msgstr "Taqdim etilgan Kerberos çiptasida xatolik bor."
+
+#: helpers/smb4kmounthelper.cpp:181
+#, kde-format
+msgid "The mount process could not be started."
+msgstr "Ulaniş jarayonini işga tuşirib bölmadi."
+
+#: helpers/smb4kmounthelper.cpp:200
+#, kde-format
+msgid "The umount command could not be found."
+msgstr "umount buyruği topilmadi."
+
+#: helpers/smb4kmounthelper.cpp:206
+#, kde-format
+msgid "Forbidden unmount options were passed."
+msgstr "Taqiqlangan uziş parametrlari uzatildi."
+
+#: helpers/smb4kmounthelper.cpp:248
+#, kde-format
+msgid "The unmount process could not be started."
+msgstr "Uziş jarayonini işga tuşirib bölmadi."
+
+#: smb4k/main.cpp:47
+#, kde-format
+msgid "The argument is invalid. Please use either 'on' or 'off'."
+msgstr "Argument nötöğri. Iltimos, 'on' yoki 'off' qiymatidan foydalaning."
+
+#: smb4k/main.cpp:58 smb4k/main.cpp:76
+#, kde-format
+msgid "Profiles are disabled."
+msgstr "Profillar öçirilgan."
+
+#: smb4k/main.cpp:65
+#, kde-format
+msgid "The profile name is invalid."
+msgstr "Profil nomi nötöğri."
+
+#: smb4k/main.cpp:83
+#, kde-format
+msgid " (active)"
+msgstr " (faol)"
+
+#: smb4k/main.cpp:141 smb4k/smb4ksystemtray.cpp:49
+#, kde-format
+msgid "Smb4K"
+msgstr "Smb4K"
+
+#: smb4k/main.cpp:143
+#, kde-format
+msgid "Advanced network neighborhood browser and Samba share mounting utility"
+msgstr ""
+"Kengaytirilgan tarmoq muhiti brauzeri va Samba umumiy resurslarini ulaş vosit"
+"asi"
+
+#: smb4k/main.cpp:145
+#, kde-format
+msgid "© 2003-2026 Alexander Reinholdt"
+msgstr "© 2003-2026 Alexander Reinholdt"
+
+#: smb4k/main.cpp:150
+#, kde-format
+msgid "Alexander Reinholdt"
+msgstr "Alexander Reinholdt"
+
+#: smb4k/main.cpp:150
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: smb4k/main.cpp:151
+#, kde-format
+msgid "Wolfgang Geisendörfer"
+msgstr "Wolfgang Geisendörfer"
+
+#: smb4k/main.cpp:151
+#, kde-format
+msgid "Donator"
+msgstr "Homiy"
+
+#: smb4k/main.cpp:161
+#, kde-format
+msgid "Enable or disable the usage of profiles. <arg> can be 'on' or 'off'."
+msgstr ""
+"Profillardan foydalanişni yoqiş yoki öçiriş. <arg> 'on' yoki 'off' bölişi "
+"mumkin."
+
+#: smb4k/main.cpp:165
+#, kde-format
+msgid "Set the active profile to <profile>."
+msgstr "Faol profilni <profile> ga örnatiş."
+
+#: smb4k/main.cpp:168
+#, kde-format
+msgid "List all profiles."
+msgstr "Barça profillar röyxatini körsatiş."
+
+#: smb4k/main.cpp:171
+#, kde-format
+msgid "Remount all shares that were previously used."
+msgstr "Avval işlatilgan barça umumiy resurslarni qayta ulaş."
+
+#: smb4k/main.cpp:174
+#, kde-format
+msgid "Mount the share pointed to by <url>."
+msgstr "<url> körsatgan umumiy resursni ulaş."
+
+#. i18n: ectx: Menu (file)
+#: smb4k/smb4k_shell.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (network)
+#: smb4k/smb4k_shell.rc:9
+#, kde-format
+msgid "&Network"
+msgstr "&Tarmoq"
+
+#. i18n: ectx: Menu (shares)
+#: smb4k/smb4k_shell.rc:12
+#, kde-format
+msgid "Sh&ares"
+msgstr "Umumiy &resurslar"
+
+#. i18n: ectx: Menu (bookmarks)
+#: smb4k/smb4k_shell.rc:15
+#, kde-format
+msgid "&Bookmarks"
+msgstr "&Xatçöplar"
+
+#. i18n: ectx: Menu (settings)
+#: smb4k/smb4k_shell.rc:17
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: smb4k/smb4k_shell.rc:29
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: smb4k/smb4kbookmarkdialog.cpp:32
+#, kde-format
+msgid "Bookmark Shares"
+msgstr "Umumiy resurslarni xatçöplarga qöşiş"
+
+#: smb4k/smb4kbookmarkdialog.cpp:49
+#, kde-format
+msgid ""
+"All listed shares will be bookmarked. To add a label or category, double-click"
+" the respective bookmark entry."
+msgstr ""
+"Röyxatdagi barça umumiy resurslar xatçöplarga qöşiladi. Yorliq yoki toifa qöşi"
+"sh uçun tegişli xatçöp yozuviga ikki marta bosing."
+
+#: smb4k/smb4kbookmarkdialog.cpp:74 smb4k/smb4kconfigpagebookmarks.cpp:58
+#: smb4k/smb4kmountdialog.cpp:131
+#, kde-format
+msgid "Label:"
+msgstr "Yorliq:"
+
+#: smb4k/smb4kbookmarkdialog.cpp:81 smb4k/smb4kconfigpagebookmarks.cpp:66
+#: smb4k/smb4kmountdialog.cpp:138
+#, kde-format
+msgid "Category:"
+msgstr "Toifa:"
+
+#: smb4k/smb4kbookmarkeditor.cpp:29
+#, kde-format
+msgid "Bookmark Editor"
+msgstr "Xatçöp tahrirlovçisi"
+
+#: smb4k/smb4kbookmarkmenu.cpp:30 smb4k/smb4kconfigdialog.cpp:131
+#, kde-format
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: smb4k/smb4kbookmarkmenu.cpp:36
+#, kde-format
+msgid "&Edit Bookmarks"
+msgstr "Xatçöplarni &tahrirlaş"
+
+#: smb4k/smb4kbookmarkmenu.cpp:42 smb4k/smb4kmainwindow.cpp:111
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:133
+#: smb4k/smb4ksharesviewdockwidget.cpp:200
+#, kde-format
+msgid "Add &Bookmark"
+msgstr "&Xatçöp qöşiş"
+
+#: smb4k/smb4kbookmarkmenu.cpp:50 smb4k/smb4kbookmarkmenu.cpp:106
+#, kde-format
+msgid "Mount Bookmarks"
+msgstr "Xatçöplardagi resurslarni ulaş"
+
+#: smb4k/smb4kconfigdialog.cpp:125 smb4k/smb4kconfigpageuserinterface.cpp:141
+#, kde-format
+msgid "User Interface"
+msgstr "Foydalanuvçi interfeysi"
+
+#: smb4k/smb4kconfigdialog.cpp:126 smb4k/smb4knetworkbrowser.cpp:42
+#, kde-format
+msgid "Network"
+msgstr "Tarmoq"
+
+#: smb4k/smb4kconfigdialog.cpp:127 smb4k/smb4kmountdialog.cpp:111
+#, kde-format
+msgid "Mounting"
+msgstr "Ulanmoqda"
+
+#: smb4k/smb4kconfigdialog.cpp:128 smb4k/smb4ksynchronizationdialog.cpp:29
+#: smb4k/smb4ksynchronizationdialog.cpp:47
+#, kde-format
+msgid "Synchronization"
+msgstr "Sinxronizatsiya"
+
+#: smb4k/smb4kconfigdialog.cpp:129
+#, kde-format
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#: smb4k/smb4kconfigdialog.cpp:130 smb4k/smb4kconfigdialog.cpp:132
+#: smb4k/smb4kconfigdialog.cpp:134 smb4k/smb4kconfigdialog.cpp:242
+#: smb4k/smb4kconfigdialog.cpp:243 smb4k/smb4kconfigdialog.cpp:244
+#, kde-format
+msgid " (Profile: %1)"
+msgstr " (Profil: %1)"
+
+#: smb4k/smb4kconfigdialog.cpp:133 smb4k/smb4kmountdialog.cpp:163
+#, kde-format
+msgid "Custom Settings"
+msgstr "Maxsus sozlamalar"
+
+#: smb4k/smb4kconfigdialog.cpp:135 smb4k/smb4kconfigpageprofiles.cpp:54
+#: smb4k/smb4kprofilesmenu.cpp:22
+#, kde-format
+msgid "Profiles"
+msgstr "Profillar"
+
+#: smb4k/smb4kconfigdialog.cpp:160
+#, kde-format
+msgid ""
+"An incorrect setting has been found. You are now taken\nto the corresponding c"
+"onfiguration page to fix it."
+msgstr ""
+"Nötöğri sozlama topildi. Endi uni tuzatiş uçun\ntegişli sozlamalar sahifasig"
+"a ötkazilasiz."
+
+#: smb4k/smb4kconfigdialog.cpp:229
+#, kde-format
+msgid ""
+"You have made changes to the profiles. You have to apply\nthem in order to be "
+"able to use them in the rest of the\nconfiguration dialog."
+msgstr ""
+"Profillarga özgartirişlar kiritdingiz. Sozlamalar oynasining\nqolgan qismlarid"
+"a ulardan foydalaniş uçun avval ularni\nqöllaşingiz kerak."
+
+#: smb4k/smb4kconfigpageauthentication.cpp:31
+#, kde-format
+msgid "Default Login"
+msgstr "Standart kiriş"
+
+#: smb4k/smb4kconfigpageauthentication.cpp:34
+#: smb4k/smb4kconfigpagebookmarks.cpp:75 smb4k/smb4khomesuserdialog.cpp:63
+#: smb4k/smb4ktooltip.cpp:230
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: smb4k/smb4kconfigpageauthentication.cpp:42
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:84 smb4k/smb4kcustomsettingseditorwidget.cpp:82
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:299
+#: smb4k/smb4kmountdialog.cpp:94 smb4k/smb4ktooltip.cpp:167
+#, kde-format
+msgid "Workgroup:"
+msgstr "Işçi guruh:"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:92 smb4k/smb4kcustomsettingseditorwidget.cpp:74
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:291
+#: smb4k/smb4kmountdialog.cpp:87 smb4k/smb4ktooltip.cpp:164
+#: smb4k/smb4ktooltip.cpp:193
+#, kde-format
+msgid "IP Address:"
+msgstr "IP manzil:"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:125
+#: smb4k/smb4kconfigpagecustomsettings.cpp:80
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:131
+#, kde-format
+msgid "Add Category"
+msgstr "Toifa qöşiş"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:137
+#: smb4k/smb4kconfigpagecustomsettings.cpp:84
+#: smb4k/smb4kconfigpageprofiles.cpp:78
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:143
+#: smb4k/smb4kconfigpagecustomsettings.cpp:88
+#, kde-format
+msgid "Clear List"
+msgstr "Röyxatni tozalaş"
+
+#: smb4k/smb4kconfigpagebookmarks.cpp:455
+#, kde-format
+msgid "New Category"
+msgstr "Yangi toifa"
+
+#: smb4k/smb4kconfigpagecustomsettings.cpp:64
+#, kde-format
+msgid "All fine."
+msgstr "Hammasi joyida."
+
+#: smb4k/smb4kconfigpagecustomsettings.cpp:202
+#, kde-format
+msgid "The item <b>%1</b> was removed, because all custom settings were reset."
+msgstr ""
+"<b>%1</b> elementi olib taşlandi, çunki barça maxsus sozlamalar asl holiga qay"
+"tarildi."
+
+#: smb4k/smb4kconfigpagemounting.cpp:101 smb4k/smb4kconfigpagemounting.cpp:391
+#: smb4k/smb4kconfigpagenetwork.cpp:105 smb4k/smb4kconfigpagesynchronization.cpp:51
+#: smb4k/smb4kconfigpageuserinterface.cpp:146
+#, kde-format
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#: smb4k/smb4kconfigpagemounting.cpp:126 smb4k/smb4kconfigpagemounting.cpp:416
+#, kde-format
+msgid " min"
+msgstr " daq"
+
+#: smb4k/smb4kconfigpagemounting.cpp:156 smb4k/smb4kconfigpagemounting.cpp:442
+#: smb4k/smb4kconfigpagenetwork.cpp:126 smb4k/smb4kconfigpagesynchronization.cpp:118
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:101
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:318
+#, kde-format
+msgid "Basic Settings"
+msgstr "Asosiy sozlamalar"
+
+#: smb4k/smb4kconfigpagemounting.cpp:167 smb4k/smb4kconfigpagemounting.cpp:453
+#, kde-format
+msgid "Common Options"
+msgstr "Umumiy parametrlar"
+
+#: smb4k/smb4kconfigpagemounting.cpp:207
+#, kde-format
+msgid "CIFS Unix Extensions Support"
+msgstr "CIFS Unix kengaytmalarini qöllab-quvvatlaş"
+
+#: smb4k/smb4kconfigpagemounting.cpp:225 smb4k/smb4kconfigpagemounting.cpp:460
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:124
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:325
+#, kde-format
+msgid "User ID:"
+msgstr "Foydalanuvçi ID:"
+
+#: smb4k/smb4kconfigpagemounting.cpp:231 smb4k/smb4kconfigpagemounting.cpp:466
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:130
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:331
+#, kde-format
+msgid "Group ID:"
+msgstr "Guruh ID:"
+
+#: smb4k/smb4kconfigpagemounting.cpp:276 smb4k/smb4kcustomsettingseditorwidget.cpp:172
+#, kde-format
+msgid "Common Mount Settings"
+msgstr "Umumiy ulaniş sozlamalari"
+
+#: smb4k/smb4kconfigpagemounting.cpp:284
+#, kde-format
+msgid "Advanced Options"
+msgstr "Qöşimça parametrlar"
+
+#: smb4k/smb4kconfigpagemounting.cpp:371 smb4k/smb4kcustomsettingseditorwidget.cpp:193
+#, kde-format
+msgid "Advanced Mount Settings"
+msgstr "Qöşimça ulaniş sozlamalari"
+
+#: smb4k/smb4kconfigpagemounting.cpp:509
+#, kde-format
+msgid "Character Sets"
+msgstr "Belgilar töplamlari"
+
+#: smb4k/smb4kconfigpagemounting.cpp:563 smb4k/smb4kcustomsettingseditorwidget.cpp:368
+#, kde-format
+msgid "Mount Settings"
+msgstr "Ulaniş sozlamalari"
+
+#: smb4k/smb4kconfigpagenetwork.cpp:40 smb4k/smb4kcustomsettingseditorwidget.cpp:242
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:417
+#, kde-format
+msgid "Browse Settings"
+msgstr "Köriş sozlamalari"
+
+#: smb4k/smb4kconfigpagenetwork.cpp:137
+#, kde-format
+msgid "Samba"
+msgstr "Samba"
+
+#: smb4k/smb4kconfigpagenetwork.cpp:178
+#, kde-format
+msgid "Wake-On-LAN"
+msgstr "Wake-On-LAN"
+
+#: smb4k/smb4kconfigpagenetwork.cpp:198
+#, kde-format
+msgid " s"
+msgstr " s"
+
+#: smb4k/smb4kconfigpagenetwork.cpp:207
+#, kde-format
+msgid ""
+"Define the hosts that should be woken up via the custom settings editor."
+msgstr ""
+"Maxsus sozlamalar muharriri orqali uyğotilişi kerak bölgan xostlarni belgilang"
+"."
+
+#: smb4k/smb4kconfigpagenetwork.cpp:217
+#, kde-format
+msgid "Advanced Settings"
+msgstr "Qöşimça sozlamalar"
+
+#: smb4k/smb4kconfigpageprofiles.cpp:44
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: smb4k/smb4kconfigpageprofiles.cpp:75
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#: smb4k/smb4kconfigpageprofiles.cpp:82
+#, kde-format
+msgid "Set Active"
+msgstr "Faol qiliş"
+
+#: smb4k/smb4kconfigpageprofiles.cpp:86
+#, kde-format
+msgid "Move Up"
+msgstr "Yuqoriga köçiriş"
+
+#: smb4k/smb4kconfigpageprofiles.cpp:90
+#, kde-format
+msgid "Move Down"
+msgstr "Oynani joyidan köçiriş"
+
+#: smb4k/smb4kconfigpageprofiles.cpp:94
+#, kde-format
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:32
+#, kde-format
+msgid "Synchronization Directory"
+msgstr "Sinxronizatsiya jildi"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:82
+#, kde-format
+msgid "Backups"
+msgstr "Zaxira nusxalar"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:127
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:163
+#, kde-format
+msgid "Links"
+msgstr "Havolalar"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:210
+#, kde-format
+msgid "File Handling"
+msgstr "Fayllar bilan işlaş"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:218
+#, kde-format
+msgid "File Attributes"
+msgstr "Fayl atributlari"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:263
+#, kde-format
+msgid "Ownership"
+msgstr "Egalik"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:279
+#, kde-format
+msgid "File Attributes && Ownership"
+msgstr "Fayl atributlari && egalik"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:288
+#, kde-format
+msgid "Compression"
+msgstr "Siqiş"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:327
+#, kde-format
+msgid "Files"
+msgstr "Fayllar"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:337
+#: smb4k/smb4kconfigpagesynchronization.cpp:348
+#, kde-format
+msgid " kB"
+msgstr " kB"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:373
+#: smb4k/smb4kconfigpagesynchronization.cpp:592
+#: smb4k/smb4kconfigpagesynchronization.cpp:608
+#, kde-format
+msgid "Miscellaneous"
+msgstr "Har xil"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:383
+#, kde-format
+msgid " kB/s"
+msgstr " kB/s"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:390
+#, kde-format
+msgid "File Transfer"
+msgstr "Fayl uzatiş"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:399
+#, kde-format
+msgid "Files && Directories"
+msgstr "Fayllar && jildlar"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:445
+#, kde-format
+msgid "Restrictions"
+msgstr "Çeklovlar"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:461
+#, kde-format
+msgid "File Deletion"
+msgstr "Faylni öçiriş"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:470
+#, kde-format
+msgid "General Filtering Settings"
+msgstr "Umumiy filtrlaş sozlamalari"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:525
+#, kde-format
+msgid "Filter Rules"
+msgstr "Filtr qoidalari"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:552
+#, kde-format
+msgid "Filtering"
+msgstr "Filtrlaş"
+
+#: smb4k/smb4kconfigpagesynchronization.cpp:561
+#, kde-format
+msgid "Checksums"
+msgstr "Tekşiruv yiğindilari"
+
+#: smb4k/smb4kconfigpageuserinterface.cpp:32
+#, kde-format
+msgid "Main Window"
+msgstr "Asosiy oyna"
+
+#: smb4k/smb4kconfigpageuserinterface.cpp:56
+#: smb4k/smb4kmainwindow.cpp:169
+#, kde-format
+msgid "Network Neighborhood"
+msgstr "Tarmoq muhiti"
+
+#: smb4k/smb4kconfigpageuserinterface.cpp:96
+#, kde-format
+msgid "Shares View"
+msgstr "Umumiy resurslar körinişi"
+
+#: smb4k/smb4kconfigpageuserinterface.cpp:162
+#, kde-format
+msgid "Program Launch"
+msgstr "Dasturni işga tuşiriş"
+
+#: smb4k/smb4kcustomsettingseditor.cpp:29
+#, kde-format
+msgid "Custom Settings Editor"
+msgstr "Maxsus sozlamalar muharriri"
+
+#: smb4k/smb4kcustomsettingseditor.cpp:52
+#, kde-format
+msgid "No network item was set."
+msgstr "Heç qanday tarmoq elementi tanlanmagan."
+
+#: smb4k/smb4kcustomsettingseditor.cpp:115
+#, kde-format
+msgid ""
+"Define custom settings for host <b>%1</b> and all the shares it provides."
+msgstr ""
+"<b>%1</b> xosti va u taqdim etadigan barça umumiy resurslar uçun maxsus sozlam"
+"alarni belgilang."
+
+#: smb4k/smb4kcustomsettingseditor.cpp:149
+#, kde-format
+msgid "Define custom settings for share <b>%1</b>."
+msgstr "<b>%1</b> umumiy resursi uçun maxsus sozlamalarni belgilang."
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:89
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:306
+#, kde-format
+msgid "Always remount this share"
+msgstr "Uşbu umumiy resursni doim qayta ulaş"
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:118
+#, kde-format
+msgid "This server supports the CIFS Unix extensions"
+msgstr "Bu server CIFS Unix kengaytmalarini qöllab-quvvatlaydi"
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:253
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:428
+#, kde-format
+msgid "MAC Address:"
+msgstr "MAC manzil:"
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:260
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:435
+#, kde-format
+msgid "Find MAC address"
+msgstr "MAC manzilni topiş"
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:270
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:444
+#, kde-format
+msgid "Send magic packet before scanning the network neighborhood"
+msgstr "Tarmoq muhitini skanerlaşdan oldin sehrli paket yuboriş"
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:272
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:446
+#, kde-format
+msgid "Send magic packet before mounting a share"
+msgstr "Umumiy resursni ulaşdan oldin sehrli paket yuboriş"
+
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:283
+#: smb4k/smb4kcustomsettingseditorwidget.cpp:457
+#, kde-format
+msgid "Wake-On-LAN Settings"
+msgstr "Wake-On-LAN sozlamalari"
+
+#: smb4k/smb4khomesuserdialog.cpp:31
+#, kde-format
+msgid "Specify User"
+msgstr "Foydalanuvçini körsatiş"
+
+#: smb4k/smb4khomesuserdialog.cpp:47
+#, kde-format
+msgid "Please specify a username."
+msgstr "Iltimos, foydalanuvçi nomini körsating."
+
+#: smb4k/smb4khomesuserdialog.cpp:123
+#, kde-format
+msgid "Please specify a username for share<br><b>%1</b>."
+msgstr ""
+"Iltimos, <b>%1</b><br>umumiy resursi uçun foydalanuvçi nomini körsating."
+
+#: smb4k/smb4kmainwindow.cpp:107
+#, kde-format
+msgid "Dock Widgets"
+msgstr "Qöşma panellar"
+
+#: smb4k/smb4kmainwindow.cpp:180 smb4k/smb4ksharesmenu.cpp:39
+#, kde-format
+msgid "Mounted Shares"
+msgstr "Ulangan umumiy resurslar"
+
+#: smb4k/smb4kmainwindow.cpp:281
+#, kde-format
+msgid ""
+"<qt>Closing the main window will keep Smb4K running in the system tray.<br>Use"
+" <i>Quit</i> from the <i>File</i> menu to quit the application.</qt>"
+msgstr ""
+"<qt>Asosiy oynani yopiş Smb4K dasturini tizim treyida işlaşda davom ettiradi"
+".<br>Dasturdan çiqiş uçun <i>Fayl</i> menyusidan <i>Çiqiş</i> bandini tanlan"
+"g.</qt>"
+
+#: smb4k/smb4kmainwindow.cpp:283
+#, kde-format
+msgid "Docking"
+msgstr "Treyga joylaştiriş"
+
+#: smb4k/smb4kmainwindow.cpp:338
+#, kde-format
+msgid "There are currently no shares mounted."
+msgstr "Hozirda heç qanday umumiy resurs ulanmagan."
+
+#: smb4k/smb4kmainwindow.cpp:341
+#, kde-format
+msgid "There is currently %1 share mounted."
+msgid_plural "There are currently %1 shares mounted."
+msgstr[0] "Hozirda %1 ta umumiy resurs ulangan."
+msgstr[1] "Hozirda %1 ta umumiy resurs ulangan."
+
+#: smb4k/smb4kmainwindow.cpp:487
+#, kde-format
+msgid "Looking for workgroups and domains..."
+msgstr "Işçi guruhlar va domenlar qidirilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:492
+#, kde-format
+msgid "Looking for hosts in domain %1..."
+msgstr "%1 domenidagi xostlar qidirilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:497
+#, kde-format
+msgid "Looking for shares provided by host %1..."
+msgstr "%1 xosti taqdim etgan umumiy resurslar qidirilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:505 smb4k/smb4kmainwindow.cpp:514
+#, kde-format
+msgid "Looking for files and directories in %1..."
+msgstr "%1 içidagi fayllar va jildlar qidirilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:531
+#, kde-format
+msgid "Waking up remote hosts..."
+msgstr "Masofaviy xostlar uyğotilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:536
+#, kde-format
+msgid "Sending file to printer %1..."
+msgstr "Fayl %1 printeriga yuborilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:540
+#, kde-format
+msgid "Searching..."
+msgstr "Qidirilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:561 smb4k/smb4kmainwindow.cpp:608
+#: smb4k/smb4kmainwindow.cpp:697
+#, kde-format
+msgid "Done."
+msgstr "Tayyor."
+
+#: smb4k/smb4kmainwindow.cpp:579
+#, kde-format
+msgid "Mounting..."
+msgstr "Ulanmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:583
+#, kde-format
+msgid "Unmounting..."
+msgstr "Uzilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:587
+#, kde-format
+msgid "Waking up host..."
+msgstr "Xost uyğotilmoqda..."
+
+#: smb4k/smb4kmainwindow.cpp:621
+#, kde-format
+msgid "%1 has been mounted successfully."
+msgstr "%1 muvaffaqiyatli ulandi."
+
+#: smb4k/smb4kmainwindow.cpp:644
+#, kde-format
+msgid "%1 has been unmounted successfully."
+msgstr "%1 muvaffaqiyatli uzildi."
+
+#: smb4k/smb4kmainwindow.cpp:683
+#, kde-format
+msgid "Synchronizing %1"
+msgstr "%1 sinxronizatsiya qilinmoqda"
+
+#: smb4k/smb4kmountdialog.cpp:38
+#, kde-format
+msgid "Mount Dialog"
+msgstr "Ulaniş oynasi"
+
+#: smb4k/smb4kmountdialog.cpp:64
+#, kde-format
+msgid ""
+"Enter the location and optionally the IP address and workgroup to mount a shar"
+"e."
+msgstr ""
+"Umumiy resursni ulaş uçun joylaşuvni hamda ixtiyoriy ravişda IP manzil va i"
+"şçi guruhni kiriting."
+
+#: smb4k/smb4kmountdialog.cpp:79 smb4k/smb4ktooltip.cpp:196
+#: smb4k/smb4ktooltip.cpp:224
+#, kde-format
+msgid "Location:"
+msgstr "Manzil:"
+
+#: smb4k/smb4kmountdialog.cpp:121
+#, kde-format
+msgid "Bookmark this share"
+msgstr "Bu umumiy resursni xatçöplarga qöşiş"
+
+#: smb4k/smb4kmountdialog.cpp:155
+#, kde-format
+msgid "Bookmark"
+msgstr "Xatçöp"
+
+#: smb4k/smb4knetworkbrowser.cpp:43
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#: smb4k/smb4knetworkbrowser.cpp:44
+#, kde-format
+msgid "IP Address"
+msgstr "IP manzil"
+
+#: smb4k/smb4knetworkbrowser.cpp:45
+#, kde-format
+msgid "Comment"
+msgstr "Izoh"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:101
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:383
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:446
+#, kde-format
+msgid "Scan Netwo&rk"
+msgstr "Ta&rmoqni skanerlaş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:103
+#, kde-format
+msgid "&Abort"
+msgstr "&Bekor qiliş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:115
+#, kde-format
+msgid "&Search"
+msgstr "&Qidiruv"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:139
+#: smb4k/smb4ksharesviewdockwidget.cpp:205
+#, kde-format
+msgid "Ctrl+B"
+msgstr "Ctrl+B"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:144
+#: smb4k/smb4ksharesmenu.cpp:184 smb4k/smb4ksharesviewdockwidget.cpp:210
+#, kde-format
+msgid "Add &Custom Settings"
+msgstr "&Maxsus sozlamalarni qöşiş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:150
+#: smb4k/smb4ksharesviewdockwidget.cpp:215
+#, kde-format
+msgid "Ctrl+C"
+msgstr "Ctrl+C"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:156
+#: smb4k/smb4ksystemtray.cpp:53
+#, kde-format
+msgid "&Open Mount Dialog"
+msgstr "Ulaniş &oynasini oçiş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:162
+#, kde-format
+msgid "Ctrl+O"
+msgstr "Ctrl+O"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:175
+#, kde-format
+msgid "Au&thentication"
+msgstr "&Autentifikatsiya"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:181
+#, kde-format
+msgid "Ctrl+T"
+msgstr "Ctrl+T"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:186
+#, kde-format
+msgid "Pre&view"
+msgstr "&Oldindan köriş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:192
+#, kde-format
+msgid "Ctrl+V"
+msgstr "Ctrl+V"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:197
+#, kde-format
+msgid "&Print File"
+msgstr "Faylni &çop etiş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:203
+#, kde-format
+msgid "Ctrl+P"
+msgstr "Ctrl+P"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:209
+#, kde-format
+msgid "&Mount"
+msgstr "&Ulaş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:210
+#: smb4k/smb4ksharesviewdockwidget.cpp:172
+#, kde-format
+msgid "&Unmount"
+msgstr "&Uziş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:221
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:949
+#, kde-format
+msgid "Ctrl+M"
+msgstr "Ctrl+M"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:397
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:408
+#, kde-format
+msgid "Scan Compute&r"
+msgstr "Komp&yuterni skanerlaş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:433
+#, kde-format
+msgid "Scan Wo&rkgroup"
+msgstr "Işçi &guruhni skanerlaş"
+
+#: smb4k/smb4knetworkbrowserdockwidget.cpp:951
+#: smb4k/smb4ksharesviewdockwidget.cpp:177
+#, kde-format
+msgid "Ctrl+U"
+msgstr "Ctrl+U"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:34
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:41
+#, kde-format
+msgid "Search string"
+msgstr "Qidiruv satri"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:52
+#, kde-format
+msgid "Search"
+msgstr "Qidiriş"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:54
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:63
+#, kde-format
+msgid "Item Down"
+msgstr "Elementni pastga"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:72
+#, kde-format
+msgid "Item Up"
+msgstr "Elementni yuqoriga"
+
+#: smb4k/smb4knetworksearchtoolbar.cpp:81
+#, kde-format
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: smb4k/smb4kpassworddialog.cpp:39
+#, kde-format
+msgid "Please enter a username and a password for the host <b>%1</b>."
+msgstr "Iltimos, <b>%1</b> xosti uçun foydalanuvçi nomi va parolni kiriting."
+
+#: smb4k/smb4kpassworddialog.cpp:52
+#, kde-format
+msgid "Please enter a username and a password for the share <b>%1</b>."
+msgstr ""
+"Iltimos, <b>%1</b> umumiy resursi uçun foydalanuvçi nomi va parolni kiriting."
+
+#: smb4k/smb4kpreviewdialog.cpp:30
+#, kde-format
+msgid "Preview Dialog"
+msgstr "Oldindan köriş oynasi"
+
+#: smb4k/smb4kpreviewdialog.cpp:47
+#, kde-format
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: smb4k/smb4kpreviewdialog.cpp:49
+#, kde-format
+msgid "Abort"
+msgstr "Töxtatiş (Bekor qiliş)"
+
+#: smb4k/smb4kpreviewdialog.cpp:57
+#, kde-format
+msgid "Up"
+msgstr "Yuqoriga"
+
+#: smb4k/smb4kpreviewdialog.cpp:130
+#, kde-format
+msgid "Preview of %1"
+msgstr "%1 ni oldindan köriş"
+
+#: smb4k/smb4kprintdialog.cpp:29
+#, kde-format
+msgid "Print Dialog"
+msgstr "Çop etiş oynasi"
+
+#: smb4k/smb4kprintdialog.cpp:46
+#, kde-format
+msgid "Print a file."
+msgstr "Faylni çop etiş."
+
+#: smb4k/smb4kprintdialog.cpp:61
+#, kde-format
+msgid "File:"
+msgstr "Fayl:"
+
+#: smb4k/smb4kprintdialog.cpp:69
+#, kde-format
+msgid "Copies:"
+msgstr "Nusxalar:"
+
+#: smb4k/smb4kprintdialog.cpp:87
+#, kde-format
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: smb4k/smb4kprintdialog.cpp:123
+#, kde-format
+msgid "Print a file to printer <b>%1</b>."
+msgstr "Faylni <b>%1</b> printeriga çop etiş."
+
+#: smb4k/smb4ksharesmenu.cpp:47 smb4k/smb4ksharesviewdockwidget.cpp:182
+#, kde-format
+msgid "U&nmount All"
+msgstr "Barçasini &uziş"
+
+#: smb4k/smb4ksharesmenu.cpp:152
+#, kde-format
+msgid "Unmount"
+msgstr "Ulanişni uziş (unmount)"
+
+#: smb4k/smb4ksharesmenu.cpp:171
+#, kde-format
+msgid "Add Bookmark"
+msgstr "Xatçöp qöşiş"
+
+#: smb4k/smb4ksharesmenu.cpp:197 smb4k/smb4ksynchronizationdialog.cpp:92
+#, kde-format
+msgid "Synchronize"
+msgstr "Sinxronlaştiriş"
+
+#: smb4k/smb4ksharesmenu.cpp:216
+#, kde-format
+msgid "Open with Konsole"
+msgstr "Konsole orqali oçiş"
+
+#: smb4k/smb4ksharesmenu.cpp:230
+#, kde-format
+msgid "Open with File Manager"
+msgstr "Fayl boşqaruvçisida oçiş"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:127
+#, kde-format
+msgid "View Modes"
+msgstr "Köriniş rejimlari"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:133
+#, kde-format
+msgid "Icon View"
+msgstr "Nişonça körinişi"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:139
+#, kde-format
+msgid "List View"
+msgstr "Oy körinişi"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:187
+#, kde-format
+msgid "Ctrl+N"
+msgstr "Ctrl+N"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:220
+#, kde-format
+msgid "S&ynchronize"
+msgstr "&Sinxronizatsiya qiliş"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:225
+#, kde-format
+msgid "Ctrl+Y"
+msgstr "Ctrl+Y"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:238
+#, kde-format
+msgid "Open with Konso&le"
+msgstr "Konso&le orqali oçiş"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:243
+#, kde-format
+msgid "Ctrl+L"
+msgstr "Ctrl+L"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:245
+#, kde-format
+msgid "Open with F&ile Manager"
+msgstr "Fayl &menejyeri orqali oçiş"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:250
+#, kde-format
+msgid "Ctrl+I"
+msgstr "Ctrl+I"
+
+#: smb4k/smb4ksharesviewdockwidget.cpp:364
+#, kde-format
+msgid ""
+"<qt>There is no active connection to the share <b>%1</b>! You cannot drop any "
+"files here.</qt>"
+msgstr ""
+"<qt><b>%1</b> umumiy resursiga faol ulaniş yöq! Bu yerga fayllarni taşlay olma"
+"ysiz.</qt>"
+
+#: smb4k/smb4ksynchronizationdialog.cpp:62
+#, kde-format
+msgid "Source:"
+msgstr "Manba:"
+
+#: smb4k/smb4ksynchronizationdialog.cpp:72
+#, kde-format
+msgid "Destination:"
+msgstr "Manzil:"
+
+#: smb4k/smb4ksynchronizationdialog.cpp:90
+#, kde-format
+msgid "Swap Paths"
+msgstr "Yöllarni almaştiriş"
+
+#: smb4k/smb4ksynchronizationdialog.cpp:130
+#, kde-format
+msgid ""
+"Please provide the source and destination directory for the synchronization of"
+" <b>%1</b>."
+msgstr ""
+"Iltimos, <b>%1</b> ni sinxronizatsiya qiliş uçun manba va manzil jildini körs"
+"ating."
+
+#: smb4k/smb4ktooltip.cpp:128
+#, kde-format
+msgid "Type:"
+msgstr "Turi:"
+
+#: smb4k/smb4ktooltip.cpp:137
+#, kde-format
+msgid "DNS-SD Browsing Domain"
+msgstr "DNS-SD köriş domeni"
+
+#: smb4k/smb4ktooltip.cpp:139
+#, kde-format
+msgid "Workgroup"
+msgstr "Işçi guruh"
+
+#: smb4k/smb4ktooltip.cpp:144
+#, kde-format
+msgid "Master Browser:"
+msgstr "Asosiy brauzer:"
+
+#: smb4k/smb4ktooltip.cpp:158
+#, kde-format
+msgid "Host"
+msgstr "Xost"
+
+#: smb4k/smb4ktooltip.cpp:161 smb4k/smb4ktooltip.cpp:177
+#, kde-format
+msgid "Comment:"
+msgstr "Izoh:"
+
+#: smb4k/smb4ktooltip.cpp:174
+#, kde-format
+msgid "Share (%1)"
+msgstr "Umumiy resurs (%1)"
+
+#: smb4k/smb4ktooltip.cpp:181
+#, kde-format
+msgid "Mounted:"
+msgstr "Ulangan:"
+
+#: smb4k/smb4ktooltip.cpp:184
+#, kde-format
+msgid "yes"
+msgstr "ha"
+
+#: smb4k/smb4ktooltip.cpp:184
+#, kde-format
+msgid "no"
+msgstr "yöq"
+
+#: smb4k/smb4ktooltip.cpp:190
+#, kde-format
+msgid "Host:"
+msgstr "Xost:"
+
+#: smb4k/smb4ktooltip.cpp:227
+#, kde-format
+msgid "Mountpoint:"
+msgstr "Ulaniş nuqtasi:"
+
+#: smb4k/smb4ktooltip.cpp:229 smb4k/smb4ktooltip.cpp:232
+#: smb4k/smb4ktooltip.cpp:233 smb4k/smb4ktooltip.cpp:246
+#, kde-format
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: smb4k/smb4ktooltip.cpp:236
+#, kde-format
+msgid "Owner:"
+msgstr "Egasi:"
+
+#: smb4k/smb4ktooltip.cpp:239
+#, kde-format
+msgid "File system:"
+msgstr "Fayl tizimi:"
+
+#: smb4k/smb4ktooltip.cpp:244
+#, kde-format
+msgid "%1 free of %2 (%3 used)"
+msgstr "%2 dan %1 böş (%3 işlatilgan)"
+
+#: smb4k/smb4ktooltip.cpp:250
+#, kde-format
+msgid "Size:"
+msgstr "Ölçami:"

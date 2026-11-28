@@ -1,0 +1,603 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: akonadi_davgroupware_resource\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: configwidget.cpp:38
+#, kde-format
+msgctxt "@title:window"
+msgid "DAV Resource Configuration"
+msgstr "DAV resursi moslamasi"
+
+#: configwidget.cpp:44
+#, kde-format
+msgid "Protocol"
+msgstr "Protokol"
+
+#: configwidget.cpp:44 urlconfigurationdialog.cpp:268
+#, kde-format
+msgid "URL"
+msgstr "URL"
+
+#: configwidget.cpp:57
+#, kde-format
+msgid "Days"
+msgstr "Kunlar"
+
+#: configwidget.cpp:58
+#, kde-format
+msgid "Months"
+msgstr "Oylar"
+
+#: configwidget.cpp:59
+#, kde-format
+msgid "Years"
+msgstr "Yillar"
+
+#: configwidget.cpp:170
+#, kde-format
+msgid ""
+"Another configuration entry already uses the same URL/protocol couple.\n"
+"Please use a different URL"
+msgstr ""
+"Başqa bir moslama yozuvi allaqaçon bir xil URL/protokol juftligidan foydalanmoqda.\n"
+"Başqa URL manzilidan foydalaning"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: configwidget.ui:29
+#, kde-format
+msgid "Display name:"
+msgstr "Körsatiladigan nom:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: configwidget.ui:39
+#, kde-format
+msgid "Refresh every:"
+msgstr "Har birini yangilaş:"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_refreshInterval)
+#: configwidget.ui:48
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: configwidget.ui:58
+#, kde-format
+msgid "minutes"
+msgstr "daqiqa"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: configwidget.ui:80 urlconfigurationdialog.ui:120
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: configwidget.ui:107 setupwizard.cpp:241 urlconfigurationdialog.ui:136
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_limitSyncRange)
+#: configwidget.ui:134
+#, kde-format
+msgid "Select this to reduce the load on the server and speed-up your syncs"
+msgstr "Serverdagi yuklamani kamaytiriş va sinxronlaşni tezlaştiş uçun buni tanlang"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_limitSyncRange)
+#: configwidget.ui:137
+#, kde-format
+msgid "Limiting the time span range will lessen the load on the remote server and speed-up your initial sync."
+msgstr "Vaqt oraliğini çeklaş masofaviy serverdagi yuklamani kamaytiradi va dastlabki sinxronlaşni tezlaştişadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_limitSyncRange)
+#: configwidget.ui:140
+#, kde-format
+msgid "Limit retrieval time range"
+msgstr "Oliş vaqt oraliğini çeklaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: configwidget.ui:152
+#, kde-format
+msgid "Only sync data more recent than"
+msgstr "Faqat şundan yangiroq maʼlumotlarni sinxronlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_41)
+#: configwidget.ui:191
+#, kde-format
+msgid "Server Configuration:"
+msgstr "Server moslamasi:"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: configwidget.ui:205
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, searchButton)
+#: configwidget.ui:212 searchdialog.ui:151
+#, kde-format
+msgid "Search"
+msgstr "Qidiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeButton)
+#: configwidget.ui:219
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, editButton)
+#: configwidget.ui:226
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: davfreebusyhandler.cpp:60
+#, kde-format
+msgid "No schedule-outbox found for %1"
+msgstr "%1 uçun reja çiqiş qutisi topilmadi"
+
+#: davfreebusyhandler.cpp:192 davfreebusyhandler.cpp:203
+#, kde-format
+msgid "Invalid response from the server"
+msgstr "Serverdan notöğri javob"
+
+#: davfreebusyhandler.cpp:214
+#, kde-format
+msgid "Unable to parse free-busy data received"
+msgstr "Qabul qilingan bandlik maʼlumotlarini tahlil qilib bölmadi"
+
+#: davgroupwareresource.cpp:295
+#, kde-format
+msgid "Unable to retrieve free-busy info while offline"
+msgstr "Oflayn rejimda bandlik maʼlumotini olib bölmadi"
+
+#: davgroupwareresource.cpp:382
+#, kde-format
+msgid "Fetching collections"
+msgstr "Töplamlar olinmoqda"
+
+#: davgroupwareresource.cpp:442
+#, kde-format
+msgid "Asked to retrieve items for an unknown collection: %1"
+msgstr "Nomaʼlum töplam uçun elementlarni oliş söraldi: %1"
+
+#: davgroupwareresource.cpp:516
+#, kde-format
+msgid "Invalid collection for item %1."
+msgstr "%1 elementi uçun notöğri töplam."
+
+#: davgroupwareresource.cpp:900
+#, kde-format
+msgid "Unable to modify items: %1"
+msgstr "Elementlarni özgartirib bölmadi: %1"
+
+#: davgroupwareresource.cpp:973
+#, kde-format
+msgid "Unable to modify collection: %1"
+msgstr "Töplamni özgartirib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1103
+#, kde-format
+msgid "Unable to create collection: %1"
+msgstr "Töplamni yaratib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1132
+#, kde-format
+msgid "Unable to remove collection: %1"
+msgstr "Töplamni olib taşlab bölmadi: %1"
+
+#: davgroupwareresource.cpp:1154
+#, kde-format
+msgid "Unable to retrieve collection: %1"
+msgstr "Töplamni olib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1169
+#, kde-format
+msgid "Failed to retrieve collection: %1"
+msgstr "Töplamni oliş muvaffaqiyatsiz tugadi: %1"
+
+#: davgroupwareresource.cpp:1213
+#, kde-format
+msgid "Unable to retrieve collections: %1"
+msgstr "Töplamlarni olib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1373 davgroupwareresource.cpp:1913
+#: davgroupwareresource.cpp:1943
+#, kde-format
+msgid "Unable to retrieve items: %1"
+msgstr "Elementlarni olib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1504
+#, kde-format
+msgid "Unable to retrieve item: %1"
+msgstr "Elementni olib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1524
+#, kde-format
+msgid "Unable to retrieve item: failed to parse item data. Maybe it was deleted already."
+msgstr "Elementni olib bölmadi: element maʼlumotlarini tahlil qilib bölmadi. Ehtimol u allaqaçon öçirilgandir."
+
+#: davgroupwareresource.cpp:1584
+#, kde-format
+msgid "Unable to add item: %1"
+msgstr "Elementni qöşib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1629 davgroupwareresource.cpp:1740
+#: davgroupwareresource.cpp:1752
+#, kde-format
+msgid "Unable to change item: %1"
+msgstr "Elementni özgartirib bölmadi: %1"
+
+#: davgroupwareresource.cpp:1771
+#, kde-format
+msgid "Unable to remove item: %1"
+msgstr "Elementni olib taşlab bölmadi: %1"
+
+#: davgroupwareresource.cpp:1858 davgroupwareresource.cpp:1859
+#, kde-format
+msgid "The resource is not configured yet"
+msgstr "Resurs hali sozlanmagan"
+
+#. i18n: ectx: label, entry (settingsVersion), group (General)
+#: davgroupwareresource.kcfg:10
+#, kde-format
+msgid "Settings Version"
+msgstr "Sozlamalar versiyasi"
+
+#. i18n: ectx: label, entry (displayName), group (General)
+#: davgroupwareresource.kcfg:14
+#, kde-format
+msgid "Display name"
+msgstr "Körsatiladigan nom"
+
+#. i18n: ectx: label, entry (refreshInterval), group (General)
+#: davgroupwareresource.kcfg:18
+#, kde-format
+msgid "Refresh every"
+msgstr "Har birini yangilaş"
+
+#. i18n: ectx: label, entry (remoteUrls), group (General)
+#: davgroupwareresource.kcfg:22
+#, kde-format
+msgid "Remote URLs"
+msgstr "Masofaviy URL manzillar"
+
+#. i18n: ectx: label, entry (defaultUsername), group (General)
+#: davgroupwareresource.kcfg:26
+#, kde-format
+msgid "User name"
+msgstr "Foydalanuvçi nomi"
+
+#. i18n: ectx: label, entry (limitSyncRange), group (General)
+#: davgroupwareresource.kcfg:30
+#, kde-format
+msgid "Limit the data retrieval to the specified time range"
+msgstr "Maʼlumotlarni olişni belgilangan vaqt oraliği bilan çeklaş"
+
+#. i18n: ectx: label, entry (syncRangeStartNumber), group (General)
+#: davgroupwareresource.kcfg:34
+#, kde-format
+msgid "Period for which to retrieve data, quantity"
+msgstr "Maʼlumotlar olinadigan davr, miqdori"
+
+#. i18n: ectx: label, entry (syncRangeStartType), group (General)
+#: davgroupwareresource.kcfg:38
+#, kde-format
+msgid "Period for which to retrieve data, type"
+msgstr "Maʼlumotlar olinadigan davr, turi"
+
+#. i18n: ectx: label, entry (collectionsUrlsMappings), group (General)
+#: davgroupwareresource.kcfg:42
+#, kde-format
+msgid "String representation of the mappings between discovered collections and configured URLs"
+msgstr "Aniqlangan töplamlar va sozlangan URL manzillar orasidagi mosliklarning satrli tasviri"
+
+#. i18n: ectx: label, entry (readOnly), group (General)
+#: davgroupwareresource.kcfg:46
+#, kde-format
+msgid "Do not change the actual backend data."
+msgstr "Haqiqiy backend maʼlumotlarini özgartirmaslik."
+
+#: searchdialog.cpp:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: searchdialog.cpp:42
+#, kde-format
+msgid "Add Selected Items"
+msgstr "Tanlangan elementlarni qöşiş"
+
+#: searchdialog.cpp:127 searchdialog.cpp:170
+#, kde-format
+msgid ""
+"An error occurred when executing search:\n"
+"%1"
+msgstr ""
+"Qidiruvni bajarişda xatolik yuz berdi:\n"
+"%1"
+
+#. i18n: ectx: property (text), widget (QRadioButton, useDefaultCreds)
+#: searchdialog.ui:32 urlconfigurationdialog.ui:94
+#, kde-format
+msgid "Use global creden&tials"
+msgstr "Umumiy &hisob maʼlumotlaridan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, useSpecificCreds)
+#: searchdialog.ui:42 urlconfigurationdialog.ui:104
+#, kde-format
+msgid "Use specific credentials"
+msgstr "Maxsus hisob maʼlumotlaridan foydalaniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, credentialsGroup)
+#: searchdialog.ui:49
+#, kde-format
+msgid "Credentials"
+msgstr "Hisob maʼlumotlari"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: searchdialog.ui:61
+#, kde-format
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: searchdialog.ui:77
+#, kde-format
+msgid "Password"
+msgstr "Parol"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: searchdialog.ui:96
+#, kde-format
+msgid "Search URL"
+msgstr "Qidiruv URL manzili"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: searchdialog.ui:106
+#, kde-format
+msgid "Search for"
+msgstr "Qidiriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, searchType)
+#: searchdialog.ui:116
+#, kde-format
+msgid "a person named"
+msgstr "ismi şunday bölgan şaxs"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, searchType)
+#: searchdialog.ui:121
+#, kde-format
+msgid "a contact with email"
+msgstr "elektron poçtasi şunday bölgan kontakt"
+
+#: setupwizard.cpp:142
+#, kde-format
+msgctxt "@title:window"
+msgid "DAV groupware configuration wizard"
+msgstr "DAV groupware sozlaş ustasi"
+
+#: setupwizard.cpp:231
+#, kde-format
+msgid "Login Credentials"
+msgstr "Kiriş maʼlumotlari"
+
+#: setupwizard.cpp:232
+#, kde-format
+msgid "Enter your credentials to login to the groupware server"
+msgstr "Groupware serveriga kiriş uçun hisob maʼlumotlaringizni kiriting"
+
+#: setupwizard.cpp:236
+#, kde-format
+msgid "User:"
+msgstr "Foydalanuvçi:"
+
+#: setupwizard.cpp:276
+#, kde-format
+msgctxt "@option:radio"
+msgid "No, choose another server"
+msgstr "Yöq, başqa serverni tanlang"
+
+#: setupwizard.cpp:278
+#, kde-format
+msgid "Predefined provider found"
+msgstr "Oldindan belgilangan provayder topildi"
+
+#: setupwizard.cpp:279
+#, kde-format
+msgid "Select if you want to use the auto-detected provider"
+msgstr "Avtomatik aniqlangan provayderdan foydalanişni xohlasangiz tanlang"
+
+#: setupwizard.cpp:298
+#, kde-format
+msgid ""
+"Based on the email address you used as a login, this wizard\n"
+"can configure automatically an account for %1 services.\n"
+"Do you wish to do so?"
+msgstr ""
+"Siz kiriş sifatida işlatgan elektron poçta manziliga asoslanib, uşbu usta\n"
+"%1 xizmatlari uçun hisobni avtomatik sozlaşi mumkin.\n"
+"Şunday qilişni xohlaysizmi?"
+
+#: setupwizard.cpp:303
+#, kde-format
+msgid "Yes, use %1 as provider"
+msgstr "Ha, %1 ni provayder sifatida işlatiş"
+
+#: setupwizard.cpp:329
+#, kde-format
+msgid "Groupware Server"
+msgstr "Groupware serveri"
+
+#: setupwizard.cpp:330
+#, kde-format
+msgid "Select the groupware server the resource shall be configured for"
+msgstr "Resurs sozlanadigan groupware serverini tanlang"
+
+#: setupwizard.cpp:359
+#, kde-format
+msgctxt "@option:radio"
+msgid "Use one of those servers:"
+msgstr "Uşbu serverlardan birini işlatiş:"
+
+#: setupwizard.cpp:368
+#, kde-format
+msgctxt "@option:radio"
+msgid "Configure the resource manually"
+msgstr "Resursni qölda sozlaş"
+
+#: setupwizard.cpp:403
+#, kde-format
+msgid "Connection"
+msgstr "Ulaniş"
+
+#: setupwizard.cpp:404
+#, kde-format
+msgid "Enter the connection information for the groupware server"
+msgstr "Groupware serveri uçun ulaniş maʼlumotlarini kiriting"
+
+#: setupwizard.cpp:411
+#, kde-format
+msgid "Host"
+msgstr "Xost"
+
+#: setupwizard.cpp:414
+#, kde-format
+msgid "Installation path"
+msgstr "Örnatiş yöli"
+
+#: setupwizard.cpp:417
+#, kde-format
+msgctxt "@option:check"
+msgid "Use secure connection"
+msgstr "Xavfsiz ulanişdan foydalaniş"
+
+#: setupwizard.cpp:445
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Final URL (CalDav)"
+msgstr "Yakuniy URL (CalDav)"
+
+#: setupwizard.cpp:450
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Final URL (CardDav)"
+msgstr "Yakuniy URL (CardDav)"
+
+#: setupwizard.cpp:455
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Final URL (GroupDav)"
+msgstr "Yakuniy URL (GroupDav)"
+
+#: setupwizard.cpp:519
+#, kde-format
+msgid "Test Connection"
+msgstr "Ulanişni tekşiriş"
+
+#: setupwizard.cpp:520
+#, kde-format
+msgid "You can test now whether the groupware server can be accessed with the current configuration"
+msgstr "Endi joriy moslama bilan groupware serveriga ulaniş mumkinligini tekşirişingiz mumkin"
+
+#: setupwizard.cpp:525
+#, kde-format
+msgctxt "@action:button"
+msgid "Test Connection"
+msgstr "Ulanişni tekşiriş"
+
+#: setupwizard.cpp:565
+#, kde-format
+msgid "An error occurred: %1"
+msgstr "Xatolik yuz berdi: %1"
+
+#: setupwizard.cpp:568
+#, kde-format
+msgid "Connected successfully"
+msgstr "Muvaffaqiyatli ulandi"
+
+#: urlconfigurationdialog.cpp:268
+#, kde-format
+msgid "Display Name"
+msgstr "Körsatiladigan nom"
+
+#. i18n: ectx: property (text), widget (QLabel, remoteProtocol)
+#: urlconfigurationdialog.ui:35
+#, kde-format
+msgid "Access protocol:"
+msgstr "Kiriş protokoli:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, caldav)
+#: urlconfigurationdialog.ui:42
+#, kde-format
+msgid "CalDA&V"
+msgstr "CalDA&V"
+
+#. i18n: ectx: property (text), widget (QRadioButton, carddav)
+#: urlconfigurationdialog.ui:55
+#, kde-format
+msgid "CardDAV"
+msgstr "CardDAV"
+
+#. i18n: ectx: property (text), widget (QRadioButton, groupdav)
+#: urlconfigurationdialog.ui:65
+#, kde-format
+msgid "GroupDAV"
+msgstr "GroupDAV"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: urlconfigurationdialog.ui:75
+#, kde-format
+msgid "Remote URL:"
+msgstr "Masofaviy URL:"
+
+#. i18n: ectx: property (text), widget (QLabel, label1)
+#: urlconfigurationdialog.ui:85
+#, kde-format
+msgid "Access:"
+msgstr "Kiriş:"
+
+#. i18n: ectx: property (text), widget (QLabel, collectionsLabel)
+#: urlconfigurationdialog.ui:154
+#, kde-format
+msgid "Discovered collections:"
+msgstr "Aniqlangan töplamlar:"
+
+#. i18n: ectx: property (text), widget (QPushButton, fetchButton)
+#: urlconfigurationdialog.ui:182
+#, kde-format
+msgid "Fetch"
+msgstr "Oliş"
+
+#: utils.cpp:58
+#, kde-format
+msgid "CalDav"
+msgstr "CalDav"
+
+#: utils.cpp:61
+#, kde-format
+msgid "CardDav"
+msgstr "CardDav"
+
+#: utils.cpp:64
+#, kde-format
+msgid "GroupDav"
+msgstr "GroupDav"

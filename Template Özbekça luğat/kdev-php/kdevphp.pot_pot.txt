@@ -1,0 +1,75 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Override - Qayta belgilaş
+Implement - Amalga oşiriş
+From %1 - %1 dan
+PHP Documentation - PHP hujjatlari
+Configure PHP Documentation Settings - PHP hujjatlari sozlamalarini sozlaş
+PHP Manual Integration - PHP qöllanmasi integratsiyasi
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;">\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">By default the online <a href="https://php.net"><span style=" text-decoration: underline; color:#0000ff;">PHP documentation</span></a> is used remotely. Alternatively you can set the location to a local copy of the documentation in the language of your choice. Make sure you downloaded the <span style=" font-style:italic;">"Many HTML files"</span> package.</p></body></html> - <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;">\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Standart böyiça masofaviy onlayn <a href="https://php.net"><span style=" text-decoration: underline; color:#0000ff;">PHP hujjatlari</span></a> işlatiladi. Muqobil ravışda, özingiz tanlagan tildagi hujjatlarning mahalliy nusxasi joylaşuvini belgilaşingiz mumkin. <span style=" font-style:italic;">"Many HTML files"</span> paketini yuklab olganingizga işonç hosil qiling.</p></body></html>
+Location: - Joylaşuv:
+<lost declaration> - <yöqolgan eʼlon>
+PHP Documentation - PHP hujjatlari
+Specifies the location of the PHP documentation to use. - Foydalaniladigan PHP hujjatlari joylaşuvini belgilaydi.
+The location of the PHP documentation to use. You can either use a remote\n                 location like https://php.net or a local directory which contains the\n                 PHP documentation in HTML format with many files. - Foydalaniladigan PHP hujjatlari joylaşuvi. Siz https://php.net kabi masofaviy\n                 manzildan yoki köp faylli HTML formatidagi PHP hujjatlarini öz içiga olgan\n                 mahalliy katalogdan foydalanişingiz mumkin.
+Make sure local copies are downloaded in HTML format with many files.\n         - Mahalliy nusxalar köp faylli HTML formatida yuklab olinganligiga işonç hosil qiling.\n        
+...loading documentation... - ...hujjatlar yuklanmoqda...
+Circular inheritance of %1 and %2 - %1 va %2 ning aylana merosxörligi
+Cannot use '%1' as class name as it is reserved - '%1' ni sinf nomi sifatida işlatib bölmaydi, çunki u zaxiralangan
+Access type for interface method %1 must be omitted. - %1 interfeys metodi uçun kiriş turi tuşirib qoldirilişi kerak.
+Interface function %1 cannot contain body. - %1 interfeys funksiyasi tanaga ega bölişi mumkin emas.
+Class %1 contains abstract method %2 and must therefore be declared abstract or implement the method. - %1 sinfi %2 abstrakt metodini öz içiga oladi, şuning uçun u abstrakt deb eʼlon qilinişi yoki metodni amalga oşirişi kerak.
+Abstract function %1 cannot contain body. - %1 abstrakt funksiyasi tanaga ega bölişi mumkin emas.
+Cannot use the final modifier on an abstract class member. - Abstrakt sinf aʼzosida final modifikatorini işlatib bölmaydi.
+Non-abstract method %1 must contain body. - Abstrakt bölmagan %1 metodi tanaga ega bölişi kerak.
+Cannot use 'final' as constant modifier - 'final' ni konstanta modifikatori sifatida işlatib bölmaydi
+Cannot use 'static' as constant modifier - 'static' ni konstanta modifikatori sifatida işlatib bölmaydi
+Cannot use 'abstract' as constant modifier - 'abstract' ni konstanta modifikatori sifatida işlatib bölmaydi
+Properties cannot be declared final. - Xususiyatlar final deb eʼlon qilinişi mumkin emas.
+Properties cannot be declared abstract. - Xususiyatlar abstrakt deb eʼlon qilinişi mumkin emas.
+Trait method %1 has not been applied, because there are collisions with other trait methods on %2 - %1 treyt metodi qöllanilmadi, çunki %2 dagi boşqa treyt metodlari bilan töqnaşuvlar mavjud
+Traits cannot have constants. - Treytlarda konstantalar bölişi mumkin emas.
+A class constant must not be called 'class'; it is reserved for class name fetching - Sinf konstantasi 'class' deb nomlanmasligi kerak; u sinf nomini oliş uçun zaxiralangan
+Cannot use 'abstract' as method modifier - 'abstract' ni metod modifikatori sifatida işlatib bölmaydi
+Cannot use 'final' as method modifier - 'final' ni metod modifikatori sifatida işlatib bölmaydi
+Cannot use 'static' as method modifier - 'static' ni metod modifikatori sifatida işlatib bölmaydi
+Variadic parameter cannot have a default value - Variadik parametr standart qiymatga ega bölişi mumkin emas
+Default value for parameters with a class type hint can only be NULL. - Sinf turi körsatilgan parametrlar uçun standart qiymat faqat NULL bölişi mumkin.
+Only the last parameter can be variadic. - Faqat oxirgi parametr variadik bölişi mumkin.
+Cannot redeclare PHP internal %1. - PHP içki %1 ni qayta eʼlon qilib bölmaydi.
+%1 and %2 define the same property (%3) in the composition of %1. This might be incompatible, to improve maintainability consider using accessor methods in traits instead. - %1 va %2 %1 tarkibida bir xil (%3) xususiyatini belgilaydi. Bu mos kelmasligi mumkin; qöllab-quvvatlaşni yaxşilaş uçun buning örniga treytlarda kiriş metodlaridan foydalanişni öylab köring.
+Cannot redeclare %1, already declared in %2 on line %3. - %1 ni qayta eʼlon qilib bölmaydi, u allaqaçon %2 da %3-satrda eʼlon qilingan.
+Class %1 contains %2 abstract methods and must therefore be declared abstract or implement the remaining methods. - %1 sinfi %2 ta abstrakt metodni öz içiga oladi, şuning uçun u abstrakt deb eʼlon qilinişi yoki qolgan metodlarni amalga oşirişi kerak.
+Cannot re-assign $this. - $this ga qayta qiymat berib bölmaydi.
+Cannot access private property %1 - %1 xususiy (private) xususiyatiga kirib bölmaydi
+Cannot access protected property %1 - %1 himoyalangan (protected) xususiyatiga kirib bölmaydi
+Cannot use positional argument after argument unpacking - Argumentlarni yozişdan söng pozitsion argumentdan foydalanib bölmaydi
+The use statement with non-compound name '%1' has no effect. - Qöşma bölmagan '%1' nomli use operatori heç qanday taʼsirga ega emas.
+Cannot use '%1' as '%2' because the name is already in use. - '%1' ni '%2' sifatida işlatib bölmaydi, çunki bu nom allaqaçon işlatilmoqda.
+Cannot use %1 as %2 because '%2' is a special class name - %1 ni %2 sifatida işlatib bölmaydi, çunki '%2' maxsus sinf nomi
+The 'yield' expression can only be used inside a function - 'yield' ifodasi faqat funksiya içida işlatilişi mumkin
+Default value for parameters with an object type can only be NULL. - Obyekt turidagi parametrlar uçun standart qiymat faqat NULL bölişi mumkin.
+Usage of %1 is deprecated. - %1 dan foydalaniş eskirgan.
+Declaration not found: %1 - Eʼlon topilmadi: %1
+Lost trait alias %1 - Yöqolgan %1 treyt taxallusi
+Use of %1 from %2<br /> - %2 dan %1 dan foydalaniş<br />
+Broken member alias trait. - Buzilgan aʼzo taxallusi treyti.
+PHP internal - PHP içki
+Constant - Konstanta
+magic constant - sehrli konstanta
+empty (not inside a class) - böş (sinf içida emas)
+empty (not inside a trait) - böş (treyt içida emas)
+empty (not inside a method) - böş (metod içida emas)
+empty (not inside a function) - böş (funksiya içida emas)
+empty (not inside a namespace) - böş (nomlar fazosi içida emas)
+current value: %1 - joriy qiymat: %1
+%1 of %2 - %2 dan %1
+php-parser - php-parser
+KDevelop PHP parser debugging utility - KDevelop PHP tahlilçisini sozlaş vositasi
+(c) 2008 Niko Sams, 2009 Milian Wolff - (c) 2008 Niko Sams, 2009 Milian Wolff
+Could not open file '%1' - '%1' faylini oçib bölmadi
+File could not be read from. - Fayldan öqib bölmadi.
+File could not be opened. - Faylni oçib bölmadi.
+File permissions prevent opening for read. - Fayl ruxsatlari öqiş uçun oçişga tösqinlik qilmoqda.
+PHPUnit - PHPUnit

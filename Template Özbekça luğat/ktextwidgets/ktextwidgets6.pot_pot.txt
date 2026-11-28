@@ -1,0 +1,131 @@
+Source text - Tarjima text
+Manage Link - Havolani boşqariş
+Link Text: - Havola matni:
+Link URL: - Havola URL manzili:
+Find Next - Keyingisini topiş
+<qt>Find next occurrence of '<b>%1</b>'?</qt> - <qt>«<b>%1</b>» ning keyingi uçraşi topilsinmi?</qt>
+1 match found. - 1 ta moslik topildi.
+<qt>No matches found for '<b>%1</b>'.</qt> - <qt>«<b>%1</b>» uçun moslik topilmadi.</qt>
+No matches found for '<b>%1</b>'. - «<b>%1</b>» uçun moslik topilmadi.
+Beginning of document reached. - Hujjat boşiga yetildi.
+End of document reached. - Hujjat oxiriga yetildi.
+Continue from the end? - Oxiridan davom ettirilsinmi?
+Continue from the beginning? - Boşidan davom ettirilsinmi?
+Find Text - Matnni topiş
+Find - Topiş
+&Text to find: - &Qidiriladigan matn:
+Regular e&xpression - Muntazam &ifoda
+&Edit… - &Tahrirlaş…
+Replace With - Bilan almaştiriş
+Replace&ment text: - &Almaştiriladigan matn:
+Use p&laceholders - &Örin egallovçilardan foydalaniş
+Insert Place&holder - &Örin egallovçi qöyiş
+Options - Parametrlar
+C&ase sensitive - &Registrga sezgir
+&Whole words only - &Faqat butun sözlar
+From c&ursor - &Kursordan boşlab
+Find &backwards - &Orqaga qarab qidiriş
+&Selected text - &Tanlangan matn
+&Prompt on replace - Almaştirişda &söraş
+&Replace - &Almaştiriş
+Start replace - Almaştirişni boşlaş
+<qt>If you press the <b>Replace</b> button, the text you entered above is searched for within the document and any occurrence is replaced with the replacement text.</qt> - <qt>Agar <b>Almaştiriş</b> tugmasini bossangiz, yuqorida kiritilgan matn hujjat içidan qidiriladi va har bir uçraşi almaştiriladigan matn bilan almaştiriladi.</qt>
+&Find - &Topiş
+Start searching - Qidiruvni boşlaş
+<qt>If you press the <b>Find</b> button, the text you entered above is searched for within the document.</qt> - <qt>Agar <b>Topiş</b> tugmasini bossangiz, yuqorida kiritilgan matn hujjat içidan qidiriladi.</qt>
+Enter a pattern to search for, or select a previous pattern from the list. - Qidiriş uçun naqşni kiriting yoki röyxatdan oldingi naqşni tanlang.
+If enabled, search for a regular expression. - Agar yoqilgan bölsa, muntazam ifoda böyiça qidiradi.
+Click here to edit your regular expression using a graphical editor. - Grafik tahrirlovçi yordamida muntazam ifodangizni tahrirlaş uçun şu yerni bosing.
+Enter a replacement string, or select a previous one from the list. - Almaştiriladigan satrni kiriting yoki röyxatdan oldingisini tanlang.
+<qt>If enabled, any occurrence of <code><b>\\N</b></code>, where <code><b>N</b></code> is an integer number, will be replaced with the corresponding capture ("parenthesized substring") from the pattern.<p>To include (a literal <code><b>\\N</b></code> in your replacement, put an extra backslash in front of it, like <code><b>\\\\N</b></code>.</p></qt> - <qt>Agar yoqilgan bölsa, <code><b>\\N</b></code> ning har qanday uçraşi (bu yerda <code><b>N</b></code> butun son) naqşdagi mos keladigan qism («qavs içidagi satr osti») bilan almaştiriladi.<p>Almaştirişingizda haqiqiy <code><b>\\N</b></code> ni qöşiş uçun uning oldiga qöşimça teskari qiya çiziq qöying, masalan <code><b>\\\\N</b></code>.</p></qt>
+Click for a menu of available captures. - Mavjud qismlar menyusi uçun bosing.
+Require word boundaries in both ends of a match to succeed. - Moslik muvaffaqiyatli bölişi uçun har ikki tomonda söz çegaralarini talab qiliş.
+Start searching at the current cursor location rather than at the top. - Qidiruvni tepadan emas, balki kursorning joriy joylaşuvidan boşlaş.
+Only search within the current selection. - Faqat joriy tanlov içida qidiriş.
+Perform a case sensitive search: entering the pattern 'Joe' will not match 'joe' or 'JOE', only 'Joe'. - Registrga sezgir qidiruvni bajariş: «Joe» naqşini kiritiş «joe» yoki «JOE» ga emas, faqat «Joe» ga mos keladi.
+Search backwards. - Orqaga qarab qidiriş.
+Ask before replacing each match found. - Topilgan har bir moslikni almaştirişdan oldin söraş.
+Any Character - Har qanday belgi
+Start of Line - Satr boşlanişi
+End of Line - Satr oxiri
+Set of Characters - Belgilar töplami
+Repeats, Zero or More Times - Takrorlanadi, nol yoki köp marta
+Repeats, One or More Times - Takrorlanadi, bir yoki köp marta
+Optional - Ixtiyoriy
+Escape - Ekranlaş
+TAB - TAB
+Newline - Yangi satr
+Carriage Return - Karetkani qaytarış
+White Space - Böş joy
+Digit - Raqam
+Complete Match - Töliq moslik
+Captured Text (%1) - Uşlangan matn (%1)
+You must enter some text to search for. - Qidiriş uçun biror matn kiritişingiz kerak.
+Invalid PCRE pattern syntax. - Yaroqsiz PCRE naqş sintaksisi.
+Replace - Almaştiriş
+&All - &Barçasi
+&Skip - &Ötkazib yuboriş
+Replace '%1' with '%2'? - «%1» «%2» bilan almaştirilsinmi?
+No text was replaced. - Heç qanday matn almaştirilmadi.
+1 replacement done. - 1 ta almaştiriş bajarildi.
+Do you want to restart search from the end? - Qidiruvni oxiridan qayta boşlaşni xohlaysizmi?
+Do you want to restart search at the beginning? - Qidiruvni boşidan qayta boşlaşni xohlaysizmi?
+Restart - Qayta boşlaş
+Stop - Töxtatiş
+Your replacement string is referencing a capture greater than '\\%1',  - Almaştiruv satringiz «\\%1» dan katta qismga murojaat qilmoqda, 
+but your pattern only defines 1 capture. - lekin naqşingiz faqat 1 ta qismni belgilaydi.
+but your pattern defines no captures. - lekin naqşingiz heç qanday qismni belgilamaydi.
+\nPlease correct. - \nIltimos, tuzating.
+Text &Color… - Matn &rangi…
+Color - Rang
+Text &Highlight… - Matnni &ajratib körsatiş…
+&Font - &Şrift
+Font &Size - Şrift &ölçami
+&Bold - &Qalin
+&Italic - &Kursiv
+&Underline - &Ostiga çiziş
+&Strike Out - &Üstidan çiziş
+Align &Left - &Çapga tekislaş
+Left - Çapga
+Align &Center - &Markazga tekislaş
+Center - Markazga
+Align &Right - &Öngga tekislaş
+Right - Öngga
+&Justify - &Eniga tekislaş
+Justify - Eniga
+Left-to-Right - Çapdan öngga
+Left-to-Right - Çapdan öngga
+Right-to-Left - Öngdan çapga
+Right-to-Left - Öngdan çapga
+List Style - Röyxat uslubi
+None - Yöq
+Disc - Doira
+Circle - Halqa
+Square - Kvadrat
+123 - 123
+abc - abc
+ABC - ABC
+i ii iii - i ii iii
+I II III - I II III
+Increase Indent - Çekinişni oşiriş
+Decrease Indent - Çekinişni kamaytiriş
+Insert Rule Line - Ajratuvçi çiziq qöyiş
+Link - Havola
+Format Painter - Format nusxalovçi
+To Plain Text - Oddiy matnga
+Subscript - Pastki indeks
+Superscript - Yuqori indeks
+Heading Level - Sarlavha darajasi
+Basic text - Oddiy matn
+Title - Sarlavha
+Subtitle - Quyi sarlavha
+Section - Bölim
+Subsection - Quyi bölim
+Paragraph - Paragraf
+Subparagraph - Quyi paragraf
+Nothing to spell check. - Imloni tekşiriş uçun heç narsa yöq.
+Check Spelling… - Imloni tekşiriş…
+Spell Checking Language - Imloni tekşiriş tili
+Auto Spell Check - Avtomatik imlo tekşiruvi
+Allow Tabulations - Tabulyatsiyalarga ruxsat beriş
+Speak Text - Matnni öqib beriş

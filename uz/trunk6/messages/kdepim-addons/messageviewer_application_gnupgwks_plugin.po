@@ -1,0 +1,145 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: messageviewer_application_gnupgwks_plugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 01:02+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: gnupgwksurlhandler.cpp:87
+#, kde-format
+msgid "Display key details"
+msgstr "Kalit tafsilotlarini körsatiş"
+
+#: gnupgwksurlhandler.cpp:89
+#, kde-format
+msgid "Publish the key"
+msgstr "Kalitni eʼlon qiliş"
+
+#: pgpkeyformatter.cpp:44
+#, kde-format
+msgid "No valid key data in file."
+msgstr "Faylda yaroqli kalit maʼlumotlari yöq."
+
+#: pgpkeyurlhandler.cpp:47
+#, kde-format
+msgid "Import the key"
+msgstr "Kalitni import qiliş"
+
+#: pgpkeyurlhandler.cpp:66
+#, kde-format
+msgid "An error occurred while importing the key."
+msgstr "Kalitni import qilişda xatolik yuz berdi."
+
+#: pgpkeyurlhandler.cpp:68 pgpkeyurlhandler.cpp:70
+#, kde-format
+msgctxt "@title:window"
+msgid "Import error"
+msgstr "Import xatoligi"
+
+#: pgpkeyurlhandler.cpp:70
+#, kde-format
+msgid "No keys to import where found."
+msgstr "Import qiliş uçun kalitlar topilmadi."
+
+#: pgpkeyurlhandler.cpp:72
+#, kde-format
+msgid "The key has been successfully imported."
+msgstr "Kalit muvaffaqiyatli import qilindi."
+
+#: pgpkeyurlhandler.cpp:72
+#, kde-format
+msgctxt "@title:window"
+msgid "Import finished"
+msgstr "Import yakunlandi"
+
+#: templates/gnupgwksmessagepart.html:26
+msgid "Register your OpenPGP key with your email provider. "
+msgstr "OpenPGP kalitingizni elektron poçta provayderingizda röyxatdan ötkazing. "
+
+#: templates/gnupgwksmessagepart.html:29
+msgid "When you register your key with your email provider other people will then be able to retrieve the key and send you encrypted emails and verify authenticity of emails you send them."
+msgstr "Kalitingizni poçta provayderingizda röyxatdan ötkazganingizda, boşqa odamlar kalitni olib sizga şifrlangan xatlar yuborişlari va xatlaringiz haqiqiyligini tekşirişlari mumkin böladi."
+
+#: templates/gnupgwksmessagepart.html:33
+msgid "An error occurred while publishing the key. Please try again later."
+msgstr "Kalitni eʼlon qilişda xatolik yuz berdi. Iltimos, keyinroq qayta urinib köring."
+
+#: templates/gnupgwksmessagepart.html:35
+msgid "Register the key"
+msgstr "Kalitni röyxatdan ötkaziş"
+
+#: templates/gnupgwksmessagepart.html:37
+msgid "The email will be automatically deleted once you confirm the registration."
+msgstr "Röyxatdan ötişni tasdiqlaganingizdan söng uşbu xat avtomatik ravişda öçiriladi."
+
+#: templates/gnupgwksmessagepart.html:40
+msgid "Show key details"
+msgstr "Kalit tafsilotlarini körsatiş"
+
+#: templates/gnupgwksmessagepart.html:44
+msgid "This is an automatically generated email. The purpose of this email is to register your OpenPGP key with your email provider."
+msgstr "Bu avtomatik yaratilgan xat. Uşbu xatning maqsadi — OpenPGP kalitingizni elektron poçta provayderingizda röyxatdan ötkazişdir."
+
+#: templates/gnupgwksmessagepart.html:47
+msgid "Your OpenPGP key will be published on your email provider's key server. Other users will be able to retrieve the key and send you encrypted emails and verify authenticity of emails you send them."
+msgstr "OpenPGP kalitingiz poçta provayderingizning kalitlar serverida eʼlon qilinadi. Boşqa foydalanuvçilar kalitni olib sizga şifrlangan xatlar yuborişlari mumkin."
+
+#: templates/pgpkeymessagepart.html:14
+msgid "OpenPGP Key"
+msgstr "OpenPGP kaliti"
+
+#: templates/pgpkeymessagepart.html:18
+msgid "This is an OpenPGP key, which can be used to sign or encrypt emails."
+msgstr "Bu xatlarni imzolaş yoki şifrlaş uçun işlatiladigan OpenPGP kalitidir."
+
+#: templates/pgpkeymessagepart.html:23
+msgid "Loading key details…"
+msgstr "Kalit tafsilotlari yuklanmoqda…"
+
+#: templates/pgpkeymessagepart.html:28
+msgid "Owner:"
+msgstr "Egasi:"
+
+#: templates/pgpkeymessagepart.html:32
+msgid "Created:"
+msgstr "Yaratilgan:"
+
+#: templates/pgpkeymessagepart.html:37
+msgid "Fingerprint:"
+msgstr "Barmoq izi:"
+
+#: templates/pgpkeymessagepart.html:42
+msgid "This key is unknown, it could not be found in your local keyring. You may want to import this key."
+msgstr "Uşbu kalit nomaʼlum, u mahalliy kalitlar boğlamida topilmadi. Ehtimol, uni import qilişni xohlarsiz."
+
+#: templates/pgpkeymessagepart.html:45
+#, kde-format
+msgid "Error while loading key: %1"
+msgstr "Kalitni yuklaşda xatolik: %1"
+
+#: templates/pgpkeymessagepart.html:47
+msgid "Hide key details"
+msgstr "Kalit tafsilotlarini yaşiriş"
+
+#: templates/pgpkeymessagepart.html:49
+msgid "Open in Kleopatra"
+msgstr "Kleopatra'da oçiş"
+
+#: templates/pgpkeymessagepart.html:52
+msgid "Show key details …"
+msgstr "Kalit tafsilotlarini körsatiş …"
+
+#: templates/pgpkeymessagepart.html:54
+msgid "Import key"
+msgstr "Kalitni import qiliş"

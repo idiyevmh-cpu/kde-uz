@@ -1,0 +1,52 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kio_s3.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-04-25 00:44+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kio_s3.metainfo.xml:14
+msgid "KIO S3"
+msgstr "KIO S3"
+
+#. (itstool) path: component/summary
+#: org.kde.kio_s3.metainfo.xml:15
+msgid "Amazon S3 integration with KDE Plasma and KDE applications"
+msgstr "Amazon S3ʼning KDE Plasma va KDE ilovalari bilan integratsiyasi"
+
+#. (itstool) path: description/p
+#: org.kde.kio_s3.metainfo.xml:17
+msgid "KIO S3 enables KIO-aware applications (such as Dolphin, Kate or Gwenview) to access and edit Amazon S3 buckets and objects."
+msgstr "KIO S3 KIO bilan işlovçi ilovalarga (masalan, Dolphin, Kate yoki Gwenview) Amazon S3 paqirlari va obyektlariga kiriş hamda ularni tahrirlaş imkonini beradi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kio_s3.metainfo.xml:25
+msgid "Dolphin showing a picture uploaded on an Amazon S3 bucket."
+msgstr "Amazon S3 paqiriga yuklangan rasmni körsatayotgan Dolphin."
+
+#. (itstool) path: description/p
+#: org.kde.kio_s3.metainfo.xml:32
+msgid "The release improves the handling of large files. Improving the chunking behavior for multipart uploads and streaming downloaded files instead of buffering them in memory."
+msgstr "Uşbu reliz katta fayllar bilan işlaşni yaxşilaydi: köp qismli yuklaşlar uçun bölaklaşni takomillaştiradi va yuklab olingan fayllarni xotirada buferlaş örniga oqimli uzatadi."
+
+#. (itstool) path: description/p
+#: org.kde.kio_s3.metainfo.xml:40
+msgid "Small bug fix release to fix renaming S3 profiles and implement mkdir operations in a more standard way."
+msgstr "S3 profillarini qayta nomlaşdagi xatoni tuzatiş va mkdir amallarini standartroq tarzda amalga oşirişga qaratilgan kiçik tuzatiş relizi."
+
+#. (itstool) path: description/p
+#: org.kde.kio_s3.metainfo.xml:47
+msgid "Initial release of kio-s3, which provides access to S3 in Dolphin and other KDE Apps."
+msgstr "Dolphin va boşqa KDE ilovalarida S3ʼga kirişni taʼminlovçi kio-s3ʼning dastlabki relizi."

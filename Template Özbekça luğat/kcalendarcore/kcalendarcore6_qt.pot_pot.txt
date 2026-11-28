@@ -1,0 +1,132 @@
+Source text - Tarjima text
+Chair - Rais
+Participant - Iştirokçi
+Optional Participant - Ixtiyoriy iştirokçi
+Observer - Kuzatuvçi
+Needs Action - Harakat talab qilinadi
+Accepted - Qabul qilindi
+Declined - Rad etildi
+Tentative - Taxminiy
+Delegated - Topşirilgan
+Completed - Tugallangan
+In Process - Jarayonda
+Unknown - Nomaʼlum
+Load Error - Yuklaş xatoligi
+Save Error - Saqlaş xatoligi
+Parse Error in libical - libical da tahlil xatoligi
+Parse Error in the kcalcore library - kcalcore kutubxonasida tahlil xatoligi
+No calendar component found. - Taqvim komponenti topilmadi.
+Expected iCalendar, got vCalendar format - iCalendar kutilgan edi, vCalendar formati olindi
+iCalendar Version 2.0 detected. - iCalendar 2.0 versiyasi aniqlandi.
+Expected iCalendar, got unknown format - iCalendar kutilgan edi, nomaʼlum format olindi
+Restriction violation - Çeklov buzilişi
+No writable resource found - Yozib böladigan resurs topilmadi
+Error saving to '%1'. - «%1» ga saqlaşda xatolik.
+Could not save '%1' - «%1» ni saqlab bölmadi
+libical error - libical xatoligi
+No VERSION property found - VERSION xususiyati topilmadi
+Object is not a freebusy, event, todo or journal - Obyekt freebusy, tadbir, vazifa yoki jurnal emas
+Message text is empty, unable to parse into a ScheduleMessage - Xabar matni böş, ScheduleMessage ga tahlil qilib bölmadi
+icalparser is unable to parse message text into a ScheduleMessage - icalparser xabar matnini ScheduleMessage ga tahlil qila olmadi
+Message does not contain ICAL_METHOD_PROPERTY - Xabarda ICAL_METHOD_PROPERTY mavjud emas
+Public - Ommaviy
+Private - Şaxsiy
+Confidential - Maxfiy
+Tentative - Taxminiy
+Confirmed - Tasdiqlangan
+Completed - Tugallangan
+Needs-Action - Harakat talab qilinadi
+Canceled - Bekor qilindi
+In-Process - Jarayonda
+Draft - Qoralama
+Final - Yakuniy
+(%n occurrences) - (%n marta)
+No recurrence - Takrorlanmaydi
+31st Last - Oxiridan 31-
+30th Last - Oxiridan 30-
+29th Last - Oxiridan 29-
+29th Last - Oxiridan 28-
+27th Last - Oxiridan 27-
+26th Last - Oxiridan 26-
+25th Last - Oxiridan 25-
+24th Last - Oxiridan 24-
+23rd Last - Oxiridan 23-
+22nd Last - Oxiridan 22-
+21st Last - Oxiridan 21-
+20th Last - Oxiridan 20-
+19th Last - Oxiridan 19-
+18th Last - Oxiridan 18-
+17th Last - Oxiridan 17-
+16th Last - Oxiridan 16-
+15th Last - Oxiridan 15-
+14th Last - Oxiridan 14-
+13th Last - Oxiridan 13-
+12th Last - Oxiridan 12-
+11th Last - Oxiridan 11-
+10th Last - Oxiridan 10-
+9th Last - Oxiridan 9-
+8th Last - Oxiridan 8-
+7th Last - Oxiridan 7-
+6th Last - Oxiridan 6-
+5th Last - Oxiridan 5-
+4th Last - Oxiridan 4-
+3rd Last - Oxiridan 3-
+2nd Last - Oxiridan 2-
+Last - Oxirgi
+unknown - nomaʼlum
+1st - 1-
+2nd - 2-
+3rd - 3-
+4th - 4-
+5th - 5-
+6th - 6-
+7th - 7-
+8th - 8-
+9th - 9-
+10th - 10-
+11th - 11-
+12th - 12-
+13th - 13-
+14th - 14-
+15th - 15-
+16th - 16-
+17th - 17-
+18th - 18-
+19th - 19-
+20th - 20-
+21st - 21-
+22nd - 22-
+23rd - 23-
+24th - 24-
+25th - 25-
+26th - 26-
+27th - 27-
+28th - 28-
+29th - 29-
+30th - 30-
+31st - 31-
+Recurs every %n minutes until %1 - Har %n daqiqada %1 gaça takrorlanadi
+Recurs every %n minutes - Har %n daqiqada takrorlanadi
+Recurs every %n hours until %1 - Har %n soatda %1 gaça takrorlanadi
+Recurs every %n hours - Har %n soatda takrorlanadi
+Recurs every %n days until %1 - Har %n kunda %1 gaça takrorlanadi
+Recurs every %n days - Har %n kunda takrorlanadi
+no days - kunlar yöq
+Recurs every %n weeks on %1 until %2 - Har %n haftada %1 kuni %2 gaça takrorlanadi
+Recurs every %n weeks on %1 - Har %n haftada %1 kuni takrorlanadi
+Recurs every %n months on the %1 %2 until %3 - Har %n oyda %1 %2 kuni %3 gaça takrorlanadi
+Recurs every %n months on the %1 %2 - Har %n oyda %1 %2 kuni takrorlanadi
+Recurs every %n months on the %1 day until %2 - Har %n oyda %1-kuni %2 gaça takrorlanadi
+Recurs every %n month on the %1 day - Har %n oyda %1-kuni takrorlanadi
+Recurs every %n years on %1 %2 until %3 - Har %n yilda %1 %2 kuni %3 gaça takrorlanadi
+Recurs every %n years on %1 %2 - Har %n yilda %1 %2 kuni takrorlanadi
+Recurs yearly on %1 %2 - Har yili %1 %2 kuni takrorlanadi
+Recurs every %n years on day %1 until %2 - Har %n yilda %1-kuni %2 gaça takrorlanadi
+Recurs every %n years on day %1 - Har %n yilda %1-kuni takrorlanadi
+Every %n years on the %1 %2 of %3 until %4 - Har %n yilda %3 oyining %1 %2 kuni %4 gaça
+Every %n years on the %1 %2 of %3 - Har %n yilda %3 oyining %1 %2 kuni
+Incidence recurs - Hodisa takrorlanadi
+minute %1 - %1-daqiqa
+%n days - %n kun
+… - …
+%1 (excluding %2) - %1 (%2 dan taşqari)

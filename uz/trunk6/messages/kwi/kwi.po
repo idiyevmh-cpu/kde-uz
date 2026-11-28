@@ -1,0 +1,2211 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kwi\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-15 01:11+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: schemas.cpp:1
+#, kde-format
+msgid "Black on Light Yellow"
+msgstr "Oç sariqda qora"
+
+#: schemas.cpp:2
+#, kde-format
+msgid "Black on Random Light"
+msgstr "Tasodifiy yoruğ fonda qora"
+
+#: schemas.cpp:3
+#, kde-format
+msgid "Black on White"
+msgstr "Oqda qora"
+
+#: schemas.cpp:4
+#, kde-format
+msgid "Blue on Black"
+msgstr "Qorada kök"
+
+#: schemas.cpp:5
+#, kde-format
+msgid "Breeze"
+msgstr "Breeze"
+
+#: schemas.cpp:6
+#, kde-format
+msgid "Campbell"
+msgstr "Campbell"
+
+#: schemas.cpp:7
+#, kde-format
+msgid "Dark Pastels"
+msgstr "Töq pastel"
+
+#: schemas.cpp:8
+#, kde-format
+msgid "Green on Black"
+msgstr "Qorada yaşil"
+
+#: schemas.cpp:9
+#, kde-format
+msgid "Linux Colors"
+msgstr "Linux ranglari"
+
+#: schemas.cpp:10
+#, kde-format
+msgid "Red on Black"
+msgstr "Qorada qizil"
+
+#: schemas.cpp:11
+#, kde-format
+msgid "Solarized"
+msgstr "Solarized"
+
+#: schemas.cpp:12
+#, kde-format
+msgid "Solarized Light"
+msgstr "Solarized (Yoruğ)"
+
+#: schemas.cpp:13
+#, kde-format
+msgid "White on Black"
+msgstr "Qorada oq"
+
+#: src/declarative/ActionDefinitions.qml:10
+#, kde-format
+msgctxt "@title:group"
+msgid "Application"
+msgstr "Ilova"
+
+#: src/declarative/ActionDefinitions.qml:13
+#, kde-format
+msgctxt "@action"
+msgid "Application Menu"
+msgstr "Ilovalar menyusi"
+
+#: src/declarative/ActionDefinitions.qml:14
+#, kde-format
+msgctxt "@action"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: src/declarative/ActionDefinitions.qml:19
+#, kde-format
+msgctxt "@title:group"
+msgid "Windows and Tabs"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:21
+#, kde-format
+msgctxt "@action"
+msgid "New Window"
+msgstr "Yangi oyna"
+
+#: src/declarative/ActionDefinitions.qml:22
+#, kde-format
+msgctxt "@action"
+msgid "Full Screen"
+msgstr "Töliq ekran"
+
+#: src/declarative/ActionDefinitions.qml:23
+#, kde-format
+msgctxt "@action"
+msgid "New Tab"
+msgstr "Yangi tab"
+
+#: src/declarative/ActionDefinitions.qml:24
+#, kde-format
+msgctxt "@action"
+msgid "Close Tab"
+msgstr "Tabni yopiş"
+
+#: src/declarative/ActionDefinitions.qml:25
+#, kde-format
+msgctxt "@action"
+msgid "Rename Tab…"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:26
+#, kde-format
+msgctxt "@action"
+msgid "Next Tab"
+msgstr "Keyingi tab"
+
+#: src/declarative/ActionDefinitions.qml:27
+#, kde-format
+msgctxt "@action"
+msgid "Previous Tab"
+msgstr "Oldingi tab"
+
+#: src/declarative/ActionDefinitions.qml:28
+#, kde-format
+msgctxt "@action"
+msgid "Last Used Tabs"
+msgstr "Oxirgi foydalanilgan tablar"
+
+#: src/declarative/ActionDefinitions.qml:29
+#, kde-format
+msgctxt "@action"
+msgid "Last Used Tabs (Reverse)"
+msgstr "Oxirgi foydalanilgan tablar (Teskari tartibda)"
+
+#: src/declarative/ActionDefinitions.qml:30
+#: src/kpart/Part.cpp:985
+#, kde-format
+msgctxt "@action"
+msgid "Move Tab Left"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:31
+#: src/kpart/Part.cpp:990
+#, kde-format
+msgctxt "@action"
+msgid "Move Tab Right"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:32
+#, kde-format
+msgctxt "@action"
+msgid "Detach Tab"
+msgstr "Tabni ajratiş"
+
+#: src/declarative/ActionDefinitions.qml:33
+#, kde-format
+msgctxt "@action"
+msgid "Search Tabs…"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:34
+#: src/declarative/ActionDefinitions.qml:35
+#: src/declarative/ActionDefinitions.qml:36
+#: src/declarative/ActionDefinitions.qml:37
+#: src/declarative/ActionDefinitions.qml:38
+#: src/declarative/ActionDefinitions.qml:39
+#: src/declarative/ActionDefinitions.qml:40
+#: src/declarative/ActionDefinitions.qml:41
+#: src/declarative/ActionDefinitions.qml:42
+#, kde-format
+msgctxt "@action"
+msgid "Switch to Tab %1"
+msgstr "%1-varaqaga ötiş"
+
+#: src/declarative/ActionDefinitions.qml:47
+#, kde-format
+msgctxt "@title:group"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/declarative/ActionDefinitions.qml:49
+#, kde-format
+msgctxt "@action"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/declarative/ActionDefinitions.qml:50
+#, kde-format
+msgctxt "@action"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: src/declarative/ActionDefinitions.qml:51
+#, kde-format
+msgctxt "@action"
+msgid "Paste Selection"
+msgstr "Tanlanganni qöyiş"
+
+#: src/declarative/ActionDefinitions.qml:52
+#, kde-format
+msgctxt "@action"
+msgid "Select All"
+msgstr "Yangi jild"
+
+#: src/declarative/ActionDefinitions.qml:53
+#, kde-format
+msgctxt "@action"
+msgid "Keyboard Selection Mode"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:54
+#: src/kpart/Part.cpp:803
+#, kde-format
+msgctxt "@action"
+msgid "Save Output As…"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:55
+#, kde-format
+msgctxt "@action"
+msgid "Clear Scrollback"
+msgstr "Tarixni tozalaş"
+
+#: src/declarative/ActionDefinitions.qml:56
+#: src/kpart/Part.cpp:812
+#, kde-format
+msgctxt "@action"
+msgid "Reset Terminal"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:57
+#, kde-format
+msgctxt "@action"
+msgid "Find…"
+msgstr "Qidiriş…"
+
+#: src/declarative/ActionDefinitions.qml:62
+#, kde-format
+msgctxt "@action"
+msgid "Reset Zoom"
+msgstr "Masştabni tiklaş"
+
+#: src/declarative/ActionDefinitions.qml:63
+#, kde-format
+msgctxt "@action"
+msgid "Previous Prompt"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:64
+#, kde-format
+msgctxt "@action"
+msgid "Next Prompt"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:65
+#: src/kpart/Part.cpp:751
+#, kde-format
+msgctxt "@action"
+msgid "Copy Last Command Output"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:66
+#: src/kpart/Part.cpp:836
+#, kde-format
+msgctxt "@action"
+msgid "Open Current Directory"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:67
+#, kde-format
+msgctxt "@action"
+msgid "Open Link…"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:68
+#: src/kpart/Part.cpp:840
+#, kde-format
+msgctxt "@action"
+msgid "Read-Only Terminal"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:69
+#, kde-format
+msgctxt "@action"
+msgid "Monitor for Activity"
+msgstr ""
+
+#: src/declarative/ActionDefinitions.qml:70
+#, kde-format
+msgctxt "@action"
+msgid "Monitor for Silence"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: src/declarative/AppearanceSettings.qml:40
+#, kde-format
+msgctxt "@title:group"
+msgid "Text"
+msgstr "Matn"
+
+#: src/declarative/AppearanceSettings.qml:46
+#, kde-format
+msgctxt "@option:check"
+msgid "Use system fixed-width font"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:58
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Font:"
+msgstr "Şrift:"
+
+#: src/declarative/AppearanceSettings.qml:76
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Size (pt):"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:113
+#, kde-format
+msgctxt "@info font preview. Include letters, digits and shell punctuation."
+msgid "Aa Bb 0123456789 — ~/Documents $"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:118
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Terminal font preview"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:124
+#, kde-format
+msgctxt "@title:group"
+msgid "Colors"
+msgstr "Ranglar"
+
+#: src/declarative/AppearanceSettings.qml:127
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color scheme:"
+msgstr "Rang sxemasi:"
+
+#: src/declarative/AppearanceSettings.qml:154
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit Color Scheme…"
+msgstr "Ranglar sxemasini tahrirlaş…"
+
+#: src/declarative/AppearanceSettings.qml:169
+#, kde-format
+msgctxt "@action:button"
+msgid "More Color Scheme Actions"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:186
+#: src/declarative/PresetsSettings.qml:202
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Duplicate…"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:193
+#: src/declarative/PresetsSettings.qml:209
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import…"
+msgstr "Import qiliş…"
+
+#: src/declarative/AppearanceSettings.qml:202
+#: src/declarative/PresetsSettings.qml:218
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/declarative/AppearanceSettings.qml:214
+#, kde-format
+msgctxt "@label:slider"
+msgid "Background opacity:"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:241
+#: src/declarative/AppearanceSettings.qml:249
+#, kde-format
+msgctxt "@label"
+msgid "%1%"
+msgstr "%1%"
+
+#: src/declarative/AppearanceSettings.qml:257
+#, kde-format
+msgctxt "@option:check"
+msgid "Blur"
+msgstr "Xiralaştiriş (Blur)"
+
+#: src/declarative/AppearanceSettings.qml:271
+#, kde-format
+msgctxt "@title:group"
+msgid "Tab Bar"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:274
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Position:"
+msgstr "Joylaşuvi:"
+
+#: src/declarative/AppearanceSettings.qml:279
+#, kde-format
+msgctxt "@item:inlistbox tab bar position"
+msgid "Top"
+msgstr "Yuqori"
+
+#: src/declarative/AppearanceSettings.qml:279
+#, kde-format
+msgctxt "@item:inlistbox tab bar position"
+msgid "Bottom"
+msgstr "Pastki"
+
+#: src/declarative/AppearanceSettings.qml:293
+#, kde-format
+msgctxt "@option:check"
+msgid "Show status icons"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:306
+#, kde-format
+msgctxt "@title:group"
+msgid "Window"
+msgstr "Oyna"
+
+#: src/declarative/AppearanceSettings.qml:313
+#, kde-format
+msgctxt "@option:check"
+msgid "Use custom size for new windows"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:325
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Columns:"
+msgstr "Ustunlar:"
+
+#: src/declarative/AppearanceSettings.qml:343
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Rows:"
+msgstr "Qatorlar:"
+
+#: src/declarative/AppearanceSettings.qml:384
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Color Scheme"
+msgstr ""
+
+#: src/declarative/AppearanceSettings.qml:385
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Konsole Color Schemes (*.colorscheme)"
+msgstr ""
+
+#: src/declarative/BehaviorSettings.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#: src/declarative/BehaviorSettings.qml:28
+#, kde-format
+msgctxt "@title:group"
+msgid "Confirmations"
+msgstr "Tasdiqlaşlar"
+
+#: src/declarative/BehaviorSettings.qml:34
+#, kde-format
+msgctxt "@option:check"
+msgid "Confirm quit when a command is running"
+msgstr ""
+
+#: src/declarative/BehaviorSettings.qml:49
+#, kde-format
+msgctxt "@option:check"
+msgid "Confirm pasting multiple lines"
+msgstr ""
+
+#: src/declarative/BehaviorSettings.qml:62
+#, kde-format
+msgctxt "@title:group"
+msgid "Clipboard"
+msgstr "Almaşiş buferi"
+
+#: src/declarative/BehaviorSettings.qml:65
+#, kde-format
+msgctxt "@info"
+msgid "Middle-click paste also works with this option off."
+msgstr ""
+
+#: src/declarative/BehaviorSettings.qml:70
+#, kde-format
+msgctxt "@option:check"
+msgid "Copy mouse-selected text to clipboard"
+msgstr ""
+
+#: src/declarative/BehaviorSettings.qml:83
+#, kde-format
+msgctxt "@title:group"
+msgid "Links"
+msgstr ""
+
+#: src/declarative/BehaviorSettings.qml:89
+#, kde-format
+msgctxt "@option:check"
+msgid "Require Ctrl when clicking links"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Red"
+msgstr "Qizil"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Green"
+msgstr "Yaşil"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Yellow"
+msgstr "Sariq"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Blue"
+msgstr "Kök"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Magenta"
+msgstr "Qirmizi (Magenta)"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "Cyan"
+msgstr "Moviy (Cyan)"
+
+#: src/declarative/ColorSchemeEditor.qml:28
+#, kde-format
+msgctxt "@label:color"
+msgid "White"
+msgstr "Oq"
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Black"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Red"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Green"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Yellow"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Blue"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Magenta"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright Cyan"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:29
+#, kde-format
+msgctxt "@label:color"
+msgid "Bright White"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:39
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Current color: %1. Opens a color chooser."
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:73
+#, kde-format
+msgctxt "@label:color"
+msgid "%1:"
+msgstr "%1:"
+
+#: src/declarative/ColorSchemeEditor.qml:159
+#: src/declarative/PresetsSettings.qml:101
+#: src/declarative/PresetsSettings.qml:440
+#, kde-format
+msgctxt "@action:button"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: src/declarative/ColorSchemeEditor.qml:167
+#, kde-format
+msgctxt "@title:window"
+msgid "Duplicate Color Scheme"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:167
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Color Scheme"
+msgstr "Rang sxemasini tahrirlaş"
+
+#: src/declarative/ColorSchemeEditor.qml:195
+#, kde-format
+msgctxt "@title:group"
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#: src/declarative/ColorSchemeEditor.qml:206
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Color scheme preview"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:217
+#, kde-format
+msgctxt "@info color scheme preview. Keep the shell command syntax intact."
+msgid "user@host:~/Documents $ echo \"Hello, world\""
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:235
+#, kde-format
+msgctxt "@info short color sample"
+msgid "Aa"
+msgstr "Aa"
+
+#: src/declarative/ColorSchemeEditor.qml:259
+#: src/declarative/PresetsSettings.qml:230
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: src/declarative/ColorSchemeEditor.qml:269
+#, kde-format
+msgctxt "@label:color"
+msgid "Text:"
+msgstr "Matn:"
+
+#: src/declarative/ColorSchemeEditor.qml:272
+#, kde-format
+msgctxt "@title:window"
+msgid "Text Color"
+msgstr "Matnning rangi"
+
+#: src/declarative/ColorSchemeEditor.qml:273
+#, kde-format
+msgctxt "@label:color"
+msgid "Text"
+msgstr "Matn"
+
+#: src/declarative/ColorSchemeEditor.qml:280
+#, kde-format
+msgctxt "@label:color"
+msgid "Background:"
+msgstr "Fon:"
+
+#: src/declarative/ColorSchemeEditor.qml:283
+#, kde-format
+msgctxt "@title:window"
+msgid "Background Color"
+msgstr "Qöşimça orqa fon rangi"
+
+#: src/declarative/ColorSchemeEditor.qml:284
+#, kde-format
+msgctxt "@label:color"
+msgid "Background"
+msgstr "Orqa fon"
+
+#: src/declarative/ColorSchemeEditor.qml:290
+#, kde-format
+msgctxt "@title:group"
+msgid "Terminal Colors"
+msgstr ""
+
+#: src/declarative/ColorSchemeEditor.qml:304
+#, kde-format
+msgctxt "@label:column"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: src/declarative/ColorSchemeEditor.qml:312
+#, kde-format
+msgctxt "@label:column"
+msgid "Bright"
+msgstr ""
+
+#: src/declarative/Main.qml:63
+#, kde-format
+msgctxt "@info"
+msgid "The terminal preset is no longer available."
+msgstr ""
+
+#: src/declarative/Main.qml:70
+#, kde-format
+msgctxt "@title:menu"
+msgid "New Tab with Preset"
+msgstr ""
+
+#: src/declarative/Main.qml:93
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Manage Presets…"
+msgstr ""
+
+#: src/declarative/Main.qml:505 src/kpart/Part.cpp:753
+#, kde-format
+msgctxt "@info"
+msgid "No command output is marked by the shell in retained history."
+msgstr ""
+
+#: src/declarative/Main.qml:740 src/ui/SettingsDialog.cpp:61
+#, kde-format
+msgctxt "@title"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: src/declarative/Main.qml:748 src/ui/SettingsDialog.cpp:66
+#, kde-format
+msgctxt "@title"
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#: src/declarative/Main.qml:756 src/declarative/Main.qml:808
+#: src/ui/SettingsDialog.cpp:67
+#, kde-format
+msgctxt "@title"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/declarative/Main.qml:764 src/ui/SettingsDialog.cpp:69
+#, kde-format
+msgctxt "@title"
+msgid "Presets"
+msgstr "Andozalar"
+
+#: src/declarative/Main.qml:772
+#, kde-format
+msgctxt "@title"
+msgid "Keyboard"
+msgstr "Tugmatag"
+
+#: src/declarative/Main.qml:887
+#, kde-format
+msgctxt "@action:button"
+msgid "New Tab with Preset"
+msgstr ""
+
+#: src/declarative/Main.qml:948
+#, kde-format
+msgctxt "@action:button"
+msgid "Application Menu"
+msgstr "Ilovalar menyusi"
+
+#: src/declarative/Main.qml:980
+#, kde-format
+msgctxt "@title:menu"
+msgid "Tabs"
+msgstr "Tablar"
+
+#: src/declarative/Main.qml:1022
+#, kde-format
+msgctxt "@title:menu"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: src/declarative/Main.qml:1064
+#, kde-format
+msgctxt "@title:menu"
+msgid "Output"
+msgstr "Çiqiş"
+
+#: src/declarative/Main.qml:1112
+#, kde-format
+msgctxt "@title:menu"
+msgid "View"
+msgstr "Köriniş"
+
+#: src/declarative/Main.qml:1190
+#, kde-format
+msgctxt "@info"
+msgid "Process exited with status %1."
+msgstr ""
+
+#: src/declarative/Main.qml:1190
+#, kde-format
+msgctxt "@info"
+msgid "Process finished."
+msgstr ""
+
+#: src/declarative/Main.qml:1248 src/kpart/Part.cpp:1013
+#, kde-format
+msgctxt "@action"
+msgid "Open Link"
+msgstr "Havolani oçiş"
+
+#: src/declarative/Main.qml:1256 src/kpart/Part.cpp:1017
+#, kde-format
+msgctxt "@action"
+msgid "Copy Link"
+msgstr "Havoladan nusxa oliş"
+
+#: src/declarative/Main.qml:1328
+#, kde-format
+msgctxt "@title:window"
+msgid "Quit Kwi?"
+msgstr ""
+
+#: src/declarative/Main.qml:1328
+#, kde-format
+msgctxt "@title:window"
+msgid "Close All Terminals?"
+msgstr ""
+
+#: src/declarative/Main.qml:1328
+#, kde-format
+msgctxt "@title:window"
+msgid "Close Terminal?"
+msgstr ""
+
+#: src/declarative/Main.qml:1336
+#, kde-format
+msgctxt "@action:button"
+msgid "Quit Kwi"
+msgstr ""
+
+#: src/declarative/Main.qml:1336
+#, kde-format
+msgctxt "@action:button"
+msgid "Close All Terminals"
+msgstr ""
+
+#: src/declarative/Main.qml:1336
+#, kde-format
+msgctxt "@action:button"
+msgid "Close Terminal"
+msgstr ""
+
+#: src/declarative/Main.qml:1344 src/declarative/Main.qml:1421
+#: src/kpart/Part.cpp:339 src/kpart/Part.cpp:1092
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again"
+msgstr "Qayta söramaslik"
+
+#: src/declarative/Main.qml:1357
+#, kde-format
+msgctxt "@info"
+msgid "Quitting will stop commands in all windows."
+msgstr ""
+
+#: src/declarative/Main.qml:1357
+#, kde-format
+msgctxt "@info"
+msgid "Closing this window will stop its running commands."
+msgstr ""
+
+#: src/declarative/Main.qml:1357
+#, kde-format
+msgctxt "@info"
+msgid "Closing “%1” will stop its running command."
+msgstr ""
+
+#: src/declarative/Main.qml:1406
+#, kde-format
+msgctxt "@title:window"
+msgid "Paste Multiple Lines?"
+msgstr ""
+
+#: src/declarative/Main.qml:1413
+#, kde-format
+msgctxt "@action:button"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: src/declarative/Main.qml:1435
+#, kde-format
+msgctxt "@info"
+msgid "Pasting this text may run commands."
+msgstr ""
+
+#: src/declarative/Main.qml:1452
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Paste preview"
+msgstr ""
+
+#: src/declarative/Main.qml:1459
+#, kde-format
+msgctxt "@info"
+msgid "Showing the first character."
+msgid_plural "Showing the first %1 characters."
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/declarative/Main.qml:1565
+#, kde-format
+msgctxt "@title:window"
+msgid "Rename Tab"
+msgstr "Tab nomini özgartiriş"
+
+#: src/declarative/Main.qml:1570
+#, kde-format
+msgctxt "@action:button"
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: src/declarative/Main.qml:1586
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Automatic title"
+msgstr ""
+
+#: src/declarative/Main.qml:1587
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tab title"
+msgstr ""
+
+#: src/declarative/Main.qml:1594
+#, kde-format
+msgctxt "@info"
+msgid "Leave empty to use the automatic title."
+msgstr ""
+
+#: src/declarative/Main.qml:1626
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter links…"
+msgstr ""
+
+#: src/declarative/Main.qml:1626
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter tabs…"
+msgstr ""
+
+#: src/declarative/Main.qml:1627
+#, kde-format
+msgctxt "@info"
+msgid "No links in the visible terminal output."
+msgstr ""
+
+#: src/declarative/Main.qml:1627
+#, kde-format
+msgctxt "@info"
+msgid "No matching links."
+msgstr ""
+
+#: src/declarative/Main.qml:1627
+#, kde-format
+msgctxt "@info"
+msgid "No matching tabs."
+msgstr ""
+
+#: src/declarative/Main.qml:1636
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy Link"
+msgstr "Havoladan nusxa oliş"
+
+#: src/declarative/Main.qml:1685
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Terminal Output"
+msgstr ""
+
+#: src/declarative/Main.qml:1688
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Text files (*.txt)"
+msgstr "Matn fayllari (*.txt)"
+
+#: src/declarative/Main.qml:1688
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "All files (*)"
+msgstr "Barça fayllar (*)"
+
+#: src/declarative/PresetsSettings.qml:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Presets"
+msgstr "Andozalar"
+
+#: src/declarative/PresetsSettings.qml:111
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: src/declarative/PresetsSettings.qml:123
+#, kde-format
+msgctxt "@title:group"
+msgid "New Sessions"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:126
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Default preset:"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:143
+#, kde-format
+msgctxt "@title:group"
+msgid "Manage Presets"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:146
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Preset:"
+msgstr "Oldindan sozlaş:"
+
+#: src/declarative/PresetsSettings.qml:171
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit Preset"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:185
+#, kde-format
+msgctxt "@action:button"
+msgid "More Preset Actions"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:245
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Command:"
+msgstr "Buyruq:"
+
+#: src/declarative/PresetsSettings.qml:251
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "System shell"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:258
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Starting folder:"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:263
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Current folder"
+msgstr "Joriy jild"
+
+#: src/declarative/PresetsSettings.qml:263
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Home folder"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:263
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Custom folder"
+msgstr "Maxsus jild"
+
+#: src/declarative/PresetsSettings.qml:271
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Folder:"
+msgstr "Jild:"
+
+#: src/declarative/PresetsSettings.qml:289
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose…"
+msgstr "Tanlaş…"
+
+#: src/declarative/PresetsSettings.qml:291
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Choose starting folder"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:301
+#, kde-format
+msgctxt "@label"
+msgid "Environment:"
+msgstr "Muhit:"
+
+#: src/declarative/PresetsSettings.qml:307
+#, kde-format
+msgctxt "@info"
+msgid "No additional variables."
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:344
+#, kde-format
+msgctxt "@item environment variable value"
+msgid "(empty)"
+msgstr "(böş)"
+
+#: src/declarative/PresetsSettings.qml:353
+#, kde-format
+msgctxt "@action:button"
+msgid "Edit %1"
+msgstr "%1 ni tahrirlaş"
+
+#: src/declarative/PresetsSettings.qml:365
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove %1"
+msgstr "%1 ni öçiriş"
+
+#: src/declarative/PresetsSettings.qml:385
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Variable…"
+msgstr "Özgaruvçi qöşiş…"
+
+#: src/declarative/PresetsSettings.qml:400
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsaved Preset Changes"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:401
+#, kde-format
+msgctxt "@info"
+msgid "Save changes before continuing?"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:430
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Environment Variable"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:430
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Environment Variable"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:440
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: src/declarative/PresetsSettings.qml:469
+#, kde-format
+msgctxt "@label:textbox environment variable name"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: src/declarative/PresetsSettings.qml:480
+#, kde-format
+msgctxt "@label:textbox environment variable value"
+msgid "Value:"
+msgstr "Qiymati:"
+
+#: src/declarative/PresetsSettings.qml:508
+#, kde-format
+msgctxt "@title:window"
+msgid "Remove Preset"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:522
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/declarative/PresetsSettings.qml:536
+#, kde-format
+msgctxt "@info"
+msgid "Remove preset “%1”? New sessions will use System Shell."
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:537
+#, kde-format
+msgctxt "@info"
+msgid "Remove preset “%1”?"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:556
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Terminal Preset"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:557
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Kwi Launch Presets (*.preset)"
+msgstr ""
+
+#: src/declarative/PresetsSettings.qml:565
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose Starting Folder"
+msgstr ""
+
+#: src/declarative/TerminalPane.qml:17
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Terminal: %1"
+msgstr ""
+
+#: src/declarative/TerminalPane.qml:17
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/declarative/TerminalSearchBar.qml:70
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Find in terminal…"
+msgstr ""
+
+#: src/declarative/TerminalSearchBar.qml:71
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Find in terminal"
+msgstr ""
+
+#: src/declarative/TerminalSearchBar.qml:135
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "Searching terminal output"
+msgstr ""
+
+#: src/declarative/TerminalSearchBar.qml:152
+#, kde-format
+msgctxt "@action:button"
+msgid "Next Match"
+msgstr ""
+
+#: src/declarative/TerminalSearchBar.qml:166
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous Match"
+msgstr ""
+
+#: src/declarative/TerminalSearchBar.qml:180
+#, kde-format
+msgctxt "@action:button"
+msgid "Close Find Bar"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: src/declarative/TerminalSettings.qml:77
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Application title"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:83
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Command"
+msgstr "Buyruq"
+
+#: src/declarative/TerminalSettings.qml:89
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Directory name"
+msgstr "Katalog nomi"
+
+#: src/declarative/TerminalSettings.qml:95
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Directory path"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:103
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "User name"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:109
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Host name"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:115
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Host name (short)"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:123
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Opening brace: {"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:129
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Closing brace: }"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:136
+#, kde-format
+msgctxt "@title:group"
+msgid "Session Titles"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:139
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Tab title format:"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:141
+#, kde-format
+msgctxt "@info"
+msgid "Renamed tabs keep their names."
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:171
+#: src/declarative/TerminalSettings.qml:241
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert"
+msgstr "Insert"
+
+#: src/declarative/TerminalSettings.qml:197
+#: src/declarative/TerminalSettings.qml:267
+#, kde-format
+msgctxt "@label"
+msgid "Preview:"
+msgstr "Oldindan köriş:"
+
+#: src/declarative/TerminalSettings.qml:210
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Remote tab title format:"
+msgstr "Masofaviy tab sarlavhasi formati:"
+
+#: src/declarative/TerminalSettings.qml:282
+#, kde-format
+msgctxt "@option:check"
+msgid "Use application title for the window"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:295
+#, kde-format
+msgctxt "@title:group"
+msgid "Scrollback"
+msgstr "Tarix buferi"
+
+#: src/declarative/TerminalSettings.qml:298
+#, kde-format
+msgctxt "@label:listbox"
+msgid "History:"
+msgstr "Tarix:"
+
+#: src/declarative/TerminalSettings.qml:309
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "None"
+msgstr "Yöq"
+
+#: src/declarative/TerminalSettings.qml:309
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Limited"
+msgstr "Çeklangan"
+
+#: src/declarative/TerminalSettings.qml:309
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Unlimited"
+msgstr "Çeksiz"
+
+#: src/declarative/TerminalSettings.qml:325
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Retained lines"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:340
+#, kde-format
+msgctxt "@label unit after the retained-line count"
+msgid "line"
+msgid_plural "lines"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/declarative/TerminalSettings.qml:348
+#, kde-format
+msgctxt "@title:group"
+msgid "Monitoring"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:351
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Silence timeout (seconds):"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:370
+#, kde-format
+msgctxt "@title:group"
+msgid "Cursor"
+msgstr "Kursor"
+
+#: src/declarative/TerminalSettings.qml:373
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Shape:"
+msgstr "Şakli:"
+
+#: src/declarative/TerminalSettings.qml:382
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Block"
+msgstr "Blok"
+
+#: src/declarative/TerminalSettings.qml:386
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Beam"
+msgstr ""
+
+#: src/declarative/TerminalSettings.qml:390
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Underline"
+msgstr "Tagini çiziş"
+
+#: src/declarative/TerminalSettings.qml:406
+#, kde-format
+msgctxt "@option:check"
+msgid "Blink cursor"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:25
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Monitoring activity and silence"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:25
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Monitoring activity"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:25
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Monitoring silence"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:33
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Progress: %1%"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:33
+#: src/declarative/TerminalTabButton.qml:37
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "In progress"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error: %1%"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Error"
+msgstr "Xato"
+
+#: src/declarative/TerminalTabButton.qml:39
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused: %1%"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:39
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Paused"
+msgstr "Pauzada"
+
+#: src/declarative/TerminalTabButton.qml:67
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "%1, needs attention"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:67
+#: src/kpart/Part.cpp:436
+#, kde-format
+msgctxt "@info:accessibility"
+msgid "%1, new output"
+msgstr ""
+
+#: src/declarative/TerminalTabButton.qml:120
+#, kde-format
+msgctxt "@action:button"
+msgid "Close %1"
+msgstr "%1 ni yopiş"
+
+#: src/declarative/TerminalTabs.qml:157
+#, kde-format
+msgctxt "@action:button"
+msgid "Scroll Tabs Left"
+msgstr ""
+
+#: src/declarative/TerminalTabs.qml:427
+#, kde-format
+msgctxt "@action:button"
+msgid "Scroll Tabs Right"
+msgstr ""
+
+#: src/declarative/WebShortcutMenu.qml:44
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Web Shortcuts…"
+msgstr "Veb-tezlatkiçlarni moslaş…"
+
+#: src/DesktopIntegration.cpp:77
+#, kde-format
+msgid "Terminal Notification"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:81
+#, kde-format
+msgid "Terminal Activity"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:81
+#, kde-format
+msgid "New output in %1"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:87
+#, kde-format
+msgid "Terminal Silence"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:88
+#, kde-format
+msgid "No output in %2 for %1 second"
+msgid_plural "No output in %2 for %1 seconds"
+msgstr[0] ""
+msgstr[1] ""
+
+#: src/DesktopIntegration.cpp:174 src/DesktopIntegration.cpp:200
+#, kde-format
+msgid "This terminal is no longer available."
+msgstr ""
+
+#: src/DesktopIntegration.cpp:180
+#, kde-format
+msgid "Choose a local file to save terminal output."
+msgstr ""
+
+#: src/DesktopIntegration.cpp:190
+#, kde-format
+msgid "Could not save terminal output: %1"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:208
+#, kde-format
+msgid "The terminal's current folder is no longer available."
+msgstr ""
+
+#: src/DesktopIntegration.cpp:239
+#, kde-format
+msgid "Could not launch the desktop application: %1"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:274
+#, kde-format
+msgid "Could not open the link: %1"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:283
+#, kde-format
+msgid "Terminal Bell"
+msgstr ""
+
+#: src/DesktopIntegration.cpp:315
+#, kde-format
+msgid "Show Terminal"
+msgstr ""
+
+#: src/kpart/Part.cpp:125 src/kpart/Part.cpp:142
+#, kde-format
+msgid "Kwi Terminal"
+msgstr ""
+
+#: src/kpart/Part.cpp:328
+#, kde-format
+msgid "Paste Multiple Lines?"
+msgstr ""
+
+#: src/kpart/Part.cpp:329
+#, kde-format
+msgid "Pasting this text may run commands."
+msgstr ""
+
+#: src/kpart/Part.cpp:338
+#, kde-format
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: src/kpart/Part.cpp:660
+#, kde-format
+msgid "The supplied terminal descriptor is invalid."
+msgstr ""
+
+#: src/kpart/Part.cpp:765
+#, kde-format
+msgid "Paste Selection"
+msgstr "Tanlanganni qöyiş"
+
+#: src/kpart/Part.cpp:806
+#, kde-format
+msgid "Clear Scrollback"
+msgstr "Tarixni tozalaş"
+
+#: src/kpart/Part.cpp:830
+#, kde-format
+msgid "Reset Zoom"
+msgstr "Masştabni tiklaş"
+
+#: src/kpart/Part.cpp:847
+#, kde-format
+msgid "Monitor for Activity"
+msgstr ""
+
+#: src/kpart/Part.cpp:852
+#, kde-format
+msgid "Monitor for Silence"
+msgstr ""
+
+#: src/kpart/Part.cpp:858
+#, kde-format
+msgid "New Tab"
+msgstr "Yangi tab"
+
+#: src/kpart/Part.cpp:862
+#, kde-format
+msgid "Rename Tab…"
+msgstr ""
+
+#: src/kpart/Part.cpp:866
+#, kde-format
+msgid "Next Tab"
+msgstr "Keyingi tab"
+
+#: src/kpart/Part.cpp:874
+#, kde-format
+msgid "Previous Tab"
+msgstr "Oldingi tab"
+
+#: src/kpart/Part.cpp:882
+#, kde-format
+msgid "Close Tab"
+msgstr "Tabni yopiş"
+
+#: src/kpart/Part.cpp:886
+#, kde-format
+msgid "Configure Kwi…"
+msgstr ""
+
+#: src/kpart/Part.cpp:891
+#, kde-format
+msgid "Manage Presets…"
+msgstr ""
+
+#: src/kpart/Part.cpp:895
+#, kde-format
+msgid "Edit Current Preset…"
+msgstr ""
+
+#: src/kpart/Part.cpp:955
+#, kde-format
+msgid "Rename Tab"
+msgstr "Tab nomini özgartiriş"
+
+#: src/kpart/Part.cpp:956
+#, kde-format
+msgid "Tab name (leave empty to use the automatic title):"
+msgstr ""
+
+#: src/kpart/Part.cpp:1062
+#, kde-format
+msgid "Save Terminal Output"
+msgstr ""
+
+#: src/kpart/Part.cpp:1067
+#, kde-format
+msgid "Text Files (*.txt)"
+msgstr ""
+
+#: src/kpart/Part.cpp:1082
+#, kde-format
+msgid "Close Running Command?"
+msgstr ""
+
+#: src/kpart/Part.cpp:1089
+#, kde-format
+msgid "Closing “%1” will stop its running command."
+msgstr ""
+
+#: src/kpart/Part.cpp:1090
+#, kde-format
+msgid "Close Terminal"
+msgstr ""
+
+#: src/main.cpp:33
+#, kde-format
+msgid "-e requires a program."
+msgstr ""
+
+#: src/main.cpp:37
+#, kde-format
+msgid "--preset requires a preset name."
+msgstr ""
+
+#: src/main.cpp:83
+#, kde-format
+msgid "Kwi"
+msgstr ""
+
+#: src/main.cpp:85
+#, kde-format
+msgid "A modern and fast terminal"
+msgstr ""
+
+#: src/main.cpp:87
+#, kde-format
+msgid "© 2026 Kwi contributors"
+msgstr ""
+
+#: src/main.cpp:90
+#, kde-format
+msgid "Ghostty"
+msgstr ""
+
+#: src/main.cpp:91
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: src/main.cpp:91
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/main.cpp:99
+#, kde-format
+msgid "Start in this directory."
+msgstr ""
+
+#: src/main.cpp:99
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "directory"
+msgstr "katalog"
+
+#: src/main.cpp:100
+#, kde-format
+msgid "Start with this terminal preset."
+msgstr ""
+
+#: src/main.cpp:100
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "name"
+msgstr "nomi"
+
+#: src/main.cpp:101
+#, kde-format
+msgid "Keep the terminal open after its command exits."
+msgstr ""
+
+#: src/main.cpp:102
+#, kde-format
+msgid "Open a tab in the most recently active window."
+msgstr ""
+
+#: src/main.cpp:103
+#, kde-format
+msgid "Open the window in full screen."
+msgstr ""
+
+#: src/main.cpp:105
+#, kde-format
+msgid "Set the initial tab title."
+msgstr ""
+
+#: src/main.cpp:105
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "title"
+msgstr ""
+
+#: src/main.cpp:106
+#, kde-format
+msgid "Run the specified program."
+msgstr ""
+
+#: src/main.cpp:107
+#, kde-format
+msgctxt "@info:shell command-line argument"
+msgid "program"
+msgstr "dastur"
+
+#: src/main.cpp:108
+#, kde-format
+msgid "Optional program and its arguments."
+msgstr ""
+
+#: src/main.cpp:109
+#, kde-format
+msgctxt "@info:shell command-line syntax"
+msgid "[program [arguments…]]"
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:53
+#, kde-format
+msgid "Too many environment variables."
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:63
+#, kde-format
+msgid ""
+"Enter one NAME=value assignment per line. Names may contain letters, digits an"
+"d underscores, and must not start with a digit."
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:77
+#, kde-format
+msgid ""
+"Enter a program followed by its arguments, or leave the command empty to use t"
+"he system shell."
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:86
+#, kde-format
+msgid "The command is too long or contains a null character."
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:94
+#, kde-format
+msgid "Only a custom working directory can contain a path."
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:100
+#, kde-format
+msgid "Choose an absolute path for the working directory."
+msgstr ""
+
+#: src/settings/LaunchSettings.cpp:105
+#, kde-format
+msgid "Choose how the working directory is determined."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:146
+#, kde-format
+msgid ""
+"Use letters, numbers and underscores. The name must not start with a number."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:150
+#, kde-format
+msgid "Enter the value on a single line."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:156
+#, kde-format
+msgid "This variable is no longer available."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:163
+#, kde-format
+msgid "A variable with this name already exists."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:243
+#, kde-format
+msgid "Save or discard the current preset changes first."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:247 src/settings/TerminalPresets.cpp:143
+#, kde-format
+msgid "The terminal preset is not available."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:273 src/settings/PresetEditor.cpp:282
+#, kde-format
+msgctxt "@item terminal preset"
+msgid "System Shell"
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:274
+#, kde-format
+msgctxt "@item terminal preset"
+msgid "%1 (Modified)"
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:283
+#, kde-format
+msgctxt "@item terminal preset"
+msgid "Copy of %1"
+msgstr "%1 nusxasi"
+
+#: src/settings/PresetEditor.cpp:300
+#, kde-format
+msgid ""
+"Enter a program and its arguments. Quote spaces; shell operators and expansion"
+"s are not supported."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:321 src/settings/TerminalPresets.cpp:352
+#, kde-format
+msgid "A terminal preset named %1 already exists."
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:338
+#, kde-format
+msgid "The preset was saved, but could not be made the default: %1"
+msgstr ""
+
+#: src/settings/PresetEditor.cpp:349 src/settings/TerminalPresets.cpp:321
+#, kde-format
+msgid "Only user-owned terminal presets can be removed."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:108
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "System"
+msgstr "Tizim"
+
+#: src/settings/TerminalPaletteModel.cpp:164
+#, kde-format
+msgctxt "@info"
+msgid "Choose a local Konsole color scheme file."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:172
+#, kde-format
+msgctxt "@info"
+msgid "The color scheme could not be read or is too large."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:180
+#, kde-format
+msgctxt "@info"
+msgid "This file does not contain a valid terminal color scheme."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:192
+#: src/settings/TerminalPaletteModel.cpp:341
+#, kde-format
+msgctxt "@info"
+msgid "The color scheme directory could not be created."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:202
+#, kde-format
+msgctxt "@info"
+msgid "The imported color scheme could not be saved."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:220
+#, kde-format
+msgctxt "@info"
+msgid "Only color schemes imported or created in Kwi can be removed."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:275
+#, kde-format
+msgctxt "@item color scheme"
+msgid "Copy of %1"
+msgstr "%1 nusxasi"
+
+#: src/settings/TerminalPaletteModel.cpp:275
+#, kde-format
+msgctxt "@item color scheme"
+msgid "%1 (Modified)"
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:318
+#, kde-format
+msgctxt "@info"
+msgid "Choose an opaque foreground, background, and all 16 terminal colors."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:335
+#, kde-format
+msgctxt "@info"
+msgid "This color scheme cannot be overwritten. Create a new copy instead."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:364
+#, kde-format
+msgctxt "@info"
+msgid "The color scheme could not be saved."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:382
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Enter a color scheme name of 1 to 80 characters without control characters."
+msgstr ""
+
+#: src/settings/TerminalPaletteModel.cpp:393
+#, kde-format
+msgctxt "@info"
+msgid "A color scheme with this name already exists. Choose another name."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:147
+#, kde-format
+msgid "The default terminal preset is managed by the system."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:153
+#, kde-format
+msgid "The default terminal preset could not be saved."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:182
+#, kde-format
+msgctxt "@item:inlistbox terminal preset"
+msgid "System Shell"
+msgstr ""
+
+#. i18n: System Shell is the reserved storage identifier and must remain untranslated.
+#: src/settings/TerminalPresets.cpp:260
+#, kde-format
+msgid "Choose a preset name of 1–80 characters other than System Shell."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:266
+#, kde-format
+msgid "Make a copy to customize an installed terminal preset."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:276
+#, kde-format
+msgid "The terminal preset directory could not be created."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:283 src/settings/TerminalPresets.cpp:307
+#, kde-format
+msgid "The terminal preset could not be saved."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:297
+#, kde-format
+msgid "Choose a unique name for a user-owned terminal preset."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:342
+#, kde-format
+msgid "Choose a local Kwi terminal preset."
+msgstr ""
+
+#: src/settings/TerminalPresets.cpp:348
+#, kde-format
+msgid "This file is not a valid Kwi launch preset."
+msgstr ""
+
+#: src/settings/TerminalSettings.cpp:150
+#, kde-format
+msgctxt "@info title format preview"
+msgid "Shell"
+msgstr "Qobiq (Shell)"
+
+#: src/ui/SettingsDialog.cpp:35
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Kwi Terminal"
+msgstr ""
+
+#: src/ui/SettingsDialog.cpp:149
+#, kde-format
+msgid "Save changes before closing?"
+msgstr ""
+
+#: src/ui/SettingsDialog.cpp:150
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsaved Changes"
+msgstr ""
+
+#: src/ui/TerminalWidget.cpp:69
+#, kde-format
+msgid "The terminal view is missing from the interface."
+msgstr ""
+
+#: src/ui/TerminalWidget.cpp:99
+#, kde-format
+msgid "The terminal interface could not be loaded."
+msgstr ""
+
+#: src/ui/WebShortcutModel.cpp:94
+#, kde-format
+msgctxt "@title:menu"
+msgid "Search for '%1' with"
+msgstr "«%1» ni quyidagi bilan qidiriş"
+
+#: src/WindowManager.cpp:331
+#, kde-format
+msgid "Could not initialize terminal graphics: %1"
+msgstr ""
+
+#: src/WindowManager.cpp:554
+#, kde-format
+msgid "The terminal preset %1 is not available."
+msgstr ""

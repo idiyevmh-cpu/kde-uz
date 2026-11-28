@@ -1,0 +1,728 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libkpimtextedit6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: composer-ng/klinkdialog.cpp:24
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Link Text:"
+msgstr "Havola matni:"
+
+#: composer-ng/klinkdialog.cpp:26
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Link URL:"
+msgstr "Havola URL manzili:"
+
+#: composer-ng/klinkdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage Link"
+msgstr "Havolani boşqariş"
+
+#: composer-ng/richtextcomposeractions.cpp:104
+#, kde-format
+msgctxt "@action"
+msgid "Align &Left"
+msgstr "&Çapga tekislaş"
+
+#: composer-ng/richtextcomposeractions.cpp:105
+#, kde-format
+msgctxt "@label left justify"
+msgid "Left"
+msgstr "Çapga"
+
+#: composer-ng/richtextcomposeractions.cpp:113
+#, kde-format
+msgctxt "@action"
+msgid "Align &Center"
+msgstr "&Markazga tekislaş"
+
+#: composer-ng/richtextcomposeractions.cpp:114
+#, kde-format
+msgctxt "@label center justify"
+msgid "Center"
+msgstr "Markazda"
+
+#: composer-ng/richtextcomposeractions.cpp:122
+#, kde-format
+msgctxt "@action"
+msgid "Align &Right"
+msgstr "&Öngga tekislaş"
+
+#: composer-ng/richtextcomposeractions.cpp:123
+#, kde-format
+msgctxt "@label right justify"
+msgid "Right"
+msgstr "Öngga"
+
+#: composer-ng/richtextcomposeractions.cpp:131
+#, kde-format
+msgctxt "@action"
+msgid "&Justify"
+msgstr "&Eniga tekislaş"
+
+#: composer-ng/richtextcomposeractions.cpp:132
+#, kde-format
+msgctxt "@label justify fill"
+msgid "Justify"
+msgstr "Eniga"
+
+#: composer-ng/richtextcomposeractions.cpp:147
+#, kde-format
+msgctxt "@action"
+msgid "Left-to-Right"
+msgstr "Çapdan öngga"
+
+#: composer-ng/richtextcomposeractions.cpp:148
+#, kde-format
+msgctxt "@label left-to-right"
+msgid "Left-to-Right"
+msgstr "Çapdan öngga"
+
+#: composer-ng/richtextcomposeractions.cpp:156
+#, kde-format
+msgctxt "@action"
+msgid "Right-to-Left"
+msgstr "Öngdan çapga"
+
+#: composer-ng/richtextcomposeractions.cpp:157
+#, kde-format
+msgctxt "@label right-to-left"
+msgid "Right-to-Left"
+msgstr "Öngdan çapga"
+
+#: composer-ng/richtextcomposeractions.cpp:170
+#, kde-format
+msgctxt "@action"
+msgid "Subscript"
+msgstr "Pastki indeks"
+
+#: composer-ng/richtextcomposeractions.cpp:178
+#, kde-format
+msgctxt "@action"
+msgid "Superscript"
+msgstr "Yuqori indeks"
+
+#: composer-ng/richtextcomposeractions.cpp:186
+#, kde-format
+msgctxt "@action boldify selected text"
+msgid "&Bold"
+msgstr "&Qalin"
+
+#: composer-ng/richtextcomposeractions.cpp:198
+#, kde-format
+msgctxt "@action italicize selected text"
+msgid "&Italic"
+msgstr "&Kursiv"
+
+#: composer-ng/richtextcomposeractions.cpp:210
+#, kde-format
+msgctxt "@action underline selected text"
+msgid "&Underline"
+msgstr "&Ostiga çiziş"
+
+#: composer-ng/richtextcomposeractions.cpp:222
+#, kde-format
+msgctxt "@action"
+msgid "&Strike Out"
+msgstr "&Ustidan çiziş"
+
+#: composer-ng/richtextcomposeractions.cpp:235
+#, kde-format
+msgctxt "@action"
+msgid "&Font"
+msgstr "&Şrift"
+
+#: composer-ng/richtextcomposeractions.cpp:244
+#, kde-format
+msgctxt "@action"
+msgid "Font &Size"
+msgstr "Şrift &ölçami"
+
+#: composer-ng/richtextcomposeractions.cpp:252
+#, kde-format
+msgctxt "@action"
+msgid "Insert Rule Line"
+msgstr "Ajratuvçi çiziq qöyiş"
+
+#: composer-ng/richtextcomposeractions.cpp:261
+#, kde-format
+msgctxt "@action"
+msgid "Text &Color…"
+msgstr "Matn &rangi…"
+
+#: composer-ng/richtextcomposeractions.cpp:262
+#, kde-format
+msgctxt "@label stroke color"
+msgid "Color"
+msgstr "Rang"
+
+#: composer-ng/richtextcomposeractions.cpp:270
+#, kde-format
+msgctxt "@action"
+msgid "Text &Highlight…"
+msgstr "Matnni &ajratib körsatiş…"
+
+#: composer-ng/richtextcomposeractions.cpp:278
+#, kde-format
+msgctxt "@action"
+msgid "Link"
+msgstr "Havola"
+
+#: composer-ng/richtextcomposeractions.cpp:286
+#, kde-format
+msgctxt "@action"
+msgid "Increase List Level"
+msgstr "Röyxat darajasini oşiriş"
+
+#: composer-ng/richtextcomposeractions.cpp:294
+#, kde-format
+msgctxt "@action"
+msgid "Decrease List Level"
+msgstr "Röyxat darajasini pasaytiriş"
+
+#: composer-ng/richtextcomposeractions.cpp:303
+#, kde-format
+msgctxt "@title:menu"
+msgid "List Style"
+msgstr "Röyxat uslubi"
+
+#: composer-ng/richtextcomposeractions.cpp:305
+#, kde-format
+msgctxt "@item:inmenu no list style"
+msgid "None"
+msgstr "Yöq"
+
+#: composer-ng/richtextcomposeractions.cpp:305
+#, kde-format
+msgctxt "@item:inmenu disc list style"
+msgid "Disc"
+msgstr "Doira"
+
+#: composer-ng/richtextcomposeractions.cpp:306
+#, kde-format
+msgctxt "@item:inmenu circle list style"
+msgid "Circle"
+msgstr "Doira"
+
+#: composer-ng/richtextcomposeractions.cpp:306
+#, kde-format
+msgctxt "@item:inmenu square list style"
+msgid "Square"
+msgstr "Kvadrat"
+
+#: composer-ng/richtextcomposeractions.cpp:307
+#, kde-format
+msgctxt "@item:inmenu numbered lists"
+msgid "123"
+msgstr "123"
+
+#: composer-ng/richtextcomposeractions.cpp:307
+#, kde-format
+msgctxt "@item:inmenu lowercase abc lists"
+msgid "abc"
+msgstr "abc"
+
+#: composer-ng/richtextcomposeractions.cpp:308
+#, kde-format
+msgctxt "@item:inmenu uppercase abc lists"
+msgid "ABC"
+msgstr "ABC"
+
+#: composer-ng/richtextcomposeractions.cpp:308
+#, kde-format
+msgctxt "@item:inmenu lower case roman numerals"
+msgid "i ii iii"
+msgstr "i ii iii"
+
+#: composer-ng/richtextcomposeractions.cpp:309
+#, kde-format
+msgctxt "@item:inmenu upper case roman numerals"
+msgid "I II III"
+msgstr "I II III"
+
+#: composer-ng/richtextcomposeractions.cpp:320
+#, kde-format
+msgctxt "@action"
+msgid "Pa&ste as Quotation"
+msgstr "&Iqtibos sifatida joylaştiriş"
+
+#: composer-ng/richtextcomposeractions.cpp:328
+#, kde-format
+msgctxt "@action"
+msgid "Add &Quote Characters"
+msgstr "&Iqtibos belgilarini qöşiş"
+
+#: composer-ng/richtextcomposeractions.cpp:335
+#, kde-format
+msgctxt "@action"
+msgid "Re&move Quote Characters"
+msgstr "Iqtibos belgilarini &olib taşlaş"
+
+#: composer-ng/richtextcomposeractions.cpp:342
+#, kde-format
+msgctxt "@action"
+msgid "Paste Without Formatting"
+msgstr "Formatlaşsiz joylaştiriş"
+
+#: composer-ng/richtextcomposeractions.cpp:350
+#, kde-format
+msgid "Add Image"
+msgstr "Rasm qöşiş"
+
+#: composer-ng/richtextcomposeractions.cpp:369
+#, kde-format
+msgctxt "@action"
+msgid "Insert HTML"
+msgstr "HTML qöyiş"
+
+#: composer-ng/richtextcomposeractions.cpp:379
+#, kde-format
+msgid "Table"
+msgstr "Jadval"
+
+#: composer-ng/richtextcomposeractions.cpp:388
+#, kde-format
+msgid "Reset Font Settings"
+msgstr "Şrift sozlamalarini qayta tiklaş"
+
+#: composer-ng/richtextcomposeractions.cpp:389
+#, kde-format
+msgid "Reset Font"
+msgstr "Şriftni qayta tiklaş"
+
+#: composer-ng/richtextcomposeractions.cpp:397
+#, kde-format
+msgctxt "@action"
+msgid "Format Painter"
+msgstr "Format nusxalovçi"
+
+#: composer-ng/richtextcomposeractions.cpp:405
+#, kde-format
+msgctxt "@title:menu"
+msgid "Heading Level"
+msgstr "Sarlavha darajasi"
+
+#: composer-ng/richtextcomposeractions.cpp:406
+#, kde-format
+msgctxt "@item:inmenu no heading"
+msgid "Basic text"
+msgstr "Oddiy matn"
+
+#: composer-ng/richtextcomposeractions.cpp:407
+#, kde-format
+msgctxt "@item:inmenu heading level 1 (largest)"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: composer-ng/richtextcomposeractions.cpp:408
+#, kde-format
+msgctxt "@item:inmenu heading level 2"
+msgid "Subtitle"
+msgstr "Quyi sarlavha"
+
+#: composer-ng/richtextcomposeractions.cpp:409
+#, kde-format
+msgctxt "@item:inmenu heading level 3"
+msgid "Section"
+msgstr "Bölim"
+
+#: composer-ng/richtextcomposeractions.cpp:410
+#, kde-format
+msgctxt "@item:inmenu heading level 4"
+msgid "Subsection"
+msgstr "Quyi bölim"
+
+#: composer-ng/richtextcomposeractions.cpp:411
+#, kde-format
+msgctxt "@item:inmenu heading level 5"
+msgid "Paragraph"
+msgstr "Xatboşi"
+
+#: composer-ng/richtextcomposeractions.cpp:412
+#, kde-format
+msgctxt "@item:inmenu heading level 6 (smallest)"
+msgid "Subparagraph"
+msgstr "Quyi paragraf"
+
+#: composer-ng/richtextcomposeractions.cpp:423
+#, kde-format
+msgctxt "@action"
+msgid "Checkbox"
+msgstr "Belgilaş katagi"
+
+#: composer-ng/richtextcomposercontroler.cpp:716
+#, kde-format
+msgid "Only local files are supported."
+msgstr "Faqat mahalliy fayllar qöllab-quvvatlanadi."
+
+#: composer-ng/richtextcomposerimages.cpp:62
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Unable to load image <filename>%1</filename>."
+msgstr "<filename>%1</filename> rasmini yuklab bölmadi."
+
+#: composer-ng/richtextcomposerimages.cpp:219
+#, kde-format
+msgctxt "Start of the filename for an image"
+msgid "image"
+msgstr "rasm"
+
+#: composer-ng/richtextexternalcomposer.cpp:76
+#, kde-format
+msgid "Command line is empty. Please verify settings."
+msgstr "Buyruq satri böş. Iltimos, sozlamalarni tekşiring."
+
+#: composer-ng/richtextexternalcomposer.cpp:76
+#, kde-format
+msgctxt "@title:window"
+msgid "Empty command line"
+msgstr "Böş buyruq satri"
+
+#: composer-ng/richtextexternalcomposer.cpp:133
+#, kde-format
+msgid "External editor cannot be started. Please verify command \"%1\""
+msgstr "Taşqi tahrirlovçini işga tuşirib bölmadi. Iltimos, «%1» buyruğini tekşiring"
+
+#: composer-ng/richtextexternalcomposer.cpp:153
+#, kde-format
+msgid "Error was found when we started external editor."
+msgstr "Taşqi tahrirlovçini işga tuşirişda xatolik topildi."
+
+#: composer-ng/richtextexternalcomposer.cpp:153
+#, kde-format
+msgctxt "@title:window"
+msgid "External Editor Closed"
+msgstr "Taşqi tahrirlovçi yopildi"
+
+#: composer-ng/richtextexternalcomposer.cpp:170
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The external editor is still running.<nl/>Do you want to stop the editor or keep it running?<nl/><warning>Stopping the editor will cause all your unsaved changes to be lost.</warning>"
+msgstr "Taşqi tahrirlovçi hali ham işlamoqda.<nl/>Tahrirlovçini töxtatişni xohlaysizmi yoki işlaşda davom etsinmi?<nl/><warning>Tahrirlovçini töxtatiş barça saqlanmagan özgartirişlaringiz yöqolişiga olib keladi.</warning>"
+
+#: composer-ng/richtextexternalcomposer.cpp:174
+#, kde-format
+msgctxt "@title:window"
+msgid "External Editor Running"
+msgstr "Taşqi tahrirlovçi işlamoqda"
+
+#: composer-ng/richtextexternalcomposer.cpp:175
+#, kde-format
+msgctxt "@action:button"
+msgid "Stop Editor"
+msgstr "Tahrirlovçini töxtatiş"
+
+#: composer-ng/richtextexternalcomposer.cpp:176
+#, kde-format
+msgctxt "@action:button"
+msgid "Keep Editor Running"
+msgstr "Tahrirlovçini işlaşda qoldiriş"
+
+#: inserthtmldialog.cpp:38
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert HTML"
+msgstr "HTML qöyiş"
+
+#: inserthtmldialog.cpp:40
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Insert HTML tags and texts:"
+msgstr "HTML teglari va matnlarini qöyiş:"
+
+#: inserthtmldialog.cpp:46
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Example: <i> Hello word </i>"
+msgstr "Misol: <i> Salom dunyo </i>"
+
+#: inserthtmldialog.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert"
+msgstr "Insert"
+
+#: insertimagedialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Image"
+msgstr "Rasm qöyiş"
+
+#: insertimagedialog.cpp:37 inserttabledialog.cpp:37 tableactionmenu.cpp:411
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#: insertimagewidget.cpp:43
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Image Location:"
+msgstr "Rasm joylaşuvi:"
+
+#: insertimagewidget.cpp:56
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Image"
+msgstr "Rasm qöşiş"
+
+#: insertimagewidget.cpp:67
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep Original Size"
+msgstr "Asl ölçamni saqlaş"
+
+#: insertimagewidget.cpp:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep Image Ratio"
+msgstr "Rasm nisbatini saqlaş"
+
+#: insertimagewidget.cpp:80 inserttablewidget.cpp:59
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Width:"
+msgstr "Kengligi:"
+
+#: insertimagewidget.cpp:86 insertimagewidget.cpp:102 inserttablewidget.cpp:36
+#, kde-format
+msgid " px"
+msgstr " piks."
+
+#: insertimagewidget.cpp:96
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Height:"
+msgstr "Uzunasi:"
+
+#: insertimagewidget.cpp:115
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Image Preview:"
+msgstr "Rasmni oldindan köriş:"
+
+#: inserttabledialog.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Table"
+msgstr "Jadval qöyiş"
+
+#: inserttablewidget.cpp:40
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Rows:"
+msgstr "Qatorlar:"
+
+#: inserttablewidget.cpp:43
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Columns:"
+msgstr "Ustunlar:"
+
+#: inserttablewidget.cpp:46
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Border:"
+msgstr "Çegara:"
+
+#: inserttablewidget.cpp:52
+#, no-c-format, kde-format
+msgid "% of windows"
+msgstr "oyna %"
+
+#: inserttablewidget.cpp:53
+#, kde-format
+msgid "pixels"
+msgstr "piksel"
+
+#: tableactionmenu.cpp:414
+#, kde-format
+msgid "Table…"
+msgstr "Jadval…"
+
+#: tableactionmenu.cpp:422
+#, kde-format
+msgid "Row Below"
+msgstr "Pastdan qator"
+
+#: tableactionmenu.cpp:429
+#, kde-format
+msgid "Row Above"
+msgstr "Yuqoridan qator"
+
+#: tableactionmenu.cpp:437
+#, kde-format
+msgid "Column Before"
+msgstr "Oldindan ustun"
+
+#: tableactionmenu.cpp:445
+#, kde-format
+msgid "Column After"
+msgstr "Keyindan ustun"
+
+#: tableactionmenu.cpp:452
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: tableactionmenu.cpp:455
+#, kde-format
+msgctxt "@action"
+msgid "Row Below"
+msgstr "Pastdan qator"
+
+#: tableactionmenu.cpp:462
+#, kde-format
+msgctxt "@action"
+msgid "Row Above"
+msgstr "Yuqoridan qator"
+
+#: tableactionmenu.cpp:470
+#, kde-format
+msgctxt "@action"
+msgid "Column Before"
+msgstr "Oldindan ustun"
+
+#: tableactionmenu.cpp:478
+#, kde-format
+msgctxt "@action"
+msgid "Column After"
+msgstr "Keyindan ustun"
+
+#: tableactionmenu.cpp:486
+#, kde-format
+msgctxt "@action"
+msgid "Cell Contents"
+msgstr "Katak tarkibi"
+
+#: tableactionmenu.cpp:495
+#, kde-format
+msgid "Join With Cell to the Right"
+msgstr "Öngdagi katak bilan birlaştiriş"
+
+#: tableactionmenu.cpp:502
+#, kde-format
+msgctxt "@action"
+msgid "Join Selected Cells"
+msgstr "Tanlangan kataklarni birlaştiriş"
+
+#: tableactionmenu.cpp:509
+#, kde-format
+msgid "Split cells"
+msgstr "Kataklarni böliş"
+
+#: tableactionmenu.cpp:518
+#, kde-format
+msgctxt "@action"
+msgid "Table Format…"
+msgstr "Jadval formati…"
+
+#: tableactionmenu.cpp:525
+#, kde-format
+msgctxt "@action"
+msgid "Table Cell Format…"
+msgstr "Jadval katagi formati…"
+
+#: tablecellformatdialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Cell Format"
+msgstr "Katak formati"
+
+#: tablecellformatdialog.cpp:35
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Vertical Alignment:"
+msgstr "Vertikal tekislaş:"
+
+#: tablecellformatdialog.cpp:38
+#, kde-format
+msgid "Top"
+msgstr "Yuqori"
+
+#: tablecellformatdialog.cpp:39
+#, kde-format
+msgid "Middle"
+msgstr "Örta tugma"
+
+#: tablecellformatdialog.cpp:40
+#, kde-format
+msgid "Bottom"
+msgstr "Pastki"
+
+#: tablecellformatdialog.cpp:49 tableformatdialog.cpp:83
+#, kde-format
+msgctxt "@option:check"
+msgid "Background Color:"
+msgstr "Orqa fon rangi:"
+
+#: tableformatdialog.cpp:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Table Format"
+msgstr "Jadval formati"
+
+#: tableformatdialog.cpp:44
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Spacing:"
+msgstr "Oraliq masofa:"
+
+#: tableformatdialog.cpp:49
+#, kde-format
+msgctxt "@label:textbox"
+msgid "pixels between cells"
+msgstr "kataklar orasidagi piksel"
+
+#: tableformatdialog.cpp:54
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Padding:"
+msgstr "Içki boşliq:"
+
+#: tableformatdialog.cpp:59
+#, kde-format
+msgctxt "@label:textbox"
+msgid "pixels between cell border and content"
+msgstr "katak çegarasi va tarkibi orasidagi piksel"
+
+#: tableformatdialog.cpp:67
+#, kde-format
+msgid "Left"
+msgstr "Çapga"
+
+#: tableformatdialog.cpp:68
+#, kde-format
+msgid "Right"
+msgstr "Öngga"
+
+#: tableformatdialog.cpp:69
+#, kde-format
+msgid "Center"
+msgstr "Markazda"
+
+#: tableformatdialog.cpp:70
+#, kde-format
+msgid "Justify"
+msgstr "Eniga"
+
+#: tableformatdialog.cpp:73
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Table Alignment:"
+msgstr "Jadvalni tekislaş:"

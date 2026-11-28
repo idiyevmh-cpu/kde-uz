@@ -1,0 +1,47 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.ksystemlog.appdata\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-23 10:38+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: LANGUAGE <kde-i18n-doc@kde.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: uz\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.ksystemlog.appdata.xml:6
+msgid "KSystemLog"
+msgstr "KSystemLog"
+
+#. (itstool) path: component/summary
+#: org.kde.ksystemlog.appdata.xml:7
+msgid "system log viewer"
+msgstr "tizim jurnali körgiçi"
+
+#. (itstool) path: description/p
+#: org.kde.ksystemlog.appdata.xml:9
+msgid "KSystemLog show all logs of your system, grouped by General (Default system log, Authentication, Kernel, X.org...), and optional Services (Apache, Cups, etc, ...). It includes many features to read nicely your log files:"
+msgstr "KSystemLog tizimingizning barça jurnallarini Umumiy (Standart tizim jurnali, Autentifikatsiya, Yadro, X.org...) va ixtiyoriy Xizmatlar (Apache, Cups va h.k.) böyiça guruhlangan holda körsatadi. U jurnal fayllarini qulay öqiş uçun köplab funksiyalarni öz içiga oladi:"
+
+#. (itstool) path: ul/li
+#: org.kde.ksystemlog.appdata.xml:13
+msgid "Colorize log lines depending on their severities"
+msgstr "Jurnal satrlarini muhimlik darajasiga qarab ranglaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ksystemlog.appdata.xml:14
+msgid "Tabbed view to allow displaying several logs at the same time"
+msgstr "Bir vaqtning özida bir neçta jurnallarni körsatişga imkon beruvçi varaqali köriniş"
+
+#. (itstool) path: ul/li
+#: org.kde.ksystemlog.appdata.xml:15
+msgid "Auto display new lines logged"
+msgstr "Qayd etilgan yangi satrlarni avtomatik körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.ksystemlog.appdata.xml:16
+msgid "Detailed information for each log lines"
+msgstr "Har bir jurnal satri uçun batafsil maʼlumot"

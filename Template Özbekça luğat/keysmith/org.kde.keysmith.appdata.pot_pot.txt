@@ -1,0 +1,18 @@
+Source text - Tarjima text
+Keysmith - Keysmith
+Two-factor code generator for Plasma Mobile and Desktop - Plasma Mobile va iş stoli uçun ikki bosqiçli kod generatori
+Keysmith generates tokens for your two-factor logins (2FA) - Keysmith ikki bosqiçli kirişlaringiz (2FA) uçun tokenlar yaratadi
+Time and Hash-based OTP - Vaqt va xeşga asoslangan OTP
+General code improvements and bugfixing - Umumiy kod yaxşilaşlari va xatolarni tuzatiş
+Reduce default size of main window - Asosiy oynaning andoza ölçamini kiçraytiriş
+Focus password field by default on launch - İşga tuşganda andoza böyiça parol maydoniga fokus qiliş
+Plasma Mobile Gear 21.06 release - Plasma Mobile Gear 21.06 relizi
+Basic support for account issuer property in keysmith - keysmith da hisob beruvçisi xususiyati uçun asosiy qöllab-quvvatlaş
+Support configuring issuer when adding new account - Yangi hisob qöşişda beruvçini sozlaşni qöllab-quvvatlaş
+Support for configuring advanced HOTP/TOTP token details - Kengaytirilgan HOTP/TOTP token tafsilotlarini sozlaşni qöllab-quvvatlaş
+Reduce latency when re-computing tokens - Tokenlarni qayta hisoblaşda keçıkişni kamaytiriş
+Add basic support for otpauth:// URI parsing - otpauth:// URI ni tahlil qiliş uçun asosiy qöllab-quvvatlaşni qöşiş
+Allow to accept otpauth:// URI from command line - Buyruq satridan otpauth:// URI ni qabul qilişga ruxsat beriş
+Add a page to recover when account turns out to be already used while adding it - Hisobni qöşişda u allaqaçon işlatilgan bölganida tiklaş sahifasini qöşiş
+Add actions to dismiss/cancel an add account form - Hisob qöşiş formasini yopiş/bekor qiliş amallarini qöşiş
+Respond to D-Bus activation, allows to open keysmith when already running - D-Bus faollaştirişiga javob beriş, allaqaçon işlayotgan paytda keysmith ni oçiş imkonini beradi

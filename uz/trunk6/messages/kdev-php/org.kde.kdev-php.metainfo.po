@@ -1,0 +1,32 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kdev-php.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kdev-php.metainfo.xml:8
+msgid "KDevelop PHP Support"
+msgstr "KDevelop PHP qöllab-quvvatlovi"
+
+#. (itstool) path: component/summary
+#: org.kde.kdev-php.metainfo.xml:9
+msgid "PHP language support for KDevelop"
+msgstr "KDevelop uçun PHP tilini qöllab-quvvatlaş"
+
+#. (itstool) path: description/p
+#: org.kde.kdev-php.metainfo.xml:11
+msgid "Adds PHP support to KDevelop. Includes adding integration with code highlighting, code completion and documentation links."
+msgstr "KDevelopʼga PHP qöllab-quvvatlovini qöşadi. Kodni ajratib körsatiş, kodni töldiriş va hujjat havolalari bilan integratsiyani öz içiga oladi."

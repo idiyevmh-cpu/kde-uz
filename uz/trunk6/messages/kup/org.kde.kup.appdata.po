@@ -1,0 +1,61 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kup.appdata\n"
+"POT-Creation-Date: 2026-02-23 02:06+0000\n"
+"PO-Revision-Date: 2026-02-23 02:06+0000\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: uz\n"
+
+#. (itstool) path: component/name
+#: org.kde.kup.appdata.xml:8
+msgid "Kup"
+msgstr "Kup"
+
+#. (itstool) path: component/summary
+#: org.kde.kup.appdata.xml:9
+msgid "Backup scheduler for KDE's Plasma desktop"
+msgstr "KDE Plasma iş stoli uçun zaxira rejalaştiruvçisi"
+
+#. (itstool) path: description/p
+#: org.kde.kup.appdata.xml:11
+msgid ""
+"Kup can help you remember to keep up-to-date backups of your personal files. "
+"It provides:"
+msgstr "Kup şaxsiy fayllaringizning dolzarb zaxira nusxalarini saqlaşni eslab qolişga yordam beradi. U quyidagilarni taqdim etadi:"
+
+#. (itstool) path: ul/li
+#: org.kde.kup.appdata.xml:13
+msgid "Incremental backup archive with the use of \"bup\"."
+msgstr "\"bup\" yordamida inkremental zaxira arxivi."
+
+#. (itstool) path: ul/li
+#: org.kde.kup.appdata.xml:14
+msgid "Synchronized folders with the use of \"rsync\"."
+msgstr "\"rsync\" yordamida sinxronlaştirilgan jildlar."
+
+#. (itstool) path: ul/li
+#: org.kde.kup.appdata.xml:15
+msgid "Support for local filesystem or external usb storage."
+msgstr "Mahalliy fayl tizimi yoki taşqi USB xotirani qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.kup.appdata.xml:16
+msgid ""
+"Monitor availability of backup destinations, like for example a mounted "
+"network storage."
+msgstr "Zaxira manzillarining mavjudligini kuzatiş, masalan, ulangan tarmoq xotirasi."
+
+#. (itstool) path: ul/li
+#: org.kde.kup.appdata.xml:17
+msgid "Integration into KDE's Plasma desktop."
+msgstr "KDE Plasma iş stoliga integratsiya."
+
+#. (itstool) path: component/developer_name
+#: org.kde.kup.appdata.xml:27
+msgid "Simon Persson &lt;simon.persson@mykolab.com&gt;"
+msgstr "Simon Persson &lt;simon.persson@mykolab.com&gt;"

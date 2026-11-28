@@ -1,0 +1,205 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: ktorrent._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-22 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: plugins/bwscheduler/ktorrent_bwscheduler.json
+msgctxt "Name"
+msgid "Scheduler"
+msgstr "Rejalaştiruvçi"
+
+#: plugins/downloadorder/ktorrent_downloadorder.json
+msgctxt "Name"
+msgid "Download Order"
+msgstr "Yuklab oliş tartibi"
+
+#: plugins/infowidget/ktorrent_infowidget.json
+msgctxt "Name"
+msgid "Information Widget"
+msgstr "Maʼlumot vidjeti"
+
+#: plugins/ipfilter/ktorrent_ipfilter.json
+msgctxt "Name"
+msgid "IP Filter"
+msgstr "IP filtri"
+
+#: plugins/logviewer/ktorrent_logviewer.json
+msgctxt "Name"
+msgid "Log Viewer"
+msgstr "Jurnal köruvçisi"
+
+#: plugins/magnetgenerator/ktorrent_magnetgenerator.json
+msgctxt "Name"
+msgid "Magnet Generator"
+msgstr "Magnet generatori"
+
+#: plugins/mediaplayer/ktorrent_mediaplayer.json
+msgctxt "Name"
+msgid "Media Player"
+msgstr "Media pleyer"
+
+#: plugins/scanfolder/ktorrent_scanfolder.json
+msgctxt "Name"
+msgid "Scan Folder"
+msgstr "Jildni skanerlaş"
+
+#: plugins/scanforlostfiles/ktorrent_scanforlostfiles.json
+msgctxt "Name"
+msgid "Scan for lost files"
+msgstr "Yöqolgan fayllarni qidiriş"
+
+#: plugins/search/ktorrent_search.json
+msgctxt "Name"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: plugins/shutdown/ktorrent_shutdown.json
+msgctxt "Name"
+msgid "Shutdown"
+msgstr "Öçiriş"
+
+#: plugins/stats/ktorrent_stats.json
+msgctxt "Name"
+msgid "Statistics"
+msgstr "Statistika"
+
+#: plugins/syndication/ktorrent_syndication.json
+msgctxt "Name"
+msgid "Syndication"
+msgstr "Sindikatsiya"
+
+#: plugins/upnp/ktorrent_upnp.json
+msgctxt "Name"
+msgid "UPnP"
+msgstr "UPnP"
+
+#: plugins/zeroconf/ktorrent_zeroconf.json
+msgctxt "Name"
+msgid "Zeroconf"
+msgstr "Zeroconf"
+
+#: plugins/bwscheduler/ktorrent_bwscheduler.json
+msgctxt "Description"
+msgid "Schedule upload and download limits over a period of a week"
+msgstr "Bir hafta davomida yuklaş va yuklab oliş çeklovlarini rejalaştiriş"
+
+#: plugins/downloadorder/ktorrent_downloadorder.json
+msgctxt "Description"
+msgid "Specify the download order of a multi-file torrent"
+msgstr "Köp faylli torrentni yuklab oliş tartibini belgilaş"
+
+#: plugins/infowidget/ktorrent_infowidget.json
+msgctxt "Description"
+msgid "Displays general information about a torrent in several tabs"
+msgstr "Torrent haqidagi umumiy maʼlumotlarni bir neçta varaqlarda körsatadi"
+
+#: plugins/ipfilter/ktorrent_ipfilter.json
+msgctxt "Description"
+msgid "Filter IP addresses through a blocklist"
+msgstr "IP manzillarni bloklaş röyxati orqali filtrlaş"
+
+#: plugins/logviewer/ktorrent_logviewer.json
+msgctxt "Description"
+msgid "Displays the logging output"
+msgstr "Jurnal çiqişini körsatadi"
+
+#: plugins/magnetgenerator/ktorrent_magnetgenerator.json
+msgctxt "Description"
+msgid "Generates magnet links"
+msgstr "Magnet havolalarni yaratadi"
+
+#: plugins/mediaplayer/ktorrent_mediaplayer.json
+msgctxt "Description"
+msgid "Play media files as they download"
+msgstr "Media fayllarni yuklanayotganda ijro etiş"
+
+#: plugins/scanfolder/ktorrent_scanfolder.json
+msgctxt "Description"
+msgid "Scan folders for torrent files and load them"
+msgstr "Torrent fayllari uçun jildlarni skanerlaş va ularni yuklaş"
+
+#: plugins/scanforlostfiles/ktorrent_scanforlostfiles.json
+msgctxt "Description"
+msgid "Display files in the selected folder that don't belong to any torrent"
+msgstr "Tanlangan jilddagi heç qaysi torrentga tegişli bölmagan fayllarni körsatiş"
+
+#: plugins/search/ktorrent_search.json
+msgctxt "Description"
+msgid "Search for torrents"
+msgstr "Torrentlarni qidiriş"
+
+#: plugins/shutdown/ktorrent_shutdown.json
+msgctxt "Description"
+msgid "Allows you to shutdown your computer when torrents finish"
+msgstr "Torrentlar yakunlanganda kompyuterni öçiriş imkonini beradi"
+
+#: plugins/stats/ktorrent_stats.json
+msgctxt "Description"
+msgid "Shows statistics about torrents in several graphs"
+msgstr "Torrentlar statistikasini bir neçta grafiklarda körsatadi"
+
+#: plugins/syndication/ktorrent_syndication.json
+msgctxt "Description"
+msgid "Syndication plugin for KTorrent, supporting RSS and Atom feeds"
+msgstr "RSS va Atom tasmalarini qöllab-quvvatlaydigan KTorrent sindikatsiya plagini"
+
+#: plugins/upnp/ktorrent_upnp.json
+msgctxt "Description"
+msgid "Forward ports using UPnP"
+msgstr "UPnP yordamida portlarni yönaltiriş"
+
+#: plugins/zeroconf/ktorrent_zeroconf.json
+msgctxt "Description"
+msgid "Discover peers on the local network using the Zeroconf protocol"
+msgstr "Zeroconf protokoli yordamida mahalliy tarmoqdagi tengdoşlarni topiş"
+
+#: plugins/bwscheduler/ktorrent_bwscheduler.json
+#: plugins/infowidget/ktorrent_infowidget.json
+#: plugins/ipfilter/ktorrent_ipfilter.json
+#: plugins/logviewer/ktorrent_logviewer.json
+#: plugins/scanfolder/ktorrent_scanfolder.json
+#: plugins/search/ktorrent_search.json plugins/upnp/ktorrent_upnp.json
+msgctxt "Authors Name"
+msgid "Joris Guisson, Ivan Vasic"
+msgstr "Joris Guisson, Ivan Vasic"
+
+#: plugins/downloadorder/ktorrent_downloadorder.json
+#: plugins/mediaplayer/ktorrent_mediaplayer.json
+#: plugins/shutdown/ktorrent_shutdown.json
+#: plugins/syndication/ktorrent_syndication.json
+msgctxt "Authors Name"
+msgid "Joris Guisson"
+msgstr "Joris Guisson"
+
+#: plugins/magnetgenerator/ktorrent_magnetgenerator.json
+msgctxt "Authors Name"
+msgid "Jonas Lundqvist"
+msgstr "Jonas Lundqvist"
+
+#: plugins/scanforlostfiles/ktorrent_scanforlostfiles.json
+msgctxt "Authors Name"
+msgid "Alexander Trufanov"
+msgstr "Alexander Trufanov"
+
+#: plugins/stats/ktorrent_stats.json
+msgctxt "Authors Name"
+msgid "Krzysztof Kundzicz"
+msgstr "Krzysztof Kundzicz"
+
+#: plugins/zeroconf/ktorrent_zeroconf.json
+msgctxt "Authors Name"
+msgid "Lesly Weyts, Kevin Andre and Joris Guisson"
+msgstr "Lesly Weyts, Kevin Andre va Joris Guisson"

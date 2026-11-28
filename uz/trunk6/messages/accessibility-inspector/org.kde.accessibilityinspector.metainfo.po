@@ -1,0 +1,52 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.accessibilityinspector.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.accessibilityinspector.metainfo.xml:11
+msgid "Accessibility Inspector"
+msgstr "Maxsus imkoniyatlar inspektori"
+
+#. (itstool) path: component/summary
+#: org.kde.accessibilityinspector.metainfo.xml:12
+msgid "Inspect your application accessibility tree"
+msgstr "Ilovangizning maxsus imkoniyatlar daraxtini tekşiring"
+
+#. (itstool) path: description/p
+#: org.kde.accessibilityinspector.metainfo.xml:14
+msgid "Accessibility Inspector is as the name suggests an inspector for your application accessibility tree. It lets you check all the items exposed via At-SPI, too."
+msgstr "Maxsus imkoniyatlar inspektori nomi aytib turganidek, ilovangizning maxsus imkoniyatlar daraxti uçun inspektordir. U At-SPI orqali taqdim etilgan barça elementlarni ham tekşiriş imkonini beradi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.accessibilityinspector.metainfo.xml:35
+msgid "The properties of a node of the accessibility tree."
+msgstr "Maxsus imkoniyatlar daraxti tugunining xususiyatlari."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.accessibilityinspector.metainfo.xml:39
+msgid "The list of all the recent events."
+msgstr "Barça sönggi hodisalar röyxati."
+
+#. (itstool) path: description/p
+#: org.kde.accessibilityinspector.metainfo.xml:78
+msgid "Update to Qt6"
+msgstr "Qt6 ga yangilaş"
+
+#. (itstool) path: description/p
+#: org.kde.accessibilityinspector.metainfo.xml:84
+msgid "Initial version as a standalone component."
+msgstr "Mustaqil komponent sifatida dastlabki versiya."

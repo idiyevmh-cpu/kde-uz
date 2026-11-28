@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.okular.kirigami.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-24 00:43+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.okular.kirigami.appdata.xml:6
+msgid "Okular Mobile"
+msgstr "Okular Mobile"
+
+#. (itstool) path: component/summary
+#: org.kde.okular.kirigami.appdata.xml:7
+msgid "Document Viewer"
+msgstr "Hujjat köruvçi"
+
+#. (itstool) path: description/p
+#: org.kde.okular.kirigami.appdata.xml:13
+msgid "Okular is a universal document viewer developed by KDE. Okular works on multiple platforms, including but not limited to Linux, Windows, macOS, *BSD, etc."
+msgstr "Okular — bu KDE tomonidan yaratilgan universal hujjat köriş dasturi. Okular Linux, Windows, macOS, *BSD va boşqa köplab platformalarda işlaydi."
+
+#. (itstool) path: description/p
+#: org.kde.okular.kirigami.appdata.xml:16
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.okular.kirigami.appdata.xml:18
+msgid "Supported Formats: PDF, PS, Tiff, DjVu, Images, DVI, XPS, Fiction Book, Comic Book, Plucker, EPub, Fax"
+msgstr "Qöllab-quvvatlanadigan formatlar: PDF, PS, Tiff, DjVu, Rasmlar, DVI, XPS, Fiction Book, Comic Book, Plucker, EPub, Fax"
+
+#. (itstool) path: ul/li
+#: org.kde.okular.kirigami.appdata.xml:19
+msgid "Sidebar with contents, thumbnails, reviews and bookmarks"
+msgstr "Mundarija, eskizlar, şarhlar va xatçöplarga ega yon panel"
+
+#. (itstool) path: ul/li
+#: org.kde.okular.kirigami.appdata.xml:20
+msgid "Annotations support"
+msgstr "Izohlar (annotsiyalar) kiritişni qöllab-quvvatlaş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.okular.kirigami.appdata.xml:25
+msgid "Reading manual in Okular"
+msgstr "Okular dasturida qöllanmani öqiş"

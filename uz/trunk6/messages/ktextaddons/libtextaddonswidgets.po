@@ -1,0 +1,327 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: libtextaddonswidgets\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:02+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: misc/openfilejob.cpp:59
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Attachment?"
+msgstr "Ilova oçilsinmi?"
+
+#: misc/openfilejob.cpp:60
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Open attachment <filename>%1</filename>?<nl/>"
+msgstr "<filename>%1</filename> ilovasi oçilsinmi?<nl/>"
+
+#: misc/openfilejob.cpp:64
+#, kde-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr "Oçiş"
+
+#: misc/openfilejob.cpp:67
+#, kde-format
+msgctxt "@action:button"
+msgid "&Open With '%1'"
+msgstr "'%1' bilan &oçiş"
+
+#: misc/openfilejob.cpp:70
+#, kde-format
+msgctxt "@action:button"
+msgid "Open &With…"
+msgstr "…&bilan oçiş"
+
+#: misc/openfilejob.cpp:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Save &As…"
+msgstr "Boşqaça &saqlaş…"
+
+#: misc/openfilejob.cpp:98
+#, kde-format
+msgctxt "@title:window"
+msgid "Save File"
+msgstr "Faylni saqlaş"
+
+#: misc/savefileutils.cpp:73
+#, kde-format
+msgid "Source file no longer exists"
+msgstr "Manba fayli endi mavjud emas"
+
+#: misc/savefileutils.cpp:73 misc/savefileutils.cpp:79
+#: misc/savefileutils.cpp:84
+#, kde-format
+msgctxt "@title:window"
+msgid "Error saving file"
+msgstr "Faylni saqlaşda xatolik"
+
+#: misc/savefileutils.cpp:79
+#, kde-format
+msgid "Cannot overwrite existing file"
+msgstr "Mavjud faylning ustidan yozib bölmaydi"
+
+#: needupdateversion/needupdateversionwidget.cpp:19
+#, kde-format
+msgctxt "@action"
+msgid "Disable version check"
+msgstr "Versiyani tekşirişni öçiriş"
+
+#: needupdateversion/needupdateversionwidget.cpp:35
+#, kde-format
+msgid "Your version is older than 6 months, we encourage you to upgrade."
+msgstr "Sizning versiyangiz 6 oydan eski, yangilaşni tavsiya qilamiz."
+
+#: needupdateversion/needupdateversionwidget.cpp:40
+#, kde-format
+msgid ""
+"Your version is older than 1 year, we strongly encourage you to upgrade."
+msgstr "Sizning versiyangiz 1 yildan eski, yangilaşni qatʼiy tavsiya qilamiz."
+
+#: opensavedfilefolderwidget.cpp:27
+#, kde-format
+msgctxt "@action - For we don't know if it's one or many attachments"
+msgid "Open folder where attachment was saved"
+msgstr "Ilova saqlangan jildni oçiş"
+
+#: opensavedfilefolderwidget.cpp:28
+#, kde-format
+msgctxt "@action"
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: opensavedfilefolderwidget.cpp:63
+#, kde-format
+msgctxt "@action"
+msgid "Open folder where attachment was saved"
+msgid_plural "Open folder where attachments were saved"
+msgstr[0] "Ilova saqlangan jildni oçiş"
+msgstr[1] "Ilovalar saqlangan jildni oçiş"
+
+#: opensavedfilefolderwidget.cpp:66
+#, kde-format
+msgctxt "@action"
+msgid "Open folder where PDF file was saved"
+msgstr "PDF fayl saqlangan jildni oçiş"
+
+#: opensavedfilefolderwidget.cpp:69
+#, kde-format
+msgctxt "@action"
+msgid "Open folder where file was saved"
+msgstr "Fayl saqlangan jildni oçiş"
+
+#: opensavedfilefolderwidget.cpp:85
+#, kde-format
+msgid "Unable to open the attachment."
+msgstr "Ilovani oçib bölmadi."
+
+#: plugins/configurepluginswidget.cpp:24
+#, kde-format
+msgid "Restart is necessary for applying the changes."
+msgstr "Özgarişlarni qöllaş uçun qayta işga tuşiriş zarur."
+
+#: plugins/configurepluginswidget.cpp:158
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: quicksearchbar/quicksearchbar.cpp:27
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search… (%1)"
+msgstr "Qidiriş… (%1)"
+
+#: quicksearchbar/quicksearchbar.cpp:40
+#, kde-format
+msgctxt "Find and go to the next search match"
+msgid "Next"
+msgstr "Keyingi"
+
+#: quicksearchbar/quicksearchbar.cpp:49
+#, kde-format
+msgctxt "Find and go to the previous search match"
+msgid "Previous"
+msgstr "Oldingi"
+
+#: richtextquicktextformat.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Bold"
+msgstr "Qalin (Bold)"
+
+#: richtextquicktextformat.cpp:81
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Italic"
+msgstr "Kursiv (Italic)"
+
+#: richtextquicktextformat.cpp:95
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Strike Through"
+msgstr "Ustidan çiziş"
+
+#: richtextquicktextformat.cpp:109
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Underline"
+msgstr "Tagini çiziş"
+
+#: richtextquicktextformat.cpp:124
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Code Block"
+msgstr "Kod bloki"
+
+#: richtextquicktextformat.cpp:139
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Quote Text"
+msgstr "Iqtibos matni"
+
+#: richtextquicktextformat.cpp:156
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Insert Link"
+msgstr "Havola qöyiş"
+
+#: selectspecialchardialog.cpp:33
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Special Characters"
+msgstr "Maxsus belgilarni tanlaş"
+
+#: selectspecialchardialog.cpp:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert"
+msgstr "Insert"
+
+#: selectspecialchardialog.cpp:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Select"
+msgstr "Tanlang"
+
+#: verifynewversion/checknewversiondialog.cpp:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Check New Version"
+msgstr "Yangi versiyani tekşiriş"
+
+#: verifynewversion/checknewversionwidget.cpp:62
+#, kde-format
+msgid "A new version found. Click <a href=\"%1\">here</a> for downloading it."
+msgstr ""
+"Yangi versiya topildi. Uni yuklab oliş uçun <a href=\"%1\">bu yerga</a> bosing"
+"."
+
+#: verifynewversion/checknewversionwidget.cpp:64
+#, kde-format
+msgid "No new version found. Build can be found <a href=\"%1\">here</a>."
+msgstr ""
+"Yangi versiya topilmadi. Yiğmani <a href=\"%1\">bu yerda</a> topiş mumkin."
+
+#: verifynewversion/verifynewversionwidget.cpp:31
+#, kde-format
+msgid "Check New Version"
+msgstr "Yangi versiyani tekşiriş"
+
+#: whatsnew/whatsnewcomboboxwidget.cpp:31
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Version:"
+msgstr "Versiya:"
+
+#: whatsnew/whatsnewdialog.cpp:26 whatsnewng/whatsnewngdialog.cpp:27
+#, kde-format
+msgctxt "@title:window"
+msgid "What's new in %1"
+msgstr "%1 da nimalar yangi"
+
+#: whatsnew/whatsnewmessagewidget.cpp:22 whatsnewng/whatsnewmessagengwidget.cpp:23
+#, kde-format
+msgid "(Show News)"
+msgstr "(Yangiliklarni körsatiş)"
+
+#: whatsnew/whatsnewmessagewidget.cpp:22
+#, kde-format
+msgid "What's new in %2. %1"
+msgstr "%2 da nimalar yangi. %1"
+
+#: whatsnew/whatsnewwidget.cpp:48 whatsnewng/whatsnewngwidget.cpp:51
+#, kde-format
+msgid "All Versions"
+msgstr "Barça versiyalar"
+
+#: whatsnew/whatsnewwidget.cpp:95
+#, kde-format
+msgid "Important changes since last version:"
+msgstr "Oxirgi versiyadan beri muhim özgarişlar:"
+
+#: whatsnew/whatsnewwidget.cpp:100
+#, kde-format
+msgid "Some of the new features in this release include:"
+msgstr "Uşbu naşrdagi baʼzi yangi imkoniyatlar:"
+
+#: whatsnew/whatsnewwidget.cpp:105
+#, kde-format
+msgid "Some bug fixing:"
+msgstr "Baʼzi xatoliklar tuzatişi:"
+
+#: whatsnew/whatsnewwidget.cpp:146
+#, kde-format
+msgid "<h1><i> Version %1 </i></h1><hr/><br>"
+msgstr "<h1><i> %1-versiya </i></h1><hr/><br>"
+
+#: whatsnewng/whatsnewmessagengwidget.cpp:23
+#, kde-format
+msgid "What's new in %1. %2"
+msgstr "%1 da nimalar yangi. %2"
+
+#: whatsnewng/whatsnewngutils.cpp:25
+#, kde-format
+msgid "<b><i><a href=\"%1\">Release Note</a></i></b>"
+msgstr "<b><i><a href=\"%1\">Naşr qaydlari</a></i></b>"
+
+#: whatsnewng/whatsnewngutils.cpp:33
+#, kde-format
+msgid "<h3><i>What's New in Version %1 (Released: %2)</i></h3>"
+msgstr "<h3><i>%1-versiyada nimalar yangi (Çiqarilgan: %2)</i></h3>"
+
+#: whatsnewng/whatsnewngutils.cpp:35
+#, kde-format
+msgid "<h3><i>What's New in Version %1 (Unreleased)</i></h3>"
+msgstr "<h3><i>%1-versiyada nimalar yangi (Çiqarilmagan)</i></h3>"
+
+#: whatsnewng/whatsnewngutils.cpp:51
+#, kde-format
+msgid "<h1>What's New History</h1>"
+msgstr "<h1>Yangiliklar tarixi</h1>"

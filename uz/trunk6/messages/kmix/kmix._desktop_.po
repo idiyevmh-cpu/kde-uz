@@ -1,0 +1,73 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: desktop files\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-07 00:56+0000\n"
+"PO-Revision-Date: 2026-10-07 00:56+0000\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: uz\n"
+
+#: desktop/kmix_autostart.desktop:12 desktop/org.kde.kmix.desktop:7
+msgctxt "GenericName"
+msgid "Sound Mixer"
+msgstr "Ovoz mikşeri"
+
+#: desktop/kmix_autostart.desktop:70 desktop/org.kde.kmix.desktop:65
+msgctxt "Name"
+msgid "KMix"
+msgstr "KMix"
+
+#: desktop/kmixctrl_restore.desktop:3
+msgctxt "Name"
+msgid "Restore Mixer Settings"
+msgstr "Mikşer sozlamalarini tiklaş"
+
+#: desktop/kmix.notifyrc:4
+msgctxt "Comment"
+msgid "Sound Mixer"
+msgstr "Ovoz mikşeri"
+
+#: desktop/kmix.notifyrc:64
+msgctxt "Name"
+msgid "Audio Device Fallback"
+msgstr "Audio qurilmasiga ötiş"
+
+#: desktop/kmix.notifyrc:121
+msgctxt "Comment"
+msgid "Automatic fallback if the preferred device is unavailable"
+msgstr "Afzal körilgan qurilma mavjud bölmağanda avtomatik ötiş"
+
+#: desktop/kmix.notifyrc:167
+msgctxt "Name"
+msgid "Audio Device Connected"
+msgstr "Audio qurilma ulandi"
+
+#: desktop/kmix.notifyrc:209
+msgctxt "Comment"
+msgid "A sound device was connected"
+msgstr "Ovoz qurilmasi ulandi"
+
+#: desktop/kmix.notifyrc:255
+msgctxt "Name"
+msgid "Audio Device Disconnected"
+msgstr "Audio qurilma uzildi"
+
+#: desktop/kmix.notifyrc:297
+msgctxt "Comment"
+msgid "A sound device was disconnected"
+msgstr "Ovoz qurilmasi uzildi"
+
+#: desktop/org.kde.kmix.desktop:122
+msgctxt "Comment"
+msgid "Control sound volumes"
+msgstr "Tovuş balandligini boşqariş"
+
+#: desktop/restore_kmix_volumes.desktop:8
+msgctxt "Name"
+msgid "Restore Mixer Volumes"
+msgstr "Mikşer tovuş balandliklarini tiklaş"

@@ -1,0 +1,648 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libkdegames6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: highscore/kgamehighscore.cpp:154
+#, kde-format
+msgctxt "@action:button"
+msgid "Retry"
+msgstr "Qayta uriniş"
+
+#: highscore/kgamehighscore.cpp:156
+#, kde-format
+msgid "Cannot access the highscore file. Another user is probably currently writing to it."
+msgstr "Rekordlar fayliga kirib bölmadi. Ehtimol, hozir unga boşqa foydalanuvçi yozmoqda."
+
+#: highscore/kgamehighscoredialog.cpp:100
+#, kde-format
+msgctxt "@title:window"
+msgid "High Scores"
+msgstr "Yuqori natijalar"
+
+#: highscore/kgamehighscoredialog.cpp:114
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#: highscore/kgamehighscoredialog.cpp:116
+#, kde-format
+msgctxt "@title:column"
+msgid "Date"
+msgstr "Sana"
+
+#: highscore/kgamehighscoredialog.cpp:118
+#, kde-format
+msgctxt "@title:column"
+msgid "Level"
+msgstr "Bosqiç"
+
+#: highscore/kgamehighscoredialog.cpp:120
+#, kde-format
+msgctxt "@title:column"
+msgid "Score"
+msgstr "Hisob"
+
+#: highscore/kgamehighscoredialog.cpp:122
+#, kde-format
+msgctxt "@title:column"
+msgid "Time"
+msgstr "Vaqt"
+
+#: highscore/kgamehighscoredialog.cpp:271
+#, kde-format
+msgctxt "@title:tab"
+msgid "High Scores"
+msgstr "Yuqori natijalar"
+
+#: highscore/kgamehighscoredialog.cpp:288
+#, kde-format
+msgctxt "@title:group"
+msgid "Rank"
+msgstr "Örin"
+
+#: highscore/kgamehighscoredialog.cpp:309
+#, kde-format
+msgctxt "Enumeration (#1, #2 ...) of the highscore entries"
+msgid "#%1"
+msgstr "#%1"
+
+#: highscore/kgamehighscoredialog.cpp:548
+#, kde-format
+msgctxt "@action:button"
+msgid "&Remember"
+msgstr "&Eslab qoliş"
+
+#: highscore/kgamehighscoredialog.cpp:549
+#, kde-format
+msgctxt "@action:button"
+msgid "&Forget"
+msgstr "&Unutiş"
+
+#: highscore/kgamehighscoredialog.cpp:550
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remember this high score"
+msgstr "Uşbu rekordni eslab qoliş"
+
+#: highscore/kgamehighscoredialog.cpp:551
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Forget this high score"
+msgstr "Uşbu rekordni unutiş"
+
+#: highscore/kgamehighscoredialog.cpp:559
+#, kde-format
+msgid ""
+"Excellent!\n"
+"You have a new high score!"
+msgstr ""
+"Ajoyib!\n"
+"Sizda yangi rekord bor!"
+
+#: highscore/kgamehighscoredialog.cpp:561
+#, kde-format
+msgid ""
+"Well done!\n"
+"You made it to the high score list!"
+msgstr ""
+"Barakalla!\n"
+"Siz rekordlar röyxatiga kirdingiz!"
+
+#: kgamedifficulty.cpp:76
+#, kde-format
+msgctxt "Game difficulty level 1 out of 8"
+msgid "Ridiculously Easy"
+msgstr "Haddan taşqari oson"
+
+#: kgamedifficulty.cpp:79
+#, kde-format
+msgctxt "Game difficulty level 2 out of 8"
+msgid "Very Easy"
+msgstr "Juda oson"
+
+#: kgamedifficulty.cpp:82
+#, kde-format
+msgctxt "Game difficulty level 3 out of 8"
+msgid "Easy"
+msgstr "Oson"
+
+#: kgamedifficulty.cpp:85
+#, kde-format
+msgctxt "Game difficulty level 4 out of 8"
+msgid "Medium"
+msgstr "Örtaça"
+
+#: kgamedifficulty.cpp:88
+#, kde-format
+msgctxt "Game difficulty level 5 out of 8"
+msgid "Hard"
+msgstr "Qiyin"
+
+#: kgamedifficulty.cpp:91
+#, kde-format
+msgctxt "Game difficulty level 6 out of 8"
+msgid "Very Hard"
+msgstr "Juda qiyin"
+
+#: kgamedifficulty.cpp:94
+#, kde-format
+msgctxt "Game difficulty level 7 out of 8"
+msgid "Extremely Hard"
+msgstr "Öta qiyin"
+
+#: kgamedifficulty.cpp:97
+#, kde-format
+msgctxt "Game difficulty level 8 out of 8"
+msgid "Impossible"
+msgstr "Imkonsiz"
+
+#: kgamedifficulty.cpp:316
+#, kde-format
+msgid "Changing the difficulty level will end the current game!"
+msgstr "Qiyinlik darajasini özgartiriş joriy öyinni yakunlaydi!"
+
+#: kgamedifficulty.cpp:318
+#, kde-format
+msgctxt "@action:button"
+msgid "Change the Difficulty Level"
+msgstr "Qiyinlik darajasini özgartiriş"
+
+#: kgamedifficulty.cpp:402
+#, kde-format
+msgctxt "@info:tooltip Game difficulty level"
+msgid "Difficulty"
+msgstr "Qiyinlik"
+
+#: kgamedifficulty.cpp:410
+#, kde-format
+msgctxt "@title:menu Game difficulty level"
+msgid "Difficulty"
+msgstr "Qiyinlik"
+
+#: kgamedifficulty.cpp:411
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set the difficulty level"
+msgstr "Qiyinlik darajasini örnatiş"
+
+#: kgamedifficulty.cpp:412
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Sets the difficulty level of the game."
+msgstr "Öyinning qiyinlik darajasini örnatadi."
+
+#: kgamestandardaction.cpp:68
+msgctxt "new game"
+msgid "&New"
+msgstr "&Yangi"
+
+#: kgamestandardaction.cpp:68
+msgid "Start a new game."
+msgstr "Yangi öyin boşlaş."
+
+#: kgamestandardaction.cpp:68
+msgid "Start a new game"
+msgstr "Yangi öyin boşlaş"
+
+#: kgamestandardaction.cpp:70
+msgid "&Load…"
+msgstr "&Yuklaş…"
+
+#: kgamestandardaction.cpp:70
+msgid "Open a saved game"
+msgstr "Saqlangan öyinni oçiş"
+
+#: kgamestandardaction.cpp:72
+msgid "Load &Recent"
+msgstr "&Yaqindagilarni yuklaş"
+
+#: kgamestandardaction.cpp:72
+msgid "Open a recently saved game"
+msgstr "Yaqinda saqlangan öyinni oçiş"
+
+#: kgamestandardaction.cpp:74
+msgid "Restart &Game"
+msgstr "Öyinni &qayta boşlaş"
+
+#: kgamestandardaction.cpp:74
+msgid "Restart the game"
+msgstr "Öyinni qayta boşlaş"
+
+#: kgamestandardaction.cpp:76
+msgid "&Save"
+msgstr "&Saqlaş"
+
+#: kgamestandardaction.cpp:76
+msgid "Save the current game"
+msgstr "Joriy öyinni saqlaş"
+
+#: kgamestandardaction.cpp:78
+msgid "Save &As…"
+msgstr "Boşqaça &saqlaş…"
+
+#: kgamestandardaction.cpp:78
+msgid "Save the current game to another file"
+msgstr "Joriy öyinni boşqa faylga saqlaş"
+
+#: kgamestandardaction.cpp:80
+msgid "&End Game"
+msgstr "Öyinni &tugatiş"
+
+#: kgamestandardaction.cpp:80
+msgid "End the current game"
+msgstr "Joriy öyinni tugatiş"
+
+#: kgamestandardaction.cpp:82
+msgid "Pa&use"
+msgstr "Pa&uza"
+
+#: kgamestandardaction.cpp:82
+msgid "Pause the game"
+msgstr "Öyinni pauza qiliş"
+
+#: kgamestandardaction.cpp:84
+msgid "Show &High Scores"
+msgstr "&Rekordlarni körsatiş"
+
+#: kgamestandardaction.cpp:84
+msgid "Show high scores"
+msgstr "Rekordlarni körsatiş"
+
+#: kgamestandardaction.cpp:86
+msgid "&Clear High Scores"
+msgstr "Rekordlarni &tozalaş"
+
+#: kgamestandardaction.cpp:86
+msgid "Clear high scores"
+msgstr "Rekordlarni tozalaş"
+
+#: kgamestandardaction.cpp:88
+msgid "Show Statistics"
+msgstr "Statistikani körsatiş"
+
+#: kgamestandardaction.cpp:88
+msgid "Show statistics"
+msgstr "Statistikani körsatiş"
+
+#: kgamestandardaction.cpp:90
+msgid "&Clear Statistics"
+msgstr "Statistikani &tozalaş"
+
+#: kgamestandardaction.cpp:90
+msgid "Delete all-time statistics."
+msgstr "Barça davrlar statistikasini öçiriş."
+
+#: kgamestandardaction.cpp:92
+msgid "&Print…"
+msgstr "&Çop etiş…"
+
+#: kgamestandardaction.cpp:94
+msgid "&Quit"
+msgstr "&Çiqiş"
+
+#: kgamestandardaction.cpp:94
+msgid "Quit the program"
+msgstr "Dasturdan çiqiş"
+
+#: kgamestandardaction.cpp:98
+msgid "Repeat"
+msgstr "Qaytariş"
+
+#: kgamestandardaction.cpp:98
+msgid "Repeat the last move"
+msgstr "Oxirgi yurişni takrorlaş"
+
+#: kgamestandardaction.cpp:100
+msgid "Und&o"
+msgstr "Bek&or qiliş"
+
+#: kgamestandardaction.cpp:100
+msgid "Undo the last move"
+msgstr "Oxirgi yurişni bekor qiliş"
+
+#: kgamestandardaction.cpp:102
+msgid "Re&do"
+msgstr "&Qaytariş"
+
+#: kgamestandardaction.cpp:102
+msgid "Redo the latest move"
+msgstr "Sönggi yurişni qaytariş"
+
+#: kgamestandardaction.cpp:104
+msgid "&Roll Dice"
+msgstr "&Zarni taşlaş"
+
+#: kgamestandardaction.cpp:104
+msgid "Roll the dice"
+msgstr "Zarni taşlaş"
+
+#: kgamestandardaction.cpp:106
+msgid "End Turn"
+msgstr "Navbatni tugatiş"
+
+#: kgamestandardaction.cpp:108
+msgid "&Hint"
+msgstr "&Ipuçi"
+
+#: kgamestandardaction.cpp:108
+msgid "Give a hint"
+msgstr "Ipuçi beriş"
+
+#: kgamestandardaction.cpp:110
+msgid "&Demo"
+msgstr "&Namoyiş"
+
+#: kgamestandardaction.cpp:110
+msgid "Play a demo"
+msgstr "Namoyiş öyinini öynaş"
+
+#: kgamestandardaction.cpp:112
+msgid "&Solve"
+msgstr "&Yeçiş"
+
+#: kgamestandardaction.cpp:112
+msgid "Solve the game"
+msgstr "Öyinni yeçiş"
+
+#: kgamestandardaction.cpp:116
+msgid "Configure &Carddecks…"
+msgstr "&Karta dastalarini sozlaş…"
+
+#: kgamestandardaction.cpp:118
+msgid "Configure &High Scores…"
+msgstr "&Rekordlarni sozlaş…"
+
+#: kgamethemeselector.cpp:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Download New Themes…"
+msgstr "Yangi mavzularni yuklab oliş…"
+
+#: kgamethemeselector.cpp:210
+#, kde-format
+msgctxt "@title:window config dialog"
+msgid "Select theme"
+msgstr "Mavzuni tanlaş"
+
+#: kgamethemeselector.cpp:282
+#, kde-format
+msgctxt "@item name of theme, missing"
+msgid "[No name]"
+msgstr "[Nomsiz]"
+
+#: kgamethemeselector.cpp:298
+#, kde-format
+msgctxt "@info author attribution"
+msgid "By %1"
+msgstr "Muallif: %1"
+
+#: private/kchatbase.cpp:98
+#, kde-format
+msgid "Send to All Players"
+msgstr "Barça öyinçilarga yuboriş"
+
+#: private/kchatbase.cpp:262 private/kgame/kgamechat.cpp:174
+#, kde-format
+msgid "Send to %1"
+msgstr "%1 ga yuboriş"
+
+#: private/kchatbaseitemdelegate.cpp:41 private/kchatbaseitemdelegate.cpp:43
+#: private/kchatbaseitemdelegate.cpp:60
+#, kde-format
+msgid "%1: "
+msgstr "%1: "
+
+#: private/kgame/kgame.cpp:69
+#, kde-format
+msgid "MaxPlayers"
+msgstr "MaksÖyinçilar"
+
+#: private/kgame/kgame.cpp:71
+#, kde-format
+msgid "MinPlayers"
+msgstr "MinÖyinçilar"
+
+#: private/kgame/kgame.cpp:73
+#, kde-format
+msgid "GameStatus"
+msgstr "ÖyinHolati"
+
+#: private/kgame/kgamechat.cpp:81
+#, kde-format
+msgid "Player %1"
+msgstr "%1-öyinçi"
+
+#: private/kgame/kgamechat.cpp:89
+#, kde-format
+msgctxt "Unknown player"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: private/kgame/kgamechat.cpp:231
+#, kde-format
+msgid "Send to My Group (\"%1\")"
+msgstr "Mening guruhimga yuboriş («%1»)"
+
+#: private/kgame/kgameerror.cpp:51
+#, kde-format
+msgid ""
+"Cookie mismatch!\n"
+"Expected Cookie: %1\n"
+"Received Cookie: %2"
+msgstr ""
+"Kuki mos kelmadi!\n"
+"Kutilgan kuki: %1\n"
+"Qabul qilingan kuki: %2"
+
+#: private/kgame/kgameerror.cpp:59
+#, kde-format
+msgid ""
+"KGame Version mismatch!\n"
+"Expected Version: %1\n"
+"Received Version: %2\n"
+msgstr ""
+"KGame versiyasi mos kelmadi!\n"
+"Kutilgan versiya: %1\n"
+"Qabul qilingan versiya: %2\n"
+
+#: private/kgame/kgameerror.cpp:63
+#, kde-format
+msgid "Unknown error code %1"
+msgstr "Nomaʼlum xato kodi %1"
+
+#: private/kgame/kgamemessage.cpp:102
+#, kde-format
+msgid "Setup Game"
+msgstr "Öyinni sozlaş"
+
+#: private/kgame/kgamemessage.cpp:104
+#, kde-format
+msgid "Setup Game Continue"
+msgstr "Öyinni sozlaşni davom ettiriş"
+
+#: private/kgame/kgamemessage.cpp:106
+#, kde-format
+msgid "Load Game"
+msgstr "Öyinni yuklaş"
+
+#: private/kgame/kgamemessage.cpp:108
+#, kde-format
+msgid "Client game connected"
+msgstr "Mijoz öyini ulandi"
+
+#: private/kgame/kgamemessage.cpp:110
+#, kde-format
+msgid "Game setup done"
+msgstr "Öyinni sozlaş tugadi"
+
+#: private/kgame/kgamemessage.cpp:112
+#, kde-format
+msgid "Synchronize Random"
+msgstr "Tasodifiylikni sinxronlaş"
+
+#: private/kgame/kgamemessage.cpp:114
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: private/kgame/kgamemessage.cpp:116
+#, kde-format
+msgid "Player Property"
+msgstr "Öyinçi xususiyati"
+
+#: private/kgame/kgamemessage.cpp:118
+#, kde-format
+msgid "Game Property"
+msgstr "Öyin xususiyati"
+
+#: private/kgame/kgamemessage.cpp:120
+#, kde-format
+msgid "Add Player"
+msgstr "Öyinçi qöşiş"
+
+#: private/kgame/kgamemessage.cpp:122
+#, kde-format
+msgid "Remove Player"
+msgstr "Öyinçini olib taşlaş"
+
+#: private/kgame/kgamemessage.cpp:124
+#, kde-format
+msgid "Activate Player"
+msgstr "Öyinçini faollaştiriş"
+
+#: private/kgame/kgamemessage.cpp:126
+#, kde-format
+msgid "Inactivate Player"
+msgstr "Öyinçini faolsizlaştiriş"
+
+#: private/kgame/kgamemessage.cpp:128
+#, kde-format
+msgid "Id Turn"
+msgstr "Navbat ID"
+
+#: private/kgame/kgamemessage.cpp:130
+#, kde-format
+msgid "Error Message"
+msgstr "Xato xabari"
+
+#: private/kgame/kgamemessage.cpp:132
+#, kde-format
+msgid "Player Input"
+msgstr "Öyinçi kiritişi"
+
+#: private/kgame/kgamemessage.cpp:134
+#, kde-format
+msgid "An IO was added"
+msgstr "IO qöşildi"
+
+#: private/kgame/kgamemessage.cpp:136
+#, kde-format
+msgid "Process Query"
+msgstr "Jarayon sörövi"
+
+#: private/kgame/kgamemessage.cpp:138
+#, kde-format
+msgid "Player ID"
+msgstr "Öyinçi ID si"
+
+#: private/kgame/kgamepropertyhandler.cpp:160
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: private/kgame/kgamepropertyhandler.cpp:162
+#, kde-format
+msgid "Unnamed - ID: %1"
+msgstr "Nomsiz - ID: %1"
+
+#: private/kgame/kgamepropertyhandler.cpp:166
+#, kde-format
+msgid "%1 unregistered"
+msgid_plural "%1 unregistered"
+msgstr[0] "%1 röyxatdan ötkazilmagan"
+msgstr[1] "%1 röyxatdan ötkazilmagan"
+
+#: private/kgame/kgamepropertyhandler.cpp:338
+#, kde-format
+msgid "NULL pointer"
+msgstr "NULL körsatkiç"
+
+#: private/kgame/kgamepropertyhandler.cpp:355
+#, kde-format
+msgid "True"
+msgstr "Rost"
+
+#: private/kgame/kgamepropertyhandler.cpp:355
+#, kde-format
+msgid "False"
+msgstr "Yolğon"
+
+#: private/kgame/kgamepropertyhandler.cpp:361
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: private/kgame/kplayer.cpp:73
+#, kde-format
+msgid "UserId"
+msgstr "FoydalanuvçiId"
+
+#: private/kgame/kplayer.cpp:75
+#, kde-format
+msgid "Group"
+msgstr "Guruh"
+
+#: private/kgame/kplayer.cpp:76 private/kgame/kplayer.cpp:78
+#, kde-format
+msgid "default"
+msgstr "andoza"
+
+#: private/kgame/kplayer.cpp:77
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: private/kgame/kplayer.cpp:80
+#, kde-format
+msgid "AsyncInput"
+msgstr "AsinxronKiritiş"
+
+#: private/kgame/kplayer.cpp:82
+#, kde-format
+msgid "myTurn"
+msgstr "meningNavbatim"

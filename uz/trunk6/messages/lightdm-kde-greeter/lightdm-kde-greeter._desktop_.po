@@ -1,0 +1,62 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: lightdm-kde-greeter._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-12 01:11+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: greeter/lightdm-kde-greeter.desktop:5
+msgctxt "Name"
+msgid "LightDM KDE Greeter"
+msgstr "LightDM KDE kiriş ekrani"
+
+#: greeter/lightdm-kde-greeter.desktop:44
+msgctxt "Comment"
+msgid "This runs the KDE greeter, it should only be run from LightDM"
+msgstr "Bu KDE kiriş ekranini işga tuşiradi, u faqat LightDMʼdan işga tuşirilişi kerak"
+
+#: greeter/lightdm-kde-greeter-x11.desktop:5
+msgctxt "Name"
+msgid "LightDM KDE Greeter (X11)"
+msgstr "LightDM KDE kiriş ekrani (X11)"
+
+#: greeter/lightdm-kde-greeter-x11.desktop:38
+msgctxt "Comment"
+msgid "This runs the KDE greeter (X11 session), it should only be run from LightDM"
+msgstr "Bu KDE kiriş ekranini (X11 seansi) işga tuşiradi, u faqat LightDMʼdan işga tuşirilişi kerak"
+
+#: kcm/kcm_lightdm.actions:5
+msgctxt "Name"
+msgid "LightDM"
+msgstr "LightDM"
+
+#: kcm/kcm_lightdm.actions:48
+msgctxt "Name"
+msgid "Save Settings"
+msgstr "Sozlamalarni saqlaş"
+
+#: kcm/kcm_lightdm.actions:88
+msgctxt "Description"
+msgid "Save Settings in LightDM"
+msgstr "LightDMʼda sozlamalarni saqlaş"
+
+#: themes/userbar/theme.desktop:4
+msgctxt "Name"
+msgid "User Bar"
+msgstr "Foydalanuvçilar paneli"
+
+#: themes/userbar/theme.desktop:43
+msgctxt "Comment"
+msgid "Pick your user from the user bar."
+msgstr "Foydalanuvçilar panelidan foydalanuvçingizni tanlang."

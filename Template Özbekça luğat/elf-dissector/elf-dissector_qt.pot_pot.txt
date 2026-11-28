@@ -1,0 +1,103 @@
+Source text - Tarjima text
+Text %1 - Matn %1
+Recursive Bisection - Rekursiv ikkiga böliş
+Columns - Ustunlar
+Rows - Qatorlar
+Always Best - Har doim eng yaxşisi
+Best - Eng yaxşisi
+Alternate (V) - Navbatma-navbat (V)
+Alternate (H) - Navbatma-navbat (G)
+Horizontal - Gorizontal
+Vertical - Vertikal
+unknown (%1) - nomaʼlum (%1)
+Cyclic dependency! - Tsiklik boğliqlik!
+Dependency not found! - Boğliqlik topilmadi!
+Library - Kutubxona
+Symbols Used - İşlatilgan belgilar
+Shared Object - Ulaşilgan obyekt
+Files - Fayllar
+Symbols - Belgilar
+Users - Foydalanuvçilar
+ELF File - ELF fayli
+Unused Dependency - İşlatilmagan boğliqlik
+Symbol - Belgi
+<null> - <null>
+Construction VTable - Konstruksiya VTable
+VTable - VTable
+Entry - Yozuv
+Size - Hajmi
+%1 (implicit virtual destructor) - %1 (yaşirin virtual destruktor)
+Issue - Muammo
+Location - Joylaşuv
+File - Fayl
+Lazy Median - Keçiktirilgan mediana
+Lazy Min - Keçiktirilgan minimum
+Now Median - Hozirgi mediana
+Now Min - Hozirgi minimum
+Relocs - Relokatsiyalar
+ELF Dissector - ELF Dissector
+ELF file to open - Oçiladigan ELF fayli
+ELF Structure - ELF tuzilişi
+Size Tree Map - Hajm daraxt xaritasi
+Dependencies - Boğliqliklar
+Data Types - Maʼlumot turlari
+Performance - Unumdorlik
+Issues - Muammolar
+Open ELF Object - ELF obyektini oçiş
+Failed to load ELF file - ELF faylini yuklab bölmadi
+Could not load %1. - %1 ni yuklab bölmadi.
+Failed to load %1. - %1 ni yuklaş amalga oşmadi.
+Loaded %1. - %1 yuklandi.
+&File - &Fayl
+&Actions - &Amallar
+&Settings - &Sozlamalar
+&Open... - &Oçiş...
+Ctrl+O - Ctrl+O
+&Quit - &Çiqiş
+Ctrl+Q - Ctrl+Q
+Reopen &Previously Loaded Files - &Oldin yuklangan fayllarni qayta oçiş
+KDevelop - KDevelop
+Kate - Kate
+KWrite - KWrite
+Qt Creator - Qt Creator
+Code Navigation - Kod navigatsiyasi
+Custom... - Maxsus...
+Custom Code Navigation - Maxsus kod navigatsiyasi
+Specify command to use for code navigation, '%f' will be replaced by the file name, '%l' by the line number. - Kod navigatsiyasi uçun işlatiladigan buyruqni körsating, '%f' fayl nomi bilan, '%l' esa satr raqami bilan almaştiriladi.
+Data Type - Maʼlumot turi
+Size - Hajmi
+Top Down - Yuqoridan pastga
+Search - Qidiriş
+Inverse - Teskari
+Unused - İşlatilmagan
+&Optimize Dependency Order - Boğliqliklar tartibini &optimallaştiriş
+Search - Qidiriş
+&Back - &Orqaga
+&Forward - &Oldinga
+Search - Qidiriş
+&Check for issues (expensive!) - &Muammolarni tekşiriş (qimmat!)
+Data - Maʼlumotlar
+Plot - Grafik
+&Run Benchmark - &Testni işga tuşiriş
+Measure loading and dynamic linking time. - Yuklaş va dinamik boğlaş vaqtini ölçaş.
+Search - Qidiriş
+Hide &Debug Information - &Sozlaş maʼlumotlarini yaşiriş
+Do not show sections containing debug information. - Sozlaş maʼlumotlarini öz içiga olgan bölimlarni körsatmaslik.
+Colorize &Sections - &Bölimlarni ranglaş
+Vary color of sections in the size tree map. - Hajm daraxt xaritasida bölimlar rangini farqlaş.
+Colorize S&ymbols - &Belgilarni ranglaş
+Vary the color of symbols in the size tree map. - Hajm daraxt xaritasida belgilar rangini farqlaş.
+&Relocation Heatmap - &Relokatsiya issiqlik xaritasi
+Hide non-runtime - İş vaqtiga oid bölmağanlarni yaşiriş
+Do not show content from sections that are not loaded into memory at runtime. - İş vaqtida xotiraga yuklanmaydigan bölimlar mazmunini körsatmaslik.
+Hide non-writable - Yozib bölmaydiganlarni yaşiriş
+Do not show content that is read-only/shared. - Faqat öqiladigan/ulaşilgan mazmunni körsatmaslik.
+Hide non-executable - Bajarilmaydiganlarni yaşiriş
+Do not show non-executable data content. - Bajarilmaydigan maʼlumotlar mazmunini körsatmaslik.
+&No Colorization - &Ranglaşsiz
+Invalid DWARF entries - Yaroqsiz DWARF yozuvlari
+An error occurred while reading DWARF data of some ELF objects, the tree will be incomplete. - Baʼzi ELF obyektlarining DWARF maʼlumotlarini öqişda xatolik yuz berdi, daraxt töliq bölmaydi.
+Compute Type Tree - Tur daraxtini hisoblaş
+Computing the type tree from DWARF data can take up to several minutes in which the application will not respond, and use up to 1.5GB of memory. Proceed anyway? - DWARF maʼlumotlaridan tur daraxtini hisoblaş bir neça daqiqagaça davom etişi mumkin, bu vaqtda ilova javob bermaydi va 1.5GB gaça xotira işlatadi. Baribir davom etasizmi?
+Search - Qidiriş
+'gnuplot' not found, plotting not available. - «gnuplot» topilmadi, grafik çiziş mavjud emas.

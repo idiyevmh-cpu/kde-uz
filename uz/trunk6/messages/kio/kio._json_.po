@@ -1,0 +1,47 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kio._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:00+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/filewidgets/dropIntoNewFolder/dropintonewfolderPlugin.json
+msgctxt "Name"
+msgid "Drop Into New Folder"
+msgstr "Yangi jildga taşlaş"
+
+#: src/kioworkers/remote/kdedmodule/remotedirnotify.json
+msgctxt "Name"
+msgid "Remote URL Change Notifier"
+msgstr "Masofaviy URL özgarişi xabarçisi"
+
+#: src/kioworkers/trash/kdedmodule/trashdirnotify.json
+msgctxt "Name"
+msgid "Trash Change Notifier"
+msgstr "Çiqindi özgarişi xabarçisi"
+
+#: src/kioworkers/remote/kdedmodule/remotedirnotify.json
+msgctxt "Description"
+msgid "Provides change notification for network folders"
+msgstr "Tarmoq jildlari uçun özgarişlar haqida bildirişnoma taqdim etadi"
+
+#: src/kioworkers/trash/kdedmodule/trashdirnotify.json
+msgctxt "Description"
+msgid "Provides change notification for the trash"
+msgstr "Çiqindi qutisi uçun özgarişlar haqida bildirişnoma taqdim etadi"
+
+#: src/kioworkers/trash/trash.json
+msgctxt "trash ExtraNames"
+msgid "Original Path;Deletion Date"
+msgstr "Asl yöl;Öçirilgan sana"

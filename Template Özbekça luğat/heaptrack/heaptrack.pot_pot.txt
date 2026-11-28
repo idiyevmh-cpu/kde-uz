@@ -1,0 +1,214 @@
+Source text - Tarjima text
+Your names - İsmingiz
+Your emails - Elektron poçtangiz
+Location - Manzil
+Allocations (Self) - Ajratişlar (Özi)
+Temporary (Self) - Vaqtinçalık (Özi)
+Peak (Self) - Çöqqi (Özi)
+Leaked (Self) - Sizib çiqqan (Özi)
+Allocations (Incl.) - Ajratişlar (Jumladan)
+Temporary (Incl.) - Vaqtinçalık (Jumladan)
+Peak (Incl.) - Çöqqi (Jumladan)
+Leaked (Incl.) - Sizib çiqqan (Jumladan)
+<qt>The parent symbol that called an allocation function. The function name may be unresolved when debug information is missing.</qt> - <qt>Ajratiş funksiyasini çaqirgan ota belgi. Sozlaş maʼlumotlari yetişmaganda funksiya nomi aniqlanmasligi mumkin.</qt>
+<qt>The number of times an allocation function was directly called from this location.</qt> - <qt>Ajratiş funksiyasi uşbu manzildan töğridan-töğri neça marta çaqirilgani.</qt>
+<qt>The number of direct temporary allocations. These allocations are directly followed by a free without any other allocations in-between.</qt> - <qt>Töğridan-töğri vaqtinçalık ajratişlar soni. Uşbu ajratişlardan keyin orada bošqa ajratişlarsiz darhol böşatiş keladi.</qt>
+<qt>The maximum heap memory in bytes consumed from allocations originating directly at this location. This takes deallocations into account.</qt> - <qt>Töğridan-töğri şu manzildan kelib çiqqan ajratişlar tomonidan sarflangan maksimal heap xotirasi (baytlarda). Bu böşatişlarni hisobga oladi.</qt>
+<qt>The bytes allocated directly at this location that have not been deallocated.</qt> - <qt>Töğridan-töğri şu manzilda ajratilgan, ammo böşatilmagan baytlar.</qt>
+<qt>The inclusive number of times an allocation function was called from this location or any functions called from here.</qt> - <qt>Ajratiş funksiyasi uşbu manzildan yoki bu yerdan çaqirilgan har qanday funksiyalardan jami neça marta çaqirilgani.</qt>
+<qt>The number of inclusive temporary allocations. These allocations are directly followed by a free without any other allocations in-between.</qt> - <qt>Umumiy vaqtinçalık ajratişlar soni. Uşbu ajratişlardan keyin orada bošqa ajratişlarsiz darhol böşatiş keladi.</qt>
+<qt>The inclusive maximum heap memory in bytes consumed from allocations originating at this location or from functions called from here. This takes deallocations into account.</qt> - <qt>Uşbu manzildan yoki bu yerdan çaqirilgan funksiyalardan kelib çiqqan ajratişlar tomonidan sarflangan maksimal heap xotirasi (baytlarda). Bu böşatişlarni hisobga oladi.</qt>
+<qt>The bytes allocated at this location that have not been deallocated.</qt> - <qt>Uşbu manzilda ajratilgan, ammo böşatilmagan baytlar.</qt>
+Caller - Çaqiruvçi
+Callee - Çaqiriluvçi
+Peak - Çöqqi
+Leaked - Sizib çiqqan
+Allocations - Ajratişlar
+Temporary - Vaqtinçalık
+The location of the %1. The function name may be unresolved when debug information is missing. - %1 manzili. Sozlaş maʼlumotlari yetişmaganda funksiya nomi aniqlanmasligi mumkin.
+<qt>The source code location that called an allocation function. May be unknown when debug information is missing.</qt> - <qt>Ajratiş funksiyasini çaqirgan manba kodi manzili. Sozlaş maʼlumotlari yetişmaganda nomaʼlum bölişi mumkin.</qt>
+Memory Allocations - Xotira ajratişlari
+Memory Consumed - Sarflangan xotira
+Temporary Allocations - Vaqtinçalık ajratişlar
+Elapsed Time - Ötgan vaqt
+Total Memory Allocations - Jami xotira ajratişlari
+Total Memory Consumption - Jami xotira sarfi
+Total Temporary Allocations - Jami vaqtinçalık ajratişlar
+%1 - %1
+%1 (%2 bytes) - %1 (%2 bayt)
+<qt>%1 allocations in total after %2</qt> - <qt>%2 dan keyin jami %1 ta ajratiş</qt>
+<qt>%1 temporary allocations in total after %2</qt> - <qt>%2 dan keyin jami %1 ta vaqtinçalık ajratiş</qt>
+<qt>%1 consumed in total after %2</qt> - <qt>%2 dan keyin jami %1 sarflandi</qt>
+<qt>%2 allocations after %3 from:<p style='margin-left:10px;'>%1</p></qt> - <qt>%3 dan keyin quyidagidan %2 ta ajratiş:<p style='margin-left:10px;'>%1</p></qt>
+<qt>%2 temporary allocations after %3 from:<p style='margin-left:10px'>%1</p></qt> - <qt>%3 dan keyin quyidagidan %2 ta vaqtinçalık ajratiş:<p style='margin-left:10px'>%1</p></qt>
+<qt>%2 consumed after %3 from:<p style='margin-left:10px'>%1</p></qt> - <qt>%3 dan keyin quyidagidan %2 sarflandi:<p style='margin-left:10px'>%1</p></qt>
+Export As... - Bošqaça eksport qiliş...
+Show legend - Şartli belgilarni körsatiş
+Show total cost graph - Umumiy xarajat grafigini körsatiş
+Show detailed cost graph - Batafsil xarajat grafigini körsatiş
+Stacked diagrams: - Ustma-ust diagrammalar:
+Filter In On Selection - Tanlov böyiça filtrlaş
+Reset Filter - Filtrni tiklaş
+Save %1 - %1 ni saqlaş
+Raster Image (*.png *.jpg *.tiff);;Vector Image (*.svg) - Rastr tasvir (*.png *.jpg *.tiff);;Vektor tasvir (*.svg)
+Failed to save the image to %1 - Tasvirni %1 ga saqlab bölmadi
+<tr><th></th><th>Start</th><th>End</th><th>Delta</th></tr> - <tr><th></th><th>Boşlaniş</th><th>Tugaş</th><th>Farq</th></tr>
+<tr><th>Time</th><td>%1</td><td>%2</td><td>%3</td></tr> - <tr><th>Vaqt</th><td>%1</td><td>%2</td><td>%3</td></tr>
+<tr><th>Consumed</th><td>%1</td><td>%2</td><td>%3</td></tr> - <tr><th>Sarflangan</th><td>%1</td><td>%2</td><td>%3</td></tr>
+<tr><th>Allocations</th><td>%1</td><td>%2</td><td>%3</td></tr> - <tr><th>Ajratişlar</th><td>%1</td><td>%2</td><td>%3</td></tr>
+<tr><th>Temporary Allocations</th><td>%1</td><td>%2</td><td>%3</td></tr> - <tr><th>Vaqtinçalık ajratişlar</th><td>%1</td><td>%2</td><td>%3</td></tr>
+<qt>Shows the heap memory consumption over time.<br>Click and drag to select a time range for filtering.</qt> - <qt>Vaqt ötişi bilan heap xotirasi sarfini körsatadi.<br>Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.</qt>
+<qt>Shows number of memory allocations over time.<br>Click and drag to select a time range for filtering.</qt> - <qt>Vaqt ötişi bilan xotira ajratişlari sonini körsatadi.<br>Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.</qt>
+<qt>Shows number of temporary memory allocations over time. A temporary allocation is one that is followed immediately by its corresponding deallocation, without other allocations happening in-between.<br>Click and drag to select a time range for filtering.</qt> - <qt>Vaqt ötişi bilan vaqtinçalık xotira ajratişlari sonini körsatadi. Vaqtinçalık ajratiş — bu orada bošqa ajratişlar sodir bölmasdan darhol tegişli böşatiş keladigan ajratişdir.<br>Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.</qt>
+%1 (filtered from %2 to %3, Δ%4) - %1 (%2 dan %3 gaça filtrlangan, Δ%4)
+%1 (filtered delta) - %1 (filtrlangan farq)
+Click and drag to select time range for filtering. - Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.
+T = %1, Consumed: %2. Click and drag to select time range for filtering. - T = %1, Sarflangan: %2. Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.
+T = %1, Allocations: %2. Click and drag to select time range for filtering. - T = %1, Ajratişlar: %2. Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.
+T = %1, Temporary Allocations: %2. Click and drag to select time range for filtering. - T = %1, Vaqtinçalık ajratişlar: %2. Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang.
+%1 allocations in total - Jami %1 ta ajratiş
+%1 temporary allocations in total - Jami %1 ta vaqtinçalık ajratiş
+%1 peak memory consumption - %1 çöqqi xotira sarfi
+%1 leaked in total - Jami %1 sizib çiqqan
+%1 (%2%) allocations in %3 and below. - %3 va undan pastda %1 (%2%) ta ajratiş.
+%1 (%2%) temporary allocations in %3 and below. - %3 va undan pastda %1 (%2%) ta vaqtinçalık ajratiş.
+%1 (%2%) contribution to peak consumption in %3 and below. - %3 va undan pastda çöqqi sarfiga %1 (%2%) hissa.
+%1 (%2%) leaked in %3 and below. - %3 va undan pastda %1 (%2%) sizib çiqqan.
+Memory Peak - Xotira çöqqisi
+Show a flame graph over the contributions to the peak heap memory consumption of your application. - İlovanigizning çöqqi heap xotirasi sarfiga qöşgan hissalari böyiça alanga grafigini körsatiş.
+Show a flame graph over the leaked heap memory of your application. Memory is considered to be leaked when it never got deallocated.  - İlovanigizning sizib çiqqan heap xotirasi böyiça alanga grafigini körsatiş. Xotira heç qaçon böşatilmagan bölsa, sizib çiqqan deb hisoblanadi. 
+Show a flame graph over the number of allocations triggered by functions in your code. - Kodingizdagi funksiyalar tomonidan çiqarilgan ajratişlar soni böyiça alanga grafigini körsatiş.
+Show a flame graph over the number of temporary allocations triggered by functions in your code. Allocations are marked as temporary when they are immediately followed by their deallocation. - Kodingizdagi funksiyalar tomonidan çiqarilgan vaqtinçalık ajratişlar soni böyiça alanga grafigini körsatiş. Ajratişlardan keyin darhol ularning böşatilişi kelsa, ular vaqtinçalık deb belgilanadi.
+Select the data source that should be visualized in the flame graph. - Alanga grafigida vizuallaştirilişi kerak bölgan maʼlumot manbasini tanlang.
+Bottom-Up View - Pastdan yuqoriga köriniş
+Enable the bottom-up flame graph view. When this is unchecked, the top-down view is enabled by default. - Pastdan yuqoriga alanga grafigi körinişini yoqiş. Bu belgilanmaganda standart böyiça yuqoridan pastga köriniş yoqilgan böladi.
+Collapse Recursion - Rekursiyani yiğış
+Collapse stack frames for functions calling themselves. When this is unchecked, recursive frames will be visualized separately. - Özini-özi çaqiruvçi funksiyalar uçun stek kadrlarini yiğış. Bu belgilanmaganda rekursiv kadrlar alohida vizuallaştiriladi.
+Cost Threshold:  - Xarajat çegarasi: 
+<qt>The cost threshold defines a fractional cut-off value. Items with a relative cost below this value will not be shown in the flame graph. This is done as an optimization to quickly generate graphs for large data sets with low memory overhead. If you need more details, decrease the threshold value, or set it to zero.</qt> - <qt>Xarajat çegarasi kasrli kesiş qiymatini belgilaydi. Nisbiy xarajati uşbu qiymatdan past bölgan elementlar alanga grafigida körsatilmaydi. Bu katta maʼlumotlar töplamlari uçun kam xotira sarfi bilan grafiklarni tez yaratiş uçun optimizatsiya sifatida qilinadi. Agar köproq tafsilotlar kerak bölsa, çegara qiymatini kamaytiring yoki nolga örnating.</qt>
+Search... - Qidiriş...
+<qt>Search the flame graph for a symbol.</qt> - <qt>Alanga grafigidan belgini qidiriş.</qt>
+Reset View - Körinişni tiklaş
+View Caller/Callee - Çaqiruvçi/Çaqiriluvçini köriş
+generating flame graph... - alanga grafigi yaratilmoqda...
+%1 (%2% of total of %3) allocations matched by search. - Qidiruv böyiça %1 (%3 jami sonidan %2%) ta ajratiş mos keldi.
+%1 (%2% of total of %3) matched by search. - Qidiruv böyiça %1 (%3 jami sonidan %2%) mos keldi.
+Heaptrack GUI - Heaptrack grafik interfeysi
+A visualizer for heaptrack data files. - Heaptrack maʼlumot fayllari uçun vizuallaştiruvçi.
+Copyright 2015, Milian Wolff <mail@milianw.de> - Mualliflik huquqi 2015, Milian Wolff <mail@milianw.de>
+Milian Wolff - Milian Wolff
+Original author, maintainer - Asl muallif, saqlovçi
+Base profile data to compare other files to. - Bošqa fayllarni soliştiş uçun asosiy profil maʼlumotlari.
+Load list of leak suppressions from the specified file. Specify one suppression per line, and start each line with 'leak:', i.e. use the LSAN suppression file format. - Körsatilgan fayldan sizib çiqişlarni bostiriş röyxatini yuklaş. Har bir qatorga bitta bostirişni körsating va har bir qatorni 'leak:' bilan boşlang, yaʼni LSAN bostiriş fayli formatidan foydalaning.
+Ignore suppression definitions that are embedded into the heaptrack data file. By default, heaptrack will copy the suppressions optionally defined via a `const char *__lsan_default_suppressions()` symbol in the debuggee application.  These are then always applied when analyzing the data, unless this feature is explicitly disabled using this command line option. - Heaptrack maʼlumot fayliga örnatilgan bostiriş taʼriflarini eʼtiborsiz qoldiriş. Standart böyiça heaptrack sozlanayotgan ilovadagi `const char *__lsan_default_suppressions()` belgisi orqali ixtiyoriy ravişda belgilangan bostirişlarni nusxalaydi. Agar uşbu buyruq satri parametri yordamida aniq öçirilmasa, maʼlumotlarni tahlil qilişda ular doimo qöllaniladi.
+Ignore suppression definitions that are built into heaptrack. By default, heaptrack will suppress certain known leaks in common system libraries. - Heaptrack i¸iga örnatilgan bostiriş taʼriflarini eʼtiborsiz qoldiriş. Standart böyiça heaptrack umumiy tizim kutubxonalaridagi baʼzi maʼlum sizib çiqişlarni bostiradi.
+Files to load - Yuklanadigan fayllar
+[FILE...] - [FAYL...]
+%1 allocations from %2, totalling %3 allocated with an average of %4 per allocation - %2 dan %1 ta ajratiş, jami %3 ajratilgan (har bir ajratiş uçun örtaça %4)
+Requested Allocation Size - Söralgan ajratiş ölçami
+Number of Allocations - Ajratişlar soni
+Open file in editor - Faylni muharrirda oçiş
+<dt><b>debuggee</b>:</dt><dd style='font-family:monospace;'>%1 <i>(attached)</i></dd> - <dt><b>sozlanuvçi</b>:</dt><dd style='font-family:monospace;'>%1 <i>(ulangan)</i></dd>
+<dt><b>debuggee</b>:</dt><dd style='font-family:monospace;'>%1</dd> - <dt><b>sozlanuvçi</b>:</dt><dd style='font-family:monospace;'>%1</dd>
+<dt><b>total runtime</b>:</dt><dd>%1, filtered from %2 to %3 (%4)</dd> - <dt><b>jami işlaş vaqti</b>:</dt><dd>%1, %2 dan %3 gaça filtrlangan (%4)</dd>
+<dt><b>total runtime</b>:</dt><dd>%1</dd> - <dt><b>jami işlaş vaqti</b>:</dt><dd>%1</dd>
+<dt><b>total system memory</b>:</dt><dd>%1</dd> - <dt><b>jami tizim xotirasi</b>:</dt><dd>%1</dd>
+<dt><b>calls to allocation functions</b>:</dt><dd>%1 (%2/s)</dd> - <dt><b>ajratiş funksiyalariga çaqiruvlar</b>:</dt><dd>%1 (%2/s)</dd>
+<dt><b>temporary allocations</b>:</dt><dd>%1 (%2%, %3/s)</dd> - <dt><b>vaqtinçalık ajratişlar</b>:</dt><dd>%1 (%2%, %3/s)</dd>
+<dt><b>peak heap memory consumption</b>:</dt><dd>%1 after %2</dd> - <dt><b>çöqqi heap xotirasi sarfi</b>:</dt><dd>%2 dan keyin %1</dd>
+<dt><b>peak RSS</b> (including heaptrack overhead):</dt><dd>%1</dd> - <dt><b>çöqqi RSS</b> (heaptrack qöşimça xarajatlari bilan):</dt><dd>%1</dd>
+<dt><b>memory consumption delta</b>:</dt><dd>%1</dd> - <dt><b>xotira sarfi farqi</b>:</dt><dd>%1</dd>
+<dt><b>total memory leaked</b>:</dt><dd>%1 (%2 suppressed)</dd> - <dt><b>jami sizib çiqqan xotira</b>:</dt><dd>%1 (%2 bostirilgan)</dd>
+<dt><b>total memory leaked</b>:</dt><dd>%1</dd> - <dt><b>jami sizib çiqqan xotira</b>:</dt><dd>%1</dd>
+Failed to parse file %1. - %1 faylini tahlil qilib bölmadi.
+Consumed - Sarflangan
+Sizes - Ölçamlar
+Input data %1 does not exist. - %1 kiriş maʼlumotlari mavjud emas.
+Input data %1 is not a file. - %1 kiriş maʼlumotlari fayl emas.
+Input data %1 is not readable. - %1 kiriş maʼlumotlarini öqib bölmaydi.
+Failed to parse suppression file. - Bostiriş faylini tahlil qilib bölmadi.
+Heaptrack - Heaptrack
+Disable Embedded Suppressions - Örnatilgan bostirişlarni öçiriş
+Disable Builtin Suppressions - İ¸ki bostirişlarni öçiriş
+Ignore suppression definitions that are built into heaptrack. By default, heaptrack will suppress certain known leaks in common system libraries. - Heaptrack i¸iga örnatilgan bostiriş taʼriflarini eʼtiborsiz qoldiriş. Standart böyiça heaptrack umumiy tizim kutubxonalaridagi baʼzi maʼlum sizib çiqişlarni bostiradi.
+Loading file %1, please wait... - %1 fayli yuklanmoqda, iltimos kuting...
+Heaptrack - %1 - Heaptrack - %1
+Heaptrack - %1 compared to %2 - Heaptrack - %1 (%2 bilan soliştiş)
+Reparsing file, please wait... - Fayl qayta tahlil qilinmoqda, iltimos kuting...
+ / %1 -  / %1
+Code Navigation - Kod böyiça harakatlaniş
+Custom... - Maxsus...
+Automatic (No Line numbers) - Avtomatik (Qator raqamlarisiz)
+Custom Code Navigation - Maxsus kod böyiça harakatlaniş
+Specify command to use for code navigation, '%f' will be replaced by the file name, '%l' by the line number and '%c' by the column number. - Kod böyiça harakatlaniş uçun işlatiladigan buyruqni körsating, '%f' fayl nomi, '%l' qator raqami va '%c' ustun raqami bilan almaştiriladi.
+Failed to parse command: %1 - Buyruqni tahlil qilib bölmadi: %1
+Failed to launch command: %1 %2 - Buyruqni işga tuşirib bölmadi: %1 %2
+MainWindow - Asosiy oyna
+Path to a file containing leak suppression rules in the LSAN format. - LSAN formatidagi sizib çiqişni bostiriş qoidalarini öz içiga olgan faylga yöl.
+Open Heaptrack Data - Heaptrack maʼlumotlarini oçiş
+<qt><p>This field specifies the primary heaptrack data file. These files are called <tt>heaptrack.$APP.$PID.gz</tt> or <tt>heaptrack.$APP.$PID.zst</tt>. You can produce such a file by profiling your application, e.g. via:</p>\n<pre><code>heaptrack &lt;yourapplication&gt; ...</code></pre>\n<p>Or, alternatively, you can attach to a running process via</p>\n<pre><code>heaptrack --pid $(pidof &lt;yourapplication&gt;)</code></pre></qt> - <qt><p>Uşbu maydon asosiy heaptrack maʼlumot faylini belgilaydi. Bu fayllar <tt>heaptrack.$APP.$PID.gz</tt> yoki <tt>heaptrack.$APP.$PID.zst</tt> deb ataladi. Siz bunday faylni ilovangizni profillaş orqali yaratişingiz mumkin, masalan:</p>\n<pre><code>heaptrack &lt;ilovangiz&gt; ...</code></pre>\n<p>Yoki muqobil ravişda işlayotgan jarayonga quyidagi orqali ulanişingiz mumkin:</p>\n<pre><code>heaptrack --pid $(pidof &lt;ilovangiz&gt;)</code></pre></qt>
+path/to/heaptrack.$APP.$PID.{gz,zst} - yöl/heaptrack.$APP.$PID.{gz,zst}
+<qt>You can optionally specify a second heaptrack data file to compare to. If set, this file will be used as a base and its cost gets subtracted from the primary data costs.</qt> - <qt>İxtiyoriy ravişda soliştiş uçun ikkinçi heaptrack maʼlumot faylini körsatişingiz mumkin. Agar belgilansa, uşbu fayl asos sifatida işlatiladi va uning xarajati asosiy maʼlumotlar xarajatidan ayiriladi.</qt>
+Profile &Data: - Profil &maʼlumotlari:
+Compare to: - Quyidagi bilan soliştiş:
+Suppressions: - Bostirişlar:
+path/to/lsan_suppressions.txt - yöl/lsan_suppressions.txt
+Summary - Qisqaça mazmun
+List of functions that allocated the most memory at a given time. - Muayyan vaqtda eng köp xotira ajratgan funksiyalar röyxati.
+Peak Contributions - Çöqqi hissalari
+List of functions that leak the most memory. - Eng köp xotira sizdirgan funksiyalar röyxati.
+Largest Memory Leaks - Eng katta xotira sizib çiqişlari
+List of functions that allocate memory most often. - Xotirani eng tez-tez ajratadigan funksiyalar röyxati.
+Most Memory Allocations - Eng köp xotira ajratişlari
+List of functions that produced the most temporary memory allocations. - Eng köp vaqtinçalık xotira ajratişlarini hosil qilgan funksiyalar röyxati.
+Most Temporary Allocations - Eng köp vaqtinçalık ajratişlar
+Suppressions - Bostirişlar
+Bottom-Up - Pastdan yuqoriga
+filter by function... - funksiya böyiça filtrlaş...
+filter by file... - fayl böyiça filtrlaş...
+filter by module... - modul böyiça filtrlaş...
+Caller / Callee - Çaqiruvçi / Çaqiriluvçi
+Top-Down - Yuqoridan pastga
+Flame Graph - Alanga grafigi
+S&tacks - S&teklar
+Selected Stack: - Tanlangan stek:
+&File - &Fayl
+Setti&ngs - Mosla&malar
+Filter - Filtr
+merging allocations... %1% - ajratişlar birlaştirilmoqda... %1%
+total - jami
+0B to 8B - 0B dan 8B gaça
+9B to 16B - 9B dan 16B gaça
+17B to 32B - 17B dan 32B gaça
+33B to 64B - 33B dan 64B gaça
+65B to 128B - 65B dan 128B gaça
+129B to 256B - 129B dan 256B gaça
+257B to 512B - 257B dan 512B gaça
+512B to 1KB - 512B dan 1KB gaça
+more than 1KB - 1KB dan ortiq
+reparsing data - maʼlumotlar qayta tahlil qilinmoqda
+parsing data - maʼlumotlar tahlil qilinmoqda
+%1 pass: %2/%3  spent: %4  remaining: %5 - %1 ötiş: %2/%3  sarflandi: %4  qoldi: %5
+merging allocations... - ajratişlar birlaştirilmoqda...
+building size histogram... - ölçam gistogrammasi tuzilmoqda...
+building charts... - grafiklar tuzilmoqda...
+Backtrace - Stek izi
+<qt>The number of times an allocation function was called from this location.</qt> - <qt>Ajratiş funksiyasi uşbu manzildan neça marta çaqirilgani.</qt>
+<qt>The number of temporary allocations. These allocations are directly followed by a free without any other allocations in-between.</qt> - <qt>Vaqtinçalık ajratişlar soni. Uşbu ajratişlardan keyin orada bošqa ajratişlarsiz darhol böşatiş keladi.</qt>
+<qt>The contributions from a given location to the maximum heap memory consumption in bytes. This takes deallocations into account.</qt> - <qt>Berilgan manzildan maksimal heap xotirasi sarfiga qöşilgan hissa (baytlarda). Bu böşatişlarni hisobga oladi.</qt>
+<qt>The location from which an allocation function was called. Function symbol and file information may be unknown when debug information was missing when heaptrack was run.</qt> - <qt>Ajratiş funksiyasi çaqirilgan manzil. Heaptrack işga tuşirilganda sozlaş maʼlumotlari yetişmagan bölsa, funksiya belgisi va fayl maʼlumotlari nomaʼlum bölişi mumkin.</qt>
+%1\n  in %2 (%3) - %1\n  %2 (%3) da
+peak contribution: %1 (%2% of total)\n - çöqqi hissasi: %1 (jamidan %2%)\n
+leaked: %1 (%2% of total)\n - sizib çiqqan: %1 (jamidan %2%)\n
+allocations: %1 (%2% of total)\n - ajratişlar: %1 (jamidan %2%)\n
+temporary: %1 (%2% of allocations, %3% of total)\n - vaqtinçalık: %1 (ajratişlardan %2%, jamidan %3%)\n
+backtrace: - stek izi:
+called from one location - bitta manzildan çaqirilgan
+called from %1 locations - %1 ta manzildan çaqirilgan
+?? - ??
+%1: %2<br/>&nbsp;&nbsp;%4% out of %3 total - %1: %2<br/>&nbsp;&nbsp;jami %3 dan %4%
+%1 (self): %2<br/>&nbsp;&nbsp;%4% out of %3 total - %1 (özi): %2<br/>&nbsp;&nbsp;jami %3 dan %4%
+%1 (inclusive): %2<br/>&nbsp;&nbsp;%4% out of %3 total - %1 (jumladan): %2<br/>&nbsp;&nbsp;jami %3 dan %4%
+symbol: <tt>%1</tt><br/>binary: <tt>%2 (%3)</tt> - belgi: <tt>%1</tt><br/>bajariluvçi fayl: <tt>%2 (%3)</tt>
+%1 in %2 - %1 (%2 da)
+<unresolved function> - <aniqlanmagan funksiya>

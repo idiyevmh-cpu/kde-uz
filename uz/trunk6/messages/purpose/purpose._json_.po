@@ -1,0 +1,273 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: purpose._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/fileitemactionplugin/sharefileitemaction.json
+msgctxt "Name"
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: src/plugins/barcode/barcodeplugin.json
+msgctxt "Name"
+msgid "Generate QR Code"
+msgstr "QR kod yaratiş"
+
+#: src/plugins/bluetooth/bluetoothplugin.json
+msgctxt "Name"
+msgid "Send via Bluetooth"
+msgstr "Bluetooth orqali yuboriş"
+
+#: src/plugins/clipboard/clipboardplugin.json
+msgctxt "Name"
+msgid "Copy to Clipboard"
+msgstr "Almaşuv buferiga nusxalaş"
+
+#: src/plugins/email/emailplugin.json
+msgctxt "Name"
+msgid "Send via Email"
+msgstr "E-poçta orqali yuboriş"
+
+#: src/plugins/ExportPluginType.json
+msgctxt "Name"
+msgid "Upload…"
+msgstr "Yuklaş…"
+
+#: src/plugins/imgur/imgurplugin.json
+msgctxt "Name"
+msgid "Upload Publicly to Imgur"
+msgstr "Imgur ga ommaviy yuklaş"
+
+#: src/plugins/kdeconnect/kdeconnectplugin.json
+msgctxt "Name"
+msgid "Send to Device"
+msgstr "Qurilmaga yuboriş"
+
+#: src/plugins/kdeconnect_sms/kdeconnectsmsplugin.json
+msgctxt "Name"
+msgid "Send SMS via KDE Connect"
+msgstr "KDE Connect orqali SMS yuboriş"
+
+#: src/plugins/nextcloud/nextcloudplugin.json
+msgctxt "Name"
+msgid "Upload to Nextcloud"
+msgstr "Nextcloud ga yuklaş"
+
+#: src/plugins/phabricator/phabricatorplugin.json
+msgctxt "Name"
+msgid "Upload to Phabricator"
+msgstr "Phabricator ga yuklaş"
+
+#: src/plugins/reviewboard/reviewboardplugin.json
+msgctxt "Name"
+msgid "Upload to Review Board"
+msgstr "Review Board ga yuklaş"
+
+#: src/plugins/saveas/saveasplugin.json
+msgctxt "Name"
+msgid "Save as"
+msgstr "Boşqa nom bilan saqlaş"
+
+#: src/plugins/ShareUrlPluginType.json
+msgctxt "Name"
+msgid "Share…"
+msgstr "Ulaşiş…"
+
+#: src/plugins/telegram/telegramplugin.json
+msgctxt "Name"
+msgid "Send via Telegram"
+msgstr "Telegram orqali yuboriş"
+
+#: src/plugins/youtube/youtubeplugin.json
+msgctxt "Name"
+msgid "Upload to YouTube"
+msgstr "YouTube ga yuklaş"
+
+#: src/fileitemactionplugin/sharefileitemaction.json
+msgctxt "Description"
+msgid "Share using Purpose"
+msgstr "Purpose yordamida ulaşiş"
+
+#: src/plugins/barcode/barcodeplugin.json
+msgctxt "Description"
+msgid "Generate a QR code for this link"
+msgstr "Uşbu havola uçun QR kod yaratiş"
+
+#: src/plugins/bluetooth/bluetoothplugin.json
+msgctxt "Description"
+msgid "Send via Bluetooth"
+msgstr "Bluetooth orqali yuboriş"
+
+#: src/plugins/clipboard/clipboardplugin.json
+msgctxt "Description"
+msgid "Copies into the clipboard"
+msgstr "Vaqtinçalik xotiraga nusxalaydi"
+
+#: src/plugins/email/emailplugin.json
+msgctxt "Description"
+msgid "Send via Email"
+msgstr "E-poçta orqali yuboriş"
+
+#: src/plugins/imgur/imgurplugin.json
+msgctxt "Description"
+msgid "Upload pictures to Imgur"
+msgstr "Rasmlarni Imgur ga yuklaş"
+
+#: src/plugins/kdeconnect/kdeconnectplugin.json
+msgctxt "Description"
+msgid "Send through KDE Connect"
+msgstr "KDE Connect orqali yuboriş"
+
+#: src/plugins/kdeconnect_sms/kdeconnectsmsplugin.json
+msgctxt "Description"
+msgid "Send SMS via KDE Connect"
+msgstr "KDE Connect orqali SMS yuboriş"
+
+#: src/plugins/nextcloud/nextcloudplugin.json
+msgctxt "Description"
+msgid "Upload files to Nextcloud"
+msgstr "Fayllarni Nextcloud ga yuklaş"
+
+#: src/plugins/phabricator/phabricatorplugin.json
+msgctxt "Description"
+msgid "Upload patches to Phabricator"
+msgstr "Yamalarni Phabricator ga yuklaş"
+
+#: src/plugins/reviewboard/reviewboardplugin.json
+msgctxt "Description"
+msgid "Upload patches to reviewboard"
+msgstr "Yamalarni reviewboard ga yuklaş"
+
+#: src/plugins/saveas/saveasplugin.json
+msgctxt "Description"
+msgid "Saves the share into the chosen location."
+msgstr "Ulaşilgan faylni tanlangan joyga saqlaydi."
+
+#: src/plugins/telegram/telegramplugin.json
+msgctxt "Description"
+msgid "Send via Telegram"
+msgstr "Telegram orqali yuboriş"
+
+#: src/plugins/youtube/youtubeplugin.json
+msgctxt "Description"
+msgid "Upload videos to YouTube"
+msgstr "Videolarni YouTube ga yuklaş"
+
+#: src/fileitemactionplugin/sharefileitemaction.json
+#: src/plugins/bluetooth/bluetoothplugin.json
+#: src/plugins/kdeconnect_sms/kdeconnectsmsplugin.json
+#: src/plugins/telegram/telegramplugin.json
+msgctxt "Authors Name"
+msgid "Nicolas Fella"
+msgstr "Nicolas Fella"
+
+#: src/plugins/barcode/barcodeplugin.json
+msgctxt "Authors Name"
+msgid "Kai Uwe Broulik"
+msgstr "Kai Uwe Broulik"
+
+#: src/plugins/clipboard/clipboardplugin.json
+msgctxt "Authors Name"
+msgid "Aleix Pol Gonzalez"
+msgstr "Aleix Pol Gonzalez"
+
+#: src/plugins/email/emailplugin.json
+msgctxt "Authors Name"
+msgid "Daniel Vrátil"
+msgstr "Daniel Vrátil"
+
+#: src/plugins/imgur/imgurplugin.json
+#: src/plugins/kdeconnect/kdeconnectplugin.json
+#: src/plugins/reviewboard/reviewboardplugin.json
+#: src/plugins/saveas/saveasplugin.json src/plugins/youtube/youtubeplugin.json
+msgctxt "Authors Name"
+msgid "Aleix Pol"
+msgstr "Aleix Pol"
+
+#: src/plugins/nextcloud/nextcloudplugin.json
+msgctxt "Authors Name"
+msgid "Lim Yuen Hoe"
+msgstr "Lim Yuen Hoe"
+
+#: src/plugins/phabricator/phabricatorplugin.json
+msgctxt "Authors Name"
+msgid "René Bertin"
+msgstr "René Bertin"
+
+#: src/plugins/barcode/barcodeplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Generate QR Code"
+msgstr "QR kod yaratiş"
+
+#: src/plugins/bluetooth/bluetoothplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Send via Bluetooth..."
+msgstr "Bluetooth orqali yuboriş..."
+
+#: src/plugins/clipboard/clipboardplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Copy to Clipboard"
+msgstr "Almaşuv buferiga nusxalaş"
+
+#: src/plugins/email/emailplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Send via Email..."
+msgstr "E-poçta orqali yuboriş..."
+
+#: src/plugins/imgur/imgurplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Upload Publicly to Imgur"
+msgstr "Imgur ga ommaviy yuklaş"
+
+#: src/plugins/kdeconnect/kdeconnectplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Send to Device…"
+msgstr "Qurilmaga yuboriş…"
+
+#: src/plugins/kdeconnect_sms/kdeconnectsmsplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Send SMS via KDE Connect..."
+msgstr "KDE Connect orqali SMS yuboriş..."
+
+#: src/plugins/nextcloud/nextcloudplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Upload to Nextcloud…"
+msgstr "Nextcloud ga yuklaş…"
+
+#: src/plugins/phabricator/phabricatorplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Upload to Phabricator…"
+msgstr "Phabricator ga yuklaş…"
+
+#: src/plugins/reviewboard/reviewboardplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Upload to Review Board…"
+msgstr "Review Board ga yuklaş…"
+
+#: src/plugins/saveas/saveasplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Save as..."
+msgstr "Boşqa nom bilan saqlaş..."
+
+#: src/plugins/telegram/telegramplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Send via Telegram..."
+msgstr "Telegram orqali yuboriş..."
+
+#: src/plugins/youtube/youtubeplugin.json
+msgctxt "X-Purpose-ActionDisplay"
+msgid "Upload to YouTube…"
+msgstr "YouTube ga yuklaş…"

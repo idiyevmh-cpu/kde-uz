@@ -1,0 +1,127 @@
+Source text - Tarjima text
+Deny - Rad etiş
+Allow - Ruxsat beriş
+Unknown - Nomaʼlum
+This folder only - Faqat uşbu jild
+This folder, subfolders and files - Uşbu jild, quyi jildlar va fayllar
+This folder and subfolders - Uşbu jild va quyi jildlar
+This folder and files - Uşbu jild va fayllar
+Subfolders and files only - Faqat quyi jildlar va fayllar
+Subfolders only - Faqat quyi jildlar
+Files only - Faqat fayllar
+Unknown - Nomaʼlum
+Remote Permissions - Masofaviy ruxsatlar
+This permission entry was inherited from a parent container and can only be modified on that parent (e.g. a higher level directory). - Uşbu ruxsat yozuvi ota konteynerdan meros qilib olingan va faqat öşa ota konteynerda (masalan, yuqori darajadagi katalogda) özgartirilişi mumkin.
+Type: - Turi:
+Applies to: - Quyidagilarga qöllaniladi:
+Traverse folder / execute file - Jilddan ötiş / faylni bajariş
+List folder / read data - Jildni röyxatlaş / maʼlumotlarni öqiş
+Read attributes - Atributlarni öqiş
+Read extended attributes - Kengaytirilgan atributlarni öqiş
+Create files / write data - Fayllar yaratış / maʼlumotlarni yoziş
+Create folders / append data - Jildlar yaratış / maʼlumotlarni qöşiş
+Write attributes - Atributlarni yoziş
+Write extended attributes - Kengaytirilgan atributlarni yoziş
+Delete subfolders and files - Quyi jildlar va fayllarni öçiriş
+Delete - Öçiriş
+Read permissions - Ruxsatlarni öqiş
+Change permissions - Ruxsatlarni özgartiriş
+Take ownership - Egalikni oliş
+Only apply these permissions to objects and/or containers within this container - Uşbu ruxsatlarni faqat şu konteyner içidagi obyektlar va/yoki konteynerlarga qöllaş
+Access Control Entries - Kirişni nazorat qiliş yozuvlari
+Ownership - Egalik
+Owner: - Egasi:
+Group: - Guruh:
+No Permissions Found - Ruxsatlar topilmadi
+There are probably no SMB/Windows/Advanced permissions set on this file. - Ehtimol, uşbu faylda SMB/Windows/Kengaytirilgan ruxsatlar örnatilmagan.
+Your Samba installation appears to be broken. - Samba örnatilişingiz buzilganga öxşaydi.
+This error is caused by your distribution not setting up Samba sharing properly. Please file a bug with your distribution or check your distribution's documentation on setting up Samba sharing. - Bu xatolik distributivingiz Samba ulaşişini töğri sozlamaganligi sababli yuzaga kelgan. Iltimos, distributivingizga xato haqida xabar bering yoki distributivingizning Samba ulaşişini sozlaş böyiça hujjatlarini tekşiring.
+This error is caused by your distribution not setting up Samba sharing properly. Please file a bug with your distribution or check your distribution's documentation on setting up Samba sharing. Error:<nl/><message>%1</message> - Bu xatolik distributivingiz Samba ulaşişini töğri sozlamaganligi sababli yuzaga kelgan. Iltimos, distributivingizga xato haqida xabar bering yoki distributivingizning Samba ulaşişini sozlaş böyiça hujjatlarini tekşiring. Xato:<nl/><message>%1</message>
+This folder can't be shared because <filename>%1</filename> does not exist. - Uşbu jildni ulaşib bölmaydi, çunki <filename>%1</filename> mavjud emas.
+This error is caused by your distribution not setting up Samba sharing properly. You can fix it yourself by creating that folder manually, then close and re-open this window. - Bu xatolik distributivingiz Samba ulaşişini töğri sozlamaganligi sababli yuzaga kelgan. Uni öşa jildni qölda yaratib, söngra uşbu oynani yopib qayta oçiş orqali özingiz tuzatişingiz mumkin.
+This folder can't be shared because your user account isn't a member of the <resource>%1</resource> group. - Uşbu jildni ulaşib bölmaydi, çunki foydalanuvçi hisobingiz <resource>%1</resource> guruhining aʼzosi emas.
+You can fix this by making your user a member of that group, then restart the system. - Foydalanuvçingizni öşa guruh aʼzosi qilib, söngra tizimni qayta işga tuşiriş orqali buni tuzatişingiz mumkin.
+Make Me a Group Member - Meni guruh aʼzosi qiliş
+This folder can't be shared because your user account doesn't have permission to write into <filename>%1</filename>. - Uşbu jildni ulaşib bölmaydi, çunki foydalanuvçi hisobingizda <filename>%1</filename> ga yoziş ruxsati yöq.
+You can fix this by ensuring that the <resource>%1</resource> group has write permission for <filename>%2</filename>, then close and re-open this window. - <resource>%1</resource> guruhida <filename>%2</filename> ga yoziş ruxsati borligini taʼminlab, söngra uşbu oynani yopib qayta oçiş orqali buni tuzatişingiz mumkin.
+Adding user <resource>%1</resource> to group <resource>%2</resource> so they can configure Samba user shares - Samba foydalanuvçi ulaşişlarini sozlay olişlari uçun <resource>%1</resource> foydalanuvçisi <resource>%2</resource> guruhiga qöşilmoqda
+Failed to make user <resource>%1</resource> a member of group <resource>%2</resource> - <resource>%1</resource> foydalanuvçisini <resource>%2</resource> guruhi aʼzosi qilib bölmadi
+User name <resource>%1</resource> is not valid as the name of a Samba user; cannot check for its existence. - <resource>%1</resource> foydalanuvçi nomi Samba foydalanuvçisi nomi sifatida yaroqsiz; uning mavjudligini tekşirib bölmadi.
+Command <command>%1 %2</command> failed:<nl/><nl/>%3 - <command>%1 %2</command> buyruği amalga oşmadi:<nl/><nl/>%3
+Could not resolve calling user. - Çağiruvçi foydalanuvçini aniqlab bölmadi.
+For security reasons, creating Samba users with empty passwords is not allowed. - Xavfsizlik sababli böş parolli Samba foydalanuvçilarini yaratışga ruxsat berilmaydi.
+<resource>%1</resource> is not a valid group name; cannot make user <resource>%2</resource> a member of it. - <resource>%1</resource> yaroqli guruh nomi emas; <resource>%2</resource> foydalanuvçisini uning aʼzosi qilib bölmadi.
+For security reasons, cannot make user <resource>%1</resource> a member of group <resource>%2</resource>.                                                    The group name is insecure; valid group names do not                                                    include the text <resource>admin</resource> or <resource>root</resource>. - Xavfsizlik sababli <resource>%1</resource> foydalanuvçisini <resource>%2</resource> guruhi aʼzosi qilib bölmadi.                                                    Guruh nomi xavfli; yaroqli guruh nomlari                                                    <resource>admin</resource> yoki <resource>root</resource> matnini öz içiga olmaydi.
+Could not find a valid systemd service file for the Samba file sharing service. - Samba fayl ulaşiş xizmati uçun yaroqli systemd xizmat fayli topilmadi.
+Could not start the <command>%1</command> systemd service: %2 - <command>%1</command> systemd xizmatini işga tuşirib bölmadi: %2
+Could not enable the <command>%1</command> systemd service: %2 - <command>%1</command> systemd xizmatini yoqib bölmadi: %2
+File Path - Fayl yöli
+Current Permissions - Joriy ruxsatlar
+Required Permissions - Talab qilinadigan ruxsatlar
+Denying Access - Kirişni rad etiş
+\nDenying access prevents using this share even when another access rule might grant access. A denial rule always\ntakes precedence. In particular denying access to <resource>Everyone</resource> actually disables access for everyone.\nIt is generally not necessary to deny anyone because the regular directory and file permissions still apply to shared\ndirectories. A user who does not have access to the directory locally will still not be able to access it remotely even\nwhen the Share access rules would allow it. - \nKirişni rad etiş, hatto boşqa kiriş qoidasi kirişga ruxsat bersa ham, uşbu ulaşilgan jilddan foydalanişning oldini oladi. Rad etiş qoidasi har doim\nustunlikka ega. Xususan, <resource>Everyone</resource> ga kirişni rad etiş aslida hamma uçun kirişni öçiradi.\nOdatda heç kimni rad etiş şart emas, çunki oddiy katalog va fayl ruxsatlari ulaşilgan kataloglarga ham qöllaniladi.\nKatalogga mahalliy kiriş huquqiga ega bölmağan foydalanuvçi, hatto Ulaşiş kiriş qoidalari ruxsat bersa ham,\nunga masofadan kira olmaydi.
+This folder needs extra permissions for sharing to work. - Ulaşiş işlaşi uçun uşbu jildga qöşimça ruxsatlar kerak.
+Fix Permissions - Ruxsatlarni tuzatiş
+The share might not work properly because share folder or its paths has Advanced Permissions: %1 - Ulaşilgan jild töğri işlamasliği mumkin, çunki ulaşilgan jild yoki uning yöllari Kengaytirilgan ruxsatlarga ega: %1
+Share this folder with other computers on the local network - Uşbu jildni mahalliy tarmoqdagi boşqa kompyuterlar bilan ulaşiş
+Name: - Nomi:
+View Addresses - Manzillarni köriş
+This name cannot be used. Share names must not be user names and there must not be two shares with the same name on the entire system. - Uşbu nomdan foydalanib bölmaydi. Ulaşiş nomlari foydalanuvçi nomlari bölmasliği va butun tizimda bir xil nomli ikkita ulaşiş bölmasliği kerak.
+This name may be too long. It can cause interoperability problems or get rejected by Samba. - Bu nom juda uzun bölişi mumkin. U özaro işlaş muammolarini keltirib çiqarişi yoki Samba tomonidan rad etilişi mumkin.
+Allow guests to connect - Mehmonlarga ulanişga ruxsat beriş
+Guest access is disabled by the system's Samba configuration. - Mehmon kirişi tizimning Samba konfiguratsiyasi tomonidan öçirilgan.
+Change Password… - Parolni özgartiriş…
+Full Control - Töliq nazorat
+Read Only - Faqat öqiş
+No Access - Kiriş yöq
+View Samba Status - Samba holatini köriş
+Change password for '%1' - «%1» uçun parolni özgartiriş
+Set password for '%1' - «%1» uçun parol örnatiş
+Password - Parol
+Confirm password - Parolni tasdiqlang
+Passwords must match. - Parollar mos kelişi kerak.
+Set Password - Parol örnatiş
+Cancel - Bekor qiliş
+\n<para>The folder <filename>%1</filename> needs extra permissions for sharing to work.</para>\n<para>Add these permissions now?</para><nl/>\n - \n<para>Ulaşiş işlaşi uçun <filename>%1</filename> jildiga qöşimça ruxsatlar kerak.</para>\n<para>Uşbu ruxsatlar hozir qöşilsinmi?</para><nl/>\n
+Change Permissions - Ruxsatlarni özgartiriş
+Could not change permissions for: %1. All permissions changes have been reverted. - Quyidagi uçun ruxsatlarni özgartirib bölmadi: %1. Barça ruxsat özgartirişlari qaytarildi.
+Cancel - Bekor qiliş
+Connection Addresses - Ulaniş manzillari
+Use any of the following addresses to connect to this share: - Uşbu ulaşilgan jildga ulaniş uçun quyidagi manzillardan birini işlating:
+Copy to Clipboard - Vaqtinçalık xotiraga nusxalaş
+The <application>Samba</application> file sharing service must be installed before folders can be shared. - Jildlarni ulaşişdan oldin <application>Samba</application> fayl ulaşiş xizmati örnatilgan bölişi kerak.
+Install Samba - Samba ni örnatiş
+The Samba package failed to install. - Samba paketini örnatib bölmadi.
+File sharing service unavailable - Fayl ulaşiş xizmati mavjud emas
+Please ensure the Samba service is enabled and running.\nIf you haven't disabled it manually, consider reporting a bug to your distribution. - Iltimos, Samba xizmati yoqilganligiga va işlayotganligiga işonç hosil qiling.\nAgar uni qölda öçirmagan bölsangiz, distributivingizga xato haqida xabar berişni öylab köring.
+Report a bug - Xato haqida xabar beriş
+Restart the computer to apply changes. - Özgartirişlarni qöllaş uçun kompyuterni qayta işga tuşiring.
+Restart - Qayta işga tuşiriş
+Failed to Enable Samba - Samba ni yoqib bölmadi
+The <application>Samba</application> file sharing service must be enabled and started before folders can be shared. - Jildlarni ulaşişdan oldin <application>Samba</application> fayl ulaşiş xizmati yoqilgan va işga tuşirilgan bölişi kerak.
+Enable the Samba Service - Samba xizmatini yoqiş
+\n<para>\nSamba uses a separate user database from the system one.\nThis requires you to set a separate Samba password for every user that you want to\nbe able to authenticate with.\n</para>\n<para>\nBefore you can access shares with your current user account you need to set a Samba password.\n</para> - \n<para>\nSamba tizimnikidan alohida foydalanuvçilar maʼlumotlar bazasidan foydalanadi.\nBu autentifikatsiyadan öta olişi kerak bölgan har bir foydalanuvçi uçun\nalohida Samba parolini örnatişni talab qiladi.\n</para>\n<para>\nJoriy foydalanuvçi hisobingiz bilan ulaşilgan jildlarga kirişdan oldin Samba parolini örnatişingiz kerak.\n</para>
+Set Samba password - Samba parolini örnatiş
+\nAdditional user management and password management can be done using Samba's <command>smbpasswd</command>\ncommand line utility. - \nQöşimça foydalanuvçilarni boşqariş va parollarni boşqariş Samba ning <command>smbpasswd</command>\nbuyruq satri vositasi yordamida amalga oşirilişi mumkin.
+You have exhausted the maximum amount of shared directories you may have active at the same time. - Bir vaqtning özida faol bölişi mumkin bölgan ulaşilgan kataloglarning maksimal soniga yetdingiz.
+The share name is invalid. - Ulaşiş nomi yaroqsiz.
+The share name is already in use for a different directory. - Ulaşiş nomi allaqaçon boşqa katalog uçun işlatilmoqda.
+The path is invalid. - Yöl yaroqsiz.
+The path does not exist. - Yöl mavjud emas.
+The path is not a directory. - Yöl katalog emas.
+The path is relative. - Yöl nisbiy.
+This path may not be shared. - Uşbu yölni ulaşib bölmaydi.
+The access rule is invalid. - Kiriş qoidasi yaroqsiz.
+An access rule's user is not valid. - Kiriş qoidasining foydalanuvçisi yaroqsiz.
+The 'Guest' access rule is invalid. - «Guest» kiriş qoidasi yaroqsiz.
+Enabling guest access is not allowed. - Mehmon kirişini yoqişga ruxsat berilmagan.
+<para>An error occurred while trying to share the directory. The share has not been created.</para><para>Samba internals report:</para><message>%1</message> - <para>Katalogni ulaşişga urinişda xatolik yuz berdi. Ulaşiş yaratilmadi.</para><para>Samba içki hisoboti:</para><message>%1</message>
+Failed to Create Network Share - Tarmoq ulaşişini yaratib bölmadi
+<para>An error occurred while trying to un-share the directory. The share has not been removed.</para><para>Samba internals report:</para><message>%1</message> - <para>Katalog ulaşişini öçirişga urinişda xatolik yuz berdi. Ulaşiş olib taşlanmadi.</para><para>Samba içki hisoboti:</para><message>%1</message>
+Failed to Remove Network Share - Tarmoq ulaşişini olib taşlab bölmadi
+Could not enable the Samba service:<nl/>%1<nl/><nl/>Ensure the Samba file sharing service is installed and enabled. - Samba xizmatini yoqib bölmadi:<nl/>%1<nl/><nl/>Samba fayl ulaşiş xizmati örnatilgan va yoqilganligiga işonç hosil qiling.
+Could not start the Samba service:<nl/>%1<nl/><nl/>Ensure the Samba file sharing service is installed and enabled. - Samba xizmatini işga tuşirib bölmadi:<nl/>%1<nl/><nl/>Samba fayl ulaşiş xizmati örnatilgan va yoqilganligiga işonç hosil qiling.
+No Samba file sharing service was found. This is a packaging issue, and should be reported to %1 on <link url='%2'>their bug reporting website.</link> - Samba fayl ulaşiş xizmati topilmadi. Bu paketlaş muammosi bölib, %1 ga <link url='%2'>ularning xato haqida xabar beriş veb-saytida</link> xabar qilinişi kerak.
+Timed out waiting for <command>%1</command> to start.<nl/><nl/>Ensure the Samba file sharing service is installed and enabled. - <command>%1</command> işga tuşişini kutiş vaqti tugadi.<nl/><nl/>Samba fayl ulaşiş xizmati örnatilgan va yoqilganligiga işonç hosil qiling.
+Checking if Samba user '%1' exists - «%1» Samba foydalanuvçisi mavjudligi tekşirilmoqda
+Creating new Samba user '%1' - Yangi «%1» Samba foydalanuvçisi yaratilmoqda

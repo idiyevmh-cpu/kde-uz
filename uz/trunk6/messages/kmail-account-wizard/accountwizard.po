@@ -1,0 +1,520 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: accountwizard\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-15 01:07+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: accountconfiguration.cpp:192 ispdb/configurationmodel.cpp:144
+#, kde-format
+msgctxt "Default name for new email accounts/identities."
+msgid "Unnamed"
+msgstr "Nomsiz"
+
+#: accountconfiguration.cpp:203
+#, kde-format
+msgctxt "log entry content"
+msgid "Create email identity: %1"
+msgstr "E-poçta şaxsiyatini yaratiş: %1"
+
+#: accountconfiguration.cpp:206
+#, kde-format
+msgctxt "log entry content"
+msgid "Full name:"
+msgstr "Töliq ism:"
+
+#: accountconfiguration.cpp:207
+#, kde-format
+msgctxt "log entry content"
+msgid "Primary email address:"
+msgstr "Asosiy e-poçta manzili:"
+
+#: accountconfiguration.cpp:233
+#, kde-format
+msgctxt "log entry content"
+msgid "Mail transport setup completed: %1"
+msgstr "Poçta transportini sozlaş yakunlandi: %1"
+
+#: accountconfiguration.cpp:236
+#, kde-format
+msgctxt "log entry content"
+msgid "Host:"
+msgstr "Xost:"
+
+#: accountconfiguration.cpp:237
+#, kde-format
+msgctxt "log entry content"
+msgid "Port:"
+msgstr "Port:"
+
+#: accountconfiguration.cpp:238
+#, kde-format
+msgctxt "log entry content"
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: accountconfiguration.cpp:240
+#, kde-format
+msgctxt "log entry content"
+msgid "Encryption:"
+msgstr "Şifrlaş:"
+
+#: accountconfiguration.cpp:242
+#, kde-format
+msgctxt "log entry content"
+msgid "Authentication:"
+msgstr "Autentifikatsiya:"
+
+#: ispdb/configurationmodel.cpp:46 ispdb/serverconfiguration.cpp:24
+#: qml/ManualConfigurationPage.qml:90
+#, kde-format
+msgid "IMAP"
+msgstr "IMAP"
+
+#: ispdb/configurationmodel.cpp:46 ispdb/serverconfiguration.cpp:27
+#: qml/ManualConfigurationPage.qml:91
+#, kde-format
+msgid "POP3"
+msgstr "POP3"
+
+#: ispdb/configurationmodel.cpp:48
+#, kde-format
+msgid "Keep your folders and emails synced on your server"
+msgstr "Jildlar va e-poçtalaringizni serverda sinxronlaştirilgan holda saqlang"
+
+#: ispdb/configurationmodel.cpp:49
+#, kde-format
+msgid "Remove your emails from your server and keep them only on your computer"
+msgstr "E-poçtalaringizni serverdan öçirib, faqat kompyuteringizda saqlang"
+
+#: ispdb/serverconfiguration.cpp:30
+#, kde-format
+msgid "SMTP"
+msgstr "SMTP"
+
+#: ispdb/serverconfiguration.cpp:36
+#, kde-format
+msgid "SSL/TLS"
+msgstr "SSL/TLS"
+
+#: ispdb/serverconfiguration.cpp:39 qml/ManualConfigurationPage.qml:124
+#: qml/ManualConfigurationPage.qml:241
+#, kde-format
+msgid "StartTLS"
+msgstr "StartTLS"
+
+#: ispdb/serverconfiguration.cpp:42
+#, kde-format
+msgctxt "No security mechanism"
+msgid "None"
+msgstr "Yöq"
+
+#: ispdbservice.cpp:129
+#, kde-format
+msgid "Configuration found auto config file."
+msgstr "Konfiguratsiya avtomatik sozlaş faylida topildi."
+
+#: ispdbservice.cpp:132
+#, kde-format
+msgid "Configuration found in well-known file."
+msgstr "Konfiguratsiya standart (well-known) faylda topildi."
+
+#: ispdbservice.cpp:135
+#, kde-format
+msgid "Configuration found in Mozilla FAI Database."
+msgstr "Konfiguratsiya Mozilla FAI maʼlumotlar bazasida topildi."
+
+#: main.cpp:38
+#, kde-format
+msgid "Account Assistant"
+msgstr "Hisob yordamçisi"
+
+#: main.cpp:40
+#, kde-format
+msgid "Helps setting up PIM accounts"
+msgstr "PIM hisoblarini sozlaşga yordam beradi"
+
+#: main.cpp:42
+#, kde-format
+msgid "© 2009-2025 the Akonadi developers"
+msgstr "© 2009-2025 Akonadi işlab çiqaruvçilari"
+
+#: main.cpp:45
+#, kde-format
+msgctxt "@info:credit"
+msgid "Volker Krause"
+msgstr "Volker Krause"
+
+#: main.cpp:45
+#, kde-format
+msgid "Author"
+msgstr "Muallif"
+
+#: main.cpp:46
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:46 main.cpp:47
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:47
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: qml/ConfigurationDelegate.qml:97
+#, kde-format
+msgid "Incoming"
+msgstr "Kiruvçi"
+
+#: qml/ConfigurationDelegate.qml:118 qml/ConfigurationDelegate.qml:160
+#, kde-format
+msgid "This hostname contains non-ASCII characters."
+msgstr "Bu xost nomi ASCII bölmağan belgilarni öz içiga oladi."
+
+#: qml/ConfigurationDelegate.qml:138
+#, kde-format
+msgid "Outgoing"
+msgstr "Çiquvçi"
+
+#: qml/ConfigurationSelectionPage.qml:17
+#, kde-format
+msgctxt "@title:group"
+msgid "Configuration Selection"
+msgstr "Konfiguratsiyani tanlaş"
+
+#: qml/ConfigurationSelectionPage.qml:40
+#, kde-format
+msgid "Available configurations"
+msgstr "Mavjud konfiguratsiyalar"
+
+#: qml/ConfigurationSelectionPage.qml:59
+#, kde-format
+msgid "No configuration found from the internet for this server."
+msgstr "Bu server uçun internetdan heç qanday konfiguratsiya topilmadi."
+
+#: qml/ConfigurationSelectionPage.qml:85 qml/ManualConfigurationPage.qml:16
+#, kde-format
+msgid "Manual Configuration"
+msgstr "Qölda sozlaş"
+
+#: qml/ConfigurationSelectionPage.qml:95
+#, kde-format
+msgctxt "@title:group"
+msgid "Calendar and Contacts"
+msgstr "Taqvim va kontaktlar"
+
+#: qml/ConfigurationSelectionPage.qml:106
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable calendar and contact integration"
+msgstr "Taqvim va kontaktlar integratsiyasini yoqiş"
+
+#: qml/DetailsPage.qml:16
+#, kde-format
+msgctxt "@title:group"
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: qml/DetailsPage.qml:23
+#, kde-format
+msgctxt "@action:button"
+msgid "Finish"
+msgstr "Tugatiş"
+
+#: qml/DetailsPage.qml:29
+#, kde-format
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: qml/DetailsPage.qml:56
+#, kde-format
+msgctxt "Placeholder"
+msgid "No details available."
+msgstr "Tafsilotlar mavjud emas."
+
+#: qml/ManualConfigurationPage.qml:19
+#, kde-format
+msgid "Recheck"
+msgstr "Qayta tekşiriş"
+
+#: qml/ManualConfigurationPage.qml:26
+#, kde-format
+msgid "Create Account"
+msgstr "Hisob yaratiş"
+
+#: qml/ManualConfigurationPage.qml:68
+#, kde-format
+msgid "Incoming Server Parameters"
+msgstr "Kiruvçi server parametrlari"
+
+#: qml/ManualConfigurationPage.qml:74
+#, kde-format
+msgid "Incoming server:"
+msgstr "Kiruvçi server:"
+
+#: qml/ManualConfigurationPage.qml:86
+#, kde-format
+msgid "Protocol:"
+msgstr "Protokol:"
+
+#: qml/ManualConfigurationPage.qml:108 qml/ManualConfigurationPage.qml:221
+#, kde-format
+msgid "Port:"
+msgstr "Port:"
+
+#: qml/ManualConfigurationPage.qml:119 qml/ManualConfigurationPage.qml:235
+#, kde-format
+msgid "Security:"
+msgstr "Xavfsizlik:"
+
+#: qml/ManualConfigurationPage.qml:123 qml/ManualConfigurationPage.qml:240
+#, kde-format
+msgid "SSL/TLS (recommended)"
+msgstr "SSL/TLS (tavsiya etiladi)"
+
+#: qml/ManualConfigurationPage.qml:125 qml/ManualConfigurationPage.qml:239
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: qml/ManualConfigurationPage.qml:142 qml/ManualConfigurationPage.qml:258
+#, kde-format
+msgid "Authentication Method:"
+msgstr "Autentifikatsiya usuli:"
+
+#: qml/ManualConfigurationPage.qml:148
+#, kde-format
+msgid "Normal Password"
+msgstr "Oddiy parol"
+
+#: qml/ManualConfigurationPage.qml:149 qml/ManualConfigurationPage.qml:263
+#, kde-format
+msgid "PLAIN"
+msgstr "PLAIN"
+
+#: qml/ManualConfigurationPage.qml:150 qml/ManualConfigurationPage.qml:264
+#, kde-format
+msgid "LOGIN"
+msgstr "LOGIN"
+
+#: qml/ManualConfigurationPage.qml:151 qml/ManualConfigurationPage.qml:265
+#, kde-format
+msgid "CRAM-MD5"
+msgstr "CRAM-MD5"
+
+#: qml/ManualConfigurationPage.qml:152 qml/ManualConfigurationPage.qml:266
+#, kde-format
+msgid "DIGEST-MD5"
+msgstr "DIGEST-MD5"
+
+#: qml/ManualConfigurationPage.qml:153 qml/ManualConfigurationPage.qml:267
+#, kde-format
+msgid "NTLM"
+msgstr "NTLM"
+
+#: qml/ManualConfigurationPage.qml:154
+#, kde-format
+msgid "Kerberos / GSSAPI"
+msgstr "Kerberos / GSSAPI"
+
+#: qml/ManualConfigurationPage.qml:155 qml/ManualConfigurationPage.qml:269
+#, kde-format
+msgid "XOAuth (Gmail)"
+msgstr "XOAuth (Gmail)"
+
+#: qml/ManualConfigurationPage.qml:158
+#, kde-format
+msgid "APOP"
+msgstr "APOP"
+
+#: qml/ManualConfigurationPage.qml:177 qml/ManualConfigurationPage.qml:286
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: qml/ManualConfigurationPage.qml:192
+#, kde-format
+msgid "Download all messages for offline use"
+msgstr "Oflayn foydalaniş uçun barça xabarlarni yuklab oliş"
+
+#: qml/ManualConfigurationPage.qml:201
+#, kde-format
+msgid "Outgoing Server Parameters"
+msgstr "Çiquvçi server parametrlari"
+
+#: qml/ManualConfigurationPage.qml:208
+#, kde-format
+msgid "Outgoing server:"
+msgstr "Çiquvçi server:"
+
+#: qml/ManualConfigurationPage.qml:262
+#, kde-format
+msgid "Clear text"
+msgstr "Oçiq matn"
+
+#: qml/ManualConfigurationPage.qml:268
+#, kde-format
+msgid "GSSAPI"
+msgstr "GSSAPI"
+
+#: qml/PersonalDataPage.qml:16
+#, kde-format
+msgid "Personal Information"
+msgstr "Şaxsiy maʼlumotlar"
+
+#: qml/PersonalDataPage.qml:41
+#, kde-format
+msgid "Connect your Email Account"
+msgstr "E-poçta hisobingizni ulang"
+
+#: qml/PersonalDataPage.qml:49
+#, kde-format
+msgid ""
+"To use your current email address fill in your credentials. This wizard will a"
+"utomatically search for a working and recommended server configuration. Only t"
+"he domain name part of the e-mail address will be sent over the Internet."
+msgstr ""
+"Joriy e-poçta manzilingizdan foydalaniş uçun hisob maʼlumotlaringizni kiriting"
+". Uşbu usta avtomatik ravişda işlaydigan va tavsiya etilgan server konfigurats"
+"iyasini qidiradi. Internet orqali e-poçta manzilining faqat domen nomi qismi y"
+"uboriladi."
+
+#: qml/PersonalDataPage.qml:55
+#, kde-format
+msgid "Full name:"
+msgstr "Töliq ism:"
+
+#: qml/PersonalDataPage.qml:56
+#, kde-format
+msgctxt "Generic name"
+msgid "John Smith"
+msgstr "John Smith"
+
+#: qml/PersonalDataPage.qml:65
+#, kde-format
+msgid "E-mail address:"
+msgstr "E-poçta manzili:"
+
+#: qml/PersonalDataPage.qml:66
+#, kde-format
+msgctxt "Generic email address"
+msgid "boss@example.corp"
+msgstr "boss@example.corp"
+
+#: qml/PersonalDataPage.qml:84
+#, kde-format
+msgid "Password (optional):"
+msgstr "Parol (ixtiyoriy):"
+
+#: qml/WizardPage.qml:16
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous"
+msgstr "Oldingi"
+
+#: qml/WizardPage.qml:23
+#, kde-format
+msgctxt "@action:button"
+msgid "Next"
+msgstr "Keyingi"
+
+#: resource.cpp:73
+#, kde-format
+msgid "Resource type '%1' is not available."
+msgstr "«%1» resurs turi mavjud emas."
+
+#: resource.cpp:86
+#, kde-format
+msgid "Resource '%1' is already set up."
+msgstr "«%1» resursi allaqaçon sozlangan."
+
+#: resource.cpp:93
+#, kde-format
+msgid "Creating resource instance for '%1'..."
+msgstr "«%1» uçun resurs nusxasi yaratilmoqda..."
+
+#: resource.cpp:102
+#, kde-format
+msgid "Failed to create resource instance: %1"
+msgstr "Resurs nusxasini yaratib bölmadi: %1"
+
+#: resource.cpp:109
+#, kde-format
+msgid "Configuring resource instance..."
+msgstr "Resurs nusxasi sozlanmoqda..."
+
+#: resource.cpp:113
+#, kde-format
+msgid "Unable to configure resource instance."
+msgstr "Resurs nusxasini sozlab bölmadi."
+
+#: resource.cpp:132
+#, kde-format
+msgid ""
+"Could not convert value of setting '%1' with type %2 to required type %3."
+msgstr ""
+"«%1» sozlamasining %2 turidagi qiymatini talab qilingan %3 turiga aylantirib b"
+"ölmadi."
+
+#: resource.cpp:146
+#, kde-format
+msgid "Could not set setting '%1': %2"
+msgstr "«%1» sozlamasini örnatib bölmadi: %2"
+
+#: resource.cpp:153
+#, kde-format
+msgid "Could not save settings: %1"
+msgstr "Sozlamalarni saqlab bölmadi: %1"
+
+#: resource.cpp:160
+#, kde-format
+msgctxt "log entry content"
+msgid "Resource setup completed: %1"
+msgstr "Resursni sozlaş yakunlandi: %1"
+
+#: resource.cpp:163
+#, kde-format
+msgctxt "log entry content"
+msgid "Resource type:"
+msgstr "Resurs turi:"
+
+#: resource.cpp:173
+#, kde-format
+msgctxt "Empty password"
+msgid "Empty"
+msgstr "Böş"
+
+#: resource.cpp:178
+#, kde-format
+msgctxt "label"
+msgid "%1:"
+msgstr "%1:"

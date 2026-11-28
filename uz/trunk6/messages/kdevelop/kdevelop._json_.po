@@ -1,0 +1,796 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 12:00+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/plasma/applet/package/metadata.json
+#: app/plasma/runner/kdevelopsessions.json
+msgctxt "Name"
+msgid "KDevelop Sessions"
+msgstr "KDevelop seanslari"
+
+#: plugins/android/kdevandroid.json
+msgctxt "Name"
+msgid "Android Support"
+msgstr "Android qöllab-quvvatlaşi"
+
+#: plugins/appwizard/kdevappwizard.json
+msgctxt "Name"
+msgid "New Project Wizard"
+msgstr "Yangi loyiha ustasi"
+
+#: plugins/astyle/kdevastyle.json
+msgctxt "Name"
+msgid "AStyle Formatter Backend"
+msgstr "AStyle formatlaş backendi"
+
+#: plugins/bazaar/kdevbazaar.json
+msgctxt "Name"
+msgid "Bazaar Support"
+msgstr "Bazaar qöllab-quvvatlaşi"
+
+#: plugins/clang/kdevclangsupport.json
+msgctxt "Name"
+msgid "C++ Support"
+msgstr "C++ qöllab-quvvatlaşi"
+
+#: plugins/clangtidy/kdevclangtidy.json
+msgctxt "Name"
+msgid "Clang-Tidy Support"
+msgstr "Clang-Tidy qöllab-quvvatlaşi"
+
+#: plugins/classbrowser/kdevclassbrowser.json
+msgctxt "Name"
+msgid "Class Browser"
+msgstr "Sinflar brauzeri"
+
+#: plugins/clazy/kdevclazy.json
+msgctxt "Name"
+msgid "Clazy Support"
+msgstr "Clazy qöllab-quvvatlaşi"
+
+#: plugins/cmakebuilder/kdevcmakebuilder.json
+msgctxt "Name"
+msgid "CMake Project Builder"
+msgstr "CMake loyiha yiğuçisi"
+
+#: plugins/cmake/kdevcmakedocumentation.json
+msgctxt "Name"
+msgid "CMake Documentation"
+msgstr "CMake hujjatlari"
+
+#: plugins/cmake/kdevcmakemanager.json
+msgctxt "Name"
+msgid "CMake Project Manager"
+msgstr "CMake loyiha menejeri"
+
+#: plugins/codeutils/kdevcodeutils.json
+msgctxt "Name"
+msgid "Code Utilities"
+msgstr "Kod vositalari"
+
+#: plugins/contextbrowser/kdevcontextbrowser.json
+msgctxt "Name"
+msgid "Code Browser"
+msgstr "Kod brauzeri"
+
+#: plugins/cppcheck/kdevcppcheck.json
+msgctxt "Name"
+msgid "Cppcheck Support"
+msgstr "Cppcheck qöllab-quvvatlaşi"
+
+#: plugins/craft/kdevcraft.json
+msgctxt "Name"
+msgid "Craft runtime"
+msgstr "Craft iş muhiti"
+
+#: plugins/custom-buildsystem/kdevcustombuildsystem.json
+msgctxt "Name"
+msgid "Custom Build System"
+msgstr "Maxsus yiğiş tizimi"
+
+#: plugins/custom-definesandincludes/kdevdefinesandincludesmanager.json
+msgctxt "Name"
+msgid "Custom Defines And Includes Manager"
+msgstr "Maxsus taʼriflar va qöşimalar menejeri"
+
+#: plugins/custommake/kdevcustommakemanager.json
+msgctxt "Name"
+msgid "Custom Makefile Project Manager"
+msgstr "Maxsus Makefile loyiha menejeri"
+
+#: plugins/customscript/kdevcustomscript.json
+msgctxt "Name"
+msgid "Custom Script Formatter Backend"
+msgstr "Maxsus skript formatlaş backendi"
+
+#: plugins/docker/kdevdocker.json
+msgctxt "Name"
+msgid "Docker Support"
+msgstr "Docker qöllab-quvvatlaşi"
+
+#: plugins/documentswitcher/kdevdocumentswitcher.json
+msgctxt "Name"
+msgid "Most-Recently-Used Document Switcher"
+msgstr "Oxirgi işlatilgan hujjatlar almaştirgiçi"
+
+#: plugins/documentview/kdevdocumentview.json
+msgctxt "Name"
+msgid "Document View"
+msgstr "Hujjat körinişi"
+
+#: plugins/execute/kdevexecute.json
+msgctxt "Name"
+msgid "Execute Programs"
+msgstr "Dasturlarni bajariş"
+
+#: plugins/executeplasmoid/kdevexecuteplasmoid.json
+msgctxt "Name"
+msgid "Plasmoid Launcher"
+msgstr "Plazmoid işga tuşiruvçisi"
+
+#: plugins/executescript/kdevexecutescript.json
+msgctxt "Name"
+msgid "Execute Scripts"
+msgstr "Skriptlarni bajariş"
+
+#: plugins/externalscript/kdevexternalscript.json
+msgctxt "Name"
+msgid "External Scripts"
+msgstr "Taşqi skriptlar"
+
+#: plugins/filemanager/kdevfilemanager.json
+msgctxt "Name"
+msgid "KDE File Manager Integration"
+msgstr "KDE fayl menejeri integratsiyasi"
+
+#: plugins/filetemplates/kdevfiletemplates.json
+msgctxt "Name"
+msgid "File Templates Configuration"
+msgstr "Fayl andozalari moslamasi"
+
+#: plugins/flatpak/kdevflatpak.json
+msgctxt "Name"
+msgid "Flatpak Support"
+msgstr "Flatpak qöllab-quvvatlaşi"
+
+#: plugins/gdb/kdevgdb.json
+msgctxt "Name"
+msgid "GDB Support"
+msgstr "GDB qöllab-quvvatlaşi"
+
+#: plugins/genericprojectmanager/kdevgenericmanager.json
+msgctxt "Name"
+msgid "Generic Project Manager"
+msgstr "Umumiy loyiha menejeri"
+
+#: plugins/ghprovider/kdevghprovider.json
+msgctxt "Name"
+msgid "GitHub Provider"
+msgstr "GitHub provayderi"
+
+#: plugins/git/kdevgit.json
+msgctxt "Name"
+msgid "Git Support"
+msgstr "Git qöllab-quvvatlaşi"
+
+#: plugins/grepview/kdevgrepview.json
+msgctxt "Name"
+msgid "Find/Replace In Files"
+msgstr "Fayllarda topiş/almaştiriş"
+
+#: plugins/heaptrack/kdevheaptrack.json
+msgctxt "Name"
+msgid "Heaptrack Support"
+msgstr "Heaptrack qöllab-quvvatlaşi"
+
+#: plugins/konsole/kdevkonsoleview.json
+msgctxt "Name"
+msgid "Konsole Integration"
+msgstr "Konsole integratsiyasi"
+
+#: plugins/lldb/kdevlldb.json
+msgctxt "Name"
+msgid "LLDB Support"
+msgstr "LLDB qöllab-quvvatlaşi"
+
+#: plugins/makebuilder/kdevmakebuilder.json
+msgctxt "Name"
+msgid "Make Project Builder"
+msgstr "Make loyiha yiğuçisi"
+
+#: plugins/manpage/kdevmanpage.json
+msgctxt "Name"
+msgid "Man Pages"
+msgstr "Man sahifalari"
+
+#: plugins/meson/kdevmesonmanager.json
+msgctxt "Name"
+msgid "Meson Project Manager"
+msgstr "Meson loyiha menejeri"
+
+#: plugins/ninjabuilder/kdevninja.json
+msgctxt "Name"
+msgid "Ninja Project Builder"
+msgstr "Ninja loyiha yiğuçisi"
+
+#: plugins/okteta/kdevokteta.json
+msgctxt "Name"
+msgid "Hex Editor"
+msgstr "Hex muharriri"
+
+#: plugins/openwith/kdevopenwith.json
+msgctxt "Name"
+msgid "Open With"
+msgstr "Bilan oçiş"
+
+#: plugins/outlineview/kdevoutlineview.json
+msgctxt "Name"
+msgid "Outline"
+msgstr "Kontur"
+
+#: plugins/patchreview/kdevpatchreview.json
+msgctxt "Name"
+msgid "Patch Review"
+msgstr "Yamoqni körib çiqiş"
+
+#: plugins/perforce/kdevperforce.json
+msgctxt "Name"
+msgid "Perforce Support"
+msgstr "Perforce qöllab-quvvatlaşi"
+
+#: plugins/problemreporter/kdevproblemreporter.json
+msgctxt "Name"
+msgid "Problem Reporter View"
+msgstr "Muammolar hisobotçisi körinişi"
+
+#: plugins/projectfilter/kdevprojectfilter.json
+msgctxt "Name"
+msgid "Project Filter"
+msgstr "Loyiha filtri"
+
+#: plugins/projectmanagerview/kdevprojectmanagerview.json
+msgctxt "Name"
+msgid "Project Manager View"
+msgstr "Loyiha menejeri körinişi"
+
+#: plugins/qmakebuilder/kdevqmakebuilder.json
+msgctxt "Name"
+msgid "QMake Project Builder"
+msgstr "QMake loyiha yiğuçisi"
+
+#: plugins/qmakemanager/kdevqmakemanager.json
+msgctxt "Name"
+msgid "QMake Project Manager"
+msgstr "QMake loyiha menejeri"
+
+#: plugins/qmljs/kdevqmljs.json
+msgctxt "Name"
+msgid "QML Support"
+msgstr "QML qöllab-quvvatlaşi"
+
+#: plugins/qthelp/kdevqthelp.json
+msgctxt "Name"
+msgid "Qt Documentation"
+msgstr "Qt hujjatlari"
+
+#: plugins/quickopen/kdevquickopen.json
+msgctxt "Name"
+msgid "Quick Open"
+msgstr "Tezkor oçiş"
+
+#: plugins/scratchpad/scratchpad.json
+msgctxt "Name"
+msgid "Scratchpad"
+msgstr "Qoralama daftari"
+
+#: plugins/sourceformatter/kdevsourceformatter.json
+msgctxt "Name"
+msgid "Source Formatter"
+msgstr "Manba kodi formatlovçisi"
+
+#: plugins/standardoutputview/kdevstandardoutputview.json
+msgctxt "Name"
+msgid "Output View"
+msgstr "Çiqiş körinişi"
+
+#: plugins/subversion/kdevsubversion.json
+msgctxt "Name"
+msgid "Subversion Support"
+msgstr "Subversion qöllab-quvvatlaşi"
+
+#: plugins/switchtobuddy/kdevswitchtobuddy.json
+msgctxt "Name"
+msgid "Switch to Buddy"
+msgstr "Jufga ötiş"
+
+#: plugins/testview/kdevtestview.json
+msgctxt "Name"
+msgid "Unit Test View"
+msgstr "Birlik testlari körinişi"
+
+#: plugins/vcschangesview/kdevvcschangesview.json
+msgctxt "Name"
+msgid "VCS Integration"
+msgstr "VCS integratsiyasi"
+
+#: plugins/welcomepage/kdevwelcomepage.json
+msgctxt "Name"
+msgid "KDevelop Welcome Page"
+msgstr "KDevelop xuş kelibsiz sahifasi"
+
+#: app/plasma/applet/package/metadata.json
+msgctxt "Description"
+msgid "List and launch KDevelop sessions"
+msgstr "KDevelop seanslari röyxatini çiqariş va işga tuşiriş"
+
+#: app/plasma/runner/kdevelopsessions.json
+msgctxt "Description"
+msgid "Matches KDevelop Sessions"
+msgstr "KDevelop seanslariga mos keladi"
+
+#: plugins/android/kdevandroid.json
+msgctxt "Description"
+msgid "Exposes Android runtimes"
+msgstr "Android iş muhitlarini taqdim etadi"
+
+#: plugins/appwizard/kdevappwizard.json
+msgctxt "Description"
+msgid "Application Wizard"
+msgstr "Ilova ustasi"
+
+#: plugins/astyle/kdevastyle.json
+msgctxt "Description"
+msgid "A plugin for formatting of sourcecode according to a specified set of rules"
+msgstr "Manba kodini belgilangan qoidalar töplamiga muvofiq formatlaş plagini"
+
+#: plugins/bazaar/kdevbazaar.json
+msgctxt "Description"
+msgid "This plugin integrates Bazaar to KDevelop"
+msgstr "Uşbu plagin Bazaar'ni KDevelop'ga integratsiya qiladi"
+
+#: plugins/clang/kdevclangsupport.json
+msgctxt "Description"
+msgid "C/C++ Language Support (Clang-based)"
+msgstr "C/C++ tilini qöllab-quvvatlaş (Clang asosida)"
+
+#: plugins/clangtidy/kdevclangtidy.json
+msgctxt "Description"
+msgid "clang-tidy provides an extensible framework for diagnosing and fixing typical programming errors, like style violations, interface misuse, or bugs that can be deduced via static analysis. https://clang.llvm.org/extra/clang-tidy/"
+msgstr "clang-tidy uslub buzilişlari, interfeysdan notöğri foydalaniş yoki statik tahlil orqali aniqlanişi mumkin bölgan xatolar kabi tipik dasturlaş xatolarini aniqlaş va tuzatiş uçun kengaytiriladigan freymvorkni taqdim etadi. https://clang.llvm.org/extra/clang-tidy/"
+
+#: plugins/classbrowser/kdevclassbrowser.json
+msgctxt "Description"
+msgid "This plugin provides a browsable model of the currently parsed classes and other items."
+msgstr "Uşbu plagin hozir tahlil qilingan sinflar va başqa elementlarning közdan keçiriladigan modelini taqdim etadi."
+
+#: plugins/clazy/kdevclazy.json
+msgctxt "Description"
+msgid "This plugin integrates Clazy to KDevelop"
+msgstr "Uşbu plagin Clazy'ni KDevelop'ga integratsiya qiladi"
+
+#: plugins/cmakebuilder/kdevcmakebuilder.json
+msgctxt "Description"
+msgid "Builds CMake Projects"
+msgstr "CMake loyihalarini yiğadi"
+
+#: plugins/cmake/kdevcmakedocumentation.json
+msgctxt "Description"
+msgid "Allows KDevelop to provide CMake documentation"
+msgstr "KDevelop'ga CMake hujjatlarini taqdim etiş imkonini beradi"
+
+#: plugins/cmake/kdevcmakemanager.json
+msgctxt "Description"
+msgid "Allows KDevelop to manage CMake-based projects"
+msgstr "KDevelop'ga CMake asosidagi loyihalarni boşqariş imkonini beradi"
+
+#: plugins/codeutils/kdevcodeutils.json
+msgctxt "Description"
+msgid "Collection of various utilities that increase productivity while programming."
+msgstr "Dasturlaş vaqtida unumdorlikni oşiradigan turli vositalar töplami."
+
+#: plugins/contextbrowser/kdevcontextbrowser.json
+msgctxt "Description"
+msgid "This plugin shows information about the current language context in a side view, and highlights relevant declarations and uses."
+msgstr "Uşbu plagin yon körinişda joriy til konteksti haqidagi maʼlumotlarni körsatadi hamda tegişli eʼlonlar va foydalanişlarni ajratib körsatadi."
+
+#: plugins/cppcheck/kdevcppcheck.json
+msgctxt "Description"
+msgid "This plugin integrates Cppcheck (static analysis tool) to KDevelop"
+msgstr "Uşbu plagin Cppcheck'ni (statik tahlil vositasi) KDevelop'ga integratsiya qiladi"
+
+#: plugins/craft/kdevcraft.json
+msgctxt "Description"
+msgid "Exposes KDE Craft environment as a runtime"
+msgstr "KDE Craft muhitini iş muhiti sifatida taqdim etadi"
+
+#: plugins/custom-buildsystem/kdevcustombuildsystem.json
+msgctxt "Description"
+msgid "Allows to use custom buildsystems for KDevelop projects"
+msgstr "KDevelop loyihalari uçun maxsus yiğiş tizimlaridan foydalaniş imkonini beradi"
+
+#: plugins/custom-definesandincludes/kdevdefinesandincludesmanager.json
+msgctxt "Description"
+msgid "Configure which macros and include directories/files will be added to the parser during project parsing."
+msgstr "Loyihani tahlil qiliş vaqtida tahlilçiga qaysi makroslar va include jildlari/fayllari qöşilişini sozlaş."
+
+#: plugins/custommake/kdevcustommakemanager.json
+msgctxt "Description"
+msgid "Imports and edits custom make projects"
+msgstr "Maxsus make loyihalarini import qiladi va tahrirlaydi"
+
+#: plugins/customscript/kdevcustomscript.json
+msgctxt "Description"
+msgid "A plugin for formatting C files using custom scripts"
+msgstr "Maxsus skriptlar yordamida C fayllarini formatlaş plagini"
+
+#: plugins/docker/kdevdocker.json
+msgctxt "Description"
+msgid "Exposes Docker runtimes"
+msgstr "Docker iş muhitlarini taqdim etadi"
+
+#: plugins/documentswitcher/kdevdocumentswitcher.json
+msgctxt "Description"
+msgid "A most-recently-used document switcher for KDevPlatform."
+msgstr "KDevPlatform uçun oxirgi işlatilgan hujjatlar almaştirgiçi."
+
+#: plugins/documentview/kdevdocumentview.json
+msgctxt "Description"
+msgid "This plugin displays a graphical view of all documents currently loaded and separates them by mimetype."
+msgstr "Uşbu plagin hozir yuklangan barça hujjatlarning grafik körinişini namoyiş etadi va ularni MIME-turi böyça ajratadi."
+
+#: plugins/execute/kdevexecute.json
+msgctxt "Description"
+msgid "This plugin allows running of programs with no instrumentor, ie. natively by the current host."
+msgstr "Uşbu plagin dasturlarni heç qanday instrumentatorsiz, yaʼni joriy xost tomonidan töğridan-töğri işga tuşiriş imkonini beradi."
+
+#: plugins/executeplasmoid/kdevexecuteplasmoid.json
+msgctxt "Description"
+msgid "Lets you view a plasmoid"
+msgstr "Plazmoidni köriş imkonini beradi"
+
+#: plugins/executescript/kdevexecutescript.json
+msgctxt "Description"
+msgid "This plugin allows running of scripts."
+msgstr "Uşbu plagin skriptlarni işga tuşiriş imkonini beradi."
+
+#: plugins/externalscript/kdevexternalscript.json
+msgctxt "Description"
+msgid "Run external scripts or applications to manipulate the editor contents or do other arbitrary actions."
+msgstr "Muharrir tarkibini boşqariş yoki boşqa ixtiyoriy amallarni bajariş uçun taşqi skriptlar yoki ilovalarni işga tuşiriş."
+
+#: plugins/filemanager/kdevfilemanager.json
+msgctxt "Description"
+msgid "This plugin brings a filemanager to KDevelop."
+msgstr "Uşbu plagin KDevelop'ga fayl menejerini olib keladi."
+
+#: plugins/filetemplates/kdevfiletemplates.json
+msgctxt "Description"
+msgid "Manages templates for source files"
+msgstr "Manba fayllari uçun andozalarni boşqaradi"
+
+#: plugins/flatpak/kdevflatpak.json
+msgctxt "Description"
+msgid "Exposes Flatpak runtimes"
+msgstr "Flatpak iş muhitlarini taqdim etadi"
+
+#: plugins/gdb/kdevgdb.json
+msgctxt "Description"
+msgid "This plugin provides a frontend for GDB, a source-level debugger for C, C++ and more."
+msgstr "Uşbu plagin C, C++ va boşqa tillar uçun manba darajasidagi sozlagiç — GDB uçun grafik interfeysni taqdim etadi."
+
+#: plugins/genericprojectmanager/kdevgenericmanager.json
+msgctxt "Description"
+msgid "Allow KDevelop to manage generic projects"
+msgstr "KDevelop'ga umumiy loyihalarni boşqariş imkonini beradi"
+
+#: plugins/ghprovider/kdevghprovider.json
+msgctxt "Description"
+msgid "This plugin helps to obtain projects from GitHub"
+msgstr "Uşbu plagin GitHub'dan loyihalarni olişga yordam beradi"
+
+#: plugins/git/kdevgit.json
+msgctxt "Description"
+msgid "This plugin integrates Git to KDevelop"
+msgstr "Uşbu plagin Git'ni KDevelop'ga integratsiya qiladi"
+
+#: plugins/grepview/kdevgrepview.json
+msgctxt "Description"
+msgid "Allows fast searching of multiple files using patterns or regular expressions. And allow to replace it too."
+msgstr "Şablonlar yoki muntazam ifodalar yordamida bir neçta fayllarda tez qidiriş va ularni almaştiriş imkonini beradi."
+
+#: plugins/heaptrack/kdevheaptrack.json
+msgctxt "Description"
+msgid "This plugin integrates Heaptrack to KDevelop"
+msgstr "Uşbu plagin Heaptrack'ni KDevelop'ga integratsiya qiladi"
+
+#: plugins/konsole/kdevkonsoleview.json
+msgctxt "Description"
+msgid "This plugin provides KDevelop with an embedded konsole for quick and easy command line access."
+msgstr "Uşbu plagin buyruq satriga tez va oson kiriş uçun KDevelop'ga örnatilgan konsole'ni taqdim etadi."
+
+#: plugins/lldb/kdevlldb.json
+msgctxt "Description"
+msgid "This plugin provides a frontend for LLDB, a next generation, high-performance C/Obj-C/C++ debugger."
+msgstr "Uşbu plagin yangi avlod, yuqori unumdorlikka ega C/Obj-C/C++ sozlagiçi — LLDB uçun grafik interfeysni taqdim etadi."
+
+#: plugins/makebuilder/kdevmakebuilder.json
+msgctxt "Description"
+msgid "KDevelop Make Builder"
+msgstr "KDevelop Make yiğuçisi"
+
+#: plugins/manpage/kdevmanpage.json
+msgctxt "Description"
+msgid "This plugin provides Manual Pages integration"
+msgstr "Uşbu plagin Man sahifalari integratsiyasini taqdim etadi"
+
+#: plugins/meson/kdevmesonmanager.json
+msgctxt "Description"
+msgid "Imports and edits Meson projects"
+msgstr "Meson loyihalarini import qiladi va tahrirlaydi"
+
+#: plugins/ninjabuilder/kdevninja.json
+msgctxt "Description"
+msgid "KDevelop Ninja Builder"
+msgstr "KDevelop Ninja yiğuçisi"
+
+#: plugins/okteta/kdevokteta.json
+msgctxt "Description"
+msgid "Enables viewing and editing of the raw data of files (Okteta-based)"
+msgstr "Fayllarning xom maʼlumotlarini köriş va tahrirlaş imkonini beradi (Okteta asosida)"
+
+#: plugins/openwith/kdevopenwith.json
+msgctxt "Description"
+msgid "This plugin allows one to open files with associated external applications."
+msgstr "Uşbu plagin fayllarni ularga boğlangan taşqi ilovalar bilan oçiş imkonini beradi."
+
+#: plugins/outlineview/kdevoutlineview.json
+msgctxt "Description"
+msgid "This plugin provides a view to show the outline of the currently open document."
+msgstr "Uşbu plagin hozir oçiq hujjatning tuzilmasini körsatiş uçun körinişni taqdim etadi."
+
+#: plugins/patchreview/kdevpatchreview.json
+msgctxt "Description"
+msgid "This plugin allows reviewing patches directly in the editor."
+msgstr "Uşbu plagin yamoqlarni töğridan-töğri muharrirda körib çiqiş imkonini beradi."
+
+#: plugins/perforce/kdevperforce.json
+msgctxt "Description"
+msgid "Provides Integration with Perforce Version Control System"
+msgstr "Perforce versiyalarni boşqariş tizimi bilan integratsiyani taqdim etadi"
+
+#: plugins/problemreporter/kdevproblemreporter.json
+msgctxt "Description"
+msgid "This plugin shows errors in source code."
+msgstr "Uşbu plagin manba kodidagi xatolarni körsatadi."
+
+#: plugins/projectfilter/kdevprojectfilter.json
+msgctxt "Description"
+msgid "Configure which files and folders inside the project folder should be included or excluded."
+msgstr "Loyiha jildi içidagi qaysi fayllar va jildlar kiritilişi yoki çiqarib taşlanişini sozlaş."
+
+#: plugins/projectmanagerview/kdevprojectmanagerview.json
+msgctxt "Description"
+msgid "Lets you manage the project contents."
+msgstr "Loyiha tarkibini boşqariş imkonini beradi."
+
+#: plugins/qmakebuilder/kdevqmakebuilder.json
+msgctxt "Description"
+msgid "Builds QMake Projects"
+msgstr "QMake loyihalarini yiğadi"
+
+#: plugins/qmakemanager/kdevqmakemanager.json
+msgctxt "Description"
+msgid "Imports and edits QMake projects"
+msgstr "QMake loyihalarini import qiladi va tahrirlaydi"
+
+#: plugins/qmljs/kdevqmljs.json
+msgctxt "Description"
+msgid "QML/JS language support (based on qmljs from QtCreator)"
+msgstr "QML/JS tilini qöllab-quvvatlaş (QtCreator'dagi qmljs asosida)"
+
+#: plugins/qthelp/kdevqthelp.json
+msgctxt "Description"
+msgid "This plugin provides QtHelp integration"
+msgstr "Uşbu plagin QtHelp integratsiyasini taqdim etadi"
+
+#: plugins/quickopen/kdevquickopen.json
+msgctxt "Description"
+msgid "This plugin allows quick access to project files and language-items like classes/functions."
+msgstr "Uşbu plagin loyiha fayllariga hamda sinflar/funksiyalar kabi til elementlariga tezkor kiriş imkonini beradi."
+
+#: plugins/scratchpad/scratchpad.json
+msgctxt "Description"
+msgid "Scratchpad lets you quickly run and experiment with code without a full project, and even store todos."
+msgstr "Qoralama daftari töliq loyihasiz kodni tezda işga tuşiriş va tajriba ötkaziş, hatto vazifalarni saqlaş imkonini beradi."
+
+#: plugins/sourceformatter/kdevsourceformatter.json
+msgctxt "Description"
+msgid "Configure which style should be used for formatting of the sourcecode in a project."
+msgstr "Loyihadagi manba kodini formatlaş uçun qaysi uslub işlatilişini sozlaş."
+
+#: plugins/standardoutputview/kdevstandardoutputview.json
+msgctxt "Description"
+msgid "Provides a text output tool view for other plugins to use, to show things like compiler messages."
+msgstr "Boşqa plaginlar kompilyator xabarlari kabi narsalarni körsatişi uçun matnli çiqiş vositasi körinişini taqdim etadi."
+
+#: plugins/subversion/kdevsubversion.json
+msgctxt "Description"
+msgid "This plugin integrates Subversion to KDevelop."
+msgstr "Uşbu plagin Subversion'ni KDevelop'ga integratsiya qiladi."
+
+#: plugins/switchtobuddy/kdevswitchtobuddy.json
+msgctxt "Description"
+msgid "Allows switching between buddy documents like implementation and header file."
+msgstr "Amalga oşiriş va sarlavha fayli kabi juft hujjatlar orasida ötiş imkonini beradi."
+
+#: plugins/testview/kdevtestview.json
+msgctxt "Description"
+msgid "Lets you see and run unit tests."
+msgstr "Birlik testlarini köriş va işga tuşiriş imkonini beradi."
+
+#: plugins/vcschangesview/kdevvcschangesview.json
+msgctxt "Description"
+msgid "This plugin provides integration between the projects and their VCS infrastructure"
+msgstr "Uşbu plagin loyihalar va ularning VCS infratuzilmasi örtaşida integratsiyani taʼminlaydi"
+
+#: plugins/welcomepage/kdevwelcomepage.json
+msgctxt "Description"
+msgid "Provides the welcome page visible in an empty session"
+msgstr "Böş seansda körinadigan xuş kelibsiz sahifasini taqdim etadi"
+
+#: app/plasma/applet/package/metadata.json
+msgctxt "Authors Name"
+msgid "Eike Hein"
+msgstr "Eike Hein"
+
+#: app/plasma/runner/kdevelopsessions.json
+msgctxt "Authors Name"
+msgid "Sebastian Kügler"
+msgstr "Sebastian Kügler"
+
+#: plugins/android/kdevandroid.json plugins/cmake/kdevcmakedocumentation.json
+#: plugins/docker/kdevdocker.json plugins/flatpak/kdevflatpak.json
+#: plugins/qthelp/kdevqthelp.json
+#: plugins/vcschangesview/kdevvcschangesview.json
+msgctxt "Authors Name"
+msgid "Aleix Pol"
+msgstr "Aleix Pol"
+
+#: plugins/appwizard/kdevappwizard.json
+#: plugins/filemanager/kdevfilemanager.json
+#: plugins/filetemplates/kdevfiletemplates.json
+msgctxt "Authors Name"
+msgid "Alexander Dymo"
+msgstr "Alexander Dymo"
+
+#: plugins/astyle/kdevastyle.json
+msgctxt "Authors Name"
+msgid "Cedric Pasteur, Matthias Hölzer-Klüpfel"
+msgstr "Cedric Pasteur, Matthias Hölzer-Klüpfel"
+
+#: plugins/bazaar/kdevbazaar.json
+msgctxt "Authors Name"
+msgid "Maciej Poleski"
+msgstr "Maciej Poleski"
+
+#: plugins/clangtidy/kdevclangtidy.json
+msgctxt "Authors Name"
+msgid "Carlos Nihelton"
+msgstr "Carlos Nihelton"
+
+#: plugins/clangtidy/kdevclangtidy.json plugins/okteta/kdevokteta.json
+msgctxt "Authors Name"
+msgid "Friedrich W. H. Kossebau"
+msgstr "Friedrich W. H. Kossebau"
+
+#: plugins/classbrowser/kdevclassbrowser.json plugins/execute/kdevexecute.json
+#: plugins/problemreporter/kdevproblemreporter.json
+msgctxt "Authors Name"
+msgid "Hamish Rodda"
+msgstr "Hamish Rodda"
+
+#: plugins/clazy/kdevclazy.json plugins/heaptrack/kdevheaptrack.json
+msgctxt "Authors Name"
+msgid "Anton Anikin"
+msgstr "Anton Anikin"
+
+#: plugins/cmake/kdevcmakemanager.json
+msgctxt "Authors Name"
+msgid "Matt Rogers"
+msgstr "Matt Rogers"
+
+#: plugins/contextbrowser/kdevcontextbrowser.json
+#: plugins/customscript/kdevcustomscript.json
+#: plugins/patchreview/kdevpatchreview.json
+#: plugins/quickopen/kdevquickopen.json
+msgctxt "Authors Name"
+msgid "David Nolden"
+msgstr "David Nolden"
+
+#: plugins/cppcheck/kdevcppcheck.json
+msgctxt "Authors Name"
+msgid "Christoph Thielecke"
+msgstr "Christoph Thielecke"
+
+#: plugins/craft/kdevcraft.json
+msgctxt "Authors Name"
+msgid "Gleb Popov"
+msgstr "Gleb Popov"
+
+#: plugins/documentswitcher/kdevdocumentswitcher.json
+#: plugins/openwith/kdevopenwith.json
+msgctxt "Authors Name"
+msgid "Andreas Pakulat"
+msgstr "Andreas Pakulat"
+
+#: plugins/documentview/kdevdocumentview.json
+msgctxt "Authors Name"
+msgid "Adam Treat"
+msgstr "Adam Treat"
+
+#: plugins/executeplasmoid/kdevexecuteplasmoid.json
+msgctxt "Authors Name"
+msgid "Aleix Pol Gonzalez"
+msgstr "Aleix Pol Gonzalez"
+
+#: plugins/executescript/kdevexecutescript.json
+msgctxt "Authors Name"
+msgid "Niko Sams"
+msgstr "Niko Sams"
+
+#: plugins/externalscript/kdevexternalscript.json
+#: plugins/genericprojectmanager/kdevgenericmanager.json
+#: plugins/projectfilter/kdevprojectfilter.json
+msgctxt "Authors Name"
+msgid "Milian Wolff"
+msgstr "Milian Wolff"
+
+#: plugins/ghprovider/kdevghprovider.json
+msgctxt "Authors Name"
+msgid "Miquel Sabaté"
+msgstr "Miquel Sabaté"
+
+#: plugins/git/kdevgit.json
+msgctxt "Authors Name"
+msgid "Evgeniy Ivanov"
+msgstr "Evgeniy Ivanov"
+
+#: plugins/outlineview/kdevoutlineview.json
+msgctxt "Authors Name"
+msgid "Alex Richardson"
+msgstr "Alex Richardson"
+
+#: plugins/perforce/kdevperforce.json
+msgctxt "Authors Name"
+msgid "Morten Danielsen Volden"
+msgstr "Morten Danielsen Volden"
+
+#: plugins/projectmanagerview/kdevprojectmanagerview.json
+msgctxt "Authors Name"
+msgid "Roberto Raggi"
+msgstr "Roberto Raggi"
+
+#: plugins/subversion/kdevsubversion.json
+msgctxt "Authors Name"
+msgid "Dukju Ahn"
+msgstr "Dukju Ahn"
+
+#: plugins/testview/kdevtestview.json
+msgctxt "Authors Name"
+msgid "Miha Čančula"
+msgstr "Miha Čančula"
+

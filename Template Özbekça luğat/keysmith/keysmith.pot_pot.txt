@@ -1,0 +1,93 @@
+Source text - Tarjima text
+Optional account to add, formatted as otpauth:// URI (e.g. from a QR code) - Qöşiş uçun ixtiyoriy hisob, otpauth:// URI formatida (masalan, QR koddan)
+Invalid account - Yaroqsiz hisob
+The account you are trying to add is invalid. You can either quit the app, or continue without adding the account. - Qöşmoqçi bölgan hisobingiz yaroqsiz. Ilovadan çiqişingiz yoki hisobni qöşmasdan davom etişingiz mumkin.
+The account you are trying to add is invalid. Continue without adding the account. - Qöşmoqçi bölgan hisobingiz yaroqsiz. Hisobni qöşmasdan davom eting.
+Details of account: %1 - Hisob tafsilotlari: %1
+Name: - Nomi:
+Issuer: - Beruvçi:
+Mode: - Rejim:
+HOTP - HOTP
+TOTP - TOTP
+Epoch: - Davr:
+Time Step: - Vaqt qadami:
+Offset: - Siljiş:
+Token Length: - Token uzunligi:
+Hash: - Xeş:
+Removing account: %1 - Hisob olib taşlanmoqda: %1
+<p><ul><li>Account name: %1</li><li>Account issuer: %2</li></ul></p><p>Removing this account from Keysmith will not disable two-factor authentication (2FA). Make sure you can still access your account without using Keysmith before proceeding:</p><ul><li>Make sure you have another 2FA app set up for your account, or:</li><li>Make sure you have recovery codes for your account, or:</li><li>Disable two-factor authentication on your account</li></ul> - <p><ul><li>Hisob nomi: %1</li><li>Hisob beruvçisi: %2</li></ul></p><p>Uşbu hisobni Keysmith dan olib taşlaş ikki bosqiçli autentifikatsiyani (2FA) öçirmaydi. Davom etişdan oldin Keysmith dan foydalanmasdan ham hisobingizga kira olişingizga işonç hosil qiling:</p><ul><li>Hisobingiz uçun boşqa 2FA ilovasi sozlanganligiga işonç hosil qiling, yoki:</li><li>Hisobingiz uçun tiklaş kodlari borligiga işonç hosil qiling, yoki:</li><li>Hisobingizda ikki bosqiçli autentifikatsiyani öçiring</li></ul>
+Delete Account - Hisobni öçiriş
+Token copied to clipboard! - Token vaqtinçalık xotiraga nusxalandi!
+Account name: - Hisob nomi:
+Account issuer: - Hisob beruvçisi:
+Accounts - Hisoblar
+Failed to update accounts - Hisoblarni yangilab bölmadi
+Some accounts failed to load. - Baʼzi hisoblarni yuklab bölmadi.
+No accounts added - Heç qanday hisob qöşilmagan
+Add Account - Hisob qöşiş
+Add - Qöşiş
+Import - Import qiliş
+Scan QR Code - QR kodni skanerlaş
+Add new account - Yangi hisob qöşiş
+Cancel - Bekor qiliş
+Quit - Çiqiş
+Add - Qöşiş
+Account type: - Hisob turi:
+Time-based OTP - Vaqtga asoslangan OTP
+Hash-based OTP - Xeşga asoslangan OTP
+Token secret - Token siri
+Secret key: - Maxfiy kalit:
+Details - Tafsilotlar
+HOTP Details: - HOTP tafsilotlari:
+TOTP Details: - TOTP tafsilotlari:
+Continue - Davom ettiriş
+Quit - Çiqiş
+Show details - Tafsilotlarni körsatiş
+Delete account - Hisobni öçiriş
+Counter: - Hisoblagiç:
+Token length: - Token uzunligi:
+Add checksum digit - Nazorat raqamini qöşiş
+Use custom truncation offset - Maxsus qisqartiriş siljişidan foydalaniş
+Truncation offset: - Qisqartiriş siljişi:
+Import Accounts - Hisoblarni import qiliş
+Import format - Import formati
+andOTP Encrypted JSON - andOTP şifrlangan JSON
+andOTP Plain JSON - andOTP oddiy JSON
+Aegis Plain JSON - Aegis oddiy JSON
+FreeOTP URIs - FreeOTP URI lari
+SailOTP manually decrypted JSON - SailOTP qölda dekodlangan JSON
+Backup file: - Zaxira fayli:
+No file selected - Fayl tanlanmagan
+Select file - Faylni tanlaş
+Decryption password - Dekodlaş paroli
+Password: - Parol:
+Import - Import qiliş
+About Keysmith - Keysmith haqida
+Scan a QR code - QR kodni skanerlaş
+Select Camera - Kamerani tanlaş
+Select Camera - Kamerani tanlaş
+Close - Yopiş
+Rename account to add - Qöşiladigan hisob nomini özgartiriş
+Another account with the same name already exists. Please correct the name or issuer for the new account. - Xuddi şu nomdagi boşqa hisob allaqaçon mavjud. Iltimos, yangi hisob uçun nom yoki beruvçini tuzating.
+Cancel - Bekor qiliş
+Add - Qöşiş
+Password - Parol
+Failed to set up your password - Parolingizni sozlab bölmadi
+Choose a password to protect your accounts - Hisoblaringizni himoya qiliş uçun parol tanlang
+New Password: - Yangi parol:
+Verify password: - Parolni tasdiqlang:
+Apply - Qöllaş
+(refresh) - (yangilaş)
+Timer: - Taymer:
+Starting at: - Boşlaniş vaqti:
+Hash algorithm: - Xeş algoritmi:
+SHA-1 - SHA-1
+SHA-256 - SHA-256
+SHA-512 - SHA-512
+Failed to unlock your accounts - Hisoblaringizni qulfdan çiqarib bölmadi
+Please provide the password to unlock your accounts - Hisoblaringizni qulfdan çiqariş uçun parolni kiriting
+Unlock - Qulfdan çiqariş
+Keysmith - Keysmith
+generate two-factor authentication (2FA) tokens - ikki bosqiçli autentifikatsiya (2FA) tokenlarini yaratış
+Keysmith - Keysmith
+© 2019 KDE Community - © 2019 KDE hamjamiyati

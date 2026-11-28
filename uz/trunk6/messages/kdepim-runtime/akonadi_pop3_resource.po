@@ -1,0 +1,761 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: akonadi_pop3_resource\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: accountwidget.cpp:90
+#, kde-format
+msgctxt "Percent value; %p is the value, % is the percent sign"
+msgid "%p%"
+msgstr "%p%"
+
+#: accountwidget.cpp:98
+#, kde-format
+msgid "%v minute"
+msgid_plural "%v minutes"
+msgstr[0] "%v daqiqa"
+msgstr[1] "%v daqiqa"
+
+#: accountwidget.cpp:131
+#, kde-format
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: accountwidget.cpp:138 pop3resource.cpp:46
+#, kde-format
+msgid "POP3 Account"
+msgstr "POP3 hisobi"
+
+#: accountwidget.cpp:211
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Unable to open wallet"
+msgstr "Hamyonni oçib bölmadi"
+
+#: accountwidget.cpp:261
+#, kde-format
+msgid ""
+"The server does not seem to support unique message numbers, but this is a requirement for leaving messages on the server.\n"
+"Since some servers do not correctly announce their capabilities you still have the possibility to turn leaving fetched messages on the server on."
+msgstr ""
+"Server yagona xabar raqamlarini qöllab-quvvatlamaydiganga öxşaydi, ammo bu xabarlarni serverda qoldiriş uçun zarurdir.\n"
+"Baʼzi serverlar öz imkoniyatlarini töğri eʼlon qilmagani sababli sizda olingan xabarlarni serverda qoldirişni yoqiş imkoniyati hali ham mavjud."
+
+#: accountwidget.cpp:276
+#, kde-format
+msgid ""
+"Please note that this feature can cause some POP3 servers that do not support pipelining to send corrupted mail;\n"
+"this is configurable, though, because some servers support pipelining\n"
+"but do not announce their capabilities. To check whether your POP3 server\n"
+"announces pipelining support use the \"Auto Detect\" button at the bottom of the dialog;\n"
+"if your server does not announce it, but you want more speed, then\n"
+"you should do some testing first by sending yourself a batch\n"
+"of mail and downloading it."
+msgstr ""
+"Şuni yodda tutingki, bu funksiya konveyerlaşni (pipelining) qöllab-quvvatlamaydigan baʼzi POP3 serverlarining buzilgan poçta yuborişiga sabab bölişi mumkin;\n"
+"biroq buni sozlaş mumkin, çunki baʼzi serverlar konveyerlaşni qöllab-quvvatlaydi,\n"
+"lekin öz imkoniyatlarini eʼlon qilmaydi. POP3 serveringiz konveyerlaşni\n"
+"qöllab-quvvatlaşini eʼlon qiliş-qilmasligini tekşiriş uçun muloqot oynasining pastki qismidagi \"Avto aniqlaş\" tugmasidan foydalaning;\n"
+"agar serveringiz buni eʼlon qilmasa, lekin siz köproq tezlikni xohlasangiz,\n"
+"avval özingizga bir neçta xat yuborib, ularni yuklab oliş orqali sinov ötkazişingiz kerak."
+
+#: accountwidget.cpp:309
+#, kde-format
+msgid "Please specify a server and port on the General tab first."
+msgstr "Avval Umumiy varaqda server va portni körsating."
+
+#: accountwidget.cpp:342
+#, kde-format
+msgid "Unable to connect to the server, please verify the server address."
+msgstr "Serverga ulanib bölmadi, iltimos server manzilini tekşiring."
+
+#: accountwidget.cpp:386
+#, kde-format
+msgid ""
+"The server does not seem to support pipelining; therefore, this option has been disabled.\n"
+"Since some servers do not correctly announce their capabilities you still have the possibility to turn pipelining on. But please note that this feature can cause some POP servers that do not support pipelining to send corrupt messages. So before using this feature with important mail you should first test it by sending yourself a larger number of test messages which you all download in one go from the POP server."
+msgstr ""
+"Server konveyerlaşni qöllab-quvvatlamaydiganga öxşaydi; şuning uçun uşbu parametr öçirildi.\n"
+"Baʼzi serverlar öz imkoniyatlarini töğri eʼlon qilmagani sababli sizda konveyerlaşni yoqiş imkoniyati hali ham mavjud. Ammo şuni yodda tutingki, bu funksiya konveyerlaşni qöllab-quvvatlamaydigan baʼzi POP serverlarining buzilgan xabarlarni yuborişiga sabab bölişi mumkin. Şuning uçun uşbu funksiyani muhim poçta bilan işlatişdan oldin özingizga köproq sinov xabarlarini yuborib, ularni POP serveridan bir vaqtning özida yuklab oliş orqali sinab körişingiz kerak."
+
+#: accountwidget.cpp:406
+#, kde-format
+msgid ""
+"The server does not seem to support unique message numbers, but this is a requirement for leaving messages on the server; therefore, this option has been disabled.\n"
+"Since some servers do not correctly announce their capabilities you still have the possibility to turn leaving fetched messages on the server on."
+msgstr ""
+"Server yagona xabar raqamlarini qöllab-quvvatlamaydiganga öxşaydi, ammo bu xabarlarni serverda qoldiriş uçun zarurdir; şuning uçun uşbu parametr öçirildi.\n"
+"Baʼzi serverlar öz imkoniyatlarini töğri eʼlon qilmagani sababli sizda olingan xabarlarni serverda qoldirişni yoqiş imkoniyati hali ham mavjud."
+
+#: accountwidget.cpp:438
+#, kde-format
+msgid " day"
+msgid_plural " days"
+msgstr[0] " kun"
+msgstr[1] " kun"
+
+#: accountwidget.cpp:443
+#, kde-format
+msgid " message"
+msgid_plural " messages"
+msgstr[0] " xabar"
+msgstr[1] " xabar"
+
+#: jobs.cpp:146
+#, kde-format
+msgid "Unable to initialize SASL, aborting mail check."
+msgstr "SASL'ni işga tuşirib bölmadi, poçtani tekşiriş töxtatilmoqda."
+
+#: pop3protocol.cpp:189
+#, kde-format
+msgid "The server said: \"%1\""
+msgstr "Server javobi: \"%1\""
+
+#: pop3protocol.cpp:211
+#, kde-format
+msgid "The server terminated the connection."
+msgstr "Server ulanişni uzdi."
+
+#: pop3protocol.cpp:213
+#, kde-format
+msgid ""
+"Invalid response from server:\n"
+"\"%1\""
+msgstr ""
+"Serverdan notöğri javob:\n"
+"\"%1\""
+
+#: pop3protocol.cpp:253 pop3protocol.cpp:257
+#, kde-format
+msgid ""
+"Could not send to server.\n"
+msgstr "Serverga yuborib bölmadi.\n"
+
+#: pop3protocol.cpp:356
+#, kde-format
+msgid ""
+"Login via APOP failed. The server %1 may not support APOP, although it claims to support it, or the password may be wrong.\n"
+"\n"
+"%2"
+msgstr ""
+"APOP orqali kiriş muvaffaqiyatsiz tugadi. %1 serveri APOP'ni qöllab-quvvatlaşini daʼvo qilsa-da, uni qöllab-quvvatlamasligi yoki parol notöğri bölişi mumkin.\n"
+"\n"
+"%2"
+
+#: pop3protocol.cpp:403
+#, kde-format
+msgid "An error occurred during authentication: %1"
+msgstr "Autentifikatsiya vaqtida xatolik yuz berdi: %1"
+
+#: pop3protocol.cpp:498
+#, kde-format
+msgid ""
+"Login via SASL (%1) failed. The server may not support %2, or the password may be wrong.\n"
+"\n"
+"%3"
+msgstr ""
+"SASL (%1) orqali kiriş muvaffaqiyatsiz tugadi. Server %2 ni qöllab-quvvatlamasligi yoki parol notöğri bölişi mumkin.\n"
+"\n"
+"%3"
+
+#: pop3protocol.cpp:509
+#, kde-format
+msgid ""
+"Your POP3 server (%1) does not support SASL.\n"
+"Choose a different authentication method."
+msgstr ""
+"Sizning POP3 serveringiz (%1) SASL'ni qöllab-quvvatlamaydi.\n"
+"Başqa autentifikatsiya usulini tanlang."
+
+#: pop3protocol.cpp:526 pop3protocol.cpp:614
+#, kde-format
+msgid ""
+"Could not login to %1.\n"
+"\n"
+msgstr "%1 ga kirib bölmadi.\n\n"
+
+#: pop3protocol.cpp:534
+#, kde-format
+msgid ""
+"Could not login to %1. The password may be wrong.\n"
+"\n"
+"%2"
+msgstr ""
+"%1 ga kirib bölmadi. Parol notöğri bölişi mumkin.\n"
+"\n"
+"%2"
+
+#: pop3protocol.cpp:566
+#, kde-format
+msgid "SSL/TLS error: %1"
+msgstr "SSL/TLS xatosi: %1"
+
+#: pop3protocol.cpp:596
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: pop3protocol.cpp:615
+#, kde-format
+msgid "The server terminated the connection immediately."
+msgstr "Server ulanişni darhol uzdi."
+
+#: pop3protocol.cpp:616
+#, kde-format
+msgid ""
+"Server does not respond properly:\n"
+"%1\n"
+msgstr "Server töğri javob bermayapti:\n%1\n"
+
+#: pop3protocol.cpp:640
+#, kde-format
+msgid ""
+"Your POP3 server (%1) does not support APOP.\n"
+"Choose a different authentication method."
+msgstr ""
+"Sizning POP3 serveringiz (%1) APOP'ni qöllab-quvvatlamaydi.\n"
+"Başqa autentifikatsiya usulini tanlang."
+
+#: pop3protocol.cpp:650
+#, kde-format
+msgid ""
+"Your POP3 server claims to support TLS but negotiation was unsuccessful.\n"
+"You can disable TLS in the POP account settings dialog."
+msgstr ""
+"Sizning POP3 serveringiz TLS'ni qöllab-quvvatlaşini daʼvo qilmoqda, ammo kelişuv muvaffaqiyatsiz tugadi.\n"
+"POP hisobi sozlamalari muloqot oynasida TLS'ni öçirişingiz mumkin."
+
+#: pop3protocol.cpp:730
+#, kde-format
+msgid "Internal error: missing argument for command %1"
+msgstr "Içki xatolik: %1 buyruği uçun argument yetişmayapti"
+
+#: pop3protocol.cpp:786
+#, kde-format
+msgid "Internal error: missing item"
+msgstr "Içki xatolik: element yetişmayapti"
+
+#: pop3protocol.cpp:811
+#, kde-format
+msgid "Timeout from POP3 server %1"
+msgstr "%1 POP3 serveridan kutiş vaqti tugadi"
+
+#: pop3protocol.cpp:813
+#, kde-format
+msgid "Connection broken from POP3 server %1"
+msgstr "%1 POP3 serveri bilan ulaniş uzildi"
+
+#: pop3protocol.cpp:874
+#, kde-format
+msgid "Error during communication with the POP3 server while trying to download mail: %1"
+msgstr "Poçtani yuklab olişga uriniş vaqtida POP3 serveri bilan aloqa qilişda xatolik: %1"
+
+#: pop3resource.cpp:99
+#, kde-format
+msgid "Mail check aborted."
+msgstr "Poçtani tekşiriş töxtatildi."
+
+#: pop3resource.cpp:106
+#, kde-format
+msgid "Mail check was canceled manually."
+msgstr "Poçtani tekşiriş qölda bekor qilindi."
+
+#: pop3resource.cpp:134
+#, kde-format
+msgid "Please enter the username and password for account '%1'."
+msgstr "'%1' hisobi uçun foydalanuvçi nomi va parolni kiriting."
+
+#: pop3resource.cpp:151
+#, kde-format
+msgid "You are asked here because the password could not be loaded from the wallet."
+msgstr "Parolni hamyondan yuklab bölmagani uçun bu yerda söralmoqda."
+
+#: pop3resource.cpp:168
+#, kde-format
+msgid "Account:"
+msgstr "Hisob:"
+
+#: pop3resource.cpp:185
+#, kde-format
+msgid "No username and password supplied."
+msgstr "Foydalanuvçi nomi va parol berilmagan."
+
+#: pop3resource.cpp:204
+#, kde-format
+msgid "Preparing transmission from \"%1\"."
+msgstr "\"%1\" dan uzatişga tayyorlanmoqda."
+
+#: pop3resource.cpp:225
+#, kde-format
+msgid "Executing precommand."
+msgstr "Oldindan buyruq bajarilmoqda."
+
+#: pop3resource.cpp:250
+#, kde-format
+msgid "You are asked here because the previous login was not successful."
+msgstr "Oldingi kiriş muvaffaqiyatsiz bölmagani uçun bu yerda söralmoqda."
+
+#: pop3resource.cpp:252
+#, kde-format
+msgid "You are asked here because the username you supplied is empty."
+msgstr "Siz kiritgan foydalanuvçi nomi böş bölgani uçun bu yerda söralmoqda."
+
+#: pop3resource.cpp:279
+#, kde-format
+msgid "Fetching mail listing."
+msgstr "Xatlar röyxati olinmoqda."
+
+#: pop3resource.cpp:335
+#, kde-format
+msgid "Saving downloaded messages."
+msgstr "Yuklab olingan xabarlar saqlanmoqda."
+
+#: pop3resource.cpp:353
+#, kde-format
+msgid "Saving password to the wallet."
+msgstr "Parol hamyonga saqlanmoqda."
+
+#: pop3resource.cpp:395
+#, kde-format
+msgid "Error while trying to get the local inbox folder, aborting mail check."
+msgstr "Mahalliy Kiruvçi jildini olişda xatolik, poçtani tekşiriş töxtatilmoqda."
+
+#: pop3resource.cpp:402
+#, kde-format
+msgid "<qt>The folder you deleted was associated with the account <b>%1</b> which delivered mail into it. The folder the account delivers new mail into was reset to the main Inbox folder.</qt>"
+msgstr "<qt>Siz öçirgan jild unga poçta yetkazib beradigan <b>%1</b> hisobi bilan boğlangan edi. Hisob yangi poçtani yetkazib beradigan jild asosiy Kiruvçi jildiga qaytarildi.</qt>"
+
+#: pop3resource.cpp:423
+#, kde-format
+msgid "Error while trying to get the folder for incoming mail, aborting mail check."
+msgstr "Kiruvçi poçta jildini olişda xatolik, poçtani tekşiriş töxtatilmoqda."
+
+#: pop3resource.cpp:436
+#, kde-format
+msgid "Could not find folder for incoming mail, aborting mail check."
+msgstr "Kiruvçi poçta uçun jild topilmadi, poçtani tekşiriş töxtatilmoqda."
+
+#: pop3resource.cpp:447
+#, kde-format
+msgid "Error while executing precommand."
+msgstr "Oldindan buyruqni bajarişda xatolik."
+
+#: pop3resource.cpp:461
+#, kde-format
+msgid "Unable to login to the server \"%1\"."
+msgstr "\"%1\" serveriga kirib bölmadi."
+
+#: pop3resource.cpp:470
+#, kde-format
+msgid "Error while getting the list of messages on the server."
+msgstr "Serverdagi xabarlar röyxatini olişda xatolik."
+
+#: pop3resource.cpp:484
+#, kde-format
+msgid "Error while getting list of unique mail identifiers from the server."
+msgstr "Serverdan yagona xat identifikatorlari röyxatini olişda xatolik."
+
+#: pop3resource.cpp:497
+#, kde-format
+msgid ""
+"Your POP3 server (Account: %1) does not support the UIDL command: this command is required to determine, in a reliable way, which of the mails on the server KMail has already seen before;\n"
+"the feature to leave the mails on the server will therefore not work properly."
+msgstr ""
+"Sizning POP3 serveringiz (Hisob: %1) UIDL buyruğini qöllab-quvvatlamaydi: bu buyruq KMail serverdagi qaysi xatlarni oldin körganligini işonçli aniqlaş uçun zarur;\n"
+"şuning uçun xatlarni serverda qoldiriş funksiyasi töğri işlamaydi."
+
+#: pop3resource.cpp:512
+#, kde-format
+msgid "Error while fetching mails from the server."
+msgstr "Serverdan xatlarni olişda xatolik."
+
+#: pop3resource.cpp:572
+#, kde-format
+msgid "Fetching message %1 of %2 (%3 of %4 KB) for %5 (%6 KB remain on the server)."
+msgstr "%5 uçun %2 tadan %1-xabar olinmoqda (%4 KB dan %3 KB, serverda %6 KB qoldi)."
+
+#: pop3resource.cpp:581
+#, kde-format
+msgid "Fetching message %1 of %2 (%3 of %4 KB) for %5"
+msgstr "%5 uçun %2 tadan %1-xabar olinmoqda (%4 KB dan %3 KB)"
+
+#: pop3resource.cpp:604
+#, kde-format
+msgid "Unable to store downloaded mails."
+msgstr "Yuklab olingan xatlarni saqlab bölmadi."
+
+#: pop3resource.cpp:752
+#, kde-format
+msgid "Failed to delete the messages from the server."
+msgstr "Xabarlarni serverdan öçirib bölmadi."
+
+#: pop3resource.cpp:808
+#, kde-format
+msgid "Finished mail check, no message downloaded."
+msgstr "Poçtani tekşiriş tugadi, heç qanday xabar yuklab olinmadi."
+
+#: pop3resource.cpp:810
+#, kde-format
+msgid "Finished mail check, 1 message downloaded."
+msgid_plural "Finished mail check, %1 messages downloaded."
+msgstr[0] "Poçtani tekşiriş tugadi, 1 ta xabar yuklab olindi."
+msgstr[1] "Poçtani tekşiriş tugadi, %1 ta xabar yuklab olindi."
+
+#: pop3resource.cpp:824
+#, kde-format
+msgid "Unable to complete the mail fetch."
+msgstr "Poçtani olişni yakunlab bölmadi."
+
+#: pop3resource.cpp:958
+#, kde-format
+msgid "Mail check already in progress, unable to start a second check."
+msgstr "Poçtani tekşiriş allaqaçon davom etmoqda, ikkinçi tekşiruvni boşlab bölmaydi."
+
+#: pop3resource.cpp:979
+#, kde-format
+msgid "Ready"
+msgstr "Tayyor"
+
+#: pop3resource.cpp:982
+#, kde-format
+msgid "Mail check aborted after going offline."
+msgstr "Oflayn rejimga ötilgandan söng poçtani tekşiriş töxtatildi."
+
+#: pop3resource.cpp:984
+#, kde-format
+msgid "Offline"
+msgstr "Oflayn"
+
+#. i18n: ectx: property (text), widget (QLabel, titleLabel)
+#: popsettings.ui:35
+#, kde-format
+msgid "Account Type: POP Account"
+msgstr "Hisob turi: POP hisobi"
+
+#. i18n: ectx: attribute (title), widget (QWidget, page1)
+#: popsettings.ui:61
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget_4)
+#: popsettings.ui:67
+#, kde-format
+msgid "Account Information"
+msgstr "Hisob maʼlumotlari"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, label_2)
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, loginEdit)
+#: popsettings.ui:74 popsettings.ui:130
+#, kde-format
+msgid "Your Internet Service Provider gave you a <em>user name</em> which is used to authenticate you with their servers. It usually is the first part of your email address (the part before <em>@</em>)."
+msgstr "Internet-provayderingiz sizga öz serverlarida autentifikatsiya qiliş uçun işlatiladigan <em>foydalanuvçi nomi</em> bergan. Bu odatda elektron poçta manzilingizning birinçi qismi (<em>@</em> belgisidan oldingi qism)."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: popsettings.ui:77
+#, kde-format
+msgid "Account &name:"
+msgstr "Hisob &nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, nameEdit)
+#: popsettings.ui:87
+#, kde-format
+msgid "Name displayed in the list of accounts"
+msgstr "Hisoblar röyxatida körsatiladigan nom"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, nameEdit)
+#: popsettings.ui:90
+#, kde-format
+msgid "Account name: This defines the name displayed in the account list."
+msgstr "Hisob nomi: Bu hisoblar röyxatida körsatiladigan nomni belgilaydi."
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: popsettings.ui:97
+#, kde-format
+msgid "Incoming &mail server:"
+msgstr "Kiruvçi &poçta serveri:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, hostEdit)
+#: popsettings.ui:107
+#, kde-format
+msgid "Address of the mail POP3 server"
+msgstr "POP3 poçta serveri manzili"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, hostEdit)
+#: popsettings.ui:110
+#, kde-format
+msgid "The address of the POP3 server, e.g. pop3.yourprovider.org. You should get this address from your mail provider."
+msgstr "POP3 serveri manzili, masalan pop3.provayder.org. Bu manzilni poçta provayderingizdan olişingiz kerak."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: popsettings.ui:117
+#, kde-format
+msgid "Use&rname:"
+msgstr "Foyda&lanuvçi nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, loginEdit)
+#: popsettings.ui:127
+#, kde-format
+msgid "The username that identifies you against the mail server"
+msgstr "Sizni poçta serverida taniydigan foydalanuvçi nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, passwordLabel)
+#: popsettings.ui:137
+#, kde-format
+msgid "P&assword:"
+msgstr "P&arol:"
+
+#. i18n: ectx: property (toolTip), widget (KPasswordLineEdit, passwordEdit)
+#: popsettings.ui:147
+#, kde-format
+msgid "Password for access to the mail server"
+msgstr "Poçta serveriga kiriş uçun parol"
+
+#. i18n: ectx: property (whatsThis), widget (KPasswordLineEdit, passwordEdit)
+#: popsettings.ui:150
+#, kde-format
+msgid "Password: The password given to you by your mail provider."
+msgstr "Parol: Poçta provayderingiz tomonidan sizga berilgan parol."
+
+#. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget_5)
+#: popsettings.ui:157
+#, kde-format
+msgid "Mail Checking Options"
+msgstr "Poçtani tekşiriş parametrlari"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, intervalCheck)
+#: popsettings.ui:164
+#, kde-format
+msgid "If active, the POP3 account will be checked for new mail every x minutes"
+msgstr "Agar faol bölsa, POP3 hisobida yangi xatlar har x daqiqada tekşiriladi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, intervalCheck)
+#: popsettings.ui:167
+#, kde-format
+msgid "Enable &interval mail checking"
+msgstr "&Davriy poçta tekşiruvini yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, intervalLabel)
+#: popsettings.ui:174
+#, kde-format
+msgid "Check mail interval:"
+msgstr "Poçtani tekşiriş oraliği:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, page2)
+#: popsettings.ui:211
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
+#: popsettings.ui:217
+#, kde-format
+msgid "POP Settings"
+msgstr "POP sozlamalari"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, leaveOnServerCheck)
+#: popsettings.ui:239
+#, kde-format
+msgid "If checked the message is not deleted from the mail server"
+msgstr "Agar belgilansa, xabar poçta serveridan öçirilmaydi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, leaveOnServerCheck)
+#: popsettings.ui:242
+#, kde-format
+msgid "Check this option if you want to fetch only copies of the mails and leave the original mails on the server."
+msgstr "Agar faqat xatlarning nusxalarini olişni va asl xatlarni serverda qoldirişni xohlasangiz, uşbu parametrni belgilang."
+
+#. i18n: ectx: property (text), widget (QCheckBox, leaveOnServerCheck)
+#: popsettings.ui:245
+#, kde-format
+msgid "Lea&ve fetched messages on the server"
+msgstr "Olingan xabarlarni serverda &qoldiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, leaveOnServerDaysCheck)
+#: popsettings.ui:258
+#, kde-format
+msgid "The original message is deleted from the server after x days"
+msgstr "Asl xabar x kundan keyin serverdan öçiriladi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, leaveOnServerDaysCheck)
+#: popsettings.ui:261
+#, kde-format
+msgid "Days to leave messages on the server:"
+msgstr "Xabarlarni serverda qoldiriş kunlari:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, leaveOnServerCountCheck)
+#: popsettings.ui:284
+#, kde-format
+msgid "Only the x most recent messages are kept on the server"
+msgstr "Serverda faqat eng sönggi x ta xabar saqlanadi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, leaveOnServerCountCheck)
+#: popsettings.ui:287
+#, kde-format
+msgid "Check this option if you want to only keep the x most recent messages on the server and delete all older."
+msgstr "Agar serverda faqat eng sönggi x ta xabarni saqlab, barça eskilarini öçirişni xohlasangiz, uşbu parametrni belgilang."
+
+#. i18n: ectx: property (text), widget (QCheckBox, leaveOnServerCountCheck)
+#: popsettings.ui:290
+#, kde-format
+msgid "Number of messages to keep:"
+msgstr "Saqlanadigan xabarlar soni:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, leaveOnServerSizeCheck)
+#: popsettings.ui:313
+#, kde-format
+msgid "Keep most recent messages within the quota and delete oldest"
+msgstr "Kvota doirasida eng sönggi xabarlarni saqlaş va eng eskilarini öçiriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, leaveOnServerSizeCheck)
+#: popsettings.ui:316
+#, kde-format
+msgid "If active, most recent messages are kept until the quota is reached and oldest messages are deleted."
+msgstr "Agar faol bölsa, kvotaga yetgunça eng sönggi xabarlar saqlanadi va eng eski xabarlar öçiriladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, leaveOnServerSizeCheck)
+#: popsettings.ui:319
+#, kde-format
+msgid "Maximum megabytes to keep:"
+msgstr "Saqlanadigan maksimal megabaytlar:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, leaveOnServerSizeSpin)
+#: popsettings.ui:329
+#, kde-format
+msgid " MB"
+msgstr " MB"
+
+#. i18n: ectx: property (text), widget (QCheckBox, usePipeliningCheck)
+#: popsettings.ui:345
+#, kde-format
+msgid "&Use pipelining for faster mail download"
+msgstr "Poçtani tezroq yuklab oliş uçun &konveyerlaşdan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: popsettings.ui:365
+#, kde-format
+msgid "Destination folder:"
+msgstr "Manzil jild:"
+
+#. i18n: ectx: property (text), widget (QLabel, preCommandLabel)
+#: popsettings.ui:375
+#, kde-format
+msgid "Pre-com&mand:"
+msgstr "Oldindan &buyruq:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, precommand)
+#: popsettings.ui:391
+#, kde-format
+msgid "Command that is executed before checking mail"
+msgstr "Poçtani tekşirişdan oldin bajariladigan buyruq"
+
+#. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget_2)
+#: popsettings.ui:403
+#, kde-format
+msgid "Connection Settings"
+msgstr "Ulaniş sozlamalari"
+
+#. i18n: ectx: property (text), widget (QPushButton, checkCapabilities)
+#: popsettings.ui:417
+#, kde-format
+msgid "Auto Detect"
+msgstr "Avtomatik aniqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: popsettings.ui:424
+#, kde-format
+msgid "Encryption:"
+msgstr "Şifrlaş:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, encryptionNone)
+#: popsettings.ui:433
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#. i18n: ectx: property (text), widget (QRadioButton, encryptionSSL)
+#: popsettings.ui:443
+#, kde-format
+msgid "SSL/TLS"
+msgstr "SSL/TLS"
+
+#. i18n: ectx: property (text), widget (QRadioButton, encryptionTLS)
+#: popsettings.ui:450
+#, kde-format
+msgid "STA&RTTLS"
+msgstr "STA&RTTLS"
+
+#. i18n: ectx: property (text), widget (QLabel, imapInfo)
+#: popsettings.ui:465
+#, kde-format
+msgid ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Noto Sans'; font-size:10pt; font-weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Sans Serif'; font-weight:600;\">SSL/TLS</span><span style=\" font-family:'Sans Serif';\"> is safe POP over port 995;</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Sans Serif'; font-weight:600;\">STARTTLS</span><span style=\" font-family:'Sans Serif';\"> will operate on port 110 and switch to a secure connection directly after connecting;</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Sans Serif'; font-weight:600;\">None</span><span style=\" font-family:'Sans Serif';\"> will connect to port 110 but not switch to a secure connection. This setting is not recommended.</span></p></body></html>"
+msgstr ""
+"<!DOCTYPE HTML PUBLIC \"-//W3C//DTD HTML 4.0//EN\" \"http://www.w3.org/TR/REC-html40/strict.dtd\">\n"
+"<html><head><meta name=\"qrichtext\" content=\"1\" /><style type=\"text/css\">\n"
+"p, li { white-space: pre-wrap; }\n"
+"</style></head><body style=\" font-family:'Noto Sans'; font-size:10pt; font-weight:400; font-style:normal;\">\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Sans Serif'; font-weight:600;\">SSL/TLS</span><span style=\" font-family:'Sans Serif';\"> — 995-port orqali xavfsiz POP;</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Sans Serif'; font-weight:600;\">STARTTLS</span><span style=\" font-family:'Sans Serif';\"> — 110-portda işlaydi va ulangandan söng darhol xavfsiz ulanişga ötadi;</span></p>\n"
+"<p style=\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\"><span style=\" font-family:'Sans Serif'; font-weight:600;\">Yöq</span><span style=\" font-family:'Sans Serif';\"> — 110-portga ulanadi, ammo xavfsiz ulanişga ötmaydi. Bu sozlama tavsiya etilmaydi.</span></p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: popsettings.ui:472
+#, kde-format
+msgid "Port:"
+msgstr "Port:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: popsettings.ui:492
+#, kde-format
+msgid "Authentication:"
+msgstr "Autentifikatsiya:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, proxyCheck)
+#: popsettings.ui:502
+#, kde-format
+msgid "If checked, the system proxy settings will be used to connect to the mail server."
+msgstr "Agar belgilansa, poçta serveriga ulaniş uçun tizim proksi sozlamalari işlatiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, proxyCheck)
+#: popsettings.ui:505
+#, kde-format
+msgid "Connect using the system proxy settings"
+msgstr "Tizim proksi sozlamalari orqali ulaniş"
+
+#. i18n: ectx: label, entry (authenticationMethod), group (General)
+#: settings.kcfg:30
+#, kde-format
+msgid "Defines the authentication type to use"
+msgstr "Işlatiladigan autentifikatsiya turini belgilaydi"
+
+#. i18n: ectx: label, entry (ActivitiesEnabled), group (Activities)
+#: settings.kcfg:103
+#, kde-format
+msgid "Whether the activities support of the agent is enabled"
+msgstr "Agentning faoliyatlarni qöllab-quvvatlaşi yoqilganligi"
+
+#. i18n: ectx: label, entry (Activities), group (Activities)
+#: settings.kcfg:107
+#, kde-format
+msgid "The activities of the agent"
+msgstr "Agent faoliyatlari"

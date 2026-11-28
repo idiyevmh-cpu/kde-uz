@@ -1,0 +1,119 @@
+Source text - Tarjima text
+Find Files/Folders - Fayl va jildlarni topiş
+Idle. - Kutmoqda.
+0 items found - 0 ta element topildi
+Searching... - Qidirilmoqda...
+Canceled. - Bekor qilindi.
+Error. - Xato.
+Please specify an absolute path in the "Look in" box. - Iltimos, «Qayerda qidiriş» maydonida mutlaq yölni körsating.
+Could not find the specified folder. - Körsatilgan jildni topib bölmadi.
+one item found - bitta element topildi
+Read-write - Öqiş-yoziş
+Read-only - Faqat öqiş
+Write-only - Faqat yoziş
+Inaccessible - Kiriş imkonsiz
+Name - Nomi
+In Subfolder - Quyi jildda
+Size - Hajmi
+Modified - Özgartirilgan
+Permissions - Ruxsatlar
+First Matching Line - Birinçi mos satr
+Copy Location - Joylaşuvni nusxalaş
+This will copy the path of the first selected item into the clipboard. - Bu birinçi tanlangan elementning yölini vaqtinçalık xotiraga nusxalaydi.
+&Open containing folder(s) - Saqlovçi &jild(lar)ni oçiş
+&Delete - &Öçiriş
+&Move to Trash - &Savatçaga ötkaziş
+Properties - Xususiyatlar
+Save Results As - Natijalarni boşqa nom bilan saqlaş
+Unable to save results. - Natijalarni saqlab bölmadi.
+KFind Results File - KFind natijalari fayli
+Results were saved to: %1 - Natijalar şu yerga saqlandi: %1
+&Named: - &Nomi:
+You can use wildcard matching and ";" for separating multiple names - Bir neçta nomlarni ajratiş uçun şablon belgilari va «;» dan foydalanişingiz mumkin
+Look &in: - Qayerda &qidiriş:
+Include &subfolders - &Quyi jildlarni ham qamrab oliş
+Case s&ensitive search - &Registrni hisobga olgan qidiruv
+&Browse... - &Körsatiş...
+&Use files index - Fayllar &indeksidan foydalaniş
+Show &hidden files - &Yaşirin fayllarni körsatiş
+<qt>Enter the filename you are looking for. <br />Alternatives may be separated by a semicolon ";".<br /><br />The filename may contain the following special characters:<ul><li><b>?</b> matches any single character</li><li><b>*</b> matches zero or more of any characters</li><li><b>[...]</b> matches any of the characters between the braces</li></ul><br />Example searches:<ul><li><b>*.kwd;*.txt</b> finds all files ending with .kwd or .txt</li><li><b>go[dt]</b> finds god and got</li><li><b>Hel?o</b> finds all files that start with "Hel" and end with "o", having one character in between</li><li><b>My Document.kwd</b> finds a file of exactly that name</li></ul></qt> - <qt>Qidirayotgan fayl nomini kiriting. <br />Muqobil variantlarni nuqtali vergul «;» bilan ajratiş mumkin.<br /><br />Fayl nomida quyidagi maxsus belgilar bölişi mumkin:<ul><li><b>?</b> har qanday bitta belgiga mos keladi</li><li><b>*</b> nol yoki undan ortiq har qanday belgilarga mos keladi</li><li><b>[...]</b> qavslar orasidagi har qanday belgilardan biriga mos keladi</li></ul><br />Qidiruv misollari:<ul><li><b>*.kwd;*.txt</b> .kwd yoki .txt bilan tugaydigan barça fayllarni topadi</li><li><b>go[dt]</b> god va got ni topadi</li><li><b>Hel?o</b> «Hel» bilan boşlanib «o» bilan tugaydigan va orasida bitta belgi bölgan barça fayllarni topadi</li><li><b>My Document.kwd</b> aynan şu nomdagi faylni topadi</li></ul></qt>
+<qt>This lets you use the files' index created by the <i>slocate</i> package to speed-up the search; remember to update the index from time to time (using <i>updatedb</i>).</qt> - <qt>Bu qidiruvni tezlaştiriş uçun <i>slocate</i> paketi tomonidan yaratilgan fayllar indeksidan foydalaniş imkonini beradi; indeksni vaqti-vaqti bilan yangilab turişni unutmang (<i>updatedb</i> yordamida).</qt>
+Find all files created or &modified: - Yaratilgan yoki &özgartirilgan barça fayllarni topiş:
+&between - &orasida
+and - va
+File &size is: - Fayl &hajmi:
+Files owned by &user: - Fayl egasi (&foydalanuvçi):
+Owned by &group: - &Guruhga tegişli:
+(none) - (yöq)
+At Least - Kamida
+At Most - Köpi bilan
+Equal To - Teng
+Byte - Bayt
+KiB - KiB
+MiB - MiB
+GiB - GiB
+File &type: - Fayl &turi:
+C&ontaining text: - Tarkibida &matn bor:
+<qt>If specified, only files that contain this text are found. Note that not all file types from the list above are supported. Please refer to the documentation for a list of supported file types.</qt> - <qt>Agar körsatilsa, faqat uşbu matnni öz içiga olgan fayllar topiladi. Eʼtibor bering, yuqoridagi röyxatdagi barça fayl turlari ham qöllab-quvvatlanmaydi. Qöllab-quvvatlanadigan fayl turlari röyxati uçun hujjatlarga qarang.</qt>
+Case s&ensitive - &Registrga sezgir
+Include &binary files - &Ikkilik fayllarni ham qamrab oliş
+<qt>This lets you search in any type of file, even those that usually do not contain text (for example program files and images).</qt> - <qt>Bu har qanday turdagi faylda, hatto odatda matnni öz içiga olmaydigan fayllarda ham (masalan, dastur fayllari va rasmlar) qidiriş imkonini beradi.</qt>
+fo&r: - &uçun:
+Search &metainfo sections: - &Metamaʼlumot bölimlarida qidiriş:
+All Files & Folders - Barça fayllar va jildlar
+Files - Fayllar
+Folders - Jildlar
+Symbolic Links - Ramziy havolalar
+Special Files (Sockets, Device Files, ...) - Maxsus fayllar (soketlar, qurilma fayllari, ...)
+Executable Files - Bajariladigan fayllar
+SUID Executable Files - SUID bajariladigan fayllar
+All Images - Barça rasmlar
+All Video - Barça videolar
+All Sounds - Barça tovuşlar
+Name/&Location - Nomi/&Joylaşuvi
+C&ontents - &Tarkibi
+&Properties - &Xususiyatlar
+<qt>Search within files' specific comments/metainfo<br />These are some examples:<br /><ul><li><b>Audio files (mp3...)</b> Search in id3 tag for a title, an album</li><li><b>Images (png...)</b> Search images with a special resolution, comment...</li></ul></qt> - <qt>Fayllarning maxsus izohlari/metamaʼlumotlari içida qidiriş<br />Baʼzi misollar:<br /><ul><li><b>Audio fayllar (mp3...)</b> id3 tegidan sarlavha, albomni qidiriş</li><li><b>Rasmlar (png...)</b> Maxsus ruxsat, izohli rasmlarni qidiriş...</li></ul></qt>
+<qt>If specified, search only in this field<br /><ul><li><b>Audio files (mp3...)</b> This can be Title, Album...</li><li><b>Images (png...)</b> Search only in Resolution, Bitdepth...</li></ul></qt> - <qt>Agar körsatilsa, faqat uşbu maydonda qidiriş<br /><ul><li><b>Audio fayllar (mp3...)</b> Bu Sarlavha, Albom bölişi mumkin...</li><li><b>Rasmlar (png...)</b> Faqat Ruxsat, Rang çuqurligida qidiriş...</li></ul></qt>
+Unable to search within a period which is less than a minute. - Bir daqiqadan kam bölgan davr içida qidirib bölmaydi.
+The date is not valid. - Sana yaroqsiz.
+Invalid date range. - Yaroqsiz sana oraliği.
+Unable to search dates in the future. - Kelajakdagi sanalarni qidirib bölmaydi.
+Size is too big. Set maximum size value? - Hajm juda katta. Maksimal hajm qiymati örnatilsinmi?
+Error - Xato
+Set - Örnatiş
+Do Not Set - Örnatmaslik
+&during the previous - &oldingi davomida
+minute - daqiqa
+hour - soat
+day - kun
+month - oy
+year - yil
+Error while using locate - locate dan foydalanişda xatolik
+KFind - KFind
+KDE file find utility - KDE fayl qidiriş vositasi
+(c) 1998-2021, The KDE Developers - (c) 1998-2021, KDE işlab çiqaruvçilari
+Kai Uwe Broulik - Kai Uwe Broulik
+Current Maintainer - Joriy qöllab-quvvatlovçi
+Eric Coquelle - Eric Coquelle
+Former Maintainer - Sobiq qöllab-quvvatlovçi
+Mark W. Webb - Mark W. Webb
+Developer - İşlab çiqaruvçi
+Beppe Grimaldi - Beppe Grimaldi
+UI Design & more search options - UI dizayni va qöşimça qidiruv parametrlari
+Martin Hartig - Martin Hartig
+Stephan Kulow - Stephan Kulow
+Mario Weilguni - Mario Weilguni
+Alex Zepeda - Alex Zepeda
+Miroslav Flídr - Miroslav Flídr
+Harri Porten - Harri Porten
+Dima Rogozin - Dima Rogozin
+Carsten Pfeiffer - Carsten Pfeiffer
+Hans Petter Bieker - Hans Petter Bieker
+Waldo Bastian - Waldo Bastian
+UI Design - UI dizayni
+Alexander Neundorf - Alexander Neundorf
+Clarence Dang - Clarence Dang
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Path(s) to search - Qidiriş uçun yöl(lar)

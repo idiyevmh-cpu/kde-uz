@@ -1,0 +1,128 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Round: - Raund:
+Score: - Hisob:
+Enemies: - Duşmanlar:
+Energy: - Energiya:
+Round complete. - Raund yakunlandi.
+Board is full.\nResetting enemy counts. - Taxta töla.\nDuşmanlar soni qayta tiklanmoqda.
+New game. - Yangi öyin.
+Game over. - Öyin tugadi.
+The action performed on a middle-click - Örta tugma bosilganda bajariladigan amal
+Selects the action performed when middle-clicking on the main game area. If a middle mouse button is not available, this action can be performed by left- and right-clicking simultaneously or by left-clicking while holding the control key. - Asosiy öyin maydoniga örta tugma bilan bosilganda bajariladigan amalni tanlaydi. Agar siçqonçaning örta tugmasi mavjud bölmasa, bu amalni çap va öng tugmalarni bir vaqtda bosiş yoki Ctrl tugmasini bosib turib çap tugmani bosiş orqali bajariş mumkin.
+The action performed on a right-click - Öng tugma bosilganda bajariladigan amal
+Selects the action performed when right-clicking on the main game area. - Asosiy öyin maydoniga öng tugma bilan bosilganda bajariladigan amalni tanlaydi.
+The speed used to display animations - Animatsiyalarni körsatiş tezligi
+Adjusts the speed at which the in game animations are displayed. - Öyin içidagi animatsiyalar körsatiliş tezligini sozlaydi.
+Prevent the player from making fatal moves - Öyinçining halokatli yurişlar qilişining oldini oliş
+If checked, the game will ignore any move that would result in the immediate death of the hero (other than random teleports and waiting out the round). - Agar belgilansa, öyin qahramonning darhol ölimiga olib keladigan har qanday yurişni eʼtiborsiz qoldiradi (tasodifiy teleportlar va raundni kutib ötişdan taşqari).
+The selected set of game rules - Tanlangan öyin qoidalari töplami
+Selects the set of game rules to be used in the next game. - Keyingi öyinda işlatiladigan öyin qoidalari töplamini tanlaydi.
+Move - Yuriş
+Main Toolbar - Asosiy asboblar paneli
+Killbots - Killbots
+A KDE game of killer robots and teleportation. - Qotil robotlar va teleportatsiya haqidagi KDE öyini.
+© 2006-2009, Parker Coates - © 2006-2009, Parker Coates
+Parker Coates - Parker Coates
+Developer - İşlab çiqaruvçi
+Mark Rae - Mark Rae
+Author of Gnome Robots. Invented safe teleports, pushing junkheaps and fast robots. - Gnome Robots muallifi. Xavfsiz teleportlar, axlat uyumlarini suriş va tezkor robotlarni ixtiro qilgan.
+This is the main game area used to interact with Killbots. It shows the current state of the game grid and allows one to control the hero using the mouse. It also displays certain statistics about the game in progress. - Bu Killbots bilan özaro aloqa qiliş uçun işlatiladigan asosiy öyin maydoni. U öyin törining joriy holatini körsatadi va siçqonça yordamida qahramonni boşqariş imkonini beradi. Şuningdek, davom etayotgan öyin haqida maʼlum statistikani ham körsatadi.
+General - Umumiy
+Configure general settings - Umumiy sozlamalarni sozlaş
+Game Type - Öyin turi
+Select a game type - Öyin turini tanlang
+Appearance - Köriniş
+Select a graphical theme - Grafik mavzuni tanlang
+A new game type has been selected, but there is already a game in progress. - Yangi öyin turi tanlandi, biroq allaqaçon öyin davom etmoqda.
+Game Type Changed - Öyin turi özgartirildi
+Continue Current Game - Joriy öyinni davom ettiriş
+Start a New Game - Yangi öyin boşlaş
+Round - Raund
+Teleport Safely - Xavfsiz teleport
+T - T
+Teleport to a safe location - Xavfsiz joyga teleportatsiya
+Teleport - Teleport
+R - R
+Teleport to a random location - Tasodifiy joyga teleportatsiya
+Teleport (Safely if Possible) - Teleport (iloji bölsa xavfsiz)
+Space - Böş joy
+Teleport safely if that action is enabled, otherwise teleport randomly - Agar uşbu amal yoqilgan bölsa xavfsiz teleportatsiya qiladi, aks holda tasodifiy teleportatsiya qiladi
+Vaporizer - Buğlatgiç
+F - F
+Destroy all enemies in neighboring cells - Qöşni kataklardagi barça duşmanlarni yöq qiliş
+Wait Out Round - Raundni kutib ötiş
+V - V
+Risk remaining in place until the end of the round for bonuses - Bonuslar uçun raund oxirigaça joyida qolişga tavakkal qiliş
+Move Up and Left - Yuqoriga va çapga yuriş
+Q - Q
+Move Up - Yuqoriga yuriş
+W - W
+Move Up and Right - Yuqoriga va öngga yuriş
+E - E
+Move Left - Çapga yuriş
+A - A
+Stand Still - Joyida turiş
+S - S
+Move Right - Öngga yuriş
+D - D
+Move Down and Left - Pastga va çapga yuriş
+Z - Z
+Move Down - Pastga yuriş
+X - X
+Move Down and Right - Pastga va öngga yuriş
+C - C
+Nothing - Heç narsa
+Step - Qadam
+Repeated Step - Takroriy qadam
+Slow - Sekin
+Fast - Tez
+Instant - Bir zumda
+Animation &speed: - Animatsiya &tezligi:
+Prevent &unsafe moves - &Xavfli yurişlarning oldini oliş
+&Middle-click action: - &Örta tugma amali:
+&Right-click action: - &Öng tugma amali:
+Number of rows in game grid - Öyin töridagi qatorlar soni
+Number of columns in game grid - Öyin töridagi ustunlar soni
+Number of regular enemies in first round - Birinçi raunddagi oddiy duşmanlar soni
+Number of regular enemies added in each new round - Har bir yangi raundda qöşiladigan oddiy duşmanlar soni
+Number of fast enemies in first round - Birinçi raunddagi tezkor duşmanlar soni
+Number of fast enemies added in each new round - Har bir yangi raundda qöşiladigan tezkor duşmanlar soni
+Fast enemies will skip their extra turn to avoid collisions with other robots - Tezkor duşmanlar boşqa robotlar bilan töqnaşuvdan qoçiş uçun qöşimça navbatlarini ötkazib yuboradi
+Player can accumulate energy - Öyinçi energiya töplaşi mumkin
+Energy at start of first round - Birinçi raund boşidagi energiya
+Energy awarded for completing a round - Raundni tugallaş uçun beriladigan energiya
+Maximum energy cap in first round - Birinçi raunddagi maksimal energiya çegarasi
+Increase in maximum energy cap for each new round - Har bir yangi raund uçun maksimal energiya çegarasining ortişi
+Player can perform safe teleports - Öyinçi xavfsiz teleportatsiyalarni amalga oşirişi mumkin
+The cost of performing a safe teleport - Xavfsiz teleportatsiyani amalga oşiriş narxi
+Player can use vaporizer - Öyinçi buğlatgiçdan foydalanişi mumkin
+Cost of using vaporizer - Buğlatgiçdan foydalaniş narxi
+Number of junkheaps that can be pushed at once - Bir vaqtda surilişi mumkin bölgan axlat uyumlari soni
+Player can destroy enemies with a pushed junkheap - Öyinçi surilgan axlat uyumi bilan duşmanlarni yöq qilişi mumkin
+Junkheaps placed on grid at start of first round - Birinçi raund boşida törga joylaştirilgan axlat uyumlari
+Junkheaps added to the grid for each new round - Har bir yangi raund uçun törga qöşiladigan axlat uyumlari
+Points awarded for each regular enemy destroyed - Yöq qilingan har bir oddiy duşman uçun beriladigan oçkolar
+Points awarded for each fast enemy destroyed - Yöq qilingan har bir tezkor duşman uçun beriladigan oçkolar
+Points awarded for each enemy destroyed while waiting out the round - Raundni kutib ötiş paytida yöq qilingan har bir duşman uçun beriladigan oçkolar
+Energy awarded for each enemy destroyed while waiting out the round - Raundni kutib ötiş paytida yöq qilingan har bir duşman uçun beriladigan energiya
+Points awarded for each enemy destroyed with a pushed junkheap - Surilgan axlat uyumi bilan yöq qilingan har bir duşman uçun beriladigan oçkolar
+Energy awarded for each enemy destroyed with a pushed junkheap - Surilgan axlat uyumi bilan yöq qilingan har bir duşman uçun beriladigan energiya
+Points awarded for each energy awarded above maximum energy cap - Maksimal energiya çegarasidan yuqori berilgan har bir energiya uçun beriladigan oçkolar
+None - Yöq
+One - Bitta
+Many - Köp
+%1: - %1:
+Yes - Ha
+No - Yöq
+Details of %1 Game Type - %1 öyin turi tafsilotlari
+A list of the Killbots rulesets installed on this computer. - Uşbu kompyuterda örnatilgan Killbots qoidalar töplamlari röyxati.
+Game Type Details - Öyin turi tafsilotlari
+Lists information on the currently selected game type. - Hozirda tanlangan öyin turi haqidagi maʼlumotlarni röyxatlaydi.
+Author: - Muallif:
+Contact: - Aloqa:
+Description: - Tavsifi:
+Details… - Tafsilotlar…
+Show the detailed parameters of the selected game type - Tanlangan öyin turining batafsil parametrlarini körsatiş
+Opens a dialog listing the values of all internal parameters for the selected game type. - Tanlangan öyin turi uçun barça içki parametrlar qiymatlarini röyxatlaydigan muloqot oynasini oçadi.

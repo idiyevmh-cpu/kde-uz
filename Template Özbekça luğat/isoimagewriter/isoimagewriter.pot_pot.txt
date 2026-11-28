@@ -1,0 +1,86 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Error code: %1 - Xatolik kodi: %1
+Failed to allocate memory for buffer: - Bufer uçun xotira ajratib bölmadi:
+Failed to allocate memory for buffer. - Bufer uçun xotira ajratib bölmadi.
+Failed to open the image file: %1 - Tasvir faylini oçib bölmadi: %1
+Failed to open compression device: %1 - Siqiş qurilmasini oçib bölmadi: %1
+Failed to open the drive %1 - %1 diskini oçib bölmadi
+Failed to unmount the drive %1 - %1 diskini uzib bölmadi
+Failed to unmount the volume %1\n%2 - %1 tomini uzib bölmadi\n%2
+Failed to unmount %1: %2 - %1 ni uzib bölmadi: %2
+Failed to open the target device:\n%1 - Maqsadli qurilmani oçib bölmadi:\n%1
+Failed to open the target device %1:\n%2\n\nThe device is in use. Close the programs using it and unmount it, or write to it from a system that was not booted from it. - Maqsadli %1 qurilmasini oçib bölmadi:\n%2\n\nQurilma band. Undan foydalanayotgan dasturlarni yoping va uni uzing yoki undan yuklanmagan tizimdan yozing.
+Failed to open the target device %1:\n%2 - Maqsadli %1 qurilmasini oçib bölmadi:\n%2
+Failed to write to the device:\n%1 - Qurilmaga yozib bölmadi:\n%1
+The last block was not fully written (%1 of %2 bytes)!\nAborting. - Oxirgi blok töliq yozilmadi (%2 baytdan %1)!\nBekor qilinmoqda.
+Failed to read the image file:\n%1 - Tasvir faylini öqib bölmadi:\n%1
+The operation completed successfully. - Amal muvaffaqiyatli yakunlandi.
+Now you need to format your device. - Endi qurilmangizni formatlaşingiz kerak.
+To be able to store data on this device again, please, use the button "Wipe USB Disk". - Bu qurilmada yana maʼlumot saqlay oliş uçun iltimos, "USB diskni tozalaş" tugmasidan foydalaning.
+Could not verify as a known distro image. - Maʼlum distributiv tasviri sifatida tekşirib bölmadi.
+SHA256 Checksum - SHA256 tekşiruv summasi
+Paste the SHA256 checksum for this ISO: - Uşbu ISO uçun SHA256 tekşiruv summasini qöying:
+Could not find %1, please download PGP signature file to same directory. - %1 topilmadi, iltimos, PGP imzo faylini xuddi şu katalogga yuklab oling.
+Could not open signature file - Imzo faylini oçib bölmadi
+Could not open ISO image - ISO tasvirini oçib bölmadi
+Key is revoked. - Kalit bekor qilingan.
+Uses wrong signature. - Notöğri imzodan foydalanilgan.
+This app is built without verification support. - Bu ilova tekşiriş qöllab-quvvatlovişisiz yiğilgan.
+Could not open SHA256SUMS file, please download to same directory - SHA256SUMS faylini oçib bölmadi, iltimos, xuddi şu katalogga yuklab oling
+Could not find checksum in SHA256SUMS file - SHA256SUMS faylida tekşiruv summasi topilmadi
+Could not read ISO image - ISO tasvirini öqib bölmadi
+Could not perform checksum - Tekşiruv summasini hisoblab bölmadi
+Checksum of .iso file does not match value in SHA256SUMS file - .iso faylining tekşiruv summasi SHA256SUMS faylidagi qiymatga mos kelmaydi
+Could not find SHA256SUMS.gpg, please download PGP signature file to same directory. - SHA256SUMS.gpg topilmadi, iltimos, PGP imzo faylini xuddi şu katalogga yuklab oling.
+Checksum did not match - Tekşiruv summasi mos kelmadi
+Requires an SHA256 checksum - SHA256 tekşiruv summasini talab qiladi
+ISO Image Writer - ISO tasvir yozuvçisi
+Write an ISO Image to a USB Disk - ISO tasvirini USB diskga yoziş
+Copyright (c) 2016 ROSA, Copyright (c) 2022 Jonathan Esk-Riddell <jr@jriddell.org> - Mualliflik huquqi (c) 2016 ROSA, Mualliflik huquqi (c) 2022 Jonathan Esk-Riddell <jr@jriddell.org>
+Konstantin Vlasov - Konstantin Vlasov
+Author - Muallif
+Jonathan Riddell - Jonathan Riddell
+ISO file to open - Oçiladigan ISO fayli
+KDE ISO Image Writer - KDE ISO tasvir yozuvçisi
+A quick and simple way to create a bootable USB drive. - Yuklanadigan USB drayvni yaratişning tez va oddiy usuli.
+Path to ISO image... - ISO tasviriga yöl...
+Create - Yaratiş
+ISO image: - ISO tasviri:
+USB drive: - USB drayv:
+Everything on the USB drive will be overwritten.\n\nDo you want to continue? - USB drayvdagi barça narsa ustidan yoziladi.\n\nDavom etişni istaysizmi?
+Downloading %1... - %1 yuklab olinmoqda...
+%p% - %p%
+Abort - Töxtatiş
+Continue - Davom etiş
+Your USB drive is being created.\n\nThis may take some time depending on the size of the ISO image file and the transfer speed. - USB drayvingiz yaratilmoqda.\n\nBu ISO tasvir faylining ölçami va uzatiş tezligiga qarab biroz vaqt olişi mumkin.
+Cancel - Bekor qiliş
+Your live USB flash drive is now complete and ready to use! - Jonli USB fleş-drayvingiz endi tayyor va foydalanişga yaroqli!
+Back - Orqaga
+Close - Yopiş
+Failed to open the image file: - Tasvir faylini oçib bölmadi:
+Verifying ISO image - ISO tasvirini tekşiriş
+Please plug in a USB drive - Iltimos, USB drayvni ulang
+Cancel? - Bekor qilasizmi?
+Writing is in progress, abort it? - Yoziş jarayoni ketmoqda, uni töxtatasizmi?
+Disk Images (%1) - Disk tasvirlari (%1)
+All Files (%1) - Barça fayllar (%1)
+Select image to flash - Yoziş uçun tasvirni tanlang
+Downloading ISO image - ISO tasviri yuklab olinmoqda
+Unknown Disk Size - Nomaʼlum disk ölçami
+The selected disk is of unknown size, please check the image will fit before writing.\n\nImage size: %1 (%2 b) - Tanlangan disk ölçami nomaʼlum, iltimos, yozişdan oldin tasvir siğışini tekşiring.\n\nTasvir ölçami: %1 (%2 bayt)
+Error - Xatolik
+The image is larger than your selected device!\n\nImage size: %1 (%2 b)\nDisk size: %3 (%4 b) - Tasvir siz tanlagan qurilmadan kattaroq!\n\nTasvir ölçami: %1 (%2 bayt)\nDisk ölçami: %3 (%4 bayt)
+The ISO image is valid - ISO tasviri töğri
+Could not find the key to verify the ISO image - ISO tasvirini tekşiriş uçun kalit topilmadi
+Could not verify ISO image - ISO tasvirini tekşirib bölmadi
+ISO Verification failed - ISO tekşiruvi amalga oşmadi
+Could not acquire lock: - Qulfni olib bölmadi:
+CoCreateInstance(WbemAdministrativeLocator) failed. - CoCreateInstance(WbemAdministrativeLocator) amalga oşmadi.
+ConnectServer failed. - ConnectServer amalga oşmadi.
+Failed to query USB flash devices. - USB fleş-qurilmalarini sörab bölmadi.
+Failed to query list of partitions. - Qismlar röyxatini sörab bölmadi.
+Failed to query list of logical disks. - Mantiqiy disklar röyxatini sörab bölmadi.
+Unknown Device - Nomaʼlum qurilma
+<unmounted> - <ulanmagan>

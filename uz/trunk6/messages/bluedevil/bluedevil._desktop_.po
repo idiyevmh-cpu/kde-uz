@@ -1,0 +1,117 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: bluedevil._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/bluedevil.notifyrc:3 src/kio/bluetooth/bluetooth-network.desktop:3
+msgctxt "Name"
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: src/bluedevil.notifyrc:61
+msgctxt "Comment"
+msgid "Bluetooth system"
+msgstr "Bluetooth tizimi"
+
+#: src/bluedevil.notifyrc:120
+msgctxt "Name"
+msgid "Authorization Requested"
+msgstr "Avtorizatsiya talab qilinadi"
+
+#: src/bluedevil.notifyrc:176
+msgctxt "Comment"
+msgid "A device wants to connect"
+msgstr "Qurlama ulanmoqçi"
+
+#: src/bluedevil.notifyrc:237
+msgctxt "Name"
+msgid "Confirm PIN"
+msgstr "PIN kodni tasdiqlaş"
+
+#: src/bluedevil.notifyrc:294
+msgctxt "Comment"
+msgid "Confirm a device request using matching PINs"
+msgstr "Mos keluvçi PIN kodlar yordamida qurlama sörovini tasdiqlang"
+
+#: src/bluedevil.notifyrc:354
+msgctxt "Name"
+msgid "Request PIN"
+msgstr "PIN kodni söraş"
+
+#: src/bluedevil.notifyrc:409
+msgctxt "Comment"
+msgid "A PIN is needed"
+msgstr "PIN kod kiritilişi zarur"
+
+#: src/bluedevil.notifyrc:470
+msgctxt "Name"
+msgid "Incoming File"
+msgstr "Kiruvçi fayl"
+
+#: src/bluedevil.notifyrc:527
+msgctxt "Comment"
+msgid "Incoming file transfer"
+msgstr "Kiruvçi fayl uzatmasi"
+
+#: src/bluedevil.notifyrc:587
+msgctxt "Name"
+msgid "Connection Failed"
+msgstr "Uquvsiz ulaniş (Ulaniş muvaffaqiyatsiz tugadi)"
+
+#: src/bluedevil.notifyrc:643
+msgctxt "Comment"
+msgid "Connection to device failed"
+msgstr "Qurlamaga ulaniş muvaffaqiyatsiz tugadi"
+
+#: src/bluedevil.notifyrc:704
+msgctxt "Name"
+msgid "Device Setup Finished"
+msgstr "Qurlamani sozlaş yakunlandi"
+
+#: src/bluedevil.notifyrc:757
+msgctxt "Comment"
+msgid "Setting up a Bluetooth device finished successfully"
+msgstr "Bluetooth qurlamasini sozlaş muvaffaqiyatli yakunlandi"
+
+#: src/sendfile/org.kde.bluedevilsendfile.desktop:2
+msgctxt "Name"
+msgid "Bluetooth File Transfer"
+msgstr "Bluetooth orqali fayl uzatiş"
+
+#: src/sendfile/org.kde.bluedevilsendfile.desktop:55
+msgctxt "GenericName"
+msgid "Bluetooth File Transfer"
+msgstr "Bluetooth orqali fayl uzatiş"
+
+#: src/sendfile/org.kde.bluedevilsendfile.desktop:107
+msgctxt "Comment"
+msgid "Send files via Bluetooth"
+msgstr "Fayllarni Bluetooth orqali yuboriş"
+
+#: src/wizard/org.kde.bluedevilwizard.desktop:2
+msgctxt "Name"
+msgid "Add Bluetooth Device"
+msgstr "Bluetooth qurlamasini qöşiş"
+
+#: src/wizard/org.kde.bluedevilwizard.desktop:54
+msgctxt "GenericName"
+msgid "Add Bluetooth Device"
+msgstr "Bluetooth qurlamasini qöşiş"
+
+#: src/wizard/org.kde.bluedevilwizard.desktop:106
+msgctxt "Comment"
+msgid "Add Bluetooth Device"
+msgstr "Bluetooth qurlamasini qöşiş"

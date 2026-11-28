@@ -1,0 +1,5111 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: cantor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:52+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: animationresultitem.cpp:39
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: animationresultitem.cpp:42
+#, kde-format
+msgid "Start"
+msgstr "Işga tuşiriş"
+
+#: animationresultitem.cpp:46
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: animationresultitem.cpp:117
+#, kde-format
+msgid "Save animation result"
+msgstr "Animatsiya natijasini saqlaş"
+
+#: animationresultitem.cpp:117
+#, kde-format
+msgid "Animations (*.gif)"
+msgstr "Animatsiyalar (*.gif)"
+
+#: assistants/advancedplot/advancedplotassistant.cpp:31
+#, kde-format
+msgid "Advanced Plotting"
+msgstr "Kengaytirilgan grafik çiziş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: assistants/advancedplot/advancedplotdialog.ui:24
+#: backends/qalculate/plotassistant/qalculateplotassistant.cpp:24
+#: panelplugins/plotpanel/plotpanelplugin.cpp:292
+#: panelplugins/tocpanel/tocpanelplugin.cpp:384
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1300
+#: worksheethierarchymanager.cpp:364 worksheethierarchymanager.cpp:1125
+#: worksheethierarchymanager.cpp:1187
+#, kde-format
+msgid "Plot"
+msgstr "Grafik"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: assistants/advancedplot/advancedplotdialog.ui:33
+#: assistants/differentiate/differentiatedlg.ui:19
+#: assistants/integrate/integratedlg.ui:19
+#: assistants/plot2d/plot2ddlg.ui:19 assistants/plot3d/plot3ddlg.ui:17
+#, kde-format
+msgid "Expression:"
+msgstr "Ifoda:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: assistants/advancedplot/advancedplotdialog.ui:45
+#, kde-format
+msgid "Additional options:"
+msgstr "Qöşimça parametrlar:"
+
+#. i18n: ectx: Menu (Plot)
+#: assistants/advancedplot/cantor_advancedplot_assistant.rc:4
+#: assistants/plot2d/cantor_plot2d_assistant.rc:4
+#: assistants/plot3d/cantor_plot3d_assistant.rc:4
+#: backends/qalculate/plotassistant/cantor_qalculateplotassistant.rc:4
+#, kde-format
+msgid "&Plot"
+msgstr "&Grafik"
+
+#. i18n: ectx: property (title), widget (QGroupBox, directiveContainer)
+#: assistants/advancedplot/directivecontainer.ui:14
+#, kde-format
+msgid "Option active"
+msgstr "Parametr faol"
+
+#. i18n: ectx: Menu (calculate)
+#: assistants/differentiate/cantor_differentiate_assistant.rc:4
+#: assistants/integrate/cantor_integrate_assistant.rc:4
+#: assistants/solve/cantor_solve_assistant.rc:4
+#, kde-format
+msgid "&Calculate"
+msgstr "&Hisoblaş"
+
+#: assistants/differentiate/differentiateassistant.cpp:26
+#, kde-format
+msgid "Differentiate"
+msgstr "Differensiallaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: assistants/differentiate/differentiatedlg.ui:29
+#: assistants/integrate/integratedlg.ui:29
+#, kde-format
+msgid "Variable:"
+msgstr "Özgaruvçi:"
+
+#. i18n: ectx: property (text), widget (KLineEdit, variable)
+#. i18n: ectx: property (text), widget (KLineEdit, xVarEdit)
+#: assistants/differentiate/differentiatedlg.ui:36
+#: assistants/integrate/integratedlg.ui:36
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:123
+#, kde-format
+msgid "x"
+msgstr "x"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: assistants/differentiate/differentiatedlg.ui:47
+#, kde-format
+msgid "Times: "
+msgstr "Marta: "
+
+#. i18n: ectx: Menu (import_package)
+#: assistants/importpackage/cantor_import_package_assistant.rc:4
+#, kde-format
+msgid "&Package"
+msgstr "&Paket"
+
+#: assistants/importpackage/importpackageassistant.cpp:27
+#, kde-format
+msgid "Import Package"
+msgstr "Paketni import qiliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: assistants/importpackage/importpackagedlg.ui:17
+#, kde-format
+msgid "Package:"
+msgstr "Paket:"
+
+#: assistants/integrate/integrateassistant.cpp:27
+#, kde-format
+msgid "Integrate"
+msgstr "Integratsiya qiliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: assistants/integrate/integratedlg.ui:49
+#, kde-format
+msgid "Lower limit:"
+msgstr "Quyi çegara:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: assistants/integrate/integratedlg.ui:63
+#, kde-format
+msgid "Upper limit:"
+msgstr "Yuqori çegara:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, isDefinite)
+#: assistants/integrate/integratedlg.ui:77
+#, kde-format
+msgid "definite integral"
+msgstr "aniq integral"
+
+#. i18n: ectx: Menu (linear_algebra)
+#: assistants/linearalgebra/creatematrix/cantor_create_matrix_assistant.rc:4
+#: assistants/linearalgebra/eigenvalues/cantor_eigenvalues_assistant.rc:4
+#: assistants/linearalgebra/eigenvectors/cantor_eigenvectors_assistant.rc:4
+#: assistants/linearalgebra/invertmatrix/cantor_invert_matrix_assistant.rc:4
+#, kde-format
+msgid "&Linear Algebra"
+msgstr "&Çiziqli algebra"
+
+#: assistants/linearalgebra/creatematrix/creatematrixassistant.cpp:25
+#, kde-format
+msgid "Create Matrix"
+msgstr "Matritsa yaratiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: assistants/linearalgebra/creatematrix/creatematrixdlg.ui:19
+#, kde-format
+msgid "Columns:"
+msgstr "Ustunlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: assistants/linearalgebra/creatematrix/creatematrixdlg.ui:37
+#, kde-format
+msgid "Rows:"
+msgstr "Qatorlar:"
+
+#: assistants/linearalgebra/eigenvalues/eigenvaluesassistant.cpp:26
+#, kde-format
+msgid "Compute Eigenvalues"
+msgstr "Xos qiymatlarni hisoblaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: assistants/linearalgebra/eigenvalues/eigenvaluesdlg.ui:17
+#: assistants/linearalgebra/eigenvectors/eigenvectorsdlg.ui:17
+#: assistants/linearalgebra/invertmatrix/invertmatrixdlg.ui:17
+#, kde-format
+msgid "Matrix:"
+msgstr "Matritsa:"
+
+#: assistants/linearalgebra/eigenvectors/eigenvectorsassistant.cpp:26
+#, kde-format
+msgid "Compute Eigenvectors"
+msgstr "Xos vektorlarni hisoblaş"
+
+#: assistants/linearalgebra/invertmatrix/invertmatrixassistant.cpp:26
+#, kde-format
+msgid "Invert Matrix"
+msgstr "Teskari matritsa"
+
+#: assistants/plot2d/plot2dassistant.cpp:26
+#, kde-format
+msgid "Plot 2D"
+msgstr "2D grafik"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: assistants/plot2d/plot2ddlg.ui:31
+#, kde-format
+msgid "Variable"
+msgstr "Özgaruvçi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: assistants/plot2d/plot2ddlg.ui:43 assistants/plot3d/plot3ddlg.ui:41
+#: assistants/plot3d/plot3ddlg.ui:86
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: assistants/plot2d/plot2ddlg.ui:53 assistants/plot3d/plot3ddlg.ui:51
+#: assistants/plot3d/plot3ddlg.ui:96
+#, kde-format
+msgid "Minimum:"
+msgstr "Minimum:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: assistants/plot2d/plot2ddlg.ui:63 assistants/plot3d/plot3ddlg.ui:61
+#: assistants/plot3d/plot3ddlg.ui:106
+#, kde-format
+msgid "Maximum:"
+msgstr "Maksimum:"
+
+#: assistants/plot3d/plot3dassistant.cpp:26
+#, kde-format
+msgid "Plot 3D"
+msgstr "3D grafik"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: assistants/plot3d/plot3ddlg.ui:29
+#, kde-format
+msgid "1st Variable"
+msgstr "1-özgaruvçi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: assistants/plot3d/plot3ddlg.ui:74
+#, kde-format
+msgid "2nd Variable"
+msgstr "2-özgaruvçi"
+
+#: assistants/runscript/runscriptassistant.cpp:26
+#: scripteditor/scripteditorwidget.cpp:38
+#, kde-format
+msgid "Run Script"
+msgstr "Skriptni işga tuşiriş"
+
+#: assistants/solve/solveassistant.cpp:28
+#, kde-format
+msgid "Solve equations"
+msgstr "Tenglamalarni yeçiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: assistants/solve/solvedlg.ui:19
+#, kde-format
+msgid "Equations:"
+msgstr "Tenglamalar:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: assistants/solve/solvedlg.ui:33
+#, kde-format
+msgid "Variables:"
+msgstr "Özgaruvçilar:"
+
+#: backendchoosedialog.cpp:64
+#, kde-format
+msgid "Select the Backend"
+msgstr "Drayverni tanlang"
+
+#: backendchoosedialog.cpp:110
+#, kde-format
+msgid "<h1>%1</h1><div><b>Recommended version:</b> %2</div>"
+msgstr "<h1>%1</h1><div><b>Tavsiya etilgan versiya:</b> %2</div>"
+
+#: backendchoosedialog.cpp:113
+#, kde-format
+msgid ""
+"<hr><div>%1</div><br><div>See <a href=\"%2\">%2</a> for more information.</div"
+">"
+msgstr "<hr><div>%1</div><br><div>Batafsil maʼlumot uşun <a href=\"%2\">%2</a> ga qarang.</div>"
+
+#: backendchoosedialog.cpp:125
+#, kde-format
+msgid ""
+"<hr><div><b><font color='#e50000'>Some requirements are not fulfilled: </font>"
+"</b>%1</div>"
+msgstr "<hr><div><b><font color='#e50000'>Baʼzi talablar bajarilmagan: </font></b>%1</div>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, makeDefault)
+#: backendchooser.ui:37
+#, kde-format
+msgid "Make this the default backend"
+msgstr "Buni standart drayver qilib belgilaş"
+
+#: backends/julia/juliabackend.cpp:55
+#, kde-format
+msgid ""
+"<b>Julia</b> is a high-level, high-performance dynamic programming language fo"
+"r technical computing, with syntax that is familiar to users of other technica"
+"l computing environments. It provides a sophisticated compiler, distributed pa"
+"rallel execution, numerical accuracy, and an extensive mathematical function l"
+"ibrary."
+msgstr "<b>Julia</b> — texnik hisoblaşlar uşun yuqori darajadagi, yuqori unumdorlikka ega dinamik dasturlaş tili bölib, sintaksisi boşqa texnik hisoblaş muhitlari foydalanuvçilariga taniş. U murakkab kompilyator, taqsimlangan parallel bajariliş, raqamli aniqlik va keng matematik funksiyalar kutubxonasini taqdim etadi."
+
+#: backends/julia/juliabackend.cpp:68
+#, kde-format
+msgctxt ""
+"The url to the documentation of Julia, please check if there is a translated v"
+"ersion and use the correct url"
+msgid "https://docs.julialang.org/en/latest/"
+msgstr "https://docs.julialang.org/en/latest/"
+
+#. i18n: ectx: label, entry (variableManagement), group (JuliaBackend)
+#. i18n: ectx: label, entry (variableManagement), group (PythonBackend)
+#. i18n: ectx: label, entry (variableManagement), group (RBackend)
+#. i18n: ectx: label, entry (variableManagement), group (MaximaBackend)
+#: backends/julia/juliabackend.kcfg:10 backends/maxima/maximabackend.kcfg:26
+#: backends/python/pythonbackend.kcfg:14 backends/R/rserver/rserver.kcfg:16
+#, kde-format
+msgid "Enable Variable Management"
+msgstr "Özgaruvçilarni boşqarişni yoqiş"
+
+#. i18n: ectx: label, entry (autorunScripts), group (SageBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (JuliaBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (KAlgebraBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (PythonBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (RBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (LuaBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (ScilabBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (MaximaBackend)
+#. i18n: ectx: label, entry (autorunScripts), group (QalculateBackend)
+#: backends/julia/juliabackend.kcfg:14 backends/kalgebra/kalgebrabackend.kcfg:9
+#: backends/lua/luabackend.kcfg:14 backends/maxima/maximabackend.kcfg:30
+#: backends/python/pythonbackend.kcfg:18 backends/qalculate/qalculatebackend.kcfg:142
+#: backends/R/rserver/rserver.kcfg:20 backends/sage/sagebackend.kcfg:37
+#: backends/scilab/scilabbackend.kcfg:26
+#, kde-format
+msgid "List of scripts to autorun at the beginning of session"
+msgstr "Seans boşida avtomatik işga tuşiriladigan skriptlar röyxati"
+
+#. i18n: ectx: label, entry (integratePlots), group (SageBackend)
+#. i18n: ectx: label, entry (integratePlots), group (JuliaBackend)
+#. i18n: ectx: label, entry (integratePlots), group (PythonBackend)
+#. i18n: ectx: label, entry (integratePlots), group (RBackend)
+#. i18n: ectx: label, entry (integratePlots), group (ScilabBackend)
+#. i18n: ectx: label, entry (integratePlots), group (MaximaBackend)
+#: backends/julia/juliabackend.kcfg:17 backends/maxima/maximabackend.kcfg:22
+#: backends/python/pythonbackend.kcfg:10 backends/R/rserver/rserver.kcfg:12
+#: backends/sage/sagebackend.kcfg:18 backends/scilab/scilabbackend.kcfg:22
+#, kde-format
+msgid "Integrate Plots into the Worksheet"
+msgstr "Grafiklarni iş varaqiga birlaştiriş"
+
+#. i18n: ectx: label, entry (plotWidth), group (SageBackend)
+#. i18n: ectx: label, entry (plotWidth), group (JuliaBackend)
+#. i18n: ectx: label, entry (plotWidth), group (PythonBackend)
+#. i18n: ectx: label, entry (plotWidth), group (RBackend)
+#. i18n: ectx: label, entry (plotWidth), group (MaximaBackend)
+#: backends/julia/juliabackend.kcfg:29 backends/maxima/maximabackend.kcfg:41
+#: backends/python/pythonbackend.kcfg:29 backends/R/rserver/rserver.kcfg:31
+#: backends/sage/sagebackend.kcfg:29
+#, kde-format
+msgid "Default plot width"
+msgstr "Standart grafik kengligi"
+
+#. i18n: ectx: label, entry (plotHeight), group (SageBackend)
+#. i18n: ectx: label, entry (plotHeight), group (JuliaBackend)
+#. i18n: ectx: label, entry (plotHeight), group (PythonBackend)
+#. i18n: ectx: label, entry (plotHeight), group (RBackend)
+#. i18n: ectx: label, entry (plotHeight), group (MaximaBackend)
+#: backends/julia/juliabackend.kcfg:33 backends/maxima/maximabackend.kcfg:45
+#: backends/python/pythonbackend.kcfg:33 backends/R/rserver/rserver.kcfg:35
+#: backends/sage/sagebackend.kcfg:33
+#, kde-format
+msgid "Default plot height"
+msgstr "Standart grafik balandligi"
+
+#. i18n: ectx: label, entry (plotExtenstionGraphicPackage), group (JuliaBackend)
+#: backends/julia/juliabackend.kcfg:43
+#, kde-format
+msgid "Graphical package for the Plot-Assistant"
+msgstr "Grafik çiziş yordamçisi uşun grafik paket"
+
+#: backends/julia/juliaextensions.cpp:239
+#, kde-format
+msgid "# Sorry, but Gadfly don't support 3d plots"
+msgstr "# Uzr, ammo Gadfly 3D grafiklarni qöllab-quvvatlamaydi"
+
+#: backends/julia/juliaextensions.cpp:256
+#, kde-format
+msgid "Julia script file (*.jl)"
+msgstr "Julia skript fayli (*.jl)"
+
+#: backends/julia/juliasession.cpp:67
+#, kde-format
+msgid "Failed to start Julia, please check Julia installation."
+msgstr "Julia'ni işga tuşiriş amalga oşmadi, iltimos Julia örnatilişini tekşiring."
+
+#: backends/julia/juliasession.cpp:115 backends/julia/juliasession.cpp:124
+#: backends/maxima/maximasession.cpp:322 cantor_part.cpp:1011
+#: lib/session.cpp:264 lib/session.cpp:266 worksheet.cpp:1564
+#: worksheet.cpp:1592 worksheet.cpp:1607 worksheet.cpp:1623
+#, kde-format
+msgid "Error - Cantor"
+msgstr "Xato - Cantor"
+
+#: backends/julia/juliasession.cpp:115
+#, kde-format
+msgid ""
+"Julia session can't login due internal julia problem with missing internal fil"
+"e - \"%1\""
+msgstr "Julia seansi içki fayl yetişmasligi bilan boğliq içki Julia muammosi tufayli tizimga kira olmadi - \"%1\""
+
+#: backends/julia/juliasession.cpp:124
+#, kde-format
+msgid "Julia session can't login due unknown internal problem"
+msgstr "Julia seansi nomaʼlum içki muammo tufayli tizimga kira olmadi"
+
+#: backends/julia/juliasession.cpp:247
+#, kde-format
+msgid "Julia process stopped working."
+msgstr "Julia jarayoni işlaşdan töxtadi."
+
+#: backends/julia/juliasession.cpp:250
+#, kde-format
+msgid "Failed to start Julia process."
+msgstr "Julia jarayonini işga tuşiriş amalga oşmadi."
+
+#: backends/julia/juliasession.cpp:253
+#, kde-format
+msgid "Communication with Julia process failed for unknown reasons."
+msgstr "Julia jarayoni bilan aloqa nomaʼlum sabablarga köra uzildi."
+
+#: backends/julia/juliasession.cpp:323
+#, kde-format
+msgid ""
+"For Julia only GR (https://gr-framework.org/), a framework for visualization a"
+"pplications, is supported at the moment. This package has to be installed firs"
+"t, if not done yet. For this, run Pkg.install(\"GR\") in Cantor or in Julia RE"
+"PL. Note, this operation can take some time and it's better to perform it in J"
+"ulia REPL that is able to show the current progress of the package installatio"
+"n."
+msgstr "Julia uşun hozirda faqat vizualizatsiya ilovalari uşun freymvork bölgan GR (https://gr-framework.org/) qöllab-quvvatlanadi. Agar hali örnatilmagan bölsa, avval uşbu paketni örnatiş kerak. Buning uşun Cantor yoki Julia REPL da Pkg.install(\"GR\") buyruğini bajaring. Eʼtibor bering, uşbu amal biroz vaqt olişi mumkin va uni paket örnatilişining joriy jarayonini körsata oladigan Julia REPL da bajariş yaxşiroqdir."
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabGeneral)
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: backends/julia/settings.ui:21 backends/lua/settings.ui:21
+#: backends/maxima/settings.ui:36 backends/octave/settings.ui:36
+#: backends/python/settings.ui:36 backends/qalculate/settings.ui:36
+#: backends/R/settings.ui:21 backends/sage/settings.ui:36
+#: backends/scilab/settings.ui:21 cantor.cpp:809
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_inlinePlotFormat)
+#: backends/julia/settings.ui:28 backends/maxima/settings.ui:187
+#: backends/octave/settings.ui:210 backends/python/settings.ui:200
+#: backends/R/settings.ui:168 backends/sage/settings.ui:217
+#, kde-format
+msgid "PDF"
+msgstr "PDF"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_integratePlots)
+#: backends/julia/settings.ui:46 backends/maxima/settings.ui:81
+#: backends/octave/settings.ui:42 backends/python/settings.ui:94
+#: backends/R/settings.ui:157 backends/sage/settings.ui:111
+#: backends/scilab/settings.ui:44
+#, kde-format
+msgid ""
+"If enabled, plots will be shown inside of the worksheet. Otherwise, plots will"
+" be shown in an external window."
+msgstr "Agar yoqilgan bölsa, grafiklar iş varaqi içida körsatiladi. Aks holda, grafiklar taşqi oynada körsatiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_allowLatex)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_integratePlots)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_variableManagement)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_useAllPrefixes)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_indicateInfiniteSeries)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_negativeExponents)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_postConversion)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_inlinePlot)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_coloredPlot)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_plotGrid)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_plotBorder)
+#: backends/julia/settings.ui:49 backends/julia/settings.ui:66
+#: backends/maxima/settings.ui:62 backends/maxima/settings.ui:84
+#: backends/octave/settings.ui:45 backends/octave/settings.ui:143
+#: backends/python/settings.ui:52 backends/python/settings.ui:97
+#: backends/qalculate/settings.ui:105 backends/qalculate/settings.ui:146
+#: backends/qalculate/settings.ui:197 backends/qalculate/settings.ui:227
+#: backends/qalculate/settings.ui:333 backends/qalculate/settings.ui:340
+#: backends/qalculate/settings.ui:347 backends/qalculate/settings.ui:364
+#: backends/R/settings.ui:160 backends/R/settings.ui:189
+#: backends/sage/settings.ui:69 backends/sage/settings.ui:114
+#: backends/scilab/settings.ui:47 commandentry.cpp:351
+#, kde-format
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: backends/julia/settings.ui:56 backends/maxima/settings.ui:91
+#: backends/octave/settings.ui:133 backends/python/settings.ui:104
+#: backends/R/settings.ui:108 backends/sage/settings.ui:121
+#, kde-format
+msgid "Size:"
+msgstr "Ölçami:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_variableManagement)
+#: backends/julia/settings.ui:63 backends/maxima/settings.ui:59
+#: backends/octave/settings.ui:140 backends/python/settings.ui:49
+#: backends/R/settings.ui:186
+#, kde-format
+msgid ""
+"Monitor the creation and destruction of variables and show the existing variab"
+"les in the variable panel."
+msgstr "Özgaruvçilarning yaratilişi va yöq qilinişini kuzatib boring hamda mavjud özgaruvçilarni özgaruvçilar panelida körsating."
+
+#. i18n: ectx: property (text), widget (QLabel, lPlotIntegration)
+#: backends/julia/settings.ui:73 backends/maxima/settings.ui:234
+#: backends/octave/settings.ui:150 backends/python/settings.ui:87
+#: backends/R/settings.ui:131 backends/sage/settings.ui:104
+#, kde-format
+msgid "Integrated:"
+msgstr "Birlaştirilgan:"
+
+#. i18n: ectx: property (text), widget (QLabel, lVariableManagement)
+#: backends/julia/settings.ui:80 backends/maxima/settings.ui:52
+#: backends/octave/settings.ui:186 backends/python/settings.ui:42
+#: backends/R/settings.ui:150
+#, kde-format
+msgid "Variable Management:"
+msgstr "Özgaruvçilarni boşqariş:"
+
+#. i18n: ectx: property (text), widget (QLabel, lPlotWidth)
+#: backends/julia/settings.ui:108 backends/maxima/settings.ui:119
+#: backends/octave/settings.ui:73 backends/python/settings.ui:132
+#: backends/R/settings.ui:48 backends/sage/settings.ui:149
+#, kde-format
+msgid "width:"
+msgstr "kenglik:"
+
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, kcfg_plotWidth)
+#. i18n: ectx: property (suffix), widget (QDoubleSpinBox, kcfg_plotHeight)
+#: backends/julia/settings.ui:115 backends/julia/settings.ui:145
+#: backends/maxima/settings.ui:126 backends/maxima/settings.ui:156
+#: backends/octave/settings.ui:80 backends/octave/settings.ui:110
+#: backends/python/settings.ui:139 backends/python/settings.ui:169
+#: backends/R/settings.ui:55 backends/R/settings.ui:85
+#: backends/sage/settings.ui:156 backends/sage/settings.ui:186
+#, kde-format
+msgid "cm"
+msgstr "sm"
+
+#. i18n: ectx: property (text), widget (QLabel, lPlotHeight)
+#: backends/julia/settings.ui:138 backends/maxima/settings.ui:149
+#: backends/octave/settings.ui:103 backends/python/settings.ui:162
+#: backends/R/settings.ui:78 backends/sage/settings.ui:179
+#, kde-format
+msgid "height:"
+msgstr "balandlik:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowTocPlotsDefault)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/julia/settings.ui:173 backends/julia/settings.ui:231
+#: backends/maxima/settings.ui:74 backends/octave/settings.ui:162
+#: backends/python/settings.ui:80 backends/R/settings.ui:143
+#: backends/sage/settings.ui:97 formating.ui:283
+#, kde-format
+msgid "Plots"
+msgstr "Grafiklar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: backends/julia/settings.ui:196 backends/maxima/settings.ui:179
+#: backends/octave/settings.ui:169 backends/python/settings.ui:192
+#: backends/R/settings.ui:196 backends/sage/settings.ui:209
+#, kde-format
+msgid "Image Format:"
+msgstr "Rasm formati:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#. i18n: ectx: property (toolTip), widget (QLabel, label3)
+#. i18n: ectx: property (toolTip), widget (QLabel, label4)
+#: backends/julia/settings.ui:222 backends/julia/settings.ui:249
+#: backends/python/settings.ui:218 backends/python/settings.ui:234
+#, kde-format
+msgid "Graphic package to be used in the Plot Assistant"
+msgstr "Grafik çiziş yordamçisida işlatiladigan grafik paket"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/julia/settings.ui:226 backends/python/settings.ui:253
+#, kde-format
+msgid "GR"
+msgstr "GR"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/julia/settings.ui:236
+#, kde-format
+msgid "PyPlot"
+msgstr "PyPlot"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/julia/settings.ui:241
+#, kde-format
+msgid "Gadfly"
+msgstr "Gadfly"
+
+#. i18n: ectx: property (text), widget (QLabel, label3)
+#. i18n: ectx: property (text), widget (QLabel, label4)
+#: backends/julia/settings.ui:252 backends/python/settings.ui:221
+#, kde-format
+msgid "Plot Assistant:"
+msgstr "Grafik çiziş yordamçisi:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabAutorun)
+#. i18n: ectx: attribute (title), widget (QWidget, tabAutoran)
+#: backends/julia/settings.ui:260 backends/lua/settings.ui:51
+#: backends/maxima/settings.ui:242 backends/octave/settings.ui:245
+#: backends/python/settings.ui:280 backends/qalculate/settings.ui:581
+#: backends/R/settings.ui:220 backends/sage/settings.ui:244
+#: backends/scilab/settings.ui:68
+#, kde-format
+msgid "Autorun"
+msgstr "Avtoişga tuşiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, lAutorun)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: backends/julia/settings.ui:266 backends/kalgebra/settings.ui:32
+#: backends/lua/settings.ui:57 backends/maxima/settings.ui:248
+#: backends/octave/settings.ui:251 backends/python/settings.ui:286
+#: backends/qalculate/settings.ui:587 backends/R/settings.ui:226
+#: backends/sage/settings.ui:250 backends/scilab/settings.ui:74
+#, kde-format
+msgid "Commands to autorun"
+msgstr "Avtoişga tuşiriladigan buyruqlar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabDocumentation)
+#: backends/julia/settings.ui:280 backends/lua/settings.ui:71
+#: backends/maxima/settings.ui:262 backends/octave/settings.ui:265
+#: backends/python/settings.ui:300 backends/qalculate/settings.ui:600
+#: backends/R/settings.ui:240 backends/sage/settings.ui:264
+#: backends/scilab/settings.ui:88
+#, kde-format
+msgid "Documentation"
+msgstr "Hujjatlar"
+
+#: backends/kalgebra/kalgebrabackend.cpp:58
+#, kde-format
+msgctxt ""
+"The url to the documentation of KAlgebra, please check if there is a translate"
+"d version and use the correct url"
+msgid "https://docs.kde.org/?application=kalgebra"
+msgstr "https://docs.kde.org/?application=kalgebra"
+
+#: backends/kalgebra/kalgebraexpression.cpp:44
+#: backends/maxima/maximasession.cpp:81
+#, kde-format
+msgid "Error: %1"
+msgstr "Xato: %1"
+
+#: backends/kalgebra/kalgebrasyntaxhelpobject.cpp:27
+#, kde-format
+msgid "<p><b>%1:</b> %2</p>"
+msgstr "<p><b>%1:</b> %2</p>"
+
+#. i18n: ectx: property (toolTip), widget (QGroupBox, groupBox)
+#: backends/kalgebra/settings.ui:29
+#, kde-format
+msgid ""
+"This autorun commands, which will run on start new worksheet. They can be usef"
+"ul for loading needed modules, changing environment, etc."
+msgstr "Uşbu avtoişga tuşiriş buyruqlari yangi iş varaqi boşlanganda işga tuşadi. Ular kerakli modullarni yuklaş, muhitni özgartiriş va hokazolar uşun foydali bölişi mumkin."
+
+#: backends/lua/luabackend.cpp:54
+#, kde-format
+msgctxt "Lua official documentation"
+msgid "https://www.lua.org/docs.html"
+msgstr "https://www.lua.org/docs.html"
+
+#: backends/lua/luabackend.cpp:59
+#, kde-format
+msgid ""
+"<b>Lua</b> is a fast and lightweight scripting language, with a simple procedu"
+"ral syntax. There are several libraries in Lua aimed at math and science."
+msgstr "<b>Lua</b> — oddiy protsedurali sintaksisga ega tez va yengil skript tili. Lua'da matematika va fan sohalariga yönaltirilgan bir neçta kutubxonalar mavjud."
+
+#. i18n: ectx: label, entry (Path), group (LuaBackend)
+#: backends/lua/luabackend.kcfg:10
+#, kde-format
+msgid "Path to luajit command"
+msgstr "luajit buyruğiga yöl"
+
+#: backends/lua/luaextensions.cpp:20
+#, kde-format
+msgid "Lua script file (*.lua)"
+msgstr "Lua skript fayli (*.lua)"
+
+#: backends/lua/luasession.cpp:59
+#, kde-format
+msgid "Failed to start Lua, please check Lua installation."
+msgstr "Lua'ni işga tuşiriş amalga oşmadi, iltimos Lua örnatilişini tekşiring."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: backends/lua/settings.ui:27
+#, kde-format
+msgid "Path to luajit:"
+msgstr "luajit ga yöl:"
+
+#: backends/maxima/maximabackend.cpp:72
+#, kde-format
+msgctxt ""
+"the url to the documentation of Maxima, please check if there is a translated "
+"version and use the correct url"
+msgid "http://maxima.sourceforge.net/docs/manual/en/maxima.html"
+msgstr "http://maxima.sourceforge.net/docs/manual/en/maxima.html"
+
+#: backends/maxima/maximabackend.cpp:79
+#, kde-format
+msgid ""
+"<h1>Maxima's Help System</h1><h2>Function <i>apropos</i></h2>Searches for Maxi"
+"ma names which have name appearing anywhere within them; <i>name</i> must be a"
+" string or symbol. Thus, <i>apropos(exp)</i> returns a list of all the flags a"
+"nd functions which have exp as part of their name, such as <i>expand</i>, <i>e"
+"xp</i>, and <i>exponentialize</i>. So, if you can only remember part of the na"
+"me of a Maxima command or variable, you can use this command to find the rest "
+"of the name. Similarly, you can type <i>apropos(tr_)</i> to find a list of man"
+"y of the switches relating to the translator, most of which begin with <i>tr_<"
+"/i>.<br><br><i>apropos(\"\")</i> returns a list with all Maxima names.<br><br>"
+"<i>apropos</i> returns the empty list [], if no name is found.<br><br><h2>Func"
+"tion <i>describe</i></h2><i>describe(string)</i> is equivalent to describe(str"
+"ing, exact).<br><br><i>describe(string, exact)</i> finds an item with title eq"
+"ual (case-insensitive) to string, if there is any such item.<br><br><i>describ"
+"e(string, inexact)</i> finds all documented items which contain string in thei"
+"r titles. If there is more than one such item, Maxima asks the user to select "
+"an item or items to display.<br><br><i>? foo</i> (with a space between <i>?</i"
+"> and <i>foo</i>) is equivalent to <i>describe(\"foo\", exact)</i>, and <i>?? "
+"foo</i> is equivalent to <i>describe(\"foo\", inexact)</i>.<br><br><i>describe"
+"(, inexact)</i> yields a list of all topics documented in the on-line manual.<"
+"br><br><i>describe</i> quotes its argument. <i>describe</i> returns <i>true</i"
+"> if some documentation is found, otherwise <i>false</i>.<br><h2>Function <i>e"
+"xample</i></h2><i>example(topic)</i> displays some examples of <i>topic</i>, w"
+"hich is a symbol or a string. To get examples for operators like <i>if</i>, <i"
+">do</i>, or <i>lambda</i> the argument must be a string, e.g. <i>example(\"do"
+"\")</i>. <i>example</i> is not case sensitive. Most topics are function names."
+"<br><br><i>example()</i> returns the list of all recognized topics.<br><br>The"
+" name of the file containing the examples is given by the global option variab"
+"le <i>manual_demo</i>, which defaults to <i>\"manual.demo\"</i>.<br><br><i>exa"
+"mple</i> quotes its argument. <i>example</i> returns <i>done</i> unless no exa"
+"mples are found or there is no argument, in which case <i>example</i> returns "
+"the list of all recognized topics."
+msgstr "<h1>Maxima yordam tizimi</h1><h2><i>apropos</i> funksiyasi</h2>Nomining istalgan joyida <i>name</i> uçraydigan Maxima nomlarini qidiradi; <i>name</i> satr yoki belgi bölişi kerak. Şunday qilib, <i>apropos(exp)</i> nomida exp qismi mavjud bölgan <i>expand</i>, <i>exp</i> va <i>exponentialize</i> kabi barşa bayroqlar va funksiyalar röyxatini qaytaradi. Şuningdek, agar siz Maxima buyruği yoki özgaruvçisi nomining faqat bir qismini eslasangiz, nomning qolgan qismini topiş uşun uşbu buyruqdan foydalanişingiz mumkin. Xuddi şunday, köpinça <i>tr_</i> bilan boşlanadigan translyatorga oid köplab kalitlar röyxatini topiş uşun <i>apropos(tr_)</i> ni terişingiz mumkin.<br><br><i>apropos(\"\")</i> barşa Maxima nomlari röyxatini qaytaradi.<br><br>Agar heç qanday nom topilmasa, <i>apropos</i> böş röyxat [] qaytaradi.<br><br><h2><i>describe</i> funksiyasi</h2><i>describe(string)</i> buyruği describe(string, exact) ga ekvivalentdir.<br><br><i>describe(string, exact)</i> sarlavhasi string ga teng bölgan (katta-kiçik harflarga sezgir bölmağan) elementni, agar şunday element mavjud bölsa, topadi.<br><br><i>describe(string, inexact)</i> sarlavhasida string mavjud bölgan barşa hujjatlaştirilgan elementlarni topadi. Agar bunday elementlar bittadan köp bölsa, Maxima foydalanuvçidan körsatiş uşun bir yoki bir neçta elementni tanlaşni söraydi.<br><br><i>? foo</i> (<i>?</i> va <i>foo</i> örtasida böşliq bilan) <i>describe(\"foo\", exact)</i> ga, <i>?? foo</i> esa <i>describe(\"foo\", inexact)</i> ga ekvivalentdir.<br><br><i>describe(, inexact)</i> onlayn qöllanmada hujjatlaştirilgan barşa mavzular röyxatini beradi.<br><br><i>describe</i> öz argumentini qöştirnoqqa oladi. Agar biror hujjat topilsa, <i>describe</i> <i>true</i>, aks holda <i>false</i> qaytaradi.<br><h2><i>example</i> funksiyasi</h2><i>example(topic)</i> belgi yoki satr bölgan <i>topic</i> uşun baʼzi misollarni körsatadi. <i>if</i>, <i>do</i> yoki <i>lambda</i> kabi operatorlar uşun misollar oliş uşun argument satr bölişi kerak, masalan <i>example(\"do\")</i>. <i>example</i> katta-kiçik harflarga sezgir emas. Aksariyat mavzular funksiya nomlaridir.<br><br><i>example()</i> barça tanilgan mavzular röyxatini qaytaradi.<br><br>Misollarni öz içiga olgan fayl nomi global parametr özgaruvçisi <i>manual_demo</i> orqali beriladi, u standart bölib <i>\"manual.demo\"</i> ga teng.<br><br><i>example</i> öz argumentini qöştirnoqqa oladi. Agar misollar topilmasa yoki argument bölmasa, <i>example</i> tanilgan barşa mavzular röyxatini, aks holda <i>done</i> qaytaradi."
+
+#: backends/maxima/maximabackend.cpp:111
+#, kde-format
+msgid ""
+"<b>Maxima</b> is a system for the manipulation of symbolic and numerical expre"
+"ssions, including differentiation, integration, Taylor series, Laplace transfo"
+"rms, ordinary differential equations, systems of linear equations, polynomials"
+", and sets, lists, vectors, matrices, and tensors. Maxima yields high precisio"
+"n numeric results by using exact fractions, arbitrary precision integers, and "
+"variable precision floating point numbers. Maxima can plot functions and data "
+"in two and three dimensions."
+msgstr "<b>Maxima</b> — simvolik va sonli ifodalarni, jumladan differensiallaş, integrallaş, Teylor qatorlari, Laplas almaştirişlari, oddiy differensial tenglamalar, çiziqli tenglamalar tizimlari, köphadlar hamda töplamlar, röyxatlar, vektorlar, matritsalar va tenzorlarni qayta işlaş tizimi. Maxima aniq kasrlar, ixtiyoriy aniqlikdagi butun sonlar va özgaruvçan aniqlikdagi suzuvçi nuqtali sonlardan foydalanib yuqori aniqlikdagi sonli natijalarni beradi. Maxima ikki va uç ölçamda funksiyalar va maʼlumotlar grafiklarini çizişi mumkin."
+
+#. i18n: ectx: label, entry (Path), group (MaximaBackend)
+#: backends/maxima/maximabackend.kcfg:10
+#, kde-format
+msgid "Path to the Maxima executable"
+msgstr "Maxima bajariluvçi fayliga yöl"
+
+#: backends/maxima/maximaexpression.cpp:89
+#: backends/python/pythonexpression.cpp:61
+#: backends/qalculate/qalculateexpression.cpp:629
+#, kde-format
+msgid "Failed to create a temporary file for writing."
+msgstr "Yoziş uşun vaqtinçalik fayl yaratiş amalga oşmadi."
+
+#: backends/maxima/maximaexpression.cpp:117
+#, kde-format
+msgid "Error: Too many */"
+msgstr "Xato: Juda köp */"
+
+#: backends/maxima/maximaexpression.cpp:130
+#, kde-format
+msgid "Error: Too many /*"
+msgstr "Xato: Juda köp /*"
+
+#: backends/maxima/maximaexpression.cpp:136
+#, kde-format
+msgid "Error: expected \" before ;"
+msgstr "Xato: ; dan oldin \" kutilgan edi"
+
+#: backends/maxima/maximaexpression.cpp:468
+#, kde-format
+msgid "Waiting for the plot result"
+msgstr "Grafik natijasi kutilmoqda"
+
+#: backends/maxima/maximaextensions.cpp:31
+#, kde-format
+msgid "Maxima batch file (*.mac)"
+msgstr "Maxima paket fayli (*.mac)"
+
+#: backends/maxima/maximasession.cpp:58
+#, kde-format
+msgid "Failed to start Maxima, please check Maxima's installation."
+msgstr "Maxima'ni işga tuşiriş amalga oşmadi, iltimos Maxima örnatilişini tekşiring."
+
+#: backends/maxima/maximasession.cpp:77
+#, kde-format
+msgid ""
+"Maxima didn't respond with the proper prompt, please check Maxima installation"
+"."
+msgstr "Maxima töğri taklif satri bilan javob bermadi, iltimos Maxima örnatilişini tekşiring."
+
+#: backends/maxima/maximasession.cpp:241
+#, kde-format
+msgid "Failed to start Maxima"
+msgstr "Maxima'ni işga tuşiriş amalga oşmadi"
+
+#: backends/maxima/maximasession.cpp:308
+#, kde-format
+msgid "Maxima crashed. restarting..."
+msgstr "Maxima işdan çiqdi. qayta işga tuşirilmoqda..."
+
+#: backends/maxima/maximasession.cpp:322
+#, kde-format
+msgid "Maxima crashed twice within a short time. Stopping to try starting"
+msgstr "Maxima qisqa vaqt içida ikki marta işdan çiqdi. Işga tuşirişga uriniş töxtatildi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_19)
+#: backends/maxima/settings.ui:42 backends/octave/settings.ui:179
+#: backends/qalculate/settings.ui:166 backends/sage/settings.ui:42
+#: backends/scilab/settings.ui:27
+#, kde-format
+msgid "Executable:"
+msgstr "Bajariluvçi fayl:"
+
+#: backends/octave/octavebackend.cpp:65
+#, kde-format
+msgctxt ""
+"the url to the documentation of Octave, please check if there is a translated "
+"version and use the correct url"
+msgid "https://octave.org/doc/interpreter/"
+msgstr "https://octave.org/doc/interpreter/"
+
+#: backends/octave/octavebackend.cpp:70
+#, kde-format
+msgid ""
+"<b>GNU Octave</b> is a high-level language, primarily intended for numerical c"
+"omputations. <br/>It provides a convenient command line interface for solving "
+"linear and nonlinear problems numerically, and for performing other numerical "
+"experiments using a language that is mostly compatible with Matlab."
+msgstr "<b>GNU Octave</b> — asosan sonli hisoblaşlar uşun möljallangan yuqori darajadagi til. <br/>U çiziqli va çiziqli bölmağan masalalarni sonli yeçiş hamda Matlab bilan asosan mos keladigan tildan foydalanib boşqa sonli tajribalarni ötkaziş uşun qulay buyruq satri interfeysini taqdim etadi."
+
+#: backends/octave/octaveexpression.cpp:240
+#, kde-format
+msgid "Invalid image file generated."
+msgstr "Notoğri rasm fayli yaratildi."
+
+#: backends/octave/octaveextensions.cpp:34
+#, kde-format
+msgid "Octave script file (*.m)"
+msgstr "Octave skript fayli (*.m)"
+
+#: backends/octave/octavesession.cpp:96
+#, kde-format
+msgid "Failed to start Octave, please check Octave installation."
+msgstr "Octave'ni işga tuşiriş amalga oşmadi, iltimos Octave örnatilişini tekşiring."
+
+#: backends/octave/octavesession.cpp:280 backends/sage/sageexpression.cpp:50
+#, kde-format
+msgid "Syntax Error"
+msgstr "Sintaksis xatosi"
+
+#: backends/octave/octavesession.cpp:402
+#, kde-format
+msgid "Plot integration test failed."
+msgstr "Grafik integratsiyasi sinovi amalga oşmadi."
+
+#: backends/octave/octavesession.cpp:406
+#, kde-format
+msgid "The integration of plots will be disabled."
+msgstr "Grafiklar integratsiyasi öçiriladi."
+
+#: backends/octave/octavesession.cpp:407 backends/sage/sagesession.cpp:358
+#: backends/sage/sagesession.cpp:369 cantor.cpp:247 cantor.cpp:249
+#: cantor.cpp:464 cantor.cpp:471 lib/session.cpp:334 main.cpp:64 main.cpp:121
+#: markdownentry.cpp:1168 textentry.cpp:861 worksheet.cpp:1646
+#, kde-format
+msgid "Cantor"
+msgstr "Cantor"
+
+#: backends/python/pythonbackend.cpp:67
+#, kde-format
+msgctxt "The url to the documentation Python"
+msgid "https://docs.python.org/3/"
+msgstr "https://docs.python.org/3/"
+
+#: backends/python/pythonbackend.cpp:72
+#, kde-format
+msgid ""
+"<b>Python</b> is a remarkably powerful dynamic programming language that is us"
+"ed in a wide variety of application domains. There are several Python packages"
+" to scientific programming."
+msgstr "<b>Python</b> — turli xil ilova sohalarida işlatiladigan nihoyatda kuçli dinamik dasturlaş tili. Ilmiy dasturlaş uşun bir neçta Python paketlari mavjud."
+
+#. i18n: ectx: label, entry (plotExtenstionGraphicPackage), group (PythonBackend)
+#: backends/python/pythonbackend.kcfg:44
+#, kde-format
+msgid "Graphical package to be used for the Plot Assistant"
+msgstr "Grafik çiziş yordamçisida işlatiladigan grafik paket"
+
+#: backends/python/pythonextensions.cpp:283
+#, kde-format
+msgid "# Sorry, but Bokeh doesn't support 3d plotting"
+msgstr "# Uzr, ammo Bokeh 3D grafik çizişni qöllab-quvvatlamaydi"
+
+#: backends/python/pythonextensions.cpp:299
+#, kde-format
+msgid "Python script file (*.py)"
+msgstr "Python skript fayli (*.py)"
+
+#: backends/python/pythonsession.cpp:72
+#, kde-format
+msgid "Failed to start Python, please check Python installation."
+msgstr "Python'ni işga tuşiriş amalga oşmadi, iltimos Python örnatilişini tekşiring."
+
+#: backends/python/pythonsession.cpp:269
+#, kde-format
+msgid "Cantor Python server stopped working."
+msgstr "Cantor Python serveri işlaşdan töxtadi."
+
+#: backends/python/pythonsession.cpp:273
+#, kde-format
+msgid "Failed to start Cantor python server."
+msgstr "Cantor Python serverini işga tuşiriş amalga oşmadi."
+
+#: backends/python/pythonsession.cpp:277
+#, kde-format
+msgid "Communication with Cantor python server failed for unknown reasons."
+msgstr "Cantor Python serveri bilan aloqa nomaʼlum sabablarga köra uzildi."
+
+#: backends/python/pythonsession.cpp:303
+#, kde-format
+msgid ""
+"For using integrated graphics with Matplotlib package, you need to install \"m"
+"atplotlib\" python package first."
+msgstr "Matplotlib paketi bilan birlaştirilgan grafikadan foydalaniş uşun avval \"matplotlib\" Python paketini örnatişingiz kerak."
+
+#: backends/python/pythonsession.cpp:309
+#, kde-format
+msgid ""
+"For using integrated graphic with Plot.ly, you need to install \"plotly\" pyth"
+"on package and special Plot.ly-compatible \"orca\" executable. See \"Static Im"
+"age Export\" article in Plot.ly documentation for details."
+msgstr "Plot.ly bilan birlaştirilgan grafikadan foydalaniş uşun \"plotly\" Python paketini va maxsus Plot.ly bilan mos keladigan \"orca\" bajariluvçi faylini örnatişingiz kerak. Tafsilotlar uşun Plot.ly hujjatlaridagi \"Static Image Export\" maqolasiga qarang."
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/python/settings.ui:238
+#, kde-format
+msgid "matplotlib"
+msgstr "matplotlib"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/python/settings.ui:243
+#, kde-format
+msgid "pylab"
+msgstr "pylab"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/python/settings.ui:248
+#, kde-format
+msgid "plot.ly"
+msgstr "plot.ly"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotExtenstionGraphicPackage)
+#: backends/python/settings.ui:258
+#, kde-format
+msgid "bokeh"
+msgstr "bokeh"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, QalculatePlotAssistantBase)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:14
+#, kde-format
+msgid "Cantor - Plot Dialog"
+msgstr "Cantor - Grafik çiziş oynasi"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:24
+#, kde-format
+msgid "Functions"
+msgstr "Funksiyalar"
+
+#. i18n: ectx: property (text), widget (QTableWidget, functionTable)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:40
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#. i18n: ectx: property (text), widget (QTableWidget, functionTable)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:45
+#, kde-format
+msgid "Expression"
+msgstr "Ibora"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:72
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeButton)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:82
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, clearButton)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:92
+#, kde-format
+msgid "Clear List"
+msgstr "Röyxatni tozalaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:107
+#, kde-format
+msgid "X variable"
+msgstr "X özgaruvçisi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:134
+#, kde-format
+msgid "Style"
+msgstr "Uslub"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:145
+#: backends/qalculate/settings.ui:445
+#, kde-format
+msgid "Lines"
+msgstr "Çiziqlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:150
+#: backends/qalculate/settings.ui:450
+#, kde-format
+msgid "Points"
+msgstr "Oçkolar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:155
+#: backends/qalculate/settings.ui:455
+#, kde-format
+msgid "Points and Lines"
+msgstr "Nuqtalar va çiziqlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:160
+#: backends/qalculate/settings.ui:460
+#, kde-format
+msgid "Boxes"
+msgstr "Qutiçalar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:165
+#: backends/qalculate/settings.ui:465
+#, kde-format
+msgid "Histogram"
+msgstr "Gistogramma"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:170
+#, kde-format
+msgid "Steps"
+msgstr "Qadamlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:175
+#: backends/qalculate/settings.ui:475
+#, kde-format
+msgid "Candlesticks"
+msgstr "Şamdonlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, styleBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:180
+#: backends/qalculate/settings.ui:480
+#, kde-format
+msgid "Dots"
+msgstr "Nuqtalar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:192
+#, kde-format
+msgid "Smoothing"
+msgstr "Tekislaş"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, smoothingBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_minExp)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_angleUnit)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_structuring)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotSmoothing)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:203
+#: backends/qalculate/settings.ui:123 backends/qalculate/settings.ui:235
+#: backends/qalculate/settings.ui:269 backends/qalculate/settings.ui:416
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, smoothingBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotSmoothing)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:208
+#: backends/qalculate/settings.ui:421
+#, kde-format
+msgid "Monotonic"
+msgstr "Monoton"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, smoothingBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:213
+#, kde-format
+msgid "Natural Cubic Splines"
+msgstr "Tabiiy kubik splaynlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, smoothingBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotSmoothing)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:218
+#: backends/qalculate/settings.ui:431
+#, kde-format
+msgid "Bezier"
+msgstr "Beze"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, smoothingBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotSmoothing)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:223
+#: backends/qalculate/settings.ui:436
+#, kde-format
+msgid "Bezier (monotonic)"
+msgstr "Beze (monoton)"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:233
+#, kde-format
+msgid "Function Range"
+msgstr "Funksiya sohasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:239
+#, kde-format
+msgid "X range"
+msgstr "X oraliği"
+
+#. i18n: ectx: property (text), widget (KLineEdit, xMinEdit)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:254
+#, kde-format
+msgid "0"
+msgstr "0"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:261
+#, kde-format
+msgid "-"
+msgstr "-"
+
+#. i18n: ectx: property (text), widget (KLineEdit, xMaxEdit)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:274
+#, kde-format
+msgid "10"
+msgstr "10"
+
+#. i18n: ectx: property (text), widget (QRadioButton, stepsButton)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:283
+#, kde-format
+msgid "Sa&mpling rate"
+msgstr "Na&muna oliş tezligi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, stepButton)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:293
+#, kde-format
+msgid "Step si&ze"
+msgstr "Qadam &ölçami"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_4)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:324
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_19)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:332
+#, kde-format
+msgid "Plot title"
+msgstr "Grafik sarlavhasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_20)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:353
+#, kde-format
+msgid "X-axis label"
+msgstr "X öqi yorliği"
+
+#. i18n: ectx: property (text), widget (QLabel, label_21)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:374
+#, kde-format
+msgid "Y-axis label"
+msgstr "Y öqi yorliği"
+
+#. i18n: ectx: property (text), widget (QLabel, label_22)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:395
+#, kde-format
+msgid "Legend position"
+msgstr "Afsona joylaşuvi"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:403
+#: backends/qalculate/settings.ui:499
+#, kde-format
+msgid "Hide legend"
+msgstr "Afsonani yaşiriş"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:408
+#: backends/qalculate/settings.ui:504
+#, kde-format
+msgid "Top-left"
+msgstr "Yuqori-çap"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:413
+#: backends/qalculate/settings.ui:509
+#, kde-format
+msgid "Top-right"
+msgstr "Yuqori-öng"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:418
+#: backends/qalculate/settings.ui:514
+#, kde-format
+msgid "Bottom-left"
+msgstr "Pastki-çap"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:423
+#: backends/qalculate/settings.ui:519
+#, kde-format
+msgid "Bottom-right"
+msgstr "Pastki-öng"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:428
+#: backends/qalculate/settings.ui:524
+#, kde-format
+msgid "Below"
+msgstr "Pastda"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, legendBox)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotLegend)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:433
+#: backends/qalculate/settings.ui:529
+#, kde-format
+msgid "Outside"
+msgstr "Taşqarida"
+
+#. i18n: ectx: property (text), widget (QCheckBox, gridCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:445
+#, kde-format
+msgid "Display Grid"
+msgstr "Törni körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, borderCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:452
+#, kde-format
+msgid "Display full border"
+msgstr "Töliq çegara körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, colorCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:463
+#, kde-format
+msgid "Use Colors"
+msgstr "Ranglardan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, inlineCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:470
+#, kde-format
+msgid "Display inline"
+msgstr "Satr içida körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, xLogCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:481
+#, kde-format
+msgid "Logarithmic x scale"
+msgstr "Logarifmik x şkalasi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, yLogCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:502
+#, kde-format
+msgid "Logarithmic y scale"
+msgstr "Logarifmik y şkalasi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:521
+#, kde-format
+msgid "File Options"
+msgstr "Fayl parametrlari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, saveCheckBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:527
+#, kde-format
+msgid "Save plot to file"
+msgstr "Grafikni faylga saqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_23)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:547
+#, kde-format
+msgid "File type"
+msgstr "Fayl turi"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:555
+#, kde-format
+msgid "Detect from filename"
+msgstr "Fayl nomidan aniqlaş"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:560
+#, kde-format
+msgid "PNG"
+msgstr "PNG"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:565
+#, kde-format
+msgid "PS"
+msgstr "PS"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:570
+#, kde-format
+msgid "EPS"
+msgstr "EPS"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:575
+#: worksheet.cpp:2408 worksheet.cpp:2432 worksheet.cpp:2450 worksheet.cpp:2467
+#, kde-format
+msgid "LaTeX"
+msgstr "LaTeX"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:580
+#, kde-format
+msgid "SVG"
+msgstr "SVG"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, saveFileBox)
+#: backends/qalculate/plotassistant/qalculateplotdialog.ui:585
+#, kde-format
+msgid "FIG"
+msgstr "FIG"
+
+#: backends/qalculate/qalculatebackend.cpp:51
+#, kde-format
+msgid ""
+"<b>Qalculate!</b> is a multi-purpose cross-platform desktop calculator. It is "
+"simple to use but provides power and versatility normally reserved for complic"
+"ated math packages, as well as useful tools for everyday needs (such as curren"
+"cy conversion and percent calculation). Features include a large library of cu"
+"stomizable functions, unit calculations and conversion, physical constants, sy"
+"mbolic calculations (including integrals and equations), arbitrary precision, "
+"uncertainty propagation, interval arithmetic, plotting,"
+msgstr "<b>Qalculate!</b> — köp maqsadli, kross-platformali iş stoli kalkulyatori. Undan foydalaniş oson, ammo u odatda murakkab matematik paketlarga xos bölgan quvvat va moslaşuvçanlikni hamda kundalik ehtiyojlar uşun foydali vositalarni (masalan, valyuta konvertatsiyasi va foiz hisoblaş) taqdim etadi. Imkoniyatlari qatoriga moslanuvçan funksiyalarning katta kutubxonasi, birliklarni hisoblaş va ötkaziş, fizik doimiylar, simvolik hisoblaşlar (jumladan integrallar va tenglamalar), ixtiyoriy aniqlik, noaniqlik tarqalişi, oraliq arifmetika, grafik çiziş kiradi,"
+
+#. i18n: ectx: label, entry (Path), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:9
+#, kde-format
+msgid "Path to the Qalculate! executable"
+msgstr "Qalculate! bajariluvçi fayliga yöl"
+
+#. i18n: ectx: label, entry (postConversion), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:21
+#, kde-format
+msgid ""
+"If and how units will be automatically converted. If true, convert to the best"
+" suited SI units (the least amount of units)."
+msgstr "Birliklar avtomatik ravişda ötkazilişi va qanday ötkazilişi. Agar rost bölsa, eng mos SI birliklariga (eng kam miqdordagi birliklarga) ötkaziladi."
+
+#. i18n: ectx: label, entry (angleUnit), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:25
+#, kde-format
+msgid "Default angle unit for trigonometric functions."
+msgstr "Trigonometrik funksiyalar uçun standart burçak birligi."
+
+#. i18n: ectx: label, entry (base), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:35
+#, kde-format
+msgid "Base of parsed and evaluated numbers."
+msgstr "Tahlil qilingan va hisoblangan sonlarning asosi."
+
+#. i18n: ectx: label, entry (structuring), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:44
+#, kde-format
+msgid "If the evaluation result will be simplified or factorized."
+msgstr "Hisoblaş natijasi soddalaştirilişi yoki köpaytuvçilarga ajratilişi."
+
+#. i18n: ectx: label, entry (fractionFormat), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:54
+#, kde-format
+msgid ""
+"If rational numbers will be displayed with decimals, as a fraction, or somethi"
+"ng in between."
+msgstr "Rasional sonlar önlik kasr, oddiy kasr yoki ularning örtasidagi körinişda körsatilişi."
+
+#. i18n: ectx: label, entry (indicateInfiniteSeries), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:58
+#, kde-format
+msgid ""
+"Show that the digit series of a number continues forever with three dots, inst"
+"ead of rounding (ex. 2/3 displays as 0.666666... instead of 0.666667)."
+msgstr "Sonning raqamlar ketma-ketligi yaxlitlanmasdan çeksiz davom etişini uç nuqta bilan körsatiş (masalan, 2/3 ni 0.666667 örniga 0.666666... deb körsatiş)."
+
+#. i18n: ectx: label, entry (useAllPrefixes), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:62
+#, kde-format
+msgid ""
+"Use all decimal SI prefixes. If false, prefixes which is not a multiple of tho"
+"usand (centi, deci, deca, hecto) will not be used automatically."
+msgstr "Barşa önlik SI old qöşimçalaridan foydalaniş. Agar yolğon bölsa, mingga karrali bölmağan old qöşimçalar (senti, desi, deka, gekto) avtomatik ravişda işlatilmaydi."
+
+#. i18n: ectx: label, entry (negativeExponents), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:66
+#, kde-format
+msgid ""
+"If true, negative exponents will be used instead of division (ex. 5/x^2 become"
+"s 5*x^-2)."
+msgstr "Agar rost bölsa, böliş örniga manfiy darajalar işlatiladi (masalan, 5/x^2 ifodasi 5*x^-2 böladi)."
+
+#. i18n: ectx: label, entry (minExp), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:76
+#, kde-format
+msgid "Numerical display."
+msgstr "Sonli köriniş."
+
+#. i18n: ectx: label, entry (inlinePlot), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:80
+#, kde-format
+msgid ""
+"If true, plots will be displayed inside the worksheet. If not they appear in a"
+" separate window."
+msgstr "Agar rost bölsa, grafiklar iş varaqi içida körsatiladi. Aks holda ular alohida oynada paydo böladi."
+
+#. i18n: ectx: label, entry (coloredPlot), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:84
+#, kde-format
+msgid "Whether colors should be used in plots."
+msgstr "Grafiklarda ranglardan foydalaniş kerakmi."
+
+#. i18n: ectx: label, entry (plotGrid), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:88
+#, kde-format
+msgid "Whether a grid should be plotted."
+msgstr "Tör çizilişi kerakmi."
+
+#. i18n: ectx: label, entry (plotBorder), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:92
+#, kde-format
+msgid "Whether full borders should be drawn around the plot."
+msgstr "Grafik atrofida töliq çegaralar çizilişi kerakmi."
+
+#. i18n: ectx: label, entry (plotLineWidth), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:96
+#, kde-format
+msgid "Width of lines, in pixels."
+msgstr "Çiziqlar qalinligi, piksellarda."
+
+#. i18n: ectx: label, entry (plotSteps), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:100
+#, kde-format
+msgid "Number of interpolation steps to be used in plotting."
+msgstr "Grafik çizişda işlatiladigan interpolyatsiya qadamlari soni."
+
+#. i18n: ectx: label, entry (plotSmoothing), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:111
+#, kde-format
+msgid "Smoothing mode in plots."
+msgstr "Grafiklarda tekislaş rejimi."
+
+#. i18n: ectx: label, entry (plotStyle), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:125
+#, kde-format
+msgid "Style of plots."
+msgstr "Grafiklar uslubi."
+
+#. i18n: ectx: label, entry (plotLegend), group (QalculateBackend)
+#: backends/qalculate/qalculatebackend.kcfg:138
+#, kde-format
+msgid "Legend position in plots."
+msgstr "Grafiklarda afsona joylaşuvi."
+
+#: backends/qalculate/qalculateexpression.cpp:138
+#, kde-format
+msgid "Qalculate reports it cannot print. Is gnuplot installed?"
+msgstr "Qalculate çop eta olmasligini xabar qilmoqda. gnuplot örnatilganmi?"
+
+#: backends/qalculate/qalculateexpression.cpp:159
+#, kde-format
+msgid "missing %1"
+msgstr "%1 yetişmayapti"
+
+#: backends/qalculate/qalculateexpression.cpp:249
+#, kde-format
+msgid "%1 must be a number."
+msgstr "%1 son bölişi kerak."
+
+#: backends/qalculate/qalculateexpression.cpp:250
+#, kde-format
+msgid "%1 must be a integer."
+msgstr "%1 butun son bölişi kerak."
+
+#: backends/qalculate/qalculateexpression.cpp:251
+#, kde-format
+msgid "%1 must be a boolean."
+msgstr "%1 mantiqiy qiymat bölişi kerak."
+
+#: backends/qalculate/qalculateexpression.cpp:252
+#, kde-format
+msgid "invalid option for %1: %2"
+msgstr "%1 uşun notoğri parametr: %2"
+
+#: backends/qalculate/qalculateexpression.cpp:579
+#, kde-format
+msgid "found multiple expressions in one plot command (%1 and %2)."
+msgstr "bitta grafik çiziş buyruğida bir neçta ifodalar topildi (%1 va %2)."
+
+#: backends/qalculate/qalculateexpression.cpp:666
+#: backends/qalculate/qalculateexpression.cpp:774
+#, kde-format
+msgid "ERROR"
+msgstr "XATO"
+
+#: backends/qalculate/qalculateexpression.cpp:668
+#: backends/qalculate/qalculateexpression.cpp:776
+#, kde-format
+msgid "WARNING"
+msgstr "OGOHLANTIRIŞ"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:47
+#, kde-format
+msgid "No function, variable or unit with specified name exist."
+msgstr "Körsatilgan nomga ega funksiya, özgaruvçi yoki birlik mavjud emas."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:54
+#, kde-format
+msgid "Function: %1"
+msgstr "Funksiya: %1"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:139
+#, kde-format
+msgid "Plotting interface"
+msgstr "Grafik çiziş interfeysi"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:140
+#, kde-format
+msgid "Plots one or more functions either inline or in a separate window."
+msgstr "Bir yoki bir neçta funksiyaning grafigini satr içida yoki alohida oynada çizadi."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:141
+#, kde-format
+msgid "expression"
+msgstr "ifoda"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:142
+#, kde-format
+msgid "option"
+msgstr "option"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:143
+#, kde-format
+msgid "value"
+msgstr "qiymat"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:147
+#, kde-format
+msgid "integer"
+msgstr "butun son"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:148
+#, kde-format
+msgid "boolean"
+msgstr "mantiqiy"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:149
+#, kde-format
+msgid "number"
+msgstr "raqam"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:150
+#, kde-format
+msgid "default: %1"
+msgstr "standart: %1"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:210
+#, kde-format
+msgid "The function's name"
+msgstr "Funksiya nomi"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:212
+#, kde-format
+msgid "Title label"
+msgstr "Sarlavha yorliği"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:213
+#, kde-format
+msgid "x-axis label"
+msgstr "x öqi yorliği"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:214
+#, kde-format
+msgid "y-axis label"
+msgstr "y öqi yorliği"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:215
+#, kde-format
+msgid ""
+"Image to save plot to. If empty shows plot in a window on the screen. If inlin"
+"e=true the image is shown regardless of this option."
+msgstr "Grafik saqlanadigan rasm. Agar böş bölsa, grafikni ekrandagi oynada körsatadi. Agar inline=true bölsa, rasm uşbu parametrdan qatʼi nazar körsatiladi."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:216
+#, kde-format
+msgid "The image type to save as. One of auto, png, ps, eps, latex, svg, fig."
+msgstr "Saqlaş uşun rasm turi. Quyidagilardan biri: auto, png, ps, eps, latex, svg, fig."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:217
+#, kde-format
+msgid "Set to true for colored plot, false for monochrome."
+msgstr "Rangli grafik uşun rost (true), oq-qora uşun yolğon (false) qilib belgilang."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:218
+#, kde-format
+msgid "Minimum x-axis value."
+msgstr "Minimal x öqi qiymati."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:219
+#, kde-format
+msgid "Maximum x-axis value."
+msgstr "Maksimal x öqi qiymati."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:220
+#, kde-format
+msgid "If a logarithmic scale shall be used for the x-axis."
+msgstr "Agar x öqi uşun logarifmik şkala işlatilişi kerak bölsa."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:221
+#, kde-format
+msgid "If a logarithmic scale shall be used for the y-axis."
+msgstr "Agar y öqi uşun logarifmik şkala işlatilişi kerak bölsa."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:222
+#, kde-format
+msgid "Logarithmic base for the x-axis."
+msgstr "x öqi uşun logarifmik asos."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:223
+#, kde-format
+msgid "Logarithmic base for the y-axis."
+msgstr "y öqi uşun logarifmik asos."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:224
+#, kde-format
+msgid "If a grid shall be shown in the plot."
+msgstr "Agar grafikda tör körsatilişi kerak bölsa."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:225
+#, kde-format
+msgid ""
+"If the plot shall be surrounded by borders on all sides (not just axis)."
+msgstr "Agar grafik (faqat öqlar bilan emas) barşa tomonlardan çegaralar bilan öralişi kerak bölsa."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:226
+#, kde-format
+msgid "Width of lines."
+msgstr "Çiziqlar qalinligi."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:227
+#, kde-format
+msgid ""
+"Where the plot legend shall be placed. One of none, top_left, top_right, botto"
+"m_left, bottom_right, below, outside"
+msgstr "Grafik afsonasi qayerda joylaşişi kerak. Quyidagilardan biri: none, top_left, top_right, bottom_left, bottom_right, below, outside"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:228
+#, kde-format
+msgid "Plot smoothing. One of none, unique, csplines, bezier, sbezier"
+msgstr "Grafikni tekislaş. Quyidagilardan biri: none, unique, csplines, bezier, sbezier"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:229
+#, kde-format
+msgid ""
+"Plot style. One of lines, points, points_lines, boxes, histogram, steps, candl"
+"esticks, dots"
+msgstr "Grafik uslubi. Quyidagilardan biri: lines, points, points_lines, boxes, histogram, steps, candlesticks, dots"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:230
+#, kde-format
+msgid "Use scale on second x-axis."
+msgstr "Ikkinçi x öqida şkaladan foydalaniş."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:231
+#, kde-format
+msgid "Use scale on second y-axis."
+msgstr "Ikkinçi y öqida şkaladan foydalaniş."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:232
+#, kde-format
+msgid "If the plot is to be drawn inline, instead of in a new window."
+msgstr "Agar grafik yangi oynada emas, balki satr içida çizilişi kerak bölsa."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:233
+#, kde-format
+msgid "Distance between two interpolation points. See also steps."
+msgstr "Ikki interpolyatsiya nuqtasi orasidagi masofa. Şuningdek steps ga qarang."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:234
+#, kde-format
+msgid "Number of interpolation points. See also step."
+msgstr "Interpolyatsiya nuqtalari soni. Şuningdek step ga qarang."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:235
+#, kde-format
+msgid "The name of the x variable. This must be an unknown variable"
+msgstr "x özgaruvçisining nomi. Bu nomaʼlum özgaruvçi bölişi kerak"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:242
+#, kde-format
+msgid "Save variables to a file"
+msgstr "Özgaruvçilarni faylga saqlaş"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:243
+#, kde-format
+msgid ""
+"Save all currently defined variables to a file. They can be reloaded with %1."
+msgstr "Hozirda aniqlangan barşa özgaruvçilarni faylga saqlaş. Ularni %1 yordamida qayta yuklaş mumkin."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:244
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:253
+#, kde-format
+msgid "file"
+msgstr "fayl"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:245
+#, kde-format
+msgid "file: the file to save to"
+msgstr "file: saqlanadigan fayl"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:251
+#, kde-format
+msgid "Load variables from a file"
+msgstr "Özgaruvçilarni fayldan yuklaş"
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:252
+#, kde-format
+msgid "Load variables from a file that has previously been created by %1."
+msgstr "Avval %1 tomonidan yaratilgan fayldan özgaruvçilarni yuklaş."
+
+#: backends/qalculate/qalculatesyntaxhelpobject.cpp:254
+#, kde-format
+msgid "file: the file to load"
+msgstr "file: yuklanadigan fayl"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: backends/qalculate/settings.ui:52
+#, kde-format
+msgid "Indicate infinite series:"
+msgstr "Çeksiz qatorni körsatiş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#: backends/qalculate/settings.ui:62
+#, kde-format
+msgid "Use negative exponents:"
+msgstr "Manfiy darajalardan foydalaniş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: backends/qalculate/settings.ui:75
+#, kde-format
+msgid "Numerical display:"
+msgstr "Sonli köriniş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: backends/qalculate/settings.ui:85
+#, kde-format
+msgid "Use all SI prefixes:"
+msgstr "Barşa SI old qöşimçalaridan foydalaniş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: backends/qalculate/settings.ui:95
+#, kde-format
+msgid "Number base:"
+msgstr "Sanoq sistemasi asosi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: backends/qalculate/settings.ui:112
+#, kde-format
+msgid "Fraction format:"
+msgstr "Kasr formati:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_minExp)
+#: backends/qalculate/settings.ui:128
+#, kde-format
+msgid "Pure"
+msgstr "Sof"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_minExp)
+#: backends/qalculate/settings.ui:133
+#, kde-format
+msgid "Scientific"
+msgstr "Ilmiy"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_minExp)
+#: backends/qalculate/settings.ui:138
+#, kde-format
+msgid "Precision"
+msgstr "Aniqlik"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_fractionFormat)
+#: backends/qalculate/settings.ui:174
+#, kde-format
+msgid "Decimal"
+msgstr "Önlik"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_fractionFormat)
+#: backends/qalculate/settings.ui:179
+#, kde-format
+msgid "Exact"
+msgstr "Aniq"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_fractionFormat)
+#: backends/qalculate/settings.ui:184
+#, kde-format
+msgid "Fractional"
+msgstr "Kasrli"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_fractionFormat)
+#: backends/qalculate/settings.ui:189
+#, kde-format
+msgid "Combined"
+msgstr "Birlaştirilgan"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: backends/qalculate/settings.ui:205 worksheetentry.cpp:512
+#: worksheetentry.cpp:534
+#, kde-format
+msgid "Evaluate"
+msgstr "Baho beriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: backends/qalculate/settings.ui:211
+#, kde-format
+msgid "Convert to best SI units:"
+msgstr "Eng mos SI birliklariga ötkaziş:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_angleUnit)
+#: backends/qalculate/settings.ui:240
+#, kde-format
+msgid "Radians"
+msgstr "Radianlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_angleUnit)
+#: backends/qalculate/settings.ui:245
+#, kde-format
+msgid "Degrees"
+msgstr "Graduslar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_angleUnit)
+#: backends/qalculate/settings.ui:250
+#, kde-format
+msgid "Gradians"
+msgstr "Gradlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: backends/qalculate/settings.ui:258
+#, kde-format
+msgid "Structuring Mode:"
+msgstr "Tuzilmalaş rejimi:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_structuring)
+#: backends/qalculate/settings.ui:274
+#, kde-format
+msgid "Simplify"
+msgstr "Soddalaştiriş"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_structuring)
+#: backends/qalculate/settings.ui:279
+#, kde-format
+msgid "Factorize"
+msgstr "Köpaytuvçilarga ajratiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: backends/qalculate/settings.ui:300
+#, kde-format
+msgid "Angle unit:"
+msgstr "Burçak birligi:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: backends/qalculate/settings.ui:311
+#, kde-format
+msgid "Plotting"
+msgstr "Grafik çiziş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: backends/qalculate/settings.ui:317
+#, kde-format
+msgid "Display plots inline:"
+msgstr "Grafiklarni satr içida körsatiş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: backends/qalculate/settings.ui:354
+#, kde-format
+msgid "Show full borders:"
+msgstr "Töliq çegaralarni körsatiş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_17)
+#: backends/qalculate/settings.ui:371
+#, kde-format
+msgid "Width of lines:"
+msgstr "Çiziqlar qalinligi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_18)
+#: backends/qalculate/settings.ui:388
+#, kde-format
+msgid "Sampling rate:"
+msgstr "Namuna oliş tezligi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: backends/qalculate/settings.ui:405
+#, kde-format
+msgid "Smoothing Mode:"
+msgstr "Tekislaş rejimi:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotSmoothing)
+#: backends/qalculate/settings.ui:426
+#, kde-format
+msgid "Natural cubic Splines"
+msgstr "Tabiiy kubik splaynlar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_plotStyle)
+#: backends/qalculate/settings.ui:470
+#, kde-format
+msgctxt "Plot Style"
+msgid "Steps"
+msgstr "Qadamlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#: backends/qalculate/settings.ui:488
+#, kde-format
+msgid "Legend Position:"
+msgstr "Afsona joylaşuvi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#: backends/qalculate/settings.ui:550
+#, kde-format
+msgid "Colored Plots:"
+msgstr "Rangli grafiklar:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: backends/qalculate/settings.ui:560
+#, kde-format
+msgid "Show grid:"
+msgstr "Törni körsatiş:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#: backends/qalculate/settings.ui:570
+#, kde-format
+msgid "Plot Style:"
+msgstr "Grafik uslubi:"
+
+#: backends/qthelpconfig.cpp:44
+#, kde-format
+msgctxt "@title:window"
+msgid "Modify Entry"
+msgstr "Yozuvni özgartiriş"
+
+#: backends/qthelpconfig.cpp:46
+#, kde-format
+msgctxt "@title:window"
+msgid "Add New Entry"
+msgstr "Yangi yozuv qöşiş"
+
+#: backends/qthelpconfig.cpp:63
+#, kde-format
+msgid "Name cannot be empty."
+msgstr "Nom böş bölişi mumkin emas."
+
+#: backends/qthelpconfig.cpp:83
+#, kde-format
+msgid "Add local documentation"
+msgstr "Mahalliy hujjat qöşiş"
+
+#: backends/qthelpconfig.cpp:99
+#, kde-format
+msgctxt "@action:button Allow user to get some API documentation with GHNS"
+msgid "Get New Documentation"
+msgstr "Yangi hujjatlarni oliş"
+
+#: backends/qthelpconfig.cpp:102
+#, kde-format
+msgid "Download additional documentations"
+msgstr "Qöşimça hujjatlarni yuklab oliş"
+
+#: backends/qthelpconfig.cpp:170
+#, kde-format
+msgid "Qt Compressed Help file is not valid."
+msgstr "Qt Compressed Help fayli yaroqli emas."
+
+#: backends/qthelpconfig.cpp:179
+#, kde-format
+msgid "Documentation already imported"
+msgstr "Hujjat allaqaçon import qilingan"
+
+#: backends/qthelpconfig.cpp:269
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Modify"
+msgstr "Özgartiriş"
+
+#: backends/qthelpconfig.cpp:274
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: backends/qthelpconfig.cpp:282
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Please uninstall this via GHNS."
+msgstr "Iltimos, buni GHNS orqali öçiring."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: backends/qthelpconfig.ui:20
+#, kde-format
+msgid "Install Additional Documentation Files"
+msgstr "Qöşimça hujjat fayllarini örnatiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, qchTable)
+#: backends/qthelpconfig.ui:49 lib/defaultvariablemodel.cpp:72
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, qchTable)
+#: backends/qthelpconfig.ui:54
+#, kde-format
+msgctxt "@title:column"
+msgid "Path"
+msgstr "Qöyiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: backends/qthelpconfig.ui:79
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QLabel, lIcon)
+#: backends/qthelpconfigeditdialog.ui:17
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Icon:"
+msgstr "Belgi:"
+
+#. i18n: ectx: property (toolTip), widget (KIconButton, qchIcon)
+#: backends/qthelpconfigeditdialog.ui:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select an icon"
+msgstr "Nişonçani tanlang"
+
+#. i18n: ectx: property (text), widget (QLabel, lName)
+#: backends/qthelpconfigeditdialog.ui:34
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, qchName)
+#: backends/qthelpconfigeditdialog.ui:41
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enter a name"
+msgstr "Nom kiriting"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, qchName)
+#: backends/qthelpconfigeditdialog.ui:44
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select a name..."
+msgstr "Nom tanlang..."
+
+#. i18n: ectx: property (text), widget (QLabel, lPath)
+#: backends/qthelpconfigeditdialog.ui:51
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Path:"
+msgstr "Yöl:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, qchRequester)
+#: backends/qthelpconfigeditdialog.ui:64
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select a Qt Help file..."
+msgstr "Qt Help faylini tanlang..."
+
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, qchRequester)
+#: backends/qthelpconfigeditdialog.ui:70
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select a Qt Help file..."
+msgstr "Qt Help faylini tanlang..."
+
+#: backends/R/rbackend.cpp:94
+#, kde-format
+msgctxt ""
+"the url to the documentation of R, please check if there is a translated versi"
+"on and use the correct url"
+msgid "https://cran.r-project.org/manuals.html"
+msgstr "https://cran.r-project.org/manuals.html"
+
+#: backends/R/rbackend.cpp:101
+#, kde-format
+msgid ""
+"<div style=\"line-height: 1.4;\"><h3 style=\"color: #2277dd; margin: 12px 0 6p"
+"x 0;\"><b>R Help System</b></h3><p style=\"margin: 4px 0;\">The <code>help()</"
+"code> function and <code>?</code> help operator in R provide access to the doc"
+"umentation pages for R functions, data sets, and other objects.</p><h4 style="
+"\"color: #2277dd; margin: 12px 0 6px 0;\"><b>Examples</b></h4><pre style=\"bac"
+"kground-color: #d0d0d0; color: #000000; padding: 8px; border-radius: 4px;\">he"
+"lp(lm)      # help for linear model function\n"
+"?lm           # same as above\n"
+"?\"?\"          # help for the ? operator\n"
+"example(lm)   # run examples for lm</pre><h4 style=\"color: #2277dd; margin: 1"
+"2px 0 6px 0;\"><b>Package Help</b></h4><p style=\"margin: 4px 0;\">To access h"
+"elp for a function in a package that’s not currently loaded, specify the packa"
+"ge name:</p><pre style=\"background-color: #d0d0d0; color: #000000; padding: 8"
+"px; border-radius: 4px;\">help(rlm, package=\"MASS\")\n"
+"help(package=\"MASS\")       # package index</pre></div>"
+msgstr ""
+"<div style=\"line-height: 1.4;\"><h3 style=\"color: #2277dd; margin: 12px 0 6px 0;\"><b>R yordam tizimi</b></h3><p style=\"margin: 4px 0;\">R dagi <code>help()</code> funksiyasi va <code>?</code> yordam operatori R funksiyalari, maʼlumotlar töplamlari va boşqa obyektlar uşun hujjat sahifalariga kiriş imkonini beradi.</p><h4 style=\"color: #2277dd; margin: 12px 0 6px 0;\"><b>Misollar</b></h4><pre style=\"background-color: #d0d0d0; color: #000000; padding: 8px; border-radius: 4px;\">help(lm)      # çiziqli model funksiyasi uşun yordam\n"
+"?lm           # yuqoridagi bilan bir xil\n"
+"?\"?\"          # ? operatori uşun yordam\n"
+"example(lm)   # lm uşun misollarni işga tuşiriş</pre><h4 style=\"color: #2277dd; margin: 12px 0 6px 0;\"><b>Paket yordami</b></h4><p style=\"margin: 4px 0;\">Hozirda yuklanmagan paketdagi funksiya uşun yordamga kiriş uşun paket nomini körsating:</p><pre style=\"background-color: #d0d0d0; color: #000000; padding: 8px; border-radius: 4px;\">help(rlm, package=\"MASS\")\n"
+"help(package=\"MASS\")       # paket indeksi</pre></div>"
+
+#: backends/R/rbackend.cpp:120
+#, kde-format
+msgid ""
+"<b>R</b> is a language and environment for statistical computing and graphics,"
+" similar to the S language and environment. <br/>It provides a wide variety of"
+" statistical (linear and nonlinear modelling, classical statistical tests, tim"
+"e-series analysis, classification, clustering, ...) and graphical techniques, "
+"and is highly extensible. The S language is often the vehicle of choice for re"
+"search in statistical methodology, and R provides an Open Source route to part"
+"icipation in that activity."
+msgstr "<b>R</b> — statistik hisoblaşlar va grafika uşun til va muhit bölib, S tili va muhitiga öxşaşdir. <br/>U keng turdagi statistik (çiziqli va çiziqli bölmağan modellaştiriş, klassik statistik testlar, vaqt qatorlari tahlili, tasniflaş, klasterlaş, ...) va grafik usullarni taqdim etadi hamda yuqori darajada kengaytiriluvçandir. S tili köpinça statistik metodologiya böyiça tadqiqotlar uşun tanlangan vosita böladi va R uşbu faoliyatda iştirok etiş uşun oçiq kodli yölni taqdim etadi."
+
+#: backends/R/rexpression.cpp:104
+#, kde-format
+msgid ""
+"help.start() is not supported in embedded R mode. Use help(topic) or ?topic in"
+"stead."
+msgstr "help.start() örnatilgan R rejimida qöllab-quvvatlanmaydi. Uning örniga help(topic) yoki ?topic dan foydalaning."
+
+#: backends/R/rexpression.cpp:199 backends/R/rexpression.cpp:200
+#, kde-format
+msgid "Error opening file %1"
+msgstr "%1 faylini oçişda xato"
+
+#: backends/R/rextensions.cpp:22
+#, kde-format
+msgid "R script file (*.R)"
+msgstr "R skript fayli (*.R)"
+
+#: backends/R/rserver/rserver.cpp:335
+#, kde-format
+msgid "Error Parsing Command"
+msgstr "Buyruqni tahlil qilişda xato"
+
+#. i18n: ectx: label, entry (localDoc), group (RBackend)
+#: backends/R/rserver/rserver.kcfg:9
+#, kde-format
+msgid "Url to the local R documentation"
+msgstr "Mahalliy R hujjatlariga URL manzili"
+
+#: backends/R/rsession.cpp:87
+#, kde-format
+msgid "Failed to find cantor_rserver executable."
+msgstr "cantor_rserver bajariluvçi faylini topiş amalga oşmadi."
+
+#: backends/R/rsession.cpp:99
+#, kde-format
+msgid "Failed to start R, please check R installation."
+msgstr "R ni işga tuşiriş amalga oşmadi, iltimos R örnatilişini tekşiring."
+
+#: backends/R/rsession.cpp:110
+#, kde-format
+msgid "R server did not respond."
+msgstr "R serveri javob bermadi."
+
+#: backends/R/rsession.cpp:130
+#, kde-format
+msgid "Failed to connect to R server: %1"
+msgstr "R serveriga ulaniş amalga oşmadi: %1"
+
+#: backends/R/rsession.cpp:396
+#, kde-format
+msgid "Lost connection to R server"
+msgstr "R serveri bilan aloqa uzildi"
+
+#: backends/R/rsettingswidget.cpp:30
+#, kde-format
+msgid "Double click to open file selection dialog"
+msgstr "Fayl tanlaş oynasini oçiş uşun ikki marta bosing"
+
+#: backends/R/rsettingswidget.cpp:69
+#, kde-format
+msgid "*.R *.r|R source files (*.R, *.r)"
+msgstr "*.R *.r|R manba fayllari (*.R, *.r)"
+
+#: backends/sage/sagebackend.cpp:80
+#, kde-format
+msgctxt ""
+"the url to the documentation of Sage, please check if there is a translated ve"
+"rsion and use the correct url"
+msgid "https://doc.sagemath.org/html/en/reference/index.html"
+msgstr "https://doc.sagemath.org/html/en/reference/index.html"
+
+#: backends/sage/sagebackend.cpp:85
+#, kde-format
+msgid ""
+"<b>Sage</b> is a free open-source mathematics software system licensed under t"
+"he GPL. <br/>It combines the power of many existing open-source packages into "
+"a common Python-based interface."
+msgstr "<b>Sage</b> — GPL litsenziyasi ostida tarqatiladigan erkin, oçiq kodli matematik dasturiy taʼminot tizimi. <br/>U köplab mavjud oçiq kodli paketlarning quvvatini umumiy Python'ga asoslangan interfeysga birlaştiradi."
+
+#. i18n: ectx: label, entry (Path), group (SageBackend)
+#: backends/sage/sagebackend.kcfg:10
+#, kde-format
+msgid "Path to the Sage executable"
+msgstr "Sage bajariluvçi fayliga yöl"
+
+#. i18n: ectx: label, entry (allowLatex), group (SageBackend)
+#: backends/sage/sagebackend.kcfg:14
+#, kde-format
+msgid "Enable LaTeX typesetting for Sage backend"
+msgstr "Sage drayveri uşun LaTeX terişini yoqiş"
+
+#: backends/sage/sageexpression.cpp:224
+#, kde-format
+msgid "Result of %1"
+msgstr "%1 natijasi"
+
+#: backends/sage/sageexpression.cpp:237
+#, kde-format
+msgid ""
+"%1\n"
+"The last output was: \n"
+" %2"
+msgstr ""
+"%1\n"
+"Oxirgi çiqiş: \n"
+" %2"
+
+#: backends/sage/sageextensions.cpp:32
+#, kde-format
+msgid "Python script file (*.py);;Sage script file (*.sage)"
+msgstr "Python skript fayli (*.py);;Sage skript fayli (*.sage)"
+
+#: backends/sage/sagesession.cpp:126
+#, kde-format
+msgid "Failed to start Sage, please check Sage installation."
+msgstr "Sage'ni işga tuşiriş amalga oşmadi, iltimos Sage örnatilişini tekşiring."
+
+#: backends/sage/sagesession.cpp:271
+#, kde-format
+msgid ""
+"Sage version %1.%2 is unsupported. Please update your installation to the vers"
+"ions 9.2 or higher."
+msgstr "Sage %1.%2 versiyasi qöllab-quvvatlanmaydi. Iltimos, örnatişingizni 9.2 yoki undan yuqori versiyalarga yangilang."
+
+#: backends/sage/sagesession.cpp:273 backends/sage/sagesession.cpp:293
+#, kde-format
+msgid "Unsupported Version"
+msgstr "Qöllab-quvvatlanmaydigan versiya"
+
+#: backends/sage/sagesession.cpp:292
+#, kde-format
+msgid ""
+"Failed to determine the version of Sage. Please check your installation and th"
+"e output of 'sage -v'."
+msgstr "Sage versiyasini aniqlaş amalga oşmadi. Iltimos, örnatişingizni va 'sage -v' çiqişini tekşiring."
+
+#: backends/sage/sagesession.cpp:354
+#, kde-format
+msgid "The Sage process crashed while evaluating this expression"
+msgstr "Uşbu ifodani hisoblaş vaqtida Sage jarayoni işdan çiqdi"
+
+#: backends/sage/sagesession.cpp:358
+#, kde-format
+msgid "The Sage process crashed"
+msgstr "Sage jarayoni işdan çiqdi"
+
+#: backends/sage/sagesession.cpp:365
+#, kde-format
+msgid "The Sage process exited while evaluating this expression"
+msgstr "Uşbu ifodani hisoblaş vaqtida Sage jarayoni yakunlandi"
+
+#: backends/sage/sagesession.cpp:369
+#, kde-format
+msgid "The Sage process exited"
+msgstr "Sage jarayoni yakunlandi"
+
+#: backends/sage/sagesession.cpp:379
+#, kde-format
+msgid "Failed to start Sage"
+msgstr "Sage'ni işga tuşiriş amalga oşmadi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: backends/sage/settings.ui:59
+#, kde-format
+msgid "LaTeX typesetting:"
+msgstr "LaTeX terişi:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_allowLatex)
+#: backends/sage/settings.ui:66
+#, kde-format
+msgid ""
+"Sage LaTeX output not always correct, so latex typesetting can be disabled for"
+" better experience"
+msgstr "Sage LaTeX çiqişi har doim ham töğri emas, şuning uşun yaxşiroq tajriba uşun latex terişini öçirib qöyiş mumkin"
+
+#: backends/scilab/scilabbackend.cpp:68
+#, kde-format
+msgctxt ""
+"The url to the documentation of Scilab, please check if there is a translated "
+"version and use the correct url"
+msgid "https://www.scilab.org/support/documentation"
+msgstr "https://www.scilab.org/support/documentation"
+
+#: backends/scilab/scilabbackend.cpp:73
+#, kde-format
+msgid ""
+"<b>Scilab</b> is a free software, cross-platform numerical computational packa"
+"ge and a high-level, numerically oriented programming language.Scilab is distr"
+"ibuted under CeCILL license (GPL compatible)."
+msgstr "<b>Scilab</b> — bepul dasturiy taʼminot, kross-platformali sonli hisoblaş paketi va yuqori darajadagi, sonli hisoblarga yönaltirilgan dasturlaş tili. Scilab CeCILL litsenziyasi (GPL bilan mos) ostida tarqatiladi."
+
+#. i18n: ectx: label, entry (Path), group (ScilabBackend)
+#: backends/scilab/scilabbackend.kcfg:10
+#, kde-format
+msgid "Path to the Scilab executable"
+msgstr "Scilab bajariluvçi fayliga yöl"
+
+#: backends/scilab/scilabextensions.cpp:23
+#, kde-format
+msgid ";;Scilab script file (*.sce);;Scilab function file (*.sci)"
+msgstr ";;Scilab skript fayli (*.sce);;Scilab funksiya fayli (*.sci)"
+
+#: backends/scilab/scilabsession.cpp:64
+#, kde-format
+msgid "Failed to start Scilab, please check Scilab installation."
+msgstr "Scilab'ni işga tuşiriş amalga oşmadi, iltimos Scilab örnatilişini tekşiring."
+
+#. i18n: ectx: property (text), widget (QLabel, lPlotIntegration)
+#: backends/scilab/settings.ui:37
+#, kde-format
+msgid "Plot Integration:"
+msgstr "Grafik integratsiyasi:"
+
+#: cantor.cpp:123
+#, kde-format
+msgid "The file %1 is already opened."
+msgstr "%1 fayli allaqaçon oçilgan."
+
+#: cantor.cpp:123 cantor.cpp:355
+#, kde-format
+msgid "Open file"
+msgstr "Faylni oçiş"
+
+#: cantor.cpp:165
+#, kde-format
+msgid "Download Examples"
+msgstr "Namunalarni yuklab oliş"
+
+#: cantor.cpp:168
+#, kde-format
+msgid "&Open Example"
+msgstr "&Namuna oçiş"
+
+#: cantor.cpp:173
+#, kde-format
+msgid "Go to previous worksheet"
+msgstr "Oldingi iş varaqiga ötiş"
+
+#: cantor.cpp:185
+#, kde-format
+msgid "Go to next worksheet"
+msgstr "Keyingi iş varaqiga ötiş"
+
+#: cantor.cpp:354
+#, kde-format
+msgid ""
+"All supported files (*.cws *ipynb);;Cantor Worksheet (*.cws);;Jupyter Notebook"
+" (*.ipynb)"
+msgstr "Barşa qöllab-quvvatlanadigan fayllar (*.cws *ipynb);;Cantor iş varaqi (*.cws);;Jupyter Notebook (*.ipynb)"
+
+#: cantor.cpp:422
+#, kde-format
+msgid ""
+"<h1>No Backend Found</h1>\n"
+"<div>You could try:\n"
+"  <ul>    <li>Changing the settings in the config dialog;</li>    <li>Installi"
+"ng packages for the following program:</li>     %2   </ul> </div> "
+msgid_plural ""
+"<h1>No Backend Found</h1>\n"
+"<div>You could try:\n"
+"  <ul>    <li>Changing the settings in the config dialog;</li>    <li>Installi"
+"ng packages for one of the following programs:</li>     %2   </ul> </div> "
+msgstr[0] ""
+"<h1>Drayver topilmadi</h1>\n"
+"<div>Quyidagilarni sinab körişingiz mumkin:\n"
+"  <ul>    <li>Moslama oynasida sozlamalarni özgartiriş;</li>    <li>Quyidagi dastur uşun paketlarni örnatiş:</li>     %2   </ul> </div> "
+msgstr[1] ""
+"<h1>Drayver topilmadi</h1>\n"
+"<div>Quyidagilarni sinab körişingiz mumkin:\n"
+"  <ul>    <li>Moslama oynasida sozlamalarni özgartiriş;</li>    <li>Quyidagi dasturlardan biri uşun paketlarni örnatiş:</li>     %2   </ul> </div> "
+
+#: cantor.cpp:442
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: cantor.cpp:464
+#, kde-format
+msgid "Backend %1 is not installed"
+msgstr "%1 drayveri örnatilmagan"
+
+#: cantor.cpp:471
+#, kde-format
+msgid ""
+"%1 backend installed, but inactive. Please check installation and Cantor setti"
+"ngs"
+msgstr "%1 drayveri örnatilgan, ammo nofaol. Iltimos, örnatişni va Cantor sozlamalarini tekşiring"
+
+#: cantor.cpp:500
+#, kde-format
+msgid "Session %1"
+msgstr "%1-seans"
+
+#: cantor.cpp:518
+#, kde-format
+msgid "Failed to find the Cantor Part with error %1"
+msgstr "%1 xatosi bilan Cantor Part ni topiş amalga oşmadi"
+
+#: cantor.cpp:578 cantor_part.cpp:684
+#, kde-format
+msgid "Calculating..."
+msgstr "Hisoblanmoqda..."
+
+#: cantor.cpp:581 cantor_part.cpp:695 cantor_part.cpp:763
+#, kde-format
+msgid "Ready"
+msgstr "Tayyor"
+
+#: cantor.cpp:628
+#, kde-format
+msgid "Changed"
+msgstr "Özgarţirilgan"
+
+#: cantor.cpp:714
+#, kde-format
+msgid "Multiple unsaved Worksheets are opened. Do you want to close them?"
+msgstr "Bir neçta saqlanmagan Iş varaqlari oçilgan. Ularni yopişni istaysizmi?"
+
+#: cantor.cpp:715
+#, kde-format
+msgid "Close Cantor"
+msgstr "Cantor'ni yopiş"
+
+#: cantor.cpp:734
+#, kde-format
+msgid "The current project has been modified. Do you want to save it?"
+msgstr "Joriy loyiha özgartirilgan. Uni saqlaşni istaysizmi?"
+
+#: cantor.cpp:735
+#, kde-format
+msgid "Save Project"
+msgstr "Loyihani saqlaş"
+
+#: cantor.cpp:781 commandentry.cpp:166 commandentry.cpp:197
+#: horizontalruleentry.cpp:336
+#, kde-format
+msgid "Default"
+msgstr "Standart"
+
+#: cantor.cpp:810
+#, kde-format
+msgid "Table of Contents"
+msgstr "Mundarija"
+
+#. i18n: ectx: label, entry (DefaultBackend), group (Cantor)
+#: cantor.kcfg:10
+#, kde-format
+msgid "The Backend that is used by default"
+msgstr "Standart bölib işlatiladigan drayver"
+
+#. i18n: ectx: label, entry (DefaultTheme), group (Cantor)
+#: cantor.kcfg:14
+#, kde-format
+msgid "Default editor color theme"
+msgstr "Tahrirlovçining standart rang mavzusi"
+
+#. i18n: ectx: label, entry (TypesetDefault), group (Cantor)
+#: cantor.kcfg:18
+#, kde-format
+msgid "Do Typesetting by default"
+msgstr "Standart bölib matn terişni bajariş"
+
+#. i18n: ectx: label, entry (HighlightDefault), group (Cantor)
+#: cantor.kcfg:22
+#, kde-format
+msgid "Do Syntax Highlighting by default"
+msgstr "Standart bölib sintaksisni ajratib körsatiş"
+
+#. i18n: ectx: label, entry (CompletionDefault), group (Cantor)
+#: cantor.kcfg:26
+#, kde-format
+msgid "Enable Completions by default"
+msgstr "Standart bölib töldirişlarni yoqiş"
+
+#. i18n: ectx: label, entry (ExpressionNumberingDefault), group (Cantor)
+#: cantor.kcfg:30
+#, kde-format
+msgid "Enable Numbering of Expressions by default"
+msgstr "Standart bölib ifodalarni raqamlaşni yoqiş"
+
+#. i18n: ectx: label, entry (ShowTocChaptersDefault), group (Cantor)
+#: cantor.kcfg:34
+#, kde-format
+msgid "Show chapters in the Worksheet Structure Navigator by default"
+msgstr "Standart bölib Iş varaqi tuzilmasi navigatorida boblarni körsatiş"
+
+#. i18n: ectx: label, entry (ShowTocSectionsDefault), group (Cantor)
+#: cantor.kcfg:38
+#, kde-format
+msgid "Show sections in the Worksheet Structure Navigator by default"
+msgstr "Standart bölib Iş varaqi tuzilmasi navigatorida bölimlarni körsatiş"
+
+#. i18n: ectx: label, entry (ShowTocCommandEntriesDefault), group (Cantor)
+#: cantor.kcfg:42
+#, kde-format
+msgid "Show command entries in the Worksheet Structure Navigator by default"
+msgstr "Standart bölib Iş varaqi tuzilmasi navigatorida buyruq yozuvlarini körsatiş"
+
+#. i18n: ectx: label, entry (ShowTocPlotsDefault), group (Cantor)
+#: cantor.kcfg:46
+#, kde-format
+msgid "Show plots in the Worksheet Structure Navigator by default"
+msgstr "Standart bölib Iş varaqi tuzilmasi navigatorida grafiklarni körsatiş"
+
+#. i18n: ectx: label, entry (AnimationDefault), group (Cantor)
+#: cantor.kcfg:50
+#, kde-format
+msgid "Animate changes in the Worksheet by default"
+msgstr "Standart bölib Iş varaqidagi özgarişlarni animatsiya qiliş"
+
+#. i18n: ectx: label, entry (EmbeddedMathDefault), group (Cantor)
+#: cantor.kcfg:54
+#, kde-format
+msgid ""
+"Enable rendering math expressions inside $$..$$ in Text and Markdown entries b"
+"y default (needs pdflatex installed)"
+msgstr "Standart bölib Matn va Markdown yozuvlarida $$..$$ içidagi matematik ifodalarni çizişni yoqiş (pdflatex örnatilgan bölişi kerak)"
+
+#. i18n: ectx: label, entry (WarnAboutEntryDelete), group (Cantor)
+#: cantor.kcfg:58
+#, kde-format
+msgid "Ask for confirmation when deleting an entry"
+msgstr "Yozuvni öçirişda tasdiq söraş"
+
+#. i18n: ectx: label, entry (AutoEval), group (Cantor)
+#: cantor.kcfg:62
+#, kde-format
+msgid "Automatically reevaluate the entries below the current"
+msgstr "Joriy yozuvdan pastdagi yozuvlarni avtomatik qayta hisoblaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_WarnAboutSessionRestart)
+#. i18n: ectx: label, entry (WarnAboutSessionRestart), group (Cantor)
+#: cantor.kcfg:66 settings.ui:289
+#, kde-format
+msgid "Ask for confirmation when restarting the backend"
+msgstr "Drayverni qayta işga tuşirişda tasdiq söraş"
+
+#. i18n: ectx: label, entry (StoreTextEntryFormatting), group (Cantor)
+#: cantor.kcfg:70
+#, kde-format
+msgid ""
+"Save rich text formatting of TextEntry, when save Worksheet in Jupyter noteboo"
+"k format"
+msgstr "Iş varaqini Jupyter notebook formatida saqlaganda TextEntry ning boyitilgan matn formatlaşini saqlaş"
+
+#. i18n: ectx: label, entry (UseOldCantorEntriesIndent), group (Cantor)
+#: cantor.kcfg:74
+#, kde-format
+msgid "Use old style Cantor entries placement style"
+msgstr "Cantor yozuvlarini joylaştirişning eski uslubidan foydalaniş"
+
+#. i18n: ectx: label, entry (ShowMathRenderError), group (Cantor)
+#: cantor.kcfg:78
+#, kde-format
+msgid "Show embedded math render error"
+msgstr "Içki matematik çiziş xatosini körsatiş"
+
+#. i18n: ectx: label, entry (VisibleLinesLimit), group (Cantor)
+#: cantor.kcfg:82
+#, kde-format
+msgid "Limit of visible lines for text result"
+msgstr "Matnli natija uşun körinadigan qatorlar çeklovi"
+
+#. i18n: ectx: label, entry (HierarchyFontSettingsMigrated), group (Cantor)
+#: cantor.kcfg:86
+#, kde-format
+msgid ""
+"Whether the hierarchy font settings have been migrated to complete fonts"
+msgstr "Iyerarxiya şrifti sozlamalari töliq şriftlarga köçirilganmi"
+
+#. i18n: ectx: label, entry (ChapterFontFamily), group (Cantor)
+#: cantor.kcfg:90
+#, kde-format
+msgid "Hierarchy font for chapter"
+msgstr "Bob uşun iyerarxiya şrifti"
+
+#. i18n: ectx: label, entry (ChapterFontSize), group (Cantor)
+#: cantor.kcfg:94
+#, kde-format
+msgid "Hierarchy font size for chapter"
+msgstr "Bob uşun iyerarxiya şrifti ölçami"
+
+#. i18n: ectx: label, entry (ChapterFontItalic), group (Cantor)
+#: cantor.kcfg:98
+#, kde-format
+msgid "Hierarchy font italic for chapter"
+msgstr "Bob uşun iyerarxiya şrifti kursiv"
+
+#. i18n: ectx: label, entry (ChapterFontBold), group (Cantor)
+#: cantor.kcfg:102
+#, kde-format
+msgid "Hierarchy font bold for chapter"
+msgstr "Bob uşun iyerarxiya şrifti qalin"
+
+#. i18n: ectx: label, entry (SubchapterFontFamily), group (Cantor)
+#: cantor.kcfg:106
+#, kde-format
+msgid "Hierarchy font for subchapter"
+msgstr "Kişik bob uşun iyerarxiya şrifti"
+
+#. i18n: ectx: label, entry (SubchapterFontSize), group (Cantor)
+#: cantor.kcfg:110
+#, kde-format
+msgid "Hierarchy font size for subchapter"
+msgstr "Kişik bob uşun iyerarxiya şrifti ölçami"
+
+#. i18n: ectx: label, entry (SubchapterFontItalic), group (Cantor)
+#: cantor.kcfg:114
+#, kde-format
+msgid "Hierarchy font italic for subchapter"
+msgstr "Kişik bob uşun iyerarxiya şrifti kursiv"
+
+#. i18n: ectx: label, entry (SubchapterFontBold), group (Cantor)
+#: cantor.kcfg:118
+#, kde-format
+msgid "Hierarchy font bold for subchapter"
+msgstr "Kişik bob uşun iyerarxiya şrifti qalin"
+
+#. i18n: ectx: label, entry (SectionFontFamily), group (Cantor)
+#. i18n: ectx: label, entry (SectionFontSize), group (Cantor)
+#: cantor.kcfg:122 cantor.kcfg:126
+#, kde-format
+msgid "Hierarchy font for section"
+msgstr "Bölim uşun iyerarxiya şrifti"
+
+#. i18n: ectx: label, entry (SectionFontItalic), group (Cantor)
+#: cantor.kcfg:130
+#, kde-format
+msgid "Hierarchy font italic for section"
+msgstr "Bölim uşun iyerarxiya şrifti kursiv"
+
+#. i18n: ectx: label, entry (SectionFontBold), group (Cantor)
+#: cantor.kcfg:134
+#, kde-format
+msgid "Hierarchy font bold for section"
+msgstr "Bölim uşun iyerarxiya şrifti qalin"
+
+#. i18n: ectx: label, entry (SubsectionFontFamily), group (Cantor)
+#. i18n: ectx: label, entry (SubsectionFontSize), group (Cantor)
+#: cantor.kcfg:138 cantor.kcfg:142
+#, kde-format
+msgid "Hierarchy font for subsection"
+msgstr "Quyi bölim uşun iyerarxiya şrifti"
+
+#. i18n: ectx: label, entry (SubsectionFontItalic), group (Cantor)
+#: cantor.kcfg:146
+#, kde-format
+msgid "Hierarchy font italic for subsection"
+msgstr "Quyi bölim uşun iyerarxiya şrifti kursiv"
+
+#. i18n: ectx: label, entry (SubsectionFontBold), group (Cantor)
+#: cantor.kcfg:150
+#, kde-format
+msgid "Hierarchy font bold for subsection"
+msgstr "Quyi bölim uşun iyerarxiya şrifti qalin"
+
+#. i18n: ectx: label, entry (ParagraphFontFamily), group (Cantor)
+#. i18n: ectx: label, entry (ParagraphFontSize), group (Cantor)
+#: cantor.kcfg:154 cantor.kcfg:158
+#, kde-format
+msgid "Hierarchy font for paragraph"
+msgstr "Paragraf uşun iyerarxiya şrifti"
+
+#. i18n: ectx: label, entry (ParagraphFontItalic), group (Cantor)
+#: cantor.kcfg:162
+#, kde-format
+msgid "Hierarchy font italic for paragraph"
+msgstr "Paragraf uşun iyerarxiya şrifti kursiv"
+
+#. i18n: ectx: label, entry (ParagraphFontBold), group (Cantor)
+#: cantor.kcfg:166
+#, kde-format
+msgid "Hierarchy font bold for paragraph"
+msgstr "Paragraf uşun iyerarxiya şrifti qalin"
+
+#. i18n: ectx: label, entry (SubparagraphFontFamily), group (Cantor)
+#. i18n: ectx: label, entry (SubparagraphFontSize), group (Cantor)
+#: cantor.kcfg:170 cantor.kcfg:174
+#, kde-format
+msgid "Hierarchy font for subparagraph"
+msgstr "Quyi paragraf uşun iyerarxiya şrifti"
+
+#. i18n: ectx: label, entry (SubparagraphFontItalic), group (Cantor)
+#: cantor.kcfg:178
+#, kde-format
+msgid "Hierarchy font italic for subparagraph"
+msgstr "Quyi paragraf uşun iyerarxiya şrifti kursiv"
+
+#. i18n: ectx: label, entry (SubparagraphFontBold), group (Cantor)
+#: cantor.kcfg:182
+#, kde-format
+msgid "Hierarchy font bold for subparagraph"
+msgstr "Quyi paragraf uşun iyerarxiya şrifti qalin"
+
+#: cantor_part.cpp:170
+#, kde-format
+msgid "Save Plain Text"
+msgstr "Oddiy matnni saqlaş"
+
+#: cantor_part.cpp:211 cantor_part.cpp:583
+#, kde-format
+msgid "Export to PDF"
+msgstr "PDF ga eksport qiliş"
+
+#: cantor_part.cpp:215 cantor_part.cpp:595 worksheet.cpp:1667
+#: worksheet.cpp:1673 worksheet.cpp:1684
+#, kde-format
+msgid "Export to LaTeX"
+msgstr "LaTeX ga eksport qiliş"
+
+#: cantor_part.cpp:230 cantor_part.cpp:691 worksheet.cpp:2488
+#, kde-format
+msgid "Evaluate Worksheet"
+msgstr "Iş varaqini hisoblaş"
+
+#: cantor_part.cpp:236 worksheet.cpp:2496
+#, kde-format
+msgid "Zoom"
+msgstr "Massştab"
+
+#: cantor_part.cpp:243
+#, kde-format
+msgctxt ""
+"Zoom percentage value %1 will be replaced by the actual zoom factor value, so "
+"make sure you include it in your translation in order to not to break anything"
+msgid "%1%"
+msgstr "%1%"
+
+#: cantor_part.cpp:258
+#, kde-format
+msgid "Typeset using LaTeX"
+msgstr "LaTeX yordamida matn teriş"
+
+#: cantor_part.cpp:263
+#, kde-format
+msgid "Syntax Highlighting"
+msgstr "Sintaksisni ajratib körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_CompletionDefault)
+#: cantor_part.cpp:268 settings.ui:46
+#, kde-format
+msgid "Completion"
+msgstr "Töldiriş"
+
+#: cantor_part.cpp:273
+#, kde-format
+msgid "Line Numbers"
+msgstr "Qator raqamlari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AnimationDefault)
+#: cantor_part.cpp:278 settings.ui:158
+#, kde-format
+msgid "Animations"
+msgstr "Animatsiyalar"
+
+#: cantor_part.cpp:285
+#, kde-format
+msgid "Embedded Math"
+msgstr "Içki matematika"
+
+#: cantor_part.cpp:291
+#, kde-format
+msgid "Restart Backend"
+msgstr "Drayverni qayta işga tuşiriş"
+
+#: cantor_part.cpp:297 worksheetentry.cpp:1028
+#, kde-format
+msgid "Evaluate Entry"
+msgstr "Yozuvni hisoblaş"
+
+#: cantor_part.cpp:303
+#, kde-format
+msgid "Insert Command Entry"
+msgstr "Buyruq yozuvini kiritiş"
+
+#: cantor_part.cpp:309
+#, kde-format
+msgid "Insert Text Entry"
+msgstr "Matn yozuvini kiritiş"
+
+#: cantor_part.cpp:315
+#, kde-format
+msgid "Insert Markdown Entry"
+msgstr "Markdown yozuvini kiritiş"
+
+#: cantor_part.cpp:321
+#, kde-format
+msgid "Insert LaTeX Entry"
+msgstr "LaTeX yozuvini kiritiş"
+
+#: cantor_part.cpp:326
+#, kde-format
+msgid "Insert Page Break"
+msgstr "Sahifa uzilişini kiritiş"
+
+#: cantor_part.cpp:331 markdownentry.cpp:126
+#, kde-format
+msgid "Insert Image"
+msgstr "Rasm qöyiş"
+
+#: cantor_part.cpp:336
+#, kde-format
+msgid "Collapse All Results"
+msgstr "Barşa natijalarni yiğma qiliş"
+
+#: cantor_part.cpp:341
+#, kde-format
+msgid "Expand All Results"
+msgstr "Barşa natijalarni yoyiş"
+
+#: cantor_part.cpp:346
+#, kde-format
+msgid "Delete All Results"
+msgstr "Barşa natijalarni öçiriş"
+
+#: cantor_part.cpp:351
+#, kde-format
+msgid "Delete current Entry"
+msgstr "Joriy yozuvni öçiriş"
+
+#: cantor_part.cpp:357 worksheet.cpp:2215 worksheet.cpp:2216 worksheet.cpp:2515
+#, kde-format
+msgid "Merge Cells"
+msgstr "Katakçalarni birlaştiriş"
+
+#: cantor_part.cpp:363 worksheet.cpp:2386
+#, kde-format
+msgid "Split Cell"
+msgstr "Katakçani böliş"
+
+#. i18n("Publish Worksheet"), collection);
+#. publishWorksheet->setIcon(QIcon::fromTheme(QLatin1String("get-hot-new-stuff")));
+#. collection->addAction(QLatin1String("file_publish_worksheet"), publishWorksheet);
+#. connect(publishWorksheet, &QAction::triggered, this, SLOT(publishWorksheet()));
+#.
+#: cantor_part.cpp:384
+#, kde-format
+msgid "Show Script Editor"
+msgstr "Skript tahrirlovçisini körsatiş"
+
+#: cantor_part.cpp:389
+#, kde-format
+msgid "Show Completion"
+msgstr "Töldirişni körsatiş"
+
+#: cantor_part.cpp:455
+#, kde-format
+msgid "CantorPart"
+msgstr "CantorPart"
+
+#: cantor_part.cpp:457
+#, kde-format
+msgid "(C) 2009-2015 Alexander Rieder"
+msgstr "(C) 2009-2015 Alexander Rieder"
+
+#: cantor_part.cpp:461 main.cpp:79
+#, kde-format
+msgid "Alexander Rieder"
+msgstr "Alexander Rieder"
+
+#: cantor_part.cpp:513
+#, kde-format
+msgid "Cantor Worksheet (*.cws)"
+msgstr "Cantor iş varaqi (*.cws)"
+
+#: cantor_part.cpp:514
+#, kde-format
+msgid "Jupyter Notebook (*.ipynb)"
+msgstr "Jupyter Notebook (*.ipynb)"
+
+#: cantor_part.cpp:530
+#, kde-format
+msgid "Save as"
+msgstr "Boşqa nom bilan saqlaş"
+
+#: cantor_part.cpp:576 panelplugins/variablemgr/variablemanagerwidget.cpp:189
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: cantor_part.cpp:576 textresultitem.cpp:208
+#, kde-format
+msgid "Text Files (*.txt)"
+msgstr "Matn fayllari (*.txt)"
+
+#: cantor_part.cpp:583
+#, kde-format
+msgid "PDF Files (*.pdf)"
+msgstr "PDF fayllari (*.pdf)"
+
+#: cantor_part.cpp:595
+#, kde-format
+msgid "TeX Files (*.tex)"
+msgstr "TeX fayllari (*.tex)"
+
+#: cantor_part.cpp:640
+#, kde-format
+msgid ""
+"All the available calculation results will be lost. Do you really want to rest"
+"art %1?"
+msgstr "Barşa mavjud hisob-kitob natijalari yöqoladi. Rostdan ham %1 ni qayta işga tuşirişni istaysizmi?"
+
+#: cantor_part.cpp:641
+#, kde-format
+msgid "Restart %1?"
+msgstr "%1 qayta işga tuşirilsinmi?"
+
+#: cantor_part.cpp:681 worksheet.cpp:2491
+#, kde-format
+msgid "Interrupt"
+msgstr "Uzib qöyiş"
+
+#: cantor_part.cpp:707
+#, kde-format
+msgid "Session Error: %1"
+msgstr "Seans xatosi: %1"
+
+#: cantor_part.cpp:753
+#, kde-format
+msgid "Initialization complete"
+msgstr "Initsializatsiya yakunlandi"
+
+#: cantor_part.cpp:758
+#, kde-format
+msgid "Initializing..."
+msgstr "Initsializatsiya qilinmoqda..."
+
+#: cantor_part.cpp:813
+#, kde-format
+msgid "[read-only]"
+msgstr "[faqat öqiş]"
+
+#: cantor_part.cpp:928
+#, kde-format
+msgid "Do you want to upload current Worksheet to public web server?"
+msgstr "Joriy Iş varaqini ommaviy veb-serverga yuklaşni istaysizmi?"
+
+#: cantor_part.cpp:929
+#, kde-format
+msgid "Question - Cantor"
+msgstr "Savol - Cantor"
+
+#: cantor_part.cpp:930
+#, kde-format
+msgctxt "@action:button"
+msgid "Upload"
+msgstr "Yuklaş"
+
+#: cantor_part.cpp:938
+#, kde-format
+msgid "The Worksheet is not saved. You should save it before uploading."
+msgstr "Iş varaqi saqlanmagan. Yuklaşdan oldin uni saqlaşingiz kerak."
+
+#: cantor_part.cpp:939
+#, kde-format
+msgid "Warning - Cantor"
+msgstr "Ogohlantiriş - Cantor"
+
+#: cantor_part.cpp:1011
+#, kde-format
+msgid "This backend does not support scripts."
+msgstr "Uşbu drayver skriptlarni qöllab-quvvatlamaydi."
+
+#. i18n: ectx: Menu (edit)
+#: cantor_part.rc:15 cantor_shell.rc:19
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: cantor_part.rc:28 cantor_shell.rc:22
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (worksheet)
+#: cantor_part.rc:34
+#, kde-format
+msgid "&Worksheet"
+msgstr "&Iş varaqi"
+
+#. i18n: ectx: Menu (settings)
+#: cantor_part.rc:54
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#. i18n: ectx: Menu (file)
+#: cantor_shell.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (file_new_menu)
+#: cantor_shell.rc:6
+#, kde-format
+msgid "&New"
+msgstr "&Yangi"
+
+#. i18n: ectx: Menu (panels)
+#: cantor_shell.rc:24
+#, kde-format
+msgid "Panels"
+msgstr "Panellar"
+
+#. i18n: ectx: Menu (settings)
+#: cantor_shell.rc:29
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#: commandentry.cpp:158
+#, kde-format
+msgid "Background Color"
+msgstr "Qöşimça orqa fon rangi"
+
+#: commandentry.cpp:190
+#, kde-format
+msgid "Text Color"
+msgstr "Matnning rangi"
+
+#: commandentry.cpp:218
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#: commandentry.cpp:221
+#, kde-format
+msgid "Bold"
+msgstr "Qalin (Bold)"
+
+#: commandentry.cpp:228
+#, kde-format
+msgid "Italic"
+msgstr "Kursiv (Italic)"
+
+#: commandentry.cpp:237
+#, kde-format
+msgid "Increase Size"
+msgstr "Ölçamni kattalaştiriş"
+
+#: commandentry.cpp:241
+#, kde-format
+msgid "Decrease Size"
+msgstr "Ölçamni kiçraytiriş"
+
+#: commandentry.cpp:247
+#, kde-format
+msgid "Select"
+msgstr "Tanlang"
+
+#: commandentry.cpp:251
+#, kde-format
+msgid "Reset to Default"
+msgstr "Standart holatga qaytariş"
+
+#: commandentry.cpp:338
+#, kde-format
+msgid "Show Results"
+msgstr "Natijalarni körsatiş"
+
+#: commandentry.cpp:340
+#, kde-format
+msgid "Hide Results"
+msgstr "Natijalarni yaşiriş"
+
+#: commandentry.cpp:345 worksheet.cpp:2480
+#, kde-format
+msgid "Show Help"
+msgstr "Yordamni körsatiş"
+
+#: commandentry.cpp:358
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: commandentry.cpp:800 commandentry.cpp:1107
+#, kde-format
+msgid "Interrupted"
+msgstr "Uzildi"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, StandardSearchBar)
+#. i18n: ectx: property (windowTitle), widget (QWidget, ExtendedSearchBar)
+#: extendedsearchbar.ui:14 standardsearchbar.ui:14
+#, kde-format
+msgid "SearchBar"
+msgstr "Qidiruv paneli"
+
+#. i18n: ectx: property (text), widget (QToolButton, close)
+#. i18n: ectx: property (text), widget (QToolButton, openExtended)
+#. i18n: ectx: property (text), widget (QToolButton, openStandard)
+#. i18n: ectx: property (text), widget (QToolButton, addFlag)
+#. i18n: ectx: property (text), widget (QToolButton, removeFlag)
+#: extendedsearchbar.ui:22 extendedsearchbar.ui:77 extendedsearchbar.ui:159
+#: extendedsearchbar.ui:166 standardsearchbar.ui:22 standardsearchbar.ui:85
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: extendedsearchbar.ui:47 panelplugins/documentationpanel/documentationpanelwidget.cpp:126
+#, kde-format
+msgid "Find:"
+msgstr "Topiş:"
+
+#. i18n: ectx: property (text), widget (QPushButton, next)
+#: extendedsearchbar.ui:61 standardsearchbar.ui:48
+#, kde-format
+msgid "&Next"
+msgstr "&Keyingi"
+
+#. i18n: ectx: property (text), widget (QPushButton, previous)
+#: extendedsearchbar.ui:68 standardsearchbar.ui:55
+#, kde-format
+msgid "&Previous"
+msgstr "&Oldingi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: extendedsearchbar.ui:102
+#, kde-format
+msgid "Replace:"
+msgstr "Almaştiriş:"
+
+#. i18n: ectx: property (text), widget (QPushButton, replace)
+#: extendedsearchbar.ui:116
+#, kde-format
+msgid "&Replace"
+msgstr "&Almaştiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, replaceAll)
+#: extendedsearchbar.ui:123
+#, kde-format
+msgid "Replace &All"
+msgstr "Hammasini &almaştiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: extendedsearchbar.ui:139
+#, kde-format
+msgid "Search in:"
+msgstr "Qayerdan qidirilsin:"
+
+#. i18n: ectx: property (text), widget (QToolButton, matchCase)
+#. i18n: ectx: property (text), widget (QCheckBox, matchCase)
+#: extendedsearchbar.ui:173 standardsearchbar.ui:62
+#, kde-format
+msgid "&Match case"
+msgstr "&Katta-kiçik harflarni farqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, hierarchyEntriesLabel)
+#: formating.ui:35
+#, kde-format
+msgid "Hierarchy Entries:"
+msgstr "Iyerarxiya yozuvlari:"
+
+#. i18n: ectx: property (text), widget (QLabel, hierarchyLevelLabel)
+#: formating.ui:50
+#, kde-format
+msgid "Hierarchy level:"
+msgstr "Iyerarxiya darajasi:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hierarchyLevelComboBox)
+#: formating.ui:61 hierarchyentry.cpp:22
+#, kde-format
+msgid "Chapter"
+msgstr "Bob"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hierarchyLevelComboBox)
+#: formating.ui:66 hierarchyentry.cpp:22
+#, kde-format
+msgid "Subchapter"
+msgstr "Kişik bob"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hierarchyLevelComboBox)
+#: formating.ui:71 hierarchyentry.cpp:22
+#, kde-format
+msgid "Section"
+msgstr "Bölim"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hierarchyLevelComboBox)
+#: formating.ui:76 hierarchyentry.cpp:22
+#, kde-format
+msgid "Subsection"
+msgstr "Quyi bölim"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hierarchyLevelComboBox)
+#: formating.ui:81 hierarchyentry.cpp:22
+#, kde-format
+msgid "Paragraph"
+msgstr "Xatboşi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, hierarchyLevelComboBox)
+#: formating.ui:86 hierarchyentry.cpp:22
+#, kde-format
+msgid "Subparagraph"
+msgstr "Quyi paragraf"
+
+#. i18n: ectx: property (text), widget (QLabel, lChapterFont)
+#. i18n: ectx: property (text), widget (QLabel, lSubchapterFont)
+#. i18n: ectx: property (text), widget (QLabel, lSectionFont)
+#. i18n: ectx: property (text), widget (QLabel, lSubsectionFont)
+#. i18n: ectx: property (text), widget (QLabel, lParagraphFont)
+#. i18n: ectx: property (text), widget (QLabel, lSubparagraphFont)
+#: formating.ui:115 formating.ui:138 formating.ui:161 formating.ui:184
+#: formating.ui:207 formating.ui:230
+#, kde-format
+msgid "&Font:"
+msgstr "&Şrift:"
+
+#. i18n: ectx: property (text), widget (QLabel, visibleItemsLabel)
+#: formating.ui:253
+#, kde-format
+msgid "Visible Items:"
+msgstr "Körinadigan elementlar:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowTocChaptersDefault)
+#: formating.ui:262
+#, kde-format
+msgid "Chapters"
+msgstr "Boblar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowTocSectionsDefault)
+#: formating.ui:269
+#, kde-format
+msgid "Sections"
+msgstr "Bölimlar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowTocCommandEntriesDefault)
+#: formating.ui:276
+#, kde-format
+msgid "Command entries"
+msgstr "Buyruq yozuvlari"
+
+#: hierarchyentry.cpp:55
+#, kde-format
+msgid "Set Hierarchy Level"
+msgstr "Iyerarxiya darajasini belgilaş"
+
+#: horizontalruleentry.cpp:20
+#, kde-format
+msgid "Solid Line Style"
+msgstr "Yaxlit çiziq uslubi"
+
+#: horizontalruleentry.cpp:20
+#, kde-format
+msgid "Dash Line Style"
+msgstr "Ştrixli çiziq uslubi"
+
+#: horizontalruleentry.cpp:20
+#, kde-format
+msgid "Dot Line Style"
+msgstr "Nuqtali çiziq uslubi"
+
+#: horizontalruleentry.cpp:20
+#, kde-format
+msgid "Dash Dot Line Style"
+msgstr "Ştrix-nuqtali çiziq uslubi"
+
+#: horizontalruleentry.cpp:20
+#, kde-format
+msgid "Dash Dot Dot Line Style"
+msgstr "Ştrix-ikki nuqtali çiziq uslubi"
+
+#: horizontalruleentry.cpp:305
+#, kde-format
+msgid "Line Thickness"
+msgstr "Çiziq qalinligi"
+
+#: horizontalruleentry.cpp:307
+#, kde-format
+msgid "Thin"
+msgstr "Inglizça yupqa (Thin)"
+
+#: horizontalruleentry.cpp:311
+#, kde-format
+msgid "Medium"
+msgstr "Örtaça (Medium)"
+
+#: horizontalruleentry.cpp:315
+#, kde-format
+msgid "Thick"
+msgstr "Qalin"
+
+#: horizontalruleentry.cpp:328
+#, kde-format
+msgid "Line Color"
+msgstr "Çiziq rangi"
+
+#: horizontalruleentry.cpp:359
+#, kde-format
+msgid "Line Style"
+msgstr "Çiziq uslubi"
+
+#: imageentry.cpp:60 imageentry.cpp:456
+#, kde-format
+msgid "Configure Image"
+msgstr "Rasmni moslaş"
+
+#: imageentry.cpp:341
+#, kde-format
+msgid "Double click here to configure image settings"
+msgstr "Rasm sozlamalarini moslaş uşun bu yerga ikki marta bosing"
+
+#: imageentry.cpp:359
+#, kde-format
+msgid "Cannot load image %1"
+msgstr "%1 rasmini yuklab bölmadi"
+
+#: imageresultitem.cpp:60 worksheet.cpp:2507
+#, kde-format
+msgid "Original Size"
+msgstr "Asl hajmi"
+
+#: imageresultitem.cpp:192 worksheethierarchymanager.cpp:1106
+#, kde-format
+msgctxt "%1 and %2 are file extensions"
+msgid "%1 files (*.%2)"
+msgstr "%1 fayllari (*.%2)"
+
+#: imageresultitem.cpp:195
+#, kde-format
+msgid "PDF files (*.pdf)"
+msgstr "PDF fayllari (*.pdf)"
+
+#: imageresultitem.cpp:197
+#, kde-format
+msgid "EPS files (*.eps)"
+msgstr "EPS fayllari (*.eps)"
+
+#: imageresultitem.cpp:200
+#, kde-format
+msgid "Save image result"
+msgstr "Rasm natijasini saqlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, ImageSettingsBase)
+#: imagesettings.ui:14
+#, kde-format
+msgid "Image Settings"
+msgstr "Tasvir sozlamalari"
+
+#. i18n: ectx: property (text), widget (QPushButton, openDialogButton)
+#: imagesettings.ui:29
+#, kde-format
+msgid "Open"
+msgstr "Oçiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: imagesettings.ui:38
+#, kde-format
+msgid "Display Size"
+msgstr "Ekrandagi ölçam"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: imagesettings.ui:47 imagesettings.ui:101
+#, kde-format
+msgid "Width"
+msgstr "Kenglik"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: imagesettings.ui:60 imagesettings.ui:114
+#, kde-format
+msgid "Height"
+msgstr "Balandlik"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gbPreview)
+#: imagesettings.ui:76
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: imagesettings.ui:88
+#, kde-format
+msgid "Print Size"
+msgstr "Çop etiş ölçami"
+
+#. i18n: ectx: property (text), widget (QCheckBox, useDisplaySize)
+#: imagesettings.ui:94
+#, kde-format
+msgid "Use Display Size"
+msgstr "Ekrandagi ölçamdan foydalaniş"
+
+#: imagesettingsdialog.cpp:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Image Settings"
+msgstr "Tasvir sozlamalari"
+
+#: imagesettingsdialog.cpp:40
+#, kde-format
+msgid "(auto)"
+msgstr "(avto)"
+
+#: imagesettingsdialog.cpp:40
+#, kde-format
+msgid "px"
+msgstr "px"
+
+#: imagesettingsdialog.cpp:40
+#, kde-format
+msgid "%"
+msgstr "%"
+
+#: imagesettingsdialog.cpp:151 markdownentry.cpp:1144
+#, kde-format
+msgid "Open image file"
+msgstr "Rasm faylini oçiş"
+
+#: imagesettingsdialog.cpp:153 markdownentry.cpp:1146
+#, kde-format
+msgid "Images (%1)"
+msgstr "Tasvirlar (%1)"
+
+#: latexentry.cpp:61 textentry.cpp:144
+#, kde-format
+msgid "Show LaTeX code"
+msgstr "LaTeX kodini körsatiş"
+
+#: lib/backend.cpp:167
+#, kde-format
+msgid ""
+"No path for the %1 executable specified. Please provide the correct path in th"
+"e application settings and try again."
+msgstr "%1 bajariluvçi fayli uşun yöl körsatilmagan. Iltimos, ilova sozlamalarida töğri yölni körsating va qayta urinib köring."
+
+#: lib/backend.cpp:177
+#, kde-format
+msgid ""
+"The specified file '%1' for the %2 executable doesn't exist. Please provide th"
+"e correct path in the application settings and try again."
+msgstr "%2 bajariluvçi fayli uşun körsatilgan '%1' fayli mavjud emas. Iltimos, ilova sozlamalarida töğri yölni körsating va qayta urinib köring."
+
+#: lib/backend.cpp:186
+#, kde-format
+msgid ""
+"The specified file '%1' doesn't point to an executable. Please provide the cor"
+"rect path in the application settings and try again."
+msgstr "Körsatilgan '%1' fayli bajariluvçi faylga işora qilmaydi. Iltimos, ilova sozlamalarida töğri yölni körsating va qayta urinib köring."
+
+#: lib/backend.cpp:205
+#, kde-format
+msgid ""
+"The program %1 didn't finish the execution after %2 milliseconds during the pl"
+"ot integration test."
+msgstr "%1 dasturi grafik integratsiyasi sinovi vaqtida %2 millisoniyadan keyin bajarilişni yakunlamadi."
+
+#: lib/backend.cpp:214
+#, kde-format
+msgid "Failed to open the file %1 during the plot integration test."
+msgstr "Grafik integratsiyasi sinovi vaqtida %1 faylini oçiş amalga oşmadi."
+
+#: lib/backend.cpp:222
+#, kde-format
+msgid "Failed to parse the result during the plot integration test."
+msgstr "Grafik integratsiyasi sinovi vaqtida natijani tahlil qiliş amalga oşmadi."
+
+#. i18n: ectx: label, entry (latexCommand), group (Cantor)
+#: lib/cantor_libs.kcfg:10
+#, kde-format
+msgid "Path to the latex executable"
+msgstr "latex bajariluvçi fayliga yöl"
+
+#. i18n: ectx: label, entry (dvipsCommand), group (Cantor)
+#: lib/cantor_libs.kcfg:14
+#, kde-format
+msgid "Path to the dvips executable"
+msgstr "dvips bajariluvçi fayliga yöl"
+
+#: lib/defaultvariablemodel.cpp:74
+#, kde-format
+msgctxt "@title:column"
+msgid "Type"
+msgstr "Turi"
+
+#: lib/defaultvariablemodel.cpp:76
+#, kde-format
+msgctxt "@title:column"
+msgid "Size [Bytes]"
+msgstr "Ölçam [Bayt]"
+
+#: lib/defaultvariablemodel.cpp:78
+#, kde-format
+msgctxt "@title:column"
+msgid "Dimension"
+msgstr "Ölçov"
+
+#: lib/defaultvariablemodel.cpp:80
+#, kde-format
+msgctxt "@title:column"
+msgid "Value"
+msgstr "Qiymat"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: lib/directives/axisrange.ui:19
+#, kde-format
+msgid "From:"
+msgstr "Dan:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: lib/directives/axisrange.ui:40
+#, kde-format
+msgid "To:"
+msgstr "Gaça:"
+
+#: lib/directives/plotdirectives.cpp:19
+#, kde-format
+msgid "Main title"
+msgstr "Asosiy sarlavha"
+
+#: lib/directives/plotdirectives.cpp:30
+#, kde-format
+msgid "Abscissa scale"
+msgstr "Abssissa şkalasi"
+
+#: lib/directives/plotdirectives.cpp:41
+#, kde-format
+msgid "Ordinate scale"
+msgstr "Ordinata şkalasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: lib/directives/plottitle.ui:19
+#, kde-format
+msgid "Plot title:"
+msgstr "Grafik sarlavhasi:"
+
+#: lib/mimeresult.cpp:33
+#, kde-format
+msgid "This is unsupported Jupyter content of types ('%1')"
+msgstr "Bu ('%1') turdagi qöllab-quvvatlanmaydigan Jupyter tarkibi"
+
+#: lib/session.cpp:264
+#, kde-format
+msgid "%1 process has died unexpectedly. All calculation results are lost."
+msgstr "%1 jarayoni kutilmaganda töxtab qoldi. Barşa hisob-kitob natijalari yöqoldi."
+
+#: lib/session.cpp:266
+#, kde-format
+msgid ""
+"%1 process has died unexpectedly with message \"%2\". All calculation results "
+"are lost."
+msgstr "%1 jarayoni \"%2\" xabari bilan kutilmaganda töxtab qoldi. Barşa hisob-kitob natijalari yöqoldi."
+
+#: lib/session.cpp:332
+#, kde-format
+msgid ""
+"You choose support for %1 graphic package, but the support can't be activated "
+"due to the missing requirements, so integration for this package will be disab"
+"led. %2"
+msgstr "Siz %1 grafik paketi uşun qöllab-quvvatlaşni tanladingiz, ammo yetişmayotgan talablar tufayli qöllab-quvvatlaşni faollaştirib bölmaydi, şuning uşun uşbu paket uşun integratsiya öçiriladi. %2"
+
+#: main.cpp:70
+#, kde-format
+msgid "KDE Frontend to mathematical applications"
+msgstr "Matematik ilovalar uşun KDE interfeysi"
+
+#: main.cpp:72
+#, kde-format
+msgid "(C) 2016 Filipe Saraiva<br/>(C) 2009-2015 Alexander Rieder"
+msgstr "(C) 2016 Filipe Saraiva<br/>(C) 2009-2015 Alexander Rieder"
+
+#: main.cpp:76
+#, kde-format
+msgid "Filipe Saraiva"
+msgstr "Filipe Saraiva"
+
+#: main.cpp:76
+#, kde-format
+msgid "Maintainer<br/>Qt5/KF5 port, Scilab and Python backends"
+msgstr "Kuzatuvçi<br/>Qt5/KF5 porti, Scilab va Python drayverlari"
+
+#: main.cpp:77
+#, kde-format
+msgid "Nikita Sirgienko"
+msgstr "Nikita Sirgienko"
+
+#: main.cpp:77 main.cpp:78
+#, kde-format
+msgctxt "@info:credit"
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: main.cpp:78
+#, kde-format
+msgid "Alexander Semke"
+msgstr "Alexander Semke"
+
+#: main.cpp:79
+#, kde-format
+msgid "Original author<br/>Maintainer (2009 - 2015)"
+msgstr "Asl muallif<br/>Kuzatuvçi (2009 - 2015)"
+
+#: main.cpp:80
+#, kde-format
+msgid "Aleix Pol Gonzalez"
+msgstr "Aleix Pol Gonzalez"
+
+#: main.cpp:80
+#, kde-format
+msgid "KAlgebra backend"
+msgstr "KAlgebra drayveri"
+
+#: main.cpp:81
+#, kde-format
+msgid "Miha Čančula"
+msgstr "Miha Čančula"
+
+#: main.cpp:81
+#, kde-format
+msgid "Octave backend"
+msgstr "Octave drayveri"
+
+#: main.cpp:82
+#, kde-format
+msgid "Martin Küttler"
+msgstr "Martin Küttler"
+
+#: main.cpp:82
+#, kde-format
+msgid "Interface"
+msgstr "Interfeys"
+
+#: main.cpp:84 main.cpp:85
+#, kde-format
+msgid "Cantor icon"
+msgstr "Cantor nişonçasi"
+
+#: main.cpp:90
+#, kde-format
+msgid "Use  backend <backend>"
+msgstr "<backend> drayveridan foydalaniş"
+
+#: main.cpp:92
+#, kde-format
+msgid "Documents to open."
+msgstr "Oçiladigan hujjatlar."
+
+#: main.cpp:121
+#, kde-format
+msgid "Couldn't open the file %1"
+msgstr "%1 faylini oçib bölmadi"
+
+#: markdownentry.cpp:133
+#, kde-format
+msgid "Enter Edit Mode"
+msgstr "Tahrirlaş rejimiga kiriş"
+
+#: markdownentry.cpp:141
+#, kde-format
+msgid "Clear Attachments"
+msgstr "Biriktirmalarni tozalaş"
+
+#: markdownentry.cpp:886
+#, kde-format
+msgid "Cantor Math Error"
+msgstr "Cantor matematik xatosi"
+
+#: markdownentry.cpp:1167
+#, kde-format
+msgid "Failed to read the image \"%1\". Error \"%2\""
+msgstr "\"%1\" rasmini öqiş amalga oşmadi. Xato \"%2\""
+
+#: pagebreakentry.cpp:32
+#, kde-format
+msgid "--- Page Break ---"
+msgstr "--- Sahifa uzilişi ---"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:51
+#, kde-format
+msgctxt "@button go to contents page"
+msgid "Go to the contents"
+msgstr "Mundarijaga ötiş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:58
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search through keywords..."
+msgstr "Kalit sözlar böyiça qidiriş..."
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:69
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Find in text of current documentation page"
+msgstr "Joriy hujjat sahifasi matnidan topiş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:75
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Reset zoom level to 100%"
+msgstr "Masştab darajasini 100% ga qaytariş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:123
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close"
+msgstr "Yopiş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:133
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Jump to next match"
+msgstr "Keyingi moslikka ötiş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:137
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Jump to previous match"
+msgstr "Oldingi moslikka ötiş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:141
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Match case sensitively"
+msgstr "Katta-kiçik harflarni farqlab moslaş"
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#, kde-format
+msgid "The file has been downloaded successfully at Downloads."
+msgstr "Fayl Yuklanmalar jildiga muvaffaqiyatli yuklab olindi."
+
+#: panelplugins/documentationpanel/documentationpanelwidget.cpp:410
+#, kde-format
+msgid "Download Successful"
+msgstr "Yuklab oliş muvaffaqiyatli yakunlandi"
+
+#: panelplugins/filebrowserpanel/filebrowserpanelplugin.cpp:137
+#, kde-format
+msgid "Cantor files"
+msgstr "Cantor fayllari"
+
+#: panelplugins/filebrowserpanel/filebrowserpanelplugin.cpp:138
+#, kde-format
+msgid "Jupyter files"
+msgstr "Jupyter fayllari"
+
+#: panelplugins/filebrowserpanel/filebrowserpanelplugin.cpp:139
+#, kde-format
+msgid "All supported files"
+msgstr "Barça qöllab-quvvatlanadigan fayllar"
+
+#: panelplugins/filebrowserpanel/filebrowserpanelplugin.cpp:140
+#, kde-format
+msgid "All files"
+msgstr "Barça fayllar"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:142
+#, kde-format
+msgid "Plots panel"
+msgstr "Grafiklar paneli"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:153
+#, kde-format
+msgid "Previous Plot"
+msgstr "Oldingi grafik"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:154
+#, kde-format
+msgid "Next Plot"
+msgstr "Keyingi grafik"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:156
+#, kde-format
+msgid "Group Plots by Source Cell"
+msgstr "Grafiklarni manba katakçasi böyiça guruhlaş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:159
+#, kde-format
+msgid "Animate Previews"
+msgstr "Oldindan körişlarni animatsiya qiliş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:163
+#, kde-format
+msgid "Copy Plot"
+msgstr "Grafikdan nusxa oliş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:164
+#: worksheethierarchymanager.cpp:1129
+#, kde-format
+msgid "Save Plot"
+msgstr "Grafikni saqlaş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:165
+#: worksheethierarchymanager.cpp:1175
+#, kde-format
+msgid "Save All Plots"
+msgstr "Barşa grafiklarni saqlaş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:166
+#: panelplugins/plotpanel/plotpanelplugin.cpp:565
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1288
+#, kde-format
+msgid "Rename Plot"
+msgstr "Grafik nomini özgartiriş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:167
+#: panelplugins/plotpanel/plotpanelplugin.cpp:580
+#: panelplugins/tocpanel/tocpanelplugin.cpp:388
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1296
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1304
+#, kde-format
+msgid "Delete Plot"
+msgstr "Grafikni öçiriş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:171
+#: panelplugins/plotpanel/plotpanelplugin.cpp:172
+#, kde-format
+msgid "Search plots"
+msgstr "Grafiklarni qidiriş"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:178
+#, kde-format
+msgid "Plots in the current worksheet"
+msgstr "Joriy iş varaqidagi grafiklar"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:191
+#, kde-format
+msgid "No plots match the search"
+msgstr "Qidiruvga mos grafiklar yöq"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:312
+#, kde-format
+msgid "Source: %1"
+msgstr "Manba: %1"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:314
+#, kde-format
+msgid "Format: %1"
+msgstr "Format: %1"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:316
+#, kde-format
+msgid "Preview unavailable; open the plot in the worksheet for details."
+msgstr "Oldindan köriş mavjud emas; tafsilotlar uşun grafikni iş varaqida oçing."
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:566
+#, kde-format
+msgid "Plot name (leave empty to use the default name):"
+msgstr "Grafik nomi (standart nomdan foydalaniş uşun böş qoldiring):"
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:578
+#: panelplugins/tocpanel/tocpanelplugin.cpp:368
+#: panelplugins/tocpanel/tocpanelplugin.cpp:387
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1261
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1303
+#, kde-format
+msgid "Do you really want to delete \"%1\"? This action cannot be undone."
+msgstr "Rostdan ham \"%1\" ni öçirişni istaysizmi? Uşbu amalni bekor qilib bölmaydi."
+
+#: panelplugins/plotpanel/plotpanelplugin.cpp:626
+#, kde-format
+msgid "Open in Worksheet"
+msgstr "Iş varaqida oçiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:207
+#, kde-format
+msgid "Search Table of Contents"
+msgstr "Mundarijani qidiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:347
+#, kde-format
+msgid "Heading"
+msgstr "Sarlavha"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:350
+#, kde-format
+msgid ""
+"Do you really want to delete the heading \"%1\"? Its contents will be kept. Th"
+"is action cannot be undone."
+msgstr "Rostdan ham \"%1\" sarlavhasini öçirişni istaysizmi? Uning tarkibi saqlanib qoladi. Uşbu amalni bekor qilib bölmaydi."
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:351
+#: worksheethierarchymanager.cpp:1392
+#, kde-format
+msgid "Delete Heading"
+msgstr "Sarlavhani öçiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:365
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1258
+#: worksheet.cpp:2398 worksheet.cpp:2427 worksheet.cpp:2445 worksheet.cpp:2461
+#: worksheethierarchymanager.cpp:346
+#, kde-format
+msgid "Command"
+msgstr "Buyruq"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:369
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1252
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1262
+#, kde-format
+msgid "Delete Command"
+msgstr "Buyruqni öçiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:455
+#, kde-format
+msgid "No visible items in the Table of Contents"
+msgstr "Mundarijada körinadigan elementlar yöq"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:456
+#, kde-format
+msgid "No matching items"
+msgstr "Mos keladigan elementlar yöq"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1016
+#, kde-format
+msgid "Visible Items"
+msgstr "Körinadigan elementlar"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1018
+#, kde-format
+msgid "Show Chapters"
+msgstr "Boblarni körsatiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1027
+#, kde-format
+msgid "Show Sections"
+msgstr "Bölimlarni körsatiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1036
+#, kde-format
+msgid "Show Command Entries"
+msgstr "Buyruq yozuvlarini körsatiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1045
+#, kde-format
+msgid "Show Plots"
+msgstr "Grafiklarni körsatiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1056
+#, kde-format
+msgid "Reset to Defaults"
+msgstr "Standart holatga qaytariş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1179
+#, kde-format
+msgid "Go to Heading"
+msgstr "Sarlavhaga ötiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1189
+#, kde-format
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1200
+#, kde-format
+msgid "Promote Heading"
+msgstr "Sarlavha darajasini kötariş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1207
+#, kde-format
+msgid "Demote Heading"
+msgstr "Sarlavha darajasini tuşiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1216
+#, kde-format
+msgid "Delete Heading Only"
+msgstr "Faqat sarlavhani öçiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1223
+#, kde-format
+msgid "Delete Section and Contents"
+msgstr "Bölim va tarkibni öçiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1234
+#, kde-format
+msgid "Go to Command"
+msgstr "Buyruqqa ötiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1244
+#, kde-format
+msgid "Rename Command"
+msgstr "Buyruq nomini özgartiriş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1278
+#, kde-format
+msgid "Go to Plot"
+msgstr "Grafikka ötiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1319
+#, kde-format
+msgid "Collapse Section"
+msgstr "Bölimni yiğma qiliş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1331
+#, kde-format
+msgid "Expand Section"
+msgstr "Bölimni yoyiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1349
+#, kde-format
+msgid "Expand All"
+msgstr "Barçasini yoyiş"
+
+#: panelplugins/tocpanel/tocpanelplugin.cpp:1356
+#, kde-format
+msgid "Collapse All"
+msgstr "Hammasini yo&piş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: panelplugins/variablemgr/newvardlg.ui:17
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: panelplugins/variablemgr/newvardlg.ui:27
+#, kde-format
+msgid "Value:"
+msgstr "Qiymati:"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:48
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:218
+#, kde-format
+msgid "Add New Variable"
+msgstr "Yangi özgaruvçi qöşiş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:54
+#, kde-format
+msgid "Load Variables"
+msgstr "Özgaruvçilarni yuklaş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:60
+#, kde-format
+msgid "Save Variables"
+msgstr "Özgaruvçilarni saqlaş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:66
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:157
+#, kde-format
+msgid "Remove Variables"
+msgstr "Özgaruvçilarni olib taşlaş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:76
+#, kde-format
+msgid "Search/Filter"
+msgstr "Qidiriş/Filtrlaş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:87
+#, kde-format
+msgid "Case Sensitive"
+msgstr "Katta-kiçik harflarni farqlaş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:91
+#, kde-format
+msgid "Match Complete Word"
+msgstr "Töliq sözga mos kelişi"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:156
+#, kde-format
+msgid "Are you sure you want to remove all variables?"
+msgstr "Barşa özgaruvçilarni olib taşlaşga işonçingiz komilmi?"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:203
+#, kde-format
+msgid "Load file"
+msgstr "Faylni yuklaş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:304
+#, kde-format
+msgid "Copy Name"
+msgstr "Nomdan nusxa oliş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:305
+#, kde-format
+msgid "Copy Value"
+msgstr "Qiymatdan nusxa oliş"
+
+#: panelplugins/variablemgr/variablemanagerwidget.cpp:306
+#, kde-format
+msgid "Copy Name and Value"
+msgstr "Nom va qiymatdan nusxa oliş"
+
+#: resultitem.cpp:55
+#, kde-format
+msgid "Save result"
+msgstr "Natijani saqlaş"
+
+#: resultitem.cpp:56
+#, kde-format
+msgid "Remove result"
+msgstr "Natijani olib taşlaş"
+
+#: scripteditor/scripteditorwidget.cpp:43
+#, kde-format
+msgid ""
+"A KDE text-editor component could not be found;\n"
+"please check your KDE installation."
+msgstr ""
+"KDE matn muharriri komponenti topilmadi;\niltimos KDE örnatişingizni tekşirin"
+"g."
+
+#: scripteditor/scripteditorwidget.cpp:137
+#, kde-format
+msgid "Script Editor"
+msgstr "Skript tahrirlovçisi"
+
+#: scripteditor/scripteditorwidget.cpp:139
+#, kde-format
+msgid "Script Editor - %1"
+msgstr "Skript tahrirlovçisi - %1"
+
+#: searchbar.cpp:151 searchbar.cpp:218 searchbar.cpp:262 searchbar.cpp:333
+#, kde-format
+msgid "Not found"
+msgstr "Topilmadi"
+
+#: searchbar.cpp:224
+#, kde-format
+msgid "Reached end of document, continuing from top..."
+msgstr "Hujjat oxiriga yetildi, boşidan davom etilmoqda..."
+
+#: searchbar.cpp:339
+#, kde-format
+msgid "Reached beginning of document, continuing from bottom..."
+msgstr "Hujjat boşiga yetildi, oxiridan davom etilmoqda..."
+
+#: searchbar.cpp:433
+#, kde-format
+msgid "Replaced %1 instance"
+msgid_plural "Replaced %1 instances"
+msgstr[0] "%1 ta nusxa almaştirildi"
+msgstr[1] "%1 ta nusxa almaştirildi"
+
+#: searchbar.cpp:530 searchbar.cpp:559
+#, kde-format
+msgid "Commands"
+msgstr "Buyruqlar"
+
+#: searchbar.cpp:530 searchbar.cpp:559
+#, kde-format
+msgid "Results"
+msgstr "Natijalar"
+
+#: searchbar.cpp:530 searchbar.cpp:559
+#, kde-format
+msgid "Errors"
+msgstr "Xatolar"
+
+#: searchbar.cpp:531 searchbar.cpp:560 worksheet.cpp:2401 worksheet.cpp:2428
+#: worksheet.cpp:2446 worksheet.cpp:2462
+#, kde-format
+msgid "Text"
+msgstr "Matn"
+
+#: searchbar.cpp:531 searchbar.cpp:560
+#, kde-format
+msgid "LaTeX Code"
+msgstr "LaTeX kodi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: settings.ui:23
+#, kde-format
+msgid "Evaluation:"
+msgstr "Hisoblaş:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_CompletionDefault)
+#: settings.ui:43
+#, kde-format
+msgid "Enable syntax completion"
+msgstr "Sintaksis töldirişni yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: settings.ui:59
+#, kde-format
+msgid "Startup:"
+msgstr "Işga tuşiriş:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label)
+#. i18n: ectx: property (toolTip), widget (KComboBox, kcfg_DefaultBackend)
+#: settings.ui:66 settings.ui:119
+#, kde-format
+msgid ""
+"Create a new worksheet for the selected backend system. If none is selected, t"
+"he user is asked about which system to use on startup."
+msgstr "Tanlangan drayver tizimi uşun yangi iş varaqi yaratadi. Agar birortasi tanlanmagan bölsa, işga tuşirilganda foydalanuvçidan qaysi tizimdan foydalaniş söraladi."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: settings.ui:69
+#, kde-format
+msgid "Default Backend:"
+msgstr "Standart drayver:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_theme)
+#. i18n: ectx: property (toolTip), widget (KComboBox, kcfg_DefaultTheme)
+#: settings.ui:76 settings.ui:129
+#, kde-format
+msgid "Default editor color theme for new worksheets"
+msgstr "Yangi iş varaqlari uşun standart tahrirlovçi rang mavzusi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_theme)
+#: settings.ui:79
+#, kde-format
+msgid "Default Theme:"
+msgstr "Standart mavzu:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_VisibleLinesLimit)
+#: settings.ui:86
+#, kde-format
+msgid ""
+"Maximal number of visible rows in the result of a command entry. Use 0 to work"
+" without limitations."
+msgstr "Buyruq yozuvi natijasida körinadigan qatorlarning maksimal soni. Çeklovsiz işlaş uşun 0 dan foydalaning."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_TypesetDefault)
+#: settings.ui:99
+#, kde-format
+msgid ""
+"Enable LaTeX typesetting for the results of the calculations, if supported by "
+"the backend system"
+msgstr "Agar drayver tizimi tomonidan qöllab-quvvatlansa, hisob-kitoblar natijalari uşun LaTeX terişini yoqiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_TypesetDefault)
+#: settings.ui:102
+#, kde-format
+msgid "LaTeX typesetting"
+msgstr "LaTeX terişi"
+
+#. i18n: ectx: property (text), widget (QLabel, VisibleLinesLimit_label)
+#: settings.ui:112
+#, kde-format
+msgid "Number of rows in the result (0 for unlimited):"
+msgstr "Natijadagi qatorlar soni (çeklovsiz uşun 0):"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_AnimationDefault)
+#: settings.ui:155
+#, kde-format
+msgid "Enable animation effects in the worksheet"
+msgstr "Iş varaqida animatsiya effektlarini yoqiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_EmbeddedMathDefault)
+#: settings.ui:178
+#, kde-format
+msgid ""
+"Enable LaTeX typesetting for mathematical expressions in Markdown entries"
+msgstr "Markdown yozuvlaridagi matematik ifodalar uşun LaTeX terişini yoqiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EmbeddedMathDefault)
+#: settings.ui:181
+#, kde-format
+msgid "Mathematical expressions via LaTeX"
+msgstr "LaTeX orqali matematik ifodalar"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_AutoEval)
+#: settings.ui:188
+#, kde-format
+msgid ""
+"If enabled, all entries below the current one will be evaluated automatically"
+msgstr "Agar yoqilgan bölsa, joriy yozuvdan pastdagi barşa yozuvlar avtomatik ravişda hisoblanadi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoEval)
+#: settings.ui:191
+#, kde-format
+msgid "Reevaluate entries automatically"
+msgstr "Yozuvlarni avtomatik qayta hisoblaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: settings.ui:204
+#, kde-format
+msgid "Worksheet:"
+msgstr "Iş varaqi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_StoreTextEntryFormatting)
+#: settings.ui:243
+#, kde-format
+msgid ""
+"Use rich text format for text entries when saving in Jupyter Notebook Format"
+msgstr "Jupyter Notebook formatida saqlaganda matn yozuvlari uşun boyitilgan matn formatidan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: settings.ui:256
+#, kde-format
+msgid "Markdown:"
+msgstr "Markdown:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_UseOldCantorEntriesIndent)
+#: settings.ui:263
+#, kde-format
+msgid ""
+"If enabled, text entries are aligned at the worksheet border and not at the pr"
+"ompt border"
+msgstr "Agar yoqilgan bölsa, matn yozuvlari taklif satri çegarasiga emas, balki iş varaqi çegarasiga tekislanadi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseOldCantorEntriesIndent)
+#: settings.ui:266
+#, kde-format
+msgid "Don't indent text entries"
+msgstr "Matn yozuvlariga çeginiş qöymaslik"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_WarnAboutSessionRestart)
+#: settings.ui:286
+#, kde-format
+msgid ""
+"If enabled, the user will be asked for confirmation prior to restarting the ba"
+"ckend system"
+msgstr "Agar yoqilgan bölsa, drayver tizimini qayta işga tuşirişdan oldin foydalanuvçidan tasdiq söraladi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowMathRenderError)
+#: settings.ui:296
+#, kde-format
+msgid "Notify about render failures for mathematical expressions"
+msgstr "Matematik ifodalarni çizişdagi xatoliklar haqida bildiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ExpressionNumberingDefault)
+#: settings.ui:303
+#, kde-format
+msgid "Show line numbers"
+msgstr "Qator raqamlarini körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ExpressionNumberingDefault)
+#: settings.ui:306
+#, kde-format
+msgid "Line numbers"
+msgstr "Qator raqamlari"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_HighlightDefault)
+#: settings.ui:313
+#, kde-format
+msgid "Enable syntax highlighting"
+msgstr "Sintaksisni ajratib körsatişni yoqiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_HighlightDefault)
+#: settings.ui:316
+#, kde-format
+msgid "Syntax highlighting"
+msgstr "Sintaksisni ajratib körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_WarnAboutEntryDelete)
+#: settings.ui:323
+#, kde-format
+msgid "Ask for confirmation when deleting entries"
+msgstr "Yozuvlarni öçirişda tasdiq söraş"
+
+#. i18n: ectx: property (placeholderText), widget (KLineEdit, pattern)
+#: standardsearchbar.ui:35
+#, kde-format
+msgid "Find…"
+msgstr "Qidiriş…"
+
+#: textentry.cpp:87
+#, kde-format
+msgid "Raw Cell Targets"
+msgstr "Xom katakça nişonlari"
+
+#: textentry.cpp:95
+#, kde-format
+msgid "Add custom target"
+msgstr "Maxsus nişon qöşiş"
+
+#: textentry.cpp:109
+#, kde-format
+msgid "Convert to Text Entry"
+msgstr "Matn yozuviga aylantiriş"
+
+#: textentry.cpp:114
+#, kde-format
+msgid "Convert to Raw Cell"
+msgstr "Xom katakçaga aylantiriş"
+
+#: textentry.cpp:861
+#, kde-format
+msgid "Target MIME type:"
+msgstr "Nişon MIME turi:"
+
+#: textresultitem.cpp:61
+#, kde-format
+msgid "Copy result"
+msgstr "Natijadan nusxa oliş"
+
+#: textresultitem.cpp:70
+#, kde-format
+msgid "Show Rendered"
+msgstr "Çizilganini körsatiş"
+
+#: textresultitem.cpp:72
+#, kde-format
+msgid "Show Code"
+msgstr "Kodni körsatiş"
+
+#: textresultitem.cpp:80 textresultitem.cpp:93
+#, kde-format
+msgid "Show HTML Code"
+msgstr "HTML kodini körsatiş"
+
+#: textresultitem.cpp:82 textresultitem.cpp:88
+#, kde-format
+msgid "Show Plain Alternative"
+msgstr "Oddiy muqobilni körsatiş"
+
+#: textresultitem.cpp:86
+#, kde-format
+msgid "Show Html"
+msgstr "Html ni körsatiş"
+
+#: textresultitem.cpp:92
+#, kde-format
+msgid "Show HTML"
+msgstr "HTML ni körsatiş"
+
+#: textresultitem.cpp:159
+#, kde-format
+msgid "Cannot render Eps file. You may need additional packages"
+msgstr "Eps faylini çizib bölmadi. Sizga qöşimça paketlar kerak bölişi mumkin"
+
+#: textresultitem.cpp:208
+#, kde-format
+msgid "Save text result"
+msgstr "Matn natijasini saqlaş"
+
+#: worksheet.cpp:1563
+#, kde-format
+msgid "Cannot write file %1."
+msgstr "%1 faylini yozib bölmadi."
+
+#: worksheet.cpp:1591 worksheet.cpp:1606
+#, kde-format
+msgid "Cannot write file."
+msgstr "Faylni yozib bölmadi."
+
+#: worksheet.cpp:1623 worksheet.cpp:1667
+#, kde-format
+msgid "Error saving file %1"
+msgstr "%1 faylini saqlaşda xato"
+
+#: worksheet.cpp:1646
+#, kde-format
+msgid ""
+"In read-only mode Cantor couldn't guarantee, that the export will be valid for"
+" %1"
+msgstr "Faqat öqiş rejimida Cantor eksport %1 uşun yaroqli bölişiga kafolat bera olmadi"
+
+#: worksheet.cpp:1673
+#, kde-format
+msgid "Error loading latex.xsl stylesheet"
+msgstr "latex.xsl uslublar jadvalini yuklaşda xato"
+
+#: worksheet.cpp:1684
+#, kde-format
+msgid "Cannot create temporary archive."
+msgstr "Vaqtinçalik arxiv yaratib bölmadi."
+
+#: worksheet.cpp:1726
+#, kde-format
+msgid "Couldn't open the file %1."
+msgstr "%1 faylini oçib bölmadi."
+
+#: worksheet.cpp:1726 worksheet.cpp:1749 worksheet.cpp:1769 worksheet.cpp:1786
+#: worksheet.cpp:1801 worksheet.cpp:1827 worksheet.cpp:1838 worksheet.cpp:1958
+#: worksheet.cpp:1973 worksheet.cpp:2015 worksheet.cpp:2026 worksheet.cpp:2152
+#: worksheet.cpp:2154
+#, kde-format
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: worksheet.cpp:1749
+#, kde-format
+msgid "Couldn't open the selected file for reading."
+msgstr "Tanlangan faylni öqiş uşun oçib bölmadi."
+
+#: worksheet.cpp:1769
+#, kde-format
+msgid "The selected file is not a valid Cantor or Jupyter project file."
+msgstr "Tanlangan fayl yaroqli Cantor yoki Jupyter loyiha fayli emas."
+
+#: worksheet.cpp:1786
+#, kde-format
+msgid "The selected file is not a valid Cantor project file."
+msgstr "Tanlangan fayl yaroqli Cantor loyiha fayli emas."
+
+#: worksheet.cpp:1801
+#, kde-format
+msgid "The selected file is a corrupt Cantor project file."
+msgstr "Tanlangan fayl buzilgan Cantor loyiha faylidir."
+
+#: worksheet.cpp:1817
+#, kde-format
+msgid ""
+"This worksheet was created using Python2 which is not supported anymore. Pytho"
+"n3 will be used."
+msgstr "Uşbu iş varaqi endi qöllab-quvvatlanmaydigan Python2 yordamida yaratilgan. Python3 işlatiladi."
+
+#: worksheet.cpp:1818 worksheet.cpp:1997
+#, kde-format
+msgid "Python2 not supported anymore"
+msgstr "Python2 endi qöllab-quvvatlanmaydi"
+
+#: worksheet.cpp:1827 worksheet.cpp:2014
+#, kde-format
+msgid ""
+"%1 backend was not found. Editing and executing entries is not possible."
+msgstr "%1 drayveri topilmadi. Yozuvlarni tahrirlaş va bajariş mumkin emas."
+
+#: worksheet.cpp:1836 worksheet.cpp:2024
+#, kde-format
+msgid ""
+"There are some problems with the %1 backend,\n"
+"please check your configuration or install the needed packages.\n"
+"You will only be able to view this worksheet."
+msgstr ""
+"%1 drayveri bilan baʼzi muammolar mavjud,\n"
+"iltimos moslamangizni tekşiring yoki kerakli paketlarni örnating.\n"
+"Siz uşbu iş varaqini faqat köra olasiz."
+
+#: worksheet.cpp:1957
+#, kde-format
+msgid ""
+"Jupyter notebooks with versions lower than 4.5 (detected version %1.%2) are no"
+"t supported."
+msgstr "4.5 dan past versiyali Jupyter daftarlari (aniqlangan versiya %1.%2) qöllab-quvvatlanmaydi."
+
+#: worksheet.cpp:1972
+#, kde-format
+msgid ""
+"Jupyter notebooks with versions higher than 4.5 (detected version %1.%2) are n"
+"ot supported."
+msgstr "4.5 dan yuqori versiyali Jupyter daftarlari (aniqlangan versiya %1.%2) qöllab-quvvatlanmaydi."
+
+#: worksheet.cpp:1996
+#, kde-format
+msgid ""
+"This notebook was created using Python2 which is not supported anymore. Python"
+"3 will be used."
+msgstr "Uşbu daftar endi qöllab-quvvatlanmaydigan Python2 yordamida yaratilgan. Python3 işlatiladi."
+
+#: worksheet.cpp:2070
+#, kde-format
+msgid "an object with keys: %1"
+msgstr "kalitlari %1 bölgan obyekt"
+
+#: worksheet.cpp:2072
+#, kde-format
+msgid "non object JSON value"
+msgstr "obyekt bölmağan JSON qiymati"
+
+#: worksheet.cpp:2075
+#, kde-format
+msgid "found incorrect data (%1) that is not Jupyter cell"
+msgstr "Jupyter katakçasi bölmağan notoğri maʼlumot (%1) topildi"
+
+#: worksheet.cpp:2152
+#, kde-format
+msgid "The file is not valid Jupyter notebook"
+msgstr "Fayl yaroqli Jupyter daftari emas"
+
+#: worksheet.cpp:2154
+#, kde-format
+msgid "Invalid Jupyter notebook scheme: %1"
+msgstr "Notoğri Jupyter daftari sxemasi: %1"
+
+#: worksheet.cpp:2214
+#, kde-format
+msgid ""
+"The results of the selected cells will be deleted. Do you want to continue?"
+msgstr "Tanlangan katakçalarning natijalari öçiriladi. Davom etişni istaysizmi?"
+
+#: worksheet.cpp:2393
+#, kde-format
+msgid "Convert To"
+msgstr "Aylantiriş"
+
+#: worksheet.cpp:2405 worksheet.cpp:2430 worksheet.cpp:2448 worksheet.cpp:2464
+#, kde-format
+msgid "Markdown"
+msgstr "Markdown"
+
+#: worksheet.cpp:2410 worksheet.cpp:2433 worksheet.cpp:2451 worksheet.cpp:2468
+#, kde-format
+msgid "Image"
+msgstr "Rasm"
+
+#: worksheet.cpp:2413 worksheet.cpp:2436 worksheet.cpp:2454 worksheet.cpp:2471
+#, kde-format
+msgid "Page Break"
+msgstr "Sahifa uzilişi"
+
+#: worksheet.cpp:2416 worksheet.cpp:2435 worksheet.cpp:2453 worksheet.cpp:2470
+#, kde-format
+msgid "Horizontal Line"
+msgstr "Gorizontal çiziq"
+
+#: worksheet.cpp:2419 worksheet.cpp:2438 worksheet.cpp:2456 worksheet.cpp:2473
+#, kde-format
+msgid "Hierarchy Entry"
+msgstr "Iyerarxiya yozuvi"
+
+#: worksheet.cpp:2422
+#, kde-format
+msgid "Insert After"
+msgstr "Keyin kiritiş"
+
+#: worksheet.cpp:2441
+#, kde-format
+msgid "Insert Before"
+msgstr "Oldin kiritiş"
+
+#: worksheet.cpp:2458
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#: worksheet.cpp:2500
+#, kde-format
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: worksheet.cpp:2503
+#, kde-format
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: worksheet.cpp:2518
+#, kde-format
+msgid "Move Entries Up"
+msgstr "Yozuvlarni yuqoriga köçiriş"
+
+#: worksheet.cpp:2519
+#, kde-format
+msgid "Move Entries Down"
+msgstr "Yozuvlarni pastga köçiriş"
+
+#: worksheet.cpp:2520
+#, kde-format
+msgid "Evaluate Entries"
+msgstr "Yozuvlarni hisoblaş"
+
+#: worksheet.cpp:2522 worksheet.cpp:3621
+#, kde-format
+msgid "Delete Entries"
+msgstr "Yozuvlarni öçiriş"
+
+#: worksheet.cpp:2535
+#, kde-format
+msgid "Collapse Command Entry Results"
+msgstr "Buyruq yozuvi natijalarini yiğma qiliş"
+
+#: worksheet.cpp:2536
+#, kde-format
+msgid "Expand Command Entry Results"
+msgstr "Buyruq yozuvi natijalarini yoyiş"
+
+#: worksheet.cpp:2538
+#, kde-format
+msgid "Delete Command Entry Results"
+msgstr "Buyruq yozuvi natijalarini öçiriş"
+
+#: worksheet.cpp:2540
+#, kde-format
+msgid "Exclude Command Entry From Execution"
+msgstr "Buyruq yozuvini bajarilişdan çiqariş"
+
+#: worksheet.cpp:2541
+#, kde-format
+msgid "Add Command Entry To Execution"
+msgstr "Buyruq yozuvini bajarilişga qöşiş"
+
+#: worksheet.cpp:2751
+#, kde-format
+msgctxt "@action"
+msgid "Text &Color..."
+msgstr "Matn &rangi..."
+
+#: worksheet.cpp:2752
+#, kde-format
+msgctxt "@label text color"
+msgid "Color"
+msgstr "Rang"
+
+#: worksheet.cpp:2759
+#, kde-format
+msgctxt "@action"
+msgid "Text &Highlight..."
+msgstr "Matnni &ajratib körsatiş..."
+
+#: worksheet.cpp:2765
+#, kde-format
+msgctxt "@action"
+msgid "&Font"
+msgstr "&Şrift"
+
+#: worksheet.cpp:2770
+#, kde-format
+msgctxt "@action"
+msgid "Font &Size"
+msgstr "Şrift &ölçami"
+
+#: worksheet.cpp:2776
+#, kde-format
+msgctxt "@action boldify selected text"
+msgid "&Bold"
+msgstr "&Qalin"
+
+#: worksheet.cpp:2787
+#, kde-format
+msgctxt "@action italicize selected text"
+msgid "&Italic"
+msgstr "&Kursiv"
+
+#: worksheet.cpp:2799
+#, kde-format
+msgctxt "@action underline selected text"
+msgid "&Underline"
+msgstr "&Ostiga çiziş"
+
+#: worksheet.cpp:2810
+#, kde-format
+msgctxt "@action"
+msgid "&Strike Out"
+msgstr "&Ustidan çiziş"
+
+#: worksheet.cpp:2821
+#, kde-format
+msgctxt "@action"
+msgid "Align &Left"
+msgstr "&Çapga tekislaş"
+
+#: worksheet.cpp:2824
+#, kde-format
+msgctxt "@label left justify"
+msgid "Left"
+msgstr "Çapga"
+
+#: worksheet.cpp:2831
+#, kde-format
+msgctxt "@action"
+msgid "Align &Center"
+msgstr "&Markazga tekislaş"
+
+#: worksheet.cpp:2834
+#, kde-format
+msgctxt "@label center justify"
+msgid "Center"
+msgstr "Markazda"
+
+#: worksheet.cpp:2841
+#, kde-format
+msgctxt "@action"
+msgid "Align &Right"
+msgstr "&Öngga tekislaş"
+
+#: worksheet.cpp:2844
+#, kde-format
+msgctxt "@label right justify"
+msgid "Right"
+msgstr "Öngga"
+
+#: worksheet.cpp:2851
+#, kde-format
+msgctxt "@action"
+msgid "&Justify"
+msgstr "&Eniga tekislaş"
+
+#: worksheet.cpp:2854
+#, kde-format
+msgctxt "@label justify fill"
+msgid "Justify"
+msgstr "Eniga"
+
+#: worksheet.cpp:3618
+#, kde-format
+msgid ""
+"This step cannot be undone. Do you really want to delete the selected entries?"
+msgstr "Uşbu qadamni bekor qilib bölmaydi. Rostdan ham tanlangan yozuvlarni öçirişni istaysizmi?"
+
+#: worksheet.cpp:3796
+#, kde-format
+msgid "This step cannot be undone. Do you really want to delete all results?"
+msgstr "Uşbu qadamni bekor qilib bölmaydi. Rostdan ham barşa natijalarni öçirişni istaysizmi?"
+
+#: worksheet.cpp:3797
+#, kde-format
+msgid "Delete all results"
+msgstr "Barşa natijalarni öçiriş"
+
+#: worksheetentry.cpp:65
+#, kde-format
+msgid "White"
+msgstr "Oq"
+
+#: worksheetentry.cpp:65
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: worksheetentry.cpp:66
+#, kde-format
+msgid "Dark Red"
+msgstr "Töq qizil"
+
+#: worksheetentry.cpp:66
+#, kde-format
+msgid "Red"
+msgstr "Qizil"
+
+#: worksheetentry.cpp:66
+#, kde-format
+msgid "Light Red"
+msgstr "Oç qizil"
+
+#: worksheetentry.cpp:67
+#, kde-format
+msgid "Dark Green"
+msgstr "Töq yaşil"
+
+#: worksheetentry.cpp:67
+#, kde-format
+msgid "Green"
+msgstr "Yaşil"
+
+#: worksheetentry.cpp:67
+#, kde-format
+msgid "Light Green"
+msgstr "Oç yaşil"
+
+#: worksheetentry.cpp:68
+#, kde-format
+msgid "Dark Blue"
+msgstr "Töq kök"
+
+#: worksheetentry.cpp:68
+#, kde-format
+msgid "Blue"
+msgstr "Kök"
+
+#: worksheetentry.cpp:68
+#, kde-format
+msgid "Light Blue"
+msgstr "Oç kök"
+
+#: worksheetentry.cpp:69
+#, kde-format
+msgid "Dark Yellow"
+msgstr "Töq sariq"
+
+#: worksheetentry.cpp:69
+#, kde-format
+msgid "Yellow"
+msgstr "Sariq"
+
+#: worksheetentry.cpp:69
+#, kde-format
+msgid "Light Yellow"
+msgstr "Oç sariq"
+
+#: worksheetentry.cpp:70
+#, kde-format
+msgid "Dark Cyan"
+msgstr "Töq firuza"
+
+#: worksheetentry.cpp:70
+#, kde-format
+msgid "Cyan"
+msgstr "Moviy (Cyan)"
+
+#: worksheetentry.cpp:70
+#, kde-format
+msgid "Light Cyan"
+msgstr "Oç havorang"
+
+#: worksheetentry.cpp:71
+#, kde-format
+msgid "Dark Magenta"
+msgstr "Töq toq qizil"
+
+#: worksheetentry.cpp:71
+#, kde-format
+msgid "Magenta"
+msgstr "Qirmizi (Magenta)"
+
+#: worksheetentry.cpp:71
+#, kde-format
+msgid "Light Magenta"
+msgstr "Oç puşti"
+
+#: worksheetentry.cpp:72
+#, kde-format
+msgid "Dark Orange"
+msgstr "Töq zarğaldoq"
+
+#: worksheetentry.cpp:72
+#, kde-format
+msgid "Orange"
+msgstr "Zarğaldoq"
+
+#: worksheetentry.cpp:72
+#, kde-format
+msgid "Light Orange"
+msgstr "Oç zarğaldoq"
+
+#: worksheetentry.cpp:73
+#, kde-format
+msgid "Dark Grey"
+msgstr "Töq kulrang"
+
+#: worksheetentry.cpp:73
+#, kde-format
+msgid "Grey"
+msgstr "Kulrang"
+
+#: worksheetentry.cpp:73
+#, kde-format
+msgid "Light Grey"
+msgstr "Oç kulrang"
+
+#: worksheetentry.cpp:515
+#, kde-format
+msgid "Selected Entry and All Above"
+msgstr "Tanlangan yozuv va yuqoridagi barçasi"
+
+#: worksheetentry.cpp:520
+#, kde-format
+msgid "Selected Entry"
+msgstr "Tanlangan yozuv"
+
+#: worksheetentry.cpp:525
+#, kde-format
+msgid "Selected Entry and All Below"
+msgstr "Tanlangan yozuv va pastdagi barçasi"
+
+#: worksheetentry.cpp:543
+#, kde-format
+msgid "Move Up"
+msgstr "Yuqoriga köçiriş"
+
+#: worksheetentry.cpp:551
+#, kde-format
+msgid "Move Down"
+msgstr "Oynani joyidan köçiriş"
+
+#: worksheetentry.cpp:558
+#, kde-format
+msgid "Copy Entry"
+msgstr "Yozuvdan nusxa oliş"
+
+#: worksheetentry.cpp:562
+#, kde-format
+msgid "Paste Entry Below"
+msgstr "Yozuvni pastga qöşiş"
+
+#: worksheetentry.cpp:567
+#, kde-format
+msgid "Duplicate Entry Below"
+msgstr "Yozuvni pastda takrorlaş"
+
+#: worksheetentry.cpp:573
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: worksheetentry.cpp:891
+#, kde-format
+msgid "This step cannot be undone. Do you really want to delete this entry?"
+msgstr "Uşbu qadamni bekor qilib bölmaydi. Rostdan ham uşbu yozuvni öçirişni istaysizmi?"
+
+#: worksheetentry.cpp:891 worksheetentry.cpp:1019
+#, kde-format
+msgid "Delete Entry"
+msgstr "Yozuvni öçiriş"
+
+#: worksheetentry.cpp:1024
+#, kde-format
+msgid "Drag Entry"
+msgstr "Yozuvni sudraş"
+
+#: worksheethierarchymanager.cpp:354 worksheethierarchymanager.cpp:376
+#: worksheethierarchymanager.cpp:380
+#, kde-format
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: worksheethierarchymanager.cpp:374
+#, kde-format
+msgid "%1 %2.%3"
+msgstr "%1 %2.%3"
+
+#: worksheethierarchymanager.cpp:1375
+#, kde-format
+msgid ""
+"Do you really want to delete the heading \"%1\" and all entries in this sectio"
+"n? This action cannot be undone."
+msgstr "Rostdan ham \"%1\" sarlavhasini va uşbu bölimdagi barşa yozuvlarni öçirişni istaysizmi? Uşbu amalni bekor qilib bölmaydi."
+
+#: worksheethierarchymanager.cpp:1381
+#, kde-format
+msgid "Delete Section"
+msgstr "Bölimni öçiriş"
+
+#: worksheethierarchymanager.cpp:1385
+#, kde-format
+msgid ""
+"Do you really want to delete only the heading \"%1\"? The contents of the sect"
+"ion will remain in the worksheet. This action cannot be undone."
+msgstr "Rostdan ham faqat \"%1\" sarlavhasini öçirişni istaysizmi? Bölim tarkibi iş varaqida saqlanib qoladi. Uşbu amalni bekor qilib bölmaydi."
+
+#: worksheettextitem.cpp:912 worksheettextitem.cpp:929
+#, kde-format
+msgid "Select Color"
+msgstr "Rangni tanlaş"

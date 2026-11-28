@@ -1,0 +1,2701 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: im.kaidan.kaidan.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 00:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: im.kaidan.kaidan.appdata.xml:4
+msgid "Kaidan"
+msgstr "Kaidan"
+
+#. (itstool) path: component/summary
+#: im.kaidan.kaidan.appdata.xml:5
+msgid "Modern chat app for every device"
+msgstr "Har bir qurilma uçun zamonaviy suhbat ilovasi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:9
+msgid "Kaidan is a user-friendly and modern chat app for every device. It uses the open communication protocol XMPP (Jabber). Unlike other chat apps, you are not dependent on one specific service provider."
+msgstr "Kaidan — har bir qurilma uçun qulay va zamonaviy suhbat ilovasi. U oçiq muloqot protokoli XMPP (Jabber) dan foydalanadi. Boşqa suhbat ilovalaridan farqli ölaroq, siz bitta muayyan xizmat provayderiga boğlanib qolmaysiz."
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:10
+msgid "Kaidan does not have all basic features yet and has still some stability issues. But we do our best to improve it!"
+msgstr "Kaidan da hali barça asosiy imkoniyatlar yöq va barqarorlik bilan boğliq ayrim muammolar mavjud. Ammo biz uni yaxşilaş uçun qölimizdan kelgança harakat qilyapmiz!"
+
+#. (itstool) path: screenshot/caption
+#: im.kaidan.kaidan.appdata.xml:38
+msgid "Chat List and Chat in Landscape Mode"
+msgstr "Albom rejimida suhbatlar röyxati va suhbat"
+
+#. (itstool) path: screenshot/caption
+#: im.kaidan.kaidan.appdata.xml:42
+msgid "Chat in Portrait Mode"
+msgstr "Portret rejimida suhbat"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:49 im.kaidan.kaidan.appdata.xml:94
+#: im.kaidan.kaidan.appdata.xml:148 im.kaidan.kaidan.appdata.xml:186
+#: im.kaidan.kaidan.appdata.xml:225 im.kaidan.kaidan.appdata.xml:294
+#: im.kaidan.kaidan.appdata.xml:327 im.kaidan.kaidan.appdata.xml:363
+#: im.kaidan.kaidan.appdata.xml:473 im.kaidan.kaidan.appdata.xml:497
+#: im.kaidan.kaidan.appdata.xml:510 im.kaidan.kaidan.appdata.xml:535
+#: im.kaidan.kaidan.appdata.xml:569 im.kaidan.kaidan.appdata.xml:609
+#: im.kaidan.kaidan.appdata.xml:639 im.kaidan.kaidan.appdata.xml:718
+#: im.kaidan.kaidan.appdata.xml:733 im.kaidan.kaidan.appdata.xml:742
+#: im.kaidan.kaidan.appdata.xml:770 im.kaidan.kaidan.appdata.xml:789
+msgid "This release adds the following features:"
+msgstr "Uşbu çiqariş quyidagi imkoniyatlarni qöşadi:"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:51
+msgid "Go back to chat list to forward message and keep it open on narrow window (@melvo)"
+msgstr "Xabarni yönaştiriş uçun suhbatlar röyxatiga qaytiş va tor oynada uni oçiq holda saqlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:52
+msgid "Add efficient retrieval of latest chat list from server (@lnj)"
+msgstr "Serverdan eng sönggi suhbatlar röyxatini samarali olişni qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:53
+msgid "Add support for reporting spam/abusive senders/messages (XEP-0377: Blocking Command Reports) (@lnj, @melvo)"
+msgstr "Spam/haqoratli yuboruvçilar/xabarlar haqida şkoyat qilişni qöllab-quvvatlaşni qöşiş (XEP-0377: Blocking Command Reports) (@lnj, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:54
+msgid "Mark button for filtering chats while filtering is active (@melvo)"
+msgstr "Filtrlaş faol bölganida suhbatlarni filtrlaş tugmasini belgilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:55
+msgid "Add support for retracting messages (XEP-0424: Message Retraction) (@lnj, @melvo)"
+msgstr "Xabarlarni qaytarib olişni qöllab-quvvatlaşni qöşiş (XEP-0424: Message Retraction) (@lnj, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:56
+msgid "Automatically reconnect to server based on network changes (@lnj)"
+msgstr "Tarmoq özgarişlariga qarab serverga avtomatik qayta ulaniş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:57
+msgid "Clear all ongoing actions of the message input field on pressing Escape button (@melvo)"
+msgstr "Escape tugmasi bosilganda xabar kiritiş maydonining barça davom etayotgan amallarini tozalaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:58
+msgid "Ensure that current default input device is always used for recording (@melvo, @lnj)"
+msgstr "Yozib oliş uçun har doim joriy standart kiriş qurilmasi işlatilişini taʼminlaş (@melvo, @lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:59
+msgid "Hide button for recording voice messages if no input device is available (@melvo)"
+msgstr "Agar birorta ham kiriş qurilmasi mavjud bölmasa, ovozli xabarlarni yozib oliş tugmasini yaşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:60
+msgid "Inform user about problems with voice message recording (@melvo)"
+msgstr "Foydalanuvçini ovozli xabar yozib olişdagi muammolar haqida xabardor qiliş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:61
+msgid "Delete recorded temporary file on error occurring while recording (@lnj)"
+msgstr "Yozib oliş paytida xatolik yuz berganda yozib olingan vaqtinça faylni öçiriş (@lnj)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:63 im.kaidan.kaidan.appdata.xml:113
+#: im.kaidan.kaidan.appdata.xml:165 im.kaidan.kaidan.appdata.xml:208
+#: im.kaidan.kaidan.appdata.xml:248 im.kaidan.kaidan.appdata.xml:267
+#: im.kaidan.kaidan.appdata.xml:276 im.kaidan.kaidan.appdata.xml:305
+#: im.kaidan.kaidan.appdata.xml:335 im.kaidan.kaidan.appdata.xml:351
+#: im.kaidan.kaidan.appdata.xml:429 im.kaidan.kaidan.appdata.xml:459
+#: im.kaidan.kaidan.appdata.xml:523 im.kaidan.kaidan.appdata.xml:552
+#: im.kaidan.kaidan.appdata.xml:598 im.kaidan.kaidan.appdata.xml:614
+#: im.kaidan.kaidan.appdata.xml:629 im.kaidan.kaidan.appdata.xml:703
+#: im.kaidan.kaidan.appdata.xml:728 im.kaidan.kaidan.appdata.xml:757
+#: im.kaidan.kaidan.appdata.xml:804
+msgid "This release fixes the following bugs:"
+msgstr "Uşbu çiqariş quyidagi xatolarni tuzatadi:"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:65
+msgid "Fix opening chat with existing contact on attempt to add that contact (@melvo)"
+msgstr "Mavjud kontaktni qöşişga uringanda öşa kontakt bilan suhbatni oçiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:66
+msgid "Fix focusing message input field after opening chat or pressing on opened chat again (@melvo)"
+msgstr "Suhbatni oçgandan yoki oçiq suhbatga yana bosgandan söng xabar kiritiş maydoniga fokus beriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:67
+msgid "Fix hiding password if corresponding setting is enabled (@melvo)"
+msgstr "Tegişli sozlama yoqilgan bölsa, parolni yaşiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:68
+msgid "Fix displaying duplicated blocked chat addresses (@lnj)"
+msgstr "Bloklangan suhbat manzillarining takrorlanib körsatilişi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:69
+msgid "Fix duplicated notifications for blocking/unblocking chat addresses (@lnj)"
+msgstr "Suhbat manzillarini bloklaş/blokdan çiqariş uçun takroriy bildirişnomalar tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:70
+msgid "Fix reactions to own messages (@lnj)"
+msgstr "Öz xabarlariga reaksiyalar tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:71
+msgid "Fix encrypting non-pending read markers (@melvo)"
+msgstr "Kutilmayotgan öqilganlik belgilarini şifrlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:72
+msgid "Fix showing hints for invalid field input (@melvo)"
+msgstr "Notoğri maydon kiritişi uçun maslahatlarni körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:73
+msgid "Fix wrapping long date sections in chat (@melvo)"
+msgstr "Suhbatda uzun sana bölimlarining öranişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:74
+msgid "Fix only removing message reactions of removed chat instead of reactions of all chats of account (@lnj)"
+msgstr "Hisobning barça suhbatlari reaksiyalari örniga faqat olib taşlangan suhbatning xabar reaksiyalarini olib taşlaş tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:75
+msgid "Fix sending pending data on reconnection to servers without media sharing support (@lnj)"
+msgstr "Media ulaşişni qöllab-quvvatlamaydigan serverlarga qayta ulanganda kutilayotgan maʼlumotlarni yuboriş tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:76
+msgid "Fix cut off details in media viewer (@melvo)"
+msgstr "Media köruvçida tafsilotlar qirqilib qolişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:77
+msgid "Fix playing after positioning slider while media is paused in media viewer (@melvo)"
+msgstr "Media köruvçida media pauza qilingan paytda surgiçni surgaç ijro etiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:78
+msgid "Fix resetting draft message on switching chats (@melvo)"
+msgstr "Suhbatlarni almaştirganda qoralama xabarning asl holiga qaytib qolişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:79
+msgid "Fix width of voice messages (@melvo)"
+msgstr "Ovozli xabarlar kengligi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:80
+msgid "Fix thumbnail generation with faulty plugin (@melvo)"
+msgstr "Nosoz plagin bilan miniatyura yaratiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:81
+msgid "Fix size of media overview's tab bar items (@melvo)"
+msgstr "Media umumiy körinişi varaqlar paneli elementlarining ölçami tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:82
+msgid "Fix thumbnails flickering in media overview while window is resized (@melvo)"
+msgstr "Oyna ölçami özgartirilganda media umumiy körinişida miniatyuralarning miltillaşi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:83
+msgid "Fix encryption initialization for groups and disabled accounts (@melvo)"
+msgstr "Guruhlar va öçirilgan hisoblar uçun şifrlaşni işga tuşiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:84
+msgid "Fix changing encryption of notes chats (@melvo)"
+msgstr "Qaydlar suhbatlarining şifrlaşini özgartiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:85
+msgid "Fix displaying account name initials for notes chats (@melvo)"
+msgstr "Qaydlar suhbatlari uçun hisob nomi baş harflarini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:86
+msgid "Fix hanging account migration (@lnj)"
+msgstr "Hisob migratsiyasi qotib qolişi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:87
+msgid "Fix replacing XMPP URI with its chat address for contact addition and group joining (@lnj, @melvo)"
+msgstr "Kontakt qöşiş va guruhga qöşiliş uçun XMPP URI ni uning suhbat manzili bilan almaştiriş tuzatildi (@lnj, @melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:89
+msgid "Kaidan requires QXmpp 1.17.1 now"
+msgstr "Kaidan endi QXmpp 1.17.1 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:96
+msgid "Add button to try another XMPP provider during automatic registration (@melvo)"
+msgstr "Avtomatik röyxatdan ötiş paytida boşqa XMPP provayderini sinab köriş tugmasini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:97
+msgid "Display avatars in notifications (@pehg, @melvo)"
+msgstr "Bildirişnomalarda avatarlarni körsatiş (@pehg, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:98
+msgid "Allow to reply to message via its notification on supported systems (@pehg)"
+msgstr "Qöllab-quvvatlanadigan tizimlarda bildirişnomasi orqali xabarga javob berişga ruxsat beriş (@pehg)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:99
+msgid "Handle pressing Down/Escape button in chats (@melvo)"
+msgstr "Suhbatlarda Pastga/Escape tugmasi bosilişini qayta işlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:100
+msgid "Apply new look to emoji picker with consistent interactive background (@melvo)"
+msgstr "Emodzi tanlagiçga izçil interaktiv fon bilan yangi köriniş qöllaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:101
+msgid "Add search field for emojis as message reactions (@melvo)"
+msgstr "Xabar reaksiyalari sifatida emodzilar uçun qidiruv maydonini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:102
+msgid "Open emoji/participant picker at cursor position while ensuring picker's width fits best (@melvo)"
+msgstr "Tanlagiç kengligi eng mos kelişini taʼminlagan holda kursor örnida emodzi/iştirokçi tanlagiçini oçiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:103
+msgid "Allow to navigate through emoji picker via keyboard to select emoji (@melvo)"
+msgstr "Emodzini tanlaş uçun klaviatura orqali emodzi tanlagiç böylab harakatlanişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:104
+msgid "Play notification sounds (@pehg)"
+msgstr "Bildirişnoma tovuşlarini ijro etiş (@pehg)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:105
+msgid "Show more tooltips (@melvo)"
+msgstr "Köproq maslahat matnlarini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:106
+msgid "Add viewer for opening/browsing media within a chat (@fazevedo)"
+msgstr "Suhbat içida mediani oçiş/köriş uçun köruvçi qöşiş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:107
+msgid "Add support to record voice messages via long press (@melvo)"
+msgstr "Uzoq bosib turiş orqali ovozli xabarlarni yozib olişni qöllab-quvvatlaşni qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:108
+msgid "Rework user interface for consistent and smoother look/behavior including buttons, fields, and fading opacity of icons (@melvo)"
+msgstr "Tugmalar, maydonlar va belgiçalar şaffofligining sönib borişi kabi izçil hamda silliqroq köriniş/xatti-harakat uçun foydalanuvçi interfeysini qayta işlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:109
+msgid "Focus message input field on starting/canceling reply (@melvo)"
+msgstr "Javob berişni boşlaş/bekor qilişda xabar kiritiş maydoniga fokus beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:110
+msgid "Allow to zoom via mouse wheel in location map and move map by dragging (@melvo)"
+msgstr "Joylaşuv xaritasida siçqonça ğildiragi orqali yaqinlaştirişga va xaritani sudrab siljitişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:111
+msgid "Allow to share selected location via Return button (@melvo)"
+msgstr "Return tugmasi orqali tanlangan joylaşuvni ulaşişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:115
+msgid "Ignore incoming call requests from other own devices (@melvo)"
+msgstr "Boşqa öz qurilmalaridan kelayotgan kiruvçi qönğiroq sörovlarini eʼtiborsiz qoldiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:116
+msgid "Fix recognizing video calls (@melvo)"
+msgstr "Video qönğiroqlarni aniqlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:117
+msgid "Hide contact name/avatar and adapt stop button's background if video playback is active in calls (@melvo)"
+msgstr "Qönğiroqlarda video ijrosi faol bölsa, kontakt nomi/avatarini yaşiriş va töxtatiş tugmasining fonini moslaştiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:118
+msgid "Maintain last focused user interface elements in various uses cases (@melvo)"
+msgstr "Turli foydalaniş holatlarida oxirgi fokuslangan foydalanuvçi interfeysi elementlarini saqlab qoliş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:119
+msgid "Fix quitting calls (@melvo)"
+msgstr "Qönğiroqlardan çiqiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:120
+msgid "Fix highlighting contact invitation hint in groups (@melvo)"
+msgstr "Guruhlarda kontakt taklifnomasi maslahatini ajratib körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:121
+msgid "Fix wrong highlighting on opening group participant picker in some cases and ensure that highlighted item is not changed as long as count does not change (@melvo)"
+msgstr "Baʼzi hollarda guruh iştirokçisini tanlagiçni oçganda notoğri ajratib körsatiş tuzatildi va son özgarmagunça ajratilgan element özgarmasligi taʼminlandi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:122
+msgid "Fix opening chat in all cases (@melvo)"
+msgstr "Barça hollarda suhbatni oçiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:123
+msgid "Fix displaying full sender names of message reactions (@melvo)"
+msgstr "Xabar reaksiyalarining töliq yuboruvçi ismlarini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:124
+msgid "Ensure account avatar's background color is updated if system colors change (e.g., on switching between light/dark mode) (@melvo)"
+msgstr "Tizim ranglari özgarsa (masalan, yoruğ/qoronği rejim orasida almaşganda), hisob avatari fon rangi yangilanişini taʼminlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:125
+msgid "Fix position of chat name/date in chat list (@melvo)"
+msgstr "Suhbatlar röyxatida suhbat nomi/sanasining örni tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:126
+msgid "Fix showing multiple notifications for media (@melvo)"
+msgstr "Media uçun bir neçta bildirişnomalar körsatilişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:127
+msgid "Fix saving new draft after sending draft (@melvo)"
+msgstr "Qoralamani yuborgandan söng yangi qoralamani saqlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:128
+msgid "Fix highlighting referenced message after loading from database (@fazevedo)"
+msgstr "Maʼlumotlar bazasidan yuklangandan söng havola qilingan xabarni ajratib körsatiş tuzatildi (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:129
+msgid "Fix behavior of toggle buttons on release after long press (@melvo)"
+msgstr "Uzoq bosib turişdan söng qöyib yuborilganda almaştiruvçi tugmalarning xatti-harakati tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:130
+msgid "Ensure icons in media viewer and message context menu are always sharp (@melvo)"
+msgstr "Media köruvçi va xabar kontekst menyusidagi belgiçalar har doim aniq bölişini taʼminlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:131
+msgid "Fix displaying notifications for personal data (e.g., availability and device info) sharing requests even if no chat is open (@melvo)"
+msgstr "Birorta ham suhbat oçiq bölmasa ham şaxsiy maʼlumotlarni (masalan, mavjudlik va qurilma maʼlumotlarini) ulaşiş sörovlari uçun bildirişnomalarni körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:132
+msgid "Update chat list filtering on availability changes of contacts (@melvo)"
+msgstr "Kontaktlarning mavjudlik özgarişlarida suhbatlar röyxatini filtrlaşni yangilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:133
+msgid "Fix sound behavior for subsequent messages (@melvo)"
+msgstr "Keyingi xabarlar uçun tovuş xatti-harakati tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:134
+msgid "Fix message input field overlapping messages if its height increases (@melvo)"
+msgstr "Xabar kiritiş maydoni balandligi oşganda xabarlarni yopib qöyişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:135
+msgid "Keep zoom level within bounds while zooming in location map (@melvo)"
+msgstr "Joylaşuv xaritasida yaqinlaştirişda yaqinlaştiriş darajasini çegaralar içida saqlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:136
+msgid "Fix displaying avatar after canceling selection (@melvo)"
+msgstr "Tanlovni bekor qilgandan söng avatarni körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:137
+msgid "Fix location displaying/sharing including proper location markers (@melvo)"
+msgstr "Joylaşuvni körsatiş/ulaşiş, jumladan töğri joylaşuv belgilari tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:138
+msgid "Allow entering credentials to log in (@fazevedo)"
+msgstr "Tizimga kiriş uçun hisob maʼlumotlarini kiritişga ruxsat beriş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:139
+msgid "Fix displaying marked message area (@melvo)"
+msgstr "Belgilangan xabar sohasini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:141
+msgid "Kaidan requires KItemModels now"
+msgstr "Kaidan endi KItemModels ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:142
+msgid "Kaidan requires Qt 6.9 now"
+msgstr "Kaidan endi Qt 6.9 ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:143
+msgid "Kaidan requires QXmpp 1.16 now"
+msgstr "Kaidan endi QXmpp 1.16 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:150
+msgid "Add support for audio/video calls (XEP-0166: Jingle, XEP-0167: Jingle RTP Sessions, XEP-0176: Jingle ICE-UDP Transport Method, XEP-0215: External Service Discovery, XEP-0320: Use of DTLS-SRTP in Jingle Sessions, XEP-0353: Jingle Message Initiation) (@melvo)"
+msgstr "Audio/video qönğiroqlarni qöllab-quvvatlaşni qöşiş (XEP-0166: Jingle, XEP-0167: Jingle RTP Sessions, XEP-0176: Jingle ICE-UDP Transport Method, XEP-0215: External Service Discovery, XEP-0320: Use of DTLS-SRTP in Jingle Sessions, XEP-0353: Jingle Message Initiation) (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:151
+msgid "Show busy indicator while saving captured image/video data (@melvo)"
+msgstr "Olingan rasm/video maʼlumotlari saqlanayotganda bandlik indikatorini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:152
+msgid "Notify on receiving reply to own group chat message if 'On mention' notification setting is enabled (@melvo)"
+msgstr "Agar \"Zikr qilinganda\" bildirişnoma sozlamasi yoqilgan bölsa, öz guruh suhbati xabariga javob olinganda xabar beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:153
+msgid "Select file after opening in folder on Linux if supported (@melvo)"
+msgstr "Agar qöllab-quvvatlansa, Linux da jildda oçgandan söng faylni tanlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:154
+msgid "Improve media capturing look/behavior (including preview after capturing image until image is saved) (@melvo)"
+msgstr "Media oliş körinişi/xatti-harakatini yaxşilaş (jumladan, rasm olingandan söng u saqlangunça oldindan köriş) (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:155
+msgid "Restore focusing of last focused user interface elements (especially message input field) for various use cases (@melvo)"
+msgstr "Turli foydalaniş holatlari uçun oxirgi fokuslangan foydalanuvçi interfeysi elementlariga (ayniqsa, xabar kiritiş maydoniga) fokusni tiklaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:156
+msgid "Keep message bubble highlighted on reacting/correcting (@melvo)"
+msgstr "Reaksiya bildirişda/tuzatişda xabar pufakçasini ajratilgan holda saqlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:157
+msgid "Allow to select message for correction via Ctrl+Up/Ctrl+Down (@melvo)"
+msgstr "Ctrl+Up/Ctrl+Down orqali tuzatiş uçun xabarni tanlaşga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:158
+msgid "Integrate search field into main toolbar increasing space for messages and, on mobile devices, even for chats in chat list (@melvo)"
+msgstr "Xabarlar uçun joyni köpaytirib va mobil qurilmalarda hatto suhbatlar röyxatidagi suhbatlar uçun ham qidiruv maydonini asosiy asboblar paneliga integratsiya qiliş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:159
+msgid "Show message search field via Ctrl+Shift+F (@melvo)"
+msgstr "Ctrl+Shift+F orqali xabar qidiruv maydonini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:160
+msgid "Display toolbar buttons on mobile devices exactly as on desktop devices (@melvo)"
+msgstr "Mobil qurilmalarda asboblar paneli tugmalarini xuddi iş stoli qurilmalaridagi kabi körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:161
+msgid "Hide horizontal separator above top-most chat unless chat list is scrolled (@melvo)"
+msgstr "Suhbatlar röyxati aylantirilmasa, eng yuqori suhbat ustidagi gorizontal ajratgiçni yaşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:162
+msgid "Store passwords in unencrypted file if no password manager is available or corresponding command-line option provided (@fazevedo)"
+msgstr "Agar parollar menejeri mavjud bölmasa yoki tegişli buyruq satri parametri berilgan bölsa, parollarni şifrlanmagan faylda saqlaş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:163
+msgid "Migrate unencrypted passwords to password manager if available on start (@fazevedo)"
+msgstr "Agar işga tuşişda mavjud bölsa, şifrlanmagan parollarni parollar menejeriga köçiriş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:167
+msgid "Fix overlapping message bubble tail (@melvo)"
+msgstr "Xabar pufakçasi dumi ustma-ust tuşib qolişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:168
+msgid "Fix medium preview hovering if hidden drop area info is hovered (@melvo)"
+msgstr "Yaşirin taşlaş sohasi maʼlumoti ustiga kursor olib borilganda media oldindan körişi ustiga olib boriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:169
+msgid "Fix updating OMEMO 2 keys for all use cases (@melvo)"
+msgstr "Barça foydalaniş holatlari uçun OMEMO 2 kalitlarini yangilaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:170
+msgid "Fix deadlock on logout during upload of multiple files (@melvo)"
+msgstr "Bir neçta fayllarni yuklaş paytida tizimdan çiqişda töxtab qoliş (deadlock) tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:171
+msgid "Fix creating additional database connection on wrong thread (@melvo)"
+msgstr "Notoğri oqimda qöşimça maʼlumotlar bazasi ulanişini yaratiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:172
+msgid "Fix sending/resetting whether message is being composed for various corner cases (switching chat, logging out, disabling corresponding setting) (@melvo)"
+msgstr "Turli çekka holatlar (suhbatni almaştiriş, tizimdan çiqiş, tegişli sozlamani öçiriş) uçun xabar yozilayotganini yuboriş/asl holiga qaytariş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:173
+msgid "Fix updating last message on receiving initial message after setting up existing account in Kaidan for first time (@melvo)"
+msgstr "Kaidan da birinçi marta mavjud hisobni sozlagandan söng dastlabki xabarni qabul qilişda oxirgi xabarni yangilaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:174
+msgid "Fix resetting draft message after canceling message correction (@melvo)"
+msgstr "Xabarni tuzatişni bekor qilgandan söng qoralama xabarning asl holiga qaytişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:175
+msgid "Fix resending failed message reaction (@melvo)"
+msgstr "Muvaffaqiyatsiz xabar reaksiyasini qayta yuboriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:176
+msgid "Fix selecting previously selected message after changing reactions (@melvo)"
+msgstr "Reaksiyalarni özgartirgandan söng avval tanlangan xabarni tanlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:177
+msgid "Fix restoring message highlighting and cancel ongoing correction/reply on removing corresponding message (@melvo)"
+msgstr "Tegişli xabarni olib taşlaşda xabarni ajratib körsatişni tiklaş va davom etayotgan tuzatiş/javobni bekor qiliş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:178
+msgid "Fix displaying last message sender in chat list after draft message removal (@melvo)"
+msgstr "Qoralama xabar olib taşlangandan söng suhbatlar röyxatida oxirgi xabar yuboruvçisini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:180
+msgid "Kaidan requires Kirigami Addons 1.8 now"
+msgstr "Kaidan endi Kirigami Addons 1.8 ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:181
+msgid "Kaidan requires QXmpp 1.14 now"
+msgstr "Kaidan endi QXmpp 1.14 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:188
+msgid "Keep draft messages on top of pinned/unpinned chat list items (@pehg)"
+msgstr "Qoralama xabarlarni mahkamlangan/mahkamlanmagan suhbatlar röyxati elementlarining yuqorisida saqlaş (@pehg)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:189
+msgid "Optimize thumbnail creation (@fazevedo)"
+msgstr "Miniatyura yaratişni optimallaştiriş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:190
+msgid "Display border around searched/referenced message instead of bar (@melvo)"
+msgstr "Qidirilgan/havola qilingan xabar atrofida panel örniga çegara körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:191
+msgid "Display border around message if its context menu is shown (@melvo)"
+msgstr "Agar kontekst menyusi körsatilgan bölsa, xabar atrofida çegara körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:192
+msgid "Highlight message's avatar if hovered (@melvo)"
+msgstr "Kursor ustiga olib borilganda xabar avatarini ajratib körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:193
+msgid "Display provider chat (used for welcome messages and service announcements) as such (@melvo)"
+msgstr "Provayder suhbatini (xuş kelibsiz xabarlari va xizmat eʼlonlari uçun işlatiladi) şunday sifatida körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:194
+msgid "Always display same name and proper avatar initials for notes chats (@melvo)"
+msgstr "Qaydlar suhbatlari uçun har doim bir xil nom va töğri avatar baş harflarini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:195
+msgid "Allow to cancel downloads/uploads (@fazevedo)"
+msgstr "Yuklab olişlarni/yuklaşlarni bekor qilişga ruxsat beriş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:196
+msgid "Allow to restart canceled uploads (@fazevedo)"
+msgstr "Bekor qilingan yuklaşlarni qayta boşlaşga ruxsat beriş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:197
+msgid "Allow to resend failed message via context menu (@melvo)"
+msgstr "Muvaffaqiyatsiz xabarni kontekst menyusi orqali qayta yuborişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:198
+msgid "Retrieve support addresses from server instead of provider list (XEP-0157: Contact Addresses for XMPP Services, XEP-0128: Service Discovery Extensions) (@melvo)"
+msgstr "Qöllab-quvvatlaş manzillarini provayderlar röyxati örniga serverdan oliş (XEP-0157: Contact Addresses for XMPP Services, XEP-0128: Service Discovery Extensions) (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:199
+msgid "Allow adding contact by entering XMPP URI (including authentication of OMEMO 2 keys) (@melvo)"
+msgstr "XMPP URI kiritiş orqali kontakt qöşişga ruxsat beriş (jumladan OMEMO 2 kalitlarini autentifikatsiya qiliş) (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:200
+msgid "Allow joining group chat by entering XMPP URI (@melvo)"
+msgstr "XMPP URI kiritiş orqali guruh suhbatiga qöşilişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:201
+msgid "Add option for allowing SASL PLAIN (needed for servers using LDAP) to custom connection settings (@melvo)"
+msgstr "Maxsus ulaniş sozlamalariga SASL PLAIN ga (LDAP dan foydalanadigan serverlar uçun zarur) ruxsat beriş parametrini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:202
+msgid "Add filtering options to choose provider for registration (@melvo)"
+msgstr "Röyxatdan ötiş uçun provayderni tanlaşda filtrlaş parametrlarini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:203
+msgid "Cancel file transfers on disconnecting from server (@fazevedo)"
+msgstr "Serverdan uzilganda fayl uzatişlarni bekor qiliş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:204
+msgid "Add support for offline media sharing queue (@fazevedo)"
+msgstr "Oflayn media ulaşiş navbati uçun qöllab-quvvatlaşni qöşiş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:205
+msgid "Restart downloads canceled on logout once logged in (@melvo)"
+msgstr "Tizimga kirgaç, tizimdan çiqişda bekor qilingan yuklab olişlarni qayta boşlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:206
+msgid "Remove all related data on message removal (such as reactions and media) (@melvo)"
+msgstr "Xabarni olib taşlaşda barça boğliq maʼlumotlarni (masalan, reaksiyalar va mediani) olib taşlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:210 im.kaidan.kaidan.appdata.xml:341
+msgid "Fix displaying message reaction details (@melvo)"
+msgstr "Xabar reaksiyasi tafsilotlarini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:211
+msgid "Fix adding unneeded separator on mention after new line (@melvo)"
+msgstr "Yangi qatordan söng zikr qilişda keraksiz ajratgiç qöşilişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:212
+msgid "Wrap hint for actions needing user to be connected to server (@melvo)"
+msgstr "Foydalanuvçi serverga ulangan bölişini talab qiladigan amallar uçun maslahatni öraş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:213
+msgid "Fix displaying icons on Windows (@pehg)"
+msgstr "Windows da belgiçalarni körsatiş tuzatildi (@pehg)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:214
+msgid "Fix adding new line at cursor position (@melvo)"
+msgstr "Kursor örnida yangi qator qöşiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:215
+msgid "Ensure that own encryption devices are not removed if notes chat is removed (@melvo)"
+msgstr "Qaydlar suhbati olib taşlanganda öz şifrlaş qurilmalari olib taşlanmasligini taʼminlaş (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:217
+msgid "Kaidan requires KIconThemes (for Windows) now"
+msgstr "Kaidan endi KIconThemes ni (Windows uçun) talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:218
+msgid "Kaidan requires Qt6GuiPrivate (for Qt 6.10 or above) now"
+msgstr "Kaidan endi Qt6GuiPrivate ni (Qt 6.10 yoki undan yuqori versiyalar uçun) talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:219
+msgid "Kaidan requires Qt 6.7 now"
+msgstr "Kaidan endi Qt 6.7 ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:220
+msgid "Kaidan requires QXmpp 1.13 now"
+msgstr "Kaidan endi QXmpp 1.13 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:227
+msgid "Add support for using multiple accounts simultaneously (@melvo)"
+msgstr "Bir vaqtning özida bir neçta hisoblardan foydalanişni qöllab-quvvatlaşni qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:228
+msgid "List accounts and show button to add new accounts (@melvo)"
+msgstr "Hisoblarni röyxatga oliş va yangi hisoblar qöşiş tugmasini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:229
+msgid "Show dialog to select account for global action such as adding a contact (@melvo)"
+msgstr "Kontakt qöşiş kabi global amal uçun hisobni tanlaş muloqot oynasini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:230
+msgid "Allow to enable/disable accounts instead of connecting/disconnecting them manually (@melvo)"
+msgstr "Hisoblarni qölda ulaşib/uziş örniga ularni yoqiş/öçirişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:231
+msgid "Update nicknames of own accounts once connected (@melvo)"
+msgstr "Ulangandan söng öz hisoblarining taxalluslarini yangilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:232
+msgid "Show small account avatars next to regular avatars if multiple accounts are used (@melvo)"
+msgstr "Agar bir neçta hisoblar işlatilsa, oddiy avatarlar yonida kiçik hisob avatarlarini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:233
+msgid "Hide global drawer handle on chat if window is narrow (@melvo)"
+msgstr "Agar oyna tor bölsa, suhbatda global tortma tutqiçini yaşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:234
+msgid "Use PNG/.png instead of JPEG/.jpg for thumbnails to allow transparency (@melvo)"
+msgstr "Şaffoflikka ruxsat beriş uçun miniatyuralar uçun JPEG/.jpg örniga PNG/.png dan foydalaniş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:235
+msgid "Use AAC/.m4a instead of MP3/.mp3 for voice messages to improve compatibility (@melvo)"
+msgstr "Moslikni yaxşilaş uçun ovozli xabarlar uçun MP3/.mp3 örniga AAC/.m4a dan foydalaniş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:236
+msgid "Provide size of sent images to recipients allowing receiving client to scale thumbnails to size of original image (@melvo)"
+msgstr "Qabul qiluvçi mijozga miniatyuralarni asl rasm ölçamiga moslaştiriş imkonini beriş uçun qabul qiluvçilarga yuborilgan rasmlar ölçamini taqdim etiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:237
+msgid "Provide size of generated thumbnails to recipients (@melvo)"
+msgstr "Qabul qiluvçilarga yaratilgan miniatyuralar ölçamini taqdim etiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:238
+msgid "Increase size of generated thumbnails (@melvo)"
+msgstr "Yaratilgan miniatyuralar ölçamini oşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:239
+msgid "Show circle instead of bar for upload/download progress (@melvo)"
+msgstr "Yuklaş/yuklab oliş jarayoni uçun panel örniga aylana körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:240
+msgid "Try all providers on connection error during automatic registration (@melvo)"
+msgstr "Avtomatik röyxatdan ötiş paytida ulaniş xatoligida barça provayderlarni sinab köriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:241
+msgid "Add message forwarding (@melvo)"
+msgstr "Xabarni yönaştirişni qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:242
+msgid "Enable voice message recording via Flatpak (@melvo)"
+msgstr "Flatpak orqali ovozli xabarni yozib olişni yoqiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:243
+msgid "Store account passwords encrypted if password manager is available (@fazevedo)"
+msgstr "Agar parollar menejeri mavjud bölsa, hisob parollarini şifrlangan holda saqlaş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:244
+msgid "Apply consistent criteria for all message corrections (@melvo)"
+msgstr "Barça xabar tuzatişlari uçun izçil mezonlarni qöllaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:245
+msgid "Add support to mark messages locally in order to reply to them later or to quickly find important messages (@melvo)"
+msgstr "Keyinroq javob beriş yoki muhim xabarlarni tez topiş uçun xabarlarni mahalliy tarzda belgilaşni qöllab-quvvatlaşni qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:246
+msgid "Reuse SASL 2 user agent and FAST token on every restart for faster connection establishment (@melvo)"
+msgstr "Tezroq ulaniş örnatiş uçun har bir qayta işga tuşişda SASL 2 foydalanuvçi agenti va FAST tokenidan qayta foydalaniş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:250
+msgid "Fix selecting media via long press in media overview (@melvo)"
+msgstr "Media umumiy körinişida uzoq bosib turiş orqali mediani tanlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:251
+msgid "Fix OMEMO initialization (@melvo)"
+msgstr "OMEMO ni işga tuşiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:252
+msgid "Fix displaying geo location map (@melvo)"
+msgstr "Geojoylaşuv xaritasini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:253
+msgid "Fix showing hints on invalid input of various input fields (@melvo)"
+msgstr "Turli kiritiş maydonlariga notoğri kiritilganda maslahatlarni körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:254
+msgid "Fix name/date of chat list item moving if counter for unread messages dis-/appears (@melvo)"
+msgstr "Öqilmagan xabarlar hisoblagiçi paydo bölganida/yöqolganida suhbatlar röyxati elementi nomi/sanasi siljib qolişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:255
+msgid "Fix counter for unread messages (@melvo)"
+msgstr "Öqilmagan xabarlar hisoblagiçi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:256
+msgid "Fix handling removed message reactions (@melvo)"
+msgstr "Olib taşlangan xabar reaksiyalarini qayta işlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:257
+msgid "Fix canceling personal data sharing via contact details (@melvo)"
+msgstr "Kontakt tafsilotlari orqali şaxsiy maʼlumotlarni ulaşişni bekor qiliş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:258
+msgid "Fix finding existing notifications for personal data sharing requests (@melvo)"
+msgstr "Şaxsiy maʼlumotlarni ulaşiş sörovlari uçun mavjud bildirişnomalarni topiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:259
+msgid "Fix cursor behavior in message input field by allowing vertical cursor movements while participant picker is closed and prohibiting horizontal cursor movements while participant picker is open (@melvo)"
+msgstr "Iştirokçi tanlagiçi yopiq bölganida vertikal kursor harakatlariga ruxsat beriş va iştirokçi tanlagiçi oçiq bölganida gorizontal kursor harakatlarini taqiqlaş orqali xabar kiritiş maydonidagi kursor xatti-harakati tuzatildi (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:261
+msgid "Kaidan requires QtKeychain 0.15 now"
+msgstr "Kaidan endi QtKeychain 0.15 ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:262
+msgid "Kaidan requires QXmpp 1.11 now"
+msgstr "Kaidan endi QXmpp 1.11 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:269
+msgid "Fix removing corrected message (@melvo)"
+msgstr "Tuzatilgan xabarni olib taşlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:270
+msgid "Fix showing message bubble tail only for first message of sender (@melvo)"
+msgstr "Xabar pufakçasi dumini faqat yuboruvçining birinçi xabari uçun körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:278
+msgid "Do not highlight unpinned chats when pinned chat is moved (@melvo)"
+msgstr "Mahkamlangan suhbat siljitilganda mahkamlanmagan suhbatlarni ajratib körsatmaslik (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:279
+msgid "Fix deleting/sending voice messages (@melvo)"
+msgstr "Ovozli xabarlarni öçiriş/yuboriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:280
+msgid "Fix crash during login (@melvo)"
+msgstr "Tizimga kiriş paytida ilova işdan çiqişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:281
+msgid "Fix opening chat again after going back to chat list on narrow window (@melvo)"
+msgstr "Tor oynada suhbatlar röyxatiga qaytgandan söng suhbatni yana oçiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:282
+msgid "Increase toolbar height to fix avatar not being recognizable (@melvo)"
+msgstr "Avatar tanilmay qolişini tuzatiş uçun asboblar paneli balandligini oşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:283
+msgid "Fix width of search bar above chat list to take available space while showing all buttons (@melvo)"
+msgstr "Barça tugmalarni körsatgan holda mavjud joyni egallaşi uçun suhbatlar röyxati ustidagi qidiruv paneli kengligi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:284
+msgid "Fix storing changed password (@melvo)"
+msgstr "Özgartirilgan parolni saqlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:285
+msgid "Fix setting custom host/port for account registration (@melvo)"
+msgstr "Hisobni röyxatdan ötkaziş uçun maxsus xost/portni belgilaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:286
+msgid "Fix crash on chat removal (@fazevedo)"
+msgstr "Suhbatni olib taşlaşda ilova işdan çiqişi tuzatildi (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:287
+msgid "Move device switching options into account details to fix long credentials not being shown and login QR code being temporarily visible on opening dialog (@melvo)"
+msgstr "Uzun hisob maʼlumotlari körsatilmasligini va muloqot oynasini oçişda kiriş QR kodi vaqtinça körinib qolişini tuzatiş uçun qurilmani almaştiriş parametrlarini hisob tafsilotlariga köçiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:288
+msgid "Allow setting new password on error to fix not being able to log in after changing password via other device (@melvo)"
+msgstr "Boşqa qurilma orqali parolni özgartirgandan söng tizimga kirib bölmasligini tuzatiş uçun xatolikda yangi parol belgilaşga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:296
+msgid "Use square selection to crop avatars (@fazevedo)"
+msgstr "Avatarlarni qirqiş uçun kvadrat tanlovdan foydalaniş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:297
+msgid "Use background with rounded corners for chat list items (@melvo)"
+msgstr "Suhbatlar röyxati elementlari uçun yumaloqlangan burçakli fondan foydalaniş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:298
+msgid "Remove colored availability indicator from chat list item (@melvo)"
+msgstr "Suhbatlar röyxati elementidan rangli mavjudlik indikatorini olib taşlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:299
+msgid "Display group chat participant picker above text cursor in large windows (@melvo)"
+msgstr "Katta oynalarda guruh suhbati iştirokçisini tanlagiçini matn kursori ustida körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:300
+msgid "Do not allow to enter/send messages without visible characters (@melvo)"
+msgstr "Körinadigan belgilarsiz xabarlarni kiritiş/yuborişga ruxsat bermaslik (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:301
+msgid "Remove leading/trailing whitespace from exchanged messages (@melvo)"
+msgstr "Almişilgan xabarlardan boşidagi/oxiridagi boşliqlarni olib taşlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:302
+msgid "Ignore received messages without displayable content if they cannot be otherwise processed (@melvo)"
+msgstr "Agar boşqaça tarzda qayta işlab bölmasa, körsatiladigan mazmunsiz qabul qilingan xabarlarni eʼtiborsiz qoldiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:303
+msgid "Allow to show/hide buttons to pin/move chat list items (@melvo)"
+msgstr "Suhbatlar röyxati elementlarini mahkamlaş/siljitiş tugmalarini körsatiş/yaşirişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:307
+msgid "Fix style for Flatpak (@melvo)"
+msgstr "Flatpak uçun uslub tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:308
+msgid "Fix displaying video thumbnails and opening files for Flatpak (@melvo)"
+msgstr "Flatpak uçun video miniatyuralarini körsatiş va fayllarni oçiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:309
+msgid "Fix message reaction details not opening a second time (@melvo)"
+msgstr "Xabar reaksiyasi tafsilotlari ikkinçi marta oçilmayotgani tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:310
+msgid "Fix opening contact addition view on receiving XMPP URIs (@melvo)"
+msgstr "XMPP URI larni qabul qilişda kontakt qöşiş körinişini oçiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:311
+msgid "Fix format of text following emojis (@melvo)"
+msgstr "Emodzilardan keyingi matn formati tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:312
+msgid "Fix eliding last message text for chat list item (@melvo)"
+msgstr "Suhbatlar röyxati elementi uçun oxirgi xabar matnini qisqartiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:313
+msgid "Fix unit tests (@mlaurent, @fazevedo, @melvo)"
+msgstr "Birlik testlari tuzatildi (@mlaurent, @fazevedo, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:314
+msgid "Fix storing downloaded files with unique names (@melvo)"
+msgstr "Yuklab olingan fayllarni noyob nomlar bilan saqlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:315
+msgid "Fix overlay to change/open avatars shown before hovered in account/contact details (@melvo)"
+msgstr "Hisob/kontakt tafsilotlarida kursor ustiga olib borilişidan oldin körsatilgan avatarlarni özgartiriş/oçiş qoplamasi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:316
+msgid "Fix verification of moved contacts (@fazevedo)"
+msgstr "Köçirilgan kontaktlarni tasdiqlaş tuzatildi (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:317
+msgid "Fix setting up end-to-end encryption (OMEMO 2) after account migration (@melvo)"
+msgstr "Hisob migratsiyasidan söng uçdan-uçga şifrlaşni (OMEMO 2) sozlaş tuzatildi (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:319
+msgid "Kaidan requires KWindowSystem and KDSingleApplication now (@mlaurent)"
+msgstr "Kaidan endi KWindowSystem va KDSingleApplication ni talab qiladi (@mlaurent)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:320
+msgid "Kaidan requires KDE Frameworks 6.11 now"
+msgstr "Kaidan endi KDE Frameworks 6.11 ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:321
+msgid "Kaidan requires KQuickImageEditor 0.5 now"
+msgstr "Kaidan endi KQuickImageEditor 0.5 ni talab qiladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:322
+msgid "Kaidan requires QXmpp 1.10.3 now"
+msgstr "Kaidan endi QXmpp 1.10.3 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:329
+msgid "Highlight public XMPP provider titles while card is expanded (@melvo)"
+msgstr "Karta yoyilgan paytda ommaviy XMPP provayder sarlavhalarini ajratib körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:330
+msgid "Round corners of cards and buttons (@melvo)"
+msgstr "Kartalar va tugmalar burçaklarini yumaloqlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:331
+msgid "Add fading in/out hover effect to map previews (@melvo)"
+msgstr "Xarita oldindan körişlariga silliq paydo böliş/yöqoliş effektini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:332
+msgid "Collapse contact profiles by default if they have more than 3 entries (@melvo)"
+msgstr "Agar kontakt profillarida 3 tadan ortiq yozuv bölsa, ularni standart tarzda yiğib qöyiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:333
+msgid "Show colored check mark for delivered messages instead of none to avoid message bubble resizing (@melvo)"
+msgstr "Xabar pufakçasi ölçami özgarib ketişining oldini oliş uçun yetkazilgan xabarlar uçun belgisiz örniga rangli tasdiq belgisini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:337
+msgid "Fix opening public MUC-based group chats via another XMPP client (@melvo)"
+msgstr "Boşqa XMPP mijozi orqali MUC ga asoslangan ommaviy guruh suhbatlarini oçiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:338
+msgid "Fix playing voice messages and changing playing position (@melvo)"
+msgstr "Ovozli xabarlarni ijro etiş va ijro örnini özgartiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:339
+msgid "Fix updating message reactions that could not be sent instead of adding them a second time (@melvo)"
+msgstr "Yuborib bölmagan xabar reaksiyalarini ikkinçi marta qöşiş örniga ularni yangilaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:340
+msgid "Fix updating group chat users in user interface (@melvo)"
+msgstr "Foydalanuvçi interfeysida guruh suhbati foydalanuvçilarini yangilaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:342
+msgid "Update filtering contacts by labels even if label list is not open anymore (@melvo)"
+msgstr "Yorliqlar röyxati endi oçiq bölmasa ham kontaktlarni yorliqlar böyiça filtrlaşni yangilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:343
+msgid "Fix scrolling media overview (@melvo)"
+msgstr "Media umumiy körinişini aylantiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:344
+msgid "Fix updating draft messages (@melvo)"
+msgstr "Qoralama xabarlarni yangilaş tuzatildi (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:346
+msgid "Kaidan requires Qt 6.6 now (@mlaurent, @melvo, @fazevedo, @plata)"
+msgstr "Kaidan endi Qt 6.6 ni talab qiladi (@mlaurent, @melvo, @fazevedo, @plata)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:353
+msgid "Fix displaying files of each message in appropriate message bubble (@melvo)"
+msgstr "Har bir xabar fayllarini tegişli xabar pufakçasida körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:354
+msgid "Fix sending fallback messages for clients not supporting XEP-0447: Stateless file sharing (@melvo)"
+msgstr "XEP-0447: Stateless file sharing ni qöllab-quvvatlamaydigan mijozlar uçun zaxira xabarlarni yuboriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:355
+msgid "Fix margins within message bubbles (@melvo)"
+msgstr "Xabar pufakçalari içidagi çetki boşliqlar tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:356
+msgid "Fix hiding hidden message part (@melvo)"
+msgstr "Xabarning yaşirin qismini yaşiriş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:357
+msgid "Fix displaying marker for new messages (@melvo)"
+msgstr "Yangi xabarlar uçun belgini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:365
+msgid "Add server address completion (@fazevedo)"
+msgstr "Server manzilini avtomatik töldirişni qöşiş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:366
+msgid "Allow to edit account's profile (@jbbgameich)"
+msgstr "Hisob profilini tahrirlaşga ruxsat beriş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:367
+msgid "Store and display delivery states of message reactions (@melvo)"
+msgstr "Xabar reaksiyalarining yetkaziliş holatlarini saqlaş va körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:368
+msgid "Send pending message reactions after going online (@melvo)"
+msgstr "Onlayn bölgaç kutilayotgan xabar reaksiyalarini yuboriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:369
+msgid "Enable user to resend a message reaction if it previously failed (@melvo)"
+msgstr "Agar avval muvaffaqiyatsiz bölgan bölsa, foydalanuvçiga xabar reaksiyasini qayta yuboriş imkonini beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:370
+msgid "Open contact addition as page (mobile) or dialog (desktop) (@melvo)"
+msgstr "Kontakt qöşişni sahifa (mobil) yoki muloqot oynasi (iş stoli) sifatida oçiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:371
+msgid "Add option to open chat if contact exists on adding contact (@melvo)"
+msgstr "Agar kontakt mavjud bölsa, kontakt qöşişda suhbatni oçiş parametrini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:372
+msgid "Use consistent page with search bar for searching its content (@melvo)"
+msgstr "Mazmunini qidiriş uçun qidiruv panelli izçil sahifadan foydalaniş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:373
+msgid "Add local message removal (@taibsu)"
+msgstr "Xabarlarni mahalliy olib taşlaşni qöşiş (@taibsu)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:374
+msgid "Allow reacting to own messages (@melvo)"
+msgstr "Öz xabarlariga reaksiya bildirişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:375
+msgid "Add login option to chat (@melvo)"
+msgstr "Suhbatga kiriş parametrini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:376
+msgid "Display day of the week or \"yesterday\" for last messages (@taibsu, @melvo)"
+msgstr "Oxirgi xabarlar uçun hafta kunini yoki \"keça\" sözini körsatiş (@taibsu, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:377
+msgid "Add media overview (@fazevedo, @melvo)"
+msgstr "Media umumiy körinişini qöşiş (@fazevedo, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:378
+msgid "Add contact list filtering by account and labels (i.e., roster groups) (incl. addition/removal) (@melvo, @tech-bash)"
+msgstr "Kontaktlar röyxatini hisob va yorliqlar (yaʼni roster guruhlari) böyiça filtrlaşni qöşiş (qöşiş/olib taşlaş bilan birga) (@melvo, @tech-bash)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:379
+msgid "Add message date sections to chat (@melvo)"
+msgstr "Suhbatga xabar sanasi bölimlarini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:380
+msgid "Add support for automatic media downloads (@fazevedo)"
+msgstr "Mediani avtomatik yuklab olişni qöllab-quvvatlaşni qöşiş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:381
+msgid "Add filtering contacts by availability (@melvo)"
+msgstr "Kontaktlarni mavjudlik böyiça filtrlaşni qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:382
+msgid "Add item to contact list on first received direct message (@melvo)"
+msgstr "Birinçi qabul qilingan töğridan-töğri xabarda kontaktlar röyxatiga element qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:383
+msgid "Add support for blocking chat addresses (@lnj)"
+msgstr "Suhbat manzillarini bloklaşni qöllab-quvvatlaşni qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:384
+msgid "Improve notes chat (chat with oneself) usage (@melvo)"
+msgstr "Qaydlar suhbatidan (özi bilan suhbat) foydalanişni yaxşilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:385
+msgid "Place avatar above chat address and name in account/contact details on narrow window (@melvo)"
+msgstr "Tor oynada hisob/kontakt tafsilotlarida avatarni suhbat manzili va ismdan yuqoriga joylaştiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:386
+msgid "Reload camera device for QR code scanning as soon as it is plugged in / enabled (@melvo)"
+msgstr "QR kodni skanerlaş uçun kamera qurilmasi ulanişi / yoqilişi bilanoq uni qayta yuklaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:387
+msgid "Provide slider for QR code scanning to adjust camera zoom (@melvo)"
+msgstr "Kamera yaqinlaştirişini sozlaş uçun QR kodni skanerlaş surgiçini taqdim etiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:388
+msgid "Add contact to contact list on receiving presence subscription request (@melvo)"
+msgstr "Mavjudlik obunasi sörovini qabul qilişda kontaktni kontaktlar röyxatiga qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:389
+msgid "Add encryption key authentication via entering key IDs (@melvo)"
+msgstr "Kalit ID larini kiritiş orqali şifrlaş kaliti autentifikatsiyasini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:390
+msgid "Improve connecting to server and authentication (XEP-0388: Extensible SASL Profile (SASL 2), XEP-0386: Bind 2, XEP-0484: Fast Authentication Streamlining Tokens, XEP-0368: SRV records for XMPP over TLS) (@lnj)"
+msgstr "Serverga ulaniş va autentifikatsiyani yaxşilaş (XEP-0388: Extensible SASL Profile (SASL 2), XEP-0386: Bind 2, XEP-0484: Fast Authentication Streamlining Tokens, XEP-0368: SRV records for XMPP over TLS) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:391
+msgid "Support media sharing with more clients even for sharing multiple files at once (XEP-0447: Stateless file sharing v0.3) (@lnj)"
+msgstr "Hatto bir vaqtning özida bir neçta fayllarni ulaşiş uçun ham köproq mijozlar bilan media ulaşişni qöllab-quvvatlaş (XEP-0447: Stateless file sharing v0.3) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:392
+msgid "Display and check media upload size limit (@fazevedo)"
+msgstr "Media yuklaş hajmi çeklovini körsatiş va tekşiriş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:393
+msgid "Redesign message input field to use rounded corners and resized/symbolic buttons (@melvo)"
+msgstr "Yumaloqlangan burçaklar va ölçami özgartirilgan/ramziy tugmalardan foydalaniş uçun xabar kiritiş maydonini qayta dizayn qiliş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:394
+msgid "Add support for moving account data to another account, informing contacts and restoring settings for moved contacts (XEP-0283: Moved) (@fazevedo)"
+msgstr "Hisob maʼlumotlarini boşqa hisobga köçiriş, kontaktlarni xabardor qiliş va köçirilgan kontaktlar uçun sozlamalarni tiklaşni qöllab-quvvatlaşni qöşiş (XEP-0283: Moved) (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:395
+msgid "Add group chat support with invitations, user listing, participant mentioning and private/public group chat filtering (XEP-0369: Mediated Information eXchange (MIX), XEP-0405: Mediated Information eXchange (MIX): Participant Server Requirements, XEP-0406: Mediated Information eXchange (MIX): MIX Administration, XEP-0407: Mediated Information eXchange (MIX): Miscellaneous Capabilities) (@melvo)"
+msgstr "Taklifnomalar, foydalanuvçilar röyxati, iştirokçini zikr qiliş va şaxsiy/ommaviy guruh suhbatini filtrlaş bilan guruh suhbatini qöllab-quvvatlaşni qöşiş (XEP-0369: Mediated Information eXchange (MIX), XEP-0405: Mediated Information eXchange (MIX): Participant Server Requirements, XEP-0406: Mediated Information eXchange (MIX): MIX Administration, XEP-0407: Mediated Information eXchange (MIX): Miscellaneous Capabilities) (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:396
+msgid "Add button to cancel message correction (@melvo)"
+msgstr "Xabarni tuzatişni bekor qiliş tugmasini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:397
+msgid "Display marker for new messages (@melvo)"
+msgstr "Yangi xabarlar uçun belgini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:398
+msgid "Add enhanced account-wide and per contact notification settings depending on group chat mentions and presence (@melvo)"
+msgstr "Guruh suhbatidagi zikrlar va mavjudlikka qarab kengaytirilgan hisob böyiça hamda har bir kontakt uçun bildirişnoma sozlamalarini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:399
+msgid "Focus input fields appropriately (@melvo)"
+msgstr "Kiritiş maydonlariga mos ravişda fokus beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:400
+msgid "Add support for replying to messages (XEP-0461: Message Replies) (@melvo)"
+msgstr "Xabarlarga javob berişni qöllab-quvvatlaşni qöşiş (XEP-0461: Message Replies) (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:401
+msgid "Indicate that Kaidan is busy during account deletion and group chat actions (@melvo)"
+msgstr "Hisobni öçiriş va guruh suhbati amallari paytida Kaidan band ekanligini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:402
+msgid "Hide account deletion button if In-Band Registration is not supported (@melvo)"
+msgstr "Agar In-Band Registration qöllab-quvvatlanmasa, hisobni öçiriş tugmasini yaşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:403
+msgid "Embed login area in page for QR code scanning and page for web registration instead of opening start page (@melvo)"
+msgstr "Boşlanğiç sahifani oçiş örniga QR kodni skanerlaş sahifasi va veb röyxatdan ötiş sahifasiga kiriş sohasini joylaştiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:404
+msgid "Redesign onboarding user interface including new page for choosing provider to create account on (@melvo)"
+msgstr "Hisob yaratiş uçun provayderni tanlaşning yangi sahifasini öz içiga olgan dastlabki tanişuv foydalanuvçi interfeysini qayta dizayn qiliş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:405
+msgid "Handle various corner cases that can occur during account creation (@melvo)"
+msgstr "Hisob yaratiş paytida yuz berişi mumkin bölgan turli çekka holatlarni qayta işlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:406
+msgid "Update to XMPP Providers v2 (@melvo)"
+msgstr "XMPP Providers v2 ga yangilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:407
+msgid "Hide voice message button if uploading is not supported (@melvo)"
+msgstr "Agar yuklaş qöllab-quvvatlanmasa, ovozli xabar tugmasini yaşiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:408
+msgid "Replace custom images for message delivery states with regular theme icons (@melvo)"
+msgstr "Xabar yetkaziliş holatlari uçun maxsus rasmlarni oddiy mavzu belgiçalari bilan almaştiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:409
+msgid "Free up message content space by hiding unneeded avatars and increasing maximum message bubble width (@melvo)"
+msgstr "Keraksiz avatarlarni yaşiriş va xabar pufakçasining eng katta kengligini oşiriş orqali xabar mazmuni uçun joyni böşatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:410
+msgid "Highlight draft message text to easily see what is not sent yet (@melvo)"
+msgstr "Hali yuborilmagan narsani oson köriş uçun qoralama xabar matnini ajratib körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:411
+msgid "Store sent media in suitable directories with appropriate file extensions (@melvo)"
+msgstr "Yuborilgan mediani tegişli fayl kengaytmalari bilan mos jildlarda saqlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:412
+msgid "Allow sending media with less steps from recording to sending (@melvo)"
+msgstr "Yozib olişdan yuborişgaça kamroq qadamlar bilan media yuborişga ruxsat beriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:413
+msgid "Add media to be sent in scrollable area above message input field (@melvo)"
+msgstr "Xabar kiritiş maydoni ustidagi aylantiriladigan sohada yuboriladigan mediani qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:414
+msgid "Display original images (if available) as previews instead of their thumbnails (@melvo)"
+msgstr "Miniatyuralari örniga asl rasmlarni (agar mavjud bölsa) oldindan köriş sifatida körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:415
+msgid "Display high resolution thumbnails for locally stored videos as previews instead of their thumbnails (@melvo)"
+msgstr "Mahalliy saqlangan videolar uçun miniatyuralari örniga yuqori aniqlikdagi miniatyuralarni oldindan köriş sifatida körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:416
+msgid "Send smaller thumbnails (@melvo)"
+msgstr "Kiçikroq miniatyuralar yuboriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:417
+msgid "Show camera status and reload camera once plugged in for taking pictures or recording videos (@melvo)"
+msgstr "Rasmga oliş yoki video yozib oliş uçun kamera holatini körsatiş va kamera ulanişi bilanoq uni qayta yuklaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:418
+msgid "Add zoom slider for taking pictures or recording videos (@melvo)"
+msgstr "Rasmga oliş yoki video yozib oliş uçun yaqinlaştiriş surgiçini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:419
+msgid "Show overlay with description when files are dragged to be dropped on chats for being shared (@melvo)"
+msgstr "Fayllar ulaşiş uçun suhbatlarga sudrab taşlanganda tavsifli qoplamani körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:420
+msgid "Show location previews on a map (@melvo)"
+msgstr "Joylaşuv oldindan körişlarini xaritada körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:421
+msgid "Open locations in user-defined way (system default, in-app, web) (@melvo)"
+msgstr "Joylaşuvlarni foydalanuvçi belgilagan usulda (tizim standarti, ilova içida, vebda) oçiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:422
+msgid "Delete media that is only captured for sending but not sent (@melvo)"
+msgstr "Faqat yuboriş uçun olingan, ammo yuborilmagan mediani öçiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:423
+msgid "Add voice message recorder to message input field (@melvo)"
+msgstr "Xabar kiritiş maydoniga ovozli xabar yozgiçini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:424
+msgid "Add inline audio player (@melvo)"
+msgstr "Içki audio pleyerni qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:425
+msgid "Add context menu entry for opening directory of media files (@melvo)"
+msgstr "Media fayllari jildini oçiş uçun kontekst menyusi bandini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:426
+msgid "Show collapsible buttons to send media/locations inside of message input field (@melvo)"
+msgstr "Xabar kiritiş maydoni içida media/joylaşuvlarni yuboriş uçun yiğiladigan tugmalarni körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:427
+msgid "Move button for adding hidden message part to new collapsible button area (@melvo)"
+msgstr "Xabarning yaşirin qismini qöşiş tugmasini yangi yiğiladigan tugma sohasiga köçiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:431
+msgid "Fix index out of range error in message search (@taibsu)"
+msgstr "Xabar qidiruvida indeks diapazondan çiqib ketiş xatoligi tuzatildi (@taibsu)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:432
+msgid "Fix updating last message information in contact list (@melvo)"
+msgstr "Kontaktlar röyxatida oxirgi xabar maʼlumotlarini yangilaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:433
+msgid "Fix multiple corrections of the same message (@melvo, @taibsu)"
+msgstr "Bir xil xabarning bir neça marta tuzatilişi tuzatildi (@melvo, @taibsu)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:434
+msgid "Request delivery receipts for pending messages (@melvo)"
+msgstr "Kutilayotgan xabarlar uçun yetkaziliş bildirişnomalarini söraş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:435
+msgid "Fix sorting roster items (@melvo)"
+msgstr "Roster elementlarini saralaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:436
+msgid "Fix displaying spoiler messages (@melvo)"
+msgstr "Spoyler xabarlarni körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:437
+msgid "Fix displaying errors and encryption warnings for messages (@melvo)"
+msgstr "Xabarlar uçun xatoliklar va şifrlaş ogohlantirişlarini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:438
+msgid "Fix fetching messages from server's archive (@melvo)"
+msgstr "Server arxividan xabarlarni oliş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:439
+msgid "Fix various encryption problems (@melvo)"
+msgstr "Turli şifrlaş muammolari tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:440
+msgid "Send delivery receipts for caught up messages (@melvo)"
+msgstr "Ötkazib yuborilgan xabarlar uçun yetkaziliş bildirişnomalarini yuboriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:441
+msgid "Do not hide last message date if contact name is too long (@melvo)"
+msgstr "Agar kontakt ismi juda uzun bölsa, oxirgi xabar sanasini yaşirmaslik (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:442
+msgid "Fix displaying emojis (@melvo)"
+msgstr "Emodzilarni körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:443
+msgid "Fix several OMEMO bugs (@melvo)"
+msgstr "Bir neçta OMEMO xatoliklari tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:444
+msgid "Remove all locally stored data related to removed accounts (@melvo)"
+msgstr "Olib taşlangan hisoblar bilan boğliq barça mahalliy saqlangan maʼlumotlarni olib taşlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:445
+msgid "Fix displaying media preview file names/sizes (@melvo)"
+msgstr "Media oldindan körişi fayl nomlari/ölçamlarini körsatiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:446
+msgid "Fix disconnecting from server when application window is closed including timeout on connection problems (@melvo)"
+msgstr "Ilova oynasi yopilganda serverdan uziş, jumladan ulaniş muammolarida kutiş vaqti tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:447
+msgid "Fix media/location sharing (@melvo)"
+msgstr "Media/joylaşuvni ulaşiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:448
+msgid "Fix handling emoji message reactions (@melvo)"
+msgstr "Emodzi xabar reaksiyalarini qayta işlaş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:449
+msgid "Fix moving pinned chats (@fazevedo)"
+msgstr "Mahkamlangan suhbatlarni siljitiş tuzatildi (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:450
+msgid "Fix drag and drop for files and pasting them (@melvo)"
+msgstr "Fayllarni sudrab taşlaş va ularni qöyiş tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:451
+msgid "Fix sending/displaying media in selected order (@lnj, @melvo)"
+msgstr "Mediani tanlangan tartibda yuboriş/körsatiş tuzatildi (@lnj, @melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:453
+msgid "Kaidan is REUSE-compliant now"
+msgstr "Kaidan endi REUSE standartiga mos keladi"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:454
+msgid "Kaidan requires Qt 5.15 and QXmpp 1.9 now"
+msgstr "Kaidan endi Qt 5.15 va QXmpp 1.9 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:461
+msgid "Fix file extension for downloads when mime type is empty (@lnj)"
+msgstr "MIME turi boş bölganida yuklab olişlar uçun fayl kengaytmasi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:462
+msgid "Fix file downloads without a source URL could be started (@lnj)"
+msgstr "Manba URL manzilisiz fayl yuklab olişlarni boşlaş mumkin bölib qolgani tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:463
+msgid "Fix file messages are never marked as sent (@lnj)"
+msgstr "Fayl xabarlari heç qaçon yuborilgan deb belgilanmasligi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:464
+msgid "Fix message body of previous file selection was used (@lnj)"
+msgstr "Oldingi fayl tanlovining xabar matni işlatilişi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:465
+msgid "Fix missing receipt request (for green checkmark) on media messages (@lnj)"
+msgstr "Media xabarlarida (yaşil belgi uçun) yetkaziliş sörovi yetişmasligi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:466
+msgid "Fix outgoing encrypted media messages are displayed as unencrypted (@lnj)"
+msgstr "Çiquvçi şifrlangan media xabarlari şifrlanmagan sifatida körsatilişi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:475
+msgid "New message bubble design based on Tok's code (@lnj)"
+msgstr "Tok kodiga asoslangan yangi xabar pufakçasi dizayni (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:476
+msgid "Group messages from same author (@lnj)"
+msgstr "Bir xil muallifdan kelgan xabarlarni guruhlaş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:477
+msgid "Introduce machine-readable DOAP file describing Kaidan's XMPP compliance (@melvo)"
+msgstr "Kaidan ning XMPP mosligini tavsiflovçi maşina öqiy oladigan DOAP faylini joriy etiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:478
+msgid "New chat background picture (@raghu)"
+msgstr "Yangi suhbat fon rasmi (@raghu)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:479
+msgid "OMEMO 2 support with easy trust management (@melvo)"
+msgstr "Oson işonç boşqaruvi bilan OMEMO 2 ni qöllab-quvvatlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:480
+msgid "Read markers (@melvo)"
+msgstr "Öqilganlik belgilari (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:481
+msgid "The chat page title can be clicked to open the user's profile now (@mbruchert)"
+msgstr "Endi foydalanuvçi profilini oçiş uçun suhbat sahifasi sarlavhasiga bosiş mumkin (@mbruchert)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:482
+msgid "Support file sharing with multiple files per message, thumbnails and end-to-end encryption (@lnj, @jbbgameich)"
+msgstr "Bir xabarda bir neçta fayl, miniatyuralar va uçdan-uçga şifrlaş bilan fayl ulaşişni qöllab-quvvatlaş (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:483
+msgid "Restore window position on start (@melvo)"
+msgstr "Işga tuşganda oyna örnini tiklaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:484
+msgid "Chat pinning (@melvo, @tech-bash)"
+msgstr "Suhbatni mahkamlaş (@melvo, @tech-bash)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:485
+msgid "Emoji message reactions (@melvo)"
+msgstr "Emodzi xabar reaksiyalari (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:486
+msgid "The message search now also works with messages that are not displayed (@taibsu)"
+msgstr "Xabar qidiruvi endi körsatilmayotgan xabarlar bilan ham işlaydi (@taibsu)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:487
+msgid "Public group chat search (without group chat support yet) (@fazevedo)"
+msgstr "Ommaviy guruh suhbatini qidiriş (hali guruh suhbatini qöllab-quvvatlamasdan) (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:488
+msgid "Account settings with ability to change avatar and profile information (@taibsu)"
+msgstr "Avatar va profil maʼlumotlarini özgartiriş imkoniyatiga ega hisob sozlamalari (@taibsu)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:489
+msgid "Redesign of settings, redesign of user profiles as sheet instead of page (@mbruchert)"
+msgstr "Sozlamalarni qayta dizayn qiliş, foydalanuvçi profillarini sahifa örniga varaq sifatida qayta dizayn qiliş (@mbruchert)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:490
+msgid "Store message drafts locally (@fazevedo)"
+msgstr "Xabar qoralamalarini mahalliy saqlaş (@fazevedo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:492
+msgid "We switched from Weblate to the KDE translation system"
+msgstr "Biz Weblate dan KDE tarjima tizimiga ötdik"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:499
+msgid "Add typing notifications (XEP-0085: Chat State Notifications) (@jbbgameich)"
+msgstr "Yozayotganlik haqida bildirişnomalarni qöllab-quvvatlaş (XEP-0085: Chat State Notifications) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:500
+msgid "Add message history syncing (XEP-0313: Message Archive Management) (@lnj)"
+msgstr "Xabarlar tarixini sinxronlaşni qöllab-quvvatlaş (XEP-0313: Message Archive Management) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:501
+msgid "Window size is restored (@melvo)"
+msgstr "Oyna ölçami tiklanadi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:502
+msgid "The server's website link is displayed if account creation is disabled (@melvo)"
+msgstr "Agar hisob yaratiş öçirilgan bölsa, serverning veb-sayt havolasi körsatiladi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:503
+msgid "Use breeze theme on macOS (@jbbgameich)"
+msgstr "macOS da Breeze mavzusidan foydalaniş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:504
+msgid "Improved user strings &amp; descriptions (@melvo)"
+msgstr "Foydalanuvçi satrlari &amp; tavsiflari yaxşilandi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:512
+msgid "Display client information (name, version, OS) of contacts (@jbbgameich, @lnj)"
+msgstr "Kontaktlarning mijoz maʼlumotlarini (nomi, versiyasi, OT) körsatiş (@jbbgameich, @lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:513
+msgid "Drag'n'drop for sending files (@jbbgameich)"
+msgstr "Fayllarni yuboriş uçun sudrab taşlaş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:514
+msgid "Allow pasting images from the clipboard (Ctrl+Shift+V) into the chat (@jbbgameich)"
+msgstr "Vaqtinça xotiradan rasmlarni suhbatga qöyişga (Ctrl+Shift+V) ruxsat beriş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:515
+msgid "Allow inserting newlines using Shift+Enter (@jbbgameich)"
+msgstr "Shift+Enter yordamida yangi qatorlar kiritişga ruxsat beriş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:516
+msgid "Add configuration of custom hostname/port (@jbbgameich, @melvo)"
+msgstr "Maxsus xost nomi/portni sozlaşni qöşiş (@jbbgameich, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:517
+msgid "Favourite emojis are shown by default now (@melvo)"
+msgstr "Sevimli emodzilar endi standart tarzda körsatiladi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:518
+msgid "Search emojis after entering colon (@melvo)"
+msgstr "Ikki nuqta kiritilgandan söng emodzilarni qidiriş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:519
+msgid "Display connection errors in the global drawer after login (@melvo)"
+msgstr "Tizimga kirgandan söng global tortmada ulaniş xatoliklarini körsatiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:520
+msgid "Improved design of media preview sheets (@jbbgameich)"
+msgstr "Media oldindan köriş varaqlarining yaxşilangan dizayni (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:521
+msgid "Restructure message sending bar (@melvo)"
+msgstr "Xabar yuboriş panelini qayta tuziş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:525
+msgid "Do not interpret random URLs as files anymore (@lnj)"
+msgstr "Tasodifiy URL manzillarni endi fayl sifatida talqin qilmaslik (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:526
+msgid "Fix the style of buttons when using Material style (@melvo)"
+msgstr "Material uslubidan foydalanilganda tugmalar uslubi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:527
+msgid "Fix file dialog and media drawer opening in some cases (@melvo)"
+msgstr "Ayrim hollarda fayl muloqot oynasi va media tortmasi oçilişi tuzatildi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:528
+msgid "Fix opening of the LoginPage when scanning QR code without password (@melvo)"
+msgstr "QR kodni parolsiz skanerlaşda LoginPage oçilişi tuzatildi (@melvo)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:530
+msgid "Kaidan requires Qt 5.14 now"
+msgstr "Kaidan endi Qt 5.14 ni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:537
+msgid "When offline, messages are cached now to be sent later (@yugubich)"
+msgstr "Oflayn bölganida xabarlar endi keyinroq yuboriş uçun keşlanadi (@yugubich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:538
+msgid "It's allowed to also correct other messages than the last one now (@yugubich)"
+msgstr "Endi oxirgi xabardan taşqari boşqa xabarlarni ham tuzatişga ruxsat beriladi (@yugubich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:539
+msgid "Also pending (unsent) messages can be corrected now (@yugubich)"
+msgstr "Endi kutilayotgan (yuborilmagan) xabarlarni ham tuzatiş mumkin (@yugubich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:540
+msgid "Chats can be opened from the notifications now (@melvo, @jbbgameich, @cacahueto)"
+msgstr "Endi suhbatlarni bildirişnomalardan oçiş mumkin (@melvo, @jbbgameich, @cacahueto)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:541
+msgid "New option to permanently hide your password in Kaidan (@melvo)"
+msgstr "Kaidan da parolingizni doimiy yaşiriş uçun yangi parametr (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:542
+msgid "New buttons for easily copying your jid and password (@jbbgameich, @fazevedo)"
+msgstr "JID va parolingizni oson nusxalaş uçun yangi tugmalar (@jbbgameich, @fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:543
+msgid "Moved account management pages into the settings (@jbbgameich)"
+msgstr "Hisobni boşqariş sahifalari sozlamalarga köçirildi (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:544
+msgid "The cursor is moved to the end of the text field when correcting a message now (@melvo)"
+msgstr "Xabarni tuzatişda kursor endi matn maydonining oxiriga köçiriladi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:545
+msgid "Scanning QR codes without a password works now and results in only the JID being set (@melvo)"
+msgstr "QR kodlarni parolsiz skanerlaş endi işlaydi va faqat JID belgilanadi (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:546
+msgid "The roster is called contact list now (@jbbgameich)"
+msgstr "Roster endi kontaktlar röyxati deb ataladi (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:547
+msgid "The resource for the displayed presence is picked with fixed rules now (it was random before which resource is displayed) (@lnj)"
+msgstr "Körsatiladigan mavjudlik uçun resurs endi qatʼiy qoidalar bilan tanlanadi (avval qaysi resurs körsatilişi tasodifiy edi) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:548
+msgid "Handle notifications differently on GNOME to keep them in the notifications area (@melvo)"
+msgstr "Bildirişnomalarni bildirişnomalar sohasida saqlab qoliş uçun ularni GNOME da boşqaça qayta işlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:549
+msgid "Switched to the upstream HTTP File Upload implementation (@lnj)"
+msgstr "Yuqori oqimdagi HTTP File Upload amalga oşirilişiga ötiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:550
+msgid "Code refactoring and partial rewrite of the following classes: Kaidan, ClientWorker, RosterManager, PresenceCache, DownloadManager, TransferCache, QrCodeDecoder (@lnj, @jbbgameich)"
+msgstr "Quyidagi sinflarning kodini qayta işlaş va qisman qayta yoziş: Kaidan, ClientWorker, RosterManager, PresenceCache, DownloadManager, TransferCache, QrCodeDecoder (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:554
+msgid "Playback issues in media video preview (@fazevedo)"
+msgstr "Media video oldindan körişidagi ijro muammolari (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:555
+msgid "Messages sent from other of your devices are displayed as they were sent by the chat partner (@lnj)"
+msgstr "Boşqa qurilmalaringizdan yuborilgan xabarlar xuddi suhbatdoş tomonidan yuborilgandek körsatiladi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:556
+msgid "Notifications are shown persistently on the screen (@jbbgameich)"
+msgstr "Bildirişnomalar ekranda doimiy ravişda körsatiladi (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:557
+msgid "Roster names are not updated in the database (@melvo)"
+msgstr "Roster nomlari maʼlumotlar bazasida yangilanmayotgani (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:558
+msgid "Roster items are not updated in the model correctly (@melvo)"
+msgstr "Roster elementlari modelda töğri yangilanmayotgani (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:559
+msgid "All sheets contain two headers: It uses the new built-in header property now (@jbbgameich)"
+msgstr "Barça varaqlarda ikkita sarlavha mavjud: endi u yangi örnatilgan sarlavha xossasidan foydalanadi (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:560
+msgid "Unreadable buttons with white text on with background in some styles (@jbbgameich)"
+msgstr "Ayrim uslublarda oq fonda oq matnli öqib bölmaydigan tugmalar (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:561
+msgid "Database version isn't saved correctly (@melvo)"
+msgstr "Maʼlumotlar bazasi versiyasi töğri saqlanmayotgani (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:562
+msgid "Errors when building with newer ZXing versions (@vkrause)"
+msgstr "Yangi ZXing versiyalari bilan yiğişda xatoliklar (@vkrause)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:564
+msgid "Kaidan requires a C++17-compliant compiler now"
+msgstr "Kaidan endi C++17 ga mos kompilyatorni talab qiladi"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:571
+msgid "Add parsing of XMPP URIs (@lnj, @melvo)"
+msgstr "XMPP URI larni tahlil qilişni qöşiş (@lnj, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:572
+msgid "Add QR code scanning and generation (@lnj, @jbbgameich, @melvo)"
+msgstr "QR kodni skanerlaş va yaratişni qöşiş (@lnj, @jbbgameich, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:573
+msgid "Add contact search (@zatrox, @lnj)"
+msgstr "Kontakt qidiruvini qöşiş (@zatrox, @lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:574
+msgid "Add muting notifications for messages of contacts (@zatrox)"
+msgstr "Kontaktlar xabarlari uçun bildirişnomalar ovozini öçirişni qöşiş (@zatrox)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:575
+msgid "Add renaming contacts (@lnj, @zatrox, @melvo)"
+msgstr "Kontaktlar nomini özgartirişni qöşiş (@lnj, @zatrox, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:576
+msgid "Show user profile information (@lnj, @jbbgameich)"
+msgstr "Foydalanuvçi profili maʼlumotlarini körsatiş (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:577
+msgid "Add extended multimedia support (@fazevedo)"
+msgstr "Kengaytirilgan multimedia qöllab-quvvatlaşini qöşiş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:578
+msgid "Add message search (@yugubich)"
+msgstr "Xabar qidiruvini qöşiş (@yugubich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:579
+msgid "Redesign contact list, text avatar, counter for unread messages, chat page, chat message bubble (@melvo)"
+msgstr "Kontaktlar röyxati, matnli avatar, öqilmagan xabarlar hisoblagiçi, suhbat sahifasi, suhbat xabari pufakçasini qayta dizayn qiliş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:580
+msgid "Show notifications on Android (@melvo, @jbbgameich, @cacahueto)"
+msgstr "Android da bildirişnomalarni körsatiş (@melvo, @jbbgameich, @cacahueto)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:581
+msgid "Add option for enabling or disabling an account temporarily (@melvo)"
+msgstr "Hisobni vaqtinça yoqiş yoki öçiriş parametrini qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:582
+msgid "Refactor login screen with hints for invalid credentials and better usage of keyboard keys (@melvo)"
+msgstr "Notoğri hisob maʼlumotlari uçun maslahatlar va klaviatura tugmalaridan yaxşiroq foydalaniş bilan kiriş ekranini qayta işlaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:583
+msgid "Add message quoting (@jbbgameich)"
+msgstr "Xabardan iqtibos olişni qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:584
+msgid "Truncate very long messages to avoid crashing Kaidan or using it to full capacity (@jbbgameich)"
+msgstr "Kaidan işdan çiqişining yoki töliq quvvatda işlaşining oldini oliş uçun juda uzun xabarlarni qisqartiriş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:585
+msgid "Add button with link for issue tracking to about page (@melvo)"
+msgstr "Muammolarni kuzatiş havolasi bilan tugmani \"Haqida\" sahifasiga qöşiş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:586
+msgid "Improve messages for connection errors (@melvo)"
+msgstr "Ulaniş xatoliklari uçun xabarlarni yaxşilaş (@melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:587
+msgid "Add account deletion (@melvo, @mbruchert)"
+msgstr "Hisobni öçirişni qöşiş (@melvo, @mbruchert)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:588
+msgid "Redesign logo and global drawer banner (@melvo, @mbruchert)"
+msgstr "Logotip va global tortma bannerini qayta dizayn qiliş (@melvo, @mbruchert)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:589
+msgid "Add onboarding with registration, normal login and QR code login (@melvo, @lnj, @jbbgameich, @mbruchert)"
+msgstr "Röyxatdan ötiş, oddiy kiriş va QR kod orqali kiriş bilan dastlabki tanişuvni qöşiş (@melvo, @lnj, @jbbgameich, @mbruchert)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:590
+msgid "Add OARS rating (@nickrichards)"
+msgstr "OARS reytingini qöşiş (@nickrichards)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:591
+msgid "Add secondary roster sorting by contact name (@lnj)"
+msgstr "Kontakt ismi böyiça ikkilamçi roster saralaşini qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:592
+msgid "Add support for recording audio and video messages (@fazevedo)"
+msgstr "Audio va video xabarlarni yozib olişni qöllab-quvvatlaşni qöşiş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:593
+msgid "Add Kaidan to KDE's F-Droid repository (@nicolasfella)"
+msgstr "Kaidan ni KDE ning F-Droid repozitoriysiga qöşiş (@nicolasfella)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:594
+msgid "Improve build scripts for better cross-platform support (@jbbgameich, @cacahueto, @lnj, @mauro)"
+msgstr "Yaxşiroq kross-platforma qöllab-quvvatlaşi uçun yiğiş skriptlarini yaxşilaş (@jbbgameich, @cacahueto, @lnj, @mauro)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:595
+msgid "Refactor code for better performance and stability (@lnj, @jbbgameich, @melvo)"
+msgstr "Yaxşiroq unumdorlik va barqarorlik uçun kodni qayta işlaş (@lnj, @jbbgameich, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:596
+msgid "Add documentation to achieve easier maintenance (@melvo, @lnj, @jbbgameich)"
+msgstr "Osonroq texnik xizmat körsatişga erişiş uçun hujjatlarni qöşiş (@melvo, @lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:600
+msgid "Fix AppImage build (@jbbgameich)"
+msgstr "AppImage yiğilişini tuzatiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:601
+msgid "Fix scrolling and item height problems in settings (@jbbgameich)"
+msgstr "Sozlamalardagi aylantiriş va element balandligi muammolarini tuzatiş (@jbbgameich)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:603
+msgid "Require Qt 5.12 and QXmpp 1.2"
+msgstr "Qt 5.12 va QXmpp 1.2 ni talab qiliş"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:604
+msgid "Drop Ubuntu Touch support due to outdated Qt"
+msgstr "Eskirgan Qt tufayli Ubuntu Touch qöllab-quvvatlaşini töxtatiş"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:611
+msgid "ChatMessage: Do not display media URLs (@lnj)"
+msgstr "ChatMessage: Media URL manzillarini körsatmaslik (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:612
+msgid "ChatMessage: Add media URL copy action (@lnj)"
+msgstr "ChatMessage: Media URL manzilini nusxalaş amalini qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:616
+msgid "Fix roster not cleared when switching account (@lnj)"
+msgstr "Hisobni almaştirganda roster tozalanmayotgani tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:617
+msgid "ChatMessage: Fix copy to clipboard function (@lnj)"
+msgstr "ChatMessage: Vaqtinça xotiraga nusxalaş funksiyasi tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:618
+msgid "Fix scroll indiciator not overlap message on the right edge (@fazevedo)"
+msgstr "Öng çetdagi aylantiriş indikatori xabar ustiga çiqib qolmasligi tuzatildi (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:619
+msgid "Fix upload issues (@fazevedo)"
+msgstr "Yuklaş muammolari tuzatildi (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:620
+msgid "ChatPage: Clear message correction when sent (@fazevedo)"
+msgstr "ChatPage: Yuborilganda xabarni tuzatişni tozalaş (@fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:621
+msgid "Fix roster sorting (@lnj)"
+msgstr "Roster saralaş tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:622
+msgid "Fix buttonTextColor deprecation warnings (@sredman)"
+msgstr "buttonTextColor eskirganlik ogohlantirişlari tuzatildi (@sredman)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:623
+msgid "Fix build with QXmpp &gt;= 1.0.1 (@lnj)"
+msgstr "QXmpp &gt;= 1.0.1 bilan yiğiş tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:631
+msgid "Fix SSL problems for AppImage (@lnj)"
+msgstr "AppImage uçun SSL muammolari tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:632
+msgid "Fix connection problems (@lnj)"
+msgstr "Ulaniş muammolari tuzatildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:633
+msgid "Keep QXmpp v0.8.3 compatibility (@lnj)"
+msgstr "QXmpp v0.8.3 mosligini saqlab qoliş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:641
+msgid "Show proper notifications using KNotifications (@lnj)"
+msgstr "KNotifications yordamida töğri bildirişnomalarni körsatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:642
+msgid "Add settings page for changing passwords (@jbbgameich, @lnj)"
+msgstr "Parollarni özgartiriş uçun sozlamalar sahifasini qöşiş (@jbbgameich, @lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:643
+msgid "Add XEP-0352: Client State Indication (gloox/QXmpp) (@lnj)"
+msgstr "XEP-0352: Client State Indication (gloox/QXmpp) ni qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:644
+msgid "Add media/file (including GIFs) sharing (@lnj, @jbbgameich)"
+msgstr "Media/fayl (jumladan GIF lar) ulaşişni qöşiş (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:645
+msgid "Full back-end rewrite to QXmpp (@lnj)"
+msgstr "Bekendni QXmpp ga töliq qayta yoziş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:646
+msgid "Implement XEP-0363: HTTP File Upload and UploadManager for QXmpp (@lnj)"
+msgstr "QXmpp uçun XEP-0363: HTTP File Upload va UploadManager ni amalga oşiriş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:647
+msgid "Use XEP-0280: Message Carbons from QXmpp (@lnj)"
+msgstr "QXmpp dan XEP-0280: Message Carbons dan foydalaniş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:648
+msgid "Use XEP-0352: Client State Indication from QXmpp (@lnj)"
+msgstr "QXmpp dan XEP-0352: Client State Indication dan foydalaniş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:649
+msgid "Check incoming messages for media links (@lnj)"
+msgstr "Kiruvçi xabarlarni media havolalari bor-yöqligiga tekşiriş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:650
+msgid "Implement XEP-0308: Last Message Correction (@lnj, @jbbgameich)"
+msgstr "XEP-0308: Last Message Correction ni amalga oşiriş (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:651
+msgid "Make attachments downloadable (@lnj)"
+msgstr "Ilovalarni yuklab olinadigan qiliş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:652
+msgid "Implement XEP-0382: Spoiler messages (@xavi)"
+msgstr "XEP-0382: Spoiler messages ni amalga oşiriş (@xavi)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:653
+msgid "Kaidan is now offline usable (@lnj)"
+msgstr "Kaidan endi oflayn rejimda ham işlaydi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:654
+msgid "Kaidan is able to open xmpp: URIs (@lnj)"
+msgstr "Kaidan xmpp: URI larni oça oladi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:655
+msgid "New logo (@ilyabizyaev)"
+msgstr "Yangi logotip (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:656
+msgid "Show presence information of contacts (@lnj, @melvo)"
+msgstr "Kontaktlarning mavjudlik maʼlumotlarini körsatiş (@lnj, @melvo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:657
+msgid "Add EmojiPicker from Spectral with search and favorites functionality (@jbbgameich, @fazevedo)"
+msgstr "Spectral dan qidiruv va sevimlilar funksiyasiga ega EmojiPicker ni qöşiş (@jbbgameich, @fazevedo)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:658
+msgid "Highlight links in chat and make links clickable (@lnj)"
+msgstr "Suhbatda havolalarni ajratib körsatiş va ularni bosiladigan qiliş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:659
+msgid "New about dialog instead of the about page (@ilyabizyaev)"
+msgstr "\"Haqida\" sahifasi örniga yangi \"Haqida\" muloqot oynasi (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:660
+msgid "Add image preview in chat and before sending (@lnj)"
+msgstr "Suhbatda va yuborişdan oldin rasmni oldindan körişni qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:661
+msgid "Send messages on Enter, new line on Ctrl-Enter (@ilyabizyaev)"
+msgstr "Xabarlarni Enter da yuboriş, Ctrl-Enter da yangi qator (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:662
+msgid "'Add contact' is now the main action on the contacts page (@lnj)"
+msgstr "\"Kontakt qöşiş\" endi kontaktlar sahifasidagi asosiy amal (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:663
+msgid "Elide contact names and messages in roster (@lnj)"
+msgstr "Rosterda kontakt ismlari va xabarlarni qisqartiriş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:664
+msgid "Chat page redesign (@ilyabizyaev)"
+msgstr "Suhbat sahifasini qayta dizayn qiliş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:665
+msgid "Display passive notifications when trying to use online actions while offline (@lnj)"
+msgstr "Oflayn paytda onlayn amallardan foydalanişga uringanda passiv bildirişnomalarni körsatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:666
+msgid "Automatically reconnect on connection loss (@lnj)"
+msgstr "Aloqa uzilganda avtomatik qayta ulaniş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:667
+msgid "Contacts page: Display whether online in title (@lnj)"
+msgstr "Kontaktlar sahifasi: sarlavhada onlayn ekanligini körsatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:668
+msgid "Add different connection error messages (@jbbgameich)"
+msgstr "Turli ulaniş xatoligi xabarlarini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:669
+msgid "Use QApplication when building with QWidgets (@mart)"
+msgstr "QWidgets bilan yiğişda QApplication dan foydalaniş (@mart)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:670
+msgid "Ask user to approve subscription requests (@lnj)"
+msgstr "Foydalanuvçidan obuna sörovlarini tasdiqlaşni söraş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:671
+msgid "Remove contact action: Make JIDs bold (@lnj)"
+msgstr "Kontaktni olib taşlaş amali: JID larni qalin qiliş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:672
+msgid "Add contact sheet: Ask for optional message to contact (@lnj)"
+msgstr "Kontakt qöşiş varaği: kontaktga ixtiyoriy xabar yozişni söraş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:673
+msgid "Add empty chat page with help notice to be displayed on start up (@jbbgameich)"
+msgstr "Işga tuşişda körsatiladigan yordam bildirişnomasi bilan boş suhbat sahifasini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:674
+msgid "Redesign log in page (@sohnybohny)"
+msgstr "Tizimga kiriş sahifasini qayta dizayn qiliş (@sohnybohny)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:675
+msgid "Add Copy Invitaion URL action (@jbbgameich)"
+msgstr "Taklifnoma URL manzilini nusxalaş amalini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:676
+msgid "Add 'press and hold' functionality for messages context menu (@jbbgameich)"
+msgstr "Xabarlar kontekst menyusi uçun \"bosib turiş\" funksiyasini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:677
+msgid "Add copy to clipboard function for messages (@jbbgameich)"
+msgstr "Xabarlar uçun vaqtinça xotiraga nusxalaş funksiyasini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:678
+msgid "Add mobile file chooser (@jbbgameich)"
+msgstr "Mobil fayl tanlagiçni qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:679
+msgid "Highlight the currently opened chat on contacts page (@lnj)"
+msgstr "Kontaktlar sahifasida hozirda oçiq bölgan suhbatni ajratib körsatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:680
+msgid "Remove predefined window sizes (@lnj)"
+msgstr "Oldindan belgilangan oyna ölçamlarini olib taşlaş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:681
+msgid "Use new Kirigami application header (@nicolasfella)"
+msgstr "Yangi Kirigami ilova sarlavhasidan foydalaniş (@nicolasfella)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:682
+msgid "Make images open externally when clicked (@jbbgameich)"
+msgstr "Rasmlar bosilganda taşqi dasturda oçiladigan qiliş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:683
+msgid "Use QtQuickCompiler (@jbbgameich)"
+msgstr "QtQuickCompiler dan foydalaniş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:684
+msgid "Display upload progress bar (@lnj)"
+msgstr "Yuklaş jarayoni panelini körsatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:685
+msgid "Add text+color avatars as fallback (@lnj, @jbbgameich)"
+msgstr "Zaxira sifatida matn+rang avatarlarini qöşiş (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:686
+msgid "Remove diaspora log in option (@lnj)"
+msgstr "diaspora orqali kiriş parametrini olib taşlaş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:687
+msgid "Support for Android (@ilyabizyaev)"
+msgstr "Android uçun qöllab-quvvatlaş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:688
+msgid "Support for Ubuntu Touch (@jbbgameich)"
+msgstr "Ubuntu Touch uçun qöllab-quvvatlaş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:689
+msgid "Support for MacOS (@ilyabizyaev)"
+msgstr "MacOS uçun qöllab-quvvatlaş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:690
+msgid "Support for Windows (@ilyabizyaev)"
+msgstr "Windows uçun qöllab-quvvatlaş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:691
+msgid "Support for iOS (@ilyabizyaev)"
+msgstr "iOS uçun qöllab-quvvatlaş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:692
+msgid "Add KDE Flatpak (@jbbgameich)"
+msgstr "KDE Flatpak ni qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:693
+msgid "Switch Android builds to CMake with ECM (@ilyabizyaev)"
+msgstr "Android yiğilişlarini ECM bilan CMake ga ötkaziş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:694
+msgid "Improve Linux AppImage build script (@ilyabizyaev)"
+msgstr "Linux AppImage yiğiş skriptini yaxşilaş (@ilyabizyaev)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:695
+msgid "Add additional image formats in AppImage (@jbbgameich)"
+msgstr "AppImage ga qöşimça rasm formatlarini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:696
+msgid "Forget passwords on log out (@lnj)"
+msgstr "Tizimdan çiqişda parollarni unutiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:697
+msgid "Append four random chars to resource (@lnj)"
+msgstr "Resursga törtta tasodifiy belgi qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:698
+msgid "Save passwords in base64 instead of clear text (@lnj)"
+msgstr "Parollarni oçiq matn örniga base64 da saqlaş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:699
+msgid "Generate the LICENSE file automatically with all git authors (@lnj)"
+msgstr "Barça git mualliflari bilan LICENSE faylini avtomatik yaratiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:700
+msgid "Store ubuntu touch builds as job artifacts (@lnj)"
+msgstr "Ubuntu Touch yiğilişlarini topşiriq artefaktlari sifatida saqlaş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:701
+msgid "Add GitLab CI integration (@jbbgameich)"
+msgstr "GitLab CI integratsiyasini qöşiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:705
+msgid "Fix blocking of GUI thread while database interaction (@lnj)"
+msgstr "Maʼlumotlar bazasi bilan özaro taʼsir paytida GUI oqimi bloklanişini tuzatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:706
+msgid "Fix TLS connection bug (@lnj)"
+msgstr "TLS ulaniş xatoligini tuzatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:707
+msgid "Don't send notifications when receiving own messages via. carbons (@lnj)"
+msgstr "Carbons orqali öz xabarlarini qabul qilişda bildirişnoma yubormaslik (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:708
+msgid "Fix timezone bug of message timestamps (@lnj)"
+msgstr "Xabar vaqt tamğalarining vaqt mintaqasi xatoligini tuzatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:709
+msgid "Fix several message editing bugs (@lnj)"
+msgstr "Bir neçta xabar tahrirlaş xatoliklarini tuzatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:710
+msgid "Fix black icons (@jbbgameich)"
+msgstr "Qora belgiçalarni tuzatiş (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:711
+msgid "Fix rich text labels in Plasma Mobile (@lnj)"
+msgstr "Plasma Mobile da formatlangan matn yorliqlarini tuzatiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:712
+msgid "Small Plasma Mobile fixes (@jbbgameich)"
+msgstr "Plasma Mobile uçun kiçik tuzatişlar (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:720
+msgid "Added AppImage build script (#138) (@jbbgameich)"
+msgstr "AppImage yiğiş skripti qöşildi (#138) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:721
+msgid "Use relative paths to find resource files (#143) (@lnj)"
+msgstr "Resurs fayllarini topiş uçun nisbiy yöllardan foydalaniş (#143) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:722
+msgid "Source directory is only used for resource files in debug builds (#146) (@lnj)"
+msgstr "Manba jildi faqat sozlaş yiğilişlarida resurs fayllari uçun işlatiladi (#146) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:730
+msgid "Fixed database creation errors (#135, #132) (@lnj)"
+msgstr "Maʼlumotlar bazasini yaratiş xatoliklari tuzatildi (#135, #132) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:731
+msgid "ChatPage: Fixed recipient's instead of author's avatar displayed (#131, #137) (@lnj)"
+msgstr "ChatPage: Muallifning örniga qabul qiluvçining avatari körsatilişi tuzatildi (#131, #137) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:735
+msgid "Added Travis-CI integration (#133, #134, #136) (@jbbgameich)"
+msgstr "Travis-CI integratsiyasi qöşildi (#133, #134, #136) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:736
+msgid "Added Malay translations (#129) (@MuhdNurHidayat)"
+msgstr "Malay tarjimalari qöşildi (#129) (@MuhdNurHidayat)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:744
+msgid "Added XEP-0280: Message Carbons (#117) (@lnj)"
+msgstr "XEP-0280: Message Carbons qöşildi (#117) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:745
+msgid "Added XEP-0054/XEP-0153: VCard-based avatars (#73, #105, #119) (@lnj)"
+msgstr "XEP-0054/XEP-0153: VCard ga asoslangan avatarlar qöşildi (#73, #105, #119) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:746
+msgid "Added file storage for simply caching all avatars (@lnj)"
+msgstr "Barça avatarlarni oddiy keşlaş uçun fayl saqlagiçi qöşildi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:747
+msgid "New roster design - showing round avatars and last message (#118) (@lnj)"
+msgstr "Yangi roster dizayni — yumaloq avatarlar va oxirgi xabarni körsatiş (#118) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:748
+msgid "New chat page design - showing time, delivery status and round avatars (#123) (@lnj)"
+msgstr "Yangi suhbat sahifasi dizayni — vaqt, yetkaziliş holati va yumaloq avatarlarni körsatiş (#123) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:749
+msgid "Switched to XMPP client library \"gloox\" (#114) (@lnj)"
+msgstr "\"gloox\" XMPP mijoz kutubxonasiga ötildi (#114) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:750
+msgid "Rewritten most of the back-end for gloox and partially also restructured it (#114) (@lnj)"
+msgstr "gloox uçun bekendning katta qismi qayta yozildi va qisman qayta tuzildi (#114) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:751
+msgid "(Re)written new LogHandler for gloox (Swiften had this already included) (#114) (@lnj)"
+msgstr "gloox uçun yangi LogHandler (qayta) yozildi (Swiften da bu allaqaçon mavjud edi) (#114) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:759
+msgid "LoginPage: Remove material shadow (#113) (@jbbgameich)"
+msgstr "LoginPage: Material soyasini olib taşlaş (#113) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:760
+msgid "Kaidan was crashing since v0.2.2 when inserting a new message to the DB (@lnj)"
+msgstr "Kaidan v0.2.2 dan beri MB ga yangi xabar kiritişda işdan çiqayotgan edi (@lnj)"
+
+#. (itstool) path: description/p
+#: im.kaidan.kaidan.appdata.xml:766 im.kaidan.kaidan.appdata.xml:781
+msgid "This release fixes the following bug:"
+msgstr "Uşbu çiqariş quyidagi xatoni tuzatadi:"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:768
+msgid "RosterPage: Clear TextFields after closing AddContactSheet (#106) (@jbbgameich)"
+msgstr "RosterPage: AddContactSheet ni yopgandan söng TextFields ni tozalaş (#106) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:772
+msgid "RosterController: Save lastMessage for each contact (#108) (@lnj)"
+msgstr "RosterController: Har bir kontakt uçun lastMessage ni saqlaş (#108) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:773
+msgid "Add database versioning and conversion (#110) (@lnj)"
+msgstr "Maʼlumotlar bazasi versiyalaşi va ögirişini qöşiş (#110) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:774
+msgid "Database: Add new roster row `avatarHash` (#112) (@lnj)"
+msgstr "Maʼlumotlar bazasi: Yangi roster qatori `avatarHash` ni qöşiş (#112) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:775
+msgid "CMake: Add feature summary (#109) (@lnj)"
+msgstr "CMake: Imkoniyatlar qisqaça mazmunini qöşiş (#109) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:783
+msgid "Roster page: Fixed style: Now has contour lines and a cool material effect (@lnj)"
+msgstr "Roster sahifasi: Uslub tuzatildi: Endi kontur çiziqlari va ajoyib Material effektiga ega (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:791
+msgid "Add Roster Editing (#84, #86) (@lnj, @jbbgameich)"
+msgstr "Rosterni tahrirlaşni qöşiş (#84, #86) (@lnj, @jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:792
+msgid "Roster refreshes now automatically (#83) (@lnj)"
+msgstr "Roster endi avtomatik ravişda yangilanadi (#83) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:793
+msgid "Contacts are now sorted (@lnj)"
+msgstr "Kontaktlar endi saralanadi (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:794
+msgid "Add unread message counters (#92, #101) (@lnj)"
+msgstr "Öqilmagan xabarlar hisoblagiçlarini qöşiş (#92, #101) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:795
+msgid "Add LibNotify-Linux notifications (#90) (@lnj)"
+msgstr "LibNotify-Linux bildirişnomalarini qöşiş (#90) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:796
+msgid "Add custom JID resources (#82) (@lnj)"
+msgstr "Maxsus JID resurslarini qöşiş (#82) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:797
+msgid "Add XEP-0184: Message Delivery Receipts (@lnj)"
+msgstr "XEP-0184: Message Delivery Receipts ni qöşiş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:798
+msgid "Disable stream compression by default (for HipChat/other server compatibility) (@lnj)"
+msgstr "Standart tarzda oqim siqişni öçiriş (HipChat/boşqa serverlar mosligi uçun) (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:799
+msgid "GUI: Port to Kirigami 2 (#81) (@jbbgameich)"
+msgstr "GUI: Kirigami 2 ga ötkaziş (#81) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:800
+msgid "User Material/Green Theme per default (@lnj)"
+msgstr "Standart tarzda Material/Green mavzusidan foydalaniş (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:801
+msgid "Login page: New design with diaspora* login option (#87) (@jbbgameich)"
+msgstr "Kiriş sahifasi: diaspora* orqali kiriş parametriga ega yangi dizayn (#87) (@jbbgameich)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:802
+msgid "Chat page: Slightly improved design (@lnj)"
+msgstr "Suhbat sahifasi: Biroz yaxşilangan dizayn (@lnj)"
+
+#. (itstool) path: ul/li
+#: im.kaidan.kaidan.appdata.xml:806
+msgid "AboutPage: Fix possible closing of multiple pages (@lnj)"
+msgstr "AboutPage: Bir neçta sahifalarning yopilib qoliş ehtimolini tuzatiş (@lnj)"

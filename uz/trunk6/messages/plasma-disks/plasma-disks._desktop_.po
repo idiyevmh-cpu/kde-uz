@@ -1,0 +1,62 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-disks._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/org.kde.kded.smart.actions:4
+msgctxt "Name"
+msgid "Plasma SMART"
+msgstr "Plasma SMART"
+
+#: src/org.kde.kded.smart.actions:63
+msgctxt "Name"
+msgid "Read SMART Report Details"
+msgstr "SMART hisoboti tafsilotlarini öqiş"
+
+#: src/org.kde.kded.smart.actions:114
+msgctxt "Description"
+msgid "Read storage device SMART report to check the device's health"
+msgstr "Qurilma holatini tekşiriş uçun SMART hisobotini öqiş"
+
+#: src/org.kde.kded.smart.notifyrc:5
+msgctxt "Name"
+msgid "Device Health"
+msgstr "Qurilma salomatligi"
+
+#: src/org.kde.kded.smart.notifyrc:45
+msgctxt "Comment"
+msgid "Storage Device Health Monitoring"
+msgstr "Saqlaş qurilmasi holati monitoringi"
+
+#: src/org.kde.kded.smart.notifyrc:98
+msgctxt "Name"
+msgid "Device"
+msgstr "Qurilma"
+
+#: src/org.kde.kded.smart.notifyrc:150
+msgctxt "Comment"
+msgid "Used for notifications about a specific device"
+msgstr "Muayyan qurilma haqidagi bildirişnomalar uçun işlatiladi"
+
+#: src/org.kde.kded.smart.notifyrc:203
+msgctxt "Name"
+msgid "Imminent Device Failure"
+msgstr "Qurilmaning yaqinlaşib kelayotgan nosozligi"
+
+#: src/org.kde.kded.smart.notifyrc:254
+msgctxt "Comment"
+msgid "A device is showing signs of imminent failure"
+msgstr "Qurilma yaqinda işdan çiqişi mumkin bölgan belgilarni körsatmoqda"

@@ -1,0 +1,213 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevappwizard\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: appwizarddialog.cpp:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Create New Project"
+msgstr "Yangi loyiha yaratiş"
+
+#: appwizarddialog.cpp:37
+#, kde-format
+msgctxt "@title:tab Page for general configuration options"
+msgid "General"
+msgstr "Umumiy"
+
+#: appwizarddialog.cpp:39
+#, kde-format
+msgctxt "@title:tab Page for version control options"
+msgid "Version Control"
+msgstr "Versiya nazorati"
+
+#: appwizardplugin.cpp:69
+#, kde-format
+msgctxt "@action"
+msgid "New from Template..."
+msgstr "Andozadan yangi..."
+
+#: appwizardplugin.cpp:71
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Generate a new project from a template"
+msgstr "Andozadan yangi loyiha yaratiş"
+
+#: appwizardplugin.cpp:72
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "This starts KDevelop's application wizard. It helps you to generate a skeleton for your application from a set of templates."
+msgstr "Bu KDevelop ilova ustasini işga tuşiradi. U andozalar töplamidan ilovangiz uçun asos yaratişga yordam beradi."
+
+#: appwizardplugin.cpp:106
+#, kde-format
+msgid "Could not create project from template."
+msgstr "Andozadan loyiha yaratib bölmadi."
+
+#: appwizardplugin.cpp:134
+#, kde-format
+msgid "Please see the Version Control tool view."
+msgstr "Iltimos, Versiya nazorati vosita körinişiga qarang."
+
+#: appwizardplugin.cpp:136
+#, kde-format
+msgctxt "@title:window"
+msgid "Version Control System Error"
+msgstr "Versiya nazorati tizimi xatoligi"
+
+#: appwizardplugin.cpp:152
+#, kde-format
+msgid "Could not initialize DVCS repository"
+msgstr "DVCS repozitoriyasini initsializatsiya qilib bölmadi"
+
+#: appwizardplugin.cpp:161
+#, kde-format
+msgid "Could not check status of the DVCS repository"
+msgstr "DVCS repozitoriyasi holatini tekşirib bölmadi"
+
+#: appwizardplugin.cpp:174
+#, kde-format
+msgid "Could not add files to the DVCS repository"
+msgstr "DVCS repozitoriyasiga fayllarni qöşib bölmadi"
+
+#: appwizardplugin.cpp:182
+#, kde-format
+msgid "Could not import project into %1."
+msgstr "Loyihani %1 ga import qilib bölmadi."
+
+#: appwizardplugin.cpp:199
+#, kde-format
+msgid "Could not import project"
+msgstr "Loyihani import qilib bölmadi"
+
+#: appwizardplugin.cpp:207
+#, kde-format
+msgid "Could not checkout imported project"
+msgstr "Import qilingan loyihani olib bölmadi"
+
+#: appwizardplugin.cpp:332
+#, kde-format
+msgid "Could not create new project"
+msgstr "Yangi loyiha yaratib bölmadi"
+
+#: appwizardplugin.cpp:467
+#, kde-format
+msgid "The file %1 cannot be created."
+msgstr "%1 faylini yaratib bölmaydi."
+
+#: appwizardplugin.cpp:568
+#, kde-format
+msgid "Project Templates"
+msgstr "Loyiha andozalari"
+
+#: projectselectionpage.cpp:59
+#, kde-format
+msgctxt "@title:column"
+msgid "Category"
+msgstr "Turkum"
+
+#: projectselectionpage.cpp:60
+#, kde-format
+msgctxt "@title:column"
+msgid "Project Type"
+msgstr "Loyiha turi"
+
+#: projectselectionpage.cpp:70
+#, kde-format
+msgctxt "@action:button"
+msgid "Get More Templates"
+msgstr "Köproq andozalar oliş"
+
+#: projectselectionpage.cpp:77
+#, kde-format
+msgctxt "@action:button"
+msgid "Load Template from File"
+msgstr "Fayldan andoza yuklaş"
+
+#: projectselectionpage.cpp:173
+#, kde-format
+msgid "Invalid location"
+msgstr "Notög'ri joylaşuv"
+
+#: projectselectionpage.cpp:180
+#, kde-format
+msgid "Empty project name"
+msgstr "Loyiha nomi böş"
+
+#: projectselectionpage.cpp:200
+#, kde-format
+msgid "Invalid project name"
+msgstr "Notög'ri loyiha nomi"
+
+#: projectselectionpage.cpp:219
+#, kde-format
+msgid "Unable to create subdirectories, missing permissions on: %1"
+msgstr "Içki jildlarni yaratib bölmadi, %1 da ruxsatlar yetişmayapti"
+
+#: projectselectionpage.cpp:234
+#, kde-format
+msgid "Invalid project template, please choose a leaf item"
+msgstr "Notög'ri loyiha andozasi, iltimos oxirgi elementni tanlang"
+
+#: projectselectionpage.cpp:247
+#, kde-format
+msgid "Path already exists and contains files. Open it as a project."
+msgstr "Yöl allaqaçon mavjud va fayllarni öz içiga oladi. Uni loyiha sifatida oçing."
+
+#: projectselectionpage.cpp:294
+#, kde-format
+msgid "The specified path already exists and contains files. Are you sure you want to proceed?"
+msgstr "Körsatilgan yöl allaqaçon mavjud va fayllarni öz içiga oladi. Davom etişni xohlaysizmi?"
+
+#: projectselectionpage.cpp:310
+#, kde-format
+msgctxt "@title:window"
+msgid "Load Template from File"
+msgstr "Fayldan andoza yuklaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, propertiesBox)
+#: projectselectionpage.ui:38
+#, kde-format
+msgctxt "@title:group"
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#. i18n: ectx: property (text), widget (QLabel, projectNameLabel)
+#: projectselectionpage.ui:44
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Project name:"
+msgstr "Loyiha nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, locationLabel)
+#: projectselectionpage.ui:54
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Location:"
+msgstr "Manzil:"
+
+#: projectvcspage.cpp:33
+#, kde-format
+msgctxt "@item:inlistbox No Version Control Support chosen"
+msgid "None"
+msgstr "Yöq"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: projectvcspage.ui:30
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Version control system:"
+msgstr "Versiya nazorati tizimi:"

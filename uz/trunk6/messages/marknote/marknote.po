@@ -1,0 +1,1377 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: marknote\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: application.cpp:34
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Notebook"
+msgstr "Yangi daftar"
+
+#: application.cpp:43
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "New Note or Folder"
+msgstr "Yangi qayd yoki jild"
+
+#: application.cpp:59
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import from KNotes"
+msgstr "KNotes'dan import qiliş"
+
+#: application.cpp:66
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import from Maildir"
+msgstr "Maildir'dan import qiliş"
+
+#: maildirimport.cpp:92
+#, kde-format
+msgctxt "@status"
+msgid "An error occurred while writing to “%1”"
+msgstr "“%1” ga yozişda xatolik yuz berdi"
+
+#: main.cpp:62
+#, kde-format
+msgid "Mathis Brüchert"
+msgstr "Mathis Brüçert"
+
+#: main.cpp:63 main.cpp:68 main.cpp:71
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:68
+#, kde-format
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:70
+#, kde-format
+msgid "Valentyn Bondarenko"
+msgstr "Valentyn Bondarenko"
+
+#: main.cpp:79
+#, kde-format
+msgid "Justin Zobel"
+msgstr "Justin Zobel"
+
+#: main.cpp:80
+#, kde-format
+msgid "Flatpak support"
+msgstr "Flatpak qöllab-quvvatlaşi"
+
+#: main.cpp:85
+#, kde-format
+msgid "Shubham Shinde"
+msgstr "Shubham Shinde"
+
+#: main.cpp:86
+#, kde-format
+msgid "Table of Contents"
+msgstr "Mundarija"
+
+#: main.cpp:91
+#, kde-format
+msgid "Siddharth Chopra"
+msgstr "Siddharth Chopra"
+
+#: main.cpp:92
+#, kde-format
+msgid "Source Mode"
+msgstr "Manba rejimi"
+
+#: main.cpp:97
+#, kde-format
+msgid "Prayag Jain"
+msgstr "Prayag Jain"
+
+#: main.cpp:98
+#, kde-format
+msgid "Block Editor"
+msgstr "Blok muharriri"
+
+#: main.cpp:103
+#, kde-format
+msgid "Joshua Goins"
+msgstr "Joshua Goins"
+
+#: main.cpp:104 main.cpp:109
+#, kde-format
+msgid "Bug fixes"
+msgstr "Xatolarni tuzatiş"
+
+#: main.cpp:109
+#, kde-format
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:130 qml/Main.qml:466
+#, kde-format
+msgctxt "Application name"
+msgid "Marknote"
+msgstr "Marknote"
+
+#: main.cpp:132
+#, kde-format
+msgid "Note taking application"
+msgstr "Qaydlar oliş ilovasi"
+
+#: main.cpp:134
+#, kde-format
+msgid "© 2023–2026 Mathis Brüchert"
+msgstr "© 2023–2026 Mathis Brüçert"
+
+#: main.cpp:140
+#, kde-format
+msgid "Markdown parsing library"
+msgstr "Markdown tahlil qiliş kutubxonasi"
+
+#: notesmodel.cpp:200
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to create note. A note already exists with the same name."
+msgstr "Qaydni yaratib bölmadi. Xuddi şu nomli qayd allaqaçon mavjud."
+
+#: notesmodel.cpp:207
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to create note: %1"
+msgstr "Qaydni yaratib bölmadi: %1"
+
+#: notesmodel.cpp:225
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to create folder. A folder already exists with the same name."
+msgstr "Jildni yaratib bölmadi. Xuddi şu nomli jild allaqaçon mavjud."
+
+#: notesmodel.cpp:227
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to create folder: %1"
+msgstr "Jildni yaratib bölmadi: %1"
+
+#: notesmodel.cpp:261
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to rename folder. A folder already exists with the same name."
+msgstr "Jild nomini özgartirib bölmadi. Xuddi şu nomli jild allaqaçon mavjud."
+
+#: notesmodel.cpp:266
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed to rename folder."
+msgstr "Jild nomini özgartirib bölmadi."
+
+#: notesmodel.cpp:278
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to rename note. A note already exists with the same name."
+msgstr "Qayd nomini özgartirib bölmadi. Xuddi şu nomli qayd allaqaçon mavjud."
+
+#: notesmodel.cpp:282
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed to rename note."
+msgstr "Qayd nomini özgartirib bölmadi."
+
+#: notesmodel.cpp:346
+#, kde-format
+msgctxt "@info:status"
+msgid "Invalid move operation."
+msgstr "Notöğri köçiriş amali."
+
+#: notesmodel.cpp:354
+#, kde-format
+msgctxt "@info:status"
+msgid "Cannot move a folder into itself."
+msgstr "Jildni öz içiga köçirib bölmaydi."
+
+#: notesmodel.cpp:362
+#, kde-format
+msgctxt "@info:status"
+msgid "Failed to move file."
+msgstr "Faylni köçirib bölmadi."
+
+#: qml/BlockCode.qml:338
+#, kde-format
+msgid "Copied to clipboard!"
+msgstr "Almaşinuv buferiga nusxalandi!"
+
+#: qml/components/SlashMenuPopup.qml:20
+#, kde-format
+msgid "Heading 1"
+msgstr "1-sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:20
+#, kde-format
+msgid "Large section heading"
+msgstr "Katta bölim sarlavhasi"
+
+#: qml/components/SlashMenuPopup.qml:21
+#, kde-format
+msgid "Heading 2"
+msgstr "2-sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:21
+#, kde-format
+msgid "Medium section heading"
+msgstr "Örta bölim sarlavhasi"
+
+#: qml/components/SlashMenuPopup.qml:22
+#, kde-format
+msgid "Heading 3"
+msgstr "3-sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:22
+#, kde-format
+msgid "Small section heading"
+msgstr "Kiçik bölim sarlavhasi"
+
+#: qml/components/SlashMenuPopup.qml:23
+#, kde-format
+msgid "Heading 4"
+msgstr "4-sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:23
+#, kde-format
+msgid "Sub-heading 4"
+msgstr "4-quyi sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:24
+#, kde-format
+msgid "Heading 5"
+msgstr "5-sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:24
+#, kde-format
+msgid "Sub-heading 5"
+msgstr "5-quyi sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:25
+#, kde-format
+msgid "Heading 6"
+msgstr "6-sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:25
+#, kde-format
+msgid "Sub-heading 6"
+msgstr "6-quyi sarlavha"
+
+#: qml/components/SlashMenuPopup.qml:26
+#, kde-format
+msgid "Paragraph"
+msgstr "Xatboşi"
+
+#: qml/components/SlashMenuPopup.qml:26
+#, kde-format
+msgid "Plain text paragraph"
+msgstr "Oddiy matnli xatboşi"
+
+#: qml/components/SlashMenuPopup.qml:27
+#, kde-format
+msgid "Bullet List"
+msgstr "Belgili röyxat"
+
+#: qml/components/SlashMenuPopup.qml:27
+#, kde-format
+msgid "Unordered bulleted list"
+msgstr "Tartiblanmagan belgili röyxat"
+
+#: qml/components/SlashMenuPopup.qml:28
+#, kde-format
+msgid "Numbered List"
+msgstr "Raqamlangan röyxat"
+
+#: qml/components/SlashMenuPopup.qml:28
+#, kde-format
+msgid "Numbered sequential list"
+msgstr "Raqamlangan ketma-ket röyxat"
+
+#: qml/components/SlashMenuPopup.qml:29
+#, kde-format
+msgid "Checklist"
+msgstr "Tekşiruv röyxati"
+
+#: qml/components/SlashMenuPopup.qml:29
+#, kde-format
+msgid "Task list with checkboxes"
+msgstr "Belgilaş katakçali vazifalar röyxati"
+
+#: qml/components/SlashMenuPopup.qml:30
+#, kde-format
+msgid "Quote"
+msgstr "Iqtibos"
+
+#: qml/components/SlashMenuPopup.qml:30
+#, kde-format
+msgid "Quote or callout block"
+msgstr "Iqtibos yoki ajratilgan blok"
+
+#: qml/components/SlashMenuPopup.qml:31
+#, kde-format
+msgid "Code Block"
+msgstr "Kod bloki"
+
+#: qml/components/SlashMenuPopup.qml:31
+#, kde-format
+msgid "Code snippet with syntax"
+msgstr "Sintaksisli kod parçasi"
+
+#: qml/components/SlashMenuPopup.qml:32
+#, kde-format
+msgid "Divider"
+msgstr "Ajratgiç"
+
+#: qml/components/SlashMenuPopup.qml:32
+#, kde-format
+msgid "Horizontal dividing line"
+msgstr "Gorizontal ajratuvçi çiziq"
+
+#: qml/components/SlashMenuPopup.qml:33
+#, kde-format
+msgid "Table"
+msgstr "Jadval"
+
+#: qml/components/SlashMenuPopup.qml:33
+#, kde-format
+msgid "Tabular data grid"
+msgstr "Jadvalli maʼlumotlar töri"
+
+#: qml/components/SlashMenuPopup.qml:34
+#, kde-format
+msgid "Close menu"
+msgstr "Menyuni yopiş"
+
+#: qml/components/SlashMenuPopup.qml:34
+#, kde-format
+msgid "Dismiss this menu"
+msgstr "Uşbu menyuni yopiş"
+
+#: qml/EditorActions.qml:18
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/EditorActions.qml:31
+#, kde-format
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: qml/EditorActions.qml:38
+#, kde-format
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: qml/EditorActions.qml:45
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: qml/EditPage.qml:310
+#, kde-format
+msgctxt "@action:button"
+msgid "Search Note"
+msgstr "Qayd içidan qidiriş"
+
+#: qml/EditPage.qml:317
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Search in Note"
+msgstr "Qaydda qidiriş"
+
+#: qml/EditPage.qml:325
+#, kde-format
+msgid "Note Style"
+msgstr "Qayd uslubi"
+
+#: qml/EditPage.qml:345
+#, kde-format
+msgid "Focus Mode"
+msgstr "Fokus rejimi"
+
+#: qml/EditPage.qml:364 qml/NativeWindowMenu.qml:27 qml/NotesPage.qml:297
+#: qml/WelcomePage.qml:29
+#, kde-format
+msgctxt "@action:menu"
+msgid "Exit Full Screen"
+msgstr "Töliq ekrandan çiqiş"
+
+#: qml/EditPage.qml:379
+#, kde-format
+msgid "Switch editor mode"
+msgstr "Muharrir rejimini almaştiriş"
+
+#: qml/EditPage.qml:385
+#, kde-format
+msgid "Source View"
+msgstr "Manba körinişi"
+
+#: qml/EditPage.qml:444
+#, kde-format
+msgid "Find text…"
+msgstr "Matnni topiş…"
+
+#: qml/EditPage.qml:480
+#, kde-format
+msgid "Previous"
+msgstr "Oldingi"
+
+#: qml/EditPage.qml:496
+#, kde-format
+msgid "Next"
+msgstr "Keyingi"
+
+#: qml/EditPage.qml:516 qml/EditPage.qml:622
+#, kde-format
+msgid "No matches"
+msgstr "Mos keluvçilar topilmadi"
+
+#: qml/EditPage.qml:518 qml/EditPage.qml:624
+#, kde-format
+msgid "%1/%2"
+msgstr "%1/%2"
+
+#: qml/EditPage.qml:530 qml/EditPage.qml:593
+#, kde-format
+msgid "Replace"
+msgstr "Almaştiriş"
+
+#: qml/EditPage.qml:542
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: qml/EditPage.qml:564
+#, kde-format
+msgid "Replace with…"
+msgstr "Şu bilan almaştiriş…"
+
+#: qml/EditPage.qml:569 qml/EditPage.qml:609
+#, kde-format
+msgctxt "@info:status"
+msgid "Replaced %1 occurrence"
+msgid_plural "Replaced %1 occurrences"
+msgstr[0] "%1 ta uçraş almaştirildi"
+msgstr[1] "%1 ta uçraş almaştirildi"
+
+#: qml/EditPage.qml:605
+#, kde-format
+msgid "Replace All"
+msgstr "Barçasini almaştiriş"
+
+#: qml/EditPage.qml:672
+#, kde-format
+msgctxt "@info:status"
+msgid "The note has been copied to the clipboard."
+msgstr "Qayd almaşinuv buferiga nusxalandi."
+
+#: qml/GlobalMenuBar.qml:27
+#, kde-format
+msgctxt "@action:menu"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/ImportMaildirDialog.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Import from Maildir"
+msgstr "Maildir'dan import qiliş"
+
+#: qml/ImportMaildirDialog.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Import from KNotes"
+msgstr "KNotes'dan import qiliş"
+
+#: qml/ImportMaildirDialog.qml:35 qml/NotebookMetadataDialog.qml:37
+#, kde-format
+msgctxt "@label:textbox Notebook name"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: qml/ImportMaildirDialog.qml:48
+#, kde-format
+msgctxt "@label:textbox Notebook name"
+msgid "Maildir location:"
+msgstr "Maildir joylaşuvi:"
+
+#: qml/ImportMaildirDialog.qml:55
+#, kde-format
+msgctxt "@title:window"
+msgid "Select a Maildir location"
+msgstr "Maildir joylaşuvini tanlang"
+
+#: qml/ImportMaildirDialog.qml:101
+#, kde-format
+msgctxt "@action:button"
+msgid "Import"
+msgstr "Import qiliş"
+
+#: qml/LinkDialog.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Link"
+msgstr "Havola kiritiş"
+
+#: qml/LinkDialog.qml:22
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Link Text:"
+msgstr "Havola matni:"
+
+#: qml/LinkDialog.qml:30
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Link URL:"
+msgstr "Havola URL manzili:"
+
+#: qml/Main.qml:157
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to create a new note, you need to create a notebook first."
+msgstr "Yangi qayd yaratib bölmadi, avval daftar yaratişingiz kerak."
+
+#: qml/Main.qml:159
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Notebook"
+msgstr "Daftar yaratiş"
+
+#: qml/Main.qml:360 qml/NotesPage.qml:905
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Menu"
+msgstr "Menyuni körsatiş"
+
+#: qml/Main.qml:406
+#, kde-format
+msgctxt "@title:menu"
+msgid "Import"
+msgstr "Import qiliş"
+
+#: qml/Main.qml:415
+#, kde-format
+msgctxt "@title:menu"
+msgid "Sort Notes List"
+msgstr "Qaydlar röyxatini saralaş"
+
+#: qml/Main.qml:421
+#, kde-format
+msgid "by Name"
+msgstr "Nomi böyça"
+
+#: qml/Main.qml:434
+#, kde-format
+msgid "by Date"
+msgstr "Sanasi böyça"
+
+#: qml/Main.qml:451
+#, kde-format
+msgid "Collapse Sidebar"
+msgstr "Yon panelni yiğiş"
+
+#: qml/Main.qml:451
+#, kde-format
+msgid "Expand Sidebar"
+msgstr "Yon panelni kengaytiriş"
+
+#: qml/Main.qml:589
+#, kde-format
+msgid "Your Notebooks"
+msgstr "Daftarlaringiz"
+
+#: qml/NativeEditMenu.qml:13
+#, kde-format
+msgctxt "@action:menu"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: qml/NativeEditMenu.qml:42
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: qml/NativeEditMenu.qml:52
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: qml/NativeEditMenu.qml:65
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Cut"
+msgstr "Kesiş"
+
+#: qml/NativeEditMenu.qml:75
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: qml/NativeEditMenu.qml:85
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: qml/NativeEditMenu.qml:110
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/NativeEditMenu.qml:123
+#, kde-format
+msgctxt "text editing menu action"
+msgid "Select All"
+msgstr "Yangi jild"
+
+#: qml/NativeFileMenu.qml:13
+#, kde-format
+msgctxt "@action:menu"
+msgid "File"
+msgstr "Fayl"
+
+#: qml/NativeHelpMenu.qml:13
+#, kde-format
+msgctxt "@action:menu"
+msgid "Help"
+msgstr "Yordam"
+
+#: qml/NativeWindowMenu.qml:18
+#, kde-format
+msgctxt "@action:menu"
+msgid "Window"
+msgstr "Oyna"
+
+#: qml/NativeWindowMenu.qml:28
+#, kde-format
+msgctxt "@action:menu"
+msgid "Enter Full Screen"
+msgstr "Töliq ekranga ötiş"
+
+#: qml/NotebookContextMenu.qml:18
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Edit Notebook"
+msgstr "Daftarni tahrirlaş"
+
+#: qml/NotebookContextMenu.qml:35 qml/NotebookDeleteAction.qml:22
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete Notebook"
+msgstr "Daftarni öçiriş"
+
+#: qml/NotebookDeleteDialog.qml:26
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Notebook"
+msgstr "Daftarni öçiriş"
+
+#: qml/NotebookDeleteDialog.qml:31
+#, kde-format
+msgid ""
+"Are you sure you want to delete the Notebook <b>%1</b>? This will delete the c"
+"ontent of <b>%2</b> definitively."
+msgstr ""
+"<b>%1</b> daftarini öçirişga işonçingiz komilmi? Bu <b>%2</b> tarkibini butunl"
+"ay öçiradi."
+
+#: qml/NotebookMetadataDialog.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "New Notebook"
+msgstr "Yangi daftar"
+
+#: qml/NotebookMetadataDialog.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Notebook"
+msgstr "Daftarni tahrirlaş"
+
+#: qml/NoteLinkDialog.qml:42
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Note Link"
+msgstr "Qayd havolasini kiritiş"
+
+#: qml/NoteLinkDialog.qml:48
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Note Name:"
+msgstr "Qayd nomi:"
+
+#: qml/NoteLinkDialog.qml:50
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "The name of the note you want to link to."
+msgstr "Havola bermoqçi bölgan qaydingiz nomi."
+
+#: qml/NoteLinkDialog.qml:67
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Display Text:"
+msgstr "Körsatiladigan matn:"
+
+#: qml/NoteLinkDialog.qml:69
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Optional alternate text to display instead of the note name."
+msgstr "Qayd nomi örniga körsatiladigan ixtiyoriy muqobil matn."
+
+#: qml/NoteMetadataDialog.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Add New"
+msgstr "Yangi qöşiş"
+
+#: qml/NoteMetadataDialog.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Note"
+msgstr "Qaydni tahrirlaş"
+
+#: qml/NoteMetadataDialog.qml:78
+#, kde-format
+msgctxt "@option:radio"
+msgid "Note"
+msgstr "Eslatma"
+
+#: qml/NoteMetadataDialog.qml:82
+#, kde-format
+msgctxt "@option:radio"
+msgid "Folder"
+msgstr "Jild"
+
+#: qml/NoteMetadataDialog.qml:90
+#, kde-format
+msgctxt "@label:textbox Note name"
+msgid "Name:"
+msgstr "Nomi:"
+
+#: qml/NoteMetadataDialog.qml:95
+#, kde-format
+msgctxt "@info"
+msgid "A note or folder with this name already exists."
+msgstr "Bunday nomli qayd yoki jild allaqaçon mavjud."
+
+#: qml/NotesPage.qml:116
+#, kde-format
+msgid "Add note"
+msgstr "Qayd qöşiş"
+
+#: qml/NotesPage.qml:188
+#, kde-format
+msgid "Collapse All"
+msgstr "Hammasini yo&piş"
+
+#: qml/NotesPage.qml:188
+#, kde-format
+msgid "Expand All"
+msgstr "Barçasini yoyiş"
+
+#: qml/NotesPage.qml:259
+#, kde-format
+msgid "Exit Search (%1)"
+msgstr "Qidiruvdan çiqiş (%1)"
+
+#: qml/NotesPage.qml:259
+#, kde-format
+msgid "Search notes (%1)"
+msgstr "Qaydlarni qidiriş (%1)"
+
+#: qml/NotesPage.qml:318
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Folder"
+msgstr "Jildni öçiriş"
+
+#: qml/NotesPage.qml:318
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Note"
+msgstr "Qaydni öçiriş"
+
+#: qml/NotesPage.qml:348
+#, kde-format
+msgid ""
+"Are you sure you want to delete the folder <b> %1 </b>? This will delete all n"
+"otes contained in <b>%2</b> definitively."
+msgstr ""
+"<b> %1 </b> jildini öçirişga işonçingiz komilmi? Bu <b>%2</b> içidagi barça qa"
+"ydlarni butunlay öçiradi."
+
+#: qml/NotesPage.qml:350
+#, kde-format
+msgid ""
+"Are you sure you want to delete the note <b> %1 </b>? This will delete the fil"
+"e <b>%2</b> definitively."
+msgstr ""
+"<b> %1 </b> qaydini öçirişga işonçingiz komilmi? Bu <b>%2</b> faylini butunlay"
+" öçiradi."
+
+#: qml/NotesPage.qml:509 qml/NotesPage.qml:537
+#, kde-format
+msgctxt "@title:window"
+msgid "Marknote"
+msgstr "Marknote"
+
+#: qml/NotesPage.qml:510
+#, kde-format
+msgctxt "@info"
+msgid "Export of “%1” was successful."
+msgstr "“%1” muvaffaqiyatli eksport qilindi."
+
+#: qml/NotesPage.qml:523
+#, kde-format
+msgctxt "@action:notifaction"
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: qml/NotesPage.qml:538
+#, kde-format
+msgctxt "@info"
+msgid "Export of “%1” failed."
+msgstr "“%1” ni eksport qiliş muvaffaqiyatsiz tugadi."
+
+#: qml/NotesPage.qml:549
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: qml/NotesPage.qml:558 qml/TextFieldContextMenu.qml:323
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy"
+msgstr "Nusxa oliş"
+
+#: qml/NotesPage.qml:574
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Duplicate"
+msgstr "Nusxasini yaratiş"
+
+#: qml/NotesPage.qml:583
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: qml/NotesPage.qml:587
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export to HTML"
+msgstr "HTML ga eksport qiliş"
+
+#: qml/NotesPage.qml:593
+#, kde-format
+msgctxt "@title:window"
+msgid "Export to HTML"
+msgstr "HTML ga eksport qiliş"
+
+#: qml/NotesPage.qml:594
+#, kde-format
+msgid "HTML file (*.html)"
+msgstr "HTML fayli (*.html)"
+
+#: qml/NotesPage.qml:600
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export to PDF"
+msgstr "PDF ga eksport qiliş"
+
+#: qml/NotesPage.qml:606
+#, kde-format
+msgctxt "@title:window"
+msgid "Export to PDF"
+msgstr "PDF ga eksport qiliş"
+
+#: qml/NotesPage.qml:607
+#, kde-format
+msgid "PDF file (*.pdf)"
+msgstr "PDF fayli (*.pdf)"
+
+#: qml/NotesPage.qml:613
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export to ODT"
+msgstr "ODT ga eksport qiliş"
+
+#: qml/NotesPage.qml:619
+#, kde-format
+msgctxt "@title:window"
+msgid "Export to ODT"
+msgstr "ODT ga eksport qiliş"
+
+#: qml/NotesPage.qml:620
+#, kde-format
+msgid "ODF Text Document (*.odt)"
+msgstr "ODF matnli hujjat (*.odt)"
+
+#: qml/NotesPage.qml:629 qml/TextFieldContextMenu.qml:365
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/NotesPage.qml:971
+#, kde-format
+msgid "Add a note!"
+msgstr "Qayd qöşing!"
+
+#: qml/NotesPage.qml:980
+#, kde-format
+msgid "No notes matching the search"
+msgstr "Qidiruvga mos keladigan qaydlar yöq"
+
+#: qml/NotesPage.qml:996 qml/NotesPage.qml:1004
+#, kde-format
+msgctxt "@info:status"
+msgid "%1 note"
+msgid_plural "%1 notes"
+msgstr[0] "%1 ta qayd"
+msgstr[1] "%1 ta qayd"
+
+#: qml/NotesPage.qml:1000 qml/NotesPage.qml:1003
+#, kde-format
+msgctxt "@info:status"
+msgid "%1 folder"
+msgid_plural "%1 folders"
+msgstr[0] "%1 ta jild"
+msgstr[1] "%1 ta jild"
+
+#: qml/NotesPage.qml:1006
+#, kde-format
+msgctxt "@info:status"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: qml/NoteStyleMenu.qml:23
+#, kde-format
+msgid "Font Family"
+msgstr "Şrift oilasi"
+
+#: qml/NoteStyleMenu.qml:30
+#, kde-format
+msgid "Sans"
+msgstr "Sans"
+
+#: qml/NoteStyleMenu.qml:35
+#, kde-format
+msgid "Serif"
+msgstr "Serif"
+
+#: qml/NoteStyleMenu.qml:46
+#, kde-format
+msgid "Font Size"
+msgstr "Şrift ölçami"
+
+#: qml/NoteStyleMenu.qml:54
+#, kde-format
+msgid "Small"
+msgstr "Kiçik"
+
+#: qml/NoteStyleMenu.qml:59
+#, kde-format
+msgid "Medium"
+msgstr "Örtaça (Medium)"
+
+#: qml/NoteStyleMenu.qml:64
+#, kde-format
+msgid "Large"
+msgstr "Katta"
+
+#: qml/NoteStyleMenu.qml:82
+#, kde-format
+msgid "Text Width"
+msgstr "Matn kengligi"
+
+#: qml/NoteStyleMenu.qml:90
+#, kde-format
+msgid "Restricted"
+msgstr "Çeklangan"
+
+#: qml/NoteStyleMenu.qml:95
+#, kde-format
+msgid "Full"
+msgstr "Töliq"
+
+#: qml/RichEditPage.qml:239
+#, kde-format
+msgctxt "@title:window"
+msgid "Select an image"
+msgstr "Rasmni tanlang"
+
+#: qml/RichEditPage.qml:242
+#, kde-format
+msgid "Image files (*.jpg *.jpeg *.jxl *.png *.svg *.webp)"
+msgstr "Rasm fayllari (*.jpg *.jpeg *.jxl *.png *.svg *.webp)"
+
+#: qml/RichEditPage.qml:242
+#, kde-format
+msgid "All files (*)"
+msgstr "Barça fayllar (*)"
+
+#: qml/RichEditPage.qml:877
+#, kde-format
+msgctxt "@action:button"
+msgid "Bold"
+msgstr "Qalin (Bold)"
+
+#: qml/RichEditPage.qml:899
+#, kde-format
+msgctxt "@action:button"
+msgid "Italic"
+msgstr "Kursiv (Italic)"
+
+#: qml/RichEditPage.qml:916
+#, kde-format
+msgctxt "@action:button"
+msgid "Strikethrough"
+msgstr "Ustidan çiziş"
+
+#: qml/RichEditPage.qml:936
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase List Level"
+msgstr "Röyxat darajasini oşiriş"
+
+#: qml/RichEditPage.qml:950
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease List Level"
+msgstr "Röyxat darajasini pasaytiriş"
+
+#: qml/RichEditPage.qml:993
+#, kde-format
+msgctxt "@action:button"
+msgid "Unordered list"
+msgstr "Tartiblanmagan röyxat"
+
+#: qml/RichEditPage.qml:1012
+#, kde-format
+msgctxt "@action:button"
+msgid "Ordered list"
+msgstr "Tartiblangan röyxat"
+
+#: qml/RichEditPage.qml:1031
+#, kde-format
+msgctxt "@action:button"
+msgid "Checklist"
+msgstr "Tekşiruv röyxati"
+
+#: qml/RichEditPage.qml:1057
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert link"
+msgstr "Havola kiritiş"
+
+#: qml/RichEditPage.qml:1076
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert note link"
+msgstr "Qayd havolasini kiritiş"
+
+#: qml/RichEditPage.qml:1095
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert image"
+msgstr "Rasm kiritiş"
+
+#: qml/RichEditPage.qml:1112
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert table"
+msgstr "Jadval kiritiş"
+
+#: qml/RichEditPage.qml:1129
+#, kde-format
+msgctxt "@action:button"
+msgid "Insert sketch"
+msgstr "Çizma kiritiş"
+
+#: qml/RichEditPage.qml:1194
+#, kde-format
+msgctxt "@item:inmenu no heading"
+msgid "Paragraph"
+msgstr "Xatboşi"
+
+#: qml/RichEditPage.qml:1205
+#, kde-format
+msgctxt "@item:inmenu heading level 1 (largest)"
+msgid "Heading 1"
+msgstr "1-sarlavha"
+
+#: qml/RichEditPage.qml:1216
+#, kde-format
+msgctxt "@item:inmenu heading level 2"
+msgid "Heading 2"
+msgstr "2-sarlavha"
+
+#: qml/RichEditPage.qml:1227
+#, kde-format
+msgctxt "@item:inmenu heading level 3"
+msgid "Heading 3"
+msgstr "3-sarlavha"
+
+#: qml/RichEditPage.qml:1238
+#, kde-format
+msgctxt "@item:inmenu heading level 4"
+msgid "Heading 4"
+msgstr "4-sarlavha"
+
+#: qml/RichEditPage.qml:1249
+#, kde-format
+msgctxt "@item:inmenu heading level 5"
+msgid "Heading 5"
+msgstr "5-sarlavha"
+
+#: qml/RichEditPage.qml:1260
+#, kde-format
+msgctxt "@item:inmenu heading level 6 (smallest)"
+msgid "Heading 6"
+msgstr "6-sarlavha"
+
+#: qml/RichEditPage.qml:1434
+#, kde-format
+msgid "Format"
+msgstr "Format qiliş"
+
+#: qml/RichEditPage.qml:1443
+#, kde-format
+msgid "Lists"
+msgstr "Röyxatlar"
+
+#: qml/RichEditPage.qml:1452
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#: qml/SketchDialog.qml:293
+#, kde-format
+msgctxt "Tool that removes selected parts of image from canvas"
+msgid "Eraser"
+msgstr "Öçirğiç"
+
+#: qml/SketchDialog.qml:308
+#, kde-format
+msgctxt "Button that clears the canvas"
+msgid "Clear Canvas"
+msgstr "Tuvalni tozalaş"
+
+#: qml/SketchDialog.qml:382
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: qml/SketchDialog.qml:391
+#, kde-format
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/TableDialog.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Insert Table"
+msgstr "Jadval qöyiş"
+
+#: qml/TextFieldContextMenu.qml:229
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: qml/TextFieldContextMenu.qml:244
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Spell Check"
+msgstr "Imloni tekşiriş"
+
+#: qml/TextFieldContextMenu.qml:260
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Note"
+msgstr "Qaydni oçiş"
+
+#: qml/TextFieldContextMenu.qml:260
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Link"
+msgstr "Havolani oçiş"
+
+#: qml/TextFieldContextMenu.qml:279
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: qml/TextFieldContextMenu.qml:293
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: qml/TextFieldContextMenu.qml:308
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Cut"
+msgstr "Kesiş"
+
+#: qml/TextFieldContextMenu.qml:337
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: qml/TextFieldContextMenu.qml:383
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Select All"
+msgstr "Hammasini tanlaş"
+
+#: qml/TocDrawer.qml:132
+#, kde-format
+msgctxt "@title:window"
+msgid "Table of Contents"
+msgstr "Mundarija"
+
+#: qml/TocDrawer.qml:143
+#, kde-format
+msgctxt "@action:button"
+msgid "pin"
+msgstr "qadaş"
+
+#: qml/TocDrawer.qml:235
+#, kde-format
+msgctxt "Is shown instead of the table of contents"
+msgid "No headings found"
+msgstr "Sarlavhalar topilmadi"
+
+#: qml/WelcomePage.qml:22
+#, kde-format
+msgid "Start by creating your first notebook!"
+msgstr "Birinçi daftaringizni yaratişdan boşlang!"
+
+#: settings/MarkNoteGeneralPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "General"
+msgstr "Umumiy"
+
+#: settings/MarkNoteGeneralPage.qml:21
+#, kde-format
+msgid "General theme"
+msgstr "Umumiy mavzu"
+
+#: settings/MarkNoteGeneralPage.qml:28
+#, kde-format
+msgid "Color theme"
+msgstr "Rang mavzusi"
+
+#: settings/MarkNoteGeneralPage.qml:46
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Notes Directory:"
+msgstr "Qaydlar jildi:"
+
+#: settings/MarkNoteGeneralPage.qml:64
+#, kde-format
+msgid "Use transparent editor page"
+msgstr "Şaffof muharrir sahifasidan foydalaniş"
+
+#: settings/MarkNoteGeneralPage.qml:90
+#, kde-format
+msgctxt "@label:slider"
+msgid "Background opacity"
+msgstr "Fon şaffofligi"
+
+#: settings/MarkNoteGeneralPage.qml:95
+#, kde-format
+msgctxt ""
+"@label:slider Current opacity percentage. %1 is the numeric percentage value"
+msgid "%1%"
+msgstr "%1%"
+
+#: settings/MarkNoteGeneralPage.qml:121
+#, kde-format
+msgid "Editor Settings"
+msgstr "Muharrir sozlamalari"
+
+#: settings/MarkNoteGeneralPage.qml:128
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Font family:"
+msgstr "Şrift oilasi:"
+
+#: settings/MarkNoteGeneralPage.qml:152
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Font size:"
+msgstr "Şrift ölçami:"
+
+#: settings/MarkNoteGeneralPage.qml:171
+#, kde-format
+msgid "Use full editor width for the content"
+msgstr "Tarkib uçun töliq muharrir kengligidan foydalaniş"
+
+#: settings/MarkNoteGeneralPage.qml:193
+#, kde-format
+msgctxt "@label:slider"
+msgid "Text Width"
+msgstr "Matn kengligi"
+
+#: settings/MarkNoteGeneralPage.qml:198
+#, kde-format
+msgctxt ""
+"@label:slider Current opacity percentage. %1 is the numeric percentage value"
+msgid "%1 gU"
+msgstr "%1%"
+
+#: settings/MarkNoteSettings.qml:17
+#, kde-format
+msgctxt "@action:button"
+msgid "General"
+msgstr "Umumiy"
+
+#: settings/MarkNoteSettings.qml:26
+#, kde-format
+msgctxt "@action:button"
+msgid "About Marknote"
+msgstr "Marknote haqida"
+
+#: settings/MarkNoteSettings.qml:32
+#, kde-format
+msgctxt "@action:button"
+msgid "About KDE"
+msgstr "KDE haqida"

@@ -1,0 +1,3824 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaidan_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: src/Account.cpp:490
+msgctxt "Connection|"
+msgid "Disconnected"
+msgstr "Uzilgan"
+
+#: src/Account.cpp:492
+msgctxt "Connection|"
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: src/Account.cpp:494
+msgctxt "Connection|"
+msgid "Connected"
+msgstr "Ulangan"
+
+#: src/Account.cpp:505
+msgctxt "Connection|"
+msgid "Invalid username or password."
+msgstr "Foydalanuvçi nomi yoki parol notoğri."
+
+#: src/Account.cpp:507
+msgctxt "Connection|"
+msgid "Cannot connect to the server. Please check your internet connection."
+msgstr "Serverga ulanib bölmayapti. Iltimos, internetga ulanişingizni tekşiring."
+
+#: src/Account.cpp:509
+msgctxt "Connection|"
+msgid "Error while trying to connect securely."
+msgstr "Xavfsiz ulanişga urinişda xatolik."
+
+#: src/Account.cpp:511
+msgctxt "Connection|"
+msgid "The server doesn't support secure connections."
+msgstr "Server xavfsiz ulanişlarni qöllab-quvvatlamaydi."
+
+#: src/Account.cpp:513
+msgctxt "Connection|"
+msgid "Could not connect to the server. Please check your internet connection or your server name."
+msgstr "Serverga ulanib bölmadi. Iltimos, internetga ulanişingizni yoki server nomini tekşiring."
+
+#: src/Account.cpp:515
+msgctxt "Connection|"
+msgid "The server is offline or blocked by a firewall."
+msgstr "Server oflayn yoki xavfsizlik devori (firewall) tomonidan bloklangan."
+
+#: src/Account.cpp:517
+msgctxt "Connection|"
+msgid "Authentication protocol not supported by the server."
+msgstr "Autentifikatsiya protokoli server tomonidan qöllab-quvvatlanmaydi."
+
+#: src/Account.cpp:519
+msgctxt "Connection|"
+msgid "The connection could not be refreshed."
+msgstr "Ulanişni yangilab bölmadi."
+
+#: src/Account.cpp:521
+msgctxt "Connection|"
+msgid "The internet access is not permitted. Please check your system's internet access configuration."
+msgstr "Internetga kirişga ruxsat berilmagan. Iltimos, tizimingizning internetga kiriş konfiguratsiyasini tekşiring."
+
+#: src/Account.cpp:523
+msgctxt "Connection|"
+msgid "This server does not support registration."
+msgstr "Uşbu server röyxatdan ötişni qöllab-quvvatlamaydi."
+
+#: src/Account.cpp:525
+msgctxt "Connection|"
+msgid "Could not log in. Confirm the email message you received first."
+msgstr "Tizimga kirib bölmadi. Avval olgan elektron poçta xabaringizni tasdiqlang."
+
+#: src/Account.cpp:527
+msgctxt "Connection|"
+msgid "Could not connect to the server."
+msgstr "Serverga ulanib bölmadi."
+
+#: src/AccountMigrationController.cpp:66
+msgctxt "AccountMigrationController|"
+msgid "Account could not be migrated: Could not load exported account data"
+msgstr "Hisobni köçirib bölmadi: Eksport qilingan hisob maʼlumotlarini yuklab bölmadi"
+
+#: src/AccountMigrationController.cpp:83
+msgctxt "AccountMigrationController|"
+msgid "Account could not be migrated: You need to be connected"
+msgstr "Hisobni köçirib bölmadi: Ulangan bölişingiz kerak"
+
+#: src/AccountMigrationController.cpp:127
+#, qt-format
+msgctxt "AccountMigrationController|%1 and %3 are account display names; %2 and %4 are chat addresses"
+msgid "Account %1 (%2) migrated to %3 (%4)"
+msgstr "%1 (%2) hisobi %3 (%4) ga köçirildi"
+
+#: src/AuthenticatedEncryptionKeyModel.cpp:78
+msgctxt "AuthenticatedEncryptionKeyModel|"
+msgid "This device"
+msgstr "Uşbu qurilma"
+
+#: src/Blocking.cpp:398
+msgctxt "BlockingModel|"
+msgid "Devices"
+msgstr "Qurilmalar"
+
+#: src/Blocking.cpp:400
+msgctxt "BlockingModel|"
+msgid "Users"
+msgstr "Foydalanuvçilar"
+
+#: src/Blocking.cpp:402
+msgctxt "BlockingModel|"
+msgid "Servers"
+msgstr "Serverlar"
+
+#: src/Blocking.cpp:404
+msgctxt "BlockingModel|"
+msgid "Devices on Servers"
+msgstr "Serverlardagi qurilmalar"
+
+#: src/ChatController.cpp:181
+#, qt-format
+msgctxt "ChatController|%1 is a username"
+msgid "%1 is typing…"
+msgstr "%1 yozmoqda…"
+
+#: src/ChatController.cpp:183
+#, qt-format
+msgctxt "ChatController|%1 is a username"
+msgid "%1 paused typing"
+msgstr "%1 yozişni töxtatdi"
+
+#: src/ChatHintModel.cpp:232
+msgctxt "ChatHintModel|"
+msgid "Your account is disabled - Messages are exchanged once connected"
+msgstr "Hisobingiz öçirilgan — ulanganingizdan söng xabarlar almaşinadi"
+
+#: src/ChatHintModel.cpp:233 src/ChatHintModel.cpp:243
+#: src/ChatHintModel.cpp:291 src/ChatHintModel.cpp:312
+msgctxt "ChatHintModel|"
+msgid "Dismiss"
+msgstr "Yopiş"
+
+#: src/ChatHintModel.cpp:233
+msgctxt "ChatHintModel|"
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: src/ChatHintModel.cpp:235
+msgctxt "ChatHintModel|"
+msgid "Enabling…"
+msgstr "Yoqilmoqda…"
+
+#: src/ChatHintModel.cpp:242
+msgctxt "ChatHintModel|"
+msgid "Could not connect"
+msgstr "Ulanib bölmadi"
+
+#: src/ChatHintModel.cpp:243
+msgctxt "ChatHintModel|"
+msgid "Show error"
+msgstr "Xatolikni körsatiş"
+
+#: src/ChatHintModel.cpp:245
+msgctxt "ChatHintModel|"
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: src/ChatHintModel.cpp:258
+#, qt-format
+msgctxt "ChatHintModel|%1 is an account display name, %2 is appended text that begins with ': ' and is shown if the request has a status message, otherwise it is empty"
+msgid "%1 would like to receive your personal data such as availability, devices and other personal information%2"
+msgstr "%1 sizning mavjudlik, qurilmalar va boşqa şaxsiy maʼlumotlaringiz kabi şaxsiy maʼlumotlaringizni olişni xohlaydi%2"
+
+#: src/ChatHintModel.cpp:265
+#, qt-format
+msgctxt "ChatHintModel|%1 and %3 are account display names, %2 and %4 are account JIDs, %5 is appended text that begins with ': ' and is shown if the request has a status message, otherwise it is empty"
+msgid "Your contact %1 (%2) is %3 (%4) now and would like to receive your personal data such as availability, devices and other personal information again%5"
+msgstr "%1 (%2) kontaktingiz endi %3 (%4) böldi va mavjudlik, qurilmalar hamda boşqa şaxsiy maʼlumotlaringizni yana olişni xohlaydi%5"
+
+#: src/ChatHintModel.cpp:274
+msgctxt "ChatHintModel|"
+msgid "Refuse"
+msgstr "Rad etiş"
+
+#: src/ChatHintModel.cpp:274
+msgctxt "ChatHintModel|"
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: src/ChatHintModel.cpp:276
+msgctxt "ChatHintModel|"
+msgid "Allowing…"
+msgstr "Ruxsat berilmoqda…"
+
+#: src/ChatHintModel.cpp:290
+msgctxt "ChatHintModel|"
+msgid "This group has no users"
+msgstr "Uşbu guruhda foydalanuvçilar yöq"
+
+#: src/ChatHintModel.cpp:291
+msgctxt "ChatHintModel|"
+msgid "Invite contacts"
+msgstr "Kontaktlarni taklif qiliş"
+
+#: src/ChatHintModel.cpp:293
+msgctxt "ChatHintModel|"
+msgid "Opening invitation area"
+msgstr "Taklifnoma sohasi oçilmoqda"
+
+#: src/ChatHintModel.cpp:311
+msgctxt "ChatHintModel|"
+msgid "This group is deleted"
+msgstr "Uşbu guruh öçirilgan"
+
+#: src/ChatHintModel.cpp:312
+msgctxt "ChatHintModel|"
+msgid "Leave"
+msgstr "Tark etiş"
+
+#: src/ChatHintModel.cpp:314
+msgctxt "ChatHintModel|"
+msgid "Leaving group chat"
+msgstr "Guruh suhbatidan çiqilmoqda"
+
+#: src/FileSharingController.cpp:305 src/FileSharingController.cpp:440
+msgctxt "FileSharingController|"
+msgid "Canceled"
+msgstr "Bekor qilindi"
+
+#: src/FileSharingController.cpp:336
+#, qt-format
+msgctxt "FileSharingController|"
+msgid "Could not download file: %1"
+msgstr "Faylni yuklab olib bölmadi: %1"
+
+#: src/FileSharingController.cpp:383
+msgctxt "FileSharingController|"
+msgid "Media sharing support is unknown"
+msgstr "Media ulaşişni qöllab-quvvatlaş nomaʼlum"
+
+#: src/FileSharingController.cpp:386
+msgctxt "FileSharingController|"
+msgid "Media sharing is unsupported"
+msgstr "Media ulaşiş qöllab-quvvatlanmaydi"
+
+#: src/FileSharingController.cpp:509
+#, qt-format
+msgctxt "FileSharingController|%1 is an error message"
+msgid "Could not upload file: %1"
+msgstr "Faylni yuklab bölmadi: %1"
+
+#: src/FileSharingController.cpp:624
+msgctxt "FileSharingController|"
+msgid "Transfer canceled"
+msgstr "Uzatiş bekor qilindi"
+
+#: src/FileSharingController.cpp:630
+#, qt-format
+msgctxt "FileSharingController|%1 is an error message"
+msgid "Transfer failed: %1"
+msgstr "Uzatiş muvaffaqiyatsiz tugadi: %1"
+
+#: src/Globals.h:99
+msgctxt "QObject|"
+msgid "No selection"
+msgstr "Tanlanmagan"
+
+#: src/GroupChatUserModel.cpp:54
+msgctxt "GroupChatUserModel|"
+msgid "Not joined"
+msgstr "Qöşilmagan"
+
+#: src/GroupChatUserModel.cpp:56
+msgctxt "GroupChatUserModel|"
+msgid "Joined"
+msgstr "Qöşilgan"
+
+#: src/GroupChatUserModel.cpp:58
+msgctxt "GroupChatUserModel|As in: 'User has left the group chat'"
+msgid "Left"
+msgstr "Çapga"
+
+#: src/GroupChatUserModel.cpp:60
+msgctxt "GroupChatUserModel|"
+msgid "Banned"
+msgstr "Taqiqlangan"
+
+#: src/ImageProvider.cpp:134
+#, qt-format
+msgctxt "ImageProvider|%1 is the invalid source URL"
+msgid "Could not copy invalid source to clipboard: %1"
+msgstr "Notoğri manbani vaqtinça xotiraga nusxalab bölmadi: %1"
+
+#: src/ImageProvider.cpp:302
+#, qt-format
+msgctxt "ImageProvider|%1 is a file path"
+msgid "Could not generate thumbnail: %1 does not exist"
+msgstr "Miniatyura yaratib bölmadi: %1 mavjud emas"
+
+#: src/ImageProvider.cpp:362
+#, qt-format
+msgctxt "ImageProvider|%1 is an error message"
+msgid "Could not generate QR code: %1"
+msgstr "QR kodni yaratib bölmadi: %1"
+
+#: src/MediaUtils.cpp:318
+msgctxt "MediaUtils|"
+msgid "Audio"
+msgstr "Audio"
+
+#: src/MediaUtils.cpp:320
+msgctxt "MediaUtils|"
+msgid "Document"
+msgstr "Hujjat"
+
+#: src/MediaUtils.cpp:322
+msgctxt "MediaUtils|"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: src/MediaUtils.cpp:324
+msgctxt "MediaUtils|"
+msgid "Image"
+msgstr "Rasm"
+
+#: src/MediaUtils.cpp:326
+msgctxt "MediaUtils|"
+msgid "Video"
+msgstr "Video"
+
+#: src/MediaUtils.cpp:330
+msgctxt "MediaUtils|"
+msgid "File"
+msgstr "Fayl"
+
+#: src/MediaUtils.cpp:339
+msgctxt "MediaUtils|"
+msgid "Take picture"
+msgstr "Rasmga oliş"
+
+#: src/MediaUtils.cpp:341
+msgctxt "MediaUtils|"
+msgid "Record video"
+msgstr "Video yozib oliş"
+
+#: src/MediaUtils.cpp:343
+msgctxt "MediaUtils|"
+msgid "Record voice"
+msgstr "Ovoz yozib oliş"
+
+#: src/MediaUtils.cpp:345
+msgctxt "MediaUtils|"
+msgid "Send location"
+msgstr "Joylaşuvni yuboriş"
+
+#: src/MediaUtils.cpp:383
+msgctxt "MediaUtils|"
+msgid "Choose file"
+msgstr "Faylni tanlang"
+
+#: src/MediaUtils.cpp:385
+msgctxt "MediaUtils|"
+msgid "Choose image"
+msgstr "Rasm tanlaş"
+
+#: src/MediaUtils.cpp:387
+msgctxt "MediaUtils|"
+msgid "Choose video"
+msgstr "Video tanlaş"
+
+#: src/MediaUtils.cpp:389
+msgctxt "MediaUtils|"
+msgid "Choose audio file"
+msgstr "Audio faylni tanlaş"
+
+#: src/MediaUtils.cpp:391
+msgctxt "MediaUtils|"
+msgid "Choose document"
+msgstr "Hujjat tanlaş"
+
+#: src/MediaUtils.cpp:413
+msgctxt "MediaUtils|"
+msgid "All files"
+msgstr "Barça fayllar"
+
+#: src/MediaUtils.cpp:415
+msgctxt "MediaUtils|"
+msgid "Images"
+msgstr "Rasmlar"
+
+#: src/MediaUtils.cpp:417
+msgctxt "MediaUtils|"
+msgid "Videos"
+msgstr "Videolar"
+
+#: src/MediaUtils.cpp:419
+msgctxt "MediaUtils|"
+msgid "Audio files"
+msgstr "Audio fayllar"
+
+#: src/MediaUtils.cpp:421
+msgctxt "MediaUtils|"
+msgid "Documents"
+msgstr "Hujjatlar"
+
+#: src/MediaUtils.cpp:446
+#, qt-format
+msgctxt "MediaUtils|%1 is a human-readable filter name, %2 the actual filter pattern"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/Message.cpp:140
+msgctxt "QObject|"
+msgid "No information"
+msgstr "Maʼlumot yöq"
+
+#: src/Message.cpp:372
+msgctxt "Message|"
+msgid "Spoiler"
+msgstr "Spoyler"
+
+#: src/Message.cpp:382
+msgctxt "Message|"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: src/Message.cpp:479
+#, qt-format
+msgctxt "Message|%1 is the group JID"
+msgid "Invitation to group %1"
+msgstr "%1 guruhiga taklifnoma"
+
+#: src/MessageComposition.cpp:252
+msgctxt "MessageComposition|"
+msgid "Message correction was not successful"
+msgstr "Xabarni tuzatiş muvaffaqiyatli bölmadi"
+
+#: src/MessageComposition.cpp:526
+msgctxt "FileSelectionModel|"
+msgid "Unknown size"
+msgstr "Nomalum ölçam"
+
+#: src/MessageComposition.cpp:562
+#, qt-format
+msgctxt "FileSelectionModel|"
+msgid "Voice message cannot be sent because it is larger than %2"
+msgstr "Ovozli xabar %2 dan katta bölgani sababli yuborib bölmaydi"
+
+#: src/MessageComposition.cpp:595
+#, qt-format
+msgctxt "FileSelectionModel|%1 is a filename, %2 is a human-readable storage amount (e.g. 5 MB)"
+msgid "'%1' cannot be sent because it is larger than %2"
+msgstr "\"%1\" ni %2 dan katta bölgani sababli yuborib bölmaydi"
+
+#: src/MessageController.cpp:261
+msgctxt "MessageController|"
+msgid "Message could not be sent"
+msgstr "Xabarni yuborib bölmadi"
+
+#: src/MessageController.cpp:265
+msgctxt "MessageController|"
+msgid "Message could not be sent."
+msgstr "Xabarni yuborib bölmadi."
+
+#: src/MessageController.cpp:611
+#, qt-format
+msgctxt "MessageController|%1 is the name of an encryption method"
+msgid "This message is encrypted with %1 but could not be decrypted"
+msgstr "Bu xabar %1 bilan şifrlangan, lekin şifrdan çiqarib bölmadi"
+
+#: src/MessageController.cpp:1051
+#, qt-format
+msgctxt "MessageController|%1 is an error message"
+msgid "Reaction could not be sent: %1"
+msgstr "Reaksiyani yuborib bölmadi: %1"
+
+#: src/MessageController.cpp:1184
+msgctxt "MessageController|"
+msgid "Too old to be removed for everyone"
+msgstr "Hamma uçun olib taşlaşga juda eski"
+
+#: src/MessageController.cpp:1206
+msgctxt "MessageController|"
+msgid "This person attempted to retract a message. But it is not supported by your app."
+msgstr "Uşbu şaxs xabarni qaytarib olişga urindi. Biroq ilovangiz buni qöllab-quvvatlamaydi."
+
+#: src/MessageController.cpp:1228
+#, qt-format
+msgctxt "MessageController|%1 is an error message"
+msgid "Message could not be removed: %1"
+msgstr "Xabarni olib taşlab bölmadi: %1"
+
+#: src/MessageModel.cpp:308
+msgctxt "MessageModel|"
+msgid "Removal pending"
+msgstr "Olib taşlaş kutilmoqda"
+
+#: src/MessageModel.cpp:310
+msgctxt "MessageModel|"
+msgid "Removal failed"
+msgstr "Olib taşlaş muvaffaqiyatsiz tugadi"
+
+#: src/MessageModel.cpp:317
+msgctxt "MessageModel|"
+msgid "Pending"
+msgstr "Kutilmoqda"
+
+#: src/MessageModel.cpp:319
+msgctxt "MessageModel|"
+msgid "Sent"
+msgstr "Yuborilgan"
+
+#: src/MessageModel.cpp:321
+msgctxt "MessageModel|"
+msgid "Delivered"
+msgstr "Yetkazildi"
+
+#: src/MessageModel.cpp:323
+msgctxt "MessageModel|"
+msgid "Error"
+msgstr "Xato"
+
+#: src/MessageModel.cpp:629 src/MessageModel.cpp:726
+#, qt-format
+msgctxt "MessageModel|%1 is an error message"
+msgid "Reaction could not be sent: %1"
+msgstr "Reaksiyani yuborib bölmadi: %1"
+
+#: src/MessageModel.cpp:811
+#, qt-format
+msgctxt "MessageModel|%1 is an error message"
+msgid "Reactions could not be sent: %1"
+msgstr "Reaksiyalarni yuborib bölmadi: %1"
+
+#: src/MessageModel.cpp:1395
+msgctxt "MessageModel|"
+msgid "Today"
+msgstr "Bugun"
+
+#: src/MessageModel.cpp:1398
+msgctxt "MessageModel|"
+msgid "Yesterday"
+msgstr "Keça"
+
+#: src/MixController.cpp:103
+msgctxt "MixController|"
+msgid "The group already exists"
+msgstr "Guruh allaqaçon mavjud"
+
+#: src/MixController.cpp:124
+#, qt-format
+msgctxt "MixController|%1 is a channel JID, %2 an error message"
+msgid "Whether %1 is public could not be determined: %2"
+msgstr "%1 ommaviy ekanligini aniqlab bölmadi: %2"
+
+#: src/MixController.cpp:138
+#, qt-format
+msgctxt "MixController|%1 is a channel JID, %2 an error message"
+msgid "Could not retrieve information of group %1: %2"
+msgstr "%1 guruhi maʼlumotlarini olib bölmadi: %2"
+
+#: src/MixController.cpp:150 src/MixController.cpp:159
+#, qt-format
+msgctxt "MixController|%1 is the old channel JID, %2 is an error message"
+msgid "Could not rename group %1: %2"
+msgstr "%1 guruhi nomini özgartirib bölmadi: %2"
+
+#: src/MixController.cpp:179
+msgctxt "MixController|"
+msgid "The group does not exist"
+msgstr "Guruh mavjud emas"
+
+#: src/MixController.cpp:182
+msgctxt "MixController|"
+msgid "You aren't allowed to join the group"
+msgstr "Sizga guruhga qöşilişga ruxsat berilmagan"
+
+#: src/MixController.cpp:236 src/MixController.cpp:243
+#, qt-format
+msgctxt "MixController|%1 is a contact JID, %2 a channel JID, %3 an error message"
+msgid "%1 could not be invited to %2: %3"
+msgstr "%1 ni %2 ga taklif qilib bölmadi: %3"
+
+#: src/MixController.cpp:271
+#, qt-format
+msgctxt "MixController|%1 is a channel JID, %2 an error message"
+msgid "Nodes of %1 could not be retrieved: %2"
+msgstr "%1 tugunlarini olib bölmadi: %2"
+
+#: src/MixController.cpp:279
+#, qt-format
+msgctxt "MixController|%1 is a channel JID, %2 an error message"
+msgid "Allowed users of %1 could not be retrieved: %2"
+msgstr "%1 ning ruxsat etilgan foydalanuvçilarini olib bölmadi: %2"
+
+#: src/MixController.cpp:294
+#, qt-format
+msgctxt "MixController|%1 is a channel JID, %2 an error message"
+msgid "Banned users of %1 could not be retrieved: %2"
+msgstr "%1 ning taqiqlangan foydalanuvçilarini olib bölmadi: %2"
+
+#: src/MixController.cpp:310
+#, qt-format
+msgctxt "MixController|%1 is a channel JID, %2 an error message"
+msgid "Joined users of %1 could not be retrieved: %2"
+msgstr "%1 ga qöşilgan foydalanuvçilarni olib bölmadi: %2"
+
+#: src/MixController.cpp:325
+#, qt-format
+msgctxt "MixController|%1 is a user JID, %2 a channel JID, %3 an error message"
+msgid "%1 could not be banned from %2: %3"
+msgstr "%1 ni %2 dan taqiqlab bölmadi: %3"
+
+#: src/MixController.cpp:370
+msgctxt "MixController|"
+msgid "You aren't allowed to delete the group"
+msgstr "Sizga guruhni öçirişga ruxsat berilmagan"
+
+#: src/NotificationController.cpp:102
+#, qt-format
+msgctxt "NotificationController|"
+msgid "Incoming call from %1"
+msgstr "%1 dan kiruvçi qönğiroq"
+
+#: src/NotificationController.cpp:104
+#, qt-format
+msgctxt "NotificationController|"
+msgid "Incoming video call from %1"
+msgstr "%1 dan kiruvçi video qönğiroq"
+
+#: src/NotificationController.cpp:120
+msgctxt "NotificationController|"
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: src/NotificationController.cpp:127
+msgctxt "NotificationController|"
+msgid "Reject"
+msgstr "Rad etiş"
+
+#: src/NotificationController.cpp:314 src/NotificationController.cpp:376
+msgctxt "NotificationController|"
+msgid "Open"
+msgstr "Oçiş"
+
+#: src/NotificationController.cpp:318
+msgctxt "NotificationController|"
+msgid "Mark as read"
+msgstr "Öqilgan deb belgilaş"
+
+#: src/NotificationController.cpp:322
+msgctxt "NotificationController|"
+msgid "Reply"
+msgstr "Javob beriş"
+
+#: src/NotificationController.cpp:323
+msgctxt "NotificationController|"
+msgid "Reply…"
+msgstr "Javob beriş…"
+
+#: src/NotificationController.cpp:361
+msgctxt "NotificationController|"
+msgid "Requests to receive your personal data"
+msgstr "Şaxsiy maʼlumotlaringizni oliş sörovlari"
+
+#: src/OmemoController.cpp:107
+msgctxt "OmemoController|"
+msgid "End-to-end encryption via OMEMO 2 could not be set up"
+msgstr "OMEMO 2 orqali uçdan-uçga şifrlaşni sozlab bölmadi"
+
+#: src/PresenceCache.cpp:36
+msgctxt "QObject|"
+msgid "Available"
+msgstr "Mavjud"
+
+#: src/PresenceCache.cpp:38
+msgctxt "QObject|"
+msgid "Free for chat"
+msgstr "Suhbatga tayyor"
+
+#: src/PresenceCache.cpp:40
+msgctxt "QObject|"
+msgid "Away"
+msgstr "Uzoqda"
+
+#: src/PresenceCache.cpp:42
+msgctxt "QObject|"
+msgid "Do not disturb"
+msgstr "Bezovta qilinmasin"
+
+#: src/PresenceCache.cpp:44
+msgctxt "QObject|"
+msgid "Away for longer"
+msgstr "Uzoq vaqtga uzoqda"
+
+#: src/PresenceCache.cpp:46
+msgctxt "QObject|"
+msgid "Offline"
+msgstr "Oflayn"
+
+#: src/ProviderModel.cpp:75
+msgctxt "ProviderModel|"
+msgid "Custom provider"
+msgstr "Maxsus provayder"
+
+#. Unlimited file size for uploading
+#. ----------
+#. Deletion of message history stored on provider
+#: src/ProviderModel.cpp:116 src/ProviderModel.cpp:132
+msgctxt "ProviderModel|"
+msgid "Unlimited"
+msgstr "Çeksiz"
+
+#. Number of days for which message history is stored on the provider
+#: src/ProviderModel.cpp:135
+#, qt-format
+msgctxt "ProviderModel|"
+msgid "%n day(s)"
+msgid_plural "%n day(s)"
+msgstr[0] "%n kun"
+msgstr[1] "%n kun"
+
+#: src/qml/AboutDialog.qml:13
+msgctxt "AboutDialog|"
+msgid "About Kaidan"
+msgstr "Kaidan haqida"
+
+#: src/qml/AboutPage.qml:12
+msgctxt "AboutPage|"
+msgid "About Kaidan"
+msgstr "Kaidan haqida"
+
+#: src/qml/CallPage.qml:18
+msgctxt "CallPage|"
+msgid "Call"
+msgstr "Qönğiroq qiliş"
+
+#: src/qml/CallPage.qml:63
+msgctxt "CallPage|"
+msgid "Quit call"
+msgstr "Qönğiroqdan çiqiş"
+
+#: src/qml/ChatPage.qml:122
+msgctxt "ChatPage|"
+msgid "Open audio call"
+msgstr "Audio qönğiroqni oçiş"
+
+#: src/qml/ChatPage.qml:122
+msgctxt "ChatPage|"
+msgid "Start audio call"
+msgstr "Audio qönğiroqni boşlaş"
+
+#: src/qml/ChatPage.qml:145
+msgctxt "ChatPage|"
+msgid "Open video call"
+msgstr "Video qönğiroqni oçiş"
+
+#: src/qml/ChatPage.qml:145
+msgctxt "ChatPage|"
+msgid "Start video call"
+msgstr "Video qönğiroqni boşlaş"
+
+#: src/qml/ChatPage.qml:168
+msgctxt "ChatPage|"
+msgid "Search upwards"
+msgstr "Yuqoriga qarab qidiriş"
+
+#: src/qml/ChatPage.qml:179
+msgctxt "ChatPage|"
+msgid "Search downwards"
+msgstr "Pastga qarab qidiriş"
+
+#: src/qml/ChatPage.qml:191
+msgctxt "ChatPage|"
+msgid "Quit search"
+msgstr "Qidiruvdan çiqiş"
+
+#: src/qml/ChatPage.qml:191
+msgctxt "ChatPage|"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: src/qml/ChatPage.qml:598
+msgctxt "ChatPage|"
+msgid "Cancel forwarding"
+msgstr "Yönaştirişni bekor qiliş"
+
+#: src/qml/ChatPage.qml:612
+msgctxt "ChatPage|"
+msgid "Select a chat to forward the message"
+msgstr "Xabarni yönaştiriş uçun suhbatni tanlang"
+
+#: src/qml/ChatPage.qml:660
+msgctxt "ChatPage|"
+msgid "Drop files to be sent"
+msgstr "Yuboriş uçun fayllarni taşlang"
+
+#: src/qml/details/AccountDetailsContent.qml:21
+#, qt-format
+msgctxt "AccountDetailsContent|%1 is a size limit, e.g. 5 MB"
+msgid "You can share media up to %1."
+msgstr "%1 gaça bölgan mediani ulaşişingiz mumkin."
+
+#: src/qml/details/AccountDetailsContent.qml:25
+#: src/qml/details/AccountDetailsContent.qml:266
+#: src/qml/details/AccountDetailsContent.qml:289
+msgctxt "AccountDetailsContent|"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: src/qml/details/AccountDetailsContent.qml:29
+#: src/qml/details/AccountDetailsContent.qml:270
+msgctxt "AccountDetailsContent|"
+msgid "If personal data is shared"
+msgstr "Agar şaxsiy maʼlumotlar ulaşilsa"
+
+#: src/qml/details/AccountDetailsContent.qml:33
+#: src/qml/details/AccountDetailsContent.qml:274
+#: src/qml/details/AccountDetailsContent.qml:297
+msgctxt "AccountDetailsContent|"
+msgid "Always"
+msgstr "Har doim"
+
+#: src/qml/details/AccountDetailsContent.qml:63
+msgctxt "AccountDetailsContent|"
+msgid "Empty"
+msgstr "Böş"
+
+#: src/qml/details/AccountDetailsContent.qml:83
+msgctxt "AccountDetailsContent|"
+msgid "Set value"
+msgstr "Qiymat belgilaş"
+
+#: src/qml/details/AccountDetailsContent.qml:129
+msgctxt "AccountDetailsContent|"
+msgid "Encryption"
+msgstr "Şifrlaş"
+
+#: src/qml/details/AccountDetailsContent.qml:133
+msgctxt "AccountDetailsContent|"
+msgid "OMEMO 2"
+msgstr "OMEMO 2"
+
+#: src/qml/details/AccountDetailsContent.qml:134
+msgctxt "AccountDetailsContent|"
+msgid "End-to-end encryption with OMEMO 2 ensures that nobody else than you and your chat partners can read or modify the data you exchange."
+msgstr "OMEMO 2 bilan uçdan-uçga şifrlaş siz va suhbatdoşlaringizdan taşqari heç kim siz almaşadigan maʼlumotlarni öqiy olmasligi yoki özgartira olmasligini taʼminlaydi."
+
+#: src/qml/details/AccountDetailsContent.qml:191
+msgctxt "AccountDetailsContent|"
+msgid "Change label…"
+msgstr "Yorliqni özgartiriş…"
+
+#: src/qml/details/AccountDetailsContent.qml:219
+msgctxt "AccountDetailsContent|"
+msgid "Remove label"
+msgstr "Yorliqni olib taşlaş"
+
+#: src/qml/details/AccountDetailsContent.qml:231
+#: src/qml/details/AccountDetailsContent.qml:236
+msgctxt "AccountDetailsContent|"
+msgid "Share this account's chat address via QR code"
+msgstr "Uşbu hisobning suhbat manzilini QR kod orqali ulaşiş"
+
+#: src/qml/details/AccountDetailsContent.qml:240
+msgctxt "AccountDetailsContent|"
+msgid "Share this account's chat address via text"
+msgstr "Uşbu hisobning suhbat manzilini matn orqali ulaşiş"
+
+#: src/qml/details/AccountDetailsContent.qml:243
+msgctxt "AccountDetailsContent|"
+msgid "Account address copied to clipboard"
+msgstr "Hisob manzili vaqtinça xotiraga nusxalandi"
+
+#: src/qml/details/AccountDetailsContent.qml:247
+msgctxt "AccountDetailsContent|"
+msgid "Share this account's chat address via a web page with usage help"
+msgstr "Uşbu hisobning suhbat manzilini foydalaniş yordami bölgan veb-sahifa orqali ulaşiş"
+
+#: src/qml/details/AccountDetailsContent.qml:258
+msgctxt "AccountDetailsContent|"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: src/qml/details/AccountDetailsContent.qml:262
+msgctxt "AccountDetailsContent|"
+msgid "Incoming contact messages"
+msgstr "Kontaktdan keluvçi xabarlar"
+
+#: src/qml/details/AccountDetailsContent.qml:263
+msgctxt "AccountDetailsContent|"
+msgid "Show notification and play sound on message arrival from a contact"
+msgstr "Kontaktdan xabar kelganda bildirişnoma körsatiş va tovuş ijro etiş"
+
+#: src/qml/details/AccountDetailsContent.qml:285
+msgctxt "AccountDetailsContent|"
+msgid "Incoming group messages"
+msgstr "Guruhdan keluvçi xabarlar"
+
+#: src/qml/details/AccountDetailsContent.qml:286
+msgctxt "AccountDetailsContent|"
+msgid "Show notification and play sound on message arrival from a group"
+msgstr "Guruhdan xabar kelganda bildirişnoma körsatiş va tovuş ijro etiş"
+
+#: src/qml/details/AccountDetailsContent.qml:293
+msgctxt "AccountDetailsContent|"
+msgid "On mention"
+msgstr "Zikr qilinganda"
+
+#: src/qml/details/AccountDetailsContent.qml:310
+msgctxt "AccountDetailsContent|"
+msgid "Locations"
+msgstr "Joylaşuvlar"
+
+#: src/qml/details/AccountDetailsContent.qml:314
+msgctxt "AccountDetailsContent|"
+msgid "For displaying locations in Kaidan, online data from the third party provider OpenStreetMap is used. The data is downloaded from it after submitting the location."
+msgstr "Kaidan da joylaşuvlarni körsatiş uçun uçinçi tomon provayderi OpenStreetMap ning onlayn maʼlumotlaridan foydalaniladi. Maʼlumotlar joylaşuv yuborilgandan söng undan yuklab olinadi."
+
+#: src/qml/details/AccountDetailsContent.qml:319
+msgctxt "AccountDetailsContent|"
+msgid "Location map previews"
+msgstr "Joylaşuv xaritasi oldindan körişlari"
+
+#: src/qml/details/AccountDetailsContent.qml:320
+msgctxt "AccountDetailsContent|"
+msgid "Display previews of locations"
+msgstr "Joylaşuvlarning oldindan körişlarini körsatiş"
+
+#: src/qml/details/AccountDetailsContent.qml:328
+msgctxt "AccountDetailsContent|"
+msgid "Opening locations"
+msgstr "Joylaşuvlarni oçiş"
+
+#: src/qml/details/AccountDetailsContent.qml:329
+msgctxt "AccountDetailsContent|"
+msgid "How to open locations"
+msgstr "Joylaşuvlarni qanday oçiş"
+
+#: src/qml/details/AccountDetailsContent.qml:332
+msgctxt "AccountDetailsContent|"
+msgid "System default"
+msgstr "Tizim standarti"
+
+#: src/qml/details/AccountDetailsContent.qml:336
+msgctxt "AccountDetailsContent|"
+msgid "Kaidan"
+msgstr "Kaidan"
+
+#: src/qml/details/AccountDetailsContent.qml:340
+msgctxt "AccountDetailsContent|"
+msgid "Web"
+msgstr "Veb"
+
+#: src/qml/details/AccountDetailsContent.qml:364
+msgctxt "AccountDetailsContent|"
+msgid "Provider"
+msgstr "Provayder"
+
+#: src/qml/details/AccountDetailsContent.qml:368
+msgctxt "AccountDetailsContent|"
+msgid "Visit website"
+msgstr "Veb-saytga ötiş"
+
+#: src/qml/details/AccountDetailsContent.qml:369
+msgctxt "AccountDetailsContent|"
+msgid "Open your provider's website in a web browser"
+msgstr "Provayderingiz veb-saytini veb-brauzerda oçiş"
+
+#: src/qml/details/AccountDetailsContent.qml:375
+msgctxt "AccountDetailsContent|"
+msgid "Copy website address"
+msgstr "Veb-sayt manzilini nusxalaş"
+
+#: src/qml/details/AccountDetailsContent.qml:376
+msgctxt "AccountDetailsContent|"
+msgid "Copy your provider's web address to the clipboard"
+msgstr "Provayderingiz veb-manzilini vaqtinça xotiraga nusxalaş"
+
+#: src/qml/details/AccountDetailsContent.qml:380
+msgctxt "AccountDetailsContent|"
+msgid "Website address copied to clipboard"
+msgstr "Veb-sayt manzili vaqtinça xotiraga nusxalandi"
+
+#: src/qml/details/AccountDetailsContent.qml:386
+msgctxt "AccountDetailsContent|"
+msgid "Open support chat"
+msgstr "Qöllab-quvvatlaş suhbatini oçiş"
+
+#: src/qml/details/AccountDetailsContent.qml:387
+msgctxt "AccountDetailsContent|"
+msgid "Start chat with your provider's support contact"
+msgstr "Provayderingizning qöllab-quvvatlaş kontakti bilan suhbat boşlaş"
+
+#: src/qml/details/AccountDetailsContent.qml:394
+msgctxt "AccountDetailsContent|"
+msgid "Support"
+msgstr "Qöllab-quvvatlaş"
+
+#: src/qml/details/AccountDetailsContent.qml:409
+#, qt-format
+msgctxt "AccountDetailsContent|as in 'get help'"
+msgid "Support %1"
+msgstr "%1 qöllab-quvvatlaş xizmati"
+
+#: src/qml/details/AccountDetailsContent.qml:427
+msgctxt "AccountDetailsContent|"
+msgid "Open support group"
+msgstr "Qöllab-quvvatlaş guruhini oçiş"
+
+#: src/qml/details/AccountDetailsContent.qml:428
+msgctxt "AccountDetailsContent|"
+msgid "Join your provider's public support group"
+msgstr "Provayderingizning ommaviy qöllab-quvvatlaş guruhiga qöşiliş"
+
+#: src/qml/details/AccountDetailsContent.qml:443
+#, qt-format
+msgctxt "AccountDetailsContent|as in 'get help'"
+msgid "Group Support %1"
+msgstr "%1 guruh qöllab-quvvatlaş xizmati"
+
+#: src/qml/details/AccountDetailsContent.qml:457
+msgctxt "AccountDetailsContent|"
+msgid "Blocked Chat Addresses"
+msgstr "Bloklangan suhbat manzillari"
+
+#: src/qml/details/AccountDetailsContent.qml:461
+msgctxt "AccountDetailsContent|"
+msgid "Block a specific user (e.g., user@example.org) or all users of the same server (e.g., example.org)"
+msgstr "Muayyan foydalanuvçini (masalan, user@example.org) yoki bir xil serverdagi barça foydalanuvçilarni (masalan, example.org) bloklaş"
+
+#: src/qml/details/AccountDetailsContent.qml:488
+msgctxt "AccountDetailsContent|"
+msgid "You must be connected to block or unblock chat addresses"
+msgstr "Suhbat manzillarini bloklaş yoki blokdan çiqariş uçun ulangan bölişingiz kerak"
+
+#: src/qml/details/AccountDetailsContent.qml:496
+msgctxt "AccountDetailsContent|"
+msgid "user@example.org"
+msgstr "foydalanuvçi@example.org"
+
+#: src/qml/details/AccountDetailsContent.qml:511
+msgctxt "AccountDetailsContent|"
+msgid "Block chat address"
+msgstr "Suhbat manzilini bloklaş"
+
+#: src/qml/details/AccountDetailsContent.qml:569
+msgctxt "AccountDetailsContent|"
+msgid "Change chat address…"
+msgstr "Suhbat manzilini özgartiriş…"
+
+#: src/qml/details/AccountDetailsContent.qml:597
+msgctxt "AccountDetailsContent|"
+msgid "Unblock"
+msgstr "Blokdan çiqariş"
+
+#: src/qml/details/AccountDetailsContent.qml:617
+msgctxt "AccountDetailsContent|"
+msgid "Notes"
+msgstr "Eslatmalar"
+
+#: src/qml/details/AccountDetailsContent.qml:623
+msgctxt "AccountDetailsContent|"
+msgid "Add chat for notes"
+msgstr "Qaydlar uçun suhbat qöşiş"
+
+#: src/qml/details/AccountDetailsContent.qml:624
+msgctxt "AccountDetailsContent|"
+msgid "Adding notes chat…"
+msgstr "Qaydlar suhbati qöşilmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:625
+msgctxt "AccountDetailsContent|"
+msgid "Add a chat for synchronizing your notes across all your devices"
+msgstr "Qaydlaringizni barça qurilmalaringizda sinxronlaş uçun suhbat qöşiş"
+
+#: src/qml/details/AccountDetailsContent.qml:638
+msgctxt "AccountDetailsContent|"
+msgid "The notes chat could not be added to your contact list because your server does not support that"
+msgstr "Serveringiz buni qöllab-quvvatlamagani sababli qaydlar suhbatini kontaktlar röyxatingizga qöşib bölmadi"
+
+#: src/qml/details/AccountDetailsContent.qml:673
+msgctxt "AccountDetailsContent|"
+msgid "Password Change"
+msgstr "Parolni özgartiriş"
+
+#: src/qml/details/AccountDetailsContent.qml:677
+msgctxt "AccountDetailsContent|"
+msgid "Change your password. You need to enter the new password on all your other devices!"
+msgstr "Parolingizni özgartiring. Yangi parolni barça boşqa qurilmalaringizga ham kiritişingiz kerak!"
+
+#: src/qml/details/AccountDetailsContent.qml:682
+msgctxt "AccountDetailsContent|"
+msgid "Current password"
+msgstr "Joriy parol"
+
+#: src/qml/details/AccountDetailsContent.qml:683
+msgctxt "AccountDetailsContent|"
+msgid "Enter your current password"
+msgstr "Joriy parolingizni kiriting"
+
+#: src/qml/details/AccountDetailsContent.qml:699
+msgctxt "AccountDetailsContent|"
+msgid "New password"
+msgstr "Yangi parol"
+
+#: src/qml/details/AccountDetailsContent.qml:699
+#: src/qml/details/AccountDetailsContent.qml:953
+msgctxt "AccountDetailsContent|"
+msgid "Password"
+msgstr "Parol"
+
+#: src/qml/details/AccountDetailsContent.qml:700
+msgctxt "AccountDetailsContent|"
+msgid "Enter your new password"
+msgstr "Yangi parolingizni kiriting"
+
+#: src/qml/details/AccountDetailsContent.qml:702
+msgctxt "AccountDetailsContent|"
+msgid "Enter a different password to change it"
+msgstr "Özgartiriş uçun başqa parol kiriting"
+
+#: src/qml/details/AccountDetailsContent.qml:721
+msgctxt "AccountDetailsContent|"
+msgid "Change password"
+msgstr "Parolni özgartiriş"
+
+#: src/qml/details/AccountDetailsContent.qml:757
+#, qt-format
+msgctxt "AccountDetailsContent|%1 is an error message"
+msgid "Failed to change password: %1"
+msgstr "Parolni özgartirib bölmadi: %1"
+
+#: src/qml/details/AccountDetailsContent.qml:763
+msgctxt "AccountDetailsContent|"
+msgid "Password changed successfully"
+msgstr "Parol muvaffaqiyatli özgartirildi"
+
+#: src/qml/details/AccountDetailsContent.qml:786
+msgctxt "AccountDetailsContent|"
+msgid "Password Visibility"
+msgstr "Parol körinuvçanligi"
+
+#: src/qml/details/AccountDetailsContent.qml:790
+msgctxt "AccountDetailsContent|"
+msgid "Configure this device to not expose your password for changing it or switching to another device. If you want to change your password or use your account on another device later, <b>consider storing the password somewhere else. This cannot be undone!</b>"
+msgstr "Uşbu qurilmani parolingizni özgartiriş yoki boşqa qurilmaga ötiş uçun oşkor qilmaydigan qilib sozlang. Agar keyinroq parolingizni özgartirmoqçi yoki hisobingizdan boşqa qurilmada foydalanmoqçi bölsangiz, <b>parolni boşqa biror joyda saqlaşni öylab köring. Buni ortga qaytarib bölmaydi!</b>"
+
+#: src/qml/details/AccountDetailsContent.qml:796
+msgctxt "AccountDetailsContent|"
+msgid "Don't show password as text"
+msgstr "Parolni matn sifatida körsatmaslik"
+
+#: src/qml/details/AccountDetailsContent.qml:797
+msgctxt "AccountDetailsContent|"
+msgid "Allow to add additional devices using the login QR code but never show the password"
+msgstr "Kiriş QR kodi yordamida qöşimça qurilmalarni qöşişga ruxsat beriş, lekin parolni heç qaçon körsatmaslik"
+
+#: src/qml/details/AccountDetailsContent.qml:804
+msgctxt "AccountDetailsContent|"
+msgid "Removing password from text…"
+msgstr "Parol matndan olib taşlanmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:810
+msgctxt "AccountDetailsContent|"
+msgid "Don't expose password in any way"
+msgstr "Parolni heç qanday tarzda oşkor qilmaslik"
+
+#: src/qml/details/AccountDetailsContent.qml:811
+msgctxt "AccountDetailsContent|"
+msgid "Neither allow to add additional devices using the login QR code nor show the password"
+msgstr "Na kiriş QR kodi yordamida qöşimça qurilmalarni qöşişga ruxsat beriş, na parolni körsatiş"
+
+#: src/qml/details/AccountDetailsContent.qml:818
+msgctxt "AccountDetailsContent|"
+msgid "Removing password from text and QR code…"
+msgstr "Parol matndan va QR koddan olib taşlanmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:827
+msgctxt "AccountDetailsContent|"
+msgid "Connection"
+msgstr "Ulaniş"
+
+#: src/qml/details/AccountDetailsContent.qml:831
+msgctxt "AccountDetailsContent|"
+msgid "Configure the hostname and port to connect to (empty fields for default values)"
+msgstr "Ulaniş uçun xost nomi va portni sozlang (standart qiymatlar uçun boş maydonlar)"
+
+#: src/qml/details/AccountDetailsContent.qml:859
+msgctxt "AccountDetailsContent|"
+msgid "Apply changes"
+msgstr "Özgarişlarni qöllaş"
+
+#: src/qml/details/AccountDetailsContent.qml:860
+msgctxt "AccountDetailsContent|"
+msgid "Applying changes…"
+msgstr "Özgarişlar qöllanmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:890
+#, qt-format
+msgctxt "AccountDetailsContent|%1 is an error message"
+msgid "Connection settings could not be changed: %1"
+msgstr "Ulaniş sozlamalarini özgartirib bölmadi: %1"
+
+#: src/qml/details/AccountDetailsContent.qml:903
+msgctxt "AccountDetailsContent|"
+msgid "Connection settings changed"
+msgstr "Ulaniş sozlamalari özgartirildi"
+
+#: src/qml/details/AccountDetailsContent.qml:913
+msgctxt "AccountDetailsContent|"
+msgid "Switch Device"
+msgstr "Qurilmani almaştiriş"
+
+#: src/qml/details/AccountDetailsContent.qml:917
+msgctxt "AccountDetailsContent|"
+msgid "Never show the information in this section to anyone else. It would allow unlimited access to your account!"
+msgstr "Uşbu bölimdagi maʼlumotlarni heç qaçon başqa heç kimga körsatmang. Bu hisobingizga çeksiz kiriş imkonini beradi!"
+
+#: src/qml/details/AccountDetailsContent.qml:923
+msgctxt "AccountDetailsContent|"
+msgid "Show login QR code"
+msgstr "Kiriş QR kodini körsatiş"
+
+#: src/qml/details/AccountDetailsContent.qml:924
+msgctxt "AccountDetailsContent|"
+msgid "Scan the QR code by another device to log in on it"
+msgstr "Unda tizimga kiriş uçun QR kodni boşqa qurilma bilan skanerlang"
+
+#: src/qml/details/AccountDetailsContent.qml:940
+msgctxt "AccountDetailsContent|"
+msgid "Show credentials"
+msgstr "Hisob maʼlumotlarini körsatiş"
+
+#: src/qml/details/AccountDetailsContent.qml:941
+msgctxt "AccountDetailsContent|"
+msgid "Enter the credentials in another device to log in on it"
+msgstr "Unda tizimga kiriş uçun hisob maʼlumotlarini boşqa qurilmaga kiriting"
+
+#: src/qml/details/AccountDetailsContent.qml:947
+msgctxt "AccountDetailsContent|"
+msgid "Chat address"
+msgstr "Suhbat manzili"
+
+#: src/qml/details/AccountDetailsContent.qml:964
+msgctxt "AccountDetailsContent|"
+msgid "Migration"
+msgstr "Migratsiya"
+
+#: src/qml/details/AccountDetailsContent.qml:969
+msgctxt "AccountDetailsContent|"
+msgid "Migrate account"
+msgstr "Hisobni köçiriş"
+
+#: src/qml/details/AccountDetailsContent.qml:970
+msgctxt "AccountDetailsContent|"
+msgid "Preparing account migration…"
+msgstr "Hisob migratsiyasi tayyorlanmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:972
+msgctxt "AccountDetailsContent|"
+msgid "This may take a while"
+msgstr "Bu biroz vaqt olişi mumkin"
+
+#: src/qml/details/AccountDetailsContent.qml:972
+msgctxt "AccountDetailsContent|"
+msgid "Migrate account data (except chat history) to another account. Your current account will be removed from this app. Back up your credentials and chat history if needed!"
+msgstr "Hisob maʼlumotlarini (suhbat tarixidan taşqari) boşqa hisobga köçiriş. Joriy hisobingiz uşbu ilovadan olib taşlanadi. Agar kerak bölsa, hisob maʼlumotlaringiz va suhbat tarixingizning zaxira nusxasini yarating!"
+
+#: src/qml/details/AccountDetailsContent.qml:993
+msgctxt "AccountDetailsContent|"
+msgid "Removal"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/AccountDetailsContent.qml:999
+msgctxt "AccountDetailsContent|"
+msgid "Remove from Kaidan"
+msgstr "Kaidan dan olib taşlaş"
+
+#: src/qml/details/AccountDetailsContent.qml:1000
+msgctxt "AccountDetailsContent|"
+msgid "Remove account from this app. Back up your credentials and chat history if needed!"
+msgstr "Hisobni uşbu ilovadan olib taşlaş. Agar kerak bölsa, hisob maʼlumotlaringiz va suhbat tarixingizning zaxira nusxasini yarating!"
+
+#: src/qml/details/AccountDetailsContent.qml:1008
+msgctxt "AccountDetailsContent|"
+msgid "Removing account…"
+msgstr "Hisob olib taşlanmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:1015
+msgctxt "AccountDetailsContent|"
+msgid "Delete completely"
+msgstr "Butunlay öçiriş"
+
+#: src/qml/details/AccountDetailsContent.qml:1016
+msgctxt "AccountDetailsContent|"
+msgid "Delete account from provider. You will not be able to use your account again!"
+msgstr "Hisobni provayderdan öçiriş. Hisobingizdan boşqa foydalana olmaysiz!"
+
+#: src/qml/details/AccountDetailsContent.qml:1024
+msgctxt "AccountDetailsContent|"
+msgid "Deleting account…"
+msgstr "Hisob öçirilmoqda…"
+
+#: src/qml/details/AccountDetailsContent.qml:1031
+#, qt-format
+msgctxt "AccountDetailsContent|%1 is an error message"
+msgid "Your account could not be deleted from the server. Therefore, it was also not removed from this app: %1"
+msgstr "Hisobingizni serverdan öçirib bölmadi. Şuning uçun u uşbu ilovadan ham olib taşlanmadi: %1"
+
+#: src/qml/details/AccountDetailsDialog.qml:13
+msgctxt "AccountDetailsDialog|"
+msgid "Account Details"
+msgstr "Hisob tafsilotlari"
+
+#: src/qml/details/AccountDetailsHeader.qml:18
+msgctxt "AccountDetailsHeader|"
+msgid "Change your profile image"
+msgstr "Profil rasmingizni özgartiring"
+
+#: src/qml/details/AccountDetailsPage.qml:12
+msgctxt "AccountDetailsPage|"
+msgid "Account Details"
+msgstr "Hisob tafsilotlari"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:35
+#: src/qml/details/AccountKeyAuthenticationButton.qml:40
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "Verify your own devices to encrypt for them"
+msgstr "Ular uçun şifrlaş maqsadida öz qurilmalaringizni tasdiqlang"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:38
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "Verify own unknown devices to encrypt for them"
+msgstr "Ular uçun şifrlaş maqsadida öz nomaʼlum qurilmalaringizni tasdiqlang"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:42
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "Verify your own devices for maximum security"
+msgstr "Maksimal xavfsizlik uçun öz qurilmalaringizni tasdiqlang"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:44
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "Verify own unknown devices or let your other devices verify this device"
+msgstr "Öz nomaʼlum qurilmalaringizni tasdiqlang yoki boşqa qurilmalaringizga uşbu qurilmani tasdiqlaşga ruxsat bering"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:50
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "You have no other trusted device to encrypt for"
+msgstr "Şifrlaş uçun boşqa işonçli qurilmangiz yöq"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:52
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "You have other devices that do not use OMEMO 2"
+msgstr "Sizda OMEMO 2 dan foydalanmaydigan boşqa qurilmalar bor"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:54
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "You have no known other device using OMEMO 2"
+msgstr "Sizda OMEMO 2 dan foydalanadigan maʼlum boşqa qurilma yöq"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:56
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "You have other devices that need to be verified to encrypt for them"
+msgstr "Sizda ular uçun şifrlaş maqsadida tasdiqlanişi kerak bölgan boşqa qurilmalar bor"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:58
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "You have other devices that are not verified"
+msgstr "Sizda tasdiqlanmagan boşqa qurilmalar bor"
+
+#: src/qml/details/AccountKeyAuthenticationButton.qml:60
+msgctxt "AccountKeyAuthenticationButton|"
+msgid "All your other known devices are verified"
+msgstr "Barça boşqa maʼlum qurilmalaringiz tasdiqlangan"
+
+#: src/qml/details/AvatarChangePage.qml:23
+msgctxt "AvatarChangePage|"
+msgid "Change profile image"
+msgstr "Profil rasmini özgartiriş"
+
+#: src/qml/details/AvatarChangePage.qml:91
+msgctxt "AvatarChangePage|"
+msgid "Open image…"
+msgstr "Rasmni oçiş…"
+
+#: src/qml/details/AvatarChangePage.qml:102
+msgctxt "AvatarChangePage|"
+msgid "Remove current profile image"
+msgstr "Joriy profil rasmini olib taşlaş"
+
+#: src/qml/details/AvatarChangePage.qml:108
+msgctxt "AvatarChangePage|"
+msgid "Save selection"
+msgstr "Tanlovni saqlaş"
+
+#: src/qml/details/ContactDetailsContent.qml:52
+msgctxt "ContactDetailsContent|"
+msgid "Encryption"
+msgstr "Şifrlaş"
+
+#: src/qml/details/ContactDetailsContent.qml:56
+msgctxt "ContactDetailsContent|"
+msgid "OMEMO 2"
+msgstr "OMEMO 2"
+
+#: src/qml/details/ContactDetailsContent.qml:57
+msgctxt "ContactDetailsContent|"
+msgid "End-to-end encryption with OMEMO 2 ensures that nobody else than you and your chat partners can read or modify the data you exchange."
+msgstr "OMEMO 2 bilan uçdan-uçga şifrlaş siz va suhbatdoşlaringizdan taşqari heç kim siz almaşadigan maʼlumotlarni öqiy olmasligi yoki özgartira olmasligini taʼminlaydi."
+
+#: src/qml/details/ContactDetailsContent.qml:77
+#: src/qml/details/ContactDetailsContent.qml:82
+msgctxt "ContactDetailsContent|"
+msgid "Share this contact's chat address via QR code"
+msgstr "Uşbu kontaktning suhbat manzilini QR kod orqali ulaşiş"
+
+#: src/qml/details/ContactDetailsContent.qml:86
+msgctxt "ContactDetailsContent|"
+msgid "Share this contact's chat address via text"
+msgstr "Uşbu kontaktning suhbat manzilini matn orqali ulaşiş"
+
+#: src/qml/details/ContactDetailsContent.qml:89
+msgctxt "ContactDetailsContent|"
+msgid "Contact copied to clipboard"
+msgstr "Kontakt vaqtinça xotiraga nusxalandi"
+
+#: src/qml/details/ContactDetailsContent.qml:93
+msgctxt "ContactDetailsContent|"
+msgid "Share this contact's chat address via a web page with usage help"
+msgstr "Uşbu kontaktning suhbat manzilini foydalaniş yordami bölgan veb-sahifa orqali ulaşiş"
+
+#: src/qml/details/ContactDetailsContent.qml:104
+msgctxt "ContactDetailsContent|"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: src/qml/details/ContactDetailsContent.qml:108
+msgctxt "ContactDetailsContent|"
+msgid "Incoming messages"
+msgstr "Kiruvçi xabarlar"
+
+#: src/qml/details/ContactDetailsContent.qml:109
+msgctxt "ContactDetailsContent|"
+msgid "Show notification and play sound on message arrival"
+msgstr "Xabar kelganda bildirişnoma körsatiş va tovuş ijro etiş"
+
+#: src/qml/details/ContactDetailsContent.qml:112
+msgctxt "ContactDetailsContent|"
+msgid "Account default"
+msgstr "Hisob standarti"
+
+#: src/qml/details/ContactDetailsContent.qml:116
+msgctxt "ContactDetailsContent|"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: src/qml/details/ContactDetailsContent.qml:120
+msgctxt "ContactDetailsContent|"
+msgid "Always"
+msgstr "Har doim"
+
+#: src/qml/details/ContactDetailsContent.qml:133
+msgctxt "ContactDetailsContent|"
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+#: src/qml/details/ContactDetailsContent.qml:137
+msgctxt "ContactDetailsContent|"
+msgid "Request personal data"
+msgstr "Şaxsiy maʼlumotlarni söraş"
+
+#: src/qml/details/ContactDetailsContent.qml:138
+msgctxt "ContactDetailsContent|"
+msgid "Ask your contact to share the availability, devices and other personal information"
+msgstr "Kontaktingizdan mavjudlik, qurilmalar va boşqa şaxsiy maʼlumotlarni ulaşişini söraş"
+
+#: src/qml/details/ContactDetailsContent.qml:144
+msgctxt "ContactDetailsContent|"
+msgid "Cancel personal data sharing"
+msgstr "Şaxsiy maʼlumotlarni ulaşişni bekor qiliş"
+
+#: src/qml/details/ContactDetailsContent.qml:145
+msgctxt "ContactDetailsContent|"
+msgid "Stop sharing your availability, devices and other personal information"
+msgstr "Mavjudlik, qurilmalar va boşqa şaxsiy maʼlumotlaringizni ulaşişni töxtatiş"
+
+#: src/qml/details/ContactDetailsContent.qml:151
+msgctxt "ContactDetailsContent|"
+msgid "Send typing notifications"
+msgstr "Yozayotganlik bildirişnomalarini yuboriş"
+
+#: src/qml/details/ContactDetailsContent.qml:152
+msgctxt "ContactDetailsContent|"
+msgid "Indicate when you are typing"
+msgstr "Yozayotganingizni körsatiş"
+
+#: src/qml/details/ContactDetailsContent.qml:158
+msgctxt "ContactDetailsContent|"
+msgid "Send read notifications"
+msgstr "Öqilganlik bildirişnomalarini yuboriş"
+
+#: src/qml/details/ContactDetailsContent.qml:159
+msgctxt "ContactDetailsContent|"
+msgid "Indicate which messages you have read"
+msgstr "Qaysi xabarlarni öqiganingizni körsatiş"
+
+#: src/qml/details/ContactDetailsContent.qml:170
+msgctxt "ContactDetailsContent|"
+msgid "Unblock"
+msgstr "Blokdan çiqariş"
+
+#: src/qml/details/ContactDetailsContent.qml:173
+#: src/qml/details/ContactDetailsContent.qml:193
+msgctxt "ContactDetailsContent|"
+msgid "Block and report"
+msgstr "Bloklaş va şikoyat qiliş"
+
+#: src/qml/details/ContactDetailsContent.qml:173
+#: src/qml/details/ContactDetailsContent.qml:193
+msgctxt "ContactDetailsContent|"
+msgid "Block"
+msgstr "Blok"
+
+#: src/qml/details/ContactDetailsContent.qml:177
+msgctxt "ContactDetailsContent|"
+msgid "Unblock this contact"
+msgstr "Uşbu kontaktni blokdan çiqariş"
+
+#: src/qml/details/ContactDetailsContent.qml:180
+msgctxt "ContactDetailsContent|"
+msgid "Block and (optionally) report this contact"
+msgstr "Uşbu kontaktni bloklaş va (ixtiyoriy) şikoyat qiliş"
+
+#: src/qml/details/ContactDetailsContent.qml:180
+msgctxt "ContactDetailsContent|"
+msgid "Block this contact"
+msgstr "Uşbu kontaktni bloklaş"
+
+#: src/qml/details/ContactDetailsContent.qml:217
+msgctxt "ContactDetailsContent|"
+msgid "Removal"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/ContactDetailsContent.qml:222
+msgctxt "ContactDetailsContent|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/ContactDetailsContent.qml:223
+msgctxt "ContactDetailsContent|"
+msgid "Remove contact and complete chat history"
+msgstr "Kontaktni va töliq suhbat tarixini olib taşlaş"
+
+#: src/qml/details/ContactDetailsContent.qml:231
+msgctxt "ContactDetailsContent|"
+msgid "Removing contact…"
+msgstr "Kontakt olib taşlanmoqda…"
+
+#: src/qml/details/ContactDetailsDialog.qml:12
+msgctxt "ContactDetailsDialog|"
+msgid "Contact Details"
+msgstr "Kontakt tafsilotlari"
+
+#: src/qml/details/ContactDetailsPage.qml:10
+msgctxt "ContactDetailsPage|"
+msgid "Contact Details"
+msgstr "Kontakt tafsilotlari"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:9
+#: src/qml/details/ContactKeyAuthenticationButton.qml:13
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Verify your contact's devices to encrypt for them"
+msgstr "Ular uçun şifrlaş maqsadida kontaktingizning qurilmalarini tasdiqlang"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:11
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Verify your contact's unknown devices to encrypt for them"
+msgstr "Ular uçun şifrlaş maqsadida kontaktingizning nomaʼlum qurilmalarini tasdiqlang"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:15
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Verify your contact's devices for maximum security"
+msgstr "Maksimal xavfsizlik uçun kontaktingizning qurilmalarini tasdiqlang"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:17
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Verify your contact's unknown devices or let your contact verify this device"
+msgstr "Kontaktingizning nomaʼlum qurilmalarini tasdiqlang yoki kontaktingizga uşbu qurilmani tasdiqlaşga ruxsat bering"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:23
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Your contact has no trusted device to encrypt for"
+msgstr "Kontaktingizda şifrlaş uçun işonçli qurilma yöq"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:25
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Your contact has no known device using OMEMO 2"
+msgstr "Kontaktingizda OMEMO 2 dan foydalanadigan maʼlum qurilma yöq"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:27
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Your contact has devices that need to be verified to encrypt for them"
+msgstr "Kontaktingizda ular uçun şifrlaş maqsadida tasdiqlanişi kerak bölgan qurilmalar bor"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:29
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "Your contact has devices that are not verified"
+msgstr "Kontaktingizda tasdiqlanmagan qurilmalar bor"
+
+#: src/qml/details/ContactKeyAuthenticationButton.qml:31
+msgctxt "ContactKeyAuthenticationButton|"
+msgid "All your contact's known devices are verified"
+msgstr "Kontaktingizning barça maʼlum qurilmalari tasdiqlangan"
+
+#: src/qml/details/DetailsContent.qml:56
+msgctxt "DetailsContent|"
+msgid "Media"
+msgstr "Media"
+
+#: src/qml/details/DetailsContent.qml:66
+msgctxt "DetailsContent|"
+msgid "Automatic downloads"
+msgstr "Avtomatik yuklab olişlar"
+
+#: src/qml/details/DetailsContent.qml:67
+msgctxt "DetailsContent|"
+msgid "Download media automatically"
+msgstr "Mediani avtomatik yuklab oliş"
+
+#: src/qml/details/DetailsContent.qml:106
+msgctxt "DetailsContent|"
+msgid "Profile"
+msgstr "Profil"
+
+#: src/qml/details/DetailsContent.qml:136
+msgctxt "DetailsContent|"
+msgid "Labels"
+msgstr "Yorliqlar"
+
+#: src/qml/details/DetailsContent.qml:155
+msgctxt "DetailsContent|"
+msgid "Sharing"
+msgstr "Ulaşiş"
+
+#: src/qml/details/DetailsContent.qml:160
+msgctxt "DetailsContent|"
+msgid "Show QR code"
+msgstr "QR kodni körsatiş"
+
+#: src/qml/details/DetailsContent.qml:174
+msgctxt "DetailsContent|"
+msgid "Copy QR code"
+msgstr "QR kodni nusxalaş"
+
+#: src/qml/details/DetailsContent.qml:176
+msgctxt "DetailsContent|"
+msgid "QR code copied to clipboard"
+msgstr "QR kod vaqtinça xotiraga nusxalandi"
+
+#: src/qml/details/DetailsContent.qml:181
+msgctxt "DetailsContent|"
+msgid "Copy chat address"
+msgstr "Suhbat manzilini nusxalaş"
+
+#: src/qml/details/DetailsContent.qml:187
+msgctxt "DetailsContent|"
+msgid "Copy invitation link"
+msgstr "Taklifnoma havolasini nusxalaş"
+
+#: src/qml/details/DetailsContent.qml:189
+msgctxt "DetailsContent|"
+msgid "Invitation link copied to clipboard"
+msgstr "Taklifnoma havolasi vaqtinça xotiraga nusxalandi"
+
+#: src/qml/details/DetailsHeader.qml:87
+msgctxt "DetailsHeader|"
+msgid "Change name…"
+msgstr "Nomini özgartiriş…"
+
+#: src/qml/details/GroupChatDetailsContent.qml:27
+msgctxt "GroupChatDetailsContent|"
+msgid "Invite"
+msgstr "Taklif qiliş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:64
+msgctxt "GroupChatDetailsContent|"
+msgid "Invite selected contacts"
+msgstr "Tanlangan kontaktlarni taklif qiliş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:120
+msgctxt "GroupChatDetailsContent|"
+msgid "Select at least one contact"
+msgstr "Kamida bitta kontaktni tanlang"
+
+#: src/qml/details/GroupChatDetailsContent.qml:132
+msgctxt "GroupChatDetailsContent|"
+msgid "Participants"
+msgstr "Iştirokçilar"
+
+#: src/qml/details/GroupChatDetailsContent.qml:136
+msgctxt "GroupChatDetailsContent|"
+msgid "Allow a user (e.g., user@example.org) or all users of the same server (e.g., example.org) to participate"
+msgstr "Bir foydalanuvçiga (masalan, user@example.org) yoki bir xil serverning barça foydalanuvçilariga (masalan, example.org) qatnaşişga ruxsat beriş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:158
+msgctxt "GroupChatDetailsContent|"
+msgid "You must be connected to change the participants"
+msgstr "Iştirokçilarni özgartiriş uçun ulangan bölişingiz kerak"
+
+#: src/qml/details/GroupChatDetailsContent.qml:206
+msgctxt "GroupChatDetailsContent|"
+msgid "Encryption"
+msgstr "Şifrlaş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:210
+msgctxt "GroupChatDetailsContent|"
+msgid "OMEMO 2"
+msgstr "OMEMO 2"
+
+#: src/qml/details/GroupChatDetailsContent.qml:211
+msgctxt "GroupChatDetailsContent|"
+msgid "End-to-end encryption with OMEMO 2 ensures that nobody else than you and your chat partners can read or modify the data you exchange."
+msgstr "OMEMO 2 bilan uçdan-uçga şifrlaş siz va suhbatdoşlaringizdan taşqari heç kim siz almaşadigan maʼlumotlarni öqiy olmasligi yoki özgartira olmasligini taʼminlaydi."
+
+#: src/qml/details/GroupChatDetailsContent.qml:277
+#: src/qml/details/GroupChatDetailsContent.qml:282
+msgctxt "GroupChatDetailsContent|"
+msgid "Share this group's chat address via QR code"
+msgstr "Uşbu guruhning suhbat manzilini QR kod orqali ulaşiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:286
+msgctxt "GroupChatDetailsContent|"
+msgid "Share this group's chat address via text"
+msgstr "Uşbu guruhning suhbat manzilini matn orqali ulaşiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:289
+msgctxt "GroupChatDetailsContent|"
+msgid "Group address copied to clipboard"
+msgstr "Guruh manzili vaqtinça xotiraga nusxalandi"
+
+#: src/qml/details/GroupChatDetailsContent.qml:293
+msgctxt "GroupChatDetailsContent|"
+msgid "Share this group's chat address via a web page with usage help"
+msgstr "Uşbu guruhning suhbat manzilini foydalaniş yordami bölgan veb-sahifa orqali ulaşiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:299
+msgctxt "GroupChatDetailsContent|"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: src/qml/details/GroupChatDetailsContent.qml:303
+msgctxt "GroupChatDetailsContent|"
+msgid "Incoming messages"
+msgstr "Kiruvçi xabarlar"
+
+#: src/qml/details/GroupChatDetailsContent.qml:304
+msgctxt "GroupChatDetailsContent|"
+msgid "Show notification and play sound on message arrival"
+msgstr "Xabar kelganda bildirişnoma körsatiş va tovuş ijro etiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:307
+msgctxt "GroupChatDetailsContent|"
+msgid "Account default"
+msgstr "Hisob standarti"
+
+#: src/qml/details/GroupChatDetailsContent.qml:311
+msgctxt "GroupChatDetailsContent|"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: src/qml/details/GroupChatDetailsContent.qml:315
+msgctxt "GroupChatDetailsContent|"
+msgid "On mention"
+msgstr "Zikr qilinganda"
+
+#: src/qml/details/GroupChatDetailsContent.qml:319
+msgctxt "GroupChatDetailsContent|"
+msgid "Always"
+msgstr "Har doim"
+
+#: src/qml/details/GroupChatDetailsContent.qml:332
+msgctxt "GroupChatDetailsContent|"
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+#: src/qml/details/GroupChatDetailsContent.qml:336
+msgctxt "GroupChatDetailsContent|"
+msgid "Send typing notifications"
+msgstr "Yozayotganlik bildirişnomalarini yuboriş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:337
+msgctxt "GroupChatDetailsContent|"
+msgid "Indicate when you are typing"
+msgstr "Yozayotganingizni körsatiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:343
+msgctxt "GroupChatDetailsContent|"
+msgid "Send read notifications"
+msgstr "Öqilganlik bildirişnomalarini yuboriş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:344
+msgctxt "GroupChatDetailsContent|"
+msgid "Indicate which messages you have read"
+msgstr "Qaysi xabarlarni öqiganingizni körsatiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:356
+msgctxt "GroupChatDetailsContent|"
+msgid "Leaving & Deletion"
+msgstr "Tark etiş va öçiriş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:362
+msgctxt "GroupChatDetailsContent|"
+msgid "Leave"
+msgstr "Tark etiş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:363
+msgctxt "GroupChatDetailsContent|"
+msgid "Leave group and remove complete chat history"
+msgstr "Guruhni tark etiş va töliq suhbat tarixini olib taşlaş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:372
+msgctxt "GroupChatDetailsContent|"
+msgid "Leaving group chat…"
+msgstr "Guruh suhbatidan çiqilmoqda…"
+
+#: src/qml/details/GroupChatDetailsContent.qml:378
+#, qt-format
+msgctxt "GroupChatDetailsContent|%1 is a group JID, %2 is either empty or ': ' followed by an error message"
+msgid "The group %1 could not be left%2"
+msgstr "%1 guruhini tark etib bölmadi%2"
+
+#: src/qml/details/GroupChatDetailsContent.qml:386
+msgctxt "GroupChatDetailsContent|"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: src/qml/details/GroupChatDetailsContent.qml:387
+msgctxt "GroupChatDetailsContent|"
+msgid "Delete group. Nobody will be able to join the group again!"
+msgstr "Guruhni öçiriş. Heç kim guruhga qayta qöşila olmaydi!"
+
+#: src/qml/details/GroupChatDetailsContent.qml:396
+msgctxt "GroupChatDetailsContent|"
+msgid "Deleting group chat…"
+msgstr "Guruh suhbati öçirilmoqda…"
+
+#: src/qml/details/GroupChatDetailsContent.qml:402
+#, qt-format
+msgctxt "GroupChatDetailsContent|%1 is a group JID, %2 is either empty or ': ' followed by an error message"
+msgid "The group %1 could not be deleted%2"
+msgstr "%1 guruhini öçirib bölmadi%2"
+
+#: src/qml/details/GroupChatDetailsDialog.qml:12
+msgctxt "GroupChatDetailsDialog|"
+msgid "Group Details"
+msgstr "Guruh tafsilotlari"
+
+#: src/qml/details/GroupChatDetailsHeader.qml:13
+msgctxt "GroupChatDetailsHeader|"
+msgid "Public Group Chat"
+msgstr "Ommaviy guruh suhbati"
+
+#: src/qml/details/GroupChatDetailsHeader.qml:13
+msgctxt "GroupChatDetailsHeader|"
+msgid "Private Group Chat"
+msgstr "Şaxsiy guruh suhbati"
+
+#: src/qml/details/GroupChatDetailsHeader.qml:16
+msgctxt "GroupChatDetailsHeader|"
+msgid "Deleted"
+msgstr "Öçirilgan"
+
+#: src/qml/details/GroupChatDetailsPage.qml:10
+msgctxt "GroupChatDetailsPage|"
+msgid "Group Details"
+msgstr "Guruh tafsilotlari"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:9
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:13
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "Verify the participants' devices to encrypt for them"
+msgstr "Ular uçun şifrlaş maqsadida iştirokçilarning qurilmalarini tasdiqlang"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:11
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "Verify the participants' unknown devices to encrypt for them"
+msgstr "Ular uçun şifrlaş maqsadida iştirokçilarning nomaʼlum qurilmalarini tasdiqlang"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:15
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "Verify the participants' devices for maximum security"
+msgstr "Maksimal xavfsizlik uçun iştirokçilarning qurilmalarini tasdiqlang"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:17
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "Verify the participants' unknown devices or let the participants verify this device"
+msgstr "Iştirokçilarning nomaʼlum qurilmalarini tasdiqlang yoki iştirokçilarga uşbu qurilmani tasdiqlaşga ruxsat bering"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:23
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "No participant has a trusted device to encrypt for"
+msgstr "Birorta ham iştirokçida şifrlaş uçun işonçli qurilma yöq"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:25
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "No participant has a known device using OMEMO 2"
+msgstr "Birorta ham iştirokçida OMEMO 2 dan foydalanadigan maʼlum qurilma yöq"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:27
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "Some participants have devices that need to be verified to encrypt for them"
+msgstr "Baʼzi iştirokçilarda ular uçun şifrlaş maqsadida tasdiqlanişi kerak bölgan qurilmalar bor"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:29
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "Some participants have devices that are not verified"
+msgstr "Baʼzi iştirokçilarda tasdiqlanmagan qurilmalar bor"
+
+#: src/qml/details/GroupChatUserKeyAuthenticationButton.qml:31
+msgctxt "GroupChatUserKeyAuthenticationButton|"
+msgid "All participants' known devices are verified"
+msgstr "Barça iştirokçilarning maʼlum qurilmalari tasdiqlangan"
+
+#: src/qml/details/MediaOverview.qml:67
+msgctxt "MediaOverview|"
+msgid "Images"
+msgstr "Rasmlar"
+
+#: src/qml/details/MediaOverview.qml:77
+msgctxt "MediaOverview|"
+msgid "Videos"
+msgstr "Videolar"
+
+#: src/qml/details/MediaOverview.qml:87
+msgctxt "MediaOverview|"
+msgid "Other"
+msgstr "Boşqa"
+
+#: src/qml/details/MediaOverview.qml:163
+msgctxt "MediaOverview|%Ln is the number of selected files, %L1 the total number"
+msgid "%Ln/%L1 selected"
+msgid_plural "%Ln/%L1 selected"
+msgstr[0] "%Ln/%L1 tanlandi"
+msgstr[1] "%Ln/%L1 tanlandi"
+
+#: src/qml/details/MediaOverview.qml:246
+#, qt-format
+msgctxt "MediaOverview|%1 is an error message"
+msgid ""
+"Not all files could be deleted:\n"
+"%1"
+msgstr ""
+"Barça fayllarni öçirib bölmadi:\n"
+"%1"
+
+#: src/qml/details/NotesChatDetailsContent.qml:22
+msgctxt "NotesChatDetailsContent|"
+msgid "Encryption"
+msgstr "Şifrlaş"
+
+#: src/qml/details/NotesChatDetailsContent.qml:26
+msgctxt "NotesChatDetailsContent|"
+msgid "OMEMO 2"
+msgstr "OMEMO 2"
+
+#: src/qml/details/NotesChatDetailsContent.qml:27
+msgctxt "NotesChatDetailsContent|"
+msgid "End-to-end encryption with OMEMO 2 ensures that nobody else than you can read or modify the data that is synchronized across your devices."
+msgstr "OMEMO 2 bilan uçdan-uçga şifrlaş sizdan taşqari heç kim qurilmalaringiz orasida sinxronlanadigan maʼlumotlarni öqiy olmasligi yoki özgartira olmasligini taʼminlaydi."
+
+#: src/qml/details/NotesChatDetailsContent.qml:49
+msgctxt "NotesChatDetailsContent|"
+msgid "Removal"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/NotesChatDetailsContent.qml:54
+msgctxt "NotesChatDetailsContent|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/NotesChatDetailsContent.qml:55
+msgctxt "NotesChatDetailsContent|"
+msgid "Remove notes chat and complete chat history"
+msgstr "Qaydlar suhbatini va töliq suhbat tarixini olib taşlaş"
+
+#: src/qml/details/NotesChatDetailsContent.qml:63
+msgctxt "NotesChatDetailsContent|"
+msgid "Removing notes chat…"
+msgstr "Qaydlar suhbati olib taşlanmoqda…"
+
+#: src/qml/details/NotesChatDetailsDialog.qml:10
+msgctxt "NotesChatDetailsDialog|"
+msgid "Notes Details"
+msgstr "Qaydlar tafsilotlari"
+
+#: src/qml/details/NotesChatDetailsHeader.qml:8
+msgctxt "NotesChatDetailsHeader|"
+msgid "Messages in this chat are synchronized as notes across all your devices"
+msgstr "Uşbu suhbatdagi xabarlar barça qurilmalaringizda qaydlar sifatida sinxronlanadi"
+
+#: src/qml/details/NotesChatDetailsPage.qml:9
+msgctxt "NotesChatDetailsPage|"
+msgid "Notes Details"
+msgstr "Qaydlar tafsilotlari"
+
+#: src/qml/details/ProviderChatDetailsContent.qml:25
+msgctxt "ProviderChatDetailsContent|"
+msgid "Removal"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/ProviderChatDetailsContent.qml:30
+msgctxt "ProviderChatDetailsContent|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/qml/details/ProviderChatDetailsContent.qml:31
+msgctxt "ProviderChatDetailsContent|"
+msgid "Remove provider chat and complete chat history"
+msgstr "Provayder suhbatini va töliq suhbat tarixini olib taşlaş"
+
+#: src/qml/details/ProviderChatDetailsContent.qml:39
+msgctxt "ProviderChatDetailsContent|"
+msgid "Removing provider chat…"
+msgstr "Provayder suhbati olib taşlanmoqda…"
+
+#: src/qml/details/ProviderChatDetailsDialog.qml:9
+msgctxt "ProviderChatDetailsDialog|"
+msgid "Provider Details"
+msgstr "Provayder tafsilotlari"
+
+#: src/qml/details/ProviderChatDetailsHeader.qml:8
+msgctxt "ProviderChatDetailsHeader|"
+msgid "Messages in this chat are from your service provider"
+msgstr "Uşbu suhbatdagi xabarlar xizmat provayderingizdan keladi"
+
+#: src/qml/details/ProviderChatDetailsPage.qml:9
+msgctxt "ProviderChatDetailsPage|"
+msgid "Provider Details"
+msgstr "Provayder tafsilotlari"
+
+#: src/qml/details/RosterItemDetailsContent.qml:25
+msgctxt "RosterItemDetailsContent|"
+msgid "Account default"
+msgstr "Hisob standarti"
+
+#: src/qml/details/RosterItemDetailsContent.qml:29
+msgctxt "RosterItemDetailsContent|"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: src/qml/details/RosterItemDetailsContent.qml:33
+msgctxt "RosterItemDetailsContent|"
+msgid "Always"
+msgstr "Har doim"
+
+#: src/qml/details/RosterItemDetailsContent.qml:65
+msgctxt "RosterItemDetailsContent|"
+msgid "New label"
+msgstr "Yangi yorliq"
+
+#: src/qml/details/RosterItemDetailsContent.qml:79
+msgctxt "RosterItemDetailsContent|"
+msgid "Add label"
+msgstr "Yorliq qöşiş"
+
+#: src/qml/details/RosterItemDetailsHeader.qml:21
+msgctxt "RosterItemDetailsHeader|"
+msgid "Maximize avatar"
+msgstr "Avatarni kattalaştiriş"
+
+#: src/qml/details/UserDevicesArea.qml:26
+msgctxt "UserDevicesArea|"
+msgid "Connected Devices"
+msgstr "Ulangan qurilmalar"
+
+#: src/qml/elements/AboutContent.qml:17
+msgctxt "AboutContent|"
+msgid "Visit website"
+msgstr "Veb-saytga ötiş"
+
+#: src/qml/elements/AboutContent.qml:18
+msgctxt "AboutContent|"
+msgid "Open Kaidan's website in a web browser"
+msgstr "Kaidan ning veb-saytini veb-brauzerda oçiş"
+
+#: src/qml/elements/AboutContent.qml:24
+msgctxt "AboutContent|"
+msgid "Follow on Mastodon"
+msgstr "Mastodon da kuzatiş"
+
+#: src/qml/elements/AboutContent.qml:25
+msgctxt "AboutContent|"
+msgid "Open Kaidan's Mastodon page in a web browser"
+msgstr "Kaidan ning Mastodon sahifasini veb-brauzerda oçiş"
+
+#: src/qml/elements/AboutContent.qml:31
+msgctxt "AboutContent|"
+msgid "Donate"
+msgstr "Xayriya qiliş"
+
+#: src/qml/elements/AboutContent.qml:32
+msgctxt "AboutContent|"
+msgid "Support Kaidan's development and infrastructure by a donation"
+msgstr "Kaidan rivoji va infratuzilmasini xayriya orqali qöllab-quvvatlaş"
+
+#: src/qml/elements/AboutContent.qml:38
+msgctxt "AboutContent|"
+msgid "Report problems"
+msgstr "Muammolar haqida xabar beriş"
+
+#: src/qml/elements/AboutContent.qml:39
+msgctxt "AboutContent|"
+msgid "Report issues with Kaidan to the developers"
+msgstr "Kaidan dagi muammolar haqida işlab çiquvçilarga xabar beriş"
+
+#: src/qml/elements/AboutContent.qml:45
+msgctxt "AboutContent|"
+msgid "View source code"
+msgstr "Manba kodini köriş"
+
+#: src/qml/elements/AboutContent.qml:46
+msgctxt "AboutContent|"
+msgid "View Kaidan's source code online and contribute to the project"
+msgstr "Kaidan ning manba kodini onlayn köriş va loyihaga hissa qöşiş"
+
+#: src/qml/elements/AboutHeader.qml:40
+msgctxt "AboutHeader|"
+msgid "Modern chat app for every device"
+msgstr "Har bir qurilma uçun zamonaviy suhbat ilovasi"
+
+#: src/qml/elements/AccountKeyAuthenticationPage.qml:23
+msgctxt "AccountKeyAuthenticationPage|"
+msgid "Step 1: Scan your <b>other device's</b> QR code"
+msgstr "1-qadam: <b>Boşqa qurilmangizning</b> QR kodini skanerlang"
+
+#: src/qml/elements/AccountKeyAuthenticationPage.qml:25
+msgctxt "AccountKeyAuthenticationPage|"
+msgid "Step 2: Scan with your other device <b>this device's</b> QR code"
+msgstr "2-qadam: Boşqa qurilmangiz bilan <b>uşbu qurilmaning</b> QR kodini skanerlang"
+
+#: src/qml/elements/AccountKeyAuthenticationPage.qml:28
+msgctxt "AccountKeyAuthenticationPage|"
+msgid "Unverified own devices"
+msgstr "Tasdiqlanmagan öz qurilmalaringiz"
+
+#: src/qml/elements/AccountSelectionDialog.qml:40
+msgctxt "AccountSelectionDialog|"
+msgid "Feature unsupported"
+msgstr "Imkoniyat qöllab-quvvatlanmaydi"
+
+#: src/qml/elements/BlockingReportContent.qml:34
+msgctxt "BlockingReportContent|@action, as in 'Report spam or abuse'"
+msgid "Report"
+msgstr "Şikoyat qiliş"
+
+#: src/qml/elements/BlockingReportContent.qml:35
+msgctxt "BlockingReportContent|"
+msgid "Report spam or abuse"
+msgstr "Spam yoki haqorat haqida şikoyat qiliş"
+
+#: src/qml/elements/BlockingReportContent.qml:47
+msgctxt "BlockingReportContent|"
+msgid "Reason"
+msgstr "Sabab"
+
+#: src/qml/elements/BlockingReportContent.qml:55
+msgctxt "BlockingReportContent|"
+msgid "Spam"
+msgstr "Spam"
+
+#: src/qml/elements/BlockingReportContent.qml:56
+msgctxt "BlockingReportContent|"
+msgid "Unsolicited messages, often sent in bulk"
+msgstr "Köp hollarda ommaviy yuboriladigan istalmagan xabarlar"
+
+#: src/qml/elements/BlockingReportContent.qml:60
+msgctxt "BlockingReportContent|"
+msgid "Abuse"
+msgstr "Haqorat"
+
+#: src/qml/elements/BlockingReportContent.qml:61
+msgctxt "BlockingReportContent|"
+msgid "Harassing, threatening, or otherwise abusive behavior"
+msgstr "Ta’qib qiluvçi, tahdid qiluvçi yoki boşqaça tarzda haqoratlovçi xatti-harakat"
+
+#: src/qml/elements/BlockingReportContent.qml:70
+msgctxt "BlockingReportContent|"
+msgid "Description (optional)"
+msgstr "Tavsif (ixtiyoriy)"
+
+#: src/qml/elements/BlockingReportDialog.qml:25
+#: src/qml/elements/BlockingReportDialog.qml:29
+msgctxt "BlockingReportDialog|"
+msgid "Block and report"
+msgstr "Bloklaş va şikoyat qiliş"
+
+#: src/qml/elements/BlockingReportDialog.qml:36
+msgctxt "BlockingReportDialog|"
+msgid "Report the selected message and block its sender"
+msgstr "Tanlangan xabar haqida şikoyat qiliş va uning yuboruvçisini bloklaş"
+
+#: src/qml/elements/CameraStatus.qml:28
+msgctxt "CameraStatus|"
+msgid "No camera available"
+msgstr "Kamera mavjud emas"
+
+#: src/qml/elements/ChatMessage.qml:232
+msgctxt "ChatMessage|"
+msgid "Spoiler"
+msgstr "Spoyler"
+
+#: src/qml/elements/ChatMessage.qml:239
+msgctxt "ChatMessage|"
+msgid "Hide hidden message part"
+msgstr "Xabarning yaşirin qismini yaşiriş"
+
+#: src/qml/elements/ChatMessage.qml:239
+msgctxt "ChatMessage|"
+msgid "Show hidden message part"
+msgstr "Xabarning yaşirin qismini körsatiş"
+
+#: src/qml/elements/ChatMessage.qml:528
+msgctxt "ChatMessage|"
+msgid "New"
+msgstr "Yangi"
+
+#: src/qml/elements/ChatMessage.qml:556
+#, qt-format
+msgctxt "ChatMessage|%1 is a username"
+msgid "%1 has read up to this point"
+msgstr "%1 şu yergaça öqidi"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:64
+msgctxt "ChatMessageContextMenu|"
+msgid "Remove file"
+msgstr "Faylni olib taşlaş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:72
+msgctxt "ChatMessageContextMenu|"
+msgid "Open file in folder"
+msgstr "Faylni jildda oçiş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:85
+msgctxt "ChatMessageContextMenu|"
+msgid "Retry removal"
+msgstr "Olib taşlaşni qayta uriniş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:85
+msgctxt "ChatMessageContextMenu|"
+msgid "Resend"
+msgstr "Qayta yuboriş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:99
+msgctxt "ChatMessageContextMenu|"
+msgid "React"
+msgstr "Reaksiya bildiriş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:121
+msgctxt "ChatMessageContextMenu|"
+msgid "Reply"
+msgstr "Javob beriş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:139
+msgctxt "ChatMessageContextMenu|"
+msgid "Quote"
+msgstr "Iqtibos oliş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:147
+msgctxt "ChatMessageContextMenu|"
+msgid "Forward"
+msgstr "Oldinga"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:161
+msgctxt "ChatMessageContextMenu|"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:175
+msgctxt "ChatMessageContextMenu|"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:186
+msgctxt "ChatMessageContextMenu|"
+msgid "Mark"
+msgstr "Belgilaş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:194
+msgctxt "ChatMessageContextMenu|"
+msgid "Block and report"
+msgstr "Bloklaş va şikoyat qiliş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:209
+msgctxt "ChatMessageContextMenu|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/qml/elements/ChatMessageContextMenu.qml:209
+msgctxt "ChatMessageContextMenu|"
+msgid "Remove from this device"
+msgstr "Uşbu qurilmadan olib taşlaş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:106
+msgctxt "ChatPageSendingPane|"
+msgid "Cancel reply"
+msgstr "Javobni bekor qiliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:142
+msgctxt "ChatPageSendingPane|"
+msgid "Visible message part"
+msgstr "Xabarning körinadigan qismi"
+
+#: src/qml/elements/ChatPageSendingPane.qml:149
+msgctxt "ChatPageSendingPane|"
+msgid "Cancel adding hidden message part"
+msgstr "Xabarning yaşirin qismini qöşişni bekor qiliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:172
+#: src/qml/elements/ChatPageSendingPane.qml:614
+msgctxt "ChatPageSendingPane|"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:172
+msgctxt "ChatPageSendingPane|"
+msgid "Add an emoji"
+msgstr "Emodzi qöşiş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:201
+msgctxt "ChatPageSendingPane|"
+msgid "Mention a participant"
+msgstr "Iştirokçini zikr qiliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:232
+msgctxt "ChatPageSendingPane|"
+msgid "Compose <b>encrypted </b> message with hidden part"
+msgstr "Yaşirin qismli <b>şifrlangan </b> xabar yoziş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:232
+msgctxt "ChatPageSendingPane|"
+msgid "Compose <b>unencrypted</b> message with hidden part"
+msgstr "Yaşirin qismli <b>şifrlanmagan</b> xabar yoziş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:239
+msgctxt "ChatPageSendingPane|"
+msgid "Compose <b>encrypted</b> message"
+msgstr "<b>Şifrlangan</b> xabar yoziş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:239
+msgctxt "ChatPageSendingPane|"
+msgid "Compose <b>unencrypted</b> message"
+msgstr "<b>Şifrlanmagan</b> xabar yoziş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:366
+msgctxt "ChatPageSendingPane|"
+msgid "Take a picture"
+msgstr "Rasmga oliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:373
+msgctxt "ChatPageSendingPane|"
+msgid "Record a video"
+msgstr "Video yozib oliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:380
+msgctxt "ChatPageSendingPane|"
+msgid "Share files"
+msgstr "Fayllarni ulaşiş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:390
+msgctxt "ChatPageSendingPane|"
+msgid "Share your location"
+msgstr "Joylaşuvingizni ulaşiş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:397
+msgctxt "ChatPageSendingPane|"
+msgid "Add hidden message part"
+msgstr "Xabarning yaşirin qismini qöşiş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:460
+msgctxt "ChatPageSendingPane|"
+msgid "Hide"
+msgstr "Yarişiriş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:460
+msgctxt "ChatPageSendingPane|"
+msgid "More"
+msgstr "Köproq"
+
+#: src/qml/elements/ChatPageSendingPane.qml:474
+msgctxt "ChatPageSendingPane|"
+msgid "Slide to cancel"
+msgstr "Bekor qiliş uçun suring"
+
+#: src/qml/elements/ChatPageSendingPane.qml:532
+#: src/qml/elements/ChatPageSendingPane.qml:574
+msgctxt "ChatPageSendingPane|"
+msgid "Send"
+msgstr "Yuboriş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:532
+msgctxt "ChatPageSendingPane|"
+msgid "Record a voice message"
+msgstr "Ovozli xabar yozib oliş"
+
+#: src/qml/elements/ChatPageSendingPane.qml:708
+#, qt-format
+msgctxt "ChatPageSendingPane|"
+msgid "Voice message could not be recorded: %1"
+msgstr "Ovozli xabarni yozib olib bölmadi: %1"
+
+#: src/qml/elements/ConfirmationFormButtonArea.qml:57
+msgctxt "ConfirmationFormButtonArea|"
+msgid "Confirm"
+msgstr "Tasdiqlaş"
+
+#: src/qml/elements/ContactAdditionContent.qml:32
+msgctxt "ContactAdditionContent|"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: src/qml/elements/ContactAdditionContent.qml:44
+msgctxt "ContactAdditionContent|"
+msgid "Trust decisions made for contact"
+msgstr "Kontakt uçun qabul qilingan işonç qarorlari"
+
+#: src/qml/elements/ContactAdditionContent.qml:71
+msgctxt "ContactAdditionContent|"
+msgid "Adding contact…"
+msgstr "Kontakt qöşilmoqda…"
+
+#: src/qml/elements/ContactAdditionContent.qml:93
+msgctxt "ContactAdditionContent|"
+msgid "Name (optional)"
+msgstr "Nomi (ixtiyoriy)"
+
+#: src/qml/elements/ContactAdditionDialog.qml:17
+msgctxt "ContactAdditionDialog|"
+msgid "Add contact"
+msgstr "Kontakt qöşiş"
+
+#: src/qml/elements/ContactAdditionPage.qml:15
+msgctxt "ContactAdditionPage|"
+msgid "Add contact"
+msgstr "Kontakt qöşiş"
+
+#: src/qml/elements/ContactAdditionQrCodePage.qml:17
+msgctxt "ContactAdditionQrCodePage|"
+msgid "Add contact"
+msgstr "Kontakt qöşiş"
+
+#: src/qml/elements/ContactAdditionQrCodePage.qml:18
+msgctxt "ContactAdditionQrCodePage|"
+msgid "Scan QR codes"
+msgstr "QR kodlarni skanerlaş"
+
+#: src/qml/elements/ContactAdditionQrCodePage.qml:18
+msgctxt "ContactAdditionQrCodePage|"
+msgid "Show explanation"
+msgstr "Izohni körsatiş"
+
+#: src/qml/elements/ContactAdditionQrCodePage.qml:31
+msgctxt "ContactAdditionQrCodePage|"
+msgid "Step 1: Scan your <b>contact's</b> QR code"
+msgstr "1-qadam: <b>Kontaktingizning</b> QR kodini skanerlang"
+
+#: src/qml/elements/ContactAdditionQrCodePage.qml:33
+msgctxt "ContactAdditionQrCodePage|"
+msgid "Step 2: Let your contact scan <b>your</b> QR code"
+msgstr "2-qadam: Kontaktingiz <b>sizning</b> QR kodingizni skanerlasin"
+
+#: src/qml/elements/ContactInvitationHintDelegate.qml:23
+msgctxt "ContactInvitationHintDelegate|"
+msgid "Invite contacts to this group…"
+msgstr "Kontaktlarni uşbu guruhga taklif qiliş…"
+
+#: src/qml/elements/ContactKeyAuthenticationPage.qml:19
+msgctxt "ContactKeyAuthenticationPage|"
+msgid "Step 1: Scan your <b>contact's</b> QR code"
+msgstr "1-qadam: <b>Kontaktingizning</b> QR kodini skanerlang"
+
+#: src/qml/elements/ContactKeyAuthenticationPage.qml:21
+msgctxt "ContactKeyAuthenticationPage|"
+msgid "Step 2: Let your contact scan <b>your</b> QR code"
+msgstr "2-qadam: Kontaktingiz <b>sizning</b> QR kodingizni skanerlasin"
+
+#: src/qml/elements/ContactKeyAuthenticationPage.qml:24
+msgctxt "ContactKeyAuthenticationPage|"
+msgid "Unverified contact devices"
+msgstr "Tasdiqlanmagan kontakt qurilmalari"
+
+#: src/qml/elements/CopyFormTextDelegate.qml:18
+msgctxt "CopyFormTextDelegate|"
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/qml/elements/CustomConnectionSettings.qml:37
+msgctxt "CustomConnectionSettings|"
+msgid "Hostname"
+msgstr "Kompyuter nomi (Hostname)"
+
+#: src/qml/elements/CustomConnectionSettings.qml:41
+msgctxt "CustomConnectionSettings|"
+msgid "Enter a valid hostname or leave it empty"
+msgstr "Töğri xost nomini kiriting yoki uni boş qoldiring"
+
+#: src/qml/elements/CustomConnectionSettings.qml:50
+msgctxt "CustomConnectionSettings|"
+msgid "Port"
+msgstr "Port"
+
+#: src/qml/elements/CustomConnectionSettings.qml:88
+msgctxt "CustomConnectionSettings|"
+msgid "Plain authentication (SASL PLAIN)"
+msgstr "Oddiy autentifikatsiya (SASL PLAIN)"
+
+#: src/qml/elements/CustomConnectionSettings.qml:89
+msgctxt "CustomConnectionSettings|"
+msgid "Required if your provider uses LDAP which is often the case in organizations where you can log in with a single account"
+msgstr "Agar provayderingiz LDAP dan foydalansa talab qilinadi, bu köpinça bitta hisob bilan tizimga kiriş mumkin bölgan taşkilotlarda uçraydi"
+
+#: src/qml/elements/DisabledAccountHint.qml:13
+msgctxt "DisabledAccountHint|"
+msgid "Some functionality will become visible once your account is enabled"
+msgstr "Hisobingiz yoqilganidan söng ayrim imkoniyatlar körinadigan böladi"
+
+#: src/qml/elements/EmojiPicker.qml:53
+msgctxt "EmojiPicker|"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: src/qml/elements/EmojiPicker.qml:59
+msgctxt "EmojiPicker|"
+msgid "People"
+msgstr "Odamlar"
+
+#: src/qml/elements/EmojiPicker.qml:65
+msgctxt "EmojiPicker|"
+msgid "Nature"
+msgstr "Tabiat"
+
+#: src/qml/elements/EmojiPicker.qml:71
+msgctxt "EmojiPicker|"
+msgid "Food"
+msgstr "Oziq-ovqat"
+
+#: src/qml/elements/EmojiPicker.qml:77
+msgctxt "EmojiPicker|"
+msgid "Activity"
+msgstr "Faoliyat turi (komnata)"
+
+#: src/qml/elements/EmojiPicker.qml:83
+msgctxt "EmojiPicker|"
+msgid "Travel"
+msgstr "Sayohat"
+
+#: src/qml/elements/EmojiPicker.qml:89
+msgctxt "EmojiPicker|"
+msgid "Objects"
+msgstr "Buyumlar"
+
+#: src/qml/elements/EmojiPicker.qml:95
+msgctxt "EmojiPicker|"
+msgid "Symbols"
+msgstr "Belgilar"
+
+#: src/qml/elements/EmojiPicker.qml:101
+msgctxt "EmojiPicker|"
+msgid "Flags"
+msgstr "Bayroqlar"
+
+#: src/qml/elements/EmojiPicker.qml:194
+msgctxt "EmojiPicker|"
+msgid "No emoji found"
+msgstr "Emodzi topilmadi"
+
+#: src/qml/elements/fields/JidField.qml:18
+msgctxt "JidField|"
+msgid "Chat address"
+msgstr "Suhbat manzili"
+
+#: src/qml/elements/fields/JidField.qml:19
+msgctxt "JidField|"
+msgid "user@example.org"
+msgstr "foydalanuvçi@example.org"
+
+#: src/qml/elements/fields/JidField.qml:20
+msgctxt "JidField|"
+msgid "Enter a valid chat address"
+msgstr "Töğri suhbat manzilini kiriting"
+
+#: src/qml/elements/fields/PasswordField.qml:23
+msgctxt "PasswordField|"
+msgid "Enter a valid password"
+msgstr "Töğri parolni kiriting"
+
+#: src/qml/elements/fields/PasswordField.qml:31
+msgctxt "PasswordField|"
+msgid "Password"
+msgstr "Parol"
+
+#: src/qml/elements/GeoLocationMap.qml:52
+msgctxt "GeoLocationMap|"
+msgid "© OpenStreetMap"
+msgstr "© OpenStreetMap"
+
+#: src/qml/elements/GeoLocationMapPage.qml:13
+msgctxt "GeoLocationMapPage|"
+msgid "Show location"
+msgstr "Joylaşuvni körsatiş"
+
+#: src/qml/elements/GeoLocationPreview.qml:41
+msgctxt "GeoLocationPreview|"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: src/qml/elements/GeoLocationSharingPage.qml:20
+msgctxt "GeoLocationSharingPage|"
+msgid "Share location"
+msgstr "Joylaşuvni ulaşiş"
+
+#: src/qml/elements/GeoLocationSharingPage.qml:46
+msgctxt "GeoLocationSharingPage|"
+msgid "Follow current location"
+msgstr "Joriy joylaşuvni kuzatiş"
+
+#: src/qml/elements/GeoLocationSharingPage.qml:62
+msgctxt "GeoLocationSharingPage|"
+msgid "Send location"
+msgstr "Joylaşuvni yuboriş"
+
+#: src/qml/elements/GroupChatCreationContent.qml:22
+msgctxt "GroupChatCreationContent|"
+msgid "Create"
+msgstr "Yaratiş"
+
+#: src/qml/elements/GroupChatCreationContent.qml:38
+msgctxt "GroupChatCreationContent|"
+msgid "Creating group chat…"
+msgstr "Guruh suhbati yaratilmoqda…"
+
+#: src/qml/elements/GroupChatCreationContent.qml:43
+msgctxt "GroupChatCreationContent|"
+msgid "Group name (optional)"
+msgstr "Guruh nomi (ixtiyoriy)"
+
+#: src/qml/elements/GroupChatCreationContent.qml:44
+msgctxt "GroupChatCreationContent|"
+msgid "Example Group"
+msgstr "Namuna guruhi"
+
+#: src/qml/elements/GroupChatCreationContent.qml:51
+msgctxt "GroupChatCreationContent|"
+msgid "Public"
+msgstr "Ommaviy"
+
+#: src/qml/elements/GroupChatCreationContent.qml:65
+msgctxt "GroupChatCreationContent|"
+msgid "Group ID"
+msgstr "Guruh ID si"
+
+#: src/qml/elements/GroupChatCreationContent.qml:68
+msgctxt "GroupChatCreationContent|"
+msgid "example-group"
+msgstr "example-group"
+
+#: src/qml/elements/GroupChatCreationContent.qml:70
+msgctxt "GroupChatCreationContent|"
+msgid "Enter a valid group ID"
+msgstr "Töğri guruh ID sini kiriting"
+
+#: src/qml/elements/GroupChatCreationContent.qml:78
+msgctxt "GroupChatCreationContent|"
+msgid "Service"
+msgstr "Xizmat"
+
+#: src/qml/elements/GroupChatCreationContent.qml:86
+msgctxt "GroupChatCreationContent|"
+msgid "Nickname (optional)"
+msgstr "Taxallus (ixtiyoriy)"
+
+#: src/qml/elements/GroupChatCreationContent.qml:102
+#, qt-format
+msgctxt "GroupChatCreationContent|%1 is a service JID, %2 is either empty or ': ' followed by an error message"
+msgid "The group could not be created on %1%2"
+msgstr "%1 da guruhni yaratib bölmadi%2"
+
+#: src/qml/elements/GroupChatCreationContent.qml:106
+#, qt-format
+msgctxt "GroupChatCreationContent|%1 is a group JID, %2 is either empty or ': ' followed by an error message"
+msgid "The group %1 could not be created%2"
+msgstr "%1 guruhini yaratib bölmadi%2"
+
+#: src/qml/elements/GroupChatCreationContent.qml:110
+#, qt-format
+msgctxt "GroupChatCreationContent|%1 is a group JID, %2 is either empty or ': ' followed by an error message"
+msgid "The group %1 could not be joined%2"
+msgstr "%1 guruhiga qöşilib bölmadi%2"
+
+#: src/qml/elements/GroupChatCreationDialog.qml:15
+msgctxt "GroupChatCreationDialog|"
+msgid "Create group chat"
+msgstr "Guruh suhbatini yaratiş"
+
+#: src/qml/elements/GroupChatCreationPage.qml:13
+msgctxt "GroupChatCreationPage|"
+msgid "Create group chat"
+msgstr "Guruh suhbatini yaratiş"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:20
+msgctxt "GroupChatJoiningContent|"
+msgid "Join"
+msgstr "Qöşiliş"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:29
+msgctxt "GroupChatJoiningContent|"
+msgid "Joining group…"
+msgstr "Guruhga qöşilmoqda…"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:34
+msgctxt "GroupChatJoiningContent|"
+msgid "Group address"
+msgstr "Guruh manzili"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:35
+msgctxt "GroupChatJoiningContent|"
+msgid "group@groups.example.org"
+msgstr "group@groups.example.org"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:36
+msgctxt "GroupChatJoiningContent|"
+msgid "Enter a valid group address"
+msgstr "Töğri guruh manzilini kiriting"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:51
+msgctxt "GroupChatJoiningContent|"
+msgid "Nickname (optional)"
+msgstr "Taxallus (ixtiyoriy)"
+
+#: src/qml/elements/GroupChatJoiningContent.qml:61
+#, qt-format
+msgctxt "GroupChatJoiningContent|%1 is a group JID, %2 is either empty or ': ' followed by an error message"
+msgid "The group %1 could not be joined%2"
+msgstr "%1 guruhiga qöşilib bölmadi%2"
+
+#: src/qml/elements/GroupChatJoiningDialog.qml:16
+msgctxt "GroupChatJoiningDialog|"
+msgid "Join group chat"
+msgstr "Guruh suhbatiga qöşiliş"
+
+#: src/qml/elements/GroupChatJoiningPage.qml:14
+msgctxt "GroupChatJoiningPage|"
+msgid "Join group chat"
+msgstr "Guruh suhbatiga qöşiliş"
+
+#: src/qml/elements/GroupChatUserDelegate.qml:17
+msgctxt "GroupChatUserDelegate|"
+msgid "Ban"
+msgstr "Taqiqlaş"
+
+#: src/qml/elements/GroupChatUserKeyAuthenticationPage.qml:19
+msgctxt "GroupChatUserKeyAuthenticationPage|"
+msgid "Step 1: Scan the <b>participant's</b> QR code"
+msgstr "1-qadam: <b>Iştirokçining</b> QR kodini skanerlang"
+
+#: src/qml/elements/GroupChatUserKeyAuthenticationPage.qml:21
+msgctxt "GroupChatUserKeyAuthenticationPage|"
+msgid "Step 2: Let the participant scan <b>your</b> QR code"
+msgstr "2-qadam: Iştirokçi <b>sizning</b> QR kodingizni skanerlasin"
+
+#: src/qml/elements/GroupChatUserKeyAuthenticationPage.qml:24
+msgctxt "GroupChatUserKeyAuthenticationPage|"
+msgid "Unverified participant devices"
+msgstr "Tasdiqlanmagan iştirokçi qurilmalari"
+
+#: src/qml/elements/ImageCaptureDialog.qml:16
+msgctxt "ImageCaptureDialog|"
+msgid "Take a picture"
+msgstr "Rasmga oliş"
+
+#: src/qml/elements/ImageCaptureDialog.qml:24
+msgctxt "ImageCaptureDialog|"
+msgid "Take picture"
+msgstr "Rasmga oliş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:26
+msgctxt "KeyAuthenticationPage|"
+msgid "Verify devices"
+msgstr "Qurilmalarni tasdiqlaş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:28
+#: src/qml/elements/KeyAuthenticationPage.qml:39
+msgctxt "KeyAuthenticationPage|"
+msgid "Show explanation"
+msgstr "Izohni körsatiş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:28
+msgctxt "KeyAuthenticationPage|"
+msgid "Scan QR codes"
+msgstr "QR kodlarni skanerlaş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:39
+msgctxt "KeyAuthenticationPage|"
+msgid "Verify manually"
+msgstr "Qölda tasdiqlaş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:81
+msgctxt "KeyAuthenticationPage|"
+msgid "Verify device"
+msgstr "Qurilmani tasdiqlaş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:93
+msgctxt "KeyAuthenticationPage|"
+msgid "Device verified"
+msgstr "Qurilma tasdiqlandi"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:97
+msgctxt "KeyAuthenticationPage|"
+msgid "The fingerprint must have 64 characters with digits and letters from a to f"
+msgstr "Barmoq izi raqamlar va a dan f gaça bölgan harflardan iborat 64 ta belgiga ega bölişi kerak"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:134
+msgctxt "KeyAuthenticationPage|"
+msgid "Verified own devices"
+msgstr "Tasdiqlangan öz qurilmalaringiz"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:155
+msgctxt "KeyAuthenticationPage|"
+msgid "Copy fingerprint"
+msgstr "Barmoq izini nusxalaş"
+
+#: src/qml/elements/KeyAuthenticationPage.qml:159
+msgctxt "KeyAuthenticationPage|"
+msgid "Fingerprint copied to clipboard"
+msgstr "Barmoq izi vaqtinça xotiraga nusxalandi"
+
+#: src/qml/elements/LoadingArea.qml:34
+msgctxt "LoadingArea|"
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#: src/qml/elements/LoginArea.qml:30 src/qml/elements/LoginArea.qml:86
+msgctxt "LoginArea|"
+msgid "Log in"
+msgstr "Kiriş"
+
+#: src/qml/elements/LoginArea.qml:35
+msgctxt "LoginArea|"
+msgid "Scan login QR code"
+msgstr "Kiriş QR kodini skanerlaş"
+
+#: src/qml/elements/LoginArea.qml:52
+msgctxt "LoginArea|"
+msgid "Show connection settings"
+msgstr "Ulaniş sozlamalarini körsatiş"
+
+#: src/qml/elements/LoginArea.qml:87
+msgctxt "LoginArea|"
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: src/qml/elements/MediaPlayerControl.qml:33
+msgctxt "MediaPlayerControl|"
+msgid "Pause"
+msgstr "Pauza"
+
+#: src/qml/elements/MediaPlayerControl.qml:33
+msgctxt "MediaPlayerControl|"
+msgid "Play"
+msgstr "Ijro"
+
+#: src/qml/elements/MediaViewer.qml:92
+msgctxt "MediaViewer|"
+msgid "Close media viewer"
+msgstr "Media köruvçini yopiş"
+
+#: src/qml/elements/MediaViewer.qml:116
+msgctxt "MediaViewer|"
+msgid "Hide details"
+msgstr "Tafsilotlarni yaşiriş"
+
+#: src/qml/elements/MediaViewer.qml:116
+msgctxt "MediaViewer|"
+msgid "Show details"
+msgstr "Tafsilotlarni körsatiş"
+
+#: src/qml/elements/MediaViewer.qml:122
+msgctxt "MediaViewer|"
+msgid "Go to message"
+msgstr "Xabarga ötiş"
+
+#: src/qml/elements/MediaViewer.qml:129
+msgctxt "MediaViewer|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: src/qml/elements/MediaViewer.qml:139
+msgctxt "MediaViewer|"
+msgid "Open in folder"
+msgstr "Jildda oçiş"
+
+#: src/qml/elements/MediaViewer.qml:146
+msgctxt "MediaViewer|"
+msgid "Open externally"
+msgstr "Taşqi dasturda oçiş"
+
+#: src/qml/elements/MediaViewer.qml:167
+msgctxt "MediaViewer|"
+msgid "Message"
+msgstr "Xabar"
+
+#: src/qml/elements/MediaViewer.qml:175
+msgctxt "MediaViewer|"
+msgid "Description"
+msgstr "Tavsif"
+
+#: src/qml/elements/MediaViewer.qml:184
+msgctxt "MediaViewer|"
+msgid "Name"
+msgstr "Nomi"
+
+#: src/qml/elements/MediaViewer.qml:193
+msgctxt "MediaViewer|"
+msgid "Size"
+msgstr "Ölçami"
+
+#: src/qml/elements/MediaViewer.qml:201
+msgctxt "MediaViewer|"
+msgid "Sent/Received"
+msgstr "Yuborilgan/Qabul qilingan"
+
+#: src/qml/elements/MediaViewer.qml:247
+msgctxt "MediaViewer|"
+msgid "Previous"
+msgstr "Oldingi"
+
+#: src/qml/elements/MediaViewer.qml:254
+msgctxt "MediaViewer|"
+msgid "Next"
+msgstr "Keyingi"
+
+#: src/qml/elements/MediumSendingPreview.qml:47
+msgctxt "MediumSendingPreview|"
+msgid "Description"
+msgstr "Tavsif"
+
+#: src/qml/elements/MediumSendingPreview.qml:60
+msgctxt "MediumSendingPreview|"
+msgid "Remove file"
+msgstr "Faylni olib taşlaş"
+
+#: src/qml/elements/MessageBackground.qml:129
+msgctxt "MessageBackground|"
+msgid "Unencrypted"
+msgstr "Şifrlanmagan"
+
+#: src/qml/elements/MessageBackground.qml:134
+msgctxt "MessageBackground|"
+msgid "Untrusted"
+msgstr "Işonçsiz"
+
+#: src/qml/elements/MessageReactionAdditionButton.qml:24
+msgctxt "MessageReactionAdditionButton|"
+msgid "Add reaction…"
+msgstr "Reaksiya qöşiş…"
+
+#: src/qml/elements/MessageReactionDetailsButton.qml:23
+msgctxt "MessageReactionDetailsButton|"
+msgid "Show details"
+msgstr "Tafsilotlarni körsatiş"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:112
+msgctxt "MessageReactionDisplayButton|"
+msgid "Add same reaction"
+msgstr "Xuddi şunday reaksiya qöşiş"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:116
+msgctxt "MessageReactionDisplayButton|"
+msgid "Will be added once you are connected"
+msgstr "Ulanganingizdan söng qöşiladi"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:121
+msgctxt "MessageReactionDisplayButton|"
+msgid "Will be removed once you are connected"
+msgstr "Ulanganingizdan söng olib taşlanadi"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:125
+msgctxt "MessageReactionDisplayButton|"
+msgid "Could not be added"
+msgstr "Qöşib bölmadi"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:130
+msgctxt "MessageReactionDisplayButton|"
+msgid "Could not be removed"
+msgstr "Olib taşlab bölmadi"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:134
+msgctxt "MessageReactionDisplayButton|"
+msgid "Sent"
+msgstr "Yuborilgan"
+
+#: src/qml/elements/MessageReactionDisplayButton.qml:138
+msgctxt "MessageReactionDisplayButton|"
+msgid "Delivered"
+msgstr "Yetkazildi"
+
+#: src/qml/elements/MessageReactionRetryButton.qml:23
+msgctxt "MessageReactionRetryButton|"
+msgid "Retry updating reactions"
+msgstr "Reaksiyalarni yangilaşni qayta uriniş"
+
+#: src/qml/elements/ProviderFilterArea.qml:18
+msgctxt "ProviderFilterArea|"
+msgid "Registration via Kaidan"
+msgstr "Kaidan orqali röyxatdan ötiş"
+
+#: src/qml/elements/ProviderFilterArea.qml:19
+msgctxt "ProviderFilterArea|"
+msgid "Show only providers that allow to create an account directly via Kaidan"
+msgstr "Faqat töğridan-töğri Kaidan orqali hisob yaratiş imkonini beradigan provayderlarni körsatiş"
+
+#: src/qml/elements/ProviderFilterArea.qml:25
+msgctxt "ProviderFilterArea|"
+msgid "Free of charge"
+msgstr "Bepul"
+
+#: src/qml/elements/ProviderFilterArea.qml:26
+msgctxt "ProviderFilterArea|"
+msgid "Show only providers that are free of charge"
+msgstr "Faqat bepul bölgan provayderlarni körsatiş"
+
+#: src/qml/elements/ProviderFilterArea.qml:32
+msgctxt "ProviderFilterArea|"
+msgid "Password reset"
+msgstr "Parolni tiklaş"
+
+#: src/qml/elements/ProviderFilterArea.qml:33
+msgctxt "ProviderFilterArea|"
+msgid "Show only providers that allow to reset your password"
+msgstr "Faqat parolingizni tiklaş imkonini beradigan provayderlarni körsatiş"
+
+#: src/qml/elements/ProviderFilterArea.qml:39
+msgctxt "ProviderFilterArea|"
+msgid "Green hosting"
+msgstr "Yaşil xosting"
+
+#: src/qml/elements/ProviderFilterArea.qml:40
+msgctxt "ProviderFilterArea|"
+msgid "Show only providers whose service runs on renewable energy"
+msgstr "Faqat xizmati qayta tiklanadigan energiyada işlaydigan provayderlarni körsatiş"
+
+#: src/qml/elements/ProviderFilterArea.qml:46
+msgctxt "ProviderFilterArea|"
+msgid "Bus factor"
+msgstr "Avtobus omili (Bus factor)"
+
+#: src/qml/elements/ProviderFilterArea.qml:54
+msgctxt "ProviderFilterArea|"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: src/qml/elements/ProviderFilterArea.qml:55
+msgctxt "ProviderFilterArea|"
+msgid "Show only providers that store and process their data in the selected country"
+msgstr "Faqat maʼlumotlarini tanlangan mamlakatda saqlaydigan va qayta işlaydigan provayderlarni körsatiş"
+
+#: src/qml/elements/ProviderFilterArea.qml:62
+msgctxt "ProviderFilterArea|"
+msgid "Size of shared media"
+msgstr "Ulaşilgan media hajmi"
+
+#: src/qml/elements/ProviderFilterArea.qml:70
+msgctxt "ProviderFilterArea|"
+msgid "Size of all shared media in total"
+msgstr "Ulaşilgan barça medianing umumiy hajmi"
+
+#: src/qml/elements/ProviderFilterArea.qml:78
+msgctxt "ProviderFilterArea|"
+msgid "Media storage duration"
+msgstr "Mediani saqlaş muddati"
+
+#: src/qml/elements/ProviderFilterArea.qml:86
+msgctxt "ProviderFilterArea|"
+msgid "Message storage duration"
+msgstr "Xabarni saqlaş muddati"
+
+#: src/qml/elements/ProviderFilterArea.qml:94
+msgctxt "ProviderFilterArea|"
+msgid "Availability"
+msgstr "Mavjudlik"
+
+#: src/qml/elements/ProviderFilterArea.qml:102
+msgctxt "ProviderFilterArea|"
+msgid "Organization"
+msgstr "Taşkilot"
+
+#: src/qml/elements/PublicGroupChatSearchDialog.qml:20
+#, qt-format
+msgctxt "PublicGroupChatSearchDialog|%1 is 'number of visible groups/total number of groups', e.g. '5/20'"
+msgid "Search public groups (%1)"
+msgstr "Ommaviy guruhlarni qidiriş (%1)"
+
+#: src/qml/elements/PublicGroupChatSearchDialog.qml:72
+msgctxt "PublicGroupChatSearchDialog|"
+msgid "Downloading…"
+msgstr "Yuklab olinmoqda…"
+
+#: src/qml/elements/PublicGroupChatSearchDialog.qml:97
+msgctxt "PublicGroupChatSearchDialog|"
+msgid "Retry"
+msgstr "Qayta uriniş"
+
+#: src/qml/elements/PublicGroupChatSearchDialog.qml:179
+#, qt-format
+msgctxt "PublicGroupChatSearchDialog|%1 is an error message"
+msgid "The public groups could not be retrieved: %1"
+msgstr "Ommaviy guruhlarni olib bölmadi: %1"
+
+#: src/qml/elements/QrCodeScanningArea.qml:47
+msgctxt "QrCodeScanningArea|"
+msgid "Contact added - Continue with step 2"
+msgstr "Kontakt qöşildi — 2-qadam bilan davom eting"
+
+#: src/qml/elements/QrCodeScanningArea.qml:54
+msgctxt "QrCodeScanningArea|"
+msgid "This QR code does not contain a contact"
+msgstr "Uşbu QR kodda kontakt mavjud emas"
+
+#: src/qml/elements/QrCodeScanningArea.qml:64
+msgctxt "QrCodeScanningArea|"
+msgid "Trust decisions made for other own device - Continue with step 2"
+msgstr "Boşqa öz qurilmangiz uçun işonç qarorlari qabul qilindi — 2-qadam bilan davom eting"
+
+#: src/qml/elements/QrCodeScanningArea.qml:66
+msgctxt "QrCodeScanningArea|"
+msgid "Trust decisions made for contact - Continue with step 2"
+msgstr "Kontakt uçun işonç qarorlari qabul qilindi — 2-qadam bilan davom eting"
+
+#: src/qml/elements/QrCodeScanningArea.qml:73
+msgctxt "QrCodeScanningArea|"
+msgid "This QR code is not for your other device"
+msgstr "Uşbu QR kod boşqa qurilmangiz uçun emas"
+
+#: src/qml/elements/QrCodeScanningArea.qml:75
+msgctxt "QrCodeScanningArea|"
+msgid "This QR code is not for your contact"
+msgstr "Uşbu QR kod kontaktingiz uçun emas"
+
+#: src/qml/elements/QrCodeScanningArea.qml:82
+msgctxt "QrCodeScanningArea|"
+msgid "This QR code is not for trust decisions"
+msgstr "Uşbu QR kod işonç qarorlari uçun emas"
+
+#: src/qml/elements/QrCodeScanningArea.qml:101
+msgctxt "QrCodeScanningArea|"
+msgid "Making trust decisions…"
+msgstr "Işonç qarorlari qabul qilinmoqda…"
+
+#: src/qml/elements/QrCodeScanningArea.qml:101
+msgctxt "QrCodeScanningArea|"
+msgid "Adding contact…"
+msgstr "Kontakt qöşilmoqda…"
+
+#: src/qml/elements/ReferencedMessage.qml:81
+msgctxt "ReferencedMessage|"
+msgid "Me"
+msgstr "Men"
+
+#: src/qml/elements/ReferencedMessage.qml:97
+msgctxt "ReferencedMessage|"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: src/qml/elements/ReferencedMessage.qml:100
+msgctxt "ReferencedMessage|"
+msgid "Media"
+msgstr "Media"
+
+#: src/qml/elements/RosterFilterArea.qml:28
+msgctxt "RosterFilterArea|"
+msgid "Available contacts"
+msgstr "Mavjud kontaktlar"
+
+#: src/qml/elements/RosterFilterArea.qml:32
+msgctxt "RosterFilterArea|"
+msgid "Unavailable contacts"
+msgstr "Mavjud bölmagan kontaktlar"
+
+#: src/qml/elements/RosterFilterArea.qml:36
+msgctxt "RosterFilterArea|"
+msgid "Private groups"
+msgstr "Şaxsiy guruhlar"
+
+#: src/qml/elements/RosterFilterArea.qml:40
+msgctxt "RosterFilterArea|"
+msgid "Public groups"
+msgstr "Ommaviy guruhlar"
+
+#: src/qml/elements/RosterFilterArea.qml:51
+msgctxt "RosterFilterArea|"
+msgid "Filter by type"
+msgstr "Tur böyiça filtrlaş"
+
+#: src/qml/elements/RosterFilterArea.qml:52
+msgctxt "RosterFilterArea|"
+msgid "Show only entries of specific types"
+msgstr "Faqat muayyan turdagi yozuvlarni körsatiş"
+
+#: src/qml/elements/RosterFilterArea.qml:112
+msgctxt "RosterFilterArea|"
+msgid "Filter by accounts"
+msgstr "Hisoblar böyiça filtrlaş"
+
+#: src/qml/elements/RosterFilterArea.qml:113
+msgctxt "RosterFilterArea|"
+msgid "Show only chats of selected accounts"
+msgstr "Faqat tanlangan hisoblarning suhbatlarini körsatiş"
+
+#: src/qml/elements/RosterFilterArea.qml:173
+msgctxt "RosterFilterArea|"
+msgid "Filter by labels"
+msgstr "Yorliqlar böyiça filtrlaş"
+
+#: src/qml/elements/RosterFilterArea.qml:174
+msgctxt "RosterFilterArea|"
+msgid "Show only chats with selected labels"
+msgstr "Faqat tanlangan yorliqli suhbatlarni körsatiş"
+
+#: src/qml/elements/RosterItemDelegate.qml:128
+msgctxt "RosterItemDelegate|"
+msgid "Deleted"
+msgstr "Öçirilgan"
+
+#: src/qml/elements/RosterItemDelegate.qml:142
+msgctxt "RosterItemDelegate|"
+msgid "No messages yet"
+msgstr "Hali xabarlar yöq"
+
+#: src/qml/elements/RosterItemDelegate.qml:158
+msgctxt "RosterItemDelegate|"
+msgid "Draft:"
+msgstr "Qoralama:"
+
+#: src/qml/elements/RosterItemDelegate.qml:161
+msgctxt "RosterItemDelegate|"
+msgid "Me:"
+msgstr "Men:"
+
+#: src/qml/elements/RosterItemDelegate.qml:165
+#, qt-format
+msgctxt "RosterItemDelegate|"
+msgid "%1:"
+msgstr "%1:"
+
+#: src/qml/elements/RosterItemDelegate.qml:290
+msgctxt "RosterItemDelegate|"
+msgid "Unpin"
+msgstr "Mahkamlaşdan çiqariş"
+
+#: src/qml/elements/RosterItemDelegate.qml:290
+msgctxt "RosterItemDelegate|"
+msgid "Pin"
+msgstr "Qadaş"
+
+#: src/qml/elements/SearchBarPage.qml:63
+msgctxt "SearchBarPage|"
+msgid "Open menu"
+msgstr "Menyuni oçiş"
+
+#: src/qml/elements/SearchBarPage.qml:73
+msgctxt "SearchBarPage|"
+msgid "Go back"
+msgstr "Orqaga qaytiş"
+
+#: src/qml/elements/UrlFormButtonDelegate.qml:26
+msgctxt "UrlFormButtonDelegate|"
+msgid "Copy web address"
+msgstr "Veb-manzilni nusxalaş"
+
+#: src/qml/elements/VideoRecordingDialog.qml:17
+msgctxt "VideoRecordingDialog|"
+msgid "Record a video"
+msgstr "Video yozib oliş"
+
+#: src/qml/elements/VideoRecordingDialog.qml:31
+msgctxt "VideoRecordingDialog|"
+msgid "Stop recording"
+msgstr "Yozib olişni töxtatiş"
+
+#: src/qml/elements/VideoRecordingDialog.qml:31
+msgctxt "VideoRecordingDialog|"
+msgid "Start recording"
+msgstr "Yozib olişni boşlaş"
+
+#: src/qml/EmptyChatPage.qml:31
+msgctxt "EmptyChatPage|"
+msgid "Select a chat to start"
+msgstr "Boşlaş uçun suhbatni tanlang"
+
+#: src/qml/GlobalDrawer.qml:55
+msgctxt "GlobalDrawer|"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: src/qml/GlobalDrawer.qml:120
+msgctxt "GlobalDrawer|"
+msgid "Password"
+msgstr "Parol"
+
+#: src/qml/GlobalDrawer.qml:121
+msgctxt "GlobalDrawer|"
+msgid "Enter your correct password"
+msgstr "Töğri parolingizni kiriting"
+
+#: src/qml/GlobalDrawer.qml:130
+msgctxt "GlobalDrawer|"
+msgid "Confirm password"
+msgstr "Parolni tasdiqlang"
+
+#: src/qml/GlobalDrawer.qml:169
+msgctxt "GlobalDrawer|"
+msgid "Actions"
+msgstr "Amallar"
+
+#: src/qml/GlobalDrawer.qml:173
+msgctxt "GlobalDrawer|"
+msgid "Enable your account to use all available actions"
+msgstr "Barça mavjud amallardan foydalaniş uçun hisobingizni yoqing"
+
+#: src/qml/GlobalDrawer.qml:173
+msgctxt "GlobalDrawer|"
+msgid "Enable an account to use all available actions"
+msgstr "Barça mavjud amallardan foydalaniş uçun hisobni yoqing"
+
+#: src/qml/GlobalDrawer.qml:178
+msgctxt "GlobalDrawer|"
+msgid "Add contact by QR code"
+msgstr "QR kod orqali kontakt qöşiş"
+
+#: src/qml/GlobalDrawer.qml:185
+msgctxt "GlobalDrawer|"
+msgid "Add contact by chat address"
+msgstr "Suhbat manzili orqali kontakt qöşiş"
+
+#: src/qml/GlobalDrawer.qml:192
+msgctxt "GlobalDrawer|"
+msgid "Create group"
+msgstr "Guruh yaratiş"
+
+#: src/qml/GlobalDrawer.qml:192
+msgctxt "GlobalDrawer|"
+msgid "Create group (unsupported)"
+msgstr "Guruh yaratiş (qöllab-quvvatlanmaydi)"
+
+#: src/qml/GlobalDrawer.qml:218
+msgctxt "GlobalDrawer|"
+msgid "Join group"
+msgstr "Guruhga qöşiliş"
+
+#: src/qml/GlobalDrawer.qml:218
+msgctxt "GlobalDrawer|"
+msgid "Join group (unsupported)"
+msgstr "Guruhga qöşiliş (qöllab-quvvatlanmaydi)"
+
+#: src/qml/GlobalDrawer.qml:245
+msgctxt "GlobalDrawer|"
+msgid "Search public groups"
+msgstr "Ommaviy guruhlarni qidiriş"
+
+#: src/qml/GlobalDrawer.qml:259
+msgctxt "GlobalDrawer|"
+msgid "About"
+msgstr "Haqida"
+
+#: src/qml/Main.qml:181
+#, qt-format
+msgctxt "Main|%1 is a JID"
+msgid "Unblocked %1"
+msgstr "%1 blokdan çiqarildi"
+
+#: src/qml/Main.qml:181
+msgctxt "Main|"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: src/qml/Main.qml:188
+#, qt-format
+msgctxt "Main|%1 is a JID, %2 an error message"
+msgid "Could not block %1: %2"
+msgstr "%1 ni bloklab bölmadi: %2"
+
+#: src/qml/Main.qml:192
+#, qt-format
+msgctxt "Main|%1 is a JID, %2 an error message"
+msgid "Could not unblock %1: %2"
+msgstr "%1 ni blokdan çiqarib bölmadi: %2"
+
+#: src/qml/QrCodeOnboardingPage.qml:27
+msgctxt "QrCodeOnboardingPage|"
+msgid "Scan a QR Code"
+msgstr "QR-kodni skanerlaş"
+
+#: src/qml/QrCodeOnboardingPage.qml:29
+msgctxt "QrCodeOnboardingPage|"
+msgid "Scan QR code"
+msgstr "QR-kodni skanerlaş"
+
+#: src/qml/QrCodeOnboardingPage.qml:29
+msgctxt "QrCodeOnboardingPage|"
+msgid "Show explanation"
+msgstr "Izohni körsatiş"
+
+#: src/qml/QrCodeOnboardingPage.qml:51
+msgctxt "QrCodeOnboardingPage|"
+msgid "Scan your old device's login QR code"
+msgstr "Eski qurilmangizning kiriş QR kodini skanerlang"
+
+#: src/qml/QrCodeOnboardingPage.qml:58
+msgctxt "QrCodeOnboardingPage|"
+msgid "You can display the QR code in the account details of your old device via Show login QR code"
+msgstr "QR kodni eski qurilmangizning hisob tafsilotlarida \"Kiriş QR kodini körsatiş\" orqali körsatişingiz mumkin"
+
+#: src/qml/QrCodeOnboardingPage.qml:99
+msgctxt "QrCodeOnboardingPage|"
+msgid "This QR code is not a valid login QR code."
+msgstr "Uşbu QR kod töğri kiriş QR kodi emas."
+
+#: src/qml/QrCodeOnboardingPage.qml:106
+msgctxt "QrCodeOnboardingPage|"
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: src/qml/registration/AutomaticRegistrationPage.qml:25
+msgctxt "AutomaticRegistrationPage|"
+msgid "Automatic Registration"
+msgstr "Avtomatik röyxatdan ötiş"
+
+#: src/qml/registration/AutomaticRegistrationPage.qml:55
+msgctxt "AutomaticRegistrationPage|"
+msgid "Requesting registration…"
+msgstr "Röyxatdan ötiş söralmoqda…"
+
+#: src/qml/registration/AutomaticRegistrationPage.qml:60
+msgctxt "AutomaticRegistrationPage|"
+msgid "Complete the registration!"
+msgstr "Röyxatdan ötişni yakunlang!"
+
+#: src/qml/registration/AutomaticRegistrationPage.qml:92
+msgctxt "AutomaticRegistrationPage|"
+msgid "Try another provider"
+msgstr "Boşqa provayderni sinab köriş"
+
+#: src/qml/registration/AutomaticRegistrationPage.qml:129
+msgctxt "AutomaticRegistrationPage|"
+msgid "Automatic registration failed because of problems with all providers"
+msgstr "Barça provayderlar bilan muammolar yuzaga kelgani sababli avtomatik röyxatdan ötiş muvaffaqiyatsiz tugadi"
+
+#: src/qml/registration/CustomDataFormCard.qml:23
+msgctxt "CustomDataFormCard|"
+msgid "Enter additional information"
+msgstr "Qöşimça maʼlumotlarni kiriting"
+
+#: src/qml/registration/CustomDataFormCard.qml:27
+msgctxt "CustomDataFormCard|"
+msgid "The provider has requested more information"
+msgstr "Provayder köproq maʼlumot söradi"
+
+#: src/qml/registration/CustomDataFormCard.qml:28
+msgctxt "CustomDataFormCard|"
+msgid "Not everything may be required"
+msgstr "Hamma narsa ham majburiy bölmasligi mumkin"
+
+#: src/qml/registration/ManualRegistrationPage.qml:31
+msgctxt "ManualRegistrationPage|"
+msgid "Manual Registration"
+msgstr "Qölda röyxatdan ötiş"
+
+#: src/qml/registration/ManualRegistrationPage.qml:43
+msgctxt "ManualRegistrationPage|"
+msgid "Complete the registration form!"
+msgstr "Röyxatdan ötiş şaklini töldiring!"
+
+#: src/qml/registration/ManualRegistrationPage.qml:65
+msgctxt "ManualRegistrationPage|"
+msgid "Enter your desired credentials"
+msgstr "Kerakli hisob maʼlumotlarini kiriting"
+
+#: src/qml/registration/ManualRegistrationPage.qml:70
+msgctxt "ManualRegistrationPage|"
+msgid "Display name"
+msgstr "Körsatiladigan ism"
+
+#: src/qml/registration/ManualRegistrationPage.qml:79
+msgctxt "ManualRegistrationPage|"
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#: src/qml/registration/ManualRegistrationPage.qml:84
+msgctxt "ManualRegistrationPage|"
+msgid "Enter a valid username or leave the field empty for a random one"
+msgstr "Töğri foydalanuvçi nomini kiriting yoki tasodifiy nom uçun maydonni boş qoldiring"
+
+#: src/qml/registration/ManualRegistrationPage.qml:144
+msgctxt "ManualRegistrationPage|"
+msgid "The provider requires a stronger password."
+msgstr "Provayder kuçliroq parolni talab qiladi."
+
+#: src/qml/registration/ManualRegistrationPage.qml:193
+msgctxt "ManualRegistrationPage|"
+msgid "The username is already taken."
+msgstr "Uşbu foydalanuvçi nomi allaqaçon band."
+
+#: src/qml/registration/ManualRegistrationPage.qml:197
+msgctxt "ManualRegistrationPage|"
+msgid "A new random username has been generated."
+msgstr "Yangi tasodifiy foydalanuvçi nomi yaratildi."
+
+#: src/qml/registration/ProviderPage.qml:22
+msgctxt "ProviderPage|"
+msgid "Choose a Provider"
+msgstr "Provayderni tanlaş"
+
+#: src/qml/registration/ProviderPage.qml:26
+#: src/qml/registration/ProviderPage.qml:268
+#: src/qml/registration/ProviderPage.qml:281
+msgctxt "ProviderPage|"
+msgid "Filter"
+msgstr "Filtr"
+
+#: src/qml/registration/ProviderPage.qml:50
+msgctxt "ProviderPage|"
+msgid "Choose a provider to register!"
+msgstr "Röyxatdan ötiş uçun provayderni tanlang!"
+
+#: src/qml/registration/ProviderPage.qml:117
+msgctxt "ProviderPage|"
+msgid "Provider Address"
+msgstr "Provayder manzili"
+
+#: src/qml/registration/ProviderPage.qml:129
+msgctxt "ProviderPage|"
+msgid "Show connection settings"
+msgstr "Ulaniş sozlamalarini körsatiş"
+
+#: src/qml/registration/ProviderPage.qml:173
+msgctxt "ProviderPage|"
+msgid "Data storage/processing locations"
+msgstr "Maʼlumotlarni saqlaş/qayta işlaş joylari"
+
+#: src/qml/registration/ProviderPage.qml:178
+msgctxt "ProviderPage|"
+msgid "Languages"
+msgstr "Tillar"
+
+#: src/qml/registration/ProviderPage.qml:183
+msgctxt "ProviderPage|"
+msgid "Available/Listed since"
+msgstr "Mavjud/Röyxatda bölgan vaqti"
+
+#: src/qml/registration/ProviderPage.qml:188
+msgctxt "ProviderPage|"
+msgid "Maximum size of shared media"
+msgstr "Ulaşilgan medianing eng katta hajmi"
+
+#: src/qml/registration/ProviderPage.qml:193
+msgctxt "ProviderPage|"
+msgid "Message storage duration"
+msgstr "Xabarni saqlaş muddati"
+
+#: src/qml/registration/ProviderPage.qml:198
+msgctxt "ProviderPage|"
+msgid "Visit details page"
+msgstr "Tafsilotlar sahifasiga ötiş"
+
+#: src/qml/registration/ProviderPage.qml:199
+msgctxt "ProviderPage|"
+msgid "Open the provider's details web page"
+msgstr "Provayderning tafsilotlar veb-sahifasini oçiş"
+
+#: src/qml/registration/ProviderPage.qml:213
+msgctxt "ProviderPage|"
+msgid "Choose"
+msgstr "Tanlaş"
+
+#: src/qml/registration/ProviderPage.qml:214
+msgctxt "ProviderPage|"
+msgid "Requesting registration…"
+msgstr "Röyxatdan ötiş söralmoqda…"
+
+#: src/qml/registration/ProviderPage.qml:236
+msgctxt "ProviderPage|"
+msgid "You must enter a provider address"
+msgstr "Provayder manzilini kiritişingiz kerak"
+
+#: src/qml/registration/ProviderPage.qml:331
+msgctxt "ProviderPage|"
+msgid "The provider does not support registration via this app."
+msgstr "Provayder uşbu ilova orqali röyxatdan ötişni qöllab-quvvatlamaydi."
+
+#: src/qml/registration/ProviderPage.qml:334
+msgctxt "ProviderPage|"
+msgid "You are temporarily blocked: "
+msgstr "Siz vaqtinça bloklangansiz: "
+
+#: src/qml/registration/RegistrationButton.qml:27
+msgctxt "RegistrationButton|"
+msgid "Log in after email confirmation"
+msgstr "Elektron poçta tasdiqlangandan söng tizimga kiriş"
+
+#: src/qml/registration/RegistrationButton.qml:27
+msgctxt "RegistrationButton|"
+msgid "Register"
+msgstr "Röyxatdan ötiş"
+
+#: src/qml/registration/RegistrationButton.qml:28
+msgctxt "RegistrationButton|"
+msgid "Logging in…"
+msgstr "Tizimga kirilmoqda…"
+
+#: src/qml/registration/RegistrationButton.qml:28
+msgctxt "RegistrationButton|"
+msgid "Registering…"
+msgstr "Röyxatdan ötilmoqda…"
+
+#: src/qml/registration/RegistrationPage.qml:58
+msgctxt "RegistrationPage|"
+msgid "CAPTCHA input was wrong"
+msgstr "CAPTCHA kiritişi notoğri edi"
+
+#: src/qml/registration/RegistrationPage.qml:67
+msgctxt "RegistrationPage|"
+msgid "Required information is missing: "
+msgstr "Talab qilinadigan maʼlumotlar yetişmayapti: "
+
+#: src/qml/registration/RegistrationPage.qml:76
+msgctxt "RegistrationPage|"
+msgid "Registration failed:"
+msgstr "Röyxatdan ötiş muvaffaqiyatsiz tugadi:"
+
+#: src/qml/registration/WebRegistrationPage.qml:26
+msgctxt "WebRegistrationPage|"
+msgid "Web Registration"
+msgstr "Veb orqali röyxatdan ötiş"
+
+#: src/qml/registration/WebRegistrationPage.qml:30
+msgctxt "WebRegistrationPage|"
+msgid "Register via the provider's website!"
+msgstr "Provayder veb-sayti orqali röyxatdan öting!"
+
+#: src/qml/registration/WebRegistrationPage.qml:48
+msgctxt "WebRegistrationPage|"
+msgid "Step 1: Register account"
+msgstr "1-qadam: Hisobni röyxatdan ötkaziş"
+
+#: src/qml/registration/WebRegistrationPage.qml:52
+msgctxt "WebRegistrationPage|"
+msgid "The selected provider only supports web registration"
+msgstr "Tanlangan provayder faqat veb orqali röyxatdan ötişni qöllab-quvvatlaydi"
+
+#: src/qml/registration/WebRegistrationPage.qml:53
+msgctxt "WebRegistrationPage|"
+msgid "After creating an account via the provider's website, you can log in via Kaidan"
+msgstr "Provayder veb-sayti orqali hisob yaratganingizdan söng, Kaidan orqali tizimga kirişingiz mumkin"
+
+#: src/qml/registration/WebRegistrationPage.qml:58
+msgctxt "WebRegistrationPage|"
+msgid "Visit registration page"
+msgstr "Röyxatdan ötiş sahifasiga ötiş"
+
+#: src/qml/registration/WebRegistrationPage.qml:59
+msgctxt "WebRegistrationPage|"
+msgid "Open the provider's registration web page"
+msgstr "Provayderning röyxatdan ötiş veb-sahifasini oçiş"
+
+#: src/qml/registration/WebRegistrationPage.qml:69
+msgctxt "WebRegistrationPage|"
+msgid "Step 2: Log in with your registered account"
+msgstr "2-qadam: Röyxatdan ötgan hisobingiz bilan tizimga kiriş"
+
+#: src/qml/RosterPage.qml:37 src/qml/RosterPage.qml:224
+#: src/qml/RosterPage.qml:237
+msgctxt "RosterPage|"
+msgid "Filter"
+msgstr "Filtr"
+
+#: src/qml/RosterPage.qml:45
+msgctxt "RosterPage|"
+msgid "Pin & Move"
+msgstr "Mahkamlaş va siljitiş"
+
+#: src/qml/StartPage.qml:28
+msgctxt "StartPage|"
+msgid "Account Migration"
+msgstr "Hisob migratsiyasi"
+
+#: src/qml/StartPage.qml:28
+msgctxt "StartPage|"
+msgid "Account Creation"
+msgstr "Hisob yaratiş"
+
+#: src/qml/StartPage.qml:51
+msgctxt "StartPage|"
+msgid "Enjoy free communication on every device!"
+msgstr "Har bir qurilmada erkin muloqotdan zavqlaning!"
+
+#: src/qml/StartPage.qml:99
+msgctxt "StartPage|"
+msgid "Register"
+msgstr "Röyxatdan ötiş"
+
+#: src/qml/StartPage.qml:103
+msgctxt "StartPage|"
+msgid "Generate account automatically"
+msgstr "Hisobni avtomatik yaratiş"
+
+#: src/qml/StartPage.qml:108
+msgctxt "StartPage|"
+msgid "Create account manually"
+msgstr "Hisobni qölda yaratiş"
+
+#: src/QmlUtils.cpp:231
+msgctxt "QmlUtils|"
+msgid "Unknown size"
+msgstr "Nomalum ölçam"
+
+#: src/RosterController.cpp:127
+#, qt-format
+msgctxt "RosterController|%1 is a JID, %2 an error message"
+msgid "%1 could not be added: %2"
+msgstr "%1 ni qöşib bölmadi: %2"
+
+#: src/RosterController.cpp:134
+msgctxt "RosterController|"
+msgid "Could not add contact as a result of not being connected."
+msgstr "Ulanmaganligi sababli kontaktni qöşib bölmadi."
+
+#: src/RosterController.cpp:144
+msgctxt "RosterController|"
+msgid "Could not rename contact as a result of not being connected."
+msgstr "Ulanmaganligi sababli kontakt nomini özgartirib bölmadi."
+
+#: src/RosterController.cpp:154
+#, qt-format
+msgctxt "RosterController|%1 is a contact JID, %2 an error message"
+msgid "Requesting to see the personal data of %1 failed because of a connection problem: %2"
+msgstr "Ulaniş muammosi sababli %1 ning şaxsiy maʼlumotlarini körişni söraş muvaffaqiyatsiz tugadi: %2"
+
+#: src/RosterController.cpp:167
+#, qt-format
+msgctxt "RosterController|%1 is a contact JID"
+msgid "Allowing %1 to see your personal data failed"
+msgstr "%1 ga şaxsiy maʼlumotlaringizni körişga ruxsat beriş muvaffaqiyatsiz tugadi"
+
+#: src/RosterController.cpp:179
+#, qt-format
+msgctxt "RosterController|%1 is a contact JID"
+msgid "Stopping %1 to see your personal data failed"
+msgstr "%1 ga şaxsiy maʼlumotlaringizni körişni töxtatiş muvaffaqiyatsiz tugadi"
+
+#: src/RosterController.cpp:272
+msgctxt "RosterController|"
+msgid "Could not remove contact as a result of not being connected."
+msgstr "Ulanmaganligi sababli kontaktni olib taşlab bölmadi."
+
+#: src/RosterItem.cpp:33
+msgctxt "QObject|"
+msgid "Provider"
+msgstr "Provayder"
+
+#: src/RosterItem.cpp:38
+msgctxt "QObject|"
+msgid "Notes"
+msgstr "Eslatmalar"
+
+#: src/RosterModel.cpp:763
+msgctxt "RosterModel|"
+msgid "Yesterday"
+msgstr "Keça"
+
+#: src/VCardModel.cpp:131
+msgctxt "VCardModel|"
+msgid "Name"
+msgstr "Nomi"
+
+#: src/VCardModel.cpp:132
+msgctxt "VCardModel|"
+msgid "Nickname"
+msgstr "Taxallus"
+
+#: src/VCardModel.cpp:133
+msgctxt "VCardModel|"
+msgid "About"
+msgstr "Haqida"
+
+#: src/VCardModel.cpp:134
+msgctxt "VCardModel|"
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: src/VCardModel.cpp:135
+msgctxt "VCardModel|"
+msgid "Birthday"
+msgstr "Tuğilgan kun"
+
+#: src/VCardModel.cpp:142
+msgctxt "VCardModel|"
+msgid "Website"
+msgstr "Veb-sayt"

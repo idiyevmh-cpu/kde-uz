@@ -1,0 +1,97 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.calligra.sheets.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.calligra.sheets.metainfo.xml:6
+msgid "Calligra Sheets"
+msgstr "Calligra Sheets"
+
+#. (itstool) path: component/summary
+#: org.kde.calligra.sheets.metainfo.xml:7
+msgid "Spreadsheet"
+msgstr "Elektron jadval"
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:9
+msgid "Calligra Sheets is a fully-featured calculation and spreadsheet tool. Use it to quickly create and calculate various business-related spreadsheets, such as income and expenditure, employee working hours, etc."
+msgstr "Calligra Sheets — töliq funksiyali hisob-kitob va elektron jadvallar vositasi. Undan daromad va xarajatlar, xodimlarning iş vaqti kabi turli jadvallarni tez yaratiş va hisoblaş uçun foydalaning."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:13
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:15
+msgid "Use shapes to take notes or mind maps"
+msgstr "Qaydlar yoki aql xaritalarini yaratiş uçun şakllardan foydalaning"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:16
+msgid "Large range of pre-defined templates"
+msgstr "Oldindan tayyorlangan andozalarning katta tanlovi"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:17
+msgid "Powerful and comprehensive formula list"
+msgstr "Kuçli va keng qamrovli formulalar röyxati"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:18
+msgid "Work in a familiar environment"
+msgstr "Taniş muhitda işlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:46
+msgid "Improve OpenDocument 1.4 compatibility and add support for opening flat OpenDocument spreadsheets (FODS)."
+msgstr "OpenDocument 1.4 mosligi yaxşilandi va tekis OpenDocument jadvallarini (FODS) oçiş qöllab-quvvatlovi qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:47
+msgid "Expand spreadsheet function support, including LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC and YIELD, and improve compatibility with LibreOffice."
+msgstr "LINEST, LOGEST, FORECAST, CHISQDIST, CHISQINV, PRICE, PRICEDISC va YIELD kabi jadval funksiyalari qöllab-quvvatlovi kengaytirildi hamda LibreOffice bilan moslik yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:48
+msgid "Fix formula evaluation, matrix import, array calculations and recalculation of dependent formulas. Improve calculation performance and prevent crashes, infinite loops and division by zero in financial functions."
+msgstr "Formulalarni hisoblaş, matritsa importi, massiv hisob-kitoblari va boğliq formulalarni qayta hisoblaş tuzatildi. Hisoblaş unumdorligi oşirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:49
+msgid "Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files."
+msgstr "Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.sheets.metainfo.xml:50
+msgid "Fix memory leaks when editing documents and working with shapes."
+msgstr "Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:81
+msgid "This release add flatpak support to the Calligra Office suite."
+msgstr "Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:87
+msgid "The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface."
+msgstr "Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.sheets.metainfo.xml:88
+msgid "As part of the Qt6 port, Sheets lost its scripting system based on the unmaintained Kross framework. Visually a noticable change is that the cell editor moved from a docker positioned on the left of the spreadsheet view by default to a normal widget on the top. This takes a lot less space which can be used by the spreadsheet."
+msgstr "Qt6 ga ötiş doirasida katak muharriri çap yon paneldan yuqoriga, oddiy vidjetga köçirildi, bu esa jadval uçun köproq joy böşatadi."

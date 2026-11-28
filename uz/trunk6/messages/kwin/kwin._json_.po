@@ -1,0 +1,861 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kwin._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 01:13+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kcms/animations/kcm_animations.json
+msgctxt "X-KDE-Keywords"
+msgid "animations,animation speed,transitions,effects,window open close,window open/close,window maximize,window minimize,window full screen,peek at desktop,peek desktop,virtual desktop switching,fade effect,glide effect,scale effect,stretch effect,magic lamp effect,squash effect,eye on screen effect,window aperture effect,slide effect,fading popups effect,sliding popups effect,login effect,logout effect"
+msgstr "animatsiyalar,animatsiya tezligi,ötişlar,effektlar,oynani oçiş yopiş,oynani kattalaştiriş,oynani kiçraytiriş,töliq ekran,iş stoliga qaraş,virtual iş stolini almaşiş,söniş effekti,sirpaniş effekti,masştab effekti,çöziş effekti,sehrli çiroq effekti,siqiş effekti,ekrandagi köz effekti,oyna diafragmasi effekti,siljiş effekti,kiriş effekti,çiqiş effekti"
+
+#: src/kcms/decoration/kcm_kwindecoration.json
+msgctxt "X-KDE-Keywords"
+msgid "kwin,window,manager,border,style,theme,look,feel,layout,button,handle,edge,kwm,decoration,window decorations,titlebar,window buttons,window border,skin,shadow"
+msgstr "kwin,oyna,menejer,çegara,uslub,mavzu,köriniş,tartib,tugma,tutqiç,çet,kwm,bezak,oyna bezaklari,sarlavha satri,oyna tugmalari,oyna çegarasi,soya"
+
+#: src/kcms/desktop/kcm_kwin_virtualdesktops.json
+msgctxt "X-KDE-Keywords"
+msgid "desktop,desktops,number,virtual desktop,multiple desktops,pager,pager widget,pager applet,pager settings,indicator,navigation,cube,slide,workspaces"
+msgstr "iş stoli,iş stollari,raqam,virtual iş stoli,köp iş stollari,peyjer,peyjer vidjeti,peyjer sozlamalari,indikator,navigatsiya,kub,slayd,iş maydonlari"
+
+#: src/kcms/effects/kcm_kwin_effects.json
+msgctxt "X-KDE-Keywords"
+msgid "kwin,window,manager,effect,3D effects,2D effects,graphical effects,desktop effects,animations,various animations,window management effects,animations,desktop animations,rendering,render,snap helper effect,track mouse effect,blur effect,fall apart effect,highlight window effect,mouse mark effect,screenshot effect,sheet effect,thumbnail aside effect,translucency,translucency effect,transparency,window geometry effect,wobbly windows effect,startup feedback effect,dialog parent effect,dim inactive effect,dim screen effect,slide back effect,eye candy,candy,cover switch effect,desktop cube effect,desktop cube animation effect,desktop grid effect,background contrast effect,bling,fading,movement,motion,overview windows effect,accessibility,cursor,pointer,mouse,hide cursor,hide cursor effect,hide pointer,hide pointer effect,hide mouse,hide mouse effect"
+msgstr "kwin,oyna,menejer,effekt,3D effektlar,2D effektlar,grafik effektlar,iş stoli effektlari,animatsiyalar,oynani boşqariş effektlari,renderlaş,xiralik effekti,ajratib körsatiş effekti,ekran rasmi effekti,yarim şaffoflik,şaffoflik,tebranuvçi oynalar effekti,işga tuşiş effekti,nofaollarni xiralaştiriş,ekranni xiralaştiriş,iş stoli kubi effekti,iş stoli töri effekti,fon kontrasti effekti,kursor,siçqonça,kursorni yaşiriş"
+
+#: src/kcms/options/kcm_kwinoptions.json
+msgctxt "X-KDE-Keywords"
+msgid "focus,placement,window behavior,window actions,animation,raise,auto raise,windows,frame,titlebar,doubleclick,desktop,snap,movement,activation,activate,pip,picture in picture,picture-in-picture"
+msgstr "fokus,joylaşuv,oyna xatti-harakati,oyna amallari,animatsiya,kötariş,avto kötariş,oynalar,ramka,sarlavha satri,ikki marta bosiş,iş stoli,yopişiş,harakat,faollaştiriş,pip,tasvir içida tasvir"
+
+#: src/kcms/rules/kcm_kwinrules.json
+msgctxt "X-KDE-Keywords"
+msgid "size,position,state,window behavior,windows,specific,workarounds,remember,rules,window rules,apps,applications"
+msgstr "ölçam,joylaşuv,holat,oyna xatti-harakati,oynalar,maxsus,eslab qoliş,qoidalar,oyna qoidalari,ilovalar"
+
+#: src/kcms/screenedges/kcm_kwinscreenedges.json
+msgctxt "X-KDE-Keywords"
+msgid "kwin,window,manager,effect,corner,edge,border,action,switch,desktop,kwin screen edges,desktop edges,screen edges,maximize windows,tile windows,side of screen,screen behavior,switch desktop,virtual desktop,screen corners,borders,screen borders,desktop borders,desktop corners,corners,sticky corners,sticky edges,edge barriers,corner barriers"
+msgstr "kwin,oyna,menejer,effekt,burçak,çet,çegara,amal,almaşiş,iş stoli,ekran çetlari,iş stoli çetlari,oynalarni kattalaştiriş,oynalarni plitkalaş,ekran tomoni,virtual iş stoli,ekran burçaklari,yopişqoq burçaklar,çet tösiqlari"
+
+#: src/kcms/screenedges/kcm_kwintouchscreen.json
+msgctxt "X-KDE-Keywords"
+msgid "kwin,window,manager,effect,edge,border,action,switch,desktop,desktop edges,screen edges,side of screen,screen behavior,touch screen"
+msgstr "kwin,oyna,menejer,effekt,çet,çegara,amal,almaşiş,iş stoli,iş stoli çetlari,ekran çetlari,ekran tomoni,sensor ekran"
+
+#: src/kcms/scripts/kcm_kwin_scripts.json
+msgctxt "X-KDE-Keywords"
+msgid "kwin script,plugins,window manager"
+msgstr "kwin skripti,plaginlar,oyna boşqaruviçi,kwin script,plugins,window manager"
+
+#: src/kcms/taskswitching/kcm_kwin_taskswitching.json
+msgctxt "X-KDE-Keywords"
+msgid "window,windows,switcher,window switcher,switching,window switching,alttab,alt-tab,alt+tab,alt tab,apps changer,application changer,app,task,switch,task switcher"
+msgstr "oyna,oynalar,almaştirgiç,oyna almaştirgiçi,almaştiriş,alt-tab,alt+tab,ilova,vazifa,vazifa almaştirgiçi,window,switcher"
+
+#: src/kcms/virtualkeyboard/kcm_virtualkeyboard.json
+msgctxt "X-KDE-Keywords"
+msgid "software keyboard,virtual keyboard,touch keyboard,on screen keyboard,input methods"
+msgstr "dasturiy klaviatura,virtual klaviatura,sensor klaviatura,ekran klaviaturasi,kiritiş usullari,virtual keyboard"
+
+#: src/kcms/xwayland/kcm_kwinxwayland.json
+msgctxt "X-KDE-Keywords"
+msgid "xwayland,global,keys,forward"
+msgstr "xwayland,global,tugmalar,uzatiş,keys,forward"
+
+#: src/kcms/animations/kcm_animations.json
+msgctxt "Name"
+msgid "Animations"
+msgstr "Animatsiyalar"
+
+#: src/kcms/decoration/kcm_kwindecoration.json
+msgctxt "Name"
+msgid "Window Decorations"
+msgstr "Oyna bezaklari"
+
+#: src/kcms/desktop/kcm_kwin_virtualdesktops.json
+msgctxt "Name"
+msgid "Virtual Desktops"
+msgstr "Virtual iş stollari"
+
+#: src/kcms/effects/kcm_kwin_effects.json
+msgctxt "Name"
+msgid "Desktop Effects"
+msgstr "Iş stoli effektlari"
+
+#: src/kcms/options/kcm_kwinoptions.json
+msgctxt "Name"
+msgid "Window Behavior"
+msgstr "Oyna xatti-harakati"
+
+#: src/kcms/rules/kcm_kwinrules.json
+msgctxt "Name"
+msgid "Window Rules"
+msgstr "Oyna qoidalari"
+
+#: src/kcms/screenedges/kcm_kwinscreenedges.json
+msgctxt "Name"
+msgid "Screen Edges"
+msgstr "Ekran çetlari"
+
+#: src/kcms/screenedges/kcm_kwintouchscreen.json
+msgctxt "Name"
+msgid "Touchscreen Gestures"
+msgstr "Sensorli ekran imo-işoralari"
+
+#: src/kcms/scripts/kcm_kwin_scripts.json
+msgctxt "Name"
+msgid "KWin Scripts"
+msgstr "KWin skriptlari"
+
+#: src/kcms/taskswitching/kcm_kwin_taskswitching.json
+msgctxt "Name"
+msgid "Task Switching"
+msgstr "Vazifalarni almaştiriş"
+
+#: src/kcms/virtualkeyboard/kcm_virtualkeyboard.json
+msgctxt "Name"
+msgid "Virtual Keyboard"
+msgstr "Virtual klaviatura"
+
+#: src/kcms/xwayland/kcm_kwinxwayland.json
+msgctxt "Name"
+msgid "Legacy X11 App Support"
+msgstr "Eski X11 ilovalarini qöllab-quvvatlaş"
+
+#: src/plugins/blendchanges/metadata.json
+msgctxt "Name"
+msgid "Blend Changes"
+msgstr "Özgarişlarni uyğunlaştiriş"
+
+#: src/plugins/blur/metadata.json
+msgctxt "Name"
+msgid "Blur"
+msgstr "Xiralaştiriş (Blur)"
+
+#: src/plugins/colorblindnesscorrection/metadata.json
+msgctxt "Name"
+msgid "Colorblindness Correction"
+msgstr "Daltonizmni tuzatiş"
+
+#: src/plugins/colorpicker/metadata.json
+msgctxt "Name"
+msgid "Color Picker"
+msgstr "Rang tanlagiç"
+
+#: src/plugins/desktopchangeosd/package/metadata.json
+msgctxt "Name"
+msgid "Desktop Change OSD"
+msgstr "Iş stoli özgarişi OSD ekrani"
+
+#: src/plugins/dialogparent/package/metadata.json
+msgctxt "Name"
+msgid "Dialog Parent"
+msgstr "Ota-ona muloqot oynasi"
+
+#: src/plugins/diminactive/metadata.json
+msgctxt "Name"
+msgid "Dim Inactive"
+msgstr "Nofaollarni xiralaştiriş"
+
+#: src/plugins/dimscreen/package/metadata.json
+msgctxt "Name"
+msgid "Dim Screen for Administrator Mode"
+msgstr "Administrator rejimi uçun ekranni xiralaştiriş"
+
+#: src/plugins/dwellclicker/metadata.json
+msgctxt "Name"
+msgid "Dwell Clicker"
+msgstr "Kutib bosgiç (Dwell Clicker)"
+
+#: src/plugins/eyeonscreen/package/metadata.json
+msgctxt "Name"
+msgid "Eye on Screen"
+msgstr "Ekrandagi köz"
+
+#: src/plugins/fadedesktop/package/metadata.json
+#: src/plugins/fade/package/metadata.json
+msgctxt "Name"
+msgid "Fade"
+msgstr "Söndiriş"
+
+#: src/plugins/fadingpopups/package/metadata.json
+msgctxt "Name"
+msgid "Fading popups"
+msgstr "Sönib boruvçi qalqib çiquvçi oynalar"
+
+#: src/plugins/fallapart/metadata.json
+msgctxt "Name"
+msgid "Fall Apart"
+msgstr "Parçalaniş"
+
+#: src/plugins/frozenapp/package/metadata.json
+msgctxt "Name"
+msgid "Desaturate Unresponsive Applications"
+msgstr "Javob bermayotgan ilovalarni rangsizlantiriş"
+
+#: src/plugins/fullscreen/package/metadata.json
+#: src/plugins/maximize/package/metadata.json
+msgctxt "Name"
+msgid "Stretch"
+msgstr "Çöziş"
+
+#: src/plugins/glide/metadata.json
+msgctxt "Name"
+msgid "Glide"
+msgstr "Sirpaniş"
+
+#: src/plugins/hidecursor/metadata.json
+msgctxt "Name"
+msgid "Hide Cursor"
+msgstr "Kursorni yaşiriş"
+
+#: src/plugins/highlightwindow/metadata.json
+msgctxt "Name"
+msgid "Highlight Window"
+msgstr "Oynani ajratib körsatiş"
+
+#: src/plugins/invert/metadata.json
+msgctxt "Name"
+msgid "Invert"
+msgstr "Teskari aylantiriş"
+
+#: src/plugins/kscreen/metadata.json
+msgctxt "Name"
+msgid "Kscreen"
+msgstr "Kscreen"
+
+#: src/plugins/login/package/metadata.json
+msgctxt "Name"
+msgid "Login"
+msgstr "Kiriş"
+
+#: src/plugins/logout/package/metadata.json
+msgctxt "Name"
+msgid "Logout"
+msgstr "Tizimdan çiqiş"
+
+#: src/plugins/magiclamp/metadata.json
+msgctxt "Name"
+msgid "Magic Lamp"
+msgstr "Sehrli çiroq"
+
+#: src/plugins/magnifier/metadata.json
+msgctxt "Name"
+msgid "Magnifier"
+msgstr "Lupa (Magnifier)"
+
+#: src/plugins/minimizeall/package/metadata.json
+msgctxt "Name"
+msgid "MinimizeAll"
+msgstr "MinimizeAll"
+
+#: src/plugins/mouseclick/metadata.json
+msgctxt "Name"
+msgid "Mouse Click Animation"
+msgstr "Siçqonça bosilişi animatsiyasi"
+
+#: src/plugins/mousemark/metadata.json
+msgctxt "Name"
+msgid "Mouse Mark"
+msgstr "Siçqonça bilan çiziş"
+
+#: src/plugins/outputlocator/metadata.json
+msgctxt "Name"
+msgid "Output Locator"
+msgstr "Çiqiş joylaşuvini aniqlagiç"
+
+#: src/plugins/overview/metadata.json
+msgctxt "Name"
+msgid "Overview"
+msgstr "Umumiy köriniş"
+
+#: src/plugins/scale/package/metadata.json
+msgctxt "Name"
+msgid "Scale"
+msgstr "Masştablaş"
+
+#: src/plugins/screenedge/metadata.json
+msgctxt "Name"
+msgid "Highlight Screen Edges and Hot Corners"
+msgstr "Ekran çetlari va tezkor burçaklarni ajratib körsatiş"
+
+#: src/plugins/screentransform/metadata.json
+msgctxt "Name"
+msgid "Transform"
+msgstr "Şaklini özgartiriş"
+
+#: src/plugins/sessionquit/package/metadata.json
+msgctxt "Name"
+msgid "Session Quit"
+msgstr "Seansdan çiqiş"
+
+#: src/plugins/shakecursor/metadata.json
+msgctxt "Name"
+msgid "Shake Cursor"
+msgstr "Kursorni silkitiş"
+
+#: src/plugins/sheet/metadata.json
+msgctxt "Name"
+msgid "Sheet"
+msgstr "Varaq"
+
+#: src/plugins/showcompositing/metadata.json
+msgctxt "Name"
+msgid "Show Compositing"
+msgstr "Kompozitsiyani körsatiş"
+
+#: src/plugins/showfps/metadata.json
+msgctxt "Name"
+msgid "Show FPS"
+msgstr "FPS ni körsatiş"
+
+#: src/plugins/showpaint/metadata.json
+msgctxt "Name"
+msgid "Show Paint"
+msgstr "Çizişni körsatiş"
+
+#: src/plugins/slideback/metadata.json
+msgctxt "Name"
+msgid "Slide Back"
+msgstr "Orqaga suriş"
+
+#: src/plugins/slide/metadata.json
+msgctxt "Name"
+msgid "Slide"
+msgstr "Suriş"
+
+#: src/plugins/slidingnotifications/metadata.json
+msgctxt "Name"
+msgid "Sliding notifications"
+msgstr "Suriluvçi bildirişnomalar"
+
+#: src/plugins/slidingpopups/metadata.json
+msgctxt "Name"
+msgid "Sliding popups"
+msgstr "Suriluvçi qalqib çiquvçi oynalar"
+
+#: src/plugins/squash/package/metadata.json
+msgctxt "Name"
+msgid "Squash"
+msgstr "Siqiş"
+
+#: src/plugins/startupfeedback/metadata.json
+msgctxt "Name"
+msgid "Startup Feedback"
+msgstr "Işga tuşiriş qayta aloqasi"
+
+#: src/plugins/synchronizeskipswitcher/package/metadata.json
+msgctxt "Name"
+msgid "Synchronize Skip Switcher with Taskbar"
+msgstr "Vazifalar panelidan çiqarib taşlanganlarni almaştirgiç bilan sinxronlaş"
+
+#: src/plugins/systembell/metadata.json
+msgctxt "Name"
+msgid "System Bell"
+msgstr "Tizim qönğiroği"
+
+#: src/plugins/thumbnailaside/metadata.json
+msgctxt "Name"
+msgid "Thumbnail Aside"
+msgstr "Eskiz çetda"
+
+#: src/plugins/tileseditor/metadata.json
+msgctxt "Name"
+msgid "Tiling Editor"
+msgstr "Koşinlaş muharriri"
+
+#: src/plugins/touchpoints/metadata.json
+msgctxt "Name"
+msgid "Touch Points"
+msgstr "Tegiş nuqtalari"
+
+#: src/plugins/trackmouse/metadata.json
+msgctxt "Name"
+msgid "Track Mouse"
+msgstr "Siçqonçani kuzatiş"
+
+#: src/plugins/translucency/package/metadata.json
+msgctxt "Name"
+msgid "Translucency"
+msgstr "Yarim şaffoflik"
+
+#: src/plugins/videowall/package/metadata.json
+msgctxt "Name"
+msgid "Video Wall"
+msgstr "Video devori"
+
+#: src/plugins/windowaperture/package/metadata.json
+msgctxt "Name"
+msgid "Window Aperture"
+msgstr "Oyna diafragmasi"
+
+#: src/plugins/windowview/metadata.json
+msgctxt "Name"
+msgid "Present Windows"
+msgstr "Oynalarni namoyiş qiliş"
+
+#: src/plugins/wobblywindows/metadata.json
+msgctxt "Name"
+msgid "Wobbly Windows"
+msgstr "Tebranuvçi oynalar"
+
+#: src/plugins/zoom/metadata.json
+msgctxt "Name"
+msgid "Zoom"
+msgstr "Massştab"
+
+#: src/tabbox/switchers/thumbnail_grid/metadata.json
+msgctxt "Name"
+msgid "Thumbnail Grid"
+msgstr "Eskizlar katagi"
+
+#: src/kcms/animations/kcm_animations.json
+msgctxt "Description"
+msgid "Configure animation speed and style"
+msgstr "Animatsiya tezligi va uslubini sozlaş"
+
+#: src/kcms/decoration/kcm_kwindecoration.json
+msgctxt "Description"
+msgid "Configure window titlebars and borders"
+msgstr "Oyna sarlavha panellari va çegaralarini sozlaş"
+
+#: src/kcms/desktop/kcm_kwin_virtualdesktops.json
+msgctxt "Description"
+msgid "Configure navigation, number and layout of virtual desktops"
+msgstr "Virtual iş stollari navigatsiyasi, soni va tartibini sozlaş"
+
+#: src/kcms/effects/kcm_kwin_effects.json
+msgctxt "Description"
+msgid "Configure compositor settings for desktop effects"
+msgstr "Iş stoli effektlari uçun kompozitor sozlamalarini sozlaş"
+
+#: src/kcms/options/kcm_kwinoptions.json
+msgctxt "Description"
+msgid "Configure window actions and behavior"
+msgstr "Oyna amallari va xatti-harakatini sozlaş"
+
+#: src/kcms/rules/kcm_kwinrules.json
+msgctxt "Description"
+msgid "Individual Window Behavior"
+msgstr "Alohida oynalar xatti-harakati"
+
+#: src/kcms/screenedges/kcm_kwinscreenedges.json
+msgctxt "Description"
+msgid "Configure active screen corners and edges"
+msgstr "Faol ekran burçaklari va çetlarini sozlaş"
+
+#: src/kcms/screenedges/kcm_kwintouchscreen.json
+msgctxt "Description"
+msgid "Configure touch screen swipe gestures"
+msgstr "Sensorli ekran suriş imo-işoralarini sozlaş"
+
+#: src/kcms/scripts/kcm_kwin_scripts.json
+msgctxt "Description"
+msgid "Manage KWin scripts"
+msgstr "KWin skriptlarini boşqariş"
+
+#: src/kcms/taskswitching/kcm_kwin_taskswitching.json
+msgctxt "Description"
+msgid "Navigation Through Windows"
+msgstr "Oynalar böylab navigatsiya"
+
+#: src/kcms/virtualkeyboard/kcm_virtualkeyboard.json
+msgctxt "Description"
+msgid "Select which virtual keyboard to use"
+msgstr "Qaysi virtual klaviaturadan foydalanişni tanlang"
+
+#: src/kcms/xwayland/kcm_kwinxwayland.json
+msgctxt "Description"
+msgid "Select which keys will be globally available to legacy X11 apps"
+msgstr "Eski X11 ilovalari uçun qaysi tugmalar global mavjud bölişini tanlang"
+
+#: src/plugins/blendchanges/metadata.json
+msgctxt "Description"
+msgid "Animates system style changes"
+msgstr "Tizim uslubi özgarişlarini animatsiya qiladi"
+
+#: src/plugins/blur/metadata.json
+msgctxt "Description"
+msgid "Blurs the background behind semi-transparent windows"
+msgstr "Yarim şaffof oynalar ortidagi fonni xiralaştiradi"
+
+#: src/plugins/colorblindnesscorrection/metadata.json
+msgctxt "Description"
+msgid "Enhances color perception for color blindness"
+msgstr "Daltonizm uçun rang idrokini yaxşilaydi"
+
+#: src/plugins/colorpicker/metadata.json
+msgctxt "Description"
+msgid "Supports picking a color"
+msgstr "Rang tanlaşni qöllab-quvvatlaydi"
+
+#: src/plugins/desktopchangeosd/package/metadata.json
+msgctxt "Description"
+msgid "An on screen display indicating the desktop change"
+msgstr "Iş stoli özgarişini körsatuvçi ekrandagi bildirişnoma (OSD)"
+
+#: src/plugins/dialogparent/package/metadata.json
+msgctxt "Description"
+msgid "Darkens the parent window of the currently active dialog"
+msgstr "Hozirda faol muloqot oynasining ota-ona oynasini qoraytiradi"
+
+#: src/plugins/diminactive/metadata.json
+msgctxt "Description"
+msgid "Darken inactive windows"
+msgstr "Nofaol oynalarni qoraytiriş"
+
+#: src/plugins/dimscreen/package/metadata.json
+msgctxt "Description"
+msgid "Darkens the entire screen when requesting root privileges"
+msgstr "Root huquqlari söralganda butun ekranni qoraytiradi"
+
+#: src/plugins/dwellclicker/metadata.json
+msgctxt "Description"
+msgid "Automatically performs a mouse click when the user keeps the cursor still for a set amount of time"
+msgstr "Foydalanuvçi kursorni belgilangan vaqt davomida harakatsiz uşlab turganda siçqonça bosilişini avtomatik bajaradi"
+
+#: src/plugins/eyeonscreen/package/metadata.json
+msgctxt "Description"
+msgid "Suck windows into the desktop"
+msgstr "Oynalarni iş stoliga sörib oladi"
+
+#: src/plugins/fadedesktop/package/metadata.json
+msgctxt "Description"
+msgid "Fade between virtual desktops when switching"
+msgstr "Almaştirişda virtual iş stollari örtasida söniş"
+
+#: src/plugins/fade/package/metadata.json
+msgctxt "Description"
+msgid "Make windows fade in and out when they are shown or hidden"
+msgstr "Körsatilganda yoki yaşirilganda oynalarni asta-sekin paydo böladigan va sönadigan qiliş"
+
+#: src/plugins/fadingpopups/package/metadata.json
+msgctxt "Description"
+msgid "Fade popups in and out"
+msgstr "Qalqib çiquvçi oynalarni asta-sekin paydo böladigan va sönadigan qiliş"
+
+#: src/plugins/fallapart/metadata.json
+msgctxt "Description"
+msgid "Closed windows fall into pieces"
+msgstr "Yopilgan oynalar bölaklarga bölinib ketadi"
+
+#: src/plugins/frozenapp/package/metadata.json
+msgctxt "Description"
+msgid "Desaturate windows of unresponsive (frozen) applications"
+msgstr "Javob bermayotgan (qotib qolgan) ilovalar oynalari rangini töyintirmaslik"
+
+#: src/plugins/fullscreen/package/metadata.json
+msgctxt "Description"
+msgid "Stretch windows going to and leaving full screen mode"
+msgstr "Töliq ekran rejimiga ötganda va undan çiqqanda oynalarni çöziş"
+
+#: src/plugins/glide/metadata.json
+msgctxt "Description"
+msgid "Glide windows as they appear or disappear"
+msgstr "Paydo bölganda yoki yöqolganda oynalarni sirpantiriş"
+
+#: src/plugins/hidecursor/metadata.json
+msgctxt "Description"
+msgid "Hide mouse cursor on inactivity or keyboard input"
+msgstr "Harakatsizlikda yoki klaviatura orqali kiritilganda siçqonça kursorini yaşiriş"
+
+#: src/plugins/highlightwindow/metadata.json
+msgctxt "Description"
+msgid "Highlight the appropriate window when hovering over taskbar entries"
+msgstr "Vazifalar paneli elementlari ustiga borganda tegişli oynani ajratib körsatiş"
+
+#: src/plugins/invert/metadata.json
+msgctxt "Description"
+msgid "Inverts the color of the desktop and windows; activated with a keyboard shortcut"
+msgstr "Iş stoli va oynalar rangini teskari qiladi; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/kscreen/metadata.json
+msgctxt "Description"
+msgid "Helper Effect for KScreen"
+msgstr "KScreen uçun yordamçi effekt"
+
+#: src/plugins/login/package/metadata.json
+msgctxt "Description"
+msgid "Fade to the desktop when logging in"
+msgstr "Tizimga kirişda iş stoliga asta-sekin ötiş"
+
+#: src/plugins/logout/package/metadata.json
+msgctxt "Description"
+msgid "Fade to the logout screen"
+msgstr "Çiqiş ekraniga asta-sekin ötiş"
+
+#: src/plugins/magiclamp/metadata.json
+msgctxt "Description"
+msgid "Simulate a magic lamp when minimizing windows"
+msgstr "Oynalarni qayirganda sehrli çiroq effektini simulyatsiya qiliş"
+
+#: src/plugins/magnifier/metadata.json
+msgctxt "Description"
+msgid "Magnify the section of the screen that is near the mouse cursor; activated with a keyboard shortcut"
+msgstr "Siçqonça kursi yaqinidagi ekran qismini kattalaştiradi; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/maximize/package/metadata.json
+msgctxt "Description"
+msgid "Stretch windows when they are maximized or restored"
+msgstr "Oynalar kattalaştirilganda yoki tiklanganda ularni çöziş"
+
+#: src/plugins/minimizeall/package/metadata.json
+msgctxt "Description"
+msgid "Adds a shortcut to minimize and restore all windows"
+msgstr "Barça oynalarni qayiriş va tiklaş uçun tezkor tugma qöşadi"
+
+#: src/plugins/mouseclick/metadata.json
+msgctxt "Description"
+msgid "Creates an animation whenever a mouse button is clicked. This is useful for screenrecordings/presentations. Activated with a keyboard shortcut"
+msgstr "Siçqonça tugmasi bosilganda animatsiya yaratadi. Bu ekran yozuvlari/taqdimotlar uçun foydalidir. Klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/mousemark/metadata.json
+msgctxt "Description"
+msgid "Allows you to draw lines on the desktop; activated with a keyboard shortcut"
+msgstr "Iş stolida çiziqlar çiziş imkonini beradi; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/outputlocator/metadata.json
+msgctxt "Description"
+msgid "Show screen names"
+msgstr "Ekran nomlarini körsatiş"
+
+#: src/plugins/overview/metadata.json
+msgctxt "Description"
+msgid "Allows you to overview virtual desktops and windows; activated with a keyboard shortcut"
+msgstr "Virtual iş stollari va oynalarni közdan keçiriş imkonini beradi; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/scale/package/metadata.json
+msgctxt "Description"
+msgid "Make windows scale in and out when they are shown or hidden"
+msgstr "Oynalar körsatilganda yoki yaşirilganda ularni masştablaştiriş"
+
+#: src/plugins/screenedge/metadata.json
+msgctxt "Description"
+msgid "Highlights screen edges and corners that trigger actions when touched as the cursor approaches them"
+msgstr "Körsatkiç yaqinlaşganda tegilganda amallarni işga tuşiruvçi ekran çetlari va burçaklarini ajratib körsatadi"
+
+#: src/plugins/screentransform/metadata.json
+msgctxt "Description"
+msgid "Animates display transformations"
+msgstr "Displey özgarişlarini animatsiya qiladi"
+
+#: src/plugins/sessionquit/package/metadata.json
+msgctxt "Description"
+msgid "Keep the desktop background alive during logout until the end"
+msgstr "Çiqiş paytida iş stoli fonini oxirigaça faol saqlaş"
+
+#: src/plugins/shakecursor/metadata.json
+msgctxt "Description"
+msgid "Makes the cursor larger when the pointer is quickly moved back and forth"
+msgstr "Körsatkiç tezda oldinga va orqaga harakatlantirilganda kursorni kattalaştiradi"
+
+#: src/plugins/sheet/metadata.json
+msgctxt "Description"
+msgid "Make modal dialogs smoothly fly in and out when they are shown or hidden"
+msgstr "Modal muloqot oynalari körsatilganda yoki yaşirilganda silliq uçib kirişi va çiqişini taʼminlaş"
+
+#: src/plugins/showcompositing/metadata.json
+msgctxt "Description"
+msgid "Display if compositing is active"
+msgstr "Kompozitsiya faol ekanligini körsatiş"
+
+#: src/plugins/showfps/metadata.json
+msgctxt "Description"
+msgid "Display KWin's performance in the corner of the screen"
+msgstr "Ekran burçagida KWin unumdorligini körsatiş"
+
+#: src/plugins/showpaint/metadata.json
+msgctxt "Description"
+msgid "Highlight areas of the desktop that have been recently updated; activated with a keyboard shortcut"
+msgstr "Yaqinda yangilangan iş stoli sohalarini ajratib körsatiş; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/slideback/metadata.json
+msgctxt "Description"
+msgid "Slide back windows when another window is raised"
+msgstr "Boşqa oyna kötarilganda oynalarni orqaga suriş"
+
+#: src/plugins/slide/metadata.json
+msgctxt "Description"
+msgid "Slide between virtual desktops when switching"
+msgstr "Almaştirişda virtual iş stollari örtasida suriş"
+
+#: src/plugins/slidingnotifications/metadata.json
+msgctxt "Description"
+msgid "Slide Plasma notifications in and out"
+msgstr "Plasma bildirişnomalarini surib çiqariş va kiritiş"
+
+#: src/plugins/slidingpopups/metadata.json
+msgctxt "Description"
+msgid "Slide Plasma popups in and out"
+msgstr "Plasma qalqib çiquvçi oynalarini surib çiqariş va kiritiş"
+
+#: src/plugins/squash/package/metadata.json
+msgctxt "Description"
+msgid "Squash windows when they are minimized"
+msgstr "Oynalar qayirilganda ularni siqiş"
+
+#: src/plugins/startupfeedback/metadata.json
+msgctxt "Description"
+msgid "Helper effect for startup feedback"
+msgstr "Işga tuşiriş qayta aloqasi uçun yordamçi effekt"
+
+#: src/plugins/synchronizeskipswitcher/package/metadata.json
+msgctxt "Description"
+msgid "Hides all windows marked as Skip Taskbar to be also excluded from window switchers (e.g. Alt+Tab)"
+msgstr "Vazifalar panelini ötkazib yuboriş sifatida belgilangan barça oynalarni oyna almaştirgiçlardan (masalan, Alt+Tab) ham çiqarib taşlaş"
+
+#: src/plugins/systembell/metadata.json
+msgctxt "Description"
+msgid "Provides the bell"
+msgstr "Qönğiroqni taʼminlaydi"
+
+#: src/plugins/thumbnailaside/metadata.json
+msgctxt "Description"
+msgid "Display window thumbnails on the edge of the screen; activated with a keyboard shortcut"
+msgstr "Ekran çetida oyna eskizlarini körsatiş; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/tileseditor/metadata.json
+msgctxt "Description"
+msgid "Editor for the tiling areas"
+msgstr "Koşinlaş sohalari uçun muharrir"
+
+#: src/plugins/touchpoints/metadata.json
+msgctxt "Description"
+msgid "Visualize touch points"
+msgstr "Tegiş nuqtalarini vizuallaştiriş"
+
+#: src/plugins/trackmouse/metadata.json
+msgctxt "Description"
+msgid "Display a mouse cursor locating effect; activated with a keyboard shortcut"
+msgstr "Siçqonça kursorini aniqlaş effektini körsatiş; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/plugins/translucency/package/metadata.json
+msgctxt "Description"
+msgid "Make windows translucent under different conditions"
+msgstr "Turli şaroitlarda oynalarni yarim şaffof qiliş"
+
+#: src/plugins/videowall/package/metadata.json
+msgctxt "Description"
+msgid "Spans fullscreen video player over all attached screens to create a Video Wall"
+msgstr "Video devorini yaratiş uçun töliq ekranli video pleyerni barça ulangan ekranlar böylab çözadi"
+
+#: src/plugins/windowaperture/package/metadata.json
+msgctxt "Description"
+msgid "Move windows into screen corners"
+msgstr "Oynalarni ekran burçaklariga köçiriş"
+
+#: src/plugins/windowview/metadata.json
+msgctxt "Description"
+msgid "Zoom out until all opened windows can be displayed side-by-side"
+msgstr "Barça oçiq oynalar yonma-yon körsatilgunça kiçraytiriş"
+
+#: src/plugins/wobblywindows/metadata.json
+msgctxt "Description"
+msgid "Deform windows while they are moving"
+msgstr "Oynalar harakatlanayotganda ularni deformatsiya qiliş"
+
+#: src/plugins/zoom/metadata.json
+msgctxt "Description"
+msgid "Magnify the entire desktop; activated with a keyboard shortcut"
+msgstr "Butun iş stolini kattalaştiradi; klaviatura tezkor tugmasi bilan faollaştiriladi"
+
+#: src/tabbox/switchers/thumbnail_grid/metadata.json
+msgctxt "Description"
+msgid "A window switcher layout using a small grid of thumbnails"
+msgstr "Eskizlarning kiçik katagidan foydalanadigan oyna almaştirgiç tartibi"
+
+#: src/plugins/desktopchangeosd/package/metadata.json
+#: src/plugins/fullscreen/package/metadata.json
+#: src/plugins/maximize/package/metadata.json
+#: src/plugins/synchronizeskipswitcher/package/metadata.json
+#: src/plugins/videowall/package/metadata.json
+msgctxt "Authors Name"
+msgid "Martin Gräßlin"
+msgstr "Martin Gräßlin"
+
+#: src/plugins/dialogparent/package/metadata.json
+msgctxt "Authors Name"
+msgid "Rivo Laks, Martin Gräßlin"
+msgstr "Rivo Laks, Martin Gräßlin"
+
+#: src/plugins/dimscreen/package/metadata.json
+msgctxt "Authors Name"
+msgid "Martin Flöser, Vlad Zahorodnii"
+msgstr "Martin Flöser, Vlad Zahorodnii"
+
+#: src/plugins/eyeonscreen/package/metadata.json
+#: src/plugins/minimizeall/package/metadata.json
+#: src/plugins/windowaperture/package/metadata.json
+msgctxt "Authors Name"
+msgid "Thomas Lübking"
+msgstr "Thomas Lübking"
+
+#: src/plugins/fadedesktop/package/metadata.json
+msgctxt "Authors Name"
+msgid "Lucas Murray, Martin Gräßlin"
+msgstr "Lucas Murray, Martin Gräßlin"
+
+#: src/plugins/fade/package/metadata.json
+msgctxt "Authors Name"
+msgid "Philip Falkner, Martin Gräßlin"
+msgstr "Philip Falkner, Martin Gräßlin"
+
+#: src/plugins/fadingpopups/package/metadata.json
+#: src/plugins/scale/package/metadata.json
+msgctxt "Authors Name"
+msgid "Vlad Zahorodnii"
+msgstr "Vlad Zahorodnii"
+
+#: src/plugins/frozenapp/package/metadata.json
+msgctxt "Authors Name"
+msgid "Kai Uwe Broulik"
+msgstr "Kai Uwe Broulik"
+
+#: src/plugins/login/package/metadata.json
+msgctxt "Authors Name"
+msgid "Lubos Lunak, Kai Uwe Broulik, Martin Gräßlin"
+msgstr "Lubos Lunak, Kai Uwe Broulik, Martin Gräßlin"
+
+#: src/plugins/logout/package/metadata.json
+msgctxt "Authors Name"
+msgid "Lubos Lunak, Kai Uwe Broulik, Martin Gräßlin, Marco Martin"
+msgstr "Lubos Lunak, Kai Uwe Broulik, Martin Gräßlin, Marco Martin"
+
+#: src/plugins/outputlocator/metadata.json
+msgctxt "Authors Name"
+msgid "David Redondo"
+msgstr "David Redondo"
+
+#: src/plugins/sessionquit/package/metadata.json
+msgctxt "Authors Name"
+msgid "David Edmundson"
+msgstr "David Edmundson"
+
+#: src/plugins/squash/package/metadata.json
+msgctxt "Authors Name"
+msgid "Rivo Laks, Vlad Zahorodnii"
+msgstr "Rivo Laks, Vlad Zahorodnii"
+
+#: src/plugins/translucency/package/metadata.json
+msgctxt "Authors Name"
+msgid "Luboš Luňák, Martin Gräßlin"
+msgstr "Luboš Luňák, Martin Gräßlin"
+
+#: src/tabbox/switchers/thumbnail_grid/metadata.json
+msgctxt "Authors Name"
+msgid "Chris Holland"
+msgstr "Chris Holland"

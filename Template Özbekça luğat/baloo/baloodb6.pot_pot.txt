@@ -1,0 +1,23 @@
+Source text - Tarjima text
+Your names - İsmingiz
+Your emails - Elektron poçtangiz
+Filter by device id.\n0 (default) does not filter and everything is printed.\nPositive numbers are including filters printing only the mentioned device id.\nNegative numbers are excluding filters printing everything but the mentioned device id.\nMay be given multiple times. - Qurilma ID si böyiça filtrlaş.\n0 (standart) filtrlamaydi va hamma narsa çop etiladi.\nMusbat raqamlar faqat körsatilgan qurilma ID sini çop etuvçi qamrab oluvçi filtrlardir.\nManfiy raqamlar körsatilgan qurilma ID sidan taşqari hamma narsani çop etuvçi istisno qiluvçi filtrlardir.\nBir neçta marta berilişi mumkin.
+integer - butun son
+List only inaccessible entries.\nOnly applies to \"%1\" - Faqat kirib bölmaydigan yozuvlarni körsatiş.\nFaqat \"%1\" ga qöllaniladi
+Act only on item on mounted devices - Faqat ulangan qurilmalardagi elementlarda amal bajariş
+Print results of a cleaning operation, but do not change anything.\nOnly applies to \"%1\" command - Tozalaş amali natijalarini çop etiş, ammo heç narsani özgartirmaslik.\nFaqat \"%1\" buyruğiga qöllaniladi
+List database contents. Use a regular expression as argument to filter output - Maʼlumotlar bazasi tarkibini körsatiş. Çiqişni filtrlaş uçun argument sifatida muntazam ifodadan foydalaning
+List devices - Qurilmalarni körsatiş
+Remove stale database entries - Eskirgan maʼlumotlar bazasi yozuvlarini olib taşlaş
+\n\nCommands:\n    %1 - \n\nBuyruqlar:\n    %1
+Baloo Database Sanitizer - Baloo maʼlumotlar bazasini tozalovçi
+The Baloo Database Lister & Sanitizer - Baloo maʼlumotlar bazasi röyxatlovçisi va tozalovçisi
+(c) 2018, Michael Heidelbach - (c) 2018, Miçael Heidelbach
+Michael Heidelbach - Miçael Heidelbach
+Maintainer - Saqlovçi
+The command to execute - Bajariladigan buyruq
+A regular expression applied to the URL of database items\nExample: %1 - Maʼlumotlar bazasi elementlarining URL manziliga qöllaniladigan muntazam ifoda\nMisol: %1
+Baloo Index could not be opened - Baloo indeksini oçib bölmadi
+Listing database contents... - Maʼlumotlar bazasi tarkibi röyxatga olinmoqda...
+Removing stale database contents... - Eskirgan maʼlumotlar bazasi tarkibi olib taşlanmoqda...
+Elapsed: %1 secs - Ötgan vaqt: %1 soniya

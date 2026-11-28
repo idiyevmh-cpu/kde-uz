@@ -1,0 +1,2371 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: audex\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:56+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#. i18n: ectx: label, entry (overwriteExistingFiles), group (general)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_overwriteExistingFiles)
+#: audex.kcfg:11 widgets/generalsettingswidgetUI.ui:46
+#, kde-format
+msgid "Overwrite existing files"
+msgstr "Mavjud fayllar ustiga yoziş"
+
+#. i18n: ectx: label, entry (deletePartialFiles), group (general)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_deletePartialFiles)
+#: audex.kcfg:15 widgets/generalsettingswidgetUI.ui:53
+#, kde-format
+msgid "Delete partial files after cancel"
+msgstr "Bekor qilingandan söng qisman fayllarni öçiriş"
+
+#. i18n: ectx: label, entry (ejectCDTray), group (general)
+#: audex.kcfg:19
+#, kde-format
+msgid "Eject CD tray after extraction finished"
+msgstr "Ajratib oliş tugagandan söng CD laganini çiqariş"
+
+#. i18n: ectx: label, entry (cddbLookupAuto), group (general)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_cddbLookupAuto)
+#: audex.kcfg:23 widgets/generalsettingswidgetUI.ui:67
+#, kde-format
+msgid "Perform CDDB lookup automatically"
+msgstr "CDDB qidiruvini avtomatik bajariş"
+
+#. i18n: ectx: label, entry (coverLookupAuto), group (general)
+#: audex.kcfg:27
+#, kde-format
+msgid "Perform cover lookup (amazon) automatically"
+msgstr "Muqova qidiruvini (amazon) avtomatik bajariş"
+
+#. i18n: ectx: label, entry (fetchCount), group (general)
+#: audex.kcfg:31
+#, kde-format
+msgid "Number of covers to fetch"
+msgstr "Olinadigan muqovalar soni"
+
+#. i18n: ectx: label, entry (fullParanoiaMode), group (general)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_fullParanoiaMode)
+#: audex.kcfg:37 widgets/devicewidgetUI.ui:32
+#, kde-format
+msgid "Full paranoia mode (secure mode)"
+msgstr "Töliq paranoya rejimi (xavfsiz rejim)"
+
+#. i18n: ectx: label, entry (skipReadErrors), group (general)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_skipReadErrors)
+#: audex.kcfg:41 widgets/devicewidgetUI.ui:42
+#, kde-format
+msgid "Skip read errors"
+msgstr "Öqiş xatolarini ötkazib yuboriş"
+
+#. i18n: ectx: label, entry (retriesOnReadError), group (general)
+#: audex.kcfg:45
+#, kde-format
+msgid "Retries on read error"
+msgstr "Öqiş xatosida qayta urinişlar"
+
+#. i18n: ectx: label, entry (sampleShift), group (general)
+#: audex.kcfg:51
+#, kde-format
+msgid "Sample shift"
+msgstr "Namuna siljişi"
+
+#. i18n: ectx: label, entry (basePath), group (general)
+#: audex.kcfg:57
+#, kde-format
+msgid "Base path to store music files"
+msgstr "Musiqa fayllarini saqlaş uçun asosiy yöl"
+
+#. i18n: ectx: label, entry (upload), group (general)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_upload)
+#: audex.kcfg:61 widgets/remoteserversettingswidgetUI.ui:23
+#, kde-format
+msgid "Upload files to server"
+msgstr "Fayllarni serverga yuklaş"
+
+#. i18n: ectx: label, entry (url), group (general)
+#: audex.kcfg:65
+#, kde-format
+msgid "URL of server"
+msgstr "Server URL manzili"
+
+#. i18n: ectx: Menu (file)
+#: audexui.rc:6
+#, kde-format
+msgid "&Audex"
+msgstr "&Audex"
+
+#. i18n: ectx: Menu (metadata)
+#: audexui.rc:14
+#, kde-format
+msgid "&Metadata"
+msgstr "&Metamaʼlumot"
+
+#. i18n: ectx: Menu (cddb)
+#: audexui.rc:16
+#, kde-format
+msgctxt "@title:menu"
+msgid "CDDB"
+msgstr "CDDB"
+
+#. i18n: ectx: Menu (titlecorrectiontools)
+#: audexui.rc:24
+#, kde-format
+msgctxt "@title:menu"
+msgid "Title Correction Tools"
+msgstr "Sarlavhani tuzatiş vositalari"
+
+#. i18n: ectx: Menu (settings)
+#: audexui.rc:32
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#: core/audex.cpp:105
+#, kde-format
+msgid "No profile selected. Operation abort."
+msgstr "Heç qanday profil tanlanmagan. Amal bekor qilindi."
+
+#: core/audex.cpp:117
+#, kde-format
+msgid "Start ripping and encoding with profile \"%1\"..."
+msgstr "«%1» profili bilan ajratib oliş va kodlaşni boşlaş..."
+
+#: core/audex.cpp:634 core/audex.cpp:697
+#, kde-format
+msgid "Can't find path \"%1\"."
+msgstr "«%1» yöli topilmadi."
+
+#: core/audex.cpp:634 core/audex.cpp:697 core/audex.cpp:706 core/audex.cpp:1155
+#, kde-format
+msgid "Please check your path (write access?)"
+msgstr "Iltimos, yölingizni tekşiring (yoziş ruxsati bormi?)"
+
+#: core/audex.cpp:647
+#, kde-format
+msgid "Free space on \"%1\" is less than 200 MiB."
+msgstr "«%1» dagi böş joy 200 MiB dan kam."
+
+#: core/audex.cpp:653 core/audex.cpp:725
+#, kde-format
+msgid "Warning! File \"%1\" already exists. Overwriting."
+msgstr "Ogohlantiriş! «%1» fayli allaqaçon mavjud. Ustiga yozilmoqda."
+
+#: core/audex.cpp:655 core/audex.cpp:727 core/audex.cpp:1135
+#, kde-format
+msgid "Warning! File \"%1\" already exists. Skipping."
+msgstr "Ogohlantiriş! «%1» fayli allaqaçon mavjud. Ötkazib yuborilmoqda."
+
+#: core/audex.cpp:706 core/audex.cpp:1155
+#, kde-format
+msgid "Unable to create folder \"%1\"."
+msgstr "«%1» jildini yaratib bölmadi."
+
+#: core/audex.cpp:709 core/audex.cpp:1158
+#, kde-format
+msgid "Folder \"%1\" successfully created."
+msgstr "«%1» jildi muvaffaqiyatli yaratildi."
+
+#: core/audex.cpp:712
+#, kde-format
+msgid "Folder \"%1\" already exists."
+msgstr "«%1» jildi allaqaçon mavjud."
+
+#: core/audex.cpp:719
+#, kde-format
+msgid "Free space on \"%1\" is less than 800 MiB."
+msgstr "«%1» dagi böş joy 800 MiB dan kam."
+
+#: core/audex.cpp:742
+#, kde-format
+msgid "Temporary folder \"%1\" error (%2)."
+msgstr "«%1» vaqtinçalik jildi xatosi (%2)."
+
+#: core/audex.cpp:742
+#, kde-format
+msgid "Please check."
+msgstr "Iltimos, tekşiring."
+
+#: core/audex.cpp:750
+#, kde-format
+msgid "Free space on temporary folder \"%1\" is less than 800 MiB."
+msgstr "«%1» vaqtinçalik jildidagi böş joy 800 MiB dan kam."
+
+#: core/audex.cpp:752
+#, kde-format
+msgid "Temporary folder \"%1\" needs at least 200 MiB of free space."
+msgstr "«%1» vaqtinçalik jildi kamida 200 MiB böş joyni talab qiladi."
+
+#: core/audex.cpp:752
+#, kde-format
+msgid "Please free space or set another path."
+msgstr "Iltimos, joy böşating yoki boşqa yöl belgilang."
+
+#: core/audex.cpp:781
+#, kde-format
+msgid "Eject CD tray"
+msgstr "CD laganini çiqariş"
+
+#: core/audex.cpp:833
+#, kde-format
+msgid "Cover \"%1\" successfully saved."
+msgstr "«%1» muqovasi muvaffaqiyatli saqlandi."
+
+#: core/audex.cpp:836
+#, kde-format
+msgid "Unable to save cover \"%1\"."
+msgstr "«%1» muqovasini saqlab bölmadi."
+
+#: core/audex.cpp:836 core/audex.cpp:914 core/audex.cpp:959 core/audex.cpp:1007
+#: core/audex.cpp:1047 core/audex.cpp:1076 core/audex.cpp:1123
+#: core/audex.cpp:1150
+#, kde-format
+msgid "Please check your path and permissions"
+msgstr "Iltimos, yölingiz va ruxsatlaringizni tekşiring"
+
+#: core/audex.cpp:910
+#, kde-format
+msgid "Playlist \"%1\" successfully created."
+msgstr "«%1» pleylisti muvaffaqiyatli yaratildi."
+
+#: core/audex.cpp:914
+#, kde-format
+msgid "Unable to save playlist \"%1\"."
+msgstr "«%1» pleylistini saqlab bölmadi."
+
+#: core/audex.cpp:956
+#, kde-format
+msgid "Info file \"%1\" successfully created."
+msgstr "«%1» maʼlumot fayli muvaffaqiyatli yaratildi."
+
+#: core/audex.cpp:959
+#, kde-format
+msgid "Unable to save info file \"%1\"."
+msgstr "«%1» maʼlumot faylini saqlab bölmadi."
+
+#: core/audex.cpp:1004
+#, kde-format
+msgid "Hashlist \"%1\" successfully created."
+msgstr "«%1» heş-röyxati muvaffaqiyatli yaratildi."
+
+#: core/audex.cpp:1007
+#, kde-format
+msgid "Unable to save hashlist \"%1\"."
+msgstr "«%1» heş-röyxatini saqlab bölmadi."
+
+#: core/audex.cpp:1044
+#, kde-format
+msgid "Cue sheet \"%1\" successfully created."
+msgstr "«%1» cue-varaği muvaffaqiyatli yaratildi."
+
+#: core/audex.cpp:1047
+#, kde-format
+msgid "Unable to save cue sheet \"%1\"."
+msgstr "«%1» cue-varağini saqlab bölmadi."
+
+#: core/audex.cpp:1073
+#, kde-format
+msgid "Log file \"%1\" successfully stored."
+msgstr "«%1» jurnal fayli muvaffaqiyatli saqlandi."
+
+#: core/audex.cpp:1076
+#, kde-format
+msgid "Unable to save log file \"%1\"."
+msgstr "«%1» jurnal faylini saqlab bölmadi."
+
+#: core/audex.cpp:1123 core/audex.cpp:1150
+#, kde-format
+msgid "Unable to open folder \"%1\"."
+msgstr "«%1» jildini oçib bölmadi."
+
+#: dialogs/cddaheaderdatadialog.cpp:174
+#, kde-format
+msgid "Edit Data"
+msgstr "Maʼlumotlarni tahrirlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_various)
+#: dialogs/cddaheaderdatawidgetUI.ui:17 models/cddamodel.cpp:1027
+#, kde-format
+msgid "Various Artists"
+msgstr "Turli ijroçilar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_multicd)
+#: dialogs/cddaheaderdatawidgetUI.ui:24
+#, kde-format
+msgid "Multi CD"
+msgstr "Köp CD"
+
+#. i18n: ectx: property (text), widget (QLabel, label_artist)
+#: dialogs/cddaheaderdatawidgetUI.ui:50
+#, kde-format
+msgid "Artist:"
+msgstr "Ijroçi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_title)
+#: dialogs/cddaheaderdatawidgetUI.ui:66
+#, kde-format
+msgid "Title:"
+msgstr "Sarlavha:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_cdnum)
+#: dialogs/cddaheaderdatawidgetUI.ui:76
+#, kde-format
+msgid "CD Number:"
+msgstr "CD raqami:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: dialogs/cddaheaderdatawidgetUI.ui:90
+#, kde-format
+msgid "Track Offset:"
+msgstr "Trek siljişi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_genre)
+#: dialogs/cddaheaderdatawidgetUI.ui:110
+#, kde-format
+msgid "Genre:"
+msgstr "Janr:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_year)
+#: dialogs/cddaheaderdatawidgetUI.ui:133
+#, kde-format
+msgid "Year:"
+msgstr "Yil:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_extdata)
+#: dialogs/cddaheaderdatawidgetUI.ui:160
+#, kde-format
+msgid ""
+"Additional\n"
+"Information:"
+msgstr ""
+"Qöşimça\n"
+"maʼlumot:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_discid)
+#: dialogs/cddaheaderdatawidgetUI.ui:176
+#, kde-format
+msgid "CDDB disc ID:"
+msgstr "CDDB disk ID:"
+
+#. i18n: ectx: property (text), widget (QLineEdit, qlineedit_cddbdiscid)
+#: dialogs/cddaheaderdatawidgetUI.ui:186
+#, kde-format
+msgid "0x00000000"
+msgstr "0x00000000"
+
+#: dialogs/commandwizarddialog.cpp:20
+#, kde-format
+msgid "Command Scheme Wizard"
+msgstr "Buyruq sxemasi ustasi"
+
+#: dialogs/commandwizarddialog.cpp:39
+#, kde-format
+msgid "Command scheme help"
+msgstr "Buyruq sxemasi yordami"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, qlineedit_command)
+#: dialogs/commandwizardwidgetUI.ui:17
+#, kde-format
+msgid "Please set a command scheme"
+msgstr "Iltimos, buyruq sxemasini belgilang"
+
+#. i18n: ectx: property (text), widget (QLabel, label_album_example)
+#: dialogs/commandwizardwidgetUI.ui:30 dialogs/schemewizardwidgetUI.ui:26
+#, kde-format
+msgid "Album Example:"
+msgstr "Albom namunasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_sampler_example)
+#: dialogs/commandwizardwidgetUI.ui:147 dialogs/schemewizardwidgetUI.ui:140
+#, kde-format
+msgid "Sampler Example:"
+msgstr "Töplam namunasi:"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, kurllabel_help)
+#: dialogs/commandwizardwidgetUI.ui:273 dialogs/filenameschemewizardwidgetUI.ui:54
+#: dialogs/profiledatainfowidgetUI.ui:58 dialogs/schemewizardwidgetUI.ui:263
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_albumartist)
+#: dialogs/commandwizardwidgetUI.ui:297 dialogs/filenameschemewizardwidgetUI.ui:32
+#: dialogs/schemewizardwidgetUI.ui:290
+#, kde-format
+msgid "Album Artist"
+msgstr "Albom ijroçisi"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_albumtitle)
+#: dialogs/commandwizardwidgetUI.ui:319 dialogs/filenameschemewizardwidgetUI.ui:182
+#: dialogs/schemewizardwidgetUI.ui:312
+#, kde-format
+msgid "Album Title"
+msgstr "Albom sarlavhasi"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_trackartist)
+#: dialogs/commandwizardwidgetUI.ui:341 dialogs/schemewizardwidgetUI.ui:334
+#, kde-format
+msgid "Track Artist"
+msgstr "Trek ijroçisi"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_tracktitle)
+#: dialogs/commandwizardwidgetUI.ui:363 dialogs/schemewizardwidgetUI.ui:356
+#, kde-format
+msgid "Track Title"
+msgstr "Trek nomi"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_trackno)
+#: dialogs/commandwizardwidgetUI.ui:373 dialogs/schemewizardwidgetUI.ui:366
+#, kde-format
+msgid "Track #"
+msgstr "Trek #"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cdno)
+#: dialogs/commandwizardwidgetUI.ui:383 dialogs/filenameschemewizardwidgetUI.ui:199
+#: dialogs/schemewizardwidgetUI.ui:376
+#, kde-format
+msgid "CD #"
+msgstr "CD #"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_nooftracks)
+#: dialogs/commandwizardwidgetUI.ui:390 dialogs/filenameschemewizardwidgetUI.ui:249
+#: dialogs/schemewizardwidgetUI.ui:426
+#, kde-format
+msgid "# of Tracks"
+msgstr "Treklar soni"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_date)
+#: dialogs/commandwizardwidgetUI.ui:400 dialogs/filenameschemewizardwidgetUI.ui:242
+#: dialogs/schemewizardwidgetUI.ui:386
+#, kde-format
+msgid "Date"
+msgstr "Sana"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_genre)
+#: dialogs/commandwizardwidgetUI.ui:410 dialogs/filenameschemewizardwidgetUI.ui:225
+#: dialogs/schemewizardwidgetUI.ui:396
+#, kde-format
+msgid "Genre"
+msgstr "Janr"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cover_file)
+#: dialogs/commandwizardwidgetUI.ui:420
+#, kde-format
+msgid "Cover File"
+msgstr "Muqova fayli"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_input_file)
+#: dialogs/commandwizardwidgetUI.ui:430
+#, kde-format
+msgid "Input File"
+msgstr "Kiriş fayli"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_output_file)
+#: dialogs/commandwizardwidgetUI.ui:440
+#, kde-format
+msgid "Output File"
+msgstr "Çiqiş fayli"
+
+#: dialogs/extractingprogressdialog.cpp:15
+#, kde-format
+msgid "Rip And Encode"
+msgstr "Ajratib oliş va kodlaş"
+
+#: dialogs/extractingprogressdialog.cpp:38
+#, kde-format
+msgid "Ripping whole CD as single track"
+msgstr "Butun CD ni bitta trek sifatida ajratib oliş"
+
+#: dialogs/extractingprogressdialog.cpp:39
+#, kde-format
+msgid "Encoding"
+msgstr "Kodlaş"
+
+#: dialogs/extractingprogressdialog.cpp:42
+#, kde-format
+msgid "Ripping Track 0 of %1"
+msgstr "%1 dan 0-trek ajratib olinmoqda"
+
+#: dialogs/extractingprogressdialog.cpp:43
+#, kde-format
+msgid "Encoding Track 0 of %1"
+msgstr "%1 dan 0-trek kodlanmoqda"
+
+#: dialogs/extractingprogressdialog.cpp:157
+#, kde-format
+msgid "Do you really want to cancel extraction?"
+msgstr "Haqiqatan ham ajratib olişni bekor qilmoqçimisiz?"
+
+#: dialogs/extractingprogressdialog.cpp:158
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: dialogs/extractingprogressdialog.cpp:174
+#, kde-format
+msgid "Ripping track…"
+msgstr "Trek ajratib olinmoqda…"
+
+#: dialogs/extractingprogressdialog.cpp:174
+#, kde-format
+msgid "Ripping track %1 of %2…"
+msgstr "%2 dan %1-trek ajratib olinmoqda…"
+
+#. i18n: ectx: property (text), widget (QLabel, label_overall)
+#: dialogs/extractingprogressdialog.cpp:175
+#: dialogs/extractingprogressdialog.cpp:181
+#: dialogs/extractingprogresswidgetUI.ui:179
+#, kde-format
+msgid "Overall progress"
+msgstr "Umumiy jarayon"
+
+#: dialogs/extractingprogressdialog.cpp:175
+#, kde-format
+msgid "Overall progress (ripping track %1 of %2)"
+msgstr "Umumiy jarayon (%2 dan %1-trek ajratib olinmoqda)"
+
+#: dialogs/extractingprogressdialog.cpp:180
+#, kde-format
+msgid "Ripping whole CD as single track…"
+msgstr "Butun CD bitta trek sifatida ajratib olinmoqda…"
+
+#: dialogs/extractingprogressdialog.cpp:190
+#, kde-format
+msgid "<i>Waiting for an encoding job…</i>"
+msgstr "<i>Kodlaş topşiriği kutilmoqda…</i>"
+
+#: dialogs/extractingprogressdialog.cpp:194
+#, kde-format
+msgid "Encoding track…"
+msgstr "Trek kodlanmoqda…"
+
+#: dialogs/extractingprogressdialog.cpp:194
+#, kde-format
+msgid "Encoding track %1 of %2…"
+msgstr "%2 dan %1-trek kodlanmoqda…"
+
+#: dialogs/extractingprogressdialog.cpp:236
+#: dialogs/extractingprogressdialog.cpp:242
+#, kde-format
+msgid "<i>Speed: %1×</i>"
+msgstr "<i>Tezlik: %1×</i>"
+
+#: dialogs/extractingprogressdialog.cpp:260
+#, kde-format
+msgid "All jobs successfully done."
+msgstr "Barça topşiriqlar muvaffaqiyatli bajarildi."
+
+#: dialogs/extractingprogressdialog.cpp:264
+#: dialogs/extractingprogressdialog.cpp:265
+#: dialogs/extractingprogressdialog.cpp:266
+#, kde-format
+msgid "Finished!"
+msgstr "Yakunlandi!"
+
+#: dialogs/extractingprogressdialog.cpp:271
+#, kde-format
+msgid "At least one job failed."
+msgstr "Kamida bitta topşiriq amalga oşmadi."
+
+#: dialogs/extractingprogressdialog.cpp:275
+#: dialogs/extractingprogressdialog.cpp:276
+#: dialogs/extractingprogressdialog.cpp:277
+#, kde-format
+msgid "Failed!"
+msgstr "Amalga oşmadi!"
+
+#: dialogs/extractingprogressdialog.cpp:280
+#, kde-format
+msgid "Show Encoding Log…"
+msgstr "Kodlaş jurnalini körsatiş…"
+
+#: dialogs/extractingprogressdialog.cpp:287
+#, kde-format
+msgid "Show Rip Log…"
+msgstr "Ajratib oliş jurnalini körsatiş…"
+
+#: dialogs/extractingprogressdialog.cpp:334
+#, kde-format
+msgid ""
+"Ripping speed was extremely slow for the last 5 minutes.\n"
+"Do you want to continue extraction?"
+msgstr ""
+"Ajratib oliş tezligi oxirgi 5 daqiqa davomida juda sekin böldi.\n"
+"Ajratib olişni davom ettirişni istaysizmi?"
+
+#: dialogs/extractingprogressdialog.cpp:336
+#, kde-format
+msgid "Cancel extraction"
+msgstr "Ajratib olişni bekor qiliş"
+
+#: dialogs/extractingprogressdialog.cpp:346
+#, kde-format
+msgid "Encoding log"
+msgstr "Kodlaş jurnali"
+
+#: dialogs/extractingprogressdialog.cpp:352
+#, kde-format
+msgid "Ripping log"
+msgstr "Ajratib oliş jurnali"
+
+#. i18n: ectx: property (toolTip), widget (QToolButton, details_button)
+#: dialogs/extractingprogresswidgetUI.ui:29
+#, kde-format
+msgid "Show/hide details"
+msgstr "Tafsilotlarni körsatiş/yaşiriş"
+
+#. i18n: ectx: property (text), widget (QToolButton, details_button)
+#: dialogs/extractingprogresswidgetUI.ui:32
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_extracting)
+#: dialogs/extractingprogresswidgetUI.ui:81
+#, kde-format
+msgid "Ripping Track 8 of 12"
+msgstr "12 dan 8-trek ajratib olinmoqda"
+
+#. i18n: ectx: property (text), widget (QLabel, label_speed_extracting)
+#. i18n: ectx: property (text), widget (QLabel, label_speed_encoding)
+#: dialogs/extractingprogresswidgetUI.ui:94
+#: dialogs/extractingprogresswidgetUI.ui:143
+#, kde-format
+msgid ""
+"<html><head/><body><p><span style=\" font-style:italic;\">Speed: 0×</span></p>"
+"</body></html>"
+msgstr "<html><head/><body><p><span style=\" font-style:italic;\">Tezlik: 0×</span></p></body></html>"
+
+#. i18n: ectx: property (format), widget (QProgressBar, progressBar_extracting)
+#. i18n: ectx: property (format), widget (QProgressBar, progressBar_encoding)
+#. i18n: ectx: property (format), widget (QProgressBar, progressBar_overall)
+#: dialogs/extractingprogresswidgetUI.ui:115
+#: dialogs/extractingprogresswidgetUI.ui:161
+#: dialogs/extractingprogresswidgetUI.ui:215
+#, no-c-format, kde-format
+msgid "%p%"
+msgstr "%p%"
+
+#. i18n: ectx: property (text), widget (QLabel, label_encoding)
+#: dialogs/extractingprogresswidgetUI.ui:130
+#, kde-format
+msgid "Encoding Track 8 of 12"
+msgstr "12 dan 8-trek kodlanmoqda"
+
+#. i18n: ectx: property (text), widget (KSqueezedTextLabel, label_overall_track)
+#: dialogs/extractingprogresswidgetUI.ui:197
+#, kde-format
+msgid "KSqueezedTextLabel"
+msgstr "KSqueezedTextLabel"
+
+#: dialogs/filenameschemewizarddialog.cpp:18
+#, kde-format
+msgid "Scheme Wizard"
+msgstr "Sxema ustasi"
+
+#: dialogs/filenameschemewizarddialog.cpp:37
+#: dialogs/schemewizarddialog.cpp:37
+#, kde-format
+msgid "Filename scheme help"
+msgstr "Fayl nomi sxemasi yordami"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_suffix)
+#: dialogs/filenameschemewizardwidgetUI.ui:189
+#: dialogs/schemewizardwidgetUI.ui:406
+#, kde-format
+msgid "Suffix"
+msgstr "Qöşimça"
+
+#. i18n: ectx: property (text), widget (QLabel, label_album_example)
+#: dialogs/filenameschemewizardwidgetUI.ui:212
+#, kde-format
+msgid "Example:"
+msgstr "Misol:"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, qlineedit_scheme)
+#: dialogs/filenameschemewizardwidgetUI.ui:232
+#: dialogs/profiledatacoverwidgetUI.ui:98
+#: dialogs/profiledatacuesheetwidgetUI.ui:17
+#: dialogs/profiledatahashlistwidgetUI.ui:46
+#: dialogs/profiledatainfowidgetUI.ui:112
+#: dialogs/profiledatalogfilewidgetUI.ui:17
+#: dialogs/profiledataplaylistwidgetUI.ui:46
+#: dialogs/profiledatasinglefilewidgetUI.ui:30
+#: dialogs/profiledatawidgetUI.ui:108
+#, kde-format
+msgid "Please set a scheme"
+msgstr "Iltimos, sxemani belgilang"
+
+#: dialogs/logviewdialog.cpp:60
+#, kde-format
+msgid "Save %1"
+msgstr "%1 ni saqlaş"
+
+#: dialogs/logviewdialog.cpp:66
+#, kde-format
+msgid "created on "
+msgstr "yaratilgan: "
+
+#: dialogs/profiledatacoverdialog.cpp:29
+#, kde-format
+msgid "Cover Settings"
+msgstr "Muqova sozlamalari"
+
+#: dialogs/profiledatacoverdialog.cpp:68
+#, kde-format
+msgid "JPEG (Joint Photographic Experts Group)"
+msgstr "JPEG (Joint Photographic Experts Group)"
+
+#: dialogs/profiledatacoverdialog.cpp:69
+#, kde-format
+msgid "PNG (Portable Network Graphics)"
+msgstr "PNG (Portable Network Graphics)"
+
+#: dialogs/profiledatacoverdialog.cpp:70
+#, kde-format
+msgid "BMP (Windows Bitmap)"
+msgstr "BMP (Windows Bitmap)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_scale)
+#: dialogs/profiledatacoverwidgetUI.ui:23
+#, kde-format
+msgid "Scale before store:"
+msgstr "Saqlaşdan oldin masştablaş:"
+
+#. i18n: multiplication sign between two spinboxes
+#. i18n: ectx: property (text), widget (QLabel, label_x)
+#: dialogs/profiledatacoverwidgetUI.ui:49
+#, kde-format
+msgid "×"
+msgstr "×"
+
+#. i18n: ectx: property (text), widget (QLabel, label_format)
+#: dialogs/profiledatacoverwidgetUI.ui:75
+#: dialogs/profiledatahashlistwidgetUI.ui:23
+#: dialogs/profiledataplaylistwidgetUI.ui:23
+#, kde-format
+msgid "Format:"
+msgstr "Format:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_scheme)
+#: dialogs/profiledatacoverwidgetUI.ui:91
+#, kde-format
+msgid "Cover scheme:"
+msgstr "Muqova sxemasi:"
+
+#: dialogs/profiledatacuesheetdialog.cpp:28
+#, kde-format
+msgid "Cue Sheet Settings"
+msgstr "Cue-varaq sozlamalari"
+
+#. i18n: ectx: property (text), widget (QLabel, label_scheme)
+#: dialogs/profiledatacuesheetwidgetUI.ui:33
+#: dialogs/profiledatahashlistwidgetUI.ui:39
+#: dialogs/profiledatalogfilewidgetUI.ui:33
+#: dialogs/profiledataplaylistwidgetUI.ui:39
+#: dialogs/profiledatasinglefilewidgetUI.ui:23
+#, kde-format
+msgid "Name/Scheme:"
+msgstr "Nomi/Sxemasi:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_timestamps)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_add_mcn_and_isrc)
+#: dialogs/profiledatacuesheetwidgetUI.ui:56
+#: dialogs/profiledatalogfilewidgetUI.ui:56
+#, kde-format
+msgid ""
+"<html><head/><body><p>Write Media Catalog Number (MCN) and International Stand"
+"ard Recording Codes (ISRC, ISO 3901) of the tracks into the cue sheet (if your"
+" drive have the capability).</p><p>Depending in your drive it could take a few"
+" seconds at the end of your ripping process to fetch those numbers and codes.<"
+"/p></body></html>"
+msgstr "<html><head/><body><p>Treklarning Media Katalog Raqami (MCN) va Xalqaro Standart Yozuv Kodlarini (ISRC, ISO 3901) cue-varaqqa yoziş (agar diskingizda bunday imkoniyat bölsa).</p><p>Diskingizga qarab, uşbu raqamlar va kodlarni oliş uçun ajratib oliş jarayonining oxirida bir neça soniya vaqt ketişi mumkin.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_add_mcn_and_isrc)
+#: dialogs/profiledatacuesheetwidgetUI.ui:65
+#, kde-format
+msgid "Add MCN and ISRC values (if available)"
+msgstr "MCN va ISRC qiymatlarini qöşiş (agar mavjud bölsa)"
+
+#: dialogs/profiledatadialog.cpp:113
+#, kde-format
+msgid "Modify Profile"
+msgstr "Profilni özgartiriş"
+
+#: dialogs/profiledatadialog.cpp:182
+#, kde-format
+msgid "Create Profile"
+msgstr "Profil yaratiş"
+
+#: dialogs/profiledatadialog.cpp:193
+#, kde-format
+msgid "New Profile"
+msgstr "Yangi profil"
+
+#: dialogs/profiledatahashlistdialog.cpp:28
+#: dialogs/profiledataplaylistdialog.cpp:30
+#, kde-format
+msgid "Playlist Settings"
+msgstr "Pleylist sozlamalari"
+
+#: dialogs/profiledatahashlistdialog.cpp:56
+#, kde-format
+msgid "SFV (Simple File Verification)"
+msgstr "SFV (Simple File Verification)"
+
+#: dialogs/profiledatahashlistdialog.cpp:57
+#, kde-format
+msgid "MD5 (Message-Digest Algorithm 5)"
+msgstr "MD5 (Message-Digest Algorithm 5)"
+
+#: dialogs/profiledatahashlistdialog.cpp:58
+#, kde-format
+msgid "SHA-256 (Secure Hash Algorithm)"
+msgstr "SHA-256 (Secure Hash Algorithm)"
+
+#: dialogs/profiledatainfodialog.cpp:31
+#, kde-format
+msgid "Info Settings"
+msgstr "Maʼlumot sozlamalari"
+
+#: dialogs/profiledatainfodialog.cpp:56
+#, kde-format
+msgid "Text info scheme help"
+msgstr "Matnli maʼlumot sxemasi yordami"
+
+#: dialogs/profiledatainfodialog.cpp:153
+#, kde-format
+msgid "Load Text Template"
+msgstr "Matn andozasini yuklaş"
+
+#: dialogs/profiledatainfodialog.cpp:166
+#, kde-format
+msgid "Save Text Template"
+msgstr "Matn andozasini saqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_text)
+#: dialogs/profiledatainfowidgetUI.ui:25
+#, kde-format
+msgid "Information text:"
+msgstr "Maʼlumot matni:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_suffix)
+#: dialogs/profiledatainfowidgetUI.ui:72 widgets/customwidgetUI.ui:50
+#: widgets/faacwidgetUI.ui:125 widgets/flacwidgetUI.ui:115
+#: widgets/lamewidgetUI.ui:266 widgets/oggencwidgetUI.ui:296
+#: widgets/opusencwidgetUI.ui:31 widgets/wavewidgetUI.ui:31
+#, kde-format
+msgid "Suffix:"
+msgstr "Qöşimça:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_scheme)
+#: dialogs/profiledatainfowidgetUI.ui:99 dialogs/profiledatawidgetUI.ui:95
+#, kde-format
+msgid "Scheme:"
+msgstr "Sxema:"
+
+#: dialogs/profiledatalogfiledialog.cpp:24
+#, kde-format
+msgid "Log Files Settings"
+msgstr "Jurnal fayllari sozlamalari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_timestamps)
+#: dialogs/profiledatalogfilewidgetUI.ui:65
+#, kde-format
+msgid "Write timestamps"
+msgstr "Vaqt tamğalarini yoziş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_abs_file_path)
+#: dialogs/profiledataplaylistwidgetUI.ui:56
+#, kde-format
+msgid "Use absolute file paths in playlist"
+msgstr "Pleylistda mutlaq fayl yöllaridan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_utf8)
+#: dialogs/profiledataplaylistwidgetUI.ui:63
+#, kde-format
+msgid "UTF-8 coding in playlist"
+msgstr "Pleylistda UTF-8 kodlaş"
+
+#: dialogs/profiledatasinglefiledialog.cpp:24
+#, kde-format
+msgid "Single File Settings"
+msgstr "Yagona fayl sozlamalari"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: dialogs/profiledatawidgetUI.ui:38
+#, kde-format
+msgid "Encoder"
+msgstr "Kodlagiç"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: dialogs/profiledatawidgetUI.ui:72
+#, kde-format
+msgid "Filenames"
+msgstr "Fayl nomlari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_fat32compatible)
+#: dialogs/profiledatawidgetUI.ui:133
+#, kde-format
+msgid "Create FAT32 compatible filenames"
+msgstr "FAT32 ga mos fayl nomlarini yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_underscore)
+#: dialogs/profiledatawidgetUI.ui:146
+#, kde-format
+msgid "Replace spaces with underscores"
+msgstr "Böş joylarni pastki çiziq bilan almaştiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, checkBox_2digitstracknum)
+#: dialogs/profiledatawidgetUI.ui:153
+#, kde-format
+msgid ""
+"This setting overrides any parameterized variable settings in the scheme"
+msgstr "Uşbu sozlama sxemadagi har qanday parametrli özgaruvçi sozlamalarini bekor qiladi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_2digitstracknum)
+#: dialogs/profiledatawidgetUI.ui:156
+#, kde-format
+msgid "Set 2 digits track number (e.g. 01, 02, 03)…"
+msgstr "2 xonali trek raqamini belgilaş (masalan, 01, 02, 03)…"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: dialogs/profiledatawidgetUI.ui:180
+#, kde-format
+msgid "Extra"
+msgstr "Qöşimça"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cover)
+#: dialogs/profiledatawidgetUI.ui:211
+#, kde-format
+msgid "Store cover file"
+msgstr "Muqova faylini saqlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_playlist)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_info)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cover)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_cuesheet)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_hashlist)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_logfile)
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_singlefile)
+#: dialogs/profiledatawidgetUI.ui:224 dialogs/profiledatawidgetUI.ui:270
+#: dialogs/profiledatawidgetUI.ui:283 dialogs/profiledatawidgetUI.ui:290
+#: dialogs/profiledatawidgetUI.ui:316 dialogs/profiledatawidgetUI.ui:323
+#: dialogs/profiledatawidgetUI.ui:365
+#, kde-format
+msgid "Settings.."
+msgstr "Sozlamalar.."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_hashlist)
+#: dialogs/profiledatawidgetUI.ui:237
+#, kde-format
+msgid "Create hashlist"
+msgstr "Heş-röyxat yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cuesheet)
+#: dialogs/profiledatawidgetUI.ui:244
+#, kde-format
+msgid "Create cue sheet"
+msgstr "Cue-varaq yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_playlist)
+#: dialogs/profiledatawidgetUI.ui:257
+#, kde-format
+msgid "Create playlist"
+msgstr "Pleylist yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_info)
+#: dialogs/profiledatawidgetUI.ui:303
+#, kde-format
+msgid "Create info file"
+msgstr "Maʼlumot faylini yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_logfile)
+#: dialogs/profiledatawidgetUI.ui:330
+#, kde-format
+msgid "Save log file"
+msgstr "Jurnal faylini saqlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_singlefile)
+#: dialogs/profiledatawidgetUI.ui:355
+#, kde-format
+msgid "Write single file"
+msgstr "Yagona fayl yoziş"
+
+#: dialogs/schemewizarddialog.cpp:18
+#, kde-format
+msgid "Filename Scheme Wizard"
+msgstr "Fayl nomi sxemasi ustasi"
+
+#: main.cpp:26
+#, kde-format
+msgid "Audex"
+msgstr "Audex"
+
+#: main.cpp:28
+#, kde-format
+msgctxt "@info"
+msgid "Audio ripping application"
+msgstr "Audio ajratib oliş ilovasi"
+
+#: main.cpp:30
+#, kde-format
+msgid "Copyright © 2007-2025 Marco Nelles"
+msgstr "Mualliflik huquqi © 2007-2025 Marco Nelles"
+
+#: main.cpp:33
+#, kde-format
+msgid "Marco Nelles"
+msgstr "Marco Nelles"
+
+#: main.cpp:33
+#, kde-format
+msgid "Current maintainer, main developer"
+msgstr "Joriy hamkor, asosiy işlab çiquvçi"
+
+#: main.cpp:34
+#, kde-format
+msgid "Craig Drummond"
+msgstr "Craig Drummond"
+
+#: main.cpp:34
+#, kde-format
+msgid "GUI improvements, development"
+msgstr "GUI yaxşilanişlari, işlab çiqiş"
+
+#: main.cpp:35
+#, kde-format
+msgid "Elson"
+msgstr "Elson"
+
+#: main.cpp:35
+#, kde-format
+msgid "development"
+msgstr "işlab çiqiş"
+
+#: main.cpp:36
+#, kde-format
+msgid "credativ GmbH"
+msgstr "credativ GmbH"
+
+#: main.cpp:36
+#, kde-format
+msgid "Special thanks to credativ GmbH (Germany) for support"
+msgstr "Qöllab-quvvatlagani uçun credativ GmbH (Germaniya) ga alohida minnatdorçilik"
+
+#: main.cpp:37
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: main.cpp:37
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: mainwindow.cpp:35
+#, kde-format
+msgid "Unable to create ProfileModel object."
+msgstr "ProfileModel obyektini yaratib bölmadi."
+
+#: mainwindow.cpp:36 mainwindow.cpp:49
+#, kde-format
+msgid ""
+"Internal error. Check your hardware. If all okay please make bug report."
+msgstr "Içki xatolik. Apparat taʼminotingizni tekşiring. Agar hammasi joyida bölsa, iltimos xatolik hisobotini yuboring."
+
+#: mainwindow.cpp:49
+#, kde-format
+msgid "Unable to create CDDAModel object."
+msgstr "CDDAModel obyektini yaratib bölmadi."
+
+#: mainwindow.cpp:121
+#, kde-format
+msgid "No disc information set. Do you really want to continue?"
+msgstr "Heç qanday disk maʼlumoti belgilanmagan. Haqiqatan ham davom etişni istaysizmi?"
+
+#: mainwindow.cpp:122
+#, kde-format
+msgid "Disc information not found"
+msgstr "Disk maʼlumoti topilmadi"
+
+#: mainwindow.cpp:133
+#, kde-format
+msgid ""
+"Single file rip selected but not all audio tracks to rip selected. Do you real"
+"ly want to continue?"
+msgstr "Yagona fayl sifatida ajratib oliş tanlangan, ammo ajratib olinadigan barça audio treklar tanlanmagan. Haqiqatan ham davom etişni istaysizmi?"
+
+#: mainwindow.cpp:134
+#, kde-format
+msgid "Not all audio tracks selected for single file rip"
+msgstr "Yagona fayl sifatida ajratib oliş uçun barça audio treklar tanlanmagan"
+
+#: mainwindow.cpp:146
+#, kde-format
+msgid "No cover was set. Do you really want to continue?"
+msgstr "Heç qanday muqova belgilanmagan. Haqiqatan ham davom etişni istaysizmi?"
+
+#: mainwindow.cpp:147
+#, kde-format
+msgid "Cover is empty"
+msgstr "Muqova böş"
+
+#: mainwindow.cpp:171
+#, kde-format
+msgid "General settings"
+msgstr "Umumiy sozlamalar"
+
+#: mainwindow.cpp:174
+#, kde-format
+msgid "Device settings"
+msgstr "Qurilma sozlamalari"
+
+#: mainwindow.cpp:177
+#, kde-format
+msgid "Profiles"
+msgstr "Profillar"
+
+#: mainwindow.cpp:186
+#, kde-format
+msgid "CDDB settings"
+msgstr "CDDB sozlamalari"
+
+#: mainwindow.cpp:189
+#, kde-format
+msgid "Remote Server"
+msgstr "Masofaviy server"
+
+#: mainwindow.cpp:228
+#, kde-format
+msgid ""
+"CDDB lookup failed, with the following error:\n"
+"%1"
+msgstr ""
+"CDDB qidiruvi quyidagi xato bilan amalga oşmadi:\n"
+"%1"
+
+#: mainwindow.cpp:230
+#, kde-format
+msgid "CDD Lookup Failure"
+msgstr "CDD qidiruvi xatosi"
+
+#: mainwindow.cpp:335
+#, kde-format
+msgid "Split titles"
+msgstr "Sarlavhalarni böliş"
+
+#: mainwindow.cpp:336
+#, kde-format
+msgid ""
+"Please set a divider string. Be aware of empty spaces.\n"
+"\n"
+"Divider:"
+msgstr ""
+"Iltimos, ajratuvçi satrni belgilang. Böş joylarga ehtiyot böling.\n"
+"\n"
+"Ajratuvçi:"
+
+#: mainwindow.cpp:348
+#, kde-format
+msgid "Do you really want to swap all artists and titles?"
+msgstr "Haqiqatan ham barça ijroçilar va sarlavhalarni almaştirmoqçimisiz?"
+
+#: mainwindow.cpp:349
+#, kde-format
+msgid "Swap artists and titles"
+msgstr "Ijroçilar va sarlavhalarni almaştiriş"
+
+#: mainwindow.cpp:363
+#, kde-format
+msgid "Do you really want to capitalize all artists and titles?"
+msgstr "Haqiqatan ham barça ijroçilar va sarlavhalarni boş harf bilan yozmoqçimisiz?"
+
+#: mainwindow.cpp:364
+#, kde-format
+msgid "Capitalize artists and titles"
+msgstr "Ijroçilar va sarlavhalarni boş harf bilan yoziş"
+
+#: mainwindow.cpp:378
+#, kde-format
+msgid "Do you really want to autofill track artists?"
+msgstr "Haqiqatan ham trek ijroçilarini avtomatik töldirmoqçimisiz?"
+
+#: mainwindow.cpp:379
+#, kde-format
+msgid "Autofill artists"
+msgstr "Ijroçilarni avtotöldiriş"
+
+#: mainwindow.cpp:406
+#, kde-format
+msgid "Eject"
+msgstr "Çiqariş"
+
+#: mainwindow.cpp:413
+#, kde-format
+msgid "Profile:"
+msgstr "Profil:"
+
+#: mainwindow.cpp:425
+#, kde-format
+msgid "&Profile:"
+msgstr "&Profil:"
+
+#: mainwindow.cpp:431
+#, kde-format
+msgid "Profile"
+msgstr "Profil"
+
+#: mainwindow.cpp:439
+#, kde-format
+msgid "Fetch"
+msgstr "Oliş"
+
+#: mainwindow.cpp:446
+#, kde-format
+msgid "Submit"
+msgstr "Yuboriş"
+
+#: mainwindow.cpp:452
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: mainwindow.cpp:459
+#, kde-format
+msgid "Rip..."
+msgstr "Ajratib oliş..."
+
+#: mainwindow.cpp:468
+#, kde-format
+msgid "Split Titles..."
+msgstr "Sarlavhalarni böliş..."
+
+#: mainwindow.cpp:473
+#, kde-format
+msgid "Swap Artists And Titles"
+msgstr "Ijroçilar va sarlavhalarni almaştiriş"
+
+#: mainwindow.cpp:478
+#, kde-format
+msgid "Capitalize"
+msgstr "Boş harf bilan yoziş"
+
+#: mainwindow.cpp:483
+#, kde-format
+msgid "Auto Fill Artists"
+msgstr "Ijroçilarni avtotöldiriş"
+
+#: mainwindow.cpp:488
+#, kde-format
+msgid "Select All Tracks"
+msgstr "Barça treklarni tanlaş"
+
+#: mainwindow.cpp:493
+#, kde-format
+msgid "Deselect All Tracks"
+msgstr "Barça treklardan tanlovni olib taşlaş"
+
+#: mainwindow.cpp:498
+#, kde-format
+msgid "Invert Selection"
+msgstr "Tanlovni teskari qiliş"
+
+#: models/cddamodel.cpp:20
+#, kde-format
+msgid "Unable to create devices object."
+msgstr "Qurilmalar obyektini yaratib bölmadi."
+
+#: models/cddamodel.cpp:21 models/cddamodel.cpp:33 models/cddamodel.cpp:903
+#, kde-format
+msgid ""
+"This is an internal error. Check your hardware. If all okay please make bug re"
+"port."
+msgstr "Bu içki xatolik. Apparat taʼminotingizni tekşiring. Agar hammasi joyida bölsa, iltimos xatolik hisobotini yuboring."
+
+#: models/cddamodel.cpp:32
+#, kde-format
+msgid "Unable to create KCDDB object."
+msgstr "KCDDB obyektini yaratib bölmadi."
+
+#: models/cddamodel.cpp:121
+#, kde-format
+msgid "Track %1"
+msgstr "Trek %1"
+
+#: models/cddamodel.cpp:525
+#, kde-format
+msgid "Common image formats"
+msgstr "Umumiy rasm formatlari"
+
+#: models/cddamodel.cpp:822
+#, kde-format
+msgid "CDDB transaction already in progress."
+msgstr "CDDB tranzaksiyasi allaqaçon davom etmoqda."
+
+#: models/cddamodel.cpp:823
+#, kde-format
+msgid ""
+"A CDDB transaction is already in progress. Please wait until it has finished a"
+"nd try again."
+msgstr "CDDB tranzaksiyasi allaqaçon davom etmoqda. Iltimos, u tugagunça kuting va qayta urinib köring."
+
+#: models/cddamodel.cpp:842 models/cddamodel.cpp:955
+#, kde-format
+msgid ""
+"There is an error with the CDDB server. Please wait or contact the administrat"
+"or of the CDDB server."
+msgstr "CDDB serverida xatolik yuz berdi. Iltimos, kuting yoki CDDB serveri administratoriga murojaat qiling."
+
+#: models/cddamodel.cpp:848 models/cddamodel.cpp:961
+#, kde-format
+msgid ""
+"Cannot find the CDDB server. Check your network. Maybe the CDDB server is offl"
+"ine."
+msgstr "CDDB serverini topib bölmadi. Tarmoğingizni tekşiring. Ehtimol, CDDB serveri oflayndir."
+
+#: models/cddamodel.cpp:854 models/cddamodel.cpp:967
+#, kde-format
+msgid ""
+"Please wait, maybe the server is busy, or contact the CDDB server administrato"
+"r."
+msgstr "Iltimos, kuting, ehtimol server banddir yoki CDDB serveri administratoriga murojaat qiling."
+
+#: models/cddamodel.cpp:859
+#, kde-format
+msgid "Please contact the CDDB server administrator."
+msgstr "Iltimos, CDDB serveri administratoriga murojaat qiling."
+
+#: models/cddamodel.cpp:862 models/cddamodel.cpp:972
+#, kde-format
+msgid "This should not happen. Please make a bug report."
+msgstr "Bunday bölmasligi kerak edi. Iltimos, xatolik hisobotini yuboring."
+
+#: models/cddamodel.cpp:869 models/cddamodel.cpp:975
+#, kde-format
+msgid "Please make a bug report and contact the CDDB server administrator."
+msgstr "Iltimos, xatolik hisobotini yuboring va CDDB serveri administratoriga murojaat qiling."
+
+#: models/cddamodel.cpp:902
+#, kde-format
+msgid "Unable to create CDIO object."
+msgstr "CDIO obyektini yaratib bölmadi."
+
+#: models/cddamodel.cpp:981
+#, kde-format
+msgid "This means no data found in the CDDB database."
+msgstr "Bu CDDB maʼlumotlar bazasida heç qanday maʼlumot topilmaganligini bildiradi."
+
+#: models/cddamodel.cpp:1002
+#, kde-format
+msgid "Select CDDB Entry"
+msgstr "CDDB yozuvini tanlang"
+
+#: models/cddamodel.cpp:1002
+#, kde-format
+msgid "Select a CDDB entry:"
+msgstr "CDDB yozuvini tanlang:"
+
+#: models/cddamodel.h:35
+#, kde-format
+msgid "Rip"
+msgstr "Ajratib oliş"
+
+#: models/cddamodel.h:36
+#, kde-format
+msgid "Track"
+msgstr "Trek"
+
+#: models/cddamodel.h:37
+#, kde-format
+msgid "Artist"
+msgstr "Ijroçi"
+
+#: models/cddamodel.h:38
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#: models/cddamodel.h:39
+#, kde-format
+msgid "Length"
+msgstr "Uzunlik"
+
+#: models/profilemodel.cpp:305
+#, kde-format
+msgid "Unknown error. No index found in profile model."
+msgstr "Nomaʼlum xatolik. Profil modelida indeks topilmadi."
+
+#: models/profilemodel.cpp:305
+#, kde-format
+msgid "This is an internal error. Please report."
+msgstr "Bu içki xatolik. Iltimos, xabar bering."
+
+#: models/profilemodel.cpp:381
+#, kde-format
+msgid "Profile name must not be empty."
+msgstr "Profil nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:381
+#, kde-format
+msgid "You have given no name for the profile. Please set one."
+msgstr "Siz profil uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:395
+#, kde-format
+msgid "Profile name already exists."
+msgstr "Profil nomi allaqaçon mavjud."
+
+#: models/profilemodel.cpp:396
+#, kde-format
+msgid ""
+"Your profile name %1 already exists in the set of profiles. Please choose a un"
+"ique one."
+msgstr "Sizning «%1» profil nomingiz profillar töplamida allaqaçon mavjud. Iltimos, noyob nom tanlang."
+
+#: models/profilemodel.cpp:407
+#, kde-format
+msgid "Profile encoder is not defined."
+msgstr "Profil kodlovçisi aniqlanmagan."
+
+#: models/profilemodel.cpp:407
+#, kde-format
+msgid "You have given no encoder for the profile. Please set one."
+msgstr "Siz profil uçun kodlovçi bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:414
+#, kde-format
+msgid "Profile filename scheme is not defined."
+msgstr "Profil fayl nomi sxemasi aniqlanmagan."
+
+#: models/profilemodel.cpp:415
+#, kde-format
+msgid "You have given no filename scheme for the profile. Please set one."
+msgstr "Siz profil uçun fayl nomi sxemasini bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:443
+#, kde-format
+msgid "The image file format is unknown."
+msgstr "Rasm fayli formati nomaʼlum."
+
+#: models/profilemodel.cpp:444
+#, kde-format
+msgid ""
+"Your given image file format is unknown. Please choose on of these formats: JP"
+"EG, PNG, TIFF or BMP."
+msgstr "Siz bergan rasm fayli formati nomaʼlum. Iltimos, quyidagi formatlardan birini tanlang: JPEG, PNG, TIFF yoki BMP."
+
+#: models/profilemodel.cpp:453
+#, kde-format
+msgid "Cover name must not be empty."
+msgstr "Muqova nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:453
+#, kde-format
+msgid "You have given no name for the cover. Please set one."
+msgstr "Siz muqova uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:463
+#, kde-format
+msgid "The playlist file format is unknown."
+msgstr "Pleylist fayli formati nomaʼlum."
+
+#: models/profilemodel.cpp:464
+#, kde-format
+msgid ""
+"Your given playlist file format is unknown. Please choose on of these formats:"
+" M3U, PLS or XSPF."
+msgstr "Siz bergan pleylist fayli formati nomaʼlum. Iltimos, quyidagi formatlardan birini tanlang: M3U, PLS yoki XSPF."
+
+#: models/profilemodel.cpp:473
+#, kde-format
+msgid "Playlist name must not be empty."
+msgstr "Pleylist nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:473
+#, kde-format
+msgid "You have given no name for the playlist. Please set one."
+msgstr "Siz pleylist uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:493
+#, kde-format
+msgid "Info text name must not be empty."
+msgstr "Maʼlumot matni nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:493
+#, kde-format
+msgid "You have given no name for the info text file. Please set one."
+msgstr "Siz maʼlumot matni fayli uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:500
+#, kde-format
+msgid "Info text file name suffix must not be empty."
+msgstr "Maʼlumot matni fayl nomi qöşimçasi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:501
+#, kde-format
+msgid "You have given no suffix for the info text file. Please set one."
+msgstr "Siz maʼlumot matni fayli uçun qöşimça bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:512
+#, kde-format
+msgid "The hashlist file format is unknown."
+msgstr "Heş-röyxat fayli formati nomaʼlum."
+
+#: models/profilemodel.cpp:513
+#, kde-format
+msgid ""
+"Your given hashlist file format is unknown. Please choose one of these formats"
+": SFV, MD5, SHA-256."
+msgstr "Siz bergan heş-röyxat fayli formati nomaʼlum. Iltimos, quyidagi formatlardan birini tanlang: SFV, MD5, SHA-256."
+
+#: models/profilemodel.cpp:522
+#, kde-format
+msgid "Hashlist name must not be empty."
+msgstr "Heş-röyxat nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:522
+#, kde-format
+msgid "You have given no name for the hashlist. Please set one."
+msgstr "Siz heş-röyxat uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:533
+#, kde-format
+msgid "Cue filename name must not be empty."
+msgstr "Cue fayl nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:533
+#, kde-format
+msgid "You have given no name for the cue sheet. Please set one."
+msgstr "Siz cue-varaq uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:546
+#, kde-format
+msgid "Log filename name must not be empty."
+msgstr "Jurnal fayl nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:546
+#, kde-format
+msgid "You have given no name for the log file. Please set one."
+msgstr "Siz jurnal fayli uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#: models/profilemodel.cpp:560
+#, kde-format
+msgid "Filename name must not be empty."
+msgstr "Fayl nomi böş bölmasligi kerak."
+
+#: models/profilemodel.cpp:560
+#, kde-format
+msgid "You have given no name for the single audio file. Please set one."
+msgstr "Siz yagona audio fayl uçun nom bermadingiz. Iltimos, bittasini belgilang."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_copy)
+#: models/profilemodel.cpp:942 widgets/profilewidgetUI.ui:42
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: utils/cddadevices.cpp:84
+#, kde-format
+msgid "Audio Disc"
+msgstr "Audio disk"
+
+#: utils/cddaextractthread.cpp:70
+#, kde-format
+msgid "Sample shift: %1"
+msgstr "Namuna siljişi: %1"
+
+#: utils/cddaextractthread.cpp:72
+#, kde-format
+msgid "Ripping with shift of %1 samples"
+msgstr "%1 namuna siljişi bilan ajratib olinmoqda"
+
+#: utils/cddaextractthread.cpp:75
+#, kde-format
+msgid "Paranoia mode enabled"
+msgstr "Paranoya rejimi yoqilgan"
+
+#: utils/cddaextractthread.cpp:77
+#, kde-format
+msgid "Paranoia mode disabled"
+msgstr "Paranoya rejimi öçirilgan"
+
+#: utils/cddaextractthread.cpp:110 utils/cddaextractthread.cpp:111
+#, kde-format
+msgid "Start ripping track %1..."
+msgstr "%1-trekni ajratib oliş boşlanmoqda..."
+
+#: utils/cddaextractthread.cpp:113 utils/cddaextractthread.cpp:114
+#, kde-format
+msgid "Start ripping whole cd..."
+msgstr "Butun CD ni ajratib oliş boşlanmoqda..."
+
+#: utils/cddaextractthread.cpp:193
+#, kde-format
+msgid "Error occured while reading sector %1 (track time pos %2): %3"
+msgstr "%1-sektorni öqişda xatolik yuz berdi (trek vaqt holati %2): %3"
+
+#: utils/cddaextractthread.cpp:200 utils/cddaextractthread.cpp:208
+#, kde-format
+msgid "An error occured while ripping track %1 at position %2. See log."
+msgstr "%2 holatida %1-trekni ajratib olişda xatolik yuz berdi. Jurnalga qarang."
+
+#: utils/cddaextractthread.cpp:202 utils/cddaextractthread.cpp:210
+#: utils/cddaextractthread.cpp:217 utils/cddaextractthread.cpp:219
+#, kde-format
+msgid "An error occured while ripping at position %1. See log."
+msgstr "%1 holatida ajratib olişda xatolik yuz berdi. Jurnalga qarang."
+
+#: utils/cddaextractthread.cpp:215
+#, kde-format
+msgid "Error reading sector %1 (track time pos %2)"
+msgstr "%1-sektorni öqişda xatolik (trek vaqt holati %2)"
+
+#: utils/cddaextractthread.cpp:226
+#, kde-format
+msgid "Error reading sector %1 (%2): **Filling whole sector with silence**"
+msgstr "%1-sektorni öqişda xatolik (%2): **Butun sektor sukunat bilan töldirilmoqda**"
+
+#: utils/cddaextractthread.cpp:264
+#, kde-format
+msgid "Paranoia status report for track %1:"
+msgstr "%1-trek uçun paranoya holati hisoboti:"
+
+#: utils/cddaextractthread.cpp:266
+#, kde-format
+msgid "Paranoia status report:"
+msgstr "Paranoya holati hisoboti:"
+
+#: utils/cddaextractthread.cpp:272 utils/cddaextractthread.cpp:273
+#, kde-format
+msgid "Ripping was canceled due to an error."
+msgstr "Xato tufayli ajratib oliş bekor qilindi."
+
+#: utils/cddaextractthread.cpp:275
+#, kde-format
+msgid "User canceled extracting."
+msgstr "Foydalanuvçi ajratib olişni bekor qildi."
+
+#: utils/cddaextractthread.cpp:276
+#, kde-format
+msgid "Extraction interrupted"
+msgstr "Ajratib oliş töxtatildi"
+
+#: utils/cddaextractthread.cpp:279
+#, kde-format
+msgid "Ripping OK (Track %1)."
+msgstr "Ajratib oliş OK (%1-trek)."
+
+#: utils/cddaextractthread.cpp:280
+#, kde-format
+msgid "Ripping of track %1 successfully finished"
+msgstr "%1-trekni ajratib oliş muvaffaqiyatli yakunlandi"
+
+#: utils/cddaextractthread.cpp:282
+#, kde-format
+msgid "Ripping OK."
+msgstr "Ajratib oliş OK."
+
+#: utils/cddaextractthread.cpp:283
+#, kde-format
+msgid "Ripping successfully finished"
+msgstr "Ajratib oliş muvaffaqiyatli yakunlandi"
+
+#: utils/cddaparanoia.cpp:20
+#, kde-format
+msgid "Device error."
+msgstr "Qurilma xatosi."
+
+#: utils/cddaparanoia.cpp:20
+#, kde-format
+msgid "Check your device on \"%1\"."
+msgstr "«%1» dagi qurilmangizni tekşiring."
+
+#: utils/cddaparanoia.cpp:30 utils/cddaparanoia.cpp:34
+#: utils/cddaparanoia.cpp:40
+#, kde-format
+msgid "Disc error."
+msgstr "Disk xatosi."
+
+#: utils/cddaparanoia.cpp:30
+#, kde-format
+msgid "Unable to open disc. Is there an audio disc in the drive \"%1\"."
+msgstr "Diskni oçib bölmadi. «%1» drayverida audio disk bormi?"
+
+#: utils/cddaparanoia.cpp:34
+#, kde-format
+msgid "cdparanoia could not find a way to read audio from the drive \"%1\"."
+msgstr "cdparanoia «%1» drayveridan audio öqiş yölini topa olmadi."
+
+#: utils/cddaparanoia.cpp:40
+#, kde-format
+msgid "Unspecified drive error on \"%1\"."
+msgstr "«%1» da aniqlanmagan drayver xatosi."
+
+#: utils/cddaparanoia.cpp:47
+#, kde-format
+msgid "Drive/Disc error."
+msgstr "Drayver/Disk xatosi."
+
+#: utils/cddaparanoia.cpp:47
+#, kde-format
+msgid "Unspecified drive or disc error on \"%1\"."
+msgstr "«%1» da aniqlanmagan drayver yoki disk xatosi."
+
+#: utils/cddaparanoia.cpp:333
+#, kde-format
+msgid "Track --, Start sector: 000000, Size in sectors: 000150, Type: Lead-in"
+msgstr "Trek --, Boşlanğiç sektor: 000000, Sektorlardagi ölçam: 000150, Turi: Lead-in"
+
+#: utils/cddaparanoia.cpp:358
+#, kde-format
+msgid "Audio"
+msgstr "Audio"
+
+#: utils/cddaparanoia.cpp:360
+#, kde-format
+msgid "Non-Audio"
+msgstr "Audio emas"
+
+#: utils/cddaparanoia.cpp:364
+#, kde-format
+msgid "Lead-out"
+msgstr "Lead-out"
+
+#: utils/cddaparanoia.cpp:366
+#, kde-format
+msgid "Track %1, Start sector: %2, Size in sectors: %3, Type: %4"
+msgstr "Trek %1, Boşlanğiç sektor: %2, Sektorlardagi ölçam: %3, Turi: %4"
+
+#: utils/encoderassistant.h:59
+#, kde-format
+msgid "MP3"
+msgstr "MP3"
+
+#: utils/encoderassistant.h:73
+#, kde-format
+msgid "Ogg Vorbis"
+msgstr "Ogg Vorbis"
+
+#: utils/encoderassistant.h:87
+#, kde-format
+msgid "Opus"
+msgstr "Opus"
+
+#: utils/encoderassistant.h:98
+#, kde-format
+msgid "FLAC (Lossless)"
+msgstr "FLAC (Yöqotişsiz)"
+
+#: utils/encoderassistant.h:108
+#, kde-format
+msgid "MP4 (AAC)"
+msgstr "MP4 (AAC)"
+
+#: utils/encoderassistant.h:119
+#, kde-format
+msgid "WAVE (Raw Uncompressed)"
+msgstr "WAVE (Xom siqilmagan)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_custom)
+#: utils/encoderassistant.h:126 utils/encoderassistant.h:127
+#: widgets/lamewidgetUI.ui:130
+#, kde-format
+msgid "Custom"
+msgstr "Maxsus"
+
+#: utils/encoderwrapper.cpp:61
+#, kde-format
+msgid "Command scheme is empty."
+msgstr "Buyruq sxemasi böş."
+
+#: utils/encoderwrapper.cpp:92
+#, kde-format
+msgid "Encoding track %1..."
+msgstr "%1-trek kodlanmoqda..."
+
+#: utils/encoderwrapper.cpp:110
+#, kde-format
+msgid "Deleted partial file \"%1\"."
+msgstr "«%1» qisman fayli öçirildi."
+
+#: utils/encoderwrapper.cpp:115
+#, kde-format
+msgid "User canceled encoding."
+msgstr "Foydalanuvçi kodlaşni bekor qildi."
+
+#: utils/encoderwrapper.cpp:174
+#, kde-format
+msgid "Encoding OK (\"%1\")."
+msgstr "Kodlaş OK («%1»)."
+
+#: utils/encoderwrapper.cpp:176
+#, kde-format
+msgid "An error occurred while encoding file \"%1\"."
+msgstr "«%1» faylini kodlaşda xatolik yuz berdi."
+
+#: utils/encoderwrapper.cpp:176 utils/encoderwrapper.cpp:191
+#: utils/encoderwrapper.cpp:194 utils/encoderwrapper.cpp:204
+#, kde-format
+msgid "Please check your profile."
+msgstr "Iltimos, profilingizni tekşiring."
+
+#: utils/encoderwrapper.cpp:188
+#, kde-format
+msgid "%1 failed to start."
+msgstr "%1 işga tuşmadi."
+
+#: utils/encoderwrapper.cpp:188
+#, kde-format
+msgid ""
+"Either it is missing, or you may have insufficient permissions to invoke the p"
+"rogram."
+msgstr "U mavjud emas yoki dasturni çaqiriş uçun yetarli ruxsatlaringiz yöq."
+
+#: utils/encoderwrapper.cpp:191
+#, kde-format
+msgid "%1 crashed some time after starting successfully."
+msgstr "%1 muvaffaqiyatli boşlangandan söng bir oz vaqt ötgaç işdan çiqdi."
+
+#: utils/encoderwrapper.cpp:194
+#, kde-format
+msgid "%1 timed out. This should not happen."
+msgstr "%1 kutiş vaqti tugadi. Bunday bölmasligi kerak edi."
+
+#: utils/encoderwrapper.cpp:197
+#, kde-format
+msgid "An error occurred when attempting to write to %1."
+msgstr "%1 ga yozişga urinişda xatolik yuz berdi."
+
+#: utils/encoderwrapper.cpp:198
+#, kde-format
+msgid ""
+"For example, the process may not be running, or it may have closed its input c"
+"hannel."
+msgstr "Masalan, jarayon işlamayotgan bölişi yoki u öz kiriş kanalini yopgan bölişi mumkin."
+
+#: utils/encoderwrapper.cpp:201
+#, kde-format
+msgid "An error occurred when attempting to read from %1."
+msgstr "%1 dan öqişga urinişda xatolik yuz berdi."
+
+#: utils/encoderwrapper.cpp:201
+#, kde-format
+msgid "For example, the process may not be running."
+msgstr "Masalan, jarayon işlamayotgan bölişi mumkin."
+
+#: utils/encoderwrapper.cpp:204
+#, kde-format
+msgid "An unknown error occurred to %1. This should not happen."
+msgstr "%1 da nomaʼlum xatolik yuz berdi. Bunday bölmasligi kerak edi."
+
+#: utils/parameters.cpp:61 utils/parameters.cpp:83 utils/parameters.cpp:91
+#: utils/parameters.cpp:110
+#, kde-format
+msgid "Illegal character found at index %1: '%2'"
+msgstr "%1 indeksida ruxsat etilmagan belgi topildi: '%2'"
+
+#: utils/parameters.cpp:121
+#, kde-format
+msgid "Unclosed quote found"
+msgstr "Yopilmagan qöştirnoq topildi"
+
+#: utils/schemeparser.cpp:65
+#, kde-format
+msgid "Illegal character found at index %1: %2"
+msgstr "%1 indeksida ruxsat etilmagan belgi topildi: %2"
+
+#: utils/schemeparser.cpp:116
+#, kde-format
+msgid ""
+"replace_char_list parameter needs two more parameters replace_char_list_from a"
+"nd replace_char_list_to with equal size."
+msgstr "replace_char_list parametri teng ölçamli yana ikkita replace_char_list_from va replace_char_list_to parametrlarini talab qiladi."
+
+#: utils/schemeparser.cpp:262
+#, kde-format
+msgid "Unclosed brace."
+msgstr "Yopilmagan figurali qavs."
+
+#: utils/schemeparser.cpp:447
+#, kde-format
+msgid "Could not create temporary cover file: %1"
+msgstr "Vaqtinçalik muqova faylini yaratib bölmadi: %1"
+
+#: utils/schemeparser.h:154
+#, kde-format
+msgid ""
+"<p>The following placeholders will be replaced with their particular meaning:<"
+"/p><table><tr><th>Placeholder</th><th>Description</th></tr><tr><td><tt>$artist"
+"</tt></td><td>The artist of the CD. If your CD is a compilation then this tag "
+"represents the title in most cases.</td></tr><tr><td><tt>$title</tt></td><td>T"
+"he title of the CD. If your CD is a compilation then this tag represents the s"
+"ubtitle in most cases.</td></tr><tr><td><tt>$date</tt></td><td>The release dat"
+"e of the CD. In almost all cases this is the year.</td></tr><tr><td><tt>$genre"
+"</tt></td><td>The genre of the CD.</td></tr><tr><td><tt>$cdno</tt></td><td>The"
+" CD number of a multi-CD album. Often compilations consist of several CDs. <i>"
+"Note:</i> If the multi-CD flag is <b>not</b> set for the current CD then this "
+"value will be empty.</td></tr><tr><td><tt>$nooftracks</tt></td><td>The total n"
+"umber of audio tracks of the CD.</td></tr><tr><td><tt>$encoder</tt></td><td>En"
+"coder name and version.</td></tr><tr><td><tt>$audex</tt></td><td>Audex name an"
+"d version.</td></tr></table>"
+msgstr "<p>Quyidagi öldaşlar özlarining maxsus maʼnolari bilan almaştiriladi:</p><table><tr><th>Öldaş</th><th>Tavsif</th></tr><tr><td><tt>$artist</tt></td><td>CD ijroçisi. Agar CD ingiz töplam bölsa, aksariyat hollarda uşbu teg sarlavhani bildiradi.</td></tr><tr><td><tt>$title</tt></td><td>CD sarlavhasi. Agar CD ingiz töplam bölsa, aksariyat hollarda uşbu teg quyi sarlavhani bildiradi.</td></tr><tr><td><tt>$date</tt></td><td>CD çiqarilgan sana. Deyarli barça hollarda bu yildir.</td></tr><tr><td><tt>$genre</tt></td><td>CD janri.</td></tr><tr><td><tt>$cdno</tt></td><td>Köp CD li albomning CD raqami. Köpinça töplamlar bir neçta CD lardan iborat böladi. <i>Eslatma:</i> Agar joriy CD uçun köp CD li bayroq <b>belgilanmagan</b> bölsa, uşbu qiymat böş böladi.</td></tr><tr><td><tt>$nooftracks</tt></td><td>CD dagi audio treklarning umumiy soni.</td></tr><tr><td><tt>$encoder</tt></td><td>Kodlovçi nomi va verciyasi.</td></tr><tr><td><tt>$audex</tt></td><td>Audex nomi va verciyasi.</td></tr></table>"
+
+#: utils/schemeparser.h:171
+#, kde-format
+msgid ""
+"<p>Placeholders in Audex can have parameters in the form key=value. E.g. <tt>$"
+"{title lowercase=true}</tt>. In this example the title will be lowercased. The"
+" following general parameters can be used with placeholders:</p><table><tr><th"
+">Key</th><th>Value</th><th>Description</th></tr><tr><td><tt>lowercase</tt></td"
+"><td>true/false</td><td>The placeholder value will be lowercased.</td></tr><tr"
+"><td><tt>uppercase</tt></td><td>true/false</td><td>The placeholder value will "
+"be uppercased.</td></tr><tr><td><tt>underscores</tt></td><td>true/false</td><t"
+"d>Replace the spaces of the placeholder value with underscores.</td></tr><tr><"
+"td><tt>fat32compatible</tt></td><td>true/false</td><td>Replace illegal filenam"
+"e characters of a FAT32 filesystem with underscores.</td></tr><tr><td><tt>repl"
+"ace_chars</tt></td><td>true/false</td><td>Replace characters. This parameter n"
+"eeds two additional keys of the same value size:<tt>replace_char_list_from</tt"
+">, <tt>replace_char_list_to</tt>. These are lists of characters. The first cha"
+"racter of<tt>replace_char_list_from</tt> will be replaced by the first charact"
+"er of <tt>replace_char_list_to</tt> and so on.</td></tr><tr><td><tt>left</tt><"
+"/td><td>Number</td><td>Take nth characters from the left of the placeholder va"
+"lue.</td></tr><tr><td><tt>length</tt></td><td>Number</td><td>If the placeholde"
+"r value is a number expand it to the given length. Furthermore you can define "
+"a fill character with the additional key <tt>fillchar</tt>. Default fillchar i"
+"s '0'.</td></tr><tr><td><tt>pre</tt></td><td>String</td><td>A string which wil"
+"l be placed <b>before</b> the value. Especially useful for command line parame"
+"ters which should not be set at all if the value is empty.</td></tr><tr><td><t"
+"t>post</tt></td><td>String</td><td>A string which will be placed <b>after</b> "
+"the value.</td></tr></table>"
+msgstr "<p>Audex dagi öldaşlar kalit=qiymat şaklida parametrlarga ega bölişi mumkin. Masalan, <tt>${title lowercase=true}</tt>. Uşbu misolda sarlavha kiçik harflarga ögiriladi. Öldaşlar bilan quyidagi umumiy parametrlardan foydalaniş mumkin:</p><table><tr><th>Kalit</th><th>Qiymat</th><th>Tavsif</th></tr><tr><td><tt>lowercase</tt></td><td>true/false</td><td>Öldaş qiymati kiçik harflarga ögiriladi.</td></tr><tr><td><tt>uppercase</tt></td><td>true/false</td><td>Öldaş qiymati katta harflarga ögiriladi.</td></tr><tr><td><tt>underscores</tt></td><td>true/false</td><td>Öldaş qiymatidagi böş joylarni pastki çiziqlar bilan almaştiriş.</td></tr><tr><td><tt>fat32compatible</tt></td><td>true/false</td><td>FAT32 fayl tizimining ruxsat etilmagan fayl nomi belgilarini pastki çiziqlar bilan almaştiriş.</td></tr><tr><td><tt>replace_chars</tt></td><td>true/false</td><td>Belgilarni almaştiriş. Uşbu parametr bir xil qiymat ölçamiga ega ikkita qöşimça kalitni talab qiladi: <tt>replace_char_list_from</tt>, <tt>replace_char_list_to</tt>. Bular belgilar röyxatidir. <tt>replace_char_list_from</tt> ning birinçi belgisi <tt>replace_char_list_to</tt> ning birinçi belgisi bilan almaştiriladi va hokazo.</td></tr><tr><td><tt>left</tt></td><td>Raqam</td><td>Öldaş qiymatining çap tomonidan n ta belgi oliş.</td></tr><tr><td><tt>length</tt></td><td>Raqam</td><td>Agar öldaş qiymati raqam bölsa, uni berilgan uzunlikkaça kengaytiriş. Bundan taşqari, qöşimça <tt>fillchar</tt> kaliti bilan töldiruvçi belgini belgilaşingiz mumkin. Andoza töldiruvçi belgi — '0'.</td></tr><tr><td><tt>pre</tt></td><td>Satr</td><td>Qiymatdan <b>oldin</b> joylaştiriladigan satr. Ayniqsa, agar qiymat böş bölsa, umuman belgilanmasligi kerak bölgan buyruq satri parametrlari uçun foydalidir.</td></tr><tr><td><tt>post</tt></td><td>Satr</td><td>Qiymatdan <b>keyin</b> joylaştiriladigan satr.</td></tr></table>"
+
+#: utils/schemeparser.h:192
+#, kde-format
+msgid ""
+"<table><tr><th>Placeholder</th><th>Description</th></tr><tr><td>$tartist</td><"
+"td>This is the artist of every track. It is especially useful on compilation C"
+"Ds.</td></tr><tr><td>$ttitle</td><td>The track title. Normally each track on a"
+" CD has its own title, which is the name of the song.</td></tr><tr><td>$trackn"
+"o</td><td>The track number. First track is 1.</td></tr><tr><td><tt>$isrc</tt><"
+"/td><td>The International Standard Recording Code (ISRC) of the track (only av"
+"ailable if supported by your device).</td></tr></table>"
+msgstr "<table><tr><th>Öldaş</th><th>Tavsif</th></tr><tr><td>$tartist</td><td>Bu har bir trekning ijroçisi. Ayniqsa töplam CD larda foydalidir.</td></tr><tr><td>$ttitle</td><td>Trek sarlavhasi. Odatda CD dagi har bir trekning öz sarlavhasi, yaʼni qöşiq nomi böladi.</td></tr><tr><td>$trackno</td><td>Trek raqami. Birinçi trek — 1.</td></tr><tr><td><tt>$isrc</tt></td><td>Trekning Xalqaro Standart Yozuv Kodi (ISRC) (faqat qurilmangiz tomonidan qöllab-quvvatlansa mavjud).</td></tr></table>"
+
+#: utils/schemeparser.h:204
+#, kde-format
+msgid ""
+"<table><tr><th>Placeholder</th><th>Specific parameter</th><th>Description</th>"
+"</tr><tr><td><tt>$i</tt></td><td></td><td>The temporary WAVE file (RIFF WAVE) "
+"created by Audex from CD audio track. This is the input file for your command "
+"line encoder.</td></tr><tr><td><tt>$o</tt></td><td></td><td>The full output fi"
+"lename and path. Use it as the output for your command line encoder.</td></tr>"
+"<tr><td><tt>$cover</tt></td><td><tt>format,x,y</tt></td><td>Filename of the co"
+"ver file. If no cover is set, this will be empty. Mostly useful in conjunction"
+" with the <tt>pre</tt> parameter. Image can be scaled with the <tt>x</tt> and "
+"<tt>y</tt> parameters. Possible image <tt>formats</tt> are JPEG, PNG, GIF or B"
+"MP (Default: JPEG). <i><b>Note:</b> LAME discards cover files larger than 128 "
+"KiB.</i></td></tr></table>"
+msgstr "<table><tr><th>Öldaş</th><th>Maxsus parametr</th><th>Tavsif</th></tr><tr><td><tt>$i</tt></td><td></td><td>Audex tomonidan CD audio trekdan yaratilgan vaqtinçalik WAVE fayli (RIFF WAVE). Bu buyruq satri kodlovçingiz uçun kiriş faylidir.</td></tr><tr><td><tt>$o</tt></td><td></td><td>Töliq çiqiş fayl nomi va yöli. Undan buyruq satri kodlovçingiz uçun çiqiş sifatida foydalaning.</td></tr><tr><td><tt>$cover</tt></td><td><tt>format,x,y</tt></td><td>Muqova faylining nomi. Agar heç qanday muqova belgilanmagan bölsa, bu böş böladi. Asosan <tt>pre</tt> parametri bilan birgalikda foydalidir. Rasm <tt>x</tt> va <tt>y</tt> parametrlari bilan masştablanişi mumkin. Mumkin bölgan rasm <tt>format</tt>lari: JPEG, PNG, GIF yoki BMP (Andozasi: JPEG). <i><b>Eslatma:</b> LAME 128 KiB dan katta muqova fayllarini rad etadi.</i></td></tr></table>"
+
+#: utils/schemeparser.h:218
+#, kde-format
+msgid ""
+"<table><tr><th>Placeholder</th><th>Specific parameter</th><th>Description</th>"
+"</tr><tr><td>$size</td><td><tt>iec,precision</tt></td><td>Prints the overall s"
+"ize of all extracted (encoded) music files (incl. the cover image file). With "
+"<tt>iec</tt> calculate (k)ibi, (m)ebi or (g)ibi. The additional parameter <tt>"
+"precision</tt> can define the number of decimal places.</td></tr><tr><td>$leng"
+"th</td><td></td><td>Prints the relevant overall length of all extracted tracks"
+". The format is min:sec.</td></tr><tr><td>$nooftracks</td><td></td><td>Prints "
+"the total number of extracted tracks.</td></tr><tr><td>$discid</td><td>base</t"
+"d><td>Prints the CDDB discid in hexadecimal format.</td></tr><tr><td><tt>$mcn<"
+"/tt></td><td></td><td>The Media Catalog Number (MCN) of the CD (only available"
+" if supported by your device).</td></tr><tr><td>$now</td><td><tt>format,locale"
+"</tt></td><td>Prints the current date and/or time. The parameter format specif"
+"ies the output. Please consult official qt documentation (<tt>https://doc.qt.i"
+"o/qt-5/qtime.html#toString</tt>, <tt>https://doc.qt.io/qt-6/qdate.html#toStrin"
+"g</tt>) for the supported specifiers within the format string. With the additi"
+"onal key <tt>locale</tt> you can specify a language setting. By default your s"
+"ystem locales are used. The locale has the format <tt>language_TERRITORY</tt>,"
+" e.g. <tt>en_EN</tt>. <tt>language</tt> is a lowercase, two-letter, ISO 639 la"
+"nguage code and <tt>TERRITORY</tt> an uppercase, two-letter, ISO 3166 territor"
+"y code.</td></tr><tr><td>$br</td><td></td><td>Prints a linebreak.</td></tr></t"
+"able>"
+msgstr "<table><tr><th>Öldaş</th><th>Maxsus parametr</th><th>Tavsif</th></tr><tr><td>$size</td><td><tt>iec,precision</tt></td><td>Ajratib olingan (kodlangan) barça musiqa fayllarining (muqova rasm faylini ham qöşgan holda) umumiy ölçamini çiqaradi. <tt>iec</tt> bilan (k)ibi, (m)ebi yoki (g)ibi ni hisoblang. Qöşimça <tt>precision</tt> parametri önlik kasr xonalari sonini belgilaşi mumkin.</td></tr><tr><td>$length</td><td></td><td>Ajratib olingan barça treklarning tegişli umumiy uzunligini çiqaradi. Format: daq:son.</td></tr><tr><td>$nooftracks</td><td></td><td>Ajratib olingan treklarning umumiy sonini çiqaradi.</td></tr><tr><td>$discid</td><td>base</td><td>CDDB discid ni ön oltilik formatda çiqaradi.</td></tr><tr><td><tt>$mcn</tt></td><td></td><td>CD ning Media Katalog Raqami (MCN) (faqat qurilmangiz tomonidan qöllab-quvvatlansa mavjud).</td></tr><tr><td>$now</td><td><tt>format,locale</tt></td><td>Joriy sana va/yoki vaqtni çiqaradi. Format parametri çiqişni belgilaydi. Format satri içida qöllab-quvvatlanadigan aniqlovçilar uçun rasmiy qt hujjatlariga (<tt>https://doc.qt.io/qt-5/qtime.html#toString</tt>, <tt>https://doc.qt.io/qt-6/qdate.html#toString</tt>) murojaat qiling. Qöşimça <tt>locale</tt> kaliti bilan til sozlamasini belgilaşingiz mumkin. Andoza böyiça tizimingiz lokallari işlatiladi. Lokal <tt>language_TERRITORY</tt> formatiga ega, masalan <tt>en_EN</tt>. <tt>language</tt> — kiçik harfli, ikki harfli ISO 639 til kodi va <tt>TERRITORY</tt> — katta harfli, ikki harfli ISO 3166 hudud kodi.</td></tr><tr><td>$br</td><td></td><td>Qator uzilişini çiqaradi.</td></tr></table>"
+
+#: utils/upload.cpp:54
+#, kde-format
+msgid "Uploading file %1 to server. Please wait..."
+msgstr "%1 fayli serverga yuklanmoqda. Iltimos kuting..."
+
+#: utils/upload.cpp:61
+#, kde-format
+msgid "Finished uploading file %1 to server."
+msgstr "%1 faylini serverga yuklaş yakunlandi."
+
+#: widgets/cddaheaderwidget.cpp:131
+#, kde-format
+msgid "CD Number: "
+msgstr "CD raqami: "
+
+#: widgets/cddaheaderwidget.cpp:150
+#, kde-format
+msgid "No audio CD detected"
+msgstr "Audio CD aniqlanmadi"
+
+#: widgets/cddaheaderwidget.cpp:243
+#, kde-format
+msgid "Load Cover"
+msgstr "Muqovani yuklaş"
+
+#: widgets/cddaheaderwidget.cpp:253 widgets/profilewidget.cpp:122
+#, kde-format
+msgid "Save Cover"
+msgstr "Muqovani saqlaş"
+
+#: widgets/cddaheaderwidget.cpp:330
+#, kde-format
+msgid "Set Custom Cover..."
+msgstr "Boşqa muqovani tanlaş..."
+
+#: widgets/cddaheaderwidget.cpp:335
+#, kde-format
+msgid "Save Cover To File..."
+msgstr "Muqovani faylga saqlaş..."
+
+#: widgets/cddaheaderwidget.cpp:340
+#, kde-format
+msgid "Show Full Size Cover..."
+msgstr "Muqovani töliq ölçamda körsatiş..."
+
+#: widgets/cddaheaderwidget.cpp:345
+#, kde-format
+msgid "Remove Cover"
+msgstr "Muqovani olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/customwidgetUI.ui:29
+#, kde-format
+msgid "Command Scheme:"
+msgstr "Buyruq sxemasi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: widgets/devicewidgetUI.ui:23
+#, kde-format
+msgid "Device"
+msgstr "Qurilma"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_fullParanoiaMode)
+#: widgets/devicewidgetUI.ui:29
+#, kde-format
+msgid ""
+"<html><head/><body><p>Use some special techniques to reduce the chance of unno"
+"ticed reading errors. Leads to a more secure reading process at the expense of"
+" ripping speed, so it might be also called \"secure mode\".</p></body></html>"
+msgstr "<html><head/><body><p>Sezilmay qoladigan öqiş xatolarining ehtimolini kamaytiriş uçun maxsus usullardan foydalaning. Bu ripping tezligi hisobiga yanada xavfsiz öqiş jarayonini taʼminlaydi, şuning uçun u «xavfsiz rejim» deb ham atalişi mumkin.</p></body></html>"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_skipReadErrors)
+#: widgets/devicewidgetUI.ui:39
+#, kde-format
+msgid ""
+"<html><head/><body><p>Skip reading errors for a sector (sector length: 1/75 se"
+"cond) after retrying to read it. Please specify the number of retry attempts u"
+"nder <span style=\" font-style:italic;\">Retries on read error</span>. If skip"
+"ped, null samples will be written for the faulty sectors.</p></body></html>"
+msgstr "<html><head/><body><p>Sektorni (sektor uzunligi: 1/75 soniya) qayta öqişga urinişdan söng öqiş xatolarini ötkazib yuboriş. Iltimos, <span style=\" font-style:italic;\">Öqiş xatosida qayta urinişlar</span> bölimida qayta urinişlar sonini belgilang. Agar ötkazib yuborilsa, nosoz sektorlar uçun nol namunalar yoziladi.</p></body></html>"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_sampleShift)
+#: widgets/devicewidgetUI.ui:51 widgets/devicewidgetUI.ui:73
+#, kde-format
+msgid ""
+"<html><head/><body><p>Some drives have a sample offset when reading audio CDs."
+" To determine the correct offset for your drive model, you can check the <a hr"
+"ef=\"https://www.accuraterip.com/driveoffsets.htm\"><span style=\" text-decora"
+"tion: underline; color:#2980b9;\">Accuraterip</span></a> database.</p></body><"
+"/html>"
+msgstr "<html><head/><body><p>Ayrim drayverlarda audio CD larni öqişda namuna siljişi mavjud. Drayver modelingiz uçun töğri siljişni aniqlaş maqsadida <a href=\"https://www.accuraterip.com/driveoffsets.htm\"><span style=\" text-decoration: underline; color:#2980b9;\">Accuraterip</span></a> maʼlumotlar bazasini tekşirişingiz mumkin.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/devicewidgetUI.ui:54
+#, kde-format
+msgid "Sample shift:"
+msgstr "Namuna siljişi:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, label_4)
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_retriesOnReadError)
+#: widgets/devicewidgetUI.ui:103 widgets/devicewidgetUI.ui:134
+#, kde-format
+msgid ""
+"<html><head/><body><p>Specify the maximum number of retry attempts when a faul"
+"ty sector is encountered.</p></body></html>"
+msgstr "<html><head/><body><p>Nosoz sektor uçraganda qayta urinişlarning maksimal sonini belgilang.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: widgets/devicewidgetUI.ui:106
+#, kde-format
+msgid "Max. read retries:"
+msgstr "Maks. öqiş urinişlari:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: widgets/faacwidgetUI.ui:29 widgets/oggencwidgetUI.ui:29
+#, kde-format
+msgid "Quality"
+msgstr "Sifat"
+
+#. i18n: ectx: property (text), widget (QLabel, label_lowest)
+#: widgets/faacwidgetUI.ui:83 widgets/flacwidgetUI.ui:80
+#: widgets/lamewidgetUI.ui:190 widgets/oggencwidgetUI.ui:101
+#: widgets/opusencwidgetUI.ui:142
+#, kde-format
+msgid "Lowest"
+msgstr "Eng past"
+
+#. i18n: ectx: property (text), widget (QLabel, label_highest)
+#: widgets/faacwidgetUI.ui:97 widgets/flacwidgetUI.ui:94
+#: widgets/lamewidgetUI.ui:202 widgets/oggencwidgetUI.ui:118
+#: widgets/opusencwidgetUI.ui:156
+#, kde-format
+msgid "Highest"
+msgstr "Eng yuqori"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_embedcover)
+#: widgets/faacwidgetUI.ui:110 widgets/flacwidgetUI.ui:166
+#: widgets/lamewidgetUI.ui:251 widgets/opusencwidgetUI.ui:69
+#, kde-format
+msgid "Embed cover in music file"
+msgstr "Muqovani musiqa fayliga joylaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: widgets/flacwidgetUI.ui:29
+#, kde-format
+msgid "Compression"
+msgstr "Siqiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: widgets/generalsettingswidgetUI.ui:17
+#, kde-format
+msgid "Paths"
+msgstr "Yöllar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_basePath)
+#: widgets/generalsettingswidgetUI.ui:25
+#, kde-format
+msgid "Base path to store music files:"
+msgstr "Musiqa fayllarini saqlaş uçun asosiy yöl:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ejectCDTray)
+#: widgets/generalsettingswidgetUI.ui:60
+#, kde-format
+msgid "Eject CD tray after finished extraction"
+msgstr "Ajratiş tugagandan söng CD laganini çiqariş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_coverLookupAuto)
+#: widgets/generalsettingswidgetUI.ui:77
+#, kde-format
+msgid "Perform cover lookup automatically"
+msgstr "Muqova qidirişni avtomatik bajariş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/generalsettingswidgetUI.ui:95
+#, kde-format
+msgid "Number of covers to fetch:"
+msgstr "Yuklanadigan muqovalar soni:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: widgets/lamewidgetUI.ui:41
+#, kde-format
+msgid "Quality/Bitrate"
+msgstr "Sifat/Bitreyt"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_medium)
+#: widgets/lamewidgetUI.ui:53
+#, kde-format
+msgid "This preset should provide perceptual transparency to most people."
+msgstr "Uşbu andoza köpçilik uçun sezilarli darajada şaffof sifatni taʼminlaşi kerak."
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_medium)
+#: widgets/lamewidgetUI.ui:56
+#, kde-format
+msgid "Medium (140...185 kbit/s)"
+msgstr "Örtaça (140...185 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_extreme)
+#: widgets/lamewidgetUI.ui:69
+#, kde-format
+msgid ""
+"If you have extremely good hearing and similar equipment, this preset will gen"
+"erally provide slightly higher quality than the \"standard\" mode"
+msgstr "Agar eşitişingiz va jihozlaringiz juda yaxşi bölsa, uşbu andoza odatda «standart» rejimdan bir oz yuqoriroq sifatni taʼminlaydi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_extreme)
+#: widgets/lamewidgetUI.ui:72
+#, kde-format
+msgid "Extreme (220...260 kbits/s)"
+msgstr "Yuqori (220...260 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_standard)
+#: widgets/lamewidgetUI.ui:98
+#, kde-format
+msgid "This preset should generally be transparent to most people."
+msgstr "Uşbu andoza odatda köpçilik uçun şaffof sifatda böladi."
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_standard)
+#: widgets/lamewidgetUI.ui:101
+#, kde-format
+msgid "Standard (170...210 kbit/s)"
+msgstr "Standart (170...210 kbit/s)"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, radioButton_insane)
+#: widgets/lamewidgetUI.ui:114
+#, kde-format
+msgid ""
+"This preset will usually be overkill, but if you want to have the absolute hig"
+"hest quality with no regard to filesize, this is the way to go."
+msgstr "Uşbu andoza odatda ortiqça böladi, ammo agar fayl hajmidan qatʼi nazar mutlaqo eng yuqori sifatni istasangiz, bu eng töğri yöl."
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButton_insane)
+#: widgets/lamewidgetUI.ui:117
+#, kde-format
+msgid "Insane (320 kbit/s)"
+msgstr "Maksimal (320 kbit/s)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_cbr)
+#: widgets/lamewidgetUI.ui:140
+#, kde-format
+msgid "Constant Bitrate"
+msgstr "Doimiy bitreyt"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (text), widget (QLabel, label_targetbitrate)
+#: widgets/lamewidgetUI.ui:153 widgets/opusencwidgetUI.ui:95
+#, kde-format
+msgid "Target bitrate (kbit/s)"
+msgstr "Maqsadli bitreyt (kbit/s)"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kintspinbox_bitrate)
+#: widgets/lamewidgetUI.ui:218 widgets/opusencwidgetUI.ui:116
+#, kde-format
+msgid " kbit/s"
+msgstr " kbit/s"
+
+#. i18n: ectx: property (text), widget (QLabel, label_targetbitrate)
+#: widgets/oggencwidgetUI.ui:152
+#, kde-format
+msgid "Target bitrate ~"
+msgstr "Maqsadli bitreyt ~"
+
+#. i18n: ectx: property (text), widget (QLabel, label_kbits)
+#. i18n: ectx: property (text), widget (QLabel, label_maxbitrate_kbps)
+#. i18n: ectx: property (text), widget (QLabel, label_minbitrate_kbps)
+#: widgets/oggencwidgetUI.ui:199 widgets/oggencwidgetUI.ui:268
+#: widgets/oggencwidgetUI.ui:347
+#, kde-format
+msgid "kbit/s"
+msgstr "kbit/s"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_minbitrate)
+#: widgets/oggencwidgetUI.ui:209
+#, kde-format
+msgid "Set minimum bitrate"
+msgstr "Minimal bitreytni belgilaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBox_maxbitrate)
+#: widgets/oggencwidgetUI.ui:245
+#, kde-format
+msgid "Set maximum bitrate"
+msgstr "Maksimal bitreytni belgilaş"
+
+#: widgets/profilewidget.cpp:78
+#, kde-format
+msgid "Do you really want to delete profile \"%1\"?"
+msgstr "«%1» profilini haqiqatan ham öçirmoqçimisiz?"
+
+#: widgets/profilewidget.cpp:79
+#, kde-format
+msgid "Delete profile"
+msgstr "Profilni öçiriş"
+
+#: widgets/profilewidget.cpp:130
+#, kde-format
+msgid "Load Profiles"
+msgstr "Profillarni yuklaş"
+
+#: widgets/profilewidget.cpp:138
+#, kde-format
+msgid ""
+"<p>Do you wish to rescan your system for codecs (Lame, Opus, FLAC, etc.)?</p><"
+"p><font style=\"font-style:italic;\">This will attempt to create some sample p"
+"rofiles based upon any found codecs.</font></p>"
+msgstr "<p>Tizimingizda kodeklarni (Lame, Opus, FLAC va h.k.) qayta skanerlaşni xohlaysizmi?</p><p><font style=\"font-style:italic;\">Bu topilgan kodeklar asosida bir neçta namuna profillarini yaratişga harakat qiladi.</font></p>"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_init)
+#: widgets/profilewidget.cpp:140 widgets/profilewidget.cpp:144
+#: widgets/profilewidgetUI.ui:65
+#, kde-format
+msgid "Codec Scan"
+msgstr "Kodeklarni skanerlaş"
+
+#: widgets/profilewidget.cpp:144
+#, kde-format
+msgid "No new codecs found"
+msgstr "Yangi kodeklar topilmadi"
+
+#: widgets/profilewidget.cpp:144
+#, kde-format
+msgid "1 new profile added"
+msgid_plural "%1 new profiles added"
+msgstr[0] "1 ta yangi profil qöşildi"
+msgstr[1] "%1 ta yangi profil qöşildi"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_add)
+#: widgets/profilewidgetUI.ui:21
+#, kde-format
+msgid "Add..."
+msgstr "Qöşiş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_rem)
+#: widgets/profilewidgetUI.ui:28
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_mod)
+#: widgets/profilewidgetUI.ui:35
+#, kde-format
+msgid "Modify..."
+msgstr "Özgartiriş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_load)
+#: widgets/profilewidgetUI.ui:85
+#, kde-format
+msgid "Load..."
+msgstr "Yuklaş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, kpushbutton_save)
+#: widgets/profilewidgetUI.ui:92
+#, kde-format
+msgid "Save..."
+msgstr "Saqlaş..."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: widgets/remoteserversettingswidgetUI.ui:51
+#, kde-format
+msgid "URL:"
+msgstr "URL:"

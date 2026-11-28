@@ -1,0 +1,230 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: powerdevil._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-04 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: daemon/chargethreshold_helper_actions.actions:2
+#: daemon/controllers/backlight_helper_actions.actions:2
+#: daemon/discretegpu_helper_actions.actions:2
+#: daemon/wakeupsource_helper_actions.actions:2
+msgctxt "Name"
+msgid "KDE"
+msgstr "KDE"
+
+#: daemon/chargethreshold_helper_actions.actions:65
+msgctxt "Name"
+msgid "Get current battery charge limit"
+msgstr "Batareyaning joriy quvvatlaş çegarasini oliş"
+
+#: daemon/chargethreshold_helper_actions.actions:117
+msgctxt "Description"
+msgid "Authenticate to see the current battery charge limit."
+msgstr "Batareya quvvatlaş çegarasini köriş uçun autentifikatsiyadan öting."
+
+#: daemon/chargethreshold_helper_actions.actions:170
+msgctxt "Name"
+msgid "Set battery charge limit"
+msgstr "Batareya quvvatlaş çegarasini örnatiş"
+
+#: daemon/chargethreshold_helper_actions.actions:222
+msgctxt "Description"
+msgid "Authenticate to set the battery charge limit."
+msgstr "Batareya quvvatlaş çegarasini belgilaş uçun autentifikatsiyadan öting."
+
+#: daemon/chargethreshold_helper_actions.actions:275
+msgctxt "Name"
+msgid "Check battery conservation mode"
+msgstr "Batareyani tejaş rejimini tekşiriş"
+
+#: daemon/chargethreshold_helper_actions.actions:324
+msgctxt "Description"
+msgid "Authenticate to check the current state of battery conservation mode."
+msgstr "Batareyani tejaş rejimining joriy holatini tekşiriş uçun autentifikatsiyadan öting."
+
+#: daemon/chargethreshold_helper_actions.actions:377
+msgctxt "Name"
+msgid "Set battery conservation mode"
+msgstr "Batareyani tejaş rejimini örnatiş"
+
+#: daemon/chargethreshold_helper_actions.actions:426
+msgctxt "Description"
+msgid "Authenticate to set the battery conservation mode."
+msgstr "Batareyani tejaş rejimini yoqiş/öçiriş uçun autentifikatsiyadan öting."
+
+#: daemon/controllers/backlight_helper_actions.actions:65
+msgctxt "Name"
+msgid "Get maximum brightness value"
+msgstr "Maksimal yorqinlik qiymatini oliş"
+
+#: daemon/controllers/backlight_helper_actions.actions:122
+msgctxt "Description"
+msgid "Authenticate to see the maximum brightness level."
+msgstr "Maksimal yorqinlik darajasini köriş uçun autentifikatsiyadan öting."
+
+#: daemon/controllers/backlight_helper_actions.actions:175
+msgctxt "Name"
+msgid "Get brightness"
+msgstr "Yorqinlik darajasini oliş"
+
+#: daemon/controllers/backlight_helper_actions.actions:233
+msgctxt "Description"
+msgid "Authenticate to see the brightness level."
+msgstr "Yorqinlik darajasini köriş uçun autentifikatsiyadan öting."
+
+#: daemon/controllers/backlight_helper_actions.actions:286
+msgctxt "Name"
+msgid "Set brightness"
+msgstr "Yorqinlikni örnatiş"
+
+#: daemon/controllers/backlight_helper_actions.actions:344
+msgctxt "Description"
+msgid "Authenticate to set the brightness level."
+msgstr "Yorqinlik darajasini belgilaş uçun autentifikatsiyadan öting."
+
+#: daemon/controllers/backlight_helper_actions.actions:396
+msgctxt "Name"
+msgid "Get syspath"
+msgstr "Tizim yöli (syspath)ni oliş"
+
+#: daemon/controllers/backlight_helper_actions.actions:451
+msgctxt "Description"
+msgid "Authenticate to see the syspath."
+msgstr "Tizim yölini köriş uçun autentifikatsiyadan öting."
+
+#: daemon/discretegpu_helper_actions.actions:65
+msgctxt "Name"
+msgid "Check for existence of discrete GPU"
+msgstr "Diskret video karta (GPU) mavjudligini tekşiriş"
+
+#: daemon/discretegpu_helper_actions.actions:114
+msgctxt "Description"
+msgid "Authenticate to check for the existence of a discrete GPU."
+msgstr "Diskret GPU mavjudligini tekşiriş uçun autentifikatsiyadan öting."
+
+#: daemon/powerdevil.desktop.cmake:4 powerdevil.notifyrc:2
+msgctxt "Name"
+msgid "Power Management"
+msgstr "Quvvat boşqaruvi"
+
+#: daemon/powerdevil.desktop.cmake:67
+msgctxt "Comment"
+msgid "Battery, Display and CPU power management and notification"
+msgstr "Batareya, displey va protsessor quvvatini boşqariş hamda bildirişnomalar"
+
+#: daemon/wakeupsource_helper_actions.actions:65
+msgctxt "Name"
+msgid "Set the wakeup count"
+msgstr "Uyğoniş hisoblagiçini örnatiş"
+
+#: daemon/wakeupsource_helper_actions.actions:108
+msgctxt "Description"
+msgid "This allows to read wakeup count on next wakeup to identify wakeup source"
+msgstr "Bu keyingi uyğonişda manbani aniqlaş uçun uyğoniş sonini öqiş imkonini beradi"
+
+#: powerdevil.notifyrc:60
+msgctxt "Comment"
+msgid "Power Management System"
+msgstr "Quvvatni boşqariş tizimi"
+
+#: powerdevil.notifyrc:120
+msgctxt "Name"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: powerdevil.notifyrc:177
+msgctxt "Comment"
+msgid "Used for warning notifications"
+msgstr "Ogohlantiruvçi bildirişnomalar uçun işlatiladi"
+
+#: powerdevil.notifyrc:235
+msgctxt "Name"
+msgid "Notification"
+msgstr "Bildirişnoma"
+
+#: powerdevil.notifyrc:294
+msgctxt "Comment"
+msgid "Used for standard notifications"
+msgstr "Standart bildirişnomalar uçun işlatiladi"
+
+#: powerdevil.notifyrc:353
+msgctxt "Name"
+msgid "Critical notification"
+msgstr "Muhim bildirişnoma"
+
+#: powerdevil.notifyrc:411
+msgctxt "Comment"
+msgid "Notifies a critical event"
+msgstr "Favqulodda holat haqida xabar beradi"
+
+#: powerdevil.notifyrc:470
+msgctxt "Name"
+msgid "Battery Low"
+msgstr "Batareya quvvati kam"
+
+#: powerdevil.notifyrc:527
+msgctxt "Comment"
+msgid "Battery has reached low level"
+msgstr "Batareya quvvati past darajaga tuşdi"
+
+#: powerdevil.notifyrc:583
+msgctxt "Name"
+msgid "Battery Critical"
+msgstr "Batareya quvvati öta kam (kritik)"
+
+#: powerdevil.notifyrc:640
+msgctxt "Comment"
+msgid "Battery has reached critical level. This notification triggers a countdown before doing the configured action, hence it is strongly advised to leave it on."
+msgstr "Batareya kritik darajaga yetdi. Uşbu bildirişnoma sozlangan amal bajarilişidan oldin vaqt hisobini boşlaydi, şuning uçun uni yoqiq qoldiriş qatʼiy tavsiya etiladi."
+
+#: powerdevil.notifyrc:697
+msgctxt "Name"
+msgid "Charge Complete"
+msgstr "Quvvatlaş yakunlandi"
+
+#: powerdevil.notifyrc:753
+msgctxt "Comment"
+msgid "The battery is fully charged"
+msgstr "Batareya töliq quvvatlandi"
+
+#: powerdevil.notifyrc:815
+msgctxt "Name"
+msgid "Peripheral Battery Low"
+msgstr "Taşqi qurilma batareya quvvati past"
+
+#: powerdevil.notifyrc:869
+msgctxt "Comment"
+msgid "The battery in a connected device, such as mouse or keyboard, is low"
+msgstr "Siçqonça yoki klaviatura kabi ulangan qurilmaning batareyasi quvvati kam qoldi"
+
+#: powerdevil.notifyrc:929
+msgctxt "Name"
+msgid "Power source connected"
+msgstr "Quvvat manbai ulandi"
+
+#: powerdevil.notifyrc:983
+msgctxt "Comment"
+msgid "The power source has been connected"
+msgstr "Quvvat manbaiga ulandi"
+
+#: powerdevil.notifyrc:1043
+msgctxt "Name"
+msgid "Power source disconnected"
+msgstr "Quvvat manbaidan uzildi"
+
+#: powerdevil.notifyrc:1097
+msgctxt "Comment"
+msgid "The power source has been disconnected"
+msgstr "Quvvat manbaidan uzildi"

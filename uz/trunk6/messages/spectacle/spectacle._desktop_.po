@@ -1,0 +1,137 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: spectacle._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:12+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: desktop/org.kde.spectacle.desktop.cmake:2
+msgctxt "GenericName"
+msgid "Screenshot Capture Utility"
+msgstr "Ekranni rasmga oliş (skrinşot) vositasi"
+
+#: desktop/org.kde.spectacle.desktop.cmake:57 desktop/spectacle.notifyrc:4
+msgctxt "Name"
+msgid "Spectacle"
+msgstr "Spectacle"
+
+#: desktop/org.kde.spectacle.desktop.cmake:112
+msgctxt "Comment"
+msgid "Take screenshots and screen recordings"
+msgstr "Ekranni rasmga va videoga oliş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:158
+msgctxt "Keywords"
+msgid "snapshot;capture;print;screenshot;snipping;snipping tool;snip;"
+msgstr "rasm;skrinşot;yozib oliş;tasvir;ekran;qirqiş;snipping;ekranni rasmga oliş;video;"
+
+#: desktop/org.kde.spectacle.desktop.cmake:221
+msgctxt "Name"
+msgid "Capture Entire Desktop"
+msgstr "Butun iş stolini rasmga oliş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:280
+msgctxt "Name"
+msgid "Capture Current Monitor"
+msgstr "Joriy monitorni rasmga oliş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:339
+msgctxt "Name"
+msgid "Capture Active Window"
+msgstr "Faol oynani rasmga oliş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:398
+msgctxt "Name"
+msgid "Capture Rectangular Region"
+msgstr "Törtburçak sohani rasmga oliş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:457
+msgctxt "Name"
+msgid "Capture Window Under Cursor"
+msgstr "Kursor ostidagi oynani rasmga oliş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:515
+msgctxt "Name"
+msgid "Start/Stop Region Recording"
+msgstr "Tanlangan sohani videoga olişni boşlaş/töxtatiş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:563
+msgctxt "Name"
+msgid "Start/Stop Screen Recording"
+msgstr "Ekranni videoga olişni boşlaş/töxtatiş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:611
+msgctxt "Name"
+msgid "Start/Stop Window Recording"
+msgstr "Oynani videoga olişni boşlaş/töxtatiş"
+
+#: desktop/org.kde.spectacle.desktop.cmake:659
+msgctxt "Name"
+msgid "Launch without taking a screenshot"
+msgstr "Ekranni rasmga olmasdan işga tuşiriş"
+
+#: desktop/spectacle.notifyrc:59
+msgctxt "Comment"
+msgid "Screenshot Capture Utility"
+msgstr "Ekranni rasmga oliş (skrinşot) vositasi"
+
+#: desktop/spectacle.notifyrc:116
+msgctxt "Name"
+msgid "New Screenshot Saved"
+msgstr "Yangi skrinşot saqlandi"
+
+#: desktop/spectacle.notifyrc:171
+msgctxt "Comment"
+msgid "A new screenshot was captured and saved"
+msgstr "Yangi skrinşot olindi va saqlandi"
+
+#: desktop/spectacle.notifyrc:229
+msgctxt "Name"
+msgid "Recording Started"
+msgstr "Video yozib oliş boşlandi"
+
+#: desktop/spectacle.notifyrc:257
+msgctxt "Comment"
+msgid "A recording was started"
+msgstr "Ekranni videoga yoziş boşlandi"
+
+#: desktop/spectacle.notifyrc:289
+msgctxt "Name"
+msgid "Saving Recording"
+msgstr "Yozuv saqlanmoqda"
+
+#: desktop/spectacle.notifyrc:317
+msgctxt "Comment"
+msgid "A recording is being saved"
+msgstr "Video yozuv faylga saqlanmoqda"
+
+#: desktop/spectacle.notifyrc:349
+msgctxt "Name"
+msgid "Recording Saved"
+msgstr "Yozuv saqlandi"
+
+#: desktop/spectacle.notifyrc:401
+msgctxt "Comment"
+msgid "A recording was captured and saved"
+msgstr "Video yozuv muvaffaqiyatli saqlandi"
+
+#: desktop/spectacle.notifyrc:456
+msgctxt "Name"
+msgid "Text Extracted"
+msgstr "Matn ajratib olindi"
+
+#: desktop/spectacle.notifyrc:498
+msgctxt "Comment"
+msgid "Text has been extracted from image using OCR"
+msgstr "OCR yordamida rasmdan matn ajratib olindi"

@@ -1,0 +1,72 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kdiff3.appdata\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2025-11-17 11:54+0000\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: uz\n"
+
+#. (itstool) path: component/name
+#: org.kde.kdiff3.appdata.xml:13
+msgid "KDiff3"
+msgstr "KDiff3"
+
+#. (itstool) path: component/summary
+#: org.kde.kdiff3.appdata.xml:14
+msgid "A file and folder comparison and merge tool"
+msgstr "Fayl va jildlarni taqqoslaş va birlaştiriş vositasi"
+
+#. (itstool) path: description/p
+#: org.kde.kdiff3.appdata.xml:17
+msgid "KDiff3 is a file and folder diff and merge tool which"
+msgstr "KDiff3 — quyidagi imkoniyatlarga ega fayl va jildlarni farqlaş va birlaştiriş vositasi:"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:19
+msgid "compares and merges two or three text input files or folders,"
+msgstr "ikkita yoki uçta matnli kiriş fayllari yoki jildlarini taqqoslaydi va birlaştiradi,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:20
+msgid "shows the differences line by line and character by character(!),"
+msgstr "farqlarni satrma-satr va belgima-belgi (!) körsatadi,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:21
+msgid "provides an automatic merge-facility,"
+msgstr "avtomatik birlaştiriş imkoniyatini beradi,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:22
+msgid "has an editor for comfortable solving of merge-conflicts,"
+msgstr "birlaştiriş ziddiyatlarini qulay hal qiliş uçun muharrirga ega,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:23
+msgid "provides network transparency via KIO,"
+msgstr "KIO orqali tarmoq şaffofligini taʼminlaydi,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:24
+msgid "has options to highlight or hide changes in white-space or comments,"
+msgstr "böşliqlardagi yoki izohlardagi özgarişlarni ajratib körsatiş yoki yaşiriş parametrlariga ega,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:25
+msgid "supports Unicode, UTF-8 and other file encodings,"
+msgstr "Unicode, UTF-8 va boşqa fayl kodlaşlarini qöllab-quvvatlaydi,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:26
+msgid "prints differences,"
+msgstr "farqlarni çop etadi,"
+
+#. (itstool) path: ul/li
+#: org.kde.kdiff3.appdata.xml:27
+msgid "supports version control keyword and history merging."
+msgstr "versiya nazorati kalit sözlari va tarixni birlaştirişni qöllab-quvvatlaydi."

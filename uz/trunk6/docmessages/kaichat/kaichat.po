@@ -1,0 +1,1217 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 03:10+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Tag: !ENTITY
+#: index.docbook:10
+#, no-c-format
+msgid "<!ENTITY i18n-kapplication \"<application>KAIChat</application>\">"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:20
+#, no-c-format
+msgid "The &i18n-kapplication; Handbook"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:23
+#, no-c-format
+msgid "<personname> <firstname>Laurent</firstname> <surname>Montel</surname> </personname> <email>montel@kde.org</email>"
+msgstr ""
+
+#. Tag: trans_comment
+#: index.docbook:30
+#, no-c-format
+msgid "ROLES_OF_TRANSLATORS"
+msgstr ""
+
+#. Tag: holder
+#: index.docbook:36
+#, no-c-format
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#. Tag: date
+#: index.docbook:41
+#, no-c-format
+msgid "2026-11-07"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:45
+#, no-c-format
+msgid "&i18n-kapplication; is a chat client for AI language models."
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:51
+#, no-c-format
+msgid "<keyword>KDE</keyword>"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:52
+#, no-c-format
+msgid "<keyword>AI</keyword>"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:53
+#, no-c-format
+msgid "chat"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:54
+#, no-c-format
+msgid "Ollama"
+msgstr "Ollama"
+
+#. Tag: keyword
+#: index.docbook:55
+#, no-c-format
+msgid "<keyword>LLM</keyword>"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:56
+#, no-c-format
+msgid "<keyword>MCP</keyword>"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:57
+#, no-c-format
+msgid "privacy"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:62
+#, no-c-format
+msgid "Introduction"
+msgstr "Kiriş"
+
+#. Tag: para
+#: index.docbook:64
+#, no-c-format
+msgid "&i18n-kapplication; is a chat application that lets you talk with AI language models, either running locally with Ollama or provided by an online AI service."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:67
+#, no-c-format
+msgid "Conversations are stored in a local database on your computer, so they are still there the next time you start the application. You can browse them, search through them, organize them in projects and with tags, archive the ones you do not need any more, and export them to a file. When you do not want a conversation to be kept at all, you can use an ephemeral discussion instead."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:73
+#, no-c-format
+msgid "&i18n-kapplication; does not provide a model of its own: it talks to a model provider that you configure. Nothing is sent anywhere until you have set up such a provider and asked a question."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:80
+#, no-c-format
+msgid "Getting Started"
+msgstr "Boşlaş"
+
+#. Tag: para
+#: index.docbook:82
+#, no-c-format
+msgid "Before you can ask anything, &i18n-kapplication; needs at least one <emphasis>instance</emphasis>. An instance is a configured connection to a model provider: a local server running on your own machine, or an online service."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:86
+#, no-c-format
+msgid "The first time you start the application without any instance, it offers to create one. You can also open <menuchoice><guimenu>Settings</guimenu><guimenuitem>Configure &i18n-kapplication;…</guimenuitem></menuchoice> and go to the <guilabel>Instances</guilabel> page."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:93
+#, no-c-format
+msgid "Using a local model"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:95
+#, no-c-format
+msgid "Running the model on your own computer keeps your questions on your machine. &i18n-kapplication; can use local servers such as <application>Ollama</application>, <application>llama.cpp</application> or <application>LM Studio</application>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:100
+#, no-c-format
+msgid "Install and start the server first, then add an instance of the matching type. The default address of a local <application>Ollama</application> server is already filled in. If <application>Ollama</application> is installed but not running, &i18n-kapplication; offers to start it for you; you can also do this from the command line with <userinput><command>kaichat</command> <option>--start-ollama</option></userinput>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:107
+#, no-c-format
+msgid "Once the instance is connected you still need a model. Models can be downloaded from within the instance configuration, and &i18n-kapplication; notifies you when a download is finished."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:114
+#, no-c-format
+msgid "Using an online service"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:116
+#, no-c-format
+msgid "&i18n-kapplication; can also talk to hosted services, among them Ollama Cloud, OpenAI, Anthropic, Mistral AI, Groq, Grok, Qwen, OpenRouter, DeepInfra, Novita AI, Cerebras and other providers with an OpenAI-compatible interface. The exact list depends on the plugins installed on your system; run <userinput><command>kaichat</command> <option>--plugin-info</option></userinput> to see it."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:123
+#, no-c-format
+msgid "Create an instance of the matching type and paste the API key given to you by the service. Be aware that with an online service your questions, and any file you attach, are sent to that provider and are subject to its own privacy policy."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:127
+#, no-c-format
+msgid "Some servers, in particular OpenAI-compatible servers reached through a <guilabel>Custom URL</guilabel>, do not tell which models they offer. In that case, enter the names of the models you want to use in the <guilabel>Models</guilabel> field of the instance, separated by commas. This list is only used when the server does not provide its own."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:138
+#, no-c-format
+msgid "Using &i18n-kapplication;"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:141
+#, no-c-format
+msgid "The main window"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:143
+#, no-c-format
+msgid "The window is split in three parts:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:146
+#, no-c-format
+msgid "the list of your chats, on the left. It can be collapsed with the button on the splitter;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:148
+#, no-c-format
+msgid "the conversation itself, on the right, where your questions and the answers of the model are shown;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:150
+#, no-c-format
+msgid "the input field at the bottom, where you type your question."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:154
+#, no-c-format
+msgid "Above them, a header bar lets you start a new chat or an ephemeral discussion, mark the current chat as a favorite and search in the current conversation. The status bar at the bottom shows what the model is currently doing, for instance which tool it is calling."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:161
+#, no-c-format
+msgid "Asking questions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:163
+#, no-c-format
+msgid "Type your question in the input field and validate it. The answer appears in the conversation view as it is being generated, and a notification is shown when a long answer is finished."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:167
+#, no-c-format
+msgid "You can attach files to a question, and enable the tools the model is allowed to call while answering it, including the ones provided by your MCP servers (see <xref linkend=\"mcp-servers\"/>). Each chat keeps its own history, which is sent along with your new question so that the model knows the context."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:172
+#, no-c-format
+msgid "Instead of typing, you can dictate your question when speech to text is enabled (see <xref linkend=\"speech-to-text\"/>): a microphone button is then shown next to the input field, and the recognized text is inserted in it, so that you can review it before sending."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:180
+#, no-c-format
+msgid "Managing chats"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:182
+#, no-c-format
+msgid "Chats are created from the header bar, or with <userinput><command>kaichat</command> <option>--new-chat</option> <replaceable>title</replaceable></userinput>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:186
+#, no-c-format
+msgid "Right-click a chat in the list to act on it:"
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:190
+#, no-c-format
+msgid "Modify…"
+msgstr "Özgartiriş…"
+
+#. Tag: para
+#: index.docbook:191
+#, no-c-format
+msgid "Change the title of the chat."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:194
+#, no-c-format
+msgid "Duplicate…"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:195
+#, no-c-format
+msgid "Create a copy of the chat, for instance to try another direction without losing the original conversation."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:199
+#, no-c-format
+msgid "Set as Favorite"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:200
+#, no-c-format
+msgid "Show the chat in the <guilabel>Favorite</guilabel> section at the top of the list. The same can be done with the <guibutton>Favorite</guibutton> button of the header bar."
+msgstr ""
+
+#. Tag: guisubmenu
+#: index.docbook:205
+#, no-c-format
+msgid "Project"
+msgstr "Loyiha"
+
+#. Tag: para
+#: index.docbook:206
+#, no-c-format
+msgid "Move the chat into a project, or out of it with <guimenuitem>No Project</guimenuitem>."
+msgstr ""
+
+#. Tag: guisubmenu
+#: index.docbook:210
+#, no-c-format
+msgid "Tags"
+msgstr "Teglar"
+
+#. Tag: para
+#: index.docbook:211
+#, no-c-format
+msgid "Add tags to the chat or remove them."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:214
+#, no-c-format
+msgid "Archive"
+msgstr "Arxiv"
+
+#. Tag: para
+#: index.docbook:215
+#, no-c-format
+msgid "Hide the chat from the list without deleting it."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:218
+#, no-c-format
+msgid "Remove…"
+msgstr "Olib taşlaş…"
+
+#. Tag: para
+#: index.docbook:219
+#, no-c-format
+msgid "Delete the chat and its messages for good."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:223
+#, no-c-format
+msgid "The other chats are grouped by age: today, the last seven days, the last thirty days and older."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:226
+#, no-c-format
+msgid "A conversation can also be forked from one of its messages with the <guibutton>Fork</guibutton> button shown next to it. This starts a new chat containing the conversation up to that message, and leaves the original chat untouched."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:231
+#, no-c-format
+msgid "A chat you do not need any more can be archived instead of being deleted. Archived chats are hidden from the list; show them again with <menuchoice><guimenu>View</guimenu><guimenuitem>Show Archive</guimenuitem></menuchoice>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:236
+#, no-c-format
+msgid "To look for something you asked or read some time ago, use <menuchoice><shortcut><keycombo action=\"simul\">&Ctrl;<keycap>F</keycap></keycombo></shortcut> <guimenu>Edit</guimenu><guimenuitem>Search in Database…</guimenuitem></menuchoice>. This searches the whole stored history, not only the chat you are looking at. The number of matches is shown in the status bar."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:245
+#, no-c-format
+msgid "Projects and tags"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:247
+#, no-c-format
+msgid "Projects and tags are two ways of organizing your chats. A chat belongs to at most one project, which is useful to keep together the conversations about the same piece of work. A chat can have any number of tags."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:251
+#, no-c-format
+msgid "Both are created, renamed and removed with <guimenuitem>Manage Projects…</guimenuitem> and <guimenuitem>Manage Tags…</guimenuitem>, in the <guisubmenu>Project</guisubmenu> and <guisubmenu>Tags</guisubmenu> submenus of the context menu of the chat list. Removing a project does not remove its chats: they are kept, outside of any project."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:257
+#, no-c-format
+msgid "The tag selector above the chat list only shows the chats which have one of the selected tags. Select no tag to see all of them again."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:263
+#, no-c-format
+msgid "Ephemeral discussions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:265
+#, no-c-format
+msgid "An ephemeral discussion is a chat which is never written to the database. Use it for a question you do not want to keep: once you close &i18n-kapplication;, it is gone. Start one with the <guibutton>Ephemeral Discussion</guibutton> button of the header bar, or with <userinput><command>kaichat</command> <option>--ephemeral-chat</option> <replaceable>title</replaceable></userinput>. Ephemeral discussions are shown in their own section at the top of the chat list."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:273
+#, no-c-format
+msgid "If you change your mind, the <guibutton>Save Discussion in Database</guibutton> button of the header bar turns it into a normal chat."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:276
+#, no-c-format
+msgid "Keep in mind that this only concerns what is stored on your computer: with an online service, your questions are still sent to that provider."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:282
+#, no-c-format
+msgid "Quick Ask"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:284
+#, no-c-format
+msgid "Quick Ask is a small dialog for a single question, without opening the main window. Open it with <menuchoice><guimenu>Tools</guimenu><guimenuitem>Open Quick Ask…</guimenuitem></menuchoice>, with the <keycombo action=\"simul\">&Meta;<keycap>Space</keycap></keycombo> global shortcut, from the context menu of the system tray icon, or with <userinput><command>kaichat</command> <option>--quick-ask</option></userinput>. Questions asked this way are not added to your chats, unless you keep the discussion with the <guibutton>Save Discussion in Database</guibutton> button."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:297
+#, no-c-format
+msgid "Importing and exporting chats"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:299
+#, no-c-format
+msgid "The current chat can be saved to a file with <menuchoice><guimenu>File</guimenu><guimenuitem>Export…</guimenuitem></menuchoice>, in one of four formats:"
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:305
+#, no-c-format
+msgid "Export as JSON…"
+msgstr "JSON sifatida eksport qiliş…"
+
+#. Tag: para
+#: index.docbook:306
+#, no-c-format
+msgid "A <filename class=\"extension\">.kaichat</filename> file. This is the only format that &i18n-kapplication; can read back."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:310
+#, no-c-format
+msgid "Export as Markdown…"
+msgstr "Markdown sifatida eksport qiliş…"
+
+#. Tag: para
+#: index.docbook:311
+#, no-c-format
+msgid "A text file keeping the formatting of the answers."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:314
+#, no-c-format
+msgid "Export as Text…"
+msgstr "Matn sifatida eksport qiliş…"
+
+#. Tag: para
+#: index.docbook:315
+#, no-c-format
+msgid "Plain text."
+msgstr ""
+
+#. Tag: guimenuitem
+#: index.docbook:318
+#, no-c-format
+msgid "Export as Pdf…"
+msgstr "Pdf sifatida eksport qiliş…"
+
+#. Tag: para
+#: index.docbook:319
+#, no-c-format
+msgid "A printable document."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:323
+#, no-c-format
+msgid "A previously exported <filename class=\"extension\">.kaichat</filename> file is read back with <menuchoice><guimenu>File</guimenu><guimenuitem>Import…</guimenuitem></menuchoice>. You can also open such a file from your file manager, or pass it on the command line."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:332
+#, no-c-format
+msgid "Adjusting the display"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:334
+#, no-c-format
+msgid "The text of the whole application can be made bigger or smaller with <menuchoice><guimenu>View</guimenu><guisubmenu>Font Size</guisubmenu></menuchoice>, or with <keycombo action=\"simul\">&Ctrl;<keycap>+</keycap></keycombo> and <keycombo action=\"simul\">&Ctrl;<keycap>-</keycap></keycombo>. A fixed font can be chosen in the configuration dialog instead."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:340
+#, no-c-format
+msgid "<menuchoice><guimenu>Settings</guimenu><guisubmenu>Color Scheme</guisubmenu></menuchoice> switches the colors of the window without changing your desktop settings, and <keycap>F11</keycap> switches to full screen."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:344
+#, no-c-format
+msgid "The menu bar can be hidden with <menuchoice><guimenu>Settings</guimenu><guimenuitem>Show Menubar</guimenuitem></menuchoice>; the actions stay available through the hamburger button of the toolbar."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:354
+#, no-c-format
+msgid "Configuring &i18n-kapplication;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:356
+#, no-c-format
+msgid "The configuration dialog is opened with <menuchoice><guimenu>Settings</guimenu><guimenuitem>Configure &i18n-kapplication;…</guimenuitem></menuchoice>. Depending on how the application was built, it has the following pages."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:363
+#, no-c-format
+msgid "General"
+msgstr "Umumiy"
+
+#. Tag: para
+#: index.docbook:364
+#, no-c-format
+msgid "Whether the system tray icon is shown, and the system prompt sent to the model at the beginning of every conversation."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:368
+#, no-c-format
+msgid "Font"
+msgstr "Şrift"
+
+#. Tag: para
+#: index.docbook:369
+#, no-c-format
+msgid "Use a font of your choice instead of the system one."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:372
+#, no-c-format
+msgid "Instances"
+msgstr "Nusxalar"
+
+#. Tag: para
+#: index.docbook:373
+#, no-c-format
+msgid "Add, remove and configure the connections to your model providers, and manage the models available on them."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:377
+#, no-c-format
+msgid "MCP Servers"
+msgstr "MCP serverlari"
+
+#. Tag: para
+#: index.docbook:378
+#, no-c-format
+msgid "Model Context Protocol servers, which give the model access to external data and actions. See <xref linkend=\"mcp-servers\"/>."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:382
+#, no-c-format
+msgid "Spell Checking"
+msgstr "Imloni tekşiriş"
+
+#. Tag: para
+#: index.docbook:383
+#, no-c-format
+msgid "Spell checking of what you type."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:386
+#, no-c-format
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#. Tag: para
+#: index.docbook:387
+#, no-c-format
+msgid "Text-to-speech and speech-to-text settings, when the application was built with the corresponding support. See <xref linkend=\"speech-to-text\"/>."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:392
+#, no-c-format
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#. Tag: para
+#: index.docbook:393
+#, no-c-format
+msgid "Enable or disable the installed plugins and configure the tools the model may use."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:397
+#, no-c-format
+msgid "User Feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi"
+
+#. Tag: para
+#: index.docbook:398
+#, no-c-format
+msgid "How much information, if any, you want to send to the developers. Nothing is sent unless you ask for it here."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:403
+#, no-c-format
+msgid "Retention"
+msgstr "Saqlaş muddati"
+
+#. Tag: para
+#: index.docbook:404
+#, no-c-format
+msgid "How long your chats are kept. <guilabel>Retention Days</guilabel> is the number of days after which old chats are removed; with the default value of 0, they are kept for ever. <guilabel>Exclude Favorite Chats</guilabel>, enabled by default, keeps your favorite chats whatever their age."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:410
+#, no-c-format
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+#. Tag: para
+#: index.docbook:411
+#, no-c-format
+msgid "Shows where your chats are stored on disk. The path can be copied to the clipboard with the button next to it, for instance to back up or delete the database."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:417
+#, no-c-format
+msgid "Notifications are configured with <menuchoice><guimenu>Settings</guimenu><guimenuitem>Configure Notifications…</guimenuitem></menuchoice>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:421
+#, no-c-format
+msgid "Instances and MCP servers can also be configured outside of the application, from the <guilabel>AI</guilabel> module of &systemsettings;."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:425
+#, no-c-format
+msgid "MCP servers"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:427
+#, no-c-format
+msgid "The Model Context Protocol (MCP) is an open standard which lets a model use tools provided by external programs, called MCP servers: reading your files, querying a database, searching a documentation, and so on. &i18n-kapplication; acts as an MCP client: it connects to the servers you configure and offers their tools to the model."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:434
+#, no-c-format
+msgid "Adding a server"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:436
+#, no-c-format
+msgid "Servers are managed on the <guilabel>MCP Servers</guilabel> page of the configuration dialog. Use the <guibutton>Add Server…</guibutton> button, or the context menu of the list, to add one: choose <guimenuitem>Server</guimenuitem> to enter its settings yourself, or <guimenuitem>From MCP Registry…</guimenuitem> to pick it from the public registry (see <xref linkend=\"mcp-registry\"/>). Double-click a server or use <guimenuitem>Edit…</guimenuitem> to modify it, and <guimenuitem>Remove Server</guimenuitem> to delete it. The checkbox in front of each server enables or disables it without losing its configuration."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:445
+#, no-c-format
+msgid "Each server has a <guilabel>Name</guilabel>, an optional <guilabel>Icon</guilabel> and a <guilabel>Type</guilabel>, which tells how &i18n-kapplication; talks to it:"
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:451
+#, no-c-format
+msgid "Standard IO"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:452
+#, no-c-format
+msgid "The server is a program started by &i18n-kapplication; on your computer. Enter the <guilabel>Command</guilabel> to run and its <guilabel>Arguments</guilabel>, as given in the documentation of the server."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:458
+#, no-c-format
+msgid "Streamable HTTP"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:459
+#, no-c-format
+msgid "The server is reached over the network at the given <guilabel>URL</guilabel>. Additional <guilabel>Headers</guilabel>, for instance an <literal>Authorization</literal> header holding an access token, can be added in <quote>Name: Value</quote> form."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:465
+#, no-c-format
+msgid "<guilabel>SSE</guilabel>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:466
+#, no-c-format
+msgid "The older HTTP transport based on Server-Sent Events, still used by some servers. Enter its <guilabel>URL</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:471
+#, no-c-format
+msgid "<guilabel>Allowed folders</guilabel> lists the folders the server may work in. The list is passed to the server, which is expected to restrict itself to these folders; a server which accesses files usually needs at least one."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:475
+#, no-c-format
+msgid "Changes are applied when you close the configuration dialog with <guibutton>OK</guibutton> or <guibutton>Apply</guibutton>. MCP servers can also be configured from the <guilabel>AI</guilabel> module of &systemsettings;; the list is shared with the other applications using it."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:483
+#, no-c-format
+msgid "Adding a server from the MCP registry"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:485
+#, no-c-format
+msgid "The <ulink url=\"https://registry.modelcontextprotocol.io\">MCP registry</ulink> is a public catalog of MCP servers. <guimenuitem>From MCP Registry…</guimenuitem> opens the <guilabel>Add Server from MCP Registry</guilabel> dialog, which lists them. Type in the search field to find a server, and use <guibutton>Load More</guibutton> to fetch the next results."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:491
+#, no-c-format
+msgid "Selecting a server shows its description, version, repository and website, the remote addresses it can be reached at and the packages it can be installed from, with the environment variables they use. Variables marked as required must be set for the server to work."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:496
+#, no-c-format
+msgid "When you validate the dialog, the server is added to the list with its settings already filled in: a remote server is reached over HTTP, a package is started as a <guilabel>Standard IO</guilabel> server. The environment variables are added without a value; edit the server to fill them in, for instance with an API key. A server which offers neither a remote address nor a supported package cannot be added."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:503
+#, no-c-format
+msgid "A server found in the registry is not checked by &i18n-kapplication;: read its documentation before enabling it."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:509
+#, no-c-format
+msgid "Using MCP tools in a chat"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:511
+#, no-c-format
+msgid "Every enabled server is shown as a button among the tools available under the input field. Check the button to let the model use the tools of this server for your next questions. The arrow next to it opens a menu listing these tools, from which you can select only some of them; &i18n-kapplication; connects to the server the first time this menu is opened, in order to know its tools."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:517
+#, no-c-format
+msgid "While the model is calling a tool, its name is shown in the status bar, and the result is sent back to the model to complete its answer."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:523
+#, no-c-format
+msgid "Confirmations and requests"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:525
+#, no-c-format
+msgid "A tool can do more than read data, so &i18n-kapplication; asks before running one. The <guilabel>Run Tool</guilabel> dialog shows the server, the tool and the arguments the model wants to pass to it:"
+msgstr ""
+
+#. Tag: guibutton
+#: index.docbook:531
+#, no-c-format
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#. Tag: para
+#: index.docbook:532
+#, no-c-format
+msgid "Run the tool this time."
+msgstr ""
+
+#. Tag: guibutton
+#: index.docbook:535
+#, no-c-format
+msgid "Always Allow This Server"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:536
+#, no-c-format
+msgid "Run the tool, and no longer ask for any tool of this server."
+msgstr ""
+
+#. Tag: guibutton
+#: index.docbook:540
+#, no-c-format
+msgid "Deny"
+msgstr "Rad etiş"
+
+#. Tag: para
+#: index.docbook:541
+#, no-c-format
+msgid "Do not run the tool."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:545
+#, no-c-format
+msgid "The servers whose tools run without confirmation are checked in the <guilabel>Run tools without confirmation</guilabel> list of the <guilabel>MCP Servers</guilabel> page, where you can uncheck them again."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:549
+#, no-c-format
+msgid "A server can also ask something of you or of the model while it works:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:552
+#, no-c-format
+msgid "it can ask you to fill in some information, in a <guilabel>Request from</guilabel> dialog showing the fields it needs. <guibutton>Accept</guibutton> sends your answer, <guibutton>Decline</guibutton> refuses to give it;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:556
+#, no-c-format
+msgid "it can ask the model to generate some text for it. The <guilabel>Sampling Request from MCP Server</guilabel> dialog shows what would be sent to the model; nothing is sent unless you choose <guibutton>Send to LLM</guibutton>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:562
+#, no-c-format
+msgid "Only add servers you trust. A <guilabel>Standard IO</guilabel> server is a program running with your own rights, and what a tool returns is read by the model and, with an online service, sent to its provider along with your conversation."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:572
+#, no-c-format
+msgid "Speech to text"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:574
+#, no-c-format
+msgid "Speech to text lets you dictate your questions instead of typing them. It is configured in the <guilabel>Speech to Text</guilabel> tab of the <guilabel>Accessibility</guilabel> page, which is only present when &i18n-kapplication; was built with speech-to-text support."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:579
+#, no-c-format
+msgid "Check <guilabel>Enable Speech To Text</guilabel> to show the microphone button next to the input field, then choose:"
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:584
+#, no-c-format
+msgid "Engine"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:585
+#, no-c-format
+msgid "The program which recognizes your voice. Depending on the plugins installed, <application>Vosk</application> and <application>Whisper</application> work on your computer, while <application>Google</application> sends the recording to an online service. The engine may need some settings of its own, such as the language models to download for <application>Vosk</application>, or the installation of the <application>Whisper</application> package, which &i18n-kapplication; can offer to do for you."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:594
+#, no-c-format
+msgid "Input"
+msgstr "Kiritiş"
+
+#. Tag: para
+#: index.docbook:595
+#, no-c-format
+msgid "The microphone to record from."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:598
+#, no-c-format
+msgid "Test"
+msgstr "Sinov"
+
+#. Tag: para
+#: index.docbook:599
+#, no-c-format
+msgid "Try the settings before using them in a chat."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:606
+#, no-c-format
+msgid "Files used"
+msgstr ""
+
+#. Tag: filename
+#: index.docbook:610
+#, no-c-format
+msgid "~/.config/kaichatrc"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:611
+#, no-c-format
+msgid "The settings of the application."
+msgstr ""
+
+#. Tag: filename
+#: index.docbook:614
+#, no-c-format
+msgid "~/.local/share/kaichat/ai-database/"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:615
+#, no-c-format
+msgid "The databases holding your chats and their messages. The exact location is shown on the <guilabel>Privacy</guilabel> page of the configuration dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:621
+#, no-c-format
+msgid "The configuration of your instances contains the API keys of the online services you use. Treat these files as you would treat a password."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:629
+#, no-c-format
+msgid "Command Line Options"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:631
+#, no-c-format
+msgid "&i18n-kapplication; runs as a single instance: starting it again while it is already running passes the options to the window that is already open instead of opening a second one."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:637
+#, no-c-format
+msgid "--list-instances"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:638
+#, no-c-format
+msgid "Print the configured instances and exit."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:641
+#, no-c-format
+msgid "--list-chats"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:642
+#, no-c-format
+msgid "Print the titles of the stored chats and exit."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:645
+#, no-c-format
+msgid "--plugin-info"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:646
+#, no-c-format
+msgid "Print the available text and tool plugins and exit."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:649
+#, no-c-format
+msgid "<option>--new-chat</option> <replaceable>title</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:650
+#, no-c-format
+msgid "Create a new chat with this title."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:653
+#, no-c-format
+msgid "<option>--ephemeral-chat</option> <replaceable>title</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:654
+#, no-c-format
+msgid "Create a new ephemeral discussion with this title. It is not stored in the database."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:658
+#, no-c-format
+msgid "<option>--switch-to-chat</option> <replaceable>name</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:659
+#, no-c-format
+msgid "Switch to an existing chat, by title."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:662
+#, no-c-format
+msgid "<option>--switch-to-chat-from-id</option> <replaceable>id</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:663
+#, no-c-format
+msgid "Switch to an existing chat, by identifier."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:666
+#, no-c-format
+msgid "<option>--ask-message</option> <replaceable>message</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:667
+#, no-c-format
+msgid "Ask this question straight away."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:670
+#, no-c-format
+msgid "<option>--attach</option> <replaceable>url</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:671
+#, no-c-format
+msgid "Attach a file to the question. Can be repeated."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:674
+#, no-c-format
+msgid "<option>--tool</option> <replaceable>name</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:675
+#, no-c-format
+msgid "Allow the model to use this tool. Can be repeated."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:678
+#, no-c-format
+msgid "--quick-ask"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:679
+#, no-c-format
+msgid "Open the Quick Ask dialog."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:682
+#, no-c-format
+msgid "<option>--import</option> <replaceable>file</replaceable>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:683
+#, no-c-format
+msgid "Import a chat from a JSON file."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:686
+#, no-c-format
+msgid "--start-ollama"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:687
+#, no-c-format
+msgid "Start the local <application>Ollama</application> program."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:690
+#, no-c-format
+msgid "--debug"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:691
+#, no-c-format
+msgid "Enable debug mode, which adds a <guimenu>Debug</guimenu> menu showing the content of the database."
+msgstr ""
+
+#. Tag: option
+#: index.docbook:695
+#, no-c-format
+msgid "--feedback"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:696
+#, no-c-format
+msgid "List the information that can be sent as user feedback."
+msgstr ""
+
+#. Tag: replaceable
+#: index.docbook:699
+#, no-c-format
+msgid "file…"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:700
+#, no-c-format
+msgid "Chat files to import."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:704
+#, no-c-format
+msgid "On systems with &DBus;, a running &i18n-kapplication; also exposes the <interfacename>org.kde.kaichat.Application</interfacename> interface, which offers the same operations as the options above: listing chats, creating one, switching to one, showing archived chats and asking a question."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:713
+#, no-c-format
+msgid "Credits and License"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:715
+#, no-c-format
+msgid "&i18n-kapplication;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:716
+#, no-c-format
+msgid "Program copyright 2025-2026 &Laurent.Montel; &Laurent.Montel.mail;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:719
+#, no-c-format
+msgid "Documentation Copyright &copy; &Laurent.Montel; &Laurent.Montel.mail;"
+msgstr ""
+
+#. Tag: trans_comment
+#: index.docbook:723
+#, no-c-format
+msgid "CREDIT_FOR_TRANSLATORS"
+msgstr ""
+
+#. Tag: chapter
+#: index.docbook:723
+#, no-c-format
+msgid "&underFDL; &underGPL;"
+msgstr ""

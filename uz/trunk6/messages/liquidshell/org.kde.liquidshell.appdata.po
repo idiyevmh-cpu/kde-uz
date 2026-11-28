@@ -1,0 +1,154 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.liquidshell.appdata\n"
+"POT-Creation-Date: 2026-02-14 00:46+0000\n"
+"PO-Revision-Date: 2026-02-14 00:46+0000\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: uz\n"
+
+#. (itstool) path: component/name
+#: org.kde.liquidshell.appdata.xml:4
+msgid "liquidshell"
+msgstr "liquidshell"
+
+#. (itstool) path: component/summary
+#. (itstool) path: description/p
+#: org.kde.liquidshell.appdata.xml:5 org.kde.liquidshell.appdata.xml:10
+msgid "liquidshell is an alternative to plasmashell"
+msgstr "liquidshell — plasmashell ga muqobil"
+
+#. (itstool) path: description/p
+#: org.kde.liquidshell.appdata.xml:11
+msgid ""
+"It does not use QtQuick but instead relies on QtWidgets, therefore no "
+"hardware graphics acceleration is needed."
+msgstr "U QtQuick dan foydalanmaydi, buning örniga QtWidgets ga tayanadi, şuning uçun apparat grafika tezlatişi talab qilinmaydi."
+
+#. (itstool) path: description/p
+#: org.kde.liquidshell.appdata.xml:13
+msgid "Main Features:"
+msgstr "Asosiy imkoniyatlar:"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:15
+msgid "Wallpaper per virtual desktop"
+msgstr "Har bir virtual iş stoli uçun fon rasmi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:16
+msgid "No animations, no CPU hogging, low Memory footprint"
+msgstr "Animatsiyalar yöq, protsessorni ortiqça band qilmaydi, kam xotira sarflaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:17
+msgid "Instant startup"
+msgstr "Bir zumda işga tuşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:18
+msgid "No use of activities"
+msgstr "Faoliyatlardan foydalanilmaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:19
+msgid "QtWidgets based, therefore follows widget style from systemsettings"
+msgstr "QtWidgets ga asoslangan, şuning uçun systemsettings dagi vidjet uslubiga amal qiladi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:20
+msgid ""
+"Icons are used from your globally defined icon theme from systemsettings"
+msgstr "Belgilar systemsettings dan global belgilangan belgi mavzusingizdan olinadi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:21
+msgid ""
+"Colors are used from your globally defined color theme from systemsettings"
+msgstr "Ranglar systemsettings dan global belgilangan rang mavzusingizdan olinadi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:22
+msgid ""
+"Can additionally be styled with css by passing the commandline option "
+"-stylesheet filename.css (see included example stylesheet.css)"
+msgstr "-stylesheet filename.css buyruq satri parametrini uzatiş orqali qöşimça ravişda css bilan uslublaş mumkin (ilova qilingan stylesheet.css misoliga qarang)"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:23
+msgid ""
+"uses existing KDE dialogs for most configurations, e.g. StartMenu, Virtual "
+"Desktops, Bluetooth, Network"
+msgstr "köpçilik sozlamalar uçun mavjud KDE muloqot oynalaridan foydalanadi, masalan, StartMenu, Virtual iş stollari, Bluetooth, Tarmoq"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:24
+msgid "One bottom DesktopPanel"
+msgstr "Bitta pastki DesktopPanel"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:25
+msgid "Desktop Applets"
+msgstr "Iş stoli appletlari"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:43
+msgid "Added install options (sleep/shutdown after install)"
+msgstr "Örnatiş parametrlari qöşildi (örnatgandan keyin uxlaş/öçiriş)"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:44
+msgid "Improved EULA handling on package installation"
+msgstr "Paketni örnatişda yaxşilangan EULA qayta işlaşi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:45
+msgid "Added long format of time and date display to calendar popup"
+msgstr "Taqvim qalqib çiquvçi oynasiga vaqt va sanani körsatişning uzun formati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:46
+msgid "Create default folder for storing quicklaunch apps"
+msgstr "Tez işga tuşiriladigan ilovalarni saqlaş uçun standart jild yaratiş"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:47
+msgid "SysLoad widget width depends on CPU count"
+msgstr "SysLoad vidjeti kengligi protsessor yadrolari soniga boğliq"
+
+#. (itstool) path: ul/li
+#. (itstool) path: description/p
+#: org.kde.liquidshell.appdata.xml:48 org.kde.liquidshell.appdata.xml:54
+msgid "Bugfixes and adjustments to newer KDE components"
+msgstr "Xatolarni tuzatişlar va yangiroq KDE komponentlariga moslaştirişlar"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:60
+msgid "Notifications show how long they remain open (small animation)"
+msgstr "Bildirişnomalar qança vaqt oçiq qolişini körsatadi (kiçik animatsiya)"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:61
+msgid "Weather Applet shows moon phase"
+msgstr "Ob-havo appleti oy fazasini körsatadi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:62
+msgid "Disk Usage Applet watches for mount/unmount to react quicker for update"
+msgstr "Diskdan foydalaniş appleti tezroq yangilaniş uçun ulaş/ajratişni kuzatadi"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:63
+msgid "Display improvements in software updates component"
+msgstr "Dasturiy taʼminot yangilanişlari komponentida körsatiş yaxşilaşlari"
+
+#. (itstool) path: ul/li
+#: org.kde.liquidshell.appdata.xml:64
+msgid ""
+"Added DBUS-Menu support (some apps don't provide own menu but only via DBUS, "
+"e.g. MS teams)"
+msgstr "DBUS-Menu qöllab-quvvatlaşi qöşildi (baʼzi ilovalar öz menyusini taqdim etmaydi, faqat DBUS orqali beradi, masalan, MS teams)"

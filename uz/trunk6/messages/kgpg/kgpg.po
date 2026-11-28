@@ -1,0 +1,4321 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kgpg\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-30 00:57+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: adduid.ui:17
+#, kde-format
+msgid "Name (minimum 5 characters):"
+msgstr "Ism (kamida 5 ta belgi):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_EmailSorting)
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: adduid.ui:30 conf_ui2.ui:242 newkey.ui:68
+#, kde-format
+msgid "Email:"
+msgstr "Email:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: adduid.ui:43
+#, kde-format
+msgid "Comment (optional):"
+msgstr "Izoh (ixtiyoriy):"
+
+#: caff.cpp:84
+#, kde-format
+msgid ""
+"This function is not available on this system. The symbolic link to the privat"
+"e GnuPG keys cannot be created."
+msgstr "Bu funksiya uşbu tizimda mavjud emas. Şaxsiy GnuPG kalitlariga ramziy havolani yaratib bölmadi."
+
+#: caff.cpp:155 caff.cpp:173
+#, kde-format
+msgctxt "%1 is the key id, %2 is the name and comment of the key or uid"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: caff.cpp:158 caff.cpp:176
+#, kde-format
+msgctxt ""
+"%1 is the key id, %2 is the name and comment of the key or uid, %3 is the emai"
+"l address of the uid"
+msgid "%1: %2 &lt;%3&gt;"
+msgstr "%1: %2 &lt;%3&gt;"
+
+#: caff.cpp:161
+#, kde-format
+msgid ""
+"No mail was sent for the following user id because it belongs to a key without"
+" encryption capability:"
+msgid_plural ""
+"No mail was sent for the following user ids because they belong to keys withou"
+"t encryption capability:"
+msgstr[0] "Quyidagi foydalanuvçi ID si uçun xat yuborilmadi, çunki u şifrlaş qobiliyatiga ega bölmağan kalitga tegişli:"
+msgstr[1] "Quyidagi foydalanuvçi ID lari uçun xat yuborilmadi, çunki ular şifrlaş qobiliyatiga ega bölmağan kalitlarga tegişli:"
+
+#: caff.cpp:179
+#, kde-format
+msgid ""
+"No mail was sent for the following user id because it was already signed:"
+msgid_plural ""
+"No mail was sent for the following user ids because they were already signed:"
+msgstr[0] "Quyidagi foydalanuvçi ID si uçun xat yuborilmadi, çunki u allaqaçon imzolangan:"
+msgstr[1] "Quyidagi foydalanuvçi ID lari uçun xat yuborilmadi, çunki ular allaqaçon imzolangan:"
+
+#: caff.cpp:312
+#, kde-format
+msgctxt "Email template placeholder for key id"
+msgid "KEYID"
+msgstr "KEYID"
+
+#: caff.cpp:313
+#, kde-format
+msgctxt "Email template placeholder for key id"
+msgid "UIDNAME"
+msgstr "UIDNAME"
+
+#: caff.cpp:346
+#, kde-format
+msgctxt "%1 is 64 bit key id (in hex), text is used as email subject"
+msgid "Your key %1"
+msgstr "Sizning %1 kalitingiz"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_4_2)
+#: conf_decryption.ui:52
+#, kde-format
+msgid ""
+"<qt><b>Custom Decryption Command:</b><br />\n"
+"<p>This option allows the user to specify a custom command to be executed by G"
+"PG when decryption occurs. (This is recommended for advanced users only).</p><"
+"/qt>"
+msgstr ""
+"<qt><b>Şifrdan çiqarişning maxsus buyruği:</b><br />\n"
+"<p>Bu parametr foydalanuvçiga şifrdan çiqariş paytida GPG tomonidan bajariladigan maxsus buyruqni belgilaş imkonini beradi. (Bu faqat tajribali foydalanuvçilar uçun tavsiya etiladi).</p></qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_4_2)
+#: conf_decryption.ui:55
+#, kde-format
+msgid "Custom decryption command:"
+msgstr "Şifrdan çiqarişning maxsus buyruği:"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, Encryption)
+#. i18n: ectx: property (text), widget (QCheckBox, capEncrypt)
+#: conf_encryption.ui:15 kgpgkeygenerate.ui:205 kgpgoptions.cpp:105
+#, kde-format
+msgid "Encryption"
+msgstr "Şifrlaş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_AsciiArmor)
+#: conf_encryption.ui:31
+#, kde-format
+msgid ""
+"<qt><b>ASCII armored encryption:</b> <br /> \n"
+"<p>Checking this option outputs all encrypted files in a format that can be op"
+"ened by a text editor and as such the output is suitable for placing in the bo"
+"dy of an e-mail message.</p></qt>"
+msgstr ""
+"<qt><b>ASCII himoyalangan şifrlaş:</b> <br /> \n"
+"<p>Uşbu parametrni belgilaş barça şifrlangan fayllarni matn muharriri bilan oçiş mumkin bölgan formatda çiqaradi va şuning uçun natija elektron xat matniga joylaştiriş uçun mos keladi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AsciiArmor)
+#: conf_encryption.ui:34 selectpublickeydialog.cpp:104
+#, kde-format
+msgid "ASCII armored encryption"
+msgstr "ASCII himoyalangan şifrlaş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_PgpExtension)
+#: conf_encryption.ui:42
+#, kde-format
+msgid ""
+"<qt><b>Use *.pgp extension for encrypted files:</b><br />\n"
+"<p>Checking this option will append a .pgp extension to all encrypted files in"
+"stead of a .gpg extension. This option will maintain compatibility with users "
+"of PGP (Pretty Good Privacy) software.</p></qt>"
+msgstr ""
+"<qt><b>Şifrlangan fayllar uçun *.pgp kengaytmasidan foydalaniş:</b><br />\n"
+"<p>Uşbu parametrni belgilaş barça şifrlangan fayllarga .gpg kengaytmasi örniga .pgp kengaytmasini qöşadi. Bu parametr PGP (Pretty Good Privacy) dasturiy ta‘minoti foydalanuvçilari bilan moslikni saqlaydi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PgpExtension)
+#: conf_encryption.ui:45
+#, kde-format
+msgid "Use *.pgp extension for encrypted files"
+msgstr "Şifrlangan fayllar uçun *.pgp kengaytmasidan foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_AllowCustomEncryptionOptions)
+#: conf_encryption.ui:69
+#, kde-format
+msgid ""
+"<qt><b>Custom encryption command:</b><br />\n"
+"<p>When activated, an entry field will be shown in the key selection dialog, e"
+"nabling you to enter a custom command for encryption. This option is recommend"
+"ed for experienced users only.</p></qt>"
+msgstr ""
+"<qt><b>Maxsus şifrlaş buyruği:</b><br />\n"
+"<p>Faollaştirilganda, kalit tanlaş oynasida kiritiş maydoni körsatiladi, bu sizga şifrlaş uçun maxsus buyruq kiritiş imkonini beradi. Bu parametr faqat tajribali foydalanuvçilar uçun tavsiya etiladi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AllowCustomEncryptionOptions)
+#: conf_encryption.ui:72
+#, kde-format
+msgid "Custom encryption command:"
+msgstr "Maxsus şifrlaş buyruği:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, encrypt_to_always)
+#: conf_encryption.ui:113
+#, kde-format
+msgid ""
+"<qt><b>Always encrypt with:</b><br />\n"
+"<p>This ensures all files/messages will also be encrypted with the chosen key."
+" However, if the \"Encrypt files with:\" option is selected that chosen key wi"
+"ll override the \"Always encrypt with:\" selection.</p></qt>"
+msgstr ""
+"<qt><b>Har doim şuning bilan şifrlaş:</b><br />\n"
+"<p>Bu barça fayllar/xabarlar tanlangan kalit bilan ham şifrlanişini ta‘minlaydi. Biroq, agar «Fayllarni şuning bilan şifrlaş:» parametri tanlangan bölsa, öşa tanlangan kalit «Har doim şuning bilan şifrlaş:» tanlovini bekor qiladi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, encrypt_to_always)
+#: conf_encryption.ui:116
+#, kde-format
+msgid "Always encrypt with:"
+msgstr "Har doim şuning bilan şifrlaş:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_EncryptFilesTo)
+#: conf_encryption.ui:124
+#, kde-format
+msgid ""
+"<qt><b>Encrypt files with:</b><br />\n"
+"<p>Checking this option and selecting a key will force any file encryption ope"
+"ration to use the selected key. KGpg will not query for a recipient and the de"
+"fault key will be bypassed.</p></qt>"
+msgstr ""
+"<qt><b>Fayllarni şuning bilan şifrlaş:</b><br />\n"
+"<p>Uşbu parametrni belgilaş va kalitni tanlaş har qanday faylni şifrlaş amalini tanlangan kalitdan foydalanişga majbur qiladi. KGpg qabul qiluvçini söramaydi va standart kalit çetlab ötiladi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_EncryptFilesTo)
+#: conf_encryption.ui:127
+#, kde-format
+msgid "Encrypt files with:"
+msgstr "Fayllarni şuning bilan şifrlaş:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_AllowUntrustedKeys)
+#: conf_encryption.ui:135
+#, kde-format
+msgid ""
+"<qt><b>Allow encryption with untrusted keys:</b><br />\n"
+"<p>When importing a public key, the key is usually marked as untrusted and as "
+"such cannot be used unless it is signed by the default key (thus making it 'tr"
+"usted'). Checking this box enables any key to be used even if it is untrusted."
+"</p></qt>"
+msgstr ""
+"<qt><b>Işonçsiz kalitlar bilan şifrlaşga ruxsat beriş:</b><br />\n"
+"<p>Oçiq kalitni import qilişda kalit odatda işonçsiz deb belgilanadi va standart kalit tomonidan imzolanmaguniça (şunday qilib «işonçli» bölmaguniça) işlatilib bölmaydi. Uşbu katakçani belgilaş hatto işonçsiz bölsa ham har qanday kalitdan foydalaniş imkonini beradi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AllowUntrustedKeys)
+#: conf_encryption.ui:138 selectpublickeydialog.cpp:110
+#, kde-format
+msgid "Allow encryption with untrusted keys"
+msgstr "Işonçsiz kalitlar bilan şifrlaşga ruxsat beriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_AllowUntrustedGroupMembers)
+#: conf_encryption.ui:145
+#, kde-format
+msgid ""
+"<qt><b>Allow untrusted keys as members of key groups:</b><br /><p>A key group "
+"allows simple encryption to multiple recipients at once. Similar to the <em>Al"
+"low encryption with untrusted keys</em> option this allows untrusted keys to b"
+"ecome member of a key group.</p></qt>"
+msgstr "<qt><b>Kalit guruhlari a‘zolari sifatida işonçsiz kalitlarga ruxsat beriş:</b><br /><p>Kalit guruhi bir vaqtning özida bir neçta qabul qiluvçiga oddiy şifrlaş imkonini beradi. <em>Işonçsiz kalitlar bilan şifrlaşga ruxsat beriş</em> parametriga öxşaş, bu işonçsiz kalitlarga kalit guruhining a‘zosi bölişga imkon beradi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AllowUntrustedGroupMembers)
+#: conf_encryption.ui:148
+#, kde-format
+msgid "Allow untrusted keys as members of key groups"
+msgstr "Kalit guruhlari a‘zolari sifatida işonçsiz kalitlarga ruxsat beriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_HideUserID)
+#: conf_encryption.ui:156
+#, kde-format
+msgid ""
+"<qt><b>Hide user ID:</b><br /> \n"
+"<p>Checking this option will remove the keyid of the recipient from all encryp"
+"ted packets. The advantage: traffic analysis of the encrypted packets cannot b"
+"e performed as easily because the recipient is unknown. The disadvantage: the "
+"receiver of the encrypted packets is forced to try all secret keys before bein"
+"g able to decrypt the packets. This can be a lengthy process depending on the "
+"number of secret keys the receiver holds.</p></qt>"
+msgstr ""
+"<qt><b>Foydalanuvçi ID sini yaşiriş:</b><br /> \n"
+"<p>Uşbu parametrni belgilaş barça şifrlangan paketlardan qabul qiluvçining kalit ID sini olib taşlaydi. Afzalligi: qabul qiluvçi noma‘lum bölgani uçun şifrlangan paketlarning trafik tahlilini osonlikça amalga oşirib bölmaydi. Kamçiligi: şifrlangan paketlarni qabul qiluvçi paketlarni şifrdan çiqarişdan oldin barça maxfiy kalitlarni sinab körişga majbur böladi. Bu qabul qiluvçidagi maxfiy kalitlar soniga qarab uzoq jarayon bölişi mumkin.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_HideUserID)
+#: conf_encryption.ui:159 selectpublickeydialog.cpp:119
+#, kde-format
+msgid "Hide user id"
+msgstr "Foydalanuvçi ID sini yaşiriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_PgpCompatibility)
+#: conf_encryption.ui:167
+#, kde-format
+msgid ""
+"<qt><b>PGP 6 compatibility:</b><br /> \n"
+"<p>Checking this option forces GnuPG to output encrypted packets that are as c"
+"ompliant with PGP (Pretty Good Privacy) 6 standards as possible thus allowing "
+"GnuPG users to inter operate with PGP 6 users.</p></qt>"
+msgstr ""
+"<qt><b>PGP 6 mosligi:</b><br /> \n"
+"<p>Uşbu parametrni belgilaş GnuPG ni iloji boriça PGP (Pretty Good Privacy) 6 standartlariga mos keladigan şifrlangan paketlarni çiqarişga majbur qiladi va şu tariqa GnuPG foydalanuvçilariga PGP 6 foydalanuvçilari bilan hamkorlikda işlaş imkonini beradi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_PgpCompatibility)
+#: conf_encryption.ui:170
+#, kde-format
+msgid "PGP 6 compatibility"
+msgstr "PGP 6 mosligi"
+
+#. i18n: ectx: property (whatsThis), widget (QWidget, GPGConf)
+#: conf_gpg.ui:16
+#, kde-format
+msgid ""
+"<qt><b>Global Settings:</b><br />\n"
+"<p></p>\n"
+"</qt>"
+msgstr ""
+"<qt><b>Global sozlamalar:</b><br />\n"
+"<p></p>\n"
+"</qt>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
+#: conf_gpg.ui:22
+#, kde-format
+msgid "GnuPG Home"
+msgstr "GnuPG uy katalogi"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_5_2)
+#: conf_gpg.ui:30
+#, kde-format
+msgid ""
+"<b>Home Location</b><p>This is the directory where GnuPG stores its configurat"
+"ion and the keyrings. If you have not changed it this is usually <em>~/.gnupg/"
+"</em></p>"
+msgstr "<b>Uy joylaşuvi</b><p>Bu GnuPG öz sozlamalarini va kalitlar töplamini saqlaydigan katalog. Agar uni özgartirmagan bölsangiz, bu odatda <em>~/.gnupg/</em> böladi</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_5_2)
+#: conf_gpg.ui:33
+#, kde-format
+msgid "Home location:"
+msgstr "Uy joylaşuvi:"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_5_2_2)
+#: conf_gpg.ui:43
+#, kde-format
+msgid ""
+"<b>Configuration File</b><p>This is the name of the configuration file in the "
+"directory specified above. The default is <em>gnupg.conf</em> while older vers"
+"ions of GnuPG used <em>options</em>.</p>"
+msgstr "<b>Sozlamalar fayli</b><p>Bu yuqorida körsatilgan katalogdagi sozlamalar faylining nomi. Standart qiymat <em>gnupg.conf</em>, GnuPG ning eski versiyalari esa <em>options</em> dan foydalangan.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_5_2_2)
+#: conf_gpg.ui:46
+#, kde-format
+msgid "Configuration file:"
+msgstr "Sozlamalar fayli:"
+
+#. i18n: ectx: property (text), widget (QPushButton, changeHome)
+#: conf_gpg.ui:96
+#, kde-format
+msgid "Change..."
+msgstr "Özgartiriş..."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
+#: conf_gpg.ui:108 kgpgfirstassistant.cpp:116
+#, kde-format
+msgid "GnuPG Binary"
+msgstr "GnuPG bajariladigan fayli"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_6_2)
+#: conf_gpg.ui:114
+#, kde-format
+msgid ""
+"<b>Program path</b><p>This is the program that will be called for all GnuPG op"
+"erations. The default of <em>gpg</em> will work on most systems.</p>"
+msgstr "<b>Dastur yöli</b><p>Bu barça GnuPG amallari uçun çağiriladigan dastur. Standart <em>gpg</em> aksariyat tizimlarda işlaydi.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_6_2)
+#: conf_gpg.ui:117
+#, kde-format
+msgid "Program path:"
+msgstr "Dastur yöli:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, use_agent)
+#: conf_gpg.ui:157
+#, kde-format
+msgid ""
+"<b>Use GnuPG agent</b><p>The GnuPG agent stores the passwords for your secret "
+"keys in memory for a limited amount of time. If you use your secret key again "
+"while it is cached you do not have to enter it again. This is less secure than"
+" typing it every time.</p>"
+msgstr "<b>GnuPG agentidan foydalaniş</b><p>GnuPG agenti maxfiy kalitlaringiz uçun parollarni xotirada çeklangan vaqt davomida saqlaydi. Agar maxfiy kalitingizni u keşlangan paytda yana işlatsangiz, uni qayta kiritişingiz şart emas. Bu uni har safar terişdan köra kamroq xavfsizdir.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, use_agent)
+#: conf_gpg.ui:160
+#, kde-format
+msgid "Use GnuPG agent"
+msgstr "GnuPG agentidan foydalaniş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabGlobal)
+#: conf_misc.ui:24
+#, kde-format
+msgid "Global Settings"
+msgstr "Global sozlamalar"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_AutoStart)
+#: conf_misc.ui:33
+#, kde-format
+msgid ""
+"<qt><b>Start KGpg automatically at KDE startup:</b><br />\n"
+"<p>If checked KGpg will start automatically each time that KDE starts up.</p><"
+"/qt>"
+msgstr ""
+"<qt><b>KDE işga tuşganda KGpg ni avtomatik işga tuşiriş:</b><br />\n"
+"<p>Agar belgilangan bölsa, KGpg har safar KDE işga tuşganda avtomatik işga tuşadi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoStart)
+#: conf_misc.ui:36
+#, kde-format
+msgid "Start KGpg automatically at login"
+msgstr "Tizimga kirganda KGpg ni avtomatik işga tuşiriş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_UseMouseSelection)
+#: conf_misc.ui:53
+#, kde-format
+msgid ""
+"<qt><b>Use mouse selection instead of clipboard:</b><br />\n"
+"<p>If checked, clipboard operations in KGpg will use the selection clipboard, "
+"that means highlighting a text to copy, and middle button (or right+left toget"
+"her) to paste. If this option is not checked, the clipboard will work with Key"
+" shortcuts (Ctrl-c, Ctrl-v).</p></qt> "
+msgstr ""
+"<qt><b>Vaqtinçalik xotira örniga siçqonça tanlovidan foydalaniş:</b><br />\n"
+"<p>Agar belgilangan bölsa, KGpg dagi vaqtinçalik xotira amallari tanlov vaqtinçalik xotirasidan foydalanadi, ya‘ni nusxa oliş uçun matnni ajratiş va qöyiş uçun örta tugmani (yoki öng+çapni birga) bosiş kerak böladi. Agar uşbu parametr belgilanmagan bölsa, vaqtinçalik xotira tugma birikmalari (Ctrl-c, Ctrl-v) bilan işlaydi.</p></qt> "
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseMouseSelection)
+#: conf_misc.ui:56
+#, kde-format
+msgid "Use mouse selection instead of clipboard"
+msgstr "Vaqtinçalik xotira örniga siçqonça tanlovidan foydalaniş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_RemoteFileWarn)
+#: conf_misc.ui:70
+#, kde-format
+msgid ""
+"<qt><b>Display warning before creating temporary files:</b><br />\n"
+"<p></p></qt>"
+msgstr ""
+"<qt><b>Vaqtinçalik fayllarni yaratişdan oldin ogohlantirişni körsatiş:</b><br />\n"
+"<p></p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_RemoteFileWarn)
+#: conf_misc.ui:74
+#, kde-format
+msgid ""
+"Display warning before creating temporary files\n"
+"(only occurs on remote files operations)"
+msgstr ""
+"Vaqtinçalik fayllarni yaratişdan oldin ogohlantirişni körsatiş\n"
+"(faqat masofaviy fayl amallarida sodir böladi)"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabApplet)
+#: conf_misc.ui:97
+#, kde-format
+msgid "Applet && Menus"
+msgstr "Applet va menyular"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox11)
+#: conf_misc.ui:103
+#, kde-format
+msgid "Konqueror Service Menus"
+msgstr "Konqueror xizmat menyulari"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1)
+#: conf_misc.ui:119
+#, kde-format
+msgid ""
+"<qt><b>Sign file service menu:</b><br />\n"
+"<p></p>\n"
+"</qt>"
+msgstr ""
+"<qt><b>Faylni imzolaş xizmat menyusi:</b><br />\n"
+"<p></p>\n"
+"</qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: conf_misc.ui:122
+#, kde-format
+msgid "Sign file service menu:"
+msgstr "Faylni imzolaş xizmat menyusi:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_SignMenu)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_DecryptMenu)
+#: conf_misc.ui:139 conf_misc.ui:178 keysmanager.cpp:298
+#, kde-format
+msgid "Disable"
+msgstr "Öçiriş (nofaol qiliş)"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_SignMenu)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_DecryptMenu)
+#: conf_misc.ui:144 conf_misc.ui:183
+#, kde-format
+msgid "Enable with All Files"
+msgstr "Barça fayllar bilan yoqiş"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1_3)
+#: conf_misc.ui:164
+#, kde-format
+msgid ""
+"<qt><b>Decrypt file service menu:</b><br />\n"
+"<p></p>\n"
+"</qt>"
+msgstr ""
+"<qt><b>Faylni şifrdan çiqariş xizmat menyusi:</b><br />\n"
+"<p></p>\n"
+"</qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
+#: conf_misc.ui:167
+#, kde-format
+msgid "Decrypt file service menu:"
+msgstr "Faylni şifrdan çiqariş xizmat menyusi:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_DecryptMenu)
+#: conf_misc.ui:188
+#, kde-format
+msgid "Enable with Encrypted Files"
+msgstr "Şifrlangan fayllar bilan yoqiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
+#: conf_misc.ui:201
+#, kde-format
+msgid "System Tray Applet"
+msgstr "Tizim treyi appleti"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_ShowSystray)
+#: conf_misc.ui:208
+#, kde-format
+msgid ""
+"<qt><b>Show system tray icon:</b><br />\n"
+"<p>If checked KGpg will minimize to an icon in the system tray.</p></qt>"
+msgstr ""
+"<qt><b>Tizim treyi belgisini körsatiş:</b><br />\n"
+"<p>Agar belgilangan bölsa, KGpg tizim treyidagi belgiga yiğiladi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ShowSystray)
+#: conf_misc.ui:211
+#, kde-format
+msgid "Show system tray icon"
+msgstr "Tizim treyi belgisini körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
+#: conf_misc.ui:223
+#, kde-format
+msgid "Left mouse click opens:"
+msgstr "Siçqonçaning çap tugmasi şuni oçadi:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_LeftClick)
+#: conf_misc.ui:240
+#, kde-format
+msgid "Key Manager"
+msgstr "Kalitlar boşqaruvçisi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_LeftClick)
+#. i18n: ectx: attribute (title), widget (QWidget, tabEditor)
+#: conf_misc.ui:245 conf_misc.ui:272 editor/kgpgeditor.cpp:504
+#, kde-format
+msgid "Editor"
+msgstr "Tahrirlovçi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: conf_misc.ui:280
+#, kde-format
+msgid "Recent files"
+msgstr "Yaqinda işlatilgan fayllar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabSigning)
+#: conf_misc.ui:306
+#, kde-format
+msgid "Key Signing"
+msgstr "Kalitni imzolaş"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, label_2)
+#: conf_misc.ui:314
+#, kde-format
+msgid ""
+"Here you can define how User Ids that do not contain an email address (like Ph"
+"oto Ids) are sent to the key owner. You can choose to either send them with ev"
+"ery other User Id you signed, only with the first Id you signed or to not send"
+" them at all."
+msgstr "Bu yerda elektron poçta manzilini öz içiga olmagan Foydalanuvçi ID larini (masalan, Foto ID larni) kalit egasiga qanday yuborişni belgilaşingiz mumkin. Ularni siz imzolagan har bir boşqa Foydalanuvçi ID si bilan, faqat birinçi imzolagan ID bilan yuborişni yoki umuman yubormaslikni tanlaşingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: conf_misc.ui:317
+#, kde-format
+msgid "Mailing of User Ids without Email Addresses"
+msgstr "Elektron poçta manzilisiz foydalanuvçi ID larini yuboriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_MailUats)
+#: conf_misc.ui:325
+#, kde-format
+msgid "Send with every Email"
+msgstr "Har bir elektron xat bilan yuboriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_MailUats)
+#: conf_misc.ui:330
+#, kde-format
+msgid "Send only with first Email"
+msgstr "Faqat birinçi elektron xat bilan yuboriş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_MailUats)
+#: conf_misc.ui:335
+#, kde-format
+msgid "Do not send"
+msgstr "Yubormaslik"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: conf_misc.ui:345
+#, kde-format
+msgid "Email template"
+msgstr "Elektron xat andozasi"
+
+#. i18n: ectx: property (whatsThis), widget (KTextEdit, EmailTemplateEdit)
+#: conf_misc.ui:353
+#, no-c-format, kde-format
+msgid ""
+"This is the text of the email sent by the \"Sign and Mail User ID\" action.\n"
+"\n"
+"The placeholders surrounded by the percent signs (like %KEYID%) will be replac"
+"ed with the corresponding text for every single mail."
+msgstr ""
+"Bu «Foydalanuvçi ID sini imzolaş va xat yuboriş» amali tomonidan yuboriladigan elektron xatning matnidir.\n"
+"\n"
+"Foiz belgilari bilan öralgan örin egallovçilar (%KEYID% kabi) har bir alohida xat uçun tegişli matn bilan almaştiriladi."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_4)
+#: conf_servers.ui:25
+#, kde-format
+msgid ""
+"<b>INFORMATION</b>:\n"
+"Only the default server will be stored in GnuPG's configuration file,\n"
+"all others will be stored for use by KGpg only."
+msgstr ""
+"<b>MA‘LUMOT</b>:\n"
+"Faqat standart server GnuPG sozlamalar faylida saqlanadi,\n"
+"qolgan barçasi faqat KGpg tomonidan foydalaniş uçun saqlanadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseProxy)
+#: conf_servers.ui:35
+#, kde-format
+msgid "Honor HTTP proxy when available"
+msgstr "Mavjud bölganda HTTP proksiga rioya qiliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, server_default)
+#: conf_servers.ui:49
+#, kde-format
+msgid "&Set as Default"
+msgstr "&Andoza deb belgilaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, server_add)
+#: conf_servers.ui:56
+#, kde-format
+msgid "&Add..."
+msgstr "&Qöşiş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, server_del)
+#: conf_servers.ui:66
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, server_edit)
+#: conf_servers.ui:73
+#, kde-format
+msgid "&Edit..."
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: conf_ui2.ui:32
+#, kde-format
+msgid "Key Colors"
+msgstr "Kalit ranglari"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustUltimate)
+#: conf_ui2.ui:42
+#, kde-format
+msgid "Ultimately trusted keys:"
+msgstr "Mutlaq işonçli kalitlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustTrusted)
+#: conf_ui2.ui:52
+#, kde-format
+msgid "Trusted keys:"
+msgstr "Işonçli kalitlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustMarginally)
+#: conf_ui2.ui:62
+#, kde-format
+msgid "Marginally trusted keys:"
+msgstr "Qisman işonçli kalitlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustExpired)
+#: conf_ui2.ui:72
+#, kde-format
+msgid "Expired keys:"
+msgstr "Muddati ötgan kalitlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustRevoked)
+#: conf_ui2.ui:82
+#, kde-format
+msgid "Revoked keys:"
+msgstr "Bekor qilingan kalitlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustUnknown)
+#: conf_ui2.ui:92
+#, kde-format
+msgid "Unknown keys:"
+msgstr "Noma‘lum kalitlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel_trustDisabled)
+#: conf_ui2.ui:102
+#, kde-format
+msgid "Disabled keys:"
+msgstr "Öçirilgan kalitlar:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, TabPage)
+#: conf_ui2.ui:225
+#, kde-format
+msgid "Editor Font"
+msgstr "Muharrir şrifti"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabKeyList)
+#: conf_ui2.ui:230
+#, kde-format
+msgid "Key List"
+msgstr "Kalitlar röyxati"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBoxSorting)
+#: conf_ui2.ui:236
+#, kde-format
+msgid "Sort Order"
+msgstr "Saralaş tartibi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_EmailSorting)
+#: conf_ui2.ui:253 kgpgoptions.cpp:99
+#, kde-format
+msgid "Left to right, account first"
+msgstr "Çapdan öngga, avval hisob"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_EmailSorting)
+#: conf_ui2.ui:258 kgpgoptions.cpp:100
+#, kde-format
+msgid "Right to left, TLD first"
+msgstr "Öngdan çapga, avval TLD"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_EmailSorting)
+#: conf_ui2.ui:263 kgpgoptions.cpp:101
+#, kde-format
+msgid "Right to left, domain first"
+msgstr "Öngdan çapga, avval domen"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_EmailSorting)
+#: conf_ui2.ui:268 kgpgoptions.cpp:102
+#, kde-format
+msgid "Right to left, FQDN first"
+msgstr "Öngdan çapga, avval FQDN"
+
+#: core/convert.cpp:45
+#, kde-format
+msgctxt "Encryption algorithm"
+msgid "RSA"
+msgstr "RSA"
+
+#: core/convert.cpp:47
+#, kde-format
+msgctxt "Encryption algorithm"
+msgid "DSA"
+msgstr "DSA"
+
+#: core/convert.cpp:49
+#, kde-format
+msgctxt "Encryption algorithm"
+msgid "ElGamal"
+msgstr "ElGamal"
+
+#: core/convert.cpp:51
+#, kde-format
+msgctxt "Encryption algorithm"
+msgid "DSA & ElGamal"
+msgstr "DSA va ElGamal"
+
+#: core/convert.cpp:53
+#, kde-format
+msgctxt "Encryption algorithm RSA, Signing algorithm RSA"
+msgid "RSA & RSA"
+msgstr "RSA va RSA"
+
+#: core/convert.cpp:55
+#, kde-format
+msgctxt "Encryption algorithm"
+msgid "ECC"
+msgstr "ECC"
+
+#: core/convert.cpp:57
+#, kde-format
+msgctxt "Signing algorithm"
+msgid "ECDSA"
+msgstr "ECDSA"
+
+#: core/convert.cpp:59
+#, kde-format
+msgctxt "Encryption algorithm"
+msgid "ECDH"
+msgstr "ECDH"
+
+#: core/convert.cpp:61
+#, kde-format
+msgctxt "Signing algorithm"
+msgid "EdDSA"
+msgstr "EdDSA"
+
+#: core/convert.cpp:64
+#, kde-format
+msgctxt "Unknown algorithm"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: core/convert.cpp:72
+#, kde-format
+msgid "I do not know"
+msgstr "Bilmayman"
+
+#: core/convert.cpp:74
+#, kde-format
+msgid "I do NOT trust"
+msgstr "Işonmayman"
+
+#: core/convert.cpp:76
+#, kde-format
+msgid "Marginally"
+msgstr "Qisman"
+
+#: core/convert.cpp:78
+#, kde-format
+msgid "Fully"
+msgstr "Töliq"
+
+#: core/convert.cpp:80
+#, kde-format
+msgid "Ultimately"
+msgstr "Mutlaq"
+
+#: core/convert.cpp:83
+#, kde-format
+msgctxt "Unknown trust in key owner"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: core/convert.cpp:91
+#, kde-format
+msgctxt "Invalid key"
+msgid "Invalid"
+msgstr "Yaroqsiz"
+
+#: core/convert.cpp:93
+#, kde-format
+msgctxt "Disabled key"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: core/convert.cpp:95
+#, kde-format
+msgid "Revoked"
+msgstr "Bekor qilingan"
+
+#: core/convert.cpp:97 model/groupeditproxymodel.cpp:95
+#, kde-format
+msgctxt "Expired key"
+msgid "Expired"
+msgstr "Muddati tugagan"
+
+#: core/convert.cpp:99
+#, kde-format
+msgctxt "Undefined key trust"
+msgid "Undefined"
+msgstr "Noaniq"
+
+#: core/convert.cpp:101
+#, kde-format
+msgctxt "No trust in key"
+msgid "None"
+msgstr "Yöq"
+
+#: core/convert.cpp:103
+#, kde-format
+msgctxt "Marginal trust in key"
+msgid "Marginal"
+msgstr "Qisman"
+
+#: core/convert.cpp:105
+#, kde-format
+msgctxt "Full trust in key"
+msgid "Full"
+msgstr "Töliq"
+
+#: core/convert.cpp:107
+#, kde-format
+msgctxt "Ultimate trust in key"
+msgid "Ultimate"
+msgstr "Mutlaq"
+
+#: core/convert.cpp:110
+#, kde-format
+msgctxt "Unknown trust in key"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: core/convert.cpp:119
+#, kde-format
+msgctxt "key capability"
+msgid "Signature"
+msgstr "Imzo"
+
+#: core/convert.cpp:121
+#, kde-format
+msgctxt "key capability"
+msgid "Encryption"
+msgstr "Şifrlaş"
+
+#: core/convert.cpp:123
+#, kde-format
+msgctxt "key capability"
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#: core/convert.cpp:125
+#, kde-format
+msgctxt "key capability"
+msgid "Certification"
+msgstr "Sertifikatlaştiriş"
+
+#: core/convert.cpp:127
+#, kde-format
+msgctxt "used to join a list of key types, e.g. 'encryption, signature'"
+msgid ", "
+msgstr ", "
+
+#: core/KGpgGroupNode.cpp:154
+#, kde-format
+msgid "1 key"
+msgid_plural "%1 keys"
+msgstr[0] "1 ta kalit"
+msgstr[1] "%1 ta kalit"
+
+#: core/KGpgKeyNode.cpp:72
+#, kde-format
+msgctxt "size of signing key / size of encryption key"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: core/KGpgKeyNode.cpp:156 core/KGpgSignableNode.cpp:31
+#, kde-format
+msgid "1 signature"
+msgid_plural "%1 signatures"
+msgstr[0] "1 ta imzo"
+msgstr[1] "%1 ta imzo"
+
+#: core/KGpgNode.cpp:43
+#, kde-format
+msgctxt "Name of uid (comment)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: core/KGpgRefNode.cpp:115 transactions/kgpgtransaction.cpp:277
+#, kde-format
+msgid "[No user id found]"
+msgstr "[Foydalanuvçi ID si topilmadi]"
+
+#: core/KGpgSignNode.cpp:75
+#, kde-format
+msgid "%1 [local signature]"
+msgstr "%1 [mahalliy imzo]"
+
+#: core/KGpgSubkeyNode.cpp:70
+#, kde-format
+msgid "%1 subkey"
+msgstr "%1 quyi kalit"
+
+#: core/KGpgUatNode.cpp:90
+#, kde-format
+msgid "Photo id"
+msgstr "Foto ID"
+
+#: detailedconsole.cpp:23
+#, kde-format
+msgid "Info"
+msgstr "Maʼlumot"
+
+#: editor/kgpgeditor.cpp:91 editor/kgpgeditor.cpp:241 editor/kgpgeditor.cpp:727
+#: editor/kgpgeditor.cpp:756
+#, kde-format
+msgid "Untitled"
+msgstr "Nomsiz"
+
+#: editor/kgpgeditor.cpp:187
+#, kde-format
+msgid "&Encrypt File..."
+msgstr "Faylni &şifrlaş..."
+
+#: editor/kgpgeditor.cpp:191
+#, kde-format
+msgid "&Decrypt File..."
+msgstr "Faylni şifrdan &çiqariş..."
+
+#: editor/kgpgeditor.cpp:195
+#, kde-format
+msgid "&Open Key Manager"
+msgstr "Kalitlar boşqaruvçisini &oçiş"
+
+#: editor/kgpgeditor.cpp:198
+#, kde-format
+msgid "&Generate Signature..."
+msgstr "Imzo &yaratiş..."
+
+#: editor/kgpgeditor.cpp:202
+#, kde-format
+msgid "&Verify Signature..."
+msgstr "Imzoni &tekşiriş..."
+
+#: editor/kgpgeditor.cpp:205
+#, kde-format
+msgid "&Check MD5 Sum..."
+msgstr "MD5 yiğindisini &tekşiriş..."
+
+#: editor/kgpgeditor.cpp:208
+#, kde-format
+msgid "&Unicode (utf-8) Encoding"
+msgstr "&Unicode (utf-8) kodlaşi"
+
+#: editor/kgpgeditor.cpp:214
+#, kde-format
+msgid "En&crypt"
+msgstr "&Şifrlaş"
+
+#: editor/kgpgeditor.cpp:218
+#, kde-format
+msgid "&Decrypt"
+msgstr "Şifrdan &çiqariş"
+
+#: editor/kgpgeditor.cpp:222
+#, kde-format
+msgid "S&ign/Verify"
+msgstr "&Imzolaş/Tekşiriş"
+
+#: editor/kgpgeditor.cpp:245
+#, kde-format
+msgid ""
+"The document \"%1\" has changed.\n"
+"Do you want to save it?"
+msgstr ""
+"«%1» hujjati özgarğan.\n"
+"Uni saqlaşni xohlaysizmi?"
+
+#: editor/kgpgeditor.cpp:246
+#, kde-format
+msgid "Close the document"
+msgstr "Hujjatni yopiş"
+
+#: editor/kgpgeditor.cpp:292
+#, kde-format
+msgid ""
+"The document could not been saved, as the selected codec is not supported."
+msgstr "Tanlangan kodek qöllab-quvvatlanmaganligi sababli hujjatni saqlab bölmadi."
+
+#: editor/kgpgeditor.cpp:301 editor/kgpgeditor.cpp:318
+#, kde-format
+msgid ""
+"The document could not be saved, please check your permissions and disk space."
+msgstr "Hujjatni saqlab bölmadi, iltimos, huquqlaringizni va diskdagi böş joyni tekşiring."
+
+#: editor/kgpgeditor.cpp:343 editor/kgpgeditor.cpp:354
+#: keyexport.cpp:37
+#, kde-format
+msgid "Overwrite existing file %1?"
+msgstr "Mavjud %1 faylining ustidan yozilsinmi?"
+
+#: editor/kgpgeditor.cpp:468
+#, kde-format
+msgid "Open File to Encode"
+msgstr "Kodlaş uçun faylni oçiş"
+
+#: editor/kgpgeditor.cpp:468 editor/kgpgeditor.cpp:477
+#: editor/kgpgeditor.cpp:612 editor/kgpgeditor.cpp:650
+#: editor/kgpgeditor.cpp:684
+#, kde-format
+msgid "*|All Files"
+msgstr "*|Barça fayllar"
+
+#: editor/kgpgeditor.cpp:477
+#, kde-format
+msgid "Open File to Decode"
+msgstr "Dekodlaş uçun faylni oçiş"
+
+#: editor/kgpgeditor.cpp:491
+#, kde-format
+msgid "Decrypt File To"
+msgstr "Faylni şunga şifrdan çiqariş"
+
+#: editor/kgpgeditor.cpp:502 keyexport.cpp:20
+#, kde-format
+msgid "Save File"
+msgstr "Faylni saqlaş"
+
+#: editor/kgpgeditor.cpp:528 kgpgexternalactions.cpp:204
+#: kgpgexternalactions.cpp:363 transactions/kgpgtransactionprivate.cpp:107
+#, kde-format
+msgid "File Already Exists"
+msgstr "Fayl allaqaçon mavjud"
+
+#: editor/kgpgeditor.cpp:612
+#, kde-format
+msgid "Open File to Sign"
+msgstr "Imzolaş uçun faylni oçiş"
+
+#: editor/kgpgeditor.cpp:650 editor/kgpgeditor.cpp:684
+#, kde-format
+msgid "Open File to Verify"
+msgstr "Tekşiriş uçun faylni oçiş"
+
+#: editor/kgpgeditor.cpp:697 editor/kgpgtextedit.cpp:342
+#, kde-format
+msgid ""
+"<qt><b>Missing signature:</b><br />Key id: %1<br /><br />Do you want to import"
+" this key from a keyserver?</qt>"
+msgstr "<qt><b>Imzo yetişmayapti:</b><br />Kalit ID si: %1<br /><br />Uşbu kalitni kalitlar serveridan import qilişni xohlaysizmi?</qt>"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_import)
+#: editor/kgpgeditor.cpp:698 keyserver.ui:33 keytreeview.cpp:158
+#, kde-format
+msgid "Import"
+msgstr "Import qiliş"
+
+#: editor/kgpgeditor.cpp:698 keytreeview.cpp:159
+#, kde-format
+msgid "Do Not Import"
+msgstr "Import qilmaslik"
+
+#. i18n: ectx: Menu (view)
+#: editor/kgpgeditor.rc:13 keysmanager.rc:25
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (signature)
+#: editor/kgpgeditor.rc:18
+#, kde-format
+msgid "Si&gnature"
+msgstr "&Imzo"
+
+#: editor/kgpgmd5widget.cpp:29
+#, kde-format
+msgid "MD5 Checksum"
+msgstr "MD5 nazorat yiğindisi"
+
+#: editor/kgpgmd5widget.cpp:38
+#, kde-format
+msgid "Compare MD5 with Clipboard"
+msgstr "MD5 ni vaqtinçalik xotira bilan soliştiriş"
+
+#: editor/kgpgmd5widget.cpp:53
+#, kde-format
+msgid "MD5 sum for <b>%1</b> is:"
+msgstr "<b>%1</b> uçun MD5 yiğindisi:"
+
+#: editor/kgpgmd5widget.cpp:66
+#, kde-format
+msgid "<b>Unknown status</b>"
+msgstr "<b>Noma‘lum holat</b>"
+
+#: editor/kgpgmd5widget.cpp:90
+#, kde-format
+msgid "Clipboard content is not a MD5 sum."
+msgstr "Vaqtinçalik xotira tarkibi MD5 yiğindisi emas."
+
+#: editor/kgpgmd5widget.cpp:94
+#, kde-format
+msgid "<b>Correct checksum</b>, file is ok."
+msgstr "<b>Töğri nazorat yiğindisi</b>, fayl soz."
+
+#: editor/kgpgmd5widget.cpp:100
+#, kde-format
+msgid "<b>Wrong checksum, <em>file corrupted</em></b>"
+msgstr "<b>Notöğri nazorat yiğindisi, <em>fayl buzilgan</em></b>"
+
+#: editor/kgpgtextedit.cpp:85
+#, kde-format
+msgid ""
+"<qt><b>Remote file dropped</b>.<br />The remote file will now be copied to a t"
+"emporary file to process requested operation. This temporary file will be dele"
+"ted after operation.</qt>"
+msgstr "<qt><b>Masofaviy fayl taşlandi</b>.<br />Söralgan amalni bajariş uçun masofaviy fayl endi vaqtinçalik faylga nusxalanadi. Bu vaqtinçalik fayl amaldan söng öçiriladi.</qt>"
+
+#: editor/kgpgtextedit.cpp:94
+#, kde-format
+msgid "Could not download file."
+msgstr "Faylni yuklab olib bölmadi."
+
+#: editor/kgpgtextedit.cpp:130
+#, kde-format
+msgid ""
+"<qt>This file is a <b>public</b> key.<br />Do you want to import it instead of"
+" opening it in editor?</qt>"
+msgstr "<qt>Uşbu fayl <b>oçiq</b> kalitdir.<br />Uni muharrirda oçiş örniga import qilişni xohlaysizmi?</qt>"
+
+#: editor/kgpgtextedit.cpp:133
+#, kde-format
+msgid ""
+"<qt>This file is a <b>private</b> key.<br />Do you want to import it instead o"
+"f opening it in editor?</qt>"
+msgstr "<qt>Uşbu fayl <b>maxfiy</b> kalitdir.<br />Uni muharrirda oçiş örniga import qilişni xohlaysizmi?</qt>"
+
+#: editor/kgpgtextedit.cpp:138
+#, kde-format
+msgid "Key file dropped on Editor"
+msgstr "Kalit fayli Muharrirga taşlandi"
+
+#: editor/kgpgtextedit.cpp:138
+#, kde-format
+msgctxt "@action:button"
+msgid "Yes"
+msgstr "Ha"
+
+#: editor/kgpgtextedit.cpp:138
+#, kde-format
+msgctxt "@action:button"
+msgid "No"
+msgstr "Yöq"
+
+#: editor/kgpgtextedit.cpp:261 kgpgexternalactions.cpp:403
+#, kde-format
+msgid "Decryption failed."
+msgstr "Şifrdan çiqariş muvaffaqiyatsiz tugadi."
+
+#: editor/kgpgtextedit.cpp:276 foldercompressjob.cpp:132
+#, kde-format
+msgid "The encryption failed with error code %1"
+msgstr "Şifrlaş %1 xato kodi bilan muvaffaqiyatsiz tugadi"
+
+#: editor/kgpgtextedit.cpp:277 foldercompressjob.cpp:133
+#, kde-format
+msgid "Encryption failed."
+msgstr "Şifrlaş muvaffaqiyatsiz tugadi."
+
+#: editor/kgpgtextedit.cpp:290
+#, kde-format
+msgid "Signing not possible: bad passphrase or missing key"
+msgstr "Imzolaş mumkin emas: notöğri parol iborasi yoki kalit yetişmayapti"
+
+#: editor/kgpgtextedit.cpp:325 kgpgexternalactions.cpp:282
+#, kde-format
+msgctxt "Caption of message box"
+msgid "Verification Finished"
+msgstr "Tekşiriş yakunlandi"
+
+#. i18n: ectx: property (text), widget (QPushButton, Buttonimport)
+#: editor/kgpgtextedit.cpp:331 keyserver.ui:145 keyservers.cpp:201
+#, kde-format
+msgid "&Import"
+msgstr "&Import qiliş"
+
+#: editor/kgpgtextedit.cpp:333
+#, kde-format
+msgid "Import key in your list"
+msgstr "Kalitni röyxatingizga import qiliş"
+
+#: editor/kgpgtextedit.cpp:337
+#, kde-format
+msgid "Do &Not Import"
+msgstr "Import &qilmaslik"
+
+#: editor/kgpgtextedit.cpp:339
+#, kde-format
+msgid "Will not import this key in your list"
+msgstr "Uşbu kalitni röyxatingizga import qilmaydi"
+
+#: editor/kgpgtextedit.cpp:342
+#, kde-format
+msgid "Missing Key"
+msgstr "Yetişmayotgan kalit"
+
+#: foldercompressjob.cpp:36
+#, kde-format
+msgid "Processing folder compression and encryption"
+msgstr "Jildni siqiş va şifrlaş bajarilmoqda"
+
+#: foldercompressjob.cpp:63 foldercompressjob.cpp:114 foldercompressjob.cpp:133
+#: foldercompressjob.cpp:135 transactions/kgpgtransactionjob.cpp:59
+#, kde-format
+msgctxt "State of operation as in status"
+msgid "State"
+msgstr "Viloyat / Ştat"
+
+#: foldercompressjob.cpp:63 transactions/kgpgtransactionjob.cpp:32
+#, kde-format
+msgctxt "Job is started up"
+msgid "Startup"
+msgstr "Işga tuşiş"
+
+#: foldercompressjob.cpp:96
+#, kde-format
+msgid "Unable to create temporary file"
+msgstr "Vaqtinçalik faylni yaratib bölmadi"
+
+#: foldercompressjob.cpp:115 transactions/kgpgencrypt.cpp:92
+#, kde-format
+msgctxt "Status message 'Encrypting <filename>' (operation starts)"
+msgid "Encrypting %1"
+msgstr "%1 şifrlanmoqda"
+
+#: foldercompressjob.cpp:136 transactions/kgpgencrypt.cpp:95
+#, kde-format
+msgctxt "Status message 'Encrypted <filename>' (operation was completed)"
+msgid "Encrypted %1"
+msgstr "%1 şifrlandi"
+
+#: foldercompressjob.cpp:167
+#, kde-format
+msgid "Zip"
+msgstr "Zip"
+
+#: foldercompressjob.cpp:168
+#, kde-format
+msgid "Tar/Gzip"
+msgstr "Tar/Gzip"
+
+#: foldercompressjob.cpp:169
+#, kde-format
+msgid "Tar/Bzip2"
+msgstr "Tar/Bzip2"
+
+#: foldercompressjob.cpp:170
+#, kde-format
+msgid "Tar"
+msgstr "Tar"
+
+#: foldercompressjob.cpp:171
+#, kde-format
+msgid "Tar/XZ"
+msgstr "Tar/XZ"
+
+#: groupedit.cpp:30
+#, kde-format
+msgid "Available Keys"
+msgstr "Mavjud kalitlar"
+
+#: groupedit.cpp:33
+#, kde-format
+msgid "Available Trusted Keys"
+msgstr "Mavjud işonçli kalitlar"
+
+#. i18n: ectx: property (text), widget (QLabel, filterEditLabel)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: groupedit.ui:38 keysmanager.cpp:420 searchres.ui:29
+#, kde-format
+msgid "Search:"
+msgstr "Qidiruv:"
+
+#. i18n: ectx: property (text), widget (QLabel, kActiveLabel1)
+#: groupedit.ui:84
+#, kde-format
+msgid "Keys in the Group"
+msgstr "Guruhdagi kalitlar"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, KeyExport)
+#: keyexport.ui:26
+#, kde-format
+msgid "Public Key Export"
+msgstr "Oçiq kalitni eksport qiliş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkMail)
+#: keyexport.ui:41
+#, kde-format
+msgctxt "Export a key via email"
+msgid "E&mail"
+msgstr "Elektron &poçta"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkClipboard)
+#: keyexport.ui:48 sourceselect.ui:35
+#, kde-format
+msgid "C&lipboard"
+msgstr "&Vaqtinçalik xotira"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, checkServer)
+#: keyexport.ui:58
+#, kde-format
+msgid ""
+"You must define at least one keyserver in settings before you can export to on"
+"e."
+msgstr "Kalitlar serveriga eksport qilişdan oldin sozlamalarda kamida bitta kalitlar serverini belgilaşingiz kerak."
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkServer)
+#: keyexport.ui:61
+#, kde-format
+msgid "&Key server:"
+msgstr "&Kalitlar serveri:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkFile)
+#: keyexport.ui:75 sourceselect.ui:44
+#, kde-format
+msgid "File:"
+msgstr "Fayl:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, buttonGroup3)
+#: keyexport.ui:95
+#, kde-format
+msgid "Export Settings"
+msgstr "Eksport sozlamalari"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkAttrAll)
+#: keyexport.ui:101
+#, kde-format
+msgid "E&xport everything"
+msgstr "Hammasini &eksport qiliş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkAttrPhoto)
+#: keyexport.ui:111
+#, kde-format
+msgid "Do &not export attributes (photo ids)"
+msgstr "Atributlarni (foto ID larni) eksport &qilmaslik"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkAttrClean)
+#: keyexport.ui:118
+#, kde-format
+msgctxt ""
+"@option:radio Exports the smallest key possible. Maps to export-minimal option"
+" of gpg"
+msgid "Clean key"
+msgstr "Toza kalit"
+
+#: keyinfodialog.cpp:175
+#, kde-format
+msgid ""
+"<qt>The requested key is not present in the keyring anymore.<br />Perhaps it w"
+"as deleted by another application</qt>"
+msgstr "<qt>Söralgan kalit endi kalitlar töplamida mavjud emas.<br />Ehtimol, u boşqa ilova tomonidan öçirilgan</qt>"
+
+#: keyinfodialog.cpp:175
+#, kde-format
+msgid "Key not found"
+msgstr "Kalit topilmadi"
+
+#: keyinfodialog.cpp:189
+#, kde-format
+msgctxt "no email address"
+msgid "none"
+msgstr "yöq"
+
+#: keyinfodialog.cpp:214
+#, kde-format
+msgid ""
+"<qt>The left part is the algorithm used by the <b>signature</b> key. The right"
+" part is the algorithm used by the <b>encryption</b> key.</qt>"
+msgstr "<qt>Çap qism — <b>imzo</b> kaliti tomonidan işlatiladigan algoritm. Öng qism — <b>şifrlaş</b> kaliti tomonidan işlatiladigan algoritm.</qt>"
+
+#: keyinfodialog.cpp:217
+#, kde-format
+msgctxt "Unlimited key lifetime"
+msgid "Unlimited"
+msgstr "Çeksiz"
+
+#: keyinfodialog.cpp:223
+#, kde-format
+msgid ""
+"<qt>The left part is the size of the <b>signature</b> key. The right part is t"
+"he size of the <b>encryption</b> key.</qt>"
+msgstr "<qt>Çap qism — <b>imzo</b> kalitining ölçami. Öng qism — <b>şifrlaş</b> kalitining ölçami.</qt>"
+
+#: keyinfodialog.cpp:228
+#, kde-format
+msgctxt "no key comment"
+msgid "<em>none</em>"
+msgstr "<em>yöq</em>"
+
+#: keyinfodialog.cpp:314
+#, kde-format
+msgid "Bad old passphrase, the passphrase for the key was not changed"
+msgstr "Eski parol iborasi notöğri, kalit uçun parol iborasi özgartirilmadi"
+
+#: keyinfodialog.cpp:314
+#, kde-format
+msgid "Could not change passphrase"
+msgstr "Parol iborasini özgartirib bölmadi"
+
+#: keyinfodialog.cpp:319
+#, kde-format
+msgid "KGpg was unable to change the passphrase."
+msgstr "KGpg parol iborasini özgartira olmadi."
+
+#: keyinfodialog.cpp:368
+#, kde-format
+msgid "Changing key properties failed."
+msgstr "Kalit xususiyatlarini özgartiriş muvaffaqiyatsiz tugadi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, gr_properties)
+#: keyinfodialog.cpp:368 kgpgKeyInfo.ui:37
+#, kde-format
+msgid "Key properties"
+msgstr "Kalit xususiyatlari"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel1)
+#: keyserver.ui:39
+#, kde-format
+msgid ""
+"<qt><b>Key Server:</b><br /> <p>A Key Server is a centralized repository of PG"
+"P/GnuPG keys connected to the Internet which can be conveniently accessed in o"
+"rder to obtain or deposit keys. Select from the drop down list to specify whic"
+"h key server should be used.</p> <p>Often these keys are held by people whom t"
+"he user has never met and as such the authenticity is dubious at best. Refer t"
+"o the GnuPG manual covering \"Web-of-Trust\" relationships to find out how Gnu"
+"PG works around the problem of verifying authenticity.</p> </qt>"
+msgstr "<qt><b>Kalitlar serveri:</b><br /> <p>Kalitlar serveri — bu Internetga ulangan PGP/GnuPG kalitlarining markazlaşgan ombori bölib, unga kalitlarni oliş yoki joylaştiriş uçun qulay tarzda murojaat qiliş mumkin. Qaysi kalitlar serveri işlatilişini belgilaş uçun oçiladigan röyxatdan tanlang.</p> <p>Köpinça bu kalitlar foydalanuvçi heç qaçon uşraşmagan odamlarga tegişli böladi va şuning uçun ularning haqiqiyligi eng yaxşi holatda ham şubhalidir. Haqiqiylikni tekşiriş muammosini GnuPG qanday hal qilişini biliş uçun GnuPG qöllanmasining «Işonç töri» (Web-of-Trust) munosabatlariga oid bölimiga murojaat qiling.</p> </qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: keyserver.ui:42 keyserver.ui:177
+#, kde-format
+msgid "Key server:"
+msgstr "Kalitlar serveri:"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, kCBimportks)
+#: keyserver.ui:53
+#, kde-format
+msgid ""
+"<b>Key Server Drop Down Dialog:</b>\n"
+"Allows the user to select the Key Server which will be used to import PGP/GnuP"
+"G keys into the local keyring."
+msgstr ""
+"<b>Kalitlar serveri oçiladigan röyxat oynasi:</b>\n"
+"Foydalanuvçiga PGP/GnuPG kalitlarini mahalliy kalitlar töplamiga import qiliş uçun işlatiladigan Kalitlar serverini tanlaş imkonini beradi."
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel2)
+#: keyserver.ui:61
+#, kde-format
+msgid ""
+"<qt><b>Text to search or ID of the key to import:</b><br />\n"
+"<p>There are multiple ways to search for a key, you can use a text or partial "
+"text search (example: entering Phil or Zimmerman will bring up all keys in whi"
+"ch Phil or Zimmerman shows up) or you can search by the ID's of the key. Key I"
+"D's are strings of letters and numbers that uniquely identify a key (example: "
+"searching for 0xED7585F4 would bring up the key associated with that ID).</p><"
+"/qt>"
+msgstr ""
+"<qt><b>Qidiriladigan matn yoki import qilinadigan kalit ID si:</b><br />\n"
+"<p>Kalitni qidirişning bir neçta usullari mavjud: matn yoki qisman matn böyiça qidirişdan foydalanişingiz mumkin (masalan, Phil yoki Zimmerman kiritilsa, Phil yoki Zimmerman uçraydigan barça kalitlar çiqadi) yoki kalit ID lari böyiça qidirişingiz mumkin. Kalit ID lari kalitni noyob tarzda aniqlaydigan harf va raqamlar satrlaridir (masalan, 0xED7585F4 ni qidiriş öşa ID bilan boğliq kalitni çiqaradi).</p></qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: keyserver.ui:70
+#, kde-format
+msgid "Text to search or ID of the key to import:"
+msgstr "Qidiriladigan matn yoki import qilinadigan kalit ID si:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cBproxyI)
+#. i18n: ectx: property (text), widget (QCheckBox, cBproxyE)
+#: keyserver.ui:92 keyserver.ui:222
+#, kde-format
+msgid "Honor HTTP proxy:"
+msgstr "HTTP proksiga rioya qiliş:"
+
+#. i18n: ectx: property (text), widget (QPushButton, Buttonsearch)
+#: keyserver.ui:135
+#, kde-format
+msgid "&Search"
+msgstr "&Qidiruv"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_export)
+#: keyserver.ui:171
+#, kde-format
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel4)
+#: keyserver.ui:191
+#, kde-format
+msgid ""
+"<qt><b>Key to be exported:</b><br />\n"
+"<p>This allows the user to specify the key from the drop down list that will b"
+"e exported to the key server selected.</p></qt>"
+msgstr ""
+"<qt><b>Eksport qilinadigan kalit:</b><br />\n"
+"<p>Bu foydalanuvçiga tanlangan kalitlar serveriga eksport qilinadigan kalitni oçiladigan röyxatdan belgilaş imkonini beradi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: keyserver.ui:194
+#, kde-format
+msgid "Key to be exported:"
+msgstr "Eksport qilinadigan kalit:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, exportAttributes)
+#: keyserver.ui:207
+#, kde-format
+msgid "Export attributes (photo id)"
+msgstr "Atributlarni eksport qiliş (foto ID)"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, Buttonexport)
+#: keyserver.ui:266
+#, kde-format
+msgid ""
+"<qt><b>Export:</b><br />\n"
+"<p>Pushing this button will export the specified key to the specified server.<"
+"/p></qt>"
+msgstr ""
+"<qt><b>Eksport:</b><br />\n"
+"<p>Uşbu tugmani bosiş körsatilgan kalitni körsatilgan serverga eksport qiladi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QPushButton, Buttonexport)
+#: keyserver.ui:269
+#, kde-format
+msgid "&Export"
+msgstr "&Eksport qiliş"
+
+#: keyservers.cpp:35
+#, kde-format
+msgid "Key Server"
+msgstr "Kalitlar serveri"
+
+#: keyservers.cpp:92 keyservers.cpp:182
+#, kde-format
+msgid "You must enter a search string."
+msgstr "Qidiriş satrini kiritişingiz kerak."
+
+#: keyservers.cpp:104
+#, kde-format
+msgid "You need to configure keyservers before trying to download keys."
+msgstr "Kalitlarni yuklab olişga urinişdan oldin kalitlar serverlarini sozlaşingiz kerak."
+
+#: keyservers.cpp:105
+#, kde-format
+msgid "No keyservers defined"
+msgstr "Heç qanday kalitlar serveri belgilanmagan"
+
+#: keyservers.cpp:142
+#, kde-format
+msgctxt "Caption of message box"
+msgid "Key Import Finished"
+msgstr "Kalitni import qiliş yakunlandi"
+
+#: keyservers.cpp:170
+#, kde-format
+msgid "Upload to keyserver finished without errors"
+msgstr "Kalitlar serveriga yuklaş xatolarsiz yakunlandi"
+
+#: keyservers.cpp:172
+#, kde-format
+msgid "Upload to keyserver failed"
+msgstr "Kalitlar serveriga yuklaş muvaffaqiyatsiz tugadi"
+
+#: keyservers.cpp:195
+#, kde-format
+msgctxt "Window title"
+msgid "Import Key From Keyserver"
+msgstr "Kalitlar serveridan kalitni import qiliş"
+
+#: keyservers.cpp:206
+#, kde-format
+msgid "Connecting to the server..."
+msgstr "Serverga ulanilmoqda..."
+
+#: keyservers.cpp:312
+#, kde-format
+msgid "You must choose a key."
+msgstr "Kalitni tanlaşingiz kerak."
+
+#: keyservers.cpp:372
+#, kde-format
+msgid "No matching keys found"
+msgstr "Mos keladigan kalitlar topilmadi"
+
+#: keyservers.cpp:375
+#, kde-format
+msgid "Found 1 matching key"
+msgid_plural "Found %1 matching keys"
+msgstr[0] "1 ta mos keladigan kalit topildi"
+msgstr[1] "%1 ta mos keladigan kalit topildi"
+
+#: keyservers.cpp:378
+#, kde-format
+msgid "Found 1 matching key (not shown)"
+msgstr "1 ta mos keladigan kalit topildi (körsatilmagan)"
+
+#: keyservers.cpp:380
+#, kde-format
+msgid "Found %1 matching keys (%2 shown)"
+msgstr "%1 ta mos keladigan kalit topildi (%2 tasi körsatildi)"
+
+#: keysmanager.cpp:125
+#, kde-format
+msgid "Key Management"
+msgstr "Kalitlarni boşqariş"
+
+#: keysmanager.cpp:132
+#, kde-format
+msgid "&Open Editor"
+msgstr "Muharrirni &oçiş"
+
+#: keysmanager.cpp:135
+#, kde-format
+msgid "&Key Server Dialog"
+msgstr "&Kalitlar serveri oynasi"
+
+#: keysmanager.cpp:140 selectpublickeydialog.cpp:154
+#, kde-format
+msgid "&Go to Default Key"
+msgstr "Standart kalitga &ötiş"
+
+#: keysmanager.cpp:153
+#, kde-format
+msgid "View GnuPG Manual"
+msgstr "GnuPG qöllanmasini köriş"
+
+#: keysmanager.cpp:158
+#, kde-format
+msgid "&Refresh List"
+msgstr "Röyxatni &yangilaş"
+
+#: keysmanager.cpp:162
+#, kde-format
+msgid "Show &Long Key Id"
+msgstr "&Uzun kalit ID sini körsatiş"
+
+#: keysmanager.cpp:167
+#, kde-format
+msgid "K&ey Properties"
+msgstr "&Kalit xususiyatlari"
+
+#: keysmanager.cpp:171
+#, kde-format
+msgid "&Open Key URL"
+msgstr "Kalit URL manzilini &oçiş"
+
+#: keysmanager.cpp:175
+#, kde-format
+msgid "Edit Key in &Terminal"
+msgstr "Kalitni &terminalda tahrirlaş"
+
+#: keysmanager.cpp:180
+#, kde-format
+msgid "&Generate Key Pair..."
+msgstr "Kalitlar juftligini &yaratiş..."
+
+#: keysmanager.cpp:189
+#, kde-format
+msgid "&Import Key..."
+msgstr "Kalitni &import qiliş..."
+
+#: keysmanager.cpp:194
+#, kde-format
+msgid "Send Ema&il"
+msgstr "Elektron &xat yuboriş"
+
+#: keysmanager.cpp:199
+#, kde-format
+msgid "&Create New Contact in Address Book"
+msgstr "Manzillar kitobida yangi kontakt &yaratiş"
+
+#: keysmanager.cpp:206
+#, kde-format
+msgid "&Edit Group..."
+msgstr "Guruhni &tahrirlaş..."
+
+#: keysmanager.cpp:209
+#, kde-format
+msgid "&Delete Group"
+msgstr "Guruhni &öçiriş"
+
+#: keysmanager.cpp:213
+#, kde-format
+msgid "&Rename Group"
+msgstr "Guruhni &qayta nomlaş"
+
+#: keysmanager.cpp:222
+#, kde-format
+msgid "Set as De&fault Key"
+msgstr "&Standart kalit sifatida belgilaş"
+
+#: keysmanager.cpp:225
+#, kde-format
+msgid "&Add Photo..."
+msgstr "Foto &qöşiş..."
+
+#: keysmanager.cpp:228
+#, kde-format
+msgid "&Add User Id..."
+msgstr "Foydalanuvçi ID sini &qöşiş..."
+
+#: keysmanager.cpp:231
+#, kde-format
+msgid "Export Secret Key..."
+msgstr "Maxfiy kalitni eksport qiliş..."
+
+#: keysmanager.cpp:234
+#, kde-format
+msgid "Delete Key Pair"
+msgstr "Kalitlar juftligini öçiriş"
+
+#: keysmanager.cpp:238
+#, kde-format
+msgid "Revoke Key..."
+msgstr "Kalitni bekor qiliş..."
+
+#: keysmanager.cpp:241
+#, kde-format
+msgid "&Regenerate Public Key"
+msgstr "Oçiq kalitni &qayta yaratiş"
+
+#: keysmanager.cpp:247
+#, kde-format
+msgid "Set User Id as &Primary"
+msgstr "Foydalanuvçi ID sini &asosiy qilib belgilaş"
+
+#: keysmanager.cpp:251
+#, kde-format
+msgid "&Open Photo"
+msgstr "Fotoni &oçiş"
+
+#: keysmanager.cpp:255
+#, kde-format
+msgid "&Delete Photo"
+msgstr "Fotoni &öçiriş"
+
+#: keysmanager.cpp:263
+#, kde-format
+msgid "Import &Missing Signatures From Keyserver"
+msgstr "Kalitlar serveridan &yetişmayotgan imzolarni import qiliş"
+
+#: keysmanager.cpp:281 model/kgpgitemmodel.cpp:384
+#, kde-format
+msgid "Trust"
+msgstr "Işonç"
+
+#: keysmanager.cpp:284 model/kgpgitemmodel.cpp:385
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: keysmanager.cpp:287 model/kgpgitemmodel.cpp:387
+#, kde-format
+msgid "Creation"
+msgstr "Yaratilgan"
+
+#: keysmanager.cpp:290 model/kgpgitemmodel.cpp:386
+#, kde-format
+msgid "Expiration"
+msgstr "Amal qiliş muddati"
+
+#: keysmanager.cpp:294
+#, kde-format
+msgid "&Photo ID's"
+msgstr "&Foto ID lar"
+
+#: keysmanager.cpp:299
+#, kde-format
+msgctxt "small picture"
+msgid "Small"
+msgstr "Kiçik"
+
+#: keysmanager.cpp:300
+#, kde-format
+msgctxt "medium picture"
+msgid "Medium"
+msgstr "Örtaça"
+
+#: keysmanager.cpp:301
+#, kde-format
+msgctxt "large picture"
+msgid "Large"
+msgstr "Katta"
+
+#: keysmanager.cpp:305
+#, kde-format
+msgid "Minimum &Trust"
+msgstr "Minimal &işonç"
+
+#: keysmanager.cpp:308
+#, kde-format
+msgctxt "no filter: show all keys"
+msgid "&None"
+msgstr "&Heç biriga"
+
+#: keysmanager.cpp:309
+#, kde-format
+msgctxt "show only active keys"
+msgid "&Active"
+msgstr "&Faol"
+
+#: keysmanager.cpp:310
+#, kde-format
+msgctxt "show only keys with at least marginal trust"
+msgid "&Marginal"
+msgstr "&Qisman"
+
+#: keysmanager.cpp:311
+#, kde-format
+msgctxt "show only keys with at least full trust"
+msgid "&Full"
+msgstr "&Töliq"
+
+#: keysmanager.cpp:312
+#, kde-format
+msgctxt "show only ultimately trusted keys"
+msgid "&Ultimate"
+msgstr "&Mutlaq"
+
+#: keysmanager.cpp:337
+#, kde-format
+msgid "&Show Only Secret Keys"
+msgstr "Faqat &maxfiy kalitlarni körsatiş"
+
+#: keysmanager.cpp:437
+#, kde-format
+msgctxt "Name of the action that gives the focus to the search line"
+msgid "Focus Search Line"
+msgstr "Qidiriş satriga fokus qaratiş"
+
+#: keysmanager.cpp:485
+#, kde-format
+msgid ""
+"Another key generation operation is still in progress.\n"
+"Please wait a moment until this operation is complete."
+msgstr ""
+"Boşqa kalit yaratiş amali hali ham davom etmoqda.\n"
+"Uşbu amal tugallanguniça bir oz kuting."
+
+#: keysmanager.cpp:486 keysmanager.cpp:524 keysmanager.cpp:572
+#, kde-format
+msgid "Generating new key pair"
+msgstr "Yangi kalitlar juftligi yaratilmoqda"
+
+#: keysmanager.cpp:525
+#, kde-format
+msgid "Can not start \"konsole\" application for expert mode."
+msgstr "Ekspert rejimi uçun \"konsole\" ilovasini işga tuşirib bölmadi."
+
+#: keysmanager.cpp:564 keysmanager.cpp:2593 keysmanager.cpp:2595
+#, kde-format
+msgctxt "Application ready for user input"
+msgid "Ready"
+msgstr "Tayyor"
+
+#: keysmanager.cpp:576 transactions/kgpggeneratekey.cpp:194
+#, kde-format
+msgid "Bad passphrase. Cannot generate a new key pair."
+msgstr "Parol iborasi notöğri. Yangi kalitlar juftligini yaratib bölmadi."
+
+#: keysmanager.cpp:579 transactions/kgpggeneratekey.cpp:197
+#, kde-format
+msgid "Aborted by the user. Cannot generate a new key pair."
+msgstr "Foydalanuvçi tomonidan töxtatildi. Yangi kalitlar juftligini yaratib bölmadi."
+
+#: keysmanager.cpp:582 transactions/kgpggeneratekey.cpp:200
+#, kde-format
+msgid "The email address is not valid. Cannot generate a new key pair."
+msgstr "Elektron poçta manzili yaroqsiz. Yangi kalitlar juftligini yaratib bölmadi."
+
+#: keysmanager.cpp:585 transactions/kgpggeneratekey.cpp:203
+#, kde-format
+msgid "The name is not accepted by gpg. Cannot generate a new key pair."
+msgstr "Ism gpg tomonidan qabul qilinmadi. Yangi kalitlar juftligini yaratib bölmadi."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, newKey)
+#: keysmanager.cpp:591 newkey.ui:14
+#, kde-format
+msgid "New Key Pair Created"
+msgstr "Yangi kalitlar juftligi yaratildi"
+
+#: keysmanager.cpp:630
+#, kde-format
+msgid "backup copy"
+msgstr "zaxira nusxa"
+
+#: keysmanager.cpp:644 transactions/kgpggeneratekey.cpp:215
+#, kde-format
+msgid "gpg process did not finish. Cannot generate a new key pair."
+msgstr "gpg jarayoni tugamadi. Yangi kalitlar juftligini yaratib bölmadi."
+
+#: keysmanager.cpp:738
+#, kde-format
+msgid "You can only refresh primary keys. Please check your selection."
+msgstr "Siz faqat asosiy kalitlarni yangilaşingiz mumkin. Iltimos, tanlovingizni tekşiring."
+
+#: keysmanager.cpp:862
+#, kde-format
+msgid ""
+"Another operation is still in progress.\n"
+"Please wait a moment until this operation is complete."
+msgstr ""
+"Boşqa amal hali ham davom etmoqda.\n"
+"Uşbu amal tugallanguniça bir oz kuting."
+
+#: keysmanager.cpp:863 keysmanager.cpp:868
+#, kde-format
+msgid "Add New User Id"
+msgstr "Yangi foydalanuvçi ID sini qöşiş"
+
+#: keysmanager.cpp:908
+#, kde-format
+msgid ""
+"The image must be a JPEG file. Remember that the image is stored within your p"
+"ublic key, so if you use a very large picture, your key will become very large"
+" as well. The size should not exceed 6 KiB. An image size of around 240x288 is"
+" a good size to use."
+msgstr "Rasm JPEG fayli bölişi kerak. Rasm oçiq kalitingiz içida saqlanişini unutmang, şuning uçun agar juda katta rasm işlatsangiz, kalitingiz ham juda katta bölib ketadi. Ölçami 6 KiB dan oşmasligi kerak. Taxminan 240x288 ölçamdagi rasm foydalaniş uçun yaxşi ölçamdir."
+
+#: keysmanager.cpp:940
+#, kde-format
+msgid ""
+"<qt>Are you sure you want to delete Photo id <b>%1</b><br/>from key <b>%2 &lt;"
+"%3&gt;</b>?</qt>"
+msgstr "<qt><b>%1</b> foto ID sini<br/><b>%2 &lt;%3&gt;</b> kalitidan öçirişni haqiqatan ham xohlaysizmi?</qt>"
+
+#: keysmanager.cpp:1080
+#, kde-format
+msgid "Public Key"
+msgstr "Oçiq kalit"
+
+#: keysmanager.cpp:1083
+#, kde-format
+msgid "Sub Key"
+msgstr "Quyi kalit"
+
+#: keysmanager.cpp:1086
+#, kde-format
+msgid "Secret Key Pair"
+msgstr "Maxfiy kalitlar juftligi"
+
+#: keysmanager.cpp:1089
+#, kde-format
+msgid "Key Group"
+msgstr "Kalitlar guruhi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, capSign)
+#: keysmanager.cpp:1092 kgpgkeygenerate.ui:185
+#, kde-format
+msgid "Signature"
+msgstr "Imzo"
+
+#: keysmanager.cpp:1095
+#, kde-format
+msgid "User ID"
+msgstr "Foydalanuvçi ID si"
+
+#: keysmanager.cpp:1098
+#, kde-format
+msgid "Revocation Signature"
+msgstr "Bekor qiliş imzosi"
+
+#: keysmanager.cpp:1101
+#, kde-format
+msgid "Photo ID"
+msgstr "Foto ID"
+
+#: keysmanager.cpp:1104
+#, kde-format
+msgid "Orphaned Secret Key"
+msgstr "Egasiz maxfiy kalit"
+
+#: keysmanager.cpp:1109
+#, kde-format
+msgid "Group member"
+msgstr "Guruh a‘zosi"
+
+#: keysmanager.cpp:1212
+#, kde-format
+msgid "&Sign User ID ..."
+msgid_plural "&Sign User IDs ..."
+msgstr[0] "Foydalanuvçi ID sini &imzolaş ..."
+msgstr[1] "Foydalanuvçi ID larini &imzolaş ..."
+
+#: keysmanager.cpp:1213
+#, kde-format
+msgid "Sign and &Mail User ID ..."
+msgid_plural "Sign and &Mail User IDs ..."
+msgstr[0] "Foydalanuvçi ID sini imzolaş va &xat yuboriş ..."
+msgstr[1] "Foydalanuvçi ID larini imzolaş va &xat yuboriş ..."
+
+#: keysmanager.cpp:1214
+#, kde-format
+msgid "E&xport Public Key..."
+msgid_plural "E&xport Public Keys..."
+msgstr[0] "Oçiq kalitni &eksport qiliş..."
+msgstr[1] "Oçiq kalitlarni &eksport qiliş..."
+
+#: keysmanager.cpp:1215
+#, kde-format
+msgid "&Refresh Key From Keyserver"
+msgid_plural "&Refresh Keys From Keyserver"
+msgstr[0] "Kalitlar serveridan kalitni &yangilaş"
+msgstr[1] "Kalitlar serveridan kalitlarni &yangilaş"
+
+#: keysmanager.cpp:1216
+#, kde-format
+msgid "&Create Group with Selected Key..."
+msgid_plural "&Create Group with Selected Keys..."
+msgstr[0] "Tanlangan kalit bilan guruh &yaratiş..."
+msgstr[1] "Tanlangan kalitlar bilan guruh &yaratiş..."
+
+#: keysmanager.cpp:1217
+#, kde-format
+msgid "&Sign Key..."
+msgid_plural "&Sign Keys..."
+msgstr[0] "Kalitni &imzolaş..."
+msgstr[1] "Kalitlarni &imzolaş..."
+
+#: keysmanager.cpp:1218
+#, kde-format
+msgid "&Delete User ID"
+msgid_plural "&Delete User IDs"
+msgstr[0] "Foydalanuvçi ID sini &öçiriş"
+msgstr[1] "Foydalanuvçi ID larini &öçiriş"
+
+#: keysmanager.cpp:1219
+#, kde-format
+msgid "Delete Sign&ature"
+msgid_plural "Delete Sign&atures"
+msgstr[0] "&Imzoni öçiriş"
+msgstr[1] "&Imzolarni öçiriş"
+
+#: keysmanager.cpp:1220
+#, kde-format
+msgid "Import Key From Keyserver"
+msgid_plural "Import Keys From Keyserver"
+msgstr[0] "Kalitlar serveridan kalitni import qiliş"
+msgstr[1] "Kalitlar serveridan kalitlarni import qiliş"
+
+#: keysmanager.cpp:1221
+#, kde-format
+msgid "&Delete Key"
+msgid_plural "&Delete Keys"
+msgstr[0] "Kalitni &öçiriş"
+msgstr[1] "Kalitlarni &öçiriş"
+
+#: keysmanager.cpp:1344
+#, kde-format
+msgid "Creation of the revocation certificate failed..."
+msgstr "Bekor qiliş sertifikatini yaratiş muvaffaqiyatsiz tugadi..."
+
+#: keysmanager.cpp:1359
+#, kde-format
+msgid ""
+"<qt>Secret keys <b>should not</b> be saved in an unsafe place.<br/>If someone "
+"else can access this file, encryption with this key will be compromised.<br/>C"
+"ontinue key export?</qt>"
+msgstr "<qt>Maxfiy kalitlar xavfsiz bölmağan joyda <b>saqlanmasligi kerak</b>.<br/>Agar boşqa birov uşbu faylga kira olsa, bu kalit bilan şifrlaş xavf ostida qoladi.<br/>Kalitni eksport qiliş davom etilsinmi?</qt>"
+
+#: keysmanager.cpp:1371
+#, kde-format
+msgid "Export PRIVATE KEY As"
+msgstr "MAXFIY KALITNI şu sifatida eksport qiliş"
+
+#: keysmanager.cpp:1371
+#, kde-format
+msgid "*.asc|*.asc Files"
+msgstr "*.asc|*.asc fayllar"
+
+#: keysmanager.cpp:1389
+#, kde-format
+msgid ""
+"<qt>Your <b>private</b> key \"%1\" was successfully exported to<br/>%2.<br/><b"
+">Do not</b> leave it in an insecure place.</qt>"
+msgstr "<qt>Sizning «%1» <b>maxfiy</b> kalitingiz<br/>%2 ga muvaffaqiyatli eksport qilindi.<br/>Uni xavfsiz bölmağan joyda <b>qoldirmang</b>.</qt>"
+
+#: keysmanager.cpp:1392
+#, kde-format
+msgid ""
+"Your secret key could not be exported.\n"
+"Check the key."
+msgstr ""
+"Maxfiy kalitingizni eksport qilib bölmadi.\n"
+"Kalitni tekşiring."
+
+#: keysmanager.cpp:1494
+#, kde-format
+msgid "<qt>The public key was successfully exported to<br/>%2</qt>"
+msgid_plural "<qt>The %1 public keys were successfully exported to<br/>%2</qt>"
+msgstr[0] "<qt>Oçiq kalit<br/>%2 ga muvaffaqiyatli eksport qilindi</qt>"
+msgstr[1] "<qt>%1 ta oçiq kalit<br/>%2 ga muvaffaqiyatli eksport qilindi</qt>"
+
+#: keysmanager.cpp:1498 keysmanager.cpp:1513 keysmanager.cpp:1527
+#, kde-format
+msgid ""
+"Your public key could not be exported\n"
+"Check the key."
+msgstr ""
+"Oçiq kalitingizni eksport qilib bölmadi\n"
+"Kalitni tekşiring."
+
+#: keysmanager.cpp:1636
+#, kde-format
+msgid ""
+"<p>This key is an orphaned secret key (secret key without public key.) It is c"
+"urrently not usable.</p><p>Would you like to regenerate the public key?</p>"
+msgstr "<p>Bu kalit egasiz maxfiy kalitdir (oçiq kalitsiz maxfiy kalit). Hozirda undan foydalanib bölmaydi.</p><p>Oçiq kalitni qayta yaratişni xohlaysizmi?</p>"
+
+#: keysmanager.cpp:1638
+#, kde-format
+msgid "Generate"
+msgstr "Yaratiş"
+
+#: keysmanager.cpp:1638
+#, kde-format
+msgid "Do Not Generate"
+msgstr "Yaratilmasin"
+
+#: keysmanager.cpp:1668
+#, kde-format
+msgid "<qt>Are you sure you want to delete group <b>%1</b> ?</qt>"
+msgstr "<qt><b>%1</b> guruhini haqiqatan ham öçirmoqçimisiz?</qt>"
+
+#: keysmanager.cpp:1669 keysmanager.cpp:2344
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: keysmanager.cpp:1699
+#, kde-format
+msgid ""
+"<qt>You cannot create a group containing signatures, subkeys or other groups.<"
+"/qt>"
+msgstr "<qt>Imzolar, quyi kalitlar yoki boşqa guruhlarni öz içiga olgan guruh yaratib bölmaydi.</qt>"
+
+#: keysmanager.cpp:1714 kgpgrevokewidget.cpp:52
+#, kde-format
+msgctxt "<Name> (<Email>) ID: <KeyId>"
+msgid "%1 (%2) ID: %3"
+msgstr "%1 (%2) ID: %3"
+
+#: keysmanager.cpp:1719
+#, kde-format
+msgid "Create New Group"
+msgstr "Yangi guruh yaratiş"
+
+#: keysmanager.cpp:1720
+#, kde-format
+msgctxt "Enter the name of the group you are creating now"
+msgid "Enter new group name:"
+msgstr "Yangi guruh nomini kiriting:"
+
+#: keysmanager.cpp:1725
+#, kde-format
+msgid ""
+"Following keys are not valid or not trusted and will not be added to the group"
+":"
+msgstr "Quyidagi kalitlar yaroqsiz yoki işonçli emas va guruhga qöşilmaydi:"
+
+#: keysmanager.cpp:1731
+#, kde-format
+msgid ""
+"<qt>No valid or trusted key was selected. The group <b>%1</b> will not be crea"
+"ted.</qt>"
+msgstr "<qt>Birorta ham yaroqli yoki işonçli kalit tanlanmadi. <b>%1</b> guruhi yaratilmaydi.</qt>"
+
+#: keysmanager.cpp:1743
+#, kde-format
+msgid "Group Properties"
+msgstr "Guruh xususiyatlari"
+
+#: keysmanager.cpp:1779
+#, kde-format
+msgid "You can only sign primary keys. Please check your selection."
+msgstr "Siz faqat asosiy kalitlarni imzolaşingiz mumkin. Iltimos, tanlovingizni tekşiring."
+
+#: keysmanager.cpp:1788
+#, kde-format
+msgid ""
+"<qt>You are about to sign key:<br /><br />%1<br />ID: %2<br />Fingerprint: <br"
+" /><b>%3</b>.<br /><br />You should check the key fingerprint by phoning or me"
+"eting the key owner to be sure that someone is not trying to intercept your co"
+"mmunications.</qt>"
+msgstr "<qt>Siz quyidagi kalitni imzolamoqçisiz:<br /><br />%1<br />ID: %2<br />Barmoq izi: <br /><b>%3</b>.<br /><br />Aloqalaringizni kimdir tutib olişga urinmayotganligiga işonç hosil qiliş uçun kalit egasiga qönğiroq qiliş yoki u bilan uşraşiş orqali kalitning barmoq izini tekşirişingiz kerak.</qt>"
+
+#: keysmanager.cpp:1793
+#, kde-format
+msgid ""
+"<qt>You are about to sign key:<br /><br />%1 (%2)<br />ID: %3<br />Fingerprint"
+": <br /><b>%4</b>.<br /><br />You should check the key fingerprint by phoning "
+"or meeting the key owner to be sure that someone is not trying to intercept yo"
+"ur communications.</qt>"
+msgstr "<qt>Siz quyidagi kalitni imzolamoqçisiz:<br /><br />%1 (%2)<br />ID: %3<br />Barmoq izi: <br /><b>%4</b>.<br /><br />Aloqalaringizni kimdir tutib olişga urinmayotganligiga işonç hosil qiliş uçun kalit egasiga qönğiroq qiliş yoki u bilan uşraşiş orqali kalitning barmoq izini tekşirişingiz kerak.</qt>"
+
+#: keysmanager.cpp:1808 keysmanager.cpp:1892 kgpgfirstassistant.cpp:275
+#: model/keylistproxymodel.cpp:181
+#, kde-format
+msgctxt "Name: ID"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: keysmanager.cpp:1810 keysmanager.cpp:1895 kgpgfirstassistant.cpp:277
+#, kde-format
+msgctxt "Name (Email): ID"
+msgid "%1 (%2): %3"
+msgstr "%1 (%2): %3"
+
+#: keysmanager.cpp:1816
+#, kde-format
+msgid ""
+"<qt>You are about to sign the following keys in one pass.<br/><b>If you have n"
+"ot carefully checked all fingerprints, the security of your communications may"
+" be compromised.</b></qt>"
+msgstr "<qt>Siz quyidagi kalitlarni bir urinişda imzolamoqçisiz.<br/><b>Agar barça barmoq izlarini diqqat bilan tekşirmagan bölsangiz, aloqalaringiz xavfsizligi buzilişi mumkin.</b></qt>"
+
+#: keysmanager.cpp:1858 keysmanager.cpp:2005
+#, kde-format
+msgid "You can only sign user ids and photo ids. Please check your selection."
+msgstr "Siz faqat foydalanuvçi ID lari va foto ID larni imzolaşingiz mumkin. Iltimos, tanlovingizni tekşiring."
+
+#: keysmanager.cpp:1872
+#, kde-format
+msgid ""
+"<qt>You are about to sign user id:<br /><br />%1<br />ID: %2<br />Fingerprint:"
+" <br /><b>%3</b>.<br /><br />You should check the key fingerprint by phoning o"
+"r meeting the key owner to be sure that someone is not trying to intercept you"
+"r communications.</qt>"
+msgstr "<qt>Siz quyidagi foydalanuvçi ID sini imzolamoqçisiz:<br /><br />%1<br />ID: %2<br />Barmoq izi: <br /><b>%3</b>.<br /><br />Aloqalaringizni kimdir tutib olişga urinmayotganligiga işonç hosil qiliş uçun kalit egasiga qönğiroq qiliş yoki u bilan uşraşiş orqali kalitning barmoq izini tekşirişingiz kerak.</qt>"
+
+#: keysmanager.cpp:1876
+#, kde-format
+msgid ""
+"<qt>You are about to sign user id:<br /><br />%1 (%2)<br />ID: %3<br />Fingerp"
+"rint: <br /><b>%4</b>.<br /><br />You should check the key fingerprint by phon"
+"ing or meeting the key owner to be sure that someone is not trying to intercep"
+"t your communications.</qt>"
+msgstr "<qt>Siz quyidagi foydalanuvçi ID sini imzolamoqçisiz:<br /><br />%1 (%2)<br />ID: %3<br />Barmoq izi: <br /><b>%4</b>.<br /><br />Aloqalaringizni kimdir tutib olişga urinmayotganligiga işonç hosil qiliş uçun kalit egasiga qönğiroq qiliş yoki u bilan uşraşiş orqali kalitning barmoq izini tekşirişingiz kerak.</qt>"
+
+#: keysmanager.cpp:1902
+#, kde-format
+msgid ""
+"<qt>You are about to sign the following user ids in one pass.<br/><b>If you ha"
+"ve not carefully checked all fingerprints, the security of your communications"
+" may be compromised.</b></qt>"
+msgstr "<qt>Siz quyidagi foydalanuvçi ID larini bir urinişda imzolamoqçisiz.<br/><b>Agar barça barmoq izlarini diqqat bilan tekşirmagan bölsangiz, aloqalaringiz xavfsizligi buzilişi mumkin.</b></qt>"
+
+#: keysmanager.cpp:1971
+#, kde-format
+msgid "<qt>Bad passphrase, key <b>%1 (%2)</b> not signed.</qt>"
+msgstr "<qt>Parol iborasi notöğri, <b>%1 (%2)</b> kaliti imzolanmadi.</qt>"
+
+#: keysmanager.cpp:1975
+#, kde-format
+msgid "<qt>The key <b>%1 (%2)</b> is already signed.</qt>"
+msgstr "<qt><b>%1 (%2)</b> kaliti allaqaçon imzolangan.</qt>"
+
+#: keysmanager.cpp:1980
+#, kde-format
+msgid ""
+"<qt>Signing key <b>%1</b> with key <b>%2</b> failed.<br />Do you want to try s"
+"igning the key in console mode?</qt>"
+msgstr "<qt><b>%1</b> kalitini <b>%2</b> kaliti bilan imzolaş muvaffaqiyatsiz tugadi.<br />Kalitni konsol rejimida imzolaşga urinib körişni xohlaysizmi?</qt>"
+
+#: keysmanager.cpp:1982
+#, kde-format
+msgctxt "@action:button"
+msgid "Sign"
+msgstr "Imzolaş"
+
+#: keysmanager.cpp:2098
+#, kde-format
+msgid "All signatures for this key are already in your keyring"
+msgid_plural "All signatures for this keys are already in your keyring"
+msgstr[0] "Uşbu kalit uçun barça imzolar allaqaçon kalitlar töplamingizda mavjud"
+msgstr[1] "Uşbu kalitlar uçun barça imzolar allaqaçon kalitlar töplamingizda mavjud"
+
+#: keysmanager.cpp:2185
+#, kde-format
+msgid "Edit key manually to delete a self-signature."
+msgstr "Öz-öziga imzoni öçiriş uçun kalitni qölda tahrirlang."
+
+#: keysmanager.cpp:2189
+#, kde-format
+msgid ""
+"<qt>Are you sure you want to delete signature<br /><b>%1</b><br />from user id"
+" <b>%2</b><br />of key: <b>%3</b>?</qt>"
+msgstr "<qt><b>%1</b> imzosini<br /><b>%3</b> kalitining<br /><b>%2</b> foydalanuvçi ID sidan öçirişni haqiqatan ham xohlaysizmi?</qt>"
+
+#: keysmanager.cpp:2211
+#, kde-format
+msgid "Requested operation was unsuccessful, please edit the key manually."
+msgstr "Söralgan amal muvaffaqiyatsiz tugadi, iltimos, kalitni qölda tahrirlang."
+
+#: keysmanager.cpp:2300
+#, kde-format
+msgid ""
+"<qt>The key you are deleting is a member of the following key group. Do you wa"
+"nt to remove it from this group?</qt>"
+msgid_plural ""
+"<qt>The key you are deleting is a member of the following key groups. Do you w"
+"ant to remove it from these groups?</qt>"
+msgstr[0] "<qt>Öçirayotgan kalitingiz quyidagi kalitlar guruhining a‘zosidir. Uni uşbu guruhdan olib taşlaşni xohlaysizmi?</qt>"
+msgstr[1] "<qt>Öçirayotgan kalitingiz quyidagi kalitlar guruhlarining a‘zosidir. Uni uşbu guruhlardan olib taşlaşni xohlaysizmi?</qt>"
+
+#: keysmanager.cpp:2304 keysmanager.cpp:2318 keysmanager.cpp:2353
+#: keysmanager.cpp:2368 keysmanager.cpp:2371 keysmanager.cpp:2382
+#: keysmanager.cpp:2396 keysmanager.cpp:2437
+#, kde-format
+msgid "Delete key"
+msgstr "Kalitni öçiriş"
+
+#: keysmanager.cpp:2317
+#, kde-format
+msgid ""
+"You are removing the last key from key group %1.<br/>Do you want to delete the"
+" group, too?"
+msgstr "Siz %1 kalitlar guruhidan oxirgi kalitni olib taşlayapsiz.<br/>Guruhni ham öçirişni xohlaysizmi?"
+
+#: keysmanager.cpp:2341
+#, kde-format
+msgid ""
+"<p>Delete <b>secret</b> key pair <b>%1</b>?</p>Deleting this key pair means yo"
+"u will never be able to decrypt files encrypted with this key again."
+msgstr "<p><b>%1</b> <b>maxfiy</b> kalitlar juftligi öçirilsinmi?</p>Uşbu kalitlar juftligini öçiriş bu kalit bilan şifrlangan fayllarni heç qaçon qayta şifrdan çiqara olmasligingizni anglatadi."
+
+#: keysmanager.cpp:2352 keysmanager.cpp:2381
+#, kde-format
+msgid ""
+"Another key delete operation is still in progress.\n"
+"Please wait a moment until this operation is complete."
+msgstr ""
+"Boşqa kalit öçiriş amali hali ham davom etmoqda.\n"
+"Uşbu amal tugallanguniça bir oz kuting."
+
+#: keysmanager.cpp:2368
+#, kde-format
+msgid "Key <b>%1</b> deleted."
+msgstr "<b>%1</b> kaliti öçirildi."
+
+#: keysmanager.cpp:2371
+#, kde-format
+msgid "Deleting key <b>%1</b> failed."
+msgstr "<b>%1</b> kalitini öçiriş muvaffaqiyatsiz tugadi."
+
+#: keysmanager.cpp:2395
+#, kde-format
+msgid "Can not delete key <b>%1</b> while it is edited in terminal."
+msgstr "<b>%1</b> kaliti terminalda tahrirlanayotganda uni öçirib bölmaydi."
+
+#: keysmanager.cpp:2436
+#, kde-format
+msgid ""
+"You have selected items that are not keys. They can not be deleted with this m"
+"enu entry."
+msgstr "Siz kalit bölmağan bandlarni tanladingiz. Ularni uşbu menyu bandi bilan öçirib bölmaydi."
+
+#: keysmanager.cpp:2461
+#, kde-format
+msgid ""
+"<qt>The following are secret key pairs:<br/><b>%1</b><br/>They will not be del"
+"eted.</qt>"
+msgstr "<qt>Quyidagilar maxfiy kalitlar juftliklaridir:<br/><b>%1</b><br/>Ular öçirilmaydi.</qt>"
+
+#: keysmanager.cpp:2471
+#, kde-format
+msgid "<qt><b>Delete the following public key?</b></qt>"
+msgid_plural "<qt><b>Delete the following %1 public keys?</b></qt>"
+msgstr[0] "<qt><b>Quyidagi oçiq kalit öçirilsinmi?</b></qt>"
+msgstr[1] "<qt><b>Quyidagi %1 ta oçiq kalit öçirilsinmi?</b></qt>"
+
+#: keysmanager.cpp:2502 keysmanager.cpp:2578 keysmanager.cpp:2589
+#, kde-format
+msgid "Key Import"
+msgstr "Kalitni import qiliş"
+
+#: keysmanager.cpp:2510
+#, kde-format
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: keysmanager.cpp:2543
+#, kde-format
+msgid ""
+"<qt>The text in the clipboard does not look like a key, but like encrypted tex"
+"t.<br />Do you want to decrypt it first and then try importing it?</qt>"
+msgstr "<qt>Vaqtinçalik xotiradagi matn kalitga emas, balki şifrlangan matnga öxşaydi.<br />Avval uni şifrdan çiqarib, söngra import qilib körişni xohlaysizmi?</qt>"
+
+#: keysmanager.cpp:2545
+#, kde-format
+msgid "Import from Clipboard"
+msgstr "Vaqtinçalik xotiradan import qiliş"
+
+#: keysmanager.cpp:2565
+#, kde-format
+msgid "Importing..."
+msgstr "Import qilinmoqda..."
+
+#: keysmanager.cpp:2577
+#, kde-format
+msgid "Key importing failed. Please see the detailed log for more information."
+msgstr "Kalitni import qiliş muvaffaqiyatsiz tugadi. Qöşimça ma‘lumot oliş uçun batafsil jurnalga qarang."
+
+#: keysmanager.cpp:2630
+#, kde-format
+msgid "KGpg - encryption tool"
+msgstr "KGpg — şifrlaş vositasi"
+
+#: keysmanager.cpp:2653
+#, kde-format
+msgid "Ke&y Manager"
+msgstr "&Kalitlar boşqaruvçisi"
+
+#: keysmanager.cpp:2656
+#, kde-format
+msgid "&Encrypt Clipboard"
+msgstr "Vaqtinçalik xotirani &şifrlaş"
+
+#: keysmanager.cpp:2659
+#, kde-format
+msgid "&Decrypt Clipboard"
+msgstr "Vaqtinçalik xotirani şifrdan &çiqariş"
+
+#: keysmanager.cpp:2662
+#, kde-format
+msgid "&Sign/Verify Clipboard"
+msgstr "Vaqtinçalik xotirani &imzolaş/tekşiriş"
+
+#: keysmanager.cpp:2699 keysmanager.cpp:2798 keysmanager.cpp:2816
+#, kde-format
+msgid "Clipboard is empty."
+msgstr "Vaqtinçalik xotira böş."
+
+#: keysmanager.cpp:2744
+#, kde-format
+msgid "Text successfully encrypted."
+msgstr "Matn muvaffaqiyatli şifrlandi."
+
+#. i18n: ectx: Menu (managekeys)
+#: keysmanager.rc:6
+#, kde-format
+msgid "&Keys"
+msgstr "&Kalitlar"
+
+#. i18n: ectx: Menu (show_details)
+#: keysmanager.rc:30
+#, kde-format
+msgid "&Show Details"
+msgstr "Tafsilotlarni &körsatiş"
+
+#. i18n: ectx: Menu (groups)
+#: keysmanager.rc:42
+#, kde-format
+msgid "&Groups"
+msgstr "&Guruhlar"
+
+#: keytreeview.cpp:157
+#, kde-format
+msgid "<p>Do you want to import file <b>%1</b> into your key ring?</p>"
+msgstr "<p><b>%1</b> faylini kalitlar töplamingizga import qilişni xohlaysizmi?</p>"
+
+#: kgpg.cpp:63
+#, kde-format
+msgid ""
+"GnuPG failed to start.<br />You must fix the GnuPG error first before running "
+"KGpg."
+msgstr "GnuPG ni işga tuşirib bölmadi.<br />KGpg ni işga tuşirişdan oldin avval GnuPG xatosini tuzatişingiz kerak."
+
+#: kgpg.cpp:63
+#, kde-format
+msgid "GnuPG error"
+msgstr "GnuPG xatosi"
+
+#: kgpg.cpp:86
+#, kde-format
+msgid ""
+"<qt>The use of <b>GnuPG Agent</b> is enabled in GnuPG's configuration file (%1"
+").<br />However, the agent does not seem to be running. This could result in p"
+"roblems with signing/decryption.<br />Please disable GnuPG Agent from KGpg set"
+"tings, or fix the agent.</qt>"
+msgstr "<qt>GnuPG sozlamalar faylida (%1) <b>GnuPG agenti</b> dan foydalaniş yoqilgan.<br />Biroq, agent işlamayotganga öxşaydi. Bu imzolaş/şifrdan çiqariş bilan boğliq muammolarga olib kelişi mumkin.<br />Iltimos, KGpg sozlamalaridan GnuPG agentini öçiring yoki agentni tuzating.</qt>"
+
+#: kgpg.cpp:122 kgpg.cpp:129 kgpg.cpp:136 kgpg.cpp:143
+#, kde-format
+msgid "No files given."
+msgstr "Heç qanday fayl berilmagan."
+
+#: kgpg.cpp:133
+#, kde-format
+msgid "Cannot decrypt and show folder."
+msgstr "Jildni şifrdan çiqarib körsatib bölmaydi."
+
+#: kgpg.cpp:140
+#, kde-format
+msgid "Cannot sign folder."
+msgstr "Jildni imzolab bölmaydi."
+
+#: kgpg.cpp:147
+#, kde-format
+msgid "Cannot verify folder."
+msgstr "Jildni tekşirib bölmaydi."
+
+#: kgpg.cpp:150
+#, kde-format
+msgid ""
+"Unable to perform requested operation.\n"
+"Please select only one folder, or several files, but do not mix files and fold"
+"ers."
+msgstr ""
+"Söralgan amalni bajarib bölmadi.\n"
+"Iltimos, faqat bitta jildni yoki bir neçta faylni tanlang, lekin fayllar va jildlarni aralaştirmang."
+
+#: kgpg.cpp:188
+#, kde-format
+msgid "Encrypt file"
+msgstr "Faylni şifrlaş"
+
+#: kgpg.cpp:189
+#, kde-format
+msgid "Start program in system tray only"
+msgstr "Dasturni faqat tizim treyida işga tuşiriş"
+
+#: kgpg.cpp:190
+#, kde-format
+msgid "Open editor"
+msgstr "Muharrirni oçiş"
+
+#: kgpg.cpp:191
+#, kde-format
+msgid "Show encrypted file"
+msgstr "Şifrlangan faylni körsatiş"
+
+#: kgpg.cpp:192 kgpgoptions.cpp:504
+#, kde-format
+msgid "Sign File"
+msgstr "Faylni imzolaş"
+
+#: kgpg.cpp:193
+#, kde-format
+msgid "Verify signature"
+msgstr "Imzoni tekşiriş"
+
+#: kgpg.cpp:194
+#, kde-format
+msgid "File to open"
+msgstr "Oçiladigan fayl"
+
+#: kgpg.h:22
+msgid ""
+"Hi,\n"
+"\n"
+"please find attached the user id '%UIDNAME%' of your key %KEYID% signed by me."
+" This mail is encrypted with that key to make sure you control both the email "
+"address and the key.\n"
+"\n"
+"If you have multiple user ids, I sent the signature for each user id separatel"
+"y to that user id's associated email address. You can import the signatures by"
+" running each through `gpg --import` after you have decrypted them with `gpg -"
+"-decrypt`.\n"
+"\n"
+"If you are using KGpg store the attachment to disk and then import it. Just se"
+"lect `Import Key...` from `Keys` menu and open the file.\n"
+"\n"
+"Note that I did not upload your key to any keyservers. If you want this new si"
+"gnature to be available to others, please upload it yourself. With GnuPG this "
+"can be done using gpg --keyserver subkeys.pgp.net --send-key %KEYID%.\n"
+"\n"
+"With KGpg you can right click on the key once you imported all user ids and ch"
+"oose `Export Public Key...`.\n"
+"\n"
+"If you have any questions, don't hesitate to ask.\n"
+msgstr ""
+"Salom,\n"
+"\n"
+"men tomonimdan imzolangan %KEYID% kalitingizning '%UIDNAME%' foydalanuvçi ID si ilova qilingan. Elektron poçta manzilingizni ham, kalitni ham nazorat qilişingizga işonç hosil qiliş uçun uşbu xat öşa kalit bilan şifrlangan.\n"
+"\n"
+"Agar sizda bir neçta foydalanuvçi ID lari bölsa, har bir foydalanuvçi ID si uçun imzoni alohida-alohida öşa foydalanuvçi ID si bilan boğliq elektron poçta manziliga yubordim. Ularni `gpg --decrypt` bilan şifrdan çiqarganingizdan söng har birini `gpg --import` orqali ötkazib imzolarni import qilişingiz mumkin.\n"
+"\n"
+"Agar siz KGpg dan foydalanayotgan bölsangiz, ilovani diskka saqlang va söngra uni import qiling. Şunçaki `Kalitlar` menyusidan `Kalitni import qiliş...` ni tanlang va faylni oçing.\n"
+"\n"
+"E‘tibor bering, men kalitingizni birorta ham kalitlar serveriga yuklamadim. Agar uşbu yangi imzo boşqalar uçun mavjud bölişini istasangiz, iltimos, uni özingiz yuklang. GnuPG bilan buni gpg --keyserver subkeys.pgp.net --send-key %KEYID% yordamida bajariş mumkin.\n"
+"\n"
+"KGpg bilan barça foydalanuvçi ID larini import qilganingizdan söng kalit ustiga siçqonçaning öng tugmasi bilan bosib, `Oçiq kalitni eksport qiliş...` ni tanlaşingiz mumkin.\n"
+"\n"
+"Agar biror savolingiz bölsa, bemalol sörang.\n"
+
+#. i18n: ectx: label, entry (CustomDecrypt), group (Decryption)
+#: kgpg.kcfg:13
+#, kde-format
+msgid "Custom decryption command."
+msgstr "Şifrdan çiqarişning maxsus buyruği."
+
+#. i18n: ectx: label, entry (CustomEncryptionOptions), group (Encryption)
+#: kgpg.kcfg:19
+#, kde-format
+msgid "Custom encryption options"
+msgstr "Maxsus şifrlaş parametrlari"
+
+#. i18n: ectx: label, entry (AllowCustomEncryptionOptions), group (Encryption)
+#: kgpg.kcfg:22
+#, kde-format
+msgid "Allow custom encryption options"
+msgstr "Maxsus şifrlaş parametrlariga ruxsat beriş"
+
+#. i18n: ectx: label, entry (FileEncryptionKey), group (Encryption)
+#: kgpg.kcfg:26
+#, kde-format
+msgid "File encryption key."
+msgstr "Faylni şifrlaş kaliti."
+
+#. i18n: ectx: label, entry (EncryptFilesTo), group (Encryption)
+#: kgpg.kcfg:29
+#, kde-format
+msgid "Encrypt files"
+msgstr "Fayllarni şifrlaş"
+
+#. i18n: ectx: label, entry (AsciiArmor), group (Encryption)
+#: kgpg.kcfg:33
+#, kde-format
+msgid "Use ASCII armored encryption."
+msgstr "ASCII himoyalangan şifrlaşdan foydalaniş."
+
+#. i18n: ectx: label, entry (AllowUntrustedKeys), group (Encryption)
+#: kgpg.kcfg:37
+#, kde-format
+msgid "Allow encryption with untrusted keys."
+msgstr "Işonçsiz kalitlar bilan şifrlaşga ruxsat beriş."
+
+#. i18n: ectx: label, entry (AllowUntrustedGroupMembers), group (Encryption)
+#: kgpg.kcfg:41
+#, kde-format
+msgid "Allow untrusted keys to become members of key groups."
+msgstr "Işonçsiz kalitlarga kalit guruhlari a‘zosi bölişga ruxsat beriş."
+
+#. i18n: ectx: label, entry (HideUserID), group (Encryption)
+#: kgpg.kcfg:45
+#, kde-format
+msgid "Hide the user ID."
+msgstr "Foydalanuvçi ID sini yaşiriş."
+
+#. i18n: ectx: label, entry (PgpCompatibility), group (Encryption)
+#: kgpg.kcfg:49
+#, kde-format
+msgid "Enable PGP 6 compatibility."
+msgstr "PGP 6 mosligini yoqiş."
+
+#. i18n: ectx: label, entry (PgpExtension), group (Encryption)
+#: kgpg.kcfg:53
+#, kde-format
+msgid "Use *.pgp extension for encrypted files."
+msgstr "Şifrlangan fayllar uçun *.pgp kengaytmasidan foydalaniş."
+
+#. i18n: ectx: label, entry (GpgConfigPath), group (GPG Settings)
+#: kgpg.kcfg:60
+#, kde-format
+msgid "The path of the gpg configuration file."
+msgstr "gpg sozlamalar faylining yöli."
+
+#. i18n: ectx: label, entry (GpgBinaryPath), group (GPG Settings)
+#: kgpg.kcfg:63
+#, kde-format
+msgid "The path of the gpg binary used by KGpg."
+msgstr "KGpg tomonidan işlatiladigan gpg bajariladigan faylining yöli."
+
+#. i18n: ectx: label, entry (FirstRun), group (General Options)
+#: kgpg.kcfg:79
+#, kde-format
+msgid "Is the first time the application runs."
+msgstr "Ilova birinçi marta işga tuşmoqdami."
+
+#. i18n: ectx: label, entry (EditorGeometry), group (General Options)
+#: kgpg.kcfg:83
+#, kde-format
+msgid "The size of the editor window."
+msgstr "Muharrir oynasining ölçami."
+
+#. i18n: ectx: label, entry (ShowTrust), group (General Options)
+#: kgpg.kcfg:86
+#, kde-format
+msgid "Show the trust value in key manager."
+msgstr "Kalitlar boşqaruvçisida işonç qiymatini körsatiş."
+
+#. i18n: ectx: label, entry (ShowExpi), group (General Options)
+#: kgpg.kcfg:90
+#, kde-format
+msgid "Show the expiration value in key manager."
+msgstr "Kalitlar boşqaruvçisida amal qiliş muddati qiymatini körsatiş."
+
+#. i18n: ectx: label, entry (ShowSize), group (General Options)
+#: kgpg.kcfg:94
+#, kde-format
+msgid "Show the size value in key manager."
+msgstr "Kalitlar boşqaruvçisida ölçam qiymatini körsatiş."
+
+#. i18n: ectx: label, entry (ShowCreat), group (General Options)
+#: kgpg.kcfg:98
+#, kde-format
+msgid "Show the creation value in key manager."
+msgstr "Kalitlar boşqaruvçisida yaratiliş qiymatini körsatiş."
+
+#. i18n: ectx: label, entry (ShowSecret), group (General Options)
+#: kgpg.kcfg:102
+#, kde-format
+msgid "Show only secret keys in key manager."
+msgstr "Kalitlar boşqaruvçisida faqat maxfiy kalitlarni körsatiş."
+
+#. i18n: ectx: label, entry (ShowLongKeyId), group (General Options)
+#: kgpg.kcfg:106
+#, kde-format
+msgid "Show long key id in key manager."
+msgstr "Kalitlar boşqaruvçisida uzun kalit ID sini körsatiş."
+
+#. i18n: ectx: label, entry (TrustLevel), group (General Options)
+#: kgpg.kcfg:110
+#, kde-format
+msgid "Show only keys with at least that trust level in key manager."
+msgstr "Kalitlar boşqaruvçisida faqat kamida öşa işonç darajasiga ega kalitlarni körsatiş."
+
+#. i18n: ectx: label, entry (UseMouseSelection), group (User Interface)
+#: kgpg.kcfg:124
+#, kde-format
+msgid "Use the mouse selection instead of the clipboard."
+msgstr "Vaqtinçalik xotira örniga siçqonça tanlovidan foydalaniş."
+
+#. i18n: ectx: label, entry (AutoStart), group (User Interface)
+#: kgpg.kcfg:128 kgpgfirstassistant.cpp:222
+#, kde-format
+msgid "Start KGpg automatically at KDE startup."
+msgstr "KDE işga tuşganda KGpg ni avtomatik işga tuşiriş."
+
+#. i18n: ectx: label, entry (RemoteFileWarn), group (User Interface)
+#: kgpg.kcfg:132
+#, kde-format
+msgid ""
+"Display a warning before creating temporary files during remote file operation"
+"s."
+msgstr "Masofaviy fayl amallari paytida vaqtinçalik fayllarni yaratişdan oldin ogohlantirişni körsatiş."
+
+#. i18n: ectx: label, entry (LeftClick), group (User Interface)
+#: kgpg.kcfg:136
+#, kde-format
+msgid "Choose default left-click behavior"
+msgstr "Standart çap tugma bosilişi xatti-harakatini tanlaş"
+
+#. i18n: ectx: label, entry (EncryptedDropEvent), group (User Interface)
+#: kgpg.kcfg:143
+#, kde-format
+msgid "Handle encrypted drops"
+msgstr "Şifrlangan taşlamalarni qayta işlaş"
+
+#. i18n: ectx: label, entry (UnencryptedDropEvent), group (User Interface)
+#: kgpg.kcfg:151
+#, kde-format
+msgid "Handle unencrypted drops"
+msgstr "Şifrlanmagan taşlamalarni qayta işlaş"
+
+#. i18n: ectx: label, entry (SignMenu), group (User Interface)
+#: kgpg.kcfg:159
+#, kde-format
+msgid "Show the \"sign file\" service menu."
+msgstr "«Faylni imzolaş» xizmat menyusini körsatiş."
+
+#. i18n: ectx: label, entry (DecryptMenu), group (User Interface)
+#: kgpg.kcfg:167
+#, kde-format
+msgid "Show the \"decrypt file\" service menu."
+msgstr "«Faylni şifrdan çiqariş» xizmat menyusini körsatiş."
+
+#. i18n: ectx: label, entry (ShowSystray), group (User Interface)
+#: kgpg.kcfg:176
+#, kde-format
+msgid "Show the systray icon"
+msgstr "Tizim treyi belgisini körsatiş"
+
+#. i18n: ectx: label, entry (RecentFiles), group (User Interface)
+#: kgpg.kcfg:180
+#, kde-format
+msgid "The number of recently opened files shown in the editor menu."
+msgstr "Muharrir menyusida körsatiladigan yaqinda oçilgan fayllar soni."
+
+#. i18n: ectx: label, entry (ColorGood), group (Key Colors)
+#: kgpg.kcfg:187
+#, kde-format
+msgid "Color used for trusted keys."
+msgstr "Işonçli kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (ColorRev), group (Key Colors)
+#: kgpg.kcfg:191
+#, kde-format
+msgid "Color used for revoked keys."
+msgstr "Bekor qilingan kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (ColorUnknown), group (Key Colors)
+#: kgpg.kcfg:195
+#, kde-format
+msgid "Color used for unknown keys."
+msgstr "Noma‘lum kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (ColorBad), group (Key Colors)
+#: kgpg.kcfg:199
+#, kde-format
+msgid "Color used for untrusted keys."
+msgstr "Işonçsiz kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (ColorUltimate), group (Key Colors)
+#: kgpg.kcfg:203
+#, kde-format
+msgid "Color used for ultimately trusted keys."
+msgstr "Mutlaq işonçli kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (ColorMarginal), group (Key Colors)
+#: kgpg.kcfg:207
+#, kde-format
+msgid "Color used for marginally trusted keys."
+msgstr "Qisman işonçli kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (ColorExpired), group (Key Colors)
+#: kgpg.kcfg:211
+#, kde-format
+msgid "Color used for expired keys."
+msgstr "Muddati ötgan kalitlar uçun işlatiladigan rang."
+
+#. i18n: ectx: label, entry (Font), group (Text Font)
+#: kgpg.kcfg:218
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#. i18n: ectx: label, entry (KeyServers), group (Servers)
+#: kgpg.kcfg:241
+#, kde-format
+msgid ""
+"Key servers used by KGpg. The first server in the list is the default server."
+msgstr "KGpg tomonidan işlatiladigan kalitlar serverlari. Röyxatdagi birinçi server standart serverdir."
+
+#. i18n: ectx: label, entry (InfoServers), group (Servers)
+#: kgpg.kcfg:245
+#, kde-format
+msgid ""
+"List of URLs that show details and analysis of the given key. The first server"
+" in the list is the default server."
+msgstr "Berilgan kalitning tafsilotlari va tahlilini körsatuvçi URL manzillar röyxati. Röyxatdagi birinçi server standart serverdir."
+
+#. i18n: ectx: label, entry (UseProxy), group (Key Servers)
+#: kgpg.kcfg:252
+#, kde-format
+msgid "Use HTTP proxy when available."
+msgstr "Mavjud bölganda HTTP proksidan foydalaniş."
+
+#. i18n: ectx: label, entry (EmailTemplate), group (Key Signing)
+#: kgpg.kcfg:259
+#, kde-format
+msgid ""
+"This is the text of the email sent by the \"Sign and Mail User ID\" action."
+msgstr "Bu «Foydalanuvçi ID sini imzolaş va xat yuboriş» amali tomonidan yuboriladigan elektron xat matnidir."
+
+#: kgpgexternalactions.cpp:127
+#, kde-format
+msgid "Cannot create temporary file for folder compression."
+msgstr "Jildni siqiş uçun vaqtinçalik fayl yaratib bölmadi."
+
+#: kgpgexternalactions.cpp:127 kgpgexternalactions.cpp:134
+#, kde-format
+msgid "Temporary File Creation"
+msgstr "Vaqtinçalik fayl yaratiş"
+
+#: kgpgexternalactions.cpp:132
+#, kde-format
+msgid ""
+"<qt>KGpg will now create a temporary archive file:<br /><b>%1</b> to process t"
+"he encryption. The file will be deleted after the encryption is finished.</qt>"
+msgstr "<qt>Şifrlaşni bajariş uçun KGpg endi vaqtinçalik arxiv faylini yaratadi:<br /><b>%1</b>. Şifrlaş tugagandan söng fayl öçiriladi.</qt>"
+
+#: kgpgexternalactions.cpp:148
+#, kde-format
+msgid "Compression method for archive:"
+msgstr "Arxiv uçun siqiş usuli:"
+
+#: kgpgexternalactions.cpp:401
+#, kde-format
+msgid "Decryption of this file failed:"
+msgid_plural "Decryption of these files failed:"
+msgstr[0] "Uşbu faylni şifrdan çiqariş muvaffaqiyatsiz tugadi:"
+msgstr[1] "Uşbu fayllarni şifrdan çiqariş muvaffaqiyatsiz tugadi:"
+
+#: kgpgexternalactions.cpp:425
+#, kde-format
+msgid ""
+"<qt>You have not set a path to your GnuPG config file.<br />This may cause som"
+"e surprising results in KGpg's execution.<br />Would you like to start KGpg's "
+"assistant to fix this problem?</qt>"
+msgstr "<qt>Siz GnuPG sozlamalar fayliga yöl belgilamadingiz.<br />Bu KGpg işida kutilmagan natijalarga olib kelişi mumkin.<br />Uşbu muammoni hal qiliş uçun KGpg yordamçisini işga tuşirişni xohlaysizmi?</qt>"
+
+#: kgpgexternalactions.cpp:427
+#, kde-format
+msgid "Start Assistant"
+msgstr "Yordamçini işga tuşiriş"
+
+#: kgpgexternalactions.cpp:427
+#, kde-format
+msgid "Do Not Start"
+msgstr "Işga tuşirilmasin"
+
+#: kgpgfirstassistant.cpp:34
+#, kde-format
+msgid "KGpg Assistant"
+msgstr "KGpg yordamçisi"
+
+#: kgpgfirstassistant.cpp:58
+#, kde-format
+msgid ""
+"This assistant will first setup some basic configuration options required for "
+"KGpg to work properly. Next, it will allow you to create your own key pair, en"
+"abling you to encrypt your files and emails."
+msgstr "Uşbu yordamçi avval KGpg töğri işlaşi uçun zarur bölgan ba‘zi asosiy sozlama parametrlarini örnatadi. Keyin u sizga fayllaringiz va elektron xatlaringizni şifrlaş imkonini beruvçi öz kalitlar juftligingizni yaratişga ruxsat beradi."
+
+#: kgpgfirstassistant.cpp:66
+#, kde-format
+msgid "Welcome to the KGpg Assistant"
+msgstr "KGpg yordamçisiga xuş kelibsiz"
+
+#: kgpgfirstassistant.cpp:78
+#, kde-format
+msgid "KGpg needs to know which GnuPG binary to use."
+msgstr "KGpg qaysi GnuPG bajariladigan faylidan foydalanişni bilişi kerak."
+
+#: kgpgfirstassistant.cpp:86 kgpgfirstassistant.cpp:126
+#, kde-format
+msgid ""
+"Unless you want to try some unusual settings, just click on the \"next\" butto"
+"n."
+msgstr "Agar biror noodatiy sozlamalarni sinab körmoqçi bölmasangiz, şunçaki «Keyingi» tugmasini bosing."
+
+#: kgpgfirstassistant.cpp:101
+#, kde-format
+msgctxt "search filter name for gpg binary"
+msgid "GnuPG binary"
+msgstr "GnuPG bajariladigan fayli"
+
+#: kgpgfirstassistant.cpp:102
+#, kde-format
+msgid "All files"
+msgstr "Barça fayllar"
+
+#: kgpgfirstassistant.cpp:133
+#, kde-format
+msgid "KGpg needs to know where your GnuPG configuration file is stored."
+msgstr "KGpg GnuPG sozlamalar faylingiz qayerda saqlanişini bilişi kerak."
+
+#: kgpgfirstassistant.cpp:148
+#, kde-format
+msgid "Path to your GnuPG configuration file:"
+msgstr "GnuPG sozlamalar faylingizga yöl:"
+
+#: kgpgfirstassistant.cpp:162
+#, kde-format
+msgid "Configuration File"
+msgstr "Sozlamalar fayli"
+
+#: kgpgfirstassistant.cpp:172
+#, kde-format
+msgid "Your default key:"
+msgstr "Standart kalitingiz:"
+
+#: kgpgfirstassistant.cpp:191
+#, kde-format
+msgid "Default Key"
+msgstr "Standart kalit"
+
+#: kgpgfirstassistant.cpp:212
+#, kde-format
+msgid "Generate new key"
+msgstr "Yangi kalit yaratiş"
+
+#: kgpgfirstassistant.cpp:226
+#, kde-format
+msgid "Done"
+msgstr "Tayyor"
+
+#: kgpgfirstassistant.cpp:240
+#, kde-format
+msgid ""
+"<qt><b>The GnuPG configuration file was not found</b>. Should KGpg try to crea"
+"te a config file ?</qt>"
+msgstr "<qt><b>GnuPG sozlamalar fayli topilmadi</b>. KGpg sozlamalar faylini yaratişga harakat qilsinmi?</qt>"
+
+#: kgpgfirstassistant.cpp:240
+#, kde-format
+msgid "Create Config"
+msgstr "Sozlama yaratiş"
+
+#: kgpgfirstassistant.cpp:240
+#, kde-format
+msgid "Do Not Create"
+msgstr "Yaratilmasin"
+
+#: kgpgfirstassistant.cpp:248
+#, kde-format
+msgid "<qt><b>The GnuPG configuration file was not found</b>.</qt>"
+msgstr "<qt><b>GnuPG sozlamalar fayli topilmadi</b>.</qt>"
+
+#: kgpgfirstassistant.cpp:290
+#, kde-format
+msgid "Your GnuPG binary is: %1"
+msgstr "Sizning GnuPG bajariladigan faylingiz: %1"
+
+#: kgpgfirstassistant.cpp:305 kgpgfirstassistant.cpp:361
+#, kde-format
+msgid "You have GnuPG version: %1"
+msgstr "Sizda GnuPG versiyasi: %1"
+
+#: kgpgfirstassistant.cpp:308
+#, kde-format
+msgid "Your default key is: %1"
+msgstr "Standart kalitingiz: %1"
+
+#: kgpgfirstassistant.cpp:359
+#, kde-format
+msgid ""
+"Your GnuPG version (%1) seems to be too old.<br />Compatibility with versions "
+"before 1.4.0 is no longer guaranteed."
+msgstr "GnuPG versiyangiz (%1) juda eski körinadi.<br />1.4.0 dan oldingi versiyalar bilan moslik endi kafolatlanmaydi."
+
+#: kgpginterface.cpp:269
+#, kde-format
+msgid "An error occurred while scanning your keyring"
+msgstr "Kalitlar töplamingizni skanerlaşda xato yuz berdi"
+
+#: kgpgkeygenerate.cpp:48
+#, kde-format
+msgid "&Expert Mode"
+msgstr "&Ekspert rejimi"
+
+#: kgpgkeygenerate.cpp:49
+#, kde-format
+msgid "Go to Expert Mode"
+msgstr "Ekspert rejimiga ötiş"
+
+#: kgpgkeygenerate.cpp:50
+#, kde-format
+msgid ""
+"If you go to expert mode, you will use the command line to create your key."
+msgstr "Agar ekspert rejimiga ötsangiz, kalitingizni yaratiş uçun buyruq satridan foydalanasiz."
+
+#: kgpgkeygenerate.cpp:57
+#, kde-format
+msgid "1024"
+msgstr "1024"
+
+#: kgpgkeygenerate.cpp:58
+#, kde-format
+msgid "2048"
+msgstr "2048"
+
+#: kgpgkeygenerate.cpp:59
+#, kde-format
+msgid "4096"
+msgstr "4096"
+
+#: kgpgkeygenerate.cpp:90
+#, kde-format
+msgid "You must give a name."
+msgstr "Ism kiritişingiz kerak."
+
+#: kgpgkeygenerate.cpp:96
+#, kde-format
+msgid "The name must have at least 5 characters"
+msgstr "Ism kamida 5 ta belgidan iborat bölişi kerak"
+
+#: kgpgkeygenerate.cpp:102
+#, kde-format
+msgid "The name must not start with a digit"
+msgstr "Ism raqam bilan boşlanmasligi kerak"
+
+#: kgpgkeygenerate.cpp:109
+#, kde-format
+msgid "You are about to create a key with no email address"
+msgstr "Siz elektron poçta manzilisiz kalit yaratmoqçisiz"
+
+#: kgpgkeygenerate.cpp:116
+#, kde-format
+msgid "Email address not valid"
+msgstr "Elektron poçta manzili yaroqsiz"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, kgpgKeyGenerate)
+#: kgpgkeygenerate.ui:14
+#, kde-format
+msgid "Key Generation"
+msgstr "Kalit yaratiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, vgroup)
+#: kgpgkeygenerate.ui:26
+#, kde-format
+msgid "Generate Key Pair"
+msgstr "Kalitlar juftligini yaratiş"
+
+#. i18n: Name of key owner
+#. i18n: ectx: property (text), widget (QLabel, nameLabel)
+#: kgpgkeygenerate.ui:32
+#, kde-format
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, m_kname)
+#: kgpgkeygenerate.ui:42
+#, kde-format
+msgid ""
+"The name must have a length of at least 5 characters and must not begin with a"
+" digit."
+msgstr "Ism uzunligi kamida 5 ta belgi bölişi va raqam bilan boşlanmasligi kerak."
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, m_kname)
+#: kgpgkeygenerate.ui:45
+#, kde-format
+msgid "Real name, at least 5 characters, no leading digits"
+msgstr "Haqiqiy ism, kamida 5 ta belgi, boşida raqamsiz"
+
+#. i18n: Email address of key owner
+#. i18n: ectx: property (text), widget (QLabel, emailLabel)
+#: kgpgkeygenerate.ui:52
+#, kde-format
+msgid "E&mail (optional):"
+msgstr "Elektron &poçta (ixtiyoriy):"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: kgpgkeygenerate.ui:65
+#, kde-format
+msgid "Commen&t (optional):"
+msgstr "&Izoh (ixtiyoriy):"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_expiration)
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: kgpgkeygenerate.ui:78 kgpgKeyInfo.ui:139
+#, kde-format
+msgid "Expiration:"
+msgstr "Amal qiliş muddati:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_keyexp)
+#: kgpgkeygenerate.ui:98
+#, kde-format
+msgctxt "Key will not expire"
+msgid "Never"
+msgstr "Heç qaçon"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_keyexp)
+#: kgpgkeygenerate.ui:103
+#, kde-format
+msgid "Days"
+msgstr "Kunlar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_keyexp)
+#: kgpgkeygenerate.ui:108
+#, kde-format
+msgid "Weeks"
+msgstr "Hafta"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_keyexp)
+#: kgpgkeygenerate.ui:113
+#, kde-format
+msgid "Months"
+msgstr "Oylar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_keyexp)
+#: kgpgkeygenerate.ui:118
+#, kde-format
+msgid "Years"
+msgstr "Yillar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: kgpgkeygenerate.ui:128
+#, kde-format
+msgid "&Key size:"
+msgstr "&Kalit ölçami:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: kgpgkeygenerate.ui:141
+#, kde-format
+msgid "&Algorithm:"
+msgstr "&Algoritm:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_caps)
+#. i18n: ectx: property (title), widget (QGroupBox, capabilities)
+#: kgpgkeygenerate.ui:160 kgpgKeyInfo.ui:223
+#, kde-format
+msgid "Capabilities"
+msgstr "Imkoniyatlar"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, capCert)
+#: kgpgkeygenerate.ui:172
+#, kde-format
+msgid "Certification is automatically enabled for all keys"
+msgstr "Sertifikatlaştiriş barça kalitlar uçun avtomatik yoqilgan"
+
+#. i18n: ectx: property (text), widget (QCheckBox, capCert)
+#: kgpgkeygenerate.ui:175
+#, kde-format
+msgid "Certification"
+msgstr "Sertifikatlaştiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, capAuth)
+#: kgpgkeygenerate.ui:195
+#, kde-format
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, kgpgKeyInfo)
+#: kgpgKeyInfo.ui:14
+#, kde-format
+msgid "Kgpg"
+msgstr "Kgpg"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_id)
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: kgpgKeyInfo.ui:85 newkey.ui:92
+#, kde-format
+msgid "Key ID:"
+msgstr "Kalit ID si:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_comment)
+#: kgpgKeyInfo.ui:102
+#, kde-format
+msgid "Comment:"
+msgstr "Izoh:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_creation)
+#: kgpgKeyInfo.ui:122
+#, kde-format
+msgid "Creation:"
+msgstr "Yaratilgan:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_trust)
+#: kgpgKeyInfo.ui:156
+#, kde-format
+msgid "Trust:"
+msgstr "Işonç:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_owtrust)
+#: kgpgKeyInfo.ui:163
+#, kde-format
+msgid "Owner trust:"
+msgstr "Egasi işonçi:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_algorithm)
+#: kgpgKeyInfo.ui:189
+#, kde-format
+msgid "Algorithm:"
+msgstr "Algoritm:"
+
+#. i18n: ectx: property (text), widget (QLabel, tl_length)
+#: kgpgKeyInfo.ui:206
+#, kde-format
+msgid "Length:"
+msgstr "Uzunligi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gr_photo)
+#: kgpgKeyInfo.ui:284
+#, kde-format
+msgid "Photo"
+msgstr "Photo"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, m_photo)
+#: kgpgKeyInfo.ui:304
+#, kde-format
+msgid ""
+"<qt><b>Photo:</b><p>A photo can be included with a public key for extra securi"
+"ty. The photo can be used as an additional method of authenticating the key. H"
+"owever, it should not be relied upon as the only form of authentication.</p></"
+"qt>"
+msgstr "<qt><b>Foto:</b><p>Qöşimça xavfsizlik uçun oçiq kalitga foto kiritilişi mumkin. Foto kalitni autentifikatsiya qilişning qöşimça usuli sifatida işlatilişi mumkin. Biroq, unga autentifikatsiyaning yagona şakli sifatida tayanmaslik kerak.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, m_photo)
+#: kgpgKeyInfo.ui:313
+#, kde-format
+msgid "No Photo"
+msgstr "Foto yöq"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_disable)
+#: kgpgKeyInfo.ui:350
+#, kde-format
+msgid "Disable key"
+msgstr "Kalitni öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_expirationbtn)
+#: kgpgKeyInfo.ui:357
+#, kde-format
+msgid "Change Expiration"
+msgstr "Amal qiliş muddatini özgartiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_password)
+#: kgpgKeyInfo.ui:364
+#, kde-format
+msgid "Change Passphrase"
+msgstr "Parol iborasini özgartiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gr_fingerprint)
+#: kgpgKeyInfo.ui:390
+#, kde-format
+msgid "Fingerprint"
+msgstr "Barmoq izi"
+
+#: kgpgoptions.cpp:106
+#, kde-format
+msgid "Decryption"
+msgstr "Şifrdan çiqariş"
+
+#: kgpgoptions.cpp:107
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: kgpgoptions.cpp:108
+#, kde-format
+msgid "GnuPG Settings"
+msgstr "GnuPG sozlamalari"
+
+#: kgpgoptions.cpp:109
+#, kde-format
+msgid "Key Servers"
+msgstr "Kalitlar serverlari"
+
+#: kgpgoptions.cpp:110
+#, kde-format
+msgid "Misc"
+msgstr "Har xil"
+
+#: kgpgoptions.cpp:145
+#, kde-format
+msgid "New GnuPG Home Location"
+msgstr "Yangi GnuPG uy joylaşuvi"
+
+#: kgpgoptions.cpp:158
+#, kde-format
+msgid ""
+"No configuration file was found in the selected location.\n"
+"Do you want to create it now?\n"
+"\n"
+"Without a configuration file, neither KGpg nor GnuPG will work properly."
+msgstr ""
+"Tanlangan joylaşuvda heç qanday sozlamalar fayli topilmadi.\n"
+"Uni hozir yaratişni xohlaysizmi?\n"
+"\n"
+"Sozlamalar faylisiz KGpg ham, GnuPG ham töğri işlamaydi."
+
+#: kgpgoptions.cpp:159
+#, kde-format
+msgid "No Configuration File Found"
+msgstr "Sozlamalar fayli topilmadi"
+
+#: kgpgoptions.cpp:160
+#, kde-format
+msgid "Create"
+msgstr "Yaratiş"
+
+#: kgpgoptions.cpp:161
+#, kde-format
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: kgpgoptions.cpp:175
+#, kde-format
+msgid ""
+"Cannot create configuration file. Please check if destination media is mounted"
+" and if you have write access."
+msgstr "Sozlamalar faylini yaratib bölmadi. Iltimos, belgilangan taşuvçi ulanganligini va yoziş huquqingiz borligini tekşiring."
+
+#: kgpgoptions.cpp:198
+#, kde-format
+msgid "Key server URLs may not contain whitespace."
+msgstr "Kalitlar serveri URL manzillarida böş joy bölmasligi kerak."
+
+#: kgpgoptions.cpp:203
+#, kde-format
+msgid "Key server already in the list."
+msgstr "Kalitlar serveri allaqaçon röyxatda mavjud."
+
+#: kgpgoptions.cpp:212
+#, kde-format
+msgid "Add New Key Server"
+msgstr "Yangi kalitlar serverini qöşiş"
+
+#: kgpgoptions.cpp:212
+#, kde-format
+msgid "Server URL:"
+msgstr "Server URL manzili:"
+
+#: kgpgoptions.cpp:465 kgpgoptions.cpp:467
+#, kde-format
+msgctxt "no key available"
+msgid "none"
+msgstr "yöq"
+
+#: kgpgoptions.cpp:487
+#, kde-format
+msgid "Decrypt File"
+msgstr "Faylni şifrdan çiqariş"
+
+#: kgpgrevokewidget.cpp:38
+#, kde-format
+msgid "Create Revocation Certificate"
+msgstr "Bekor qiliş sertifikatini yaratiş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: kgpgrevokewidget.ui:18
+#, kde-format
+msgid "Create revocation certificate for"
+msgstr "Şu uçun bekor qiliş sertifikatini yaratiş:"
+
+#. i18n: ectx: property (text), widget (QLabel, keyID)
+#: kgpgrevokewidget.ui:28
+#, kde-format
+msgid "key id"
+msgstr "kalit ID si"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: kgpgrevokewidget.ui:45
+#, kde-format
+msgid "Reason for revocation:"
+msgstr "Bekor qiliş sababi:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, comboBox1)
+#: kgpgrevokewidget.ui:56
+#, kde-format
+msgid "No Reason"
+msgstr "Sababsiz"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, comboBox1)
+#: kgpgrevokewidget.ui:61
+#, kde-format
+msgid "Key Has Been Compromised"
+msgstr "Kalit xavf ostida qolgan"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, comboBox1)
+#: kgpgrevokewidget.ui:66
+#, kde-format
+msgid "Key is Superseded"
+msgstr "Kalit almaştirilgan"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, comboBox1)
+#: kgpgrevokewidget.ui:71
+#, kde-format
+msgid "Key is No Longer Used"
+msgstr "Kalit endi işlatilmaydi"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: kgpgrevokewidget.ui:81
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbSave)
+#: kgpgrevokewidget.ui:96
+#, kde-format
+msgid "Save certificate:"
+msgstr "Sertifikatni saqlaş:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbPrint)
+#: kgpgrevokewidget.ui:111
+#, kde-format
+msgid "Print certificate"
+msgstr "Sertifikatni çop etiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbImport)
+#: kgpgrevokewidget.ui:121
+#, kde-format
+msgid "Import into keyring"
+msgstr "Kalitlar töplamiga import qiliş"
+
+#: main.cpp:26
+#, kde-kuit-format
+msgctxt "@title"
+msgid "<application>KGpg</application>"
+msgstr "<application>KGpg</application>"
+
+#: main.cpp:28
+#, kde-kuit-format
+msgctxt "@title"
+msgid "KGpg - simple gui for GnuPG"
+msgstr "KGpg — GnuPG uçun oddiy grafik interfeys"
+
+#: main.cpp:30
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "&copy; 2003-2016, The KGpg Developers"
+msgstr "&copy; 2003-2016, KGpg dasturçilari"
+
+#: main.cpp:32
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Rolf Eike Beer"
+msgstr "Rolf Eike Beer"
+
+#: main.cpp:32
+#, kde-format
+msgctxt "@info:credit"
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:33
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Jean-Baptiste Mardelle"
+msgstr "Jean-Baptiste Mardelle"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "@info:credit"
+msgid "Author and former maintainer"
+msgstr "Muallif va sobiq qöllab-quvvatlovçi"
+
+#: main.cpp:34
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Jimmy Gilles"
+msgstr "Jimmy Gilles"
+
+#: main.cpp:35
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Andrius Štikonas"
+msgstr "Andrius Štikonas"
+
+#: main.cpp:35
+#, kde-format
+msgctxt "@info:credit"
+msgid "KF5 port"
+msgstr "KF5 ga ötkazuvçi"
+
+#: model/gpgservermodel.cpp:73
+#, kde-format
+msgctxt "Mark default keyserver in GUI"
+msgid "%1 (Default)"
+msgstr "%1 (Andoza)"
+
+#: model/keylistproxymodel.cpp:176
+#, kde-format
+msgctxt "ID: Name"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: model/keylistproxymodel.cpp:178
+#, kde-format
+msgctxt "ID: Name <Email>"
+msgid "%1: %2 <%3>"
+msgstr "%1: %2 <%3>"
+
+#: model/keylistproxymodel.cpp:183
+#, kde-format
+msgctxt "Name <Email>: ID"
+msgid "%1 <%2>: %3"
+msgstr "%1 <%2>: %3"
+
+#: model/kgpgitemmodel.cpp:179
+#, kde-format
+msgid "Trust: %1<br>Owner Trust: %2"
+msgstr "Işonç: %1<br>Egasi işonçi: %2"
+
+#: model/kgpgitemmodel.cpp:183
+#, kde-format
+msgid "Trust: %1"
+msgstr "Işonç: %1"
+
+#: model/kgpgitemmodel.cpp:280 model/kgpgitemmodel.cpp:283
+#, kde-format
+msgid "1 Key"
+msgid_plural "%1 Keys"
+msgstr[0] "1 ta kalit"
+msgstr[1] "%1 ta kalit"
+
+#: model/kgpgitemmodel.cpp:284
+#, kde-format
+msgid "1 Group"
+msgid_plural "%1 Groups"
+msgstr[0] "1 ta guruh"
+msgstr[1] "%1 ta guruh"
+
+#: model/kgpgitemmodel.cpp:286
+#, kde-format
+msgctxt "%1 = something like 7 keys, %2 = something like 2 groups"
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: model/kgpgitemmodel.cpp:382 model/kgpgsearchresultmodel.cpp:417
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: model/kgpgitemmodel.cpp:383 model/kgpgsearchresultmodel.cpp:419
+#, kde-format
+msgctxt "@title:column Title of a column of emails"
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: model/kgpgitemmodel.cpp:388
+#, kde-format
+msgid "ID"
+msgstr "ID"
+
+#: model/kgpgsearchresultmodel.cpp:146
+#, kde-format
+msgctxt "example: ID abc123xy, 1024-bit RSA key, created Jan 12 2009, revoked"
+msgid "ID %1, %2-bit %3 key, created %4, revoked"
+msgstr "ID %1, %2-bitli %3 kalit, yaratilgan: %4, bekor qilingan"
+
+#: model/kgpgsearchresultmodel.cpp:151
+#, kde-format
+msgctxt "example: ID abc123xy, 1024-bit RSA key, created Jan 12 2009"
+msgid "ID %1, %2-bit %3 key, created %4"
+msgstr "ID %1, %2-bitli %3 kalit, yaratilgan: %4"
+
+#: model/kgpgsearchresultmodel.cpp:284
+#, kde-format
+msgid "One Photo ID"
+msgid_plural "%1 Photo IDs"
+msgstr[0] "Bitta foto ID"
+msgstr[1] "%1 ta foto ID"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
+#: newkey.ui:20
+#, kde-format
+msgid "New Key Created"
+msgstr "Yangi kalit yaratildi"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: newkey.ui:26
+#, kde-format
+msgid "You have successfully created the following key:"
+msgstr "Siz quyidagi kalitni muvaffaqiyatli yaratdingiz:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: newkey.ui:38
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel6)
+#: newkey.ui:116
+#, kde-format
+msgid "Fingerprint:"
+msgstr "Barmoq izi:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, CBdefault)
+#: newkey.ui:137
+#, kde-format
+msgid ""
+"<qt><b>Set as your default key:</b><br />\n"
+"<p>Checking this option sets the newly created key pair as the default key pai"
+"r.</p></qt>"
+msgstr ""
+"<qt><b>Standart kalitingiz sifatida belgilaş:</b><br />\n"
+"<p>Uşbu parametrni belgilaş yangi yaratilgan kalitlar juftligini standart kalitlar juftligi sifatida belgilaydi.</p></qt>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, CBdefault)
+#: newkey.ui:140
+#, kde-format
+msgid "Set as your default key"
+msgstr "Standart kalitingiz sifatida belgilaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
+#: newkey.ui:152
+#, kde-format
+msgid "Revocation Certificate"
+msgstr "Bekor qiliş sertifikati"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: newkey.ui:158
+#, kde-format
+msgid ""
+"It is recommended to save or print a revocation certificate in case your key i"
+"s compromised."
+msgstr "Kalitingiz xavf ostida qolgan taqdirda bekor qiliş sertifikatini saqlaş yoki çop etiş tavsiya etiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, CBsave)
+#: newkey.ui:170
+#, kde-format
+msgid "Save as:"
+msgstr "Şu sifatida saqlaş:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, CBprint)
+#: newkey.ui:186
+#, kde-format
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, validFilterCheckbox)
+#: searchres.ui:48
+#, kde-format
+msgid "Show only valid keys"
+msgstr "Faqat yaroqli kalitlarni körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: searchres.ui:73
+#, kde-format
+msgid "Key to import:"
+msgstr "Import qilinadigan kalit:"
+
+#: selectexpirydate.cpp:23
+#, kde-format
+msgid "Choose New Expiration"
+msgstr "Yangi amal qiliş muddatini tanlang"
+
+#: selectexpirydate.cpp:37
+#, kde-format
+msgctxt "Key has unlimited lifetime"
+msgid "Unlimited"
+msgstr "Çeksiz"
+
+#: selectpublickeydialog.cpp:48 selectpublickeydialog.cpp:266
+#, kde-format
+msgid "&Options"
+msgstr "&Parametrlar"
+
+#: selectpublickeydialog.cpp:61
+#, kde-format
+msgid "Select Public Key"
+msgstr "Oçiq kalitni tanlaş"
+
+#: selectpublickeydialog.cpp:64
+#, kde-format
+msgid "Select Public Key for %1"
+msgstr "%1 uçun oçiq kalitni tanlaş"
+
+#: selectpublickeydialog.cpp:67
+#, kde-format
+msgid "Select Public Key for %2 and one more file"
+msgid_plural "Select Public Key for %2 and %1 more files"
+msgstr[0] "%2 va yana bitta fayl uçun oçiq kalitni tanlaş"
+msgstr[1] "%2 va yana %1 ta fayl uçun oçiq kalitni tanlaş"
+
+#: selectpublickeydialog.cpp:75
+#, kde-format
+msgid "&Search: "
+msgstr "&Qidiriş: "
+
+#: selectpublickeydialog.cpp:92
+#, kde-format
+msgid ""
+"<b>Public keys list</b>: select the key that will be used for encryption."
+msgstr "<b>Oçiq kalitlar röyxati</b>: şifrlaş uçun işlatiladigan kalitni tanlang."
+
+#: selectpublickeydialog.cpp:107
+#, kde-format
+msgid ""
+"<b>ASCII encryption</b>: makes it possible to open the encrypted file/message "
+"in a text editor"
+msgstr "<b>ASCII şifrlaş</b>: şifrlangan faylni/xabarni matn muharririda oçiş imkonini beradi"
+
+#: selectpublickeydialog.cpp:115
+#, kde-format
+msgid ""
+"<b>Allow encryption with untrusted keys</b>: when you import a public key, it "
+"is usually marked as untrusted and you cannot use it unless you sign it in ord"
+"er to make it 'trusted'. Checking this box enables you to use any key, even if"
+" it has not be signed."
+msgstr "<b>Işonçsiz kalitlar bilan şifrlaşga ruxsat beriş</b>: oçiq kalitni import qilganingizda, u odatda işonçsiz deb belgilanadi va uni «işonçli» qiliş uçun imzolamaguningizça undan foydalana olmaysiz. Uşbu katakçani belgilaş hatto imzolanmagan bölsa ham har qanday kalitdan foydalaniş imkonini beradi."
+
+#: selectpublickeydialog.cpp:122
+#, kde-format
+msgid ""
+"<b>Hide user ID</b>: Do not put the keyid into encrypted packets. This option "
+"hides the receiver of the message and is a countermeasure against traffic anal"
+"ysis. It may slow down the decryption process because all available secret key"
+"s are tried."
+msgstr "<b>Foydalanuvçi ID sini yaşiriş</b>: kalit ID sini şifrlangan paketlarga kiritmaslik. Bu parametr xabar qabul qiluvçisini yaşiradi va trafik tahliliga qarşi çora hisoblanadi. Bu şifrdan çiqariş jarayonini sekinlaştirişi mumkin, çunki barça mavjud maxfiy kalitlar sinab köriladi."
+
+#: selectpublickeydialog.cpp:126
+#, kde-format
+msgid "Symmetrical encryption"
+msgstr "Simmetrik şifrlaş"
+
+#: selectpublickeydialog.cpp:128
+#, kde-format
+msgid ""
+"<b>Symmetrical encryption</b>: encryption does not use keys. You just need to "
+"give a password to encrypt/decrypt the file"
+msgstr "<b>Simmetrik şifrlaş</b>: şifrlaş kalitlardan foydalanmaydi. Faylni şifrlaş/şifrdan çiqariş uçun şunçaki parol kiritişingiz kerak"
+
+#: selectpublickeydialog.cpp:142
+#, kde-format
+msgid "Custom option:"
+msgstr "Maxsus parametr:"
+
+#: selectpublickeydialog.cpp:147
+#, kde-format
+msgid ""
+"<b>Custom option</b>: for experienced users only, allows you to enter a gpg co"
+"mmand line option, like: '--armor'"
+msgstr "<b>Maxsus parametr</b>: faqat tajribali foydalanuvçilar uçun, gpg buyruq satri parametrini kiritiş imkonini beradi, masalan: '--armor'"
+
+#: selectsecretkey.cpp:35
+#, kde-format
+msgid "Private Key List"
+msgstr "Maxfiy kalitlar röyxati"
+
+#: selectsecretkey.cpp:49
+#, kde-format
+msgid "Choose secret key for signing:"
+msgstr "Imzolaş uçun maxfiy kalitni tanlang:"
+
+#: selectsecretkey.cpp:64
+#, kde-format
+msgid ""
+"How carefully have you checked that the key really belongs to the person with "
+"whom you wish to communicate:"
+msgid_plural ""
+"How carefully have you checked that the %1 keys really belong to the people wi"
+"th whom you wish to communicate:"
+msgstr[0] "Kalit haqiqatan ham siz muloqot qilmoqçi bölgan şaxsga tegişli ekanligini qançalik diqqat bilan tekşirdingiz:"
+msgstr[1] "%1 ta kalit haqiqatan ham siz muloqot qilmoqçi bölgan odamlarga tegişli ekanligini qançalik diqqat bilan tekşirdingiz:"
+
+#: selectsecretkey.cpp:71
+#, kde-format
+msgid "I Will Not Answer"
+msgstr "Javob bermayman"
+
+#: selectsecretkey.cpp:72
+#, kde-format
+msgid "I Have Not Checked at All"
+msgstr "Umuman tekşirmaganman"
+
+#: selectsecretkey.cpp:73
+#, kde-format
+msgid "I Have Done Casual Checking"
+msgstr "Yuzaki tekşirganman"
+
+#: selectsecretkey.cpp:74
+#, kde-format
+msgid "I Have Done Very Careful Checking"
+msgstr "Juda sinçiklab tekşirganman"
+
+#: selectsecretkey.cpp:79
+#, kde-format
+msgid "Local signature (cannot be exported)"
+msgstr "Mahalliy imzo (eksport qilib bölmaydi)"
+
+#: selectsecretkey.cpp:83
+#, kde-format
+msgid "Do not sign all user id's (open terminal)"
+msgstr "Barça foydalanuvçi ID larini imzolamaslik (terminalni oçiş)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, checkServer)
+#: sourceselect.ui:68
+#, kde-format
+msgid "&Keyserver:"
+msgstr "&Kalitlar serveri:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, keyIds)
+#: sourceselect.ui:81
+#, kde-format
+msgid ""
+"Enter the ids or fingerprints of the keys to import as space separated list."
+msgstr "Import qilinadigan kalitlarning ID larini yoki barmoq izlarini böş joy bilan ajratilgan röyxat sifatida kiriting."
+
+#: transactions/kgpgaddphoto.cpp:38
+#, kde-format
+msgid "This image is very large. Use it anyway?"
+msgstr "Uşbu rasm juda katta. Baribir işlatilsinmi?"
+
+#: transactions/kgpgaddphoto.cpp:38
+#, kde-format
+msgid "Use Anyway"
+msgstr "Baribir işlatiş"
+
+#: transactions/kgpgaddphoto.cpp:38
+#, kde-format
+msgid "Do Not Use"
+msgstr "Işlatmaslik"
+
+#: transactions/kgpgchangepass.cpp:55
+#, kde-format
+msgid "Enter old passphrase for <b>%1</b>"
+msgstr "<b>%1</b> uçun eski parol iborasini kiriting"
+
+#: transactions/kgpgchangepass.cpp:57
+#, kde-format
+msgid ""
+"<qt>Enter new passphrase for <b>%1</b><br />If you forget this passphrase all "
+"your encrypted files and messages will be inaccessible.</qt>"
+msgstr "<qt><b>%1</b> uçun yangi parol iborasini kiriting<br />Agar uşbu parol iborasini unutsangiz, barça şifrlangan fayllaringiz va xabarlaringizga kirib bölmay qoladi.</qt>"
+
+#: transactions/kgpgdecrypt.cpp:110
+#, kde-format
+msgctxt "Status message 'Decrypting <filename>' (operation starts)"
+msgid "Decrypting %1"
+msgstr "%1 şifrdan çiqarilmoqda"
+
+#: transactions/kgpgdecrypt.cpp:113
+#, kde-format
+msgctxt "Status message 'Decrypted <filename>' (operation was completed)"
+msgid "Decrypted %1"
+msgstr "%1 şifrdan çiqarildi"
+
+#: transactions/kgpggeneratekey.cpp:52
+#, kde-format
+msgid "Generating New Key for %1"
+msgstr "%1 uçun yangi kalit yaratilmoqda"
+
+#: transactions/kgpggeneratekey.cpp:125
+#, kde-format
+msgid ""
+"<p><b>Enter passphrase for %1 &lt;%2&gt;</b>:<br />Passphrase should include n"
+"on alphanumeric characters and random sequences.</p>"
+msgstr "<p><b>%1 &lt;%2&gt; uçun parol iborasini kiriting</b>:<br />Parol iborasi harf-raqam bölmağan belgilarni va tasodifiy ketma-ketliklarni öz içiga olişi kerak.</p>"
+
+#: transactions/kgpggeneratekey.cpp:128
+#, kde-format
+msgid ""
+"<p><b>Enter passphrase for %1</b>:<br />Passphrase should include non alphanum"
+"eric characters and random sequences.</p>"
+msgstr "<p><b>%1 uçun parol iborasini kiriting</b>:<br />Parol iborasi harf-raqam bölmağan belgilarni va tasodifiy ketma-ketliklarni öz içiga olişi kerak.</p>"
+
+#: transactions/kgpggeneratekey.cpp:139
+#, kde-format
+msgid "Generating Key"
+msgstr "Kalit yaratilmoqda"
+
+#: transactions/kgpggeneratekey.cpp:152
+#, kde-format
+msgid "Generating prime numbers"
+msgstr "Tub sonlar yaratilmoqda"
+
+#: transactions/kgpggeneratekey.cpp:154
+#, kde-format
+msgid "Generating DSA key"
+msgstr "DSA kaliti yaratilmoqda"
+
+#: transactions/kgpggeneratekey.cpp:156
+#, kde-format
+msgid "Generating ElGamal key"
+msgstr "ElGamal kaliti yaratilmoqda"
+
+#: transactions/kgpggeneratekey.cpp:158
+#, kde-format
+msgid "Waiting for entropy"
+msgstr "Entropiya kutilmoqda"
+
+#: transactions/kgpggeneratekey.cpp:163
+#, kde-format
+msgid ""
+"The entropy pool ran empty. The key generation process is stalled until enough"
+" entropy is present. You can generate entropy e.g. by moving the mouse or typi"
+"ng at the keyboard. The easiest way is by using another application until the "
+"key generation continues."
+msgstr "Entropiya zahirasi tugab qoldi. Yetarli entropiya paydo bölmaguniça kalit yaratiş jarayoni töxtatildi. Masalan, siçqonçani qimirlatiş yoki klaviaturada teriş orqali entropiya yaratişingiz mumkin. Eng oson yöli — kalit yaratiş davom etguniça boşqa ilovadan foydalanişdir."
+
+#: transactions/kgpggeneratekey.cpp:206
+#, kde-format
+msgid "Key %1 generated"
+msgstr "%1 kaliti yaratildi"
+
+#: transactions/kgpggeneraterevoke.cpp:38
+#, kde-format
+msgid "Generating Revocation Certificate for key %1"
+msgstr "%1 kaliti uçun bekor qiliş sertifikati yaratilmoqda"
+
+#: transactions/kgpgimport.cpp:117
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The import result string has an unsupported format in line %1.<nl/>Please see "
+"the detailed log for more information."
+msgstr "Import natijasi satri %1-satrda qöllab-quvvatlanmaydigan formatga ega.<nl/>Qöşimça ma‘lumot oliş uçun batafsil jurnalga qarang."
+
+#: transactions/kgpgimport.cpp:121
+#, kde-format
+msgid "No key imported.<br />Please see the detailed log for more information."
+msgstr "Heç qanday kalit import qilinmadi.<br />Qöşimça ma‘lumot oliş uçun batafsil jurnalga qarang."
+
+#: transactions/kgpgimport.cpp:123
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>%1 key processed.</para>"
+msgid_plural "<para>%1 keys processed.</para>"
+msgstr[0] "<para>%1 ta kalit qayta işlandi.</para>"
+msgstr[1] "<para>%1 ta kalit qayta işlandi.</para>"
+
+#: transactions/kgpgimport.cpp:126
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One key without ID.</para>"
+msgid_plural "<para>%1 keys without ID.</para>"
+msgstr[0] "<para>ID siz bitta kalit.</para>"
+msgstr[1] "<para>ID siz %1 ta kalit.</para>"
+
+#: transactions/kgpgimport.cpp:128
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para><emphasis strong='true'>One key imported:</emphasis></para>"
+msgid_plural ""
+"<para><emphasis strong='true'>%1 keys imported:</emphasis></para>"
+msgstr[0] "<para><emphasis strong='true'>Bitta kalit import qilindi:</emphasis></para>"
+msgstr[1] "<para><emphasis strong='true'>%1 ta kalit import qilindi:</emphasis></para>"
+
+#: transactions/kgpgimport.cpp:130
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One RSA key imported.</para>"
+msgid_plural "<para>%1 RSA keys imported.</para>"
+msgstr[0] "<para>Bitta RSA kaliti import qilindi.</para>"
+msgstr[1] "<para>%1 ta RSA kaliti import qilindi.</para>"
+
+#: transactions/kgpgimport.cpp:132
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One key unchanged.</para>"
+msgid_plural "<para>%1 keys unchanged.</para>"
+msgstr[0] "<para>Bitta kalit özgarmadi.</para>"
+msgstr[1] "<para>%1 ta kalit özgarmadi.</para>"
+
+#: transactions/kgpgimport.cpp:134
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One user ID imported.</para>"
+msgid_plural "<para>%1 user IDs imported.</para>"
+msgstr[0] "<para>Bitta foydalanuvçi ID si import qilindi.</para>"
+msgstr[1] "<para>%1 ta foydalanuvçi ID si import qilindi.</para>"
+
+#: transactions/kgpgimport.cpp:136
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One subkey imported.</para>"
+msgid_plural "<para>%1 subkeys imported.</para>"
+msgstr[0] "<para>Bitta quyi kalit import qilindi.</para>"
+msgstr[1] "<para>%1 ta quyi kalit import qilindi.</para>"
+
+#: transactions/kgpgimport.cpp:138
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One signature imported.</para>"
+msgid_plural "<para>%1 signatures imported.</para>"
+msgstr[0] "<para>Bitta imzo import qilindi.</para>"
+msgstr[1] "<para>%1 ta imzo import qilindi.</para>"
+
+#: transactions/kgpgimport.cpp:140
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One revocation certificate imported.</para>"
+msgid_plural "<para>%1 revocation certificates imported.</para>"
+msgstr[0] "<para>Bitta bekor qiliş sertifikati import qilindi.</para>"
+msgstr[1] "<para>%1 ta bekor qiliş sertifikati import qilindi.</para>"
+
+#: transactions/kgpgimport.cpp:142
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One secret key processed.</para>"
+msgid_plural "<para>%1 secret keys processed.</para>"
+msgstr[0] "<para>Bitta maxfiy kalit qayta işlandi.</para>"
+msgstr[1] "<para>%1 ta maxfiy kalit qayta işlandi.</para>"
+
+#: transactions/kgpgimport.cpp:144
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><emphasis strong='true'>One secret key imported.</emphasis></para>"
+msgid_plural ""
+"<para><emphasis strong='true'>%1 secret keys imported.</emphasis></para>"
+msgstr[0] "<para><emphasis strong='true'>Bitta maxfiy kalit import qilindi.</emphasis></para>"
+msgstr[1] "<para><emphasis strong='true'>%1 ta maxfiy kalit import qilindi.</emphasis></para>"
+
+#: transactions/kgpgimport.cpp:146
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One secret key unchanged.</para>"
+msgid_plural "<para>%1 secret keys unchanged.</para>"
+msgstr[0] "<para>Bitta maxfiy kalit özgarmadi.</para>"
+msgstr[1] "<para>%1 ta maxfiy kalit özgarmadi.</para>"
+
+#: transactions/kgpgimport.cpp:148
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>One secret key not imported.</para>"
+msgid_plural "<para>%1 secret keys not imported.</para>"
+msgstr[0] "<para>Bitta maxfiy kalit import qilinmadi.</para>"
+msgstr[1] "<para>%1 ta maxfiy kalit import qilinmadi.</para>"
+
+#: transactions/kgpgimport.cpp:151
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><emphasis strong='true'>You have imported a secret key.</emphasis><nl/>P"
+"lease note that imported secret keys are not trusted by default.<nl/>To fully "
+"use this secret key for signing and encryption, you must edit the key (double "
+"click on it) and set its trust to Full or Ultimate.</para>"
+msgstr "<para><emphasis strong='true'>Siz maxfiy kalitni import qildingiz.</emphasis><nl/>Iltimos, e‘tibor bering, import qilingan maxfiy kalitlar standart sifatida işonçli emas.<nl/>Uşbu maxfiy kalitdan imzolaş va şifrlaş uçun töliq foydalaniş uçun kalitni tahrirlaşingiz (ustiga ikki marta bosib) va uning işonçini Töliq yoki Mutlaq qilib belgilaşingiz kerak.</para>"
+
+#: transactions/kgpgimport.cpp:175
+#, kde-kuit-format
+msgctxt "@item ID: Name"
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: transactions/kgpgimport.cpp:177
+#, kde-kuit-format
+msgctxt "@item ID: Name <Email>"
+msgid "%1: %2 <email>%3</email>"
+msgstr "%1: %2 <email>%3</email>"
+
+#: transactions/kgpgimport.cpp:221
+#, kde-format
+msgid "New Key"
+msgid_plural "New Keys"
+msgstr[0] "Yangi kalit"
+msgstr[1] "Yangi kalitlar"
+
+#: transactions/kgpgimport.cpp:224
+#, kde-format
+msgid "Key with new User Id"
+msgid_plural "Keys with new User Ids"
+msgstr[0] "Yangi foydalanuvçi ID siga ega kalit"
+msgstr[1] "Yangi foydalanuvçi ID lariga ega kalitlar"
+
+#: transactions/kgpgimport.cpp:227
+#, kde-format
+msgid "Key with new Signatures"
+msgid_plural "Keys with new Signatures"
+msgstr[0] "Yangi imzolarga ega kalit"
+msgstr[1] "Yangi imzolarga ega kalitlar"
+
+#: transactions/kgpgimport.cpp:230
+#, kde-format
+msgid "Key with new Subkeys"
+msgid_plural "Keys with new Subkeys"
+msgstr[0] "Yangi quyi kalitlarga ega kalit"
+msgstr[1] "Yangi quyi kalitlarga ega kalitlar"
+
+#: transactions/kgpgimport.cpp:233
+#, kde-format
+msgid "New Private Key"
+msgid_plural "New Private Keys"
+msgstr[0] "Yangi maxfiy kalit"
+msgstr[1] "Yangi maxfiy kalitlar"
+
+#: transactions/kgpgimport.cpp:249
+#, kde-format
+msgid "Unchanged Key"
+msgid_plural "Unchanged Keys"
+msgstr[0] "Özgarmagan kalit"
+msgstr[1] "Özgarmagan kalitlar"
+
+#: transactions/kgpgkeyservertransaction.cpp:87
+#, kde-format
+msgid "<b>Connecting to the server...</b>"
+msgstr "<b>Serverga ulanilmoqda...</b>"
+
+#: transactions/kgpgkeyservertransaction.cpp:88
+#, kde-format
+msgid "Keyserver"
+msgstr "Kalitlar serveri"
+
+#: transactions/kgpgtransaction.cpp:76 transactions/kgpgtransaction.cpp:268
+#, kde-format
+msgid "Requesting Passphrase"
+msgstr "Parol iborasi söralmoqda"
+
+#: transactions/kgpgtransaction.cpp:199
+#, kde-format
+msgid " or "
+msgstr " yoki "
+
+#: transactions/kgpgtransaction.cpp:281
+#, kde-format
+msgid "Enter passphrase for <b>%1</b>"
+msgstr "<b>%1</b> uçun parol iborasini kiriting"
+
+#: transactions/kgpgtransaction.cpp:295
+#, kde-format
+msgid "<p><b>Bad passphrase</b>. You have 1 try left.</p>"
+msgid_plural "<p><b>Bad passphrase</b>. You have %1 tries left.</p>"
+msgstr[0] "<p><b>Parol iborasi notöğri</b>. Sizda 1 ta uriniş qoldi.</p>"
+msgstr[1] "<p><b>Parol iborasi notöğri</b>. Sizda %1 ta uriniş qoldi.</p>"
+
+#: transactions/kgpgtransactionprivate.cpp:82
+#, kde-format
+msgid "Got Passphrase"
+msgstr "Parol iborasi olindi"
+
+#: transactions/kgpgverify.cpp:86
+#, kde-kuit-format
+msgctxt ""
+"@info first argument is formatted date, second argument is formatted time"
+msgid "<para>The signature was created at %1 %2</para>"
+msgstr "<para>Imzo %1 %2 da yaratilgan</para>"
+
+#: transactions/kgpgverify.cpp:122
+#, kde-kuit-format
+msgctxt "@info Good signature from: NAME , Key ID: HEXID"
+msgid ""
+"<para>Good signature from:<nl/><emphasis strong='true'>%1</emphasis><nl/>Key I"
+"D: %2<nl/></para>"
+msgstr "<para>Töğri imzo:<nl/><emphasis strong='true'>%1</emphasis><nl/>Kalit ID si: %2<nl/></para>"
+
+#: transactions/kgpgverify.cpp:126
+#, kde-kuit-format
+msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
+msgid ""
+"<para>Good signature from:<nl/><emphasis strong='true'>%1 <email>%2</email></e"
+"mphasis><nl/>Key ID: %3</para>"
+msgstr "<para>Töğri imzo:<nl/><emphasis strong='true'>%1 <email>%2</email></emphasis><nl/>Kalit ID si: %3</para>"
+
+#: transactions/kgpgverify.cpp:139
+#, kde-kuit-format
+msgctxt "@info"
+msgid "No signature found."
+msgstr "<para>Heç qanday imzo topilmadi.</para>"
+
+#: transactions/kgpgverify.cpp:156
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Good signature from:<nl/><emphasis strong='true'>%1</emphasis><nl/>Key I"
+"D: %2<nl/></para>"
+msgstr "<para>Töğri imzo:<nl/><emphasis strong='true'>%1</emphasis><nl/>Kalit ID si: %2<nl/></para>"
+
+#: transactions/kgpgverify.cpp:160
+#, kde-kuit-format
+msgctxt "@info Good signature from: NAME <EMAIL>, Key ID: HEXID"
+msgid ""
+"<para>Good signature from:<nl/><emphasis strong='true'>%1 <email>%2</email></e"
+"mphasis><nl/>Key ID: %3<nl/></para>"
+msgstr "<para>Töğri imzo:<nl/><emphasis strong='true'>%1 <email>%2</email></emphasis><nl/>Kalit ID si: %3<nl/></para>"
+
+#: transactions/kgpgverify.cpp:172
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para><emphasis strong='true'>BAD signature</emphasis> from:<nl/> %1<nl/>Key I"
+"D: %2<nl/><nl/><emphasis strong='true'>The file is corrupted</emphasis></para>"
+msgstr "<para><emphasis strong='true'>NOTÖĞRI imzo</emphasis>:<nl/> %1<nl/>Kalit ID si: %2<nl/><nl/><emphasis strong='true'>Fayl buzilgan</emphasis></para>"
+
+#: transactions/kgpgverify.cpp:175
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>The signature is valid, but the key is untrusted</para>"
+msgstr "<para>Imzo yaroqli, lekin kalit işonçsiz</para>"
+
+#: transactions/kgpgverify.cpp:177
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<para>The signature is valid, and the key is ultimately trusted</para>"
+msgstr "<para>Imzo yaroqli va kalit mutlaq işonçli</para>"

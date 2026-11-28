@@ -1,0 +1,132 @@
+# translation of desktop_kdenetwork.po to
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: krfb._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-07 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: krfb/krfb.notifyrc:3 krfb/org.kde.krfb.desktop:123
+msgctxt "Comment"
+msgid "Desktop Sharing"
+msgstr "Iş stolini ulaşiş"
+
+#: krfb/krfb.notifyrc:77
+msgctxt "Name"
+msgid "User Accepts Connection"
+msgstr "Foydalanuvçi ulanişni qabul qildi"
+
+#: krfb/krfb.notifyrc:139
+msgctxt "Comment"
+msgid "User accepts connection"
+msgstr "Foydalanuvçi ulanişni qabul qildi"
+
+#: krfb/krfb.notifyrc:213
+msgctxt "Name"
+msgid "User Refuses Connection"
+msgstr "Foydalanuvçi ulanişni rad etdi"
+
+#: krfb/krfb.notifyrc:275
+msgctxt "Comment"
+msgid "User refuses connection"
+msgstr "Foydalanuvçi ulanişni rad etdi"
+
+#: krfb/krfb.notifyrc:349
+msgctxt "Name"
+msgid "Connection Closed"
+msgstr "Ulaniş yopildi"
+
+#: krfb/krfb.notifyrc:413
+msgctxt "Comment"
+msgid "Connection closed"
+msgstr "Ulaniş yopildi"
+
+#: krfb/krfb.notifyrc:491
+msgctxt "Name"
+msgid "Invalid Password"
+msgstr "Notöğri parol"
+
+#: krfb/krfb.notifyrc:555
+msgctxt "Comment"
+msgid "Invalid password"
+msgstr "Notöğri parol"
+
+#: krfb/krfb.notifyrc:636
+msgctxt "Name"
+msgid "Invalid Password Invitations"
+msgstr "Notöğri parol taklifnomalari"
+
+#: krfb/krfb.notifyrc:698
+msgctxt "Comment"
+msgid "The invited party sent an invalid password. Connection refused."
+msgstr "Taklif qilingan tomon notöğri parol yubordi. Ulaniş rad etildi."
+
+#: krfb/krfb.notifyrc:769
+msgctxt "Name"
+msgid "New Connection on Hold"
+msgstr "Yangi ulaniş kutmoqda"
+
+#: krfb/krfb.notifyrc:830
+msgctxt "Comment"
+msgid "Connection requested, user must accept"
+msgstr "Ulaniş söradi, foydalanuvçi qabul qilişi kerak"
+
+#: krfb/krfb.notifyrc:903
+msgctxt "Name"
+msgid "New Connection Auto Accepted"
+msgstr "Yangi ulaniş avtomatik qabul qilindi"
+
+#: krfb/krfb.notifyrc:964
+msgctxt "Comment"
+msgid "New connection automatically established"
+msgstr "Yangi ulaniş avtomatik örnatildi"
+
+#: krfb/krfb.notifyrc:1037
+msgctxt "Name"
+msgid "Too Many Connections"
+msgstr "Juda köp ulanişlar"
+
+#: krfb/krfb.notifyrc:1098
+msgctxt "Comment"
+msgid "Busy, connection refused"
+msgstr "Band, ulaniş rad etildi"
+
+#: krfb/krfb.notifyrc:1174
+msgctxt "Name"
+msgid "Unexpected Connection"
+msgstr "Kutilmagan ulaniş"
+
+#: krfb/krfb.notifyrc:1236
+msgctxt "Comment"
+msgid "Received unexpected connection, abort"
+msgstr "Kutilmagan ulaniş qabul qilindi, bekor qilindi"
+
+#: krfb/org.kde.krfb.desktop:9
+msgctxt "Name"
+msgid "Krfb"
+msgstr "Krfb"
+
+#: krfb/org.kde.krfb.desktop:78
+msgctxt "GenericName"
+msgid "Desktop Sharing (VNC)"
+msgstr "Iş stolini ulaşiş (VNC)"
+
+#: krfb/org.kde.krfb.virtualmonitor.desktop.cmake:7
+msgctxt "Name"
+msgid "KRFBs Virtual Monitor"
+msgstr "KRFB virtual monitori"
+
+#: krfb/org.kde.krfb.virtualmonitor.desktop.cmake:50
+msgctxt "Comment"
+msgid "Remote Virtual Monitor"
+msgstr "Masofaviy virtual monitor"

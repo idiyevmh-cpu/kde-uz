@@ -1,0 +1,142 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Nothing selected for backup - Zaxiralaş uçun heç narsa tanlanmagan
+The target dir '%1' is not valid - «%1» maqsadli katalogi yaroqsiz
+The target dir '%1' must be a local file system dir and no remote URL - «%1» maqsadli katalogi masofaviy URL emas, mahalliy fayl tizimi katalogi bölişi kerak
+The target directory '%1' does not exist.\n\nShall I create it? - «%1» maqsadli katalogi mavjud emas.\n\nUni yarataymi?
+Create Directory - Katalog yaratış
+Create - Yaratış
+Could not create the target directory '%1'.\nThe operating system reports: %2 - «%1» maqsadli katalogini yaratib bölmadi.\nOperatsion tizim xabari: %2
+The target dir does not exist - Maqsadli katalog mavjud emas
+...reducing number of kept archives to max. %1 - ...saqlanadigan arxivlar soni köpi bilan %1 tagaça kamaytirilmoqda
+...deleting %1 - ...%1 öçirilmoqda
+fetching directory listing of target failed. Can not reduce kept archives. - maqsadli katalog röyxatini olib bölmadi. Saqlanadigan arxivlarni kamaytirib bölmaydi.
+Could not write backup timestamps into profile %1: %2 - %1 profiliga zaxira vaqt belgilarini yozib bölmadi: %2
+-- Filtered Files: %1 - -- Filtrlangan fayllar: %1
+!! Backup finished <b>but files were skipped</b> !! - !! Zaxiralaş tugadi, <b>lekin fayllar ötkazib yuborildi</b> !!
+-- Backup successfully finished -- - -- Zaxiralaş muvaffaqiyatli tugadi --
+The backup has finished but files were skipped.\nWhat do you want to do now? - Zaxiralaş tugadi, lekin baʼzi fayllar ötkazib yuborildi.\nEndi nima qilişni xohlaysiz?
+The backup has finished successfully.\nWhat do you want to do now? - Zaxiralaş muvaffaqiyatli yakunlandi.\nEndi nima qilişni xohlaysiz?
+Totals: Files: %1, Size: %2, Duration: %3 - Jami: Fayllar: %1, Hajmi: %2, Davomiyligi: %3
+...Backup aborted! - ...Zaxiralaş töxtatildi!
+Backup cancelled - Zaxiralaş bekor qilindi
+...finished slice %1 - ...%1-qism tugadi
+...uploading archive %1 to %2 - ...%1 arxivi %2 ga yuklanmoqda
+How shall we proceed with the upload? - Yuklaşni qanday davom ettiramiz?
+Upload Failed - Yuklaş amalga oşmadi
+Retry - Qayta uriniş
+Change Target - Maqsadni özgartiriş
+The script '%1' could not be started. - «%1» skriptini işga tuşirib bölmadi.
+The medium is full. Please insert medium Nr. %1 - Taşuvçi töla. Iltimos, №%1 taşuvçini joylaștiring
+The file '%1' can not be opened for writing. - «%1» faylini yoziş uçun oçib bölmaydi.
+The file '%1' can not be opened for writing.\n\nDo you want to retry? - «%1» faylini yoziş uçun oçib bölmaydi.\n\nQayta urinib körişni xohlaysizmi?
+Open File - Faylni oçiş
+Retry - Qayta uriniş
+Could not write to archive. Maybe the medium is full. - Arxivga yozib bölmadi. Ehtimol, taşuvçi tölgandir.
+Could not write to archive.\nThe operating system reports: %1 - Arxivga yozib bölmadi.\nOperatsion tizim xabari: %1
+...skipping filtered directory %1 - ...filtrlangan %1 katalogi ötkazib yuborilmoqda
+Could not get information of directory: %1\nThe operating system reports: %2 - %1 katalogi haqida maʼlumot olib bölmadi\nOperatsion tizim xabari: %2
+Directory '%1' is not readable. Skipping. - «%1» katalogini öqib bölmaydi. Ötkazib yuborilmoqda.
+Could not get information of file: %1\nThe operating system reports: %2 - %1 fayli haqida maʼlumot olib bölmadi\nOperatsion tizim xabari: %2
+Can not archive file type 'socket': %1\n - «socket» turidagi faylni arxivlab bölmaydi: %1\n
+Could not read from file '%1'\nThe operating system reports: %2 - «%1» faylidan öqib bölmadi\nOperatsion tizim xabari: %2
+Could not open file '%1' for reading. - «%1» faylini öqiş uçun oçib bölmadi.
+...archiving file %1 - ...%1 fayli arxivlanmoqda
+Could not read file: %1\nThe operating system reports: %2 - Faylni öqib bölmadi: %1\nOperatsion tizim xabari: %2
+Could not create temporary file for compressing: %1\nThe operating system reports: %2 - Siqiş uçun vaqtinçalık fayl yaratib bölmadi: %1\nOperatsion tizim xabari: %2
+Could not write to temporary file. Use the TMPDIR env-var to change the temporary directory used - Vaqtinçalık faylga yozib bölmadi. İşlatiladigan vaqtinçalık katalogni özgartiriş uçun TMPDIR muhit özgaruvçisidan foydalaning
+...compressing file %1 - ...%1 fayli siqilmoqda
+WARNING: - OGOHLANTIRIŞ:
+&File - &Fayl
+&Settings - &Sozlamalar
+KBackup - KBackup
+An easy to use backup program - Foydalanişga qulay zaxira nusxalaş dasturi
+(c) 2006 - 2018 Martin Koller - (c) 2006 - 2018 Martin Koller
+Martin Koller - Martin Koller
+Developer - İşlab çiqaruvçi
+Start with given profile. - Berilgan profil bilan boşlaş.
+Script to run after finishing one archive slice. - Bitta arxiv qismi tugagandan söng işga tuşiriladigan skript.
+Automatically run the backup with the given profile and terminate when done. - Berilgan profil bilan zaxiralaşni avtomatik işga tuşiriş va tugagandan söng yakunlaş.
+Automatically run the backup with the given profile in the background (without showing a window) and terminate when done. - Berilgan profil bilan zaxiralaşni fonda (oynani körsatmasdan) avtomatik işga tuşiriş va tugagandan söng yakunlaş.
+In autobg mode be verbose and print every single filename during backup. - autobg rejimida batafsil böliş va zaxiralaş paytida har bir fayl nomini çop etiş.
+In auto/autobg mode force the backup to be a full backup instead of acting on the profile settings. - auto/autobg rejimida profil sozlamalariga amal qiliş örniga zaxiralaşni töliq zaxira sifatida majburiy bajariş.
+Could not open profile '%1' for reading: %2 - «%1» profilini öqiş uçun oçib bölmadi: %2
+Incremental Backup - Inkremental zaxira
+Full Backup - Töliq zaxira
+unlimited - çeklanmagan
+Start Backup - Zaxiralaşni boşlaş
+Cancel Backup - Zaxiralaşni bekor qiliş
+Next Backup: - Keyingi zaxira:
+TextLabel - MatnYorliği
+Force Full Backup - Töliq zaxiralaşga majburlaş
+Target - Maqsad
+Folder: - Jild:
+Medium: - Taşuvçi:
+1 - 1
+Size: - Hajmi:
+0 MB - 0 MB
+Totals - Jami
+Files: - Fayllar:
+0 - 0
+MB - MB
+Duration: - Davomiyligi:
+00:00:00 - 00:00:00
+Warnings: - Ogohlantirişlar:
+Progress: - Jarayon:
+New Profile - Yangi profil
+Load Profile... - Profilni yuklaş...
+Save Profile - Profilni saqlaş
+Save Profile As... - Profilni boşqa nom bilan saqlaş...
+Profile Settings... - Profil sozlamalari...
+Enable All Messages - Barça xabarlarni yoqiş
+Dock in System Tray - Tizim treyiga joylaştiriş
+Show Hidden Files - Yaşirin fayllarni körsatiş
+There is a backup in progress. Do you want to abort it? - Zaxiralaş jarayoni ketmoqda. Uni töxtatişni xohlaysizmi?
+Backup in Progress - Zaxiralaş jarayonda
+Abort - Töxtatiş
+Select Profile - Profilni tanlaş
+KBackup Profile (*.kbp) - KBackup profili (*.kbp)
+Open failed - Oçiş amalga oşmadi
+The profile '%1' does already exist.\nDo you want to overwrite it? - «%1» profili allaqaçon mavjud.\nUning ustidan yozişni xohlaysizmi?
+Profile exists - Profil mavjud
+Could not open profile '%1' for writing: %2 - «%1» profilini yoziş uçun oçib bölmadi: %2
+Files: %1 Size: %2 MB\n%3 - Fayllar: %1 Hajmi: %2 MB\n%3
+Name - Nomi
+Size - Hajmi
+Last Modified - Oxirgi özgartirilgan
+Open With - Bilan oçiş
+Delete File - Faylni öçiriş
+Properties... - Xususiyatlar...
+Do you really want to delete '%1'? - Haqiqatan ham «%1» ni öçirişni xohlaysizmi?
+Delete - Öçiriş
+Could not delete directory '%1'. - «%1» katalogini öçirib bölmadi.
+Could not delete file '%1'.\nReason: %2 - «%1» faylini öçirib bölmadi.\nSabab: %2
+Other Application... - Boşqa ilova...
+File Manager - Fayl menejeri
+650 MB CD - 650 MB CD
+700 MB CD - 700 MB CD
+4.7 GB DVD - 4.7 GB DVD
+8.5 GB DVD - 8.5 GB DVD
+9.4 GB DVD - 9.4 GB DVD
+17.1 GB DVD - 17.1 GB DVD
+custom - maxsus
+Profile Settings - Profil sozlamalari
+Uncheck if you want to avoid a confirmation dialog to change the medium when a slice was finished - Agar qism tugaganda taşuvçini almaştirişni tasdiqlaş muloqot oynasidan qoçişni istasangiz, belgini olib taşlang
+Target needs media change - Maqsad taşuvçini almaştirişni talab qiladi
+Exclude Paths Filter: - Istisno qilinadigan yöllar filtri:
+Number of full backups to keep - Saqlanadigan töliq zaxiralar soni
+How many full backups shall be kept in the target directory before older ones will be deleted - Eskilari öçirilişidan oldin maqsadli katalogda neçta töliq zaxira saqlanişi kerak
+Full Backup Interval - Töliq zaxira oraliği
+How often shall a full backup, instead of an incremental one, be done - Inkremental zaxira örniga töliq zaxira qançalik tez-tez bajarilişi kerak
+Every Day - Har kuni
+ days -  kun
+Archive Prefix: - Arxiv prefiksi:
+Defines wildcards for filenames which will be ignored for backup, separated by a space. E.g.: "*.ogg *.wav" - Zaxiralaşda eʼtiborsiz qoldiriladigan fayl nomlari uçun böş joy bilan ajratilgan şablonlarni belgilaydi. Masalan: «*.ogg *.wav»
+Maximum Archive Size: - Maksimal arxiv hajmi:
+ MB -  MB
+Exclude Filename Filter: - Istisno qilinadigan fayl nomi filtri:
+<html><head/><body><p>Defines a list of absolute path patterns which are used to filter complete directories,<br/>e.g. /home/*/.mozilla/*/Cache</p></body></html> - <html><head/><body><p>Butun kataloglarni filtrlaş uçun işlatiladigan mutlaq yöl naqşlari röyxatini belgilaydi,<br/>masalan, /home/*/.mozilla/*/Cache</p></body></html>
+Uncheck if you want to avoid compressing files at all - Agar fayllarni umuman siqmaslikni istasangiz, belgini olib taşlang
+Compress Files - Fayllarni siqiş
+backup - zaxira

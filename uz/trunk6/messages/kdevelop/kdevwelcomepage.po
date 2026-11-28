@@ -1,0 +1,131 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevwelcomepage\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: welcomepageview.cpp:50
+#, kde-format
+msgid ""
+"<br/>\n"
+"<h3>Note for Windows users</h3>\n"
+"<p>Note that KDevelop does NOT ship a C/C++ compiler on Windows!</p>\n"
+"<p>You need to install either GCC via MinGW or install a recent version of the"
+" Microsoft Visual Studio IDE and make sure the environment is setup correctly "
+"<i>before</i> starting KDevelop.</p>\n"
+"<p>If you need further assistance, please check out the <a href=\"https://user"
+"base.kde.org/KDevelop4/Manual/WindowsSetup\">KDevelop under Windows instructio"
+"ns.</a></p>"
+msgstr ""
+"<br/>\n<h3>Windows foydalanuvçilari uçun eslatma</h3>\n<p>Eʼtibor bering, KDev"
+"elop Windows'da C/C++ kompilyatori bilan birga kelmaydi!</p>\n<p>KDevelop'ni i"
+"şga tuşirişdan <i>oldin</i> MinGW orqali GCC yoki Microsoft Visual Studio IDE "
+"ning sönggi versiyasini örnatişingiz va muhit töğri sozlanganligiga işonç hosi"
+"l qilişingiz kerak.</p>\n<p>Agar qöşimça yordam kerak bölsa, <a href=\"https:/"
+"/userbase.kde.org/KDevelop4/Manual/WindowsSetup\">Windows'da KDevelop yöriqnom"
+"alarini</a> körib çiqing.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, appNameLabel)
+#: welcomepageview.ui:55
+#, kde-format
+msgid "KDevelop"
+msgstr "KDevelop"
+
+#. i18n: ectx: property (text), widget (KTitleWidget, helpSectionTitle)
+#: welcomepageview.ui:82
+#, kde-format
+msgid "Need Help?"
+msgstr "Yordam kerakmi?"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, homepageLinkLabel)
+#: welcomepageview.ui:94
+#, kde-format
+msgid "KDevelop.org"
+msgstr "KDevelop.org"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, learnAboutLinkLabel)
+#: welcomepageview.ui:104
+#, kde-format
+msgid "Learn about KDevelop"
+msgstr "KDevelop haqida bilib oliş"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, joinTeamLinkLabel)
+#: welcomepageview.ui:114
+#, kde-format
+msgid "Join KDevelop's team!"
+msgstr "KDevelop jamoasiga qöşiling!"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, handbookLinkLabel)
+#: welcomepageview.ui:124
+#, kde-format
+msgid "Handbook"
+msgstr "Qöllanma"
+
+#. i18n: ectx: property (text), widget (QPushButton, newProjectButton)
+#: welcomepageview.ui:169
+#, kde-format
+msgid "New Project"
+msgstr "Yangi loyiha"
+
+#. i18n: ectx: property (text), widget (QPushButton, openProjectButton)
+#: welcomepageview.ui:179
+#, kde-format
+msgid "Open Project"
+msgstr "Loyihani oçiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, fetchProjectButton)
+#: welcomepageview.ui:189
+#, kde-format
+msgid "Fetch Project"
+msgstr "Loyihani oliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, recentProjectsButton)
+#: welcomepageview.ui:199
+#, kde-format
+msgid "Recent Projects"
+msgstr "Sönggi loyihalar"
+
+#. i18n: ectx: property (text), widget (KTitleWidget, titleWidget)
+#: welcomepageview.ui:246
+#, kde-format
+msgid "Sessions"
+msgstr "Seanslar"
+
+#. i18n: ectx: property (text), widget (QLabel, welcomeText)
+#: welcomepageview.ui:290
+#, kde-format
+msgid ""
+"<h3>Welcome to KDevelop!</h3>\n"
+"<p>You can start working on a project by opening an existing or creating a new"
+" one via the above buttons.</p>\n"
+"<p>If you need help, please check out the <a href=\"https://userbase.kde.org/K"
+"Develop\">User Manual.</a></p>"
+msgstr ""
+"<h3>KDevelop'ga xuş kelibsiz!</h3>\n<p>Yuqoridagi tugmalar orqali mavjud loyih"
+"ani oçib yoki yangisini yaratib işni boşlaşingiz mumkin.</p>\n<p>Agar yordam k"
+"erak bölsa, <a href=\"https://userbase.kde.org/KDevelop\">Foydalanuvçi qöllanm"
+"asini</a> körib çiqing.</p>"

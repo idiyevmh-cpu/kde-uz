@@ -1,0 +1,76 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: curconvd\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: converter.cpp:37
+#, kde-format
+msgid "curconvd: waiting for D-Bus requests"
+msgstr "curconvd: D-Bus sörovlari kutilmoqda"
+
+#: converter.cpp:46
+#, kde-format
+msgid "curconvd: stopped waiting for D-Bus requests"
+msgstr "curconvd: D-Bus sörovlarini kutiş töxtatildi"
+
+#: main.cpp:29
+#, kde-format
+msgid "CurConvD"
+msgstr "CurConvD"
+
+#: main.cpp:29
+#, kde-format
+msgid "A currency converter daemon"
+msgstr "Valyuta konvertori xizmati"
+
+#: main.cpp:30
+#, kde-format
+msgid "(c) 2006-2022, the curconvd developers"
+msgstr "(c) 2006-2022, curconvd dasturçilari"
+
+#: main.cpp:30
+#, kde-format
+msgid ""
+"A program by Éric Bischoff <bischoff@kde.org>\n"
+"\n"
+"Time Genie exchange rates courtesy of <a href='http://www.timegenie.com/' titl"
+"e='foreign exchange rates courtesy of Time Genie'>Time Genie</a>\n"
+msgstr ""
+"Éric Bischoff <bischoff@kde.org> dasturi\n\nTime Genie valyuta kurslari <a hre"
+"f='http://www.timegenie.com/' title='Time Genie valyuta kurslari'>Time Genie</"
+"a> tomonidan taqdim etilgan\n"
+
+#: main.cpp:32
+#, kde-format
+msgid "Éric Bischoff"
+msgstr "Éric Bischoff"
+
+#: main.cpp:32
+#, kde-format
+msgid "Design and implementation"
+msgstr "Dizayn va amalga oşiriş"

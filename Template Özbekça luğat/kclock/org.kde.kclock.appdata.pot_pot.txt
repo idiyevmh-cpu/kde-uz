@@ -1,0 +1,36 @@
+Source text - Tarjima text
+Clock - Soat
+Keep time and set alarms - Vaqtni kuzating va budilniklar örnating
+A universal clock application for desktop and mobile. Clock includes a stopwatch and a world clock, and allows you to set multiple alarms and timers. - İş stoli va mobil qurilmalar uçun universal soat ilovasi. Soat sekundomer va dunyo soatini öz içiga oladi hamda bir neçta budilnik va taymerlarni örnatiş imkonini beradi.
+It contains alarm, timer, stopwatch and timezone functionalities. Alarms and timers are able to wake the device from suspend on Plasma. - Unda budilnik, taymer, sekundomer va vaqt mintaqasi funksiyalari mavjud. Budilniklar va taymerlar Plasma da qurilmani uyqu rejimidan uyğota oladi.
+Mobile view - Mobil köriniş
+Desktop view - İş stoli körinişi
+Timers page - Taymerlar sahifasi
+Timer page - Taymer sahifasi
+Stopwatch page - Sekundomer sahifasi
+Alarms page - Budilniklar sahifasi
+New features and bugfixes in this release: - Uşbu çiqarişdagi yangi imkoniyatlar va xato tuzatişlari:
+Fixed timer add one minute button. - Taymerga bir daqiqa qöşiş tugmasi tuzatildi.
+Switched to tab bar based sidebar (similar to bottom navigation bar). - Varaqlar paneliga asoslangan yon panelga ötildi (pastki navigatsiya paneliga öxşaş).
+Support for background daemon when using flatpak - Flatpak işlatilganda fon demoni uçun qöllab-quvvatlaş
+Fix excessive log generation on non-Plasma system - Plasma bölmagan tizimda ortiqça jurnal yaratilişini tuzatiş
+Fix \"Clock daemon not found\" popup message - \"Soat demoni topilmadi\" qalqib çiquvçi xabarini tuzatiş
+Various bugfixes and user interface improvements - Turli xato tuzatişlari va foydalanuvçi interfeysini yaxşilaşlar
+Add a sound picker component for listing alarm sounds - Budilnik tovuşlarini röyxatga oliş uçun tovuş tanlagiç komponentini qöşiş
+Start snooze only after button is pressed - Keyinga qoldirişni faqat tugma bosilgandan keyin boşlaş
+Fix alarms not working on PinePhone - PinePhone da budilniklar işlamasligini tuzatiş
+Changes: - Özgarişlar:
+Kirigami's bottom navigation bar component is now used for mobile - Mobil uçun endi Kirigami ning pastki navigatsiya paneli komponenti işlatilmoqda
+A Plasma style sidebar is now used on desktop - İş stolida endi Plasma uslubidagi yon panel işlatilmoqda
+The system tray item now only shows when alarms are pending - Tizim patnisi elementi endi faqat kutilayotgan budilniklar mavjud bölganda körsatiladi
+The daemon automatically stops if no alarms and timers are pending - Agar kutilayotgan budilniklar va taymerlar bölmasa, demon avtomatik ravişda töxtaydi
+Action bars are now used on the timer and alarms forms page - Taymer va budilniklar şakllari sahifasida endi amal panellari işlatilmoqda
+The settings button has been moved to the top actions bar - Moslamalar tugmasi yuqori amallar paneliga köçirildi
+Watch DBus for PowerDevil, so wake from suspend always works if PowerDevil is found - PowerDevil uçun DBus ni kuzatiş, şunda agar PowerDevil topilsa uyqudan uyğoniş doim işlaydi
+Use consistent dialog style on the settings page - Moslamalar sahifasida izçil muloqot oynasi uslubidan foydalaniş
+After editing an alarm, the alarm now automatically is activated - Budilnik tahrirlangandan söng endi u avtomatik ravişda faollaştiriladi
+New features and bugfixes: - Yangi imkoniyatlar va xato tuzatişlari:
+Added the ability to set timer presets - Taymer andozalarini belgilaş imkoniyati qöşildi
+Added ability to increase timer duration by 1m as timer is running - Taymer işlayotgan vaqtda uning davomiyligini 1 daqiqaga oşiriş imkoniyati qöşildi
+Fixed multiple alarm sounds and notifications being played for one alarm - Bitta budilnik uçun bir neçta budilnik tovuşlari va bildirişnomalari ijro etilişi tuzatildi
+Fixed errors that prevented the application from working in a Flatpak - İlovaning Flatpak da işlaşiga tösqinlik qilgan xatolar tuzatildi

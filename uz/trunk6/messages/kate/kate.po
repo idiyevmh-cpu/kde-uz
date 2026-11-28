@@ -1,0 +1,3231 @@
+# translation of kate.po to
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kate\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:07+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
+
+#: kate/main.cpp:120
+#, kde-format
+msgid "Kate"
+msgstr "Kate"
+
+#: kate/main.cpp:122
+#, kde-format
+msgid "Kate - Advanced Text Editor"
+msgstr "Kate - Ilğor matn tahrirçisi"
+
+#: kate/main.cpp:124 kwrite/main.cpp:51
+#, kde-format
+msgid "(c) 2000-2024 The Kate Authors"
+msgstr "(c) 2000-2024 Kate mualliflari"
+
+#: kate/main.cpp:170 lib/autotests/kate_view_mgmt_test2.cpp:300
+#: lib/autotests/kate_view_mgmt_test2.cpp:602
+#: lib/autotests/kate_view_mgmt_test2.cpp:638
+#, kde-format
+msgid "Start Kate with a given session."
+msgstr "Kate dasturini körsatilgan seans bilan işga tuşiriş."
+
+#: kate/main.cpp:171 lib/autotests/kate_view_mgmt_test2.cpp:301
+#: lib/autotests/kate_view_mgmt_test2.cpp:603
+#: lib/autotests/kate_view_mgmt_test2.cpp:639
+#, kde-format
+msgid "session"
+msgstr "seans"
+
+#: kate/main.cpp:176
+#, kde-format
+msgid "Start Kate with a new anonymous session, implies '-n'."
+msgstr ""
+"Kate dasturini yangi anonim seans bilan işga tuşiriş, '-n' parametrini nazarda"
+" tutadi."
+
+#: kate/main.cpp:181
+#, kde-format
+msgid ""
+"Force start of a new kate instance (is ignored if start is used and another ka"
+"te instance already has the given session opened), forced if no parameters and"
+" no URLs are given at all."
+msgstr ""
+"Yangi Kate nusxasini majburiy işga tuşiriş (agar start işlatilsa va boşqa Kate"
+" nusxasida berilgan seans allaqaçon oçilgan bölsa, eʼtiborsiz qoldiriladi); he"
+"ç qanday parametr va URL berilmaganda majburiy yoqiladi."
+
+#: kate/main.cpp:187
+#, kde-format
+msgid ""
+"If using an already running kate instance, block until it exits, if URLs given"
+" to open."
+msgstr ""
+"Agar allaqaçon işlab turgan Kate nusxasidan foydalanilsa va oçiş uçun URL manz"
+"illar berilgan bölsa, u çiqiygunga qadar bloklaş."
+
+#: kate/main.cpp:193
+#, kde-format
+msgid ""
+"Only try to reuse kate instance with this pid (is ignored if start is used and"
+" another kate instance already has the given session opened)."
+msgstr ""
+"Faqat uşbu pid ga ega Kate nusxasidan qayta foydalanişga uriniş (agar start iş"
+"latilsa va boşqa Kate nusxasida berilgan seans allaqaçon oçilgan bölsa, eʼtibo"
+"rsiz qoldiriladi)."
+
+#: kate/main.cpp:194
+#, kde-format
+msgid "pid"
+msgstr "pid"
+
+#: kate/main.cpp:199 kwrite/main.cpp:102
+#, kde-format
+msgid "Set encoding for the file to open."
+msgstr "Oçiladigan fayl uçun kodlaşni örnatiş."
+
+#: kate/main.cpp:200 kwrite/main.cpp:103
+#, kde-format
+msgid "encoding"
+msgstr "kodlaş"
+
+#: kate/main.cpp:204 kwrite/main.cpp:107
+#, kde-format
+msgid "Navigate to this line."
+msgstr "Uşbu satrga ötiş."
+
+#: kate/main.cpp:204 kwrite/main.cpp:107
+#, kde-format
+msgid "line"
+msgstr "satr"
+
+#: kate/main.cpp:208 kwrite/main.cpp:111
+#, kde-format
+msgid "Navigate to this column."
+msgstr "Uşbu ustunga ötiş."
+
+#: kate/main.cpp:208 kwrite/main.cpp:111
+#, kde-format
+msgid "column"
+msgstr "ustun"
+
+#: kate/main.cpp:212 kwrite/main.cpp:115
+#, kde-format
+msgid "Read the contents of stdin."
+msgstr "Standart kiritiş (stdin) tarkibini öqiş."
+
+#: kate/main.cpp:217 kwrite/main.cpp:119
+#, kde-format
+msgid "The files/URLs opened by the application will be deleted after use"
+msgstr ""
+"Ilova tomonidan oçilgan fayllar/URL manzillar foydalanilgandan söng öçiriladi"
+
+#: kate/main.cpp:221 kwrite/main.cpp:123
+#, kde-format
+msgid ""
+"Starts the application in self-test mode for some basic functions checks and q"
+"uits afterwards"
+msgstr ""
+"Baʼzi asosiy funksiyalarni tekşiriş uçun ilovani öz-özini sinaş rejimida işga "
+"tuşiradi va keyin çiqadi"
+
+#: kate/main.cpp:225 kwrite/main.cpp:127
+#, kde-format
+msgid "Documents to open."
+msgstr "Oçiladigan hujjatlar."
+
+#: kate/main.cpp:225 kwrite/main.cpp:127
+#, kde-format
+msgid "[urls...]"
+msgstr "[urls...]"
+
+#: kwrite/main.cpp:47
+#, kde-format
+msgid "KWrite"
+msgstr "KWrite"
+
+#: kwrite/main.cpp:49
+#, kde-format
+msgid "KWrite - Text Editor"
+msgstr "KWrite - Matn tahrirçisi"
+
+#: lib/autotests/basic_ui_tests.cpp:111 lib/katemainwindow.cpp:1399
+#, kde-format
+msgid " [read only]"
+msgstr " [faqat öqiş uçun]"
+
+#: lib/commitfilesview.cpp:474 lib/diagnostics/diagnosticview.cpp:553
+#: lib/filehistorywidget.cpp:505 lib/kateconfigplugindialogpage.cpp:109
+#, kde-format
+msgid "Filter…"
+msgstr "Filtrlaş…"
+
+#: lib/commitfilesview.cpp:499 lib/kateviewmanager.cpp:369
+#: lib/kateviewmanager.cpp:371
+#, kde-format
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: lib/commitfilesview.cpp:505 lib/katemainwindow.cpp:463
+#, kde-format
+msgid "Copy Location"
+msgstr "Manzilni nusxalaş"
+
+#: lib/commitfilesview.cpp:528 lib/commitfilesview.cpp:645
+#: lib/commitfilesview.cpp:651 lib/filehistorywidget.cpp:741
+#, kde-format
+msgid "Git"
+msgstr "Git (versiyalar boşqaruvi)"
+
+#: lib/commitfilesview.cpp:625
+#, kde-format
+msgid "Renamed %1 => %2"
+msgstr "Nomi özgartirildi: %1 => %2"
+
+#: lib/commitfilesview.cpp:645
+#, kde-format
+msgid "Invalid hash"
+msgstr "Yaroqsiz xeş"
+
+#: lib/commitfilesview.cpp:651 lib/filehistorywidget.cpp:741
+#, kde-format
+msgid "%1 doesn't exist in a git repo."
+msgstr "%1 git repozitoriyida mavjud emas."
+
+#: lib/commitfilesview.cpp:661
+#, kde-format
+msgctxt "@title:tab"
+msgid "Commit %1"
+msgstr "Kommit %1"
+
+#: lib/commitfilesview.cpp:674
+#, kde-format
+msgctxt "@title:tab"
+msgid "Stash %1"
+msgstr "Zaxira (stash) %1"
+
+#. i18n: ectx: Menu (file)
+#: lib/data/kateui.rc:6
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (file_file_actions)
+#: lib/data/kateui.rc:31
+#, kde-format
+msgid "File Act&ions"
+msgstr "Fayl &amallari"
+
+#. i18n: ectx: Menu (edit)
+#: lib/data/kateui.rc:45
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (selection)
+#: lib/data/kateui.rc:56
+#, kde-format
+msgid "Sele&ction"
+msgstr "&Tanlaş"
+
+#. i18n: ectx: Menu (go)
+#: lib/data/kateui.rc:59
+#, kde-format
+msgid "&Go"
+msgstr "&Ötiş"
+
+#. i18n: ectx: Menu (view)
+#: lib/data/kateui.rc:75
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (view-split)
+#: lib/data/kateui.rc:77 lib/kateviewspace.cpp:153
+#, kde-format
+msgid "Split View"
+msgstr "Oynani böliş"
+
+#. i18n: ectx: Menu (tools)
+#: lib/data/kateui.rc:113 lib/diagnostics/ui.rc:6
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: Menu (tools_diagnosticsview)
+#. i18n: ectx: Menu (tools)
+#: lib/data/kateui.rc:128 lib/diagnostics/diagnosticview.cpp:318
+#: lib/diagnostics/ui.rc:8
+#, kde-format
+msgid "Diagnostics View"
+msgstr "Diagnostika körinişi"
+
+#. i18n: ectx: Menu (settings)
+#: lib/data/kateui.rc:133
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: Menu (help)
+#: lib/data/kateui.rc:142
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: lib/data/kateui.rc:147
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: ToolBar (hamburgerBar)
+#: lib/data/kateui.rc:163
+#, kde-format
+msgid "Hamburger Menu Toolbar"
+msgstr "Gamburger menyusi asboblar paneli"
+
+#. i18n: ectx: Menu (viewspace_popup_statusbar)
+#: lib/data/kateui.rc:177
+#, kde-format
+msgid "&Status Bar Items"
+msgstr "&Holat paneli elementlari"
+
+#: lib/diagnostics/diagnostic_suppression.h:38
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Error in regular expression: %1\n"
+"offset %2: %3"
+msgstr "Muntazam ifodada xatolik: %1\nofset %2: %3"
+
+#: lib/diagnostics/diagnosticview.cpp:64
+#, kde-format
+msgid "All"
+msgstr "Hammasi"
+
+#: lib/diagnostics/diagnosticview.cpp:325
+#, kde-format
+msgid ""
+"Diagnostics limit reached, ignoring further diagnostics. The limit can be conf"
+"igured in settings."
+msgstr ""
+"Diagnostika çegarasiga yetdi, keyingi diagnostika maʼlumotlari eʼtiborsiz qold"
+"iriladi. Çegarani sozlamalarda moslaş mumkin."
+
+#: lib/diagnostics/diagnosticview.cpp:368
+#, kde-format
+msgctxt "@action:inmenu Diagnostics View actions menu"
+msgid "Diagnostics View"
+msgstr "Diagnostika körinişi"
+
+#: lib/diagnostics/diagnosticview.cpp:373
+#, kde-format
+msgid "Quick Fix"
+msgstr "Tezkor tuzatiş"
+
+#: lib/diagnostics/diagnosticview.cpp:379
+#, kde-format
+msgid "Next Item"
+msgstr "Keyingi element"
+
+#: lib/diagnostics/diagnosticview.cpp:387
+#, kde-format
+msgid "Previous Item"
+msgstr "Oldingi element"
+
+#: lib/diagnostics/diagnosticview.cpp:397
+#, kde-format
+msgid "Clear Diagnostics Filter"
+msgstr "Diagnostika filtrini tozalaş"
+
+#: lib/diagnostics/diagnosticview.cpp:407
+#, kde-format
+msgid "Show Hover Info"
+msgstr "Kursor olib borilganda maʼlumotni körsatiş"
+
+#: lib/diagnostics/diagnosticview.cpp:477
+#: lib/kateconfigdialog.cpp:394
+#, kde-format
+msgid "Diagnostics"
+msgstr "Diagnostika"
+
+#: lib/diagnostics/diagnosticview.cpp:523
+#, kde-format
+msgid "Errors"
+msgstr "Xatolar"
+
+#: lib/diagnostics/diagnosticview.cpp:539
+#, kde-format
+msgid "Warnings"
+msgstr "Ogohlantirişlar"
+
+#: lib/diagnostics/diagnosticview.cpp:559
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clear diagnostics"
+msgstr "Diagnostikani tozalaş"
+
+#: lib/diagnostics/diagnosticview.cpp:1237
+#: lib/kateconfigdialog.cpp:167
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: lib/diagnostics/diagnosticview.cpp:1241
+#: lib/kateconfigdialog.cpp:167 lib/kateconfigdialog.cpp:810
+#, kde-format
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: lib/diagnostics/diagnosticview.cpp:1245
+#, kde-format
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: lib/diagnostics/diagnosticview.cpp:1380
+#, kde-format
+msgctxt "@info"
+msgid "%1 [suppressed: %2]"
+msgstr "%1 [bostirilgan: %2]"
+
+#: lib/diagnostics/diagnosticview.cpp:1506
+#, kde-format
+msgid "Expand All"
+msgstr "Barçasini yoyiş"
+
+#: lib/diagnostics/diagnosticview.cpp:1507
+#, kde-format
+msgid "Collapse All"
+msgstr "Hammasini yo&piş"
+
+#: lib/diagnostics/diagnosticview.cpp:1513
+#, kde-format
+msgid "Copy to Clipboard"
+msgstr "Almaşiş buferiga nusxalaş"
+
+#: lib/diagnostics/diagnosticview.cpp:1555
+#, kde-format
+msgid "Remove Global Suppression"
+msgstr "Global bostirişni olib taşlaş"
+
+#: lib/diagnostics/diagnosticview.cpp:1557
+#, kde-format
+msgid "Add Global Suppression"
+msgstr "Global bostirişni qöşiş"
+
+#: lib/diagnostics/diagnosticview.cpp:1561
+#, kde-format
+msgid "Remove Local Suppression"
+msgstr "Mahalliy bostirişni olib taşlaş"
+
+#: lib/diagnostics/diagnosticview.cpp:1563
+#, kde-format
+msgid "Add Local Suppression"
+msgstr "Mahalliy bostirişni qöşiş"
+
+#: lib/diagnostics/diagnosticview.cpp:1578
+#, kde-format
+msgid "Disable Suppression"
+msgstr "Bostirişni öçiriş"
+
+#: lib/diagnostics/diagnosticview.cpp:1580
+#, kde-format
+msgid "Enable Suppression"
+msgstr "Bostirişni yoqiş"
+
+#: lib/diagnostics/diagnosticview.cpp:1647
+#, kde-format
+msgid "Show fixes"
+msgstr "Tuzatişlarni körsatiş"
+
+#: lib/diff/diffeditor.cpp:203
+#, kde-format
+msgid "Change Style"
+msgstr "Uslubni özgartiriş"
+
+#: lib/diff/diffeditor.cpp:205 lib/kateconfigdialog.cpp:374
+#, kde-format
+msgid "Side By Side"
+msgstr "Yonma-yon"
+
+#: lib/diff/diffeditor.cpp:208 lib/kateconfigdialog.cpp:375
+#, kde-format
+msgid "Unified"
+msgstr "Birlaştirilgan"
+
+#: lib/diff/diffeditor.cpp:211 lib/kateconfigdialog.cpp:376
+#, kde-format
+msgid "Raw"
+msgstr "Xom (asli)"
+
+#: lib/diff/diffeditor.cpp:222
+#, kde-format
+msgid "Edit Line"
+msgstr "Satrni tahrirlaş"
+
+#: lib/diff/diffeditor.cpp:287
+#, kde-format
+msgid "Stage Line"
+msgid_plural "Stage Lines"
+msgstr[0] "Satrni tayyorlaş"
+msgstr[1] "Satrlarni tayyorlaş"
+
+#: lib/diff/diffeditor.cpp:292
+#, kde-format
+msgid "Stage Hunk"
+msgstr "Blokni indeksga qöşiş (stage)"
+
+#: lib/diff/diffeditor.cpp:299
+#, kde-format
+msgid "Discard Line"
+msgid_plural "Discard Lines"
+msgstr[0] "Satrni bekor qiliş"
+msgstr[1] "Satrlarni bekor qiliş"
+
+#: lib/diff/diffeditor.cpp:304
+#, kde-format
+msgid "Discard Hunk"
+msgstr "Blok özgarişini rad etiş"
+
+#: lib/diff/diffeditor.cpp:311
+#, kde-format
+msgid "Unstage Line"
+msgid_plural "Unstage Lines"
+msgstr[0] "Satrni tayyorlaşdan oliş"
+msgstr[1] "Satrlarni tayyorlaşdan oliş"
+
+#: lib/diff/diffeditor.cpp:316
+#, kde-format
+msgid "Unstage Hunk"
+msgstr "Blokni indeksdan çiqariş (unstage)"
+
+#: lib/diff/diffwidget.cpp:52
+#, kde-format
+msgid "Diff - %1"
+msgstr "Farq - %1"
+
+#: lib/diff/diffwidget.cpp:55
+#, kde-format
+msgid "Diff - %1..%2"
+msgstr "Farq - %1..%2"
+
+#: lib/diff/diffwidget.cpp:61
+#, kde-format
+msgid ""
+"<b>git</b> not found. Git is needed to diff the documents. If git is already i"
+"nstalled, make sure it is your PATH variable. See https://git-scm.com/download"
+"s"
+msgstr ""
+"<b>git</b> topilmadi. Hujjatlarni soliştiriş uçun Git kerak. Agar git allaqaço"
+"n örnatilgan bölsa, u PATH özgaruvçisida ekanligiga işonç hosil qiling. Qarang"
+": https://git-scm.com/downloads"
+
+#: lib/diff/diffwidget.cpp:64 lib/diff/diffwidget.cpp:1306
+#: lib/kateconfigdialog.cpp:368
+#, kde-format
+msgid "Diff"
+msgstr "Farq"
+
+#: lib/diff/diffwidget.cpp:131
+#, kde-format
+msgid "Diff %1 .. %2"
+msgstr "Farqlar %1 .. %2"
+
+#: lib/diff/diffwidget.cpp:161
+#, kde-format
+msgid "Show/Hide Commit Info"
+msgstr "Kommit maʼlumotlarini körsatiş/yaşiriş"
+
+#: lib/diff/diffwidget.cpp:166
+#, kde-format
+msgid "Jump to Next File"
+msgstr "Keyingi faylga ötiş"
+
+#: lib/diff/diffwidget.cpp:170
+#, kde-format
+msgid "Jump to Previous File"
+msgstr "Oldingi faylga ötiş"
+
+#: lib/diff/diffwidget.cpp:174
+#, kde-format
+msgid "Jump to Next Hunk"
+msgstr "Keyingi blokka ötiş"
+
+#: lib/diff/diffwidget.cpp:178
+#, kde-format
+msgid "Jump to Previous Hunk"
+msgstr "Oldingi blokka ötiş"
+
+#: lib/diff/diffwidget.cpp:182
+#, kde-format
+msgctxt "Tooltip for a button, clicking the button reloads the diff"
+msgid "Reload Diff"
+msgstr "Farqlarni qayta yuklaş"
+
+#: lib/diff/diffwidget.cpp:186
+#, kde-format
+msgctxt "Tooltip for a button"
+msgid "Show diff with full context, not just the changed lines"
+msgstr ""
+"Faqat özgartirilgan satrlarni emas, balki töliq kontekst bilan farqlarni körsa"
+"tiş"
+
+#: lib/diff/diffwidget.cpp:912 lib/diff/diffwidget.cpp:1118
+#, kde-format
+msgid "New file %1"
+msgstr "Yangi fayl %1"
+
+#: lib/diff/diffwidget.cpp:914 lib/diff/diffwidget.cpp:1120
+#, kde-format
+msgid "Deleted file %1"
+msgstr "Öçirilgan fayl %1"
+
+#: lib/diff/diffwidget.cpp:1289 lib/diff/diffwidget.cpp:1290
+#, kde-format
+msgid "No differences found"
+msgstr "Farqlar topilmadi"
+
+#: lib/filehistorywidget.cpp:279
+#, kde-format
+msgctxt "error message"
+msgid "Invalid date: %1"
+msgstr "Yaroqsiz sana: %1"
+
+#: lib/filehistorywidget.cpp:513
+#, kde-format
+msgctxt "Help text"
+msgid ""
+"Filter the log.<ul><li>Use <code>\"a:\"</code> prefix to filter by author name"
+". For e.g., <b>a:john doe</b></li><li>Use <code>\"!a:\"</code> prefix to exclu"
+"de an author. For e.g., <b>!a:john doe</b></li><li>Use <code>\"since:\"</code>"
+" prefix to show commits after the given date. The author date of each commit w"
+"ill be checked. The date format is yyyy-MM-dd For e.g., <b>since:2025-04-17</b"
+"></li><li>Use <code>\"until:\"</code> prefix to show commits before the given "
+"date. The author date of each commit will be checked. The date format is yyyy-"
+"MM-dd For e.g., <b>until:2025-04-17</b></li><li>To filter messages, just type "
+"the search term. If multiple search terms are given then messages matching all"
+" the search terms will be shown.</li></ul>To trigger the filter, press the <b>"
+"Enter</b> key."
+msgstr ""
+"Jurnalni filtrlaş.<ul><li>Muallif nomi böyiça filtrlaş uçun <code>\"a:\"</code"
+"> prefiksidan foydalaning. Masalan, <b>a:john doe</b></li><li>Muallifni istisn"
+"o qiliş uçun <code>\"!a:\"</code> prefiksidan foydalaning. Masalan, <b>!a:john"
+" doe</b></li><li>Berilgan sanadan keyingi kommitlarni körsatiş uçun <code>\"si"
+"nce:\"</code> prefiksidan foydalaning. Har bir kommitning mualliflik sanasi te"
+"kşiriladi. Sana formati: yyyy-MM-dd. Masalan, <b>since:2025-04-17</b></li><li>"
+"Berilgan sanadan oldingi kommitlarni körsatiş uçun <code>\"until:\"</code> pre"
+"fiksidan foydalaning. Har bir kommitning mualliflik sanasi tekşiriladi. Sana f"
+"ormati: yyyy-MM-dd. Masalan, <b>until:2025-04-17</b></li><li>Xabarlarni filtrl"
+"aş uçun qidiruv sözini yozing. Agar bir neçta qidiruv sözlari berilsa, barça q"
+"idiruv sözlariga mos keladigan xabarlar körsatiladi.</li></ul>Filtrni işga tuş"
+"iriş uçun <b>Enter</b> tugmasini bosing."
+
+#: lib/filehistorywidget.cpp:575
+#, kde-format
+msgid "Failed to get file history: git executable not found in PATH"
+msgstr "Fayl tarixini olib bölmadi: PATH da git bajariladigan fayli topilmadi"
+
+#: lib/filehistorywidget.cpp:601
+#, kde-format
+msgid "Failed to get file history: %1"
+msgstr "Fayl tarixini olib bölmadi: %1"
+
+#: lib/filehistorywidget.cpp:616
+#, kde-format
+msgctxt "@menu:action"
+msgid "Copy Commit Hash"
+msgstr "Kommit xeşidan nusxa oliş"
+
+#: lib/filehistorywidget.cpp:624
+#, kde-format
+msgctxt "@menu:action"
+msgid "Show Full Commit"
+msgstr "Kommitni töliq körsatiş"
+
+#: lib/filehistorywidget.cpp:760
+#, kde-format
+msgctxt "@title:tab"
+msgid "History - %1"
+msgstr "Tarix - %1"
+
+#: lib/jsonsettings.cpp:30
+#, kde-format
+msgid "User Settings"
+msgstr "Foydalanuvçi sozlamalari"
+
+#: lib/jsonsettings.cpp:39
+#, kde-format
+msgid "Settings file:"
+msgstr "Sozlamalar fayli:"
+
+#: lib/jsonsettings.cpp:75
+#, kde-format
+msgid "Default Settings"
+msgstr "Standart sozlamalar"
+
+#: lib/jsonsettings.cpp:125
+#, kde-format
+msgid "No JSON data to validate."
+msgstr "Tekşiriş uçun JSON maʼlumotlari yöq."
+
+#: lib/jsonsettings.cpp:134
+#, kde-format
+msgid "JSON data is valid."
+msgstr "JSON maʼlumotlari töğri."
+
+#: lib/jsonsettings.cpp:136
+#, kde-format
+msgid "JSON data is invalid: no JSON object"
+msgstr "JSON maʼlumotlari notöğri: JSON obʼekti yöq"
+
+#: lib/jsonsettings.cpp:139
+#, kde-format
+msgid "JSON data is invalid: %1"
+msgstr "JSON maʼlumotlari notöğri: %1"
+
+#: lib/kateapp.cpp:147
+msgid ""
+"Running this editor with sudo can cause bugs and expose you to security vulner"
+"abilities. Instead use this editor normally and you will be prompted for eleva"
+"ted privileges when saving documents if needed."
+msgstr ""
+"Uşbu tahrirçini sudo bilan işga tuşiriş xatoliklarga olib kelişi va xavfsizlik"
+" zaifliklarini keltirib çiqarişi mumkin. Buning örniga tahrirçidan odatdagidek"
+" foydalaning; zarurat bölganda hujjatlarni saqlaşda sizdan yuqori huquqlar sör"
+"aladi."
+
+#: lib/kateapp.cpp:154
+msgid ""
+"Running this editor with kdesu can cause bugs and expose you to security vulne"
+"rabilities. Instead use this editor normally and you will be prompted for elev"
+"ated privileges when saving documents if needed."
+msgstr ""
+"Uşbu tahrirçini kdesu bilan işga tuşiriş xatoliklarga olib kelişi va xavfsizli"
+"k zaifliklarini keltirib çiqarişi mumkin. Buning örniga tahrirçidan odatdagide"
+"k foydalaning; zarurat bölganda hujjatlarni saqlaşda sizdan yuqori huquqlar sö"
+"raladi."
+
+#: lib/kateapp.cpp:387
+#, kde-format
+msgid "Christoph Cullmann"
+msgstr "Christoph Cullmann"
+
+#: lib/kateapp.cpp:387
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: lib/kateapp.cpp:388
+#, kde-format
+msgid "Dominik Haumann"
+msgstr "Dominik Haumann"
+
+#: lib/kateapp.cpp:388 lib/kateapp.cpp:391 lib/kateapp.cpp:392
+#: lib/kateapp.cpp:393 lib/kateapp.cpp:394 lib/kateapp.cpp:400
+#, kde-format
+msgid "Core Developer"
+msgstr "Asosiy dasturçi"
+
+#: lib/kateapp.cpp:389
+#, kde-format
+msgid "Sven Brauch"
+msgstr "Sven Brauch"
+
+#: lib/kateapp.cpp:389 lib/kateapp.cpp:390 lib/kateapp.cpp:395
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: lib/kateapp.cpp:390
+#, kde-format
+msgid "Kåre Särs"
+msgstr "Kåre Särs"
+
+#: lib/kateapp.cpp:391
+#, kde-format
+msgid "Waqar Ahmed"
+msgstr "Waqar Ahmed"
+
+#: lib/kateapp.cpp:392
+#, kde-format
+msgid "Anders Lund"
+msgstr "Anders Lund"
+
+#: lib/kateapp.cpp:393
+#, kde-format
+msgid "Joseph Wenninger"
+msgstr "Joseph Wenninger"
+
+#: lib/kateapp.cpp:394
+#, kde-format
+msgid "Hamish Rodda"
+msgstr "Hamish Rodda"
+
+#: lib/kateapp.cpp:395
+#, kde-format
+msgid "Alexander Neundorf"
+msgstr "Alexander Neundorf"
+
+#: lib/kateapp.cpp:396
+#, kde-format
+msgid "Waldo Bastian"
+msgstr "Waldo Bastian"
+
+#: lib/kateapp.cpp:396
+#, kde-format
+msgid "The cool buffersystem"
+msgstr "Ajoyib bufer tizimi"
+
+#: lib/kateapp.cpp:397
+#, kde-format
+msgid "Charles Samuels"
+msgstr "Charles Samuels"
+
+#: lib/kateapp.cpp:397
+#, kde-format
+msgid "The Editing Commands"
+msgstr "Tahrirlaş buyruqlari"
+
+#: lib/kateapp.cpp:398
+#, kde-format
+msgid "Matt Newell"
+msgstr "Matt Newell"
+
+#: lib/kateapp.cpp:398
+#, kde-format
+msgid "Testing, ..."
+msgstr "Sinaş, ..."
+
+#: lib/kateapp.cpp:399
+#, kde-format
+msgid "Michael Bartl"
+msgstr "Michael Bartl"
+
+#: lib/kateapp.cpp:399
+#, kde-format
+msgid "Former Core Developer"
+msgstr "Oldingi asosiy dasturçi"
+
+#: lib/kateapp.cpp:400
+#, kde-format
+msgid "Michael McCallum"
+msgstr "Michael McCallum"
+
+#: lib/kateapp.cpp:401
+#, kde-format
+msgid "Jochen Wilhemly"
+msgstr "Jochen Wilhemly"
+
+#: lib/kateapp.cpp:401
+#, kde-format
+msgid "KWrite Author"
+msgstr "KWrite muallifi"
+
+#: lib/kateapp.cpp:402
+#, kde-format
+msgid "Michael Koch"
+msgstr "Michael Koch"
+
+#: lib/kateapp.cpp:402
+#, kde-format
+msgid "KWrite port to KParts"
+msgstr "KWrite dasturini KParts ga ötkaziş"
+
+#: lib/kateapp.cpp:403
+#, kde-format
+msgid "Christian Gebauer"
+msgstr "Christian Gebauer"
+
+#: lib/kateapp.cpp:404
+#, kde-format
+msgid "Simon Hausmann"
+msgstr "Simon Hausmann"
+
+#: lib/kateapp.cpp:405
+#, kde-format
+msgid "Glen Parker"
+msgstr "Glen Parker"
+
+#: lib/kateapp.cpp:405
+#, kde-format
+msgid "KWrite Undo History, Kspell integration"
+msgstr "KWrite amallarni bekor qiliş tarixi, Kspell integratsiyasi"
+
+#: lib/kateapp.cpp:406
+#, kde-format
+msgid "Scott Manson"
+msgstr "Scott Manson"
+
+#: lib/kateapp.cpp:406
+#, kde-format
+msgid "KWrite XML Syntax highlighting support"
+msgstr "KWrite XML sintaksisini rang bilan ajratişni qöllab-quvvatlaş"
+
+#: lib/kateapp.cpp:407
+#, kde-format
+msgid "John Firebaugh"
+msgstr "John Firebaugh"
+
+#: lib/kateapp.cpp:407
+#, kde-format
+msgid "Patches and more"
+msgstr "Paçlar va boşqa narsalar"
+
+#: lib/kateapp.cpp:408
+#, kde-format
+msgid "Pablo Martín"
+msgstr "Pablo Martín"
+
+#: lib/kateapp.cpp:409
+#, kde-format
+msgid "Python Plugin Developer"
+msgstr "Python plagini dasturçisi"
+
+#: lib/kateapp.cpp:412
+#, kde-format
+msgid "Gerald Senarclens de Grancy"
+msgstr "Gerald Senarclens de Grancy"
+
+#: lib/kateapp.cpp:412
+#, kde-format
+msgid "QA and Scripting"
+msgstr "Sifat nazorati va skriptlar"
+
+#: lib/kateapp.cpp:415
+#, kde-format
+msgid "Tyson Tan"
+msgstr "Tyson Tan"
+
+#: lib/kateapp.cpp:416
+#, kde-format
+msgid "Designer of Kate's mascot 'Kate the Cyber Woodpecker'"
+msgstr ""
+"Kate maskoti 'Kiber qizilişton Kate' (Kate the Cyber Woodpecker) dizayneri"
+
+#: lib/kateapp.cpp:419
+#, kde-format
+msgid "Matteo Merli"
+msgstr "Matteo Merli"
+
+#: lib/kateapp.cpp:419
+#, kde-format
+msgid "Highlighting for RPM Spec-Files, Perl, Diff and more"
+msgstr "RPM Spec-fayllari, Perl, Diff va boşqalar uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:420
+#, kde-format
+msgid "Rocky Scaletta"
+msgstr "Rocky Scaletta"
+
+#: lib/kateapp.cpp:420
+#, kde-format
+msgid "Highlighting for VHDL"
+msgstr "VHDL uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:421
+#, kde-format
+msgid "Yury Lebedev"
+msgstr "Yury Lebedev"
+
+#: lib/kateapp.cpp:421
+#, kde-format
+msgid "Highlighting for SQL"
+msgstr "SQL uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:422
+#, kde-format
+msgid "Chris Ross"
+msgstr "Chris Ross"
+
+#: lib/kateapp.cpp:422
+#, kde-format
+msgid "Highlighting for Ferite"
+msgstr "Ferite uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:423
+#, kde-format
+msgid "Nick Roux"
+msgstr "Nick Roux"
+
+#: lib/kateapp.cpp:423
+#, kde-format
+msgid "Highlighting for ILERPG"
+msgstr "ILERPG uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:424
+#, kde-format
+msgid "Carsten Niehaus"
+msgstr "Carsten Niehaus"
+
+#: lib/kateapp.cpp:424
+#, kde-format
+msgid "Highlighting for LaTeX"
+msgstr "LaTeX uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:425
+#, kde-format
+msgid "Per Wigren"
+msgstr "Per Wigren"
+
+#: lib/kateapp.cpp:425
+#, kde-format
+msgid "Highlighting for Makefiles, Python"
+msgstr "Makefiles, Python uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:426
+#, kde-format
+msgid "Jan Fritz"
+msgstr "Jan Fritz"
+
+#: lib/kateapp.cpp:426
+#, kde-format
+msgid "Highlighting for Python"
+msgstr "Python uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:427
+#, kde-format
+msgid "Daniel Naber"
+msgstr "Daniel Naber"
+
+#: lib/kateapp.cpp:428
+#, kde-format
+msgid "Roland Pabel"
+msgstr "Roland Pabel"
+
+#: lib/kateapp.cpp:428
+#, kde-format
+msgid "Highlighting for Scheme"
+msgstr "Scheme uçun sintaksisni yoritiş"
+
+#: lib/kateapp.cpp:429
+#, kde-format
+msgid "Cristi Dumitrescu"
+msgstr "Cristi Dumitrescu"
+
+#: lib/kateapp.cpp:429
+#, kde-format
+msgid "PHP Keyword/Datatype list"
+msgstr "PHP kalit sözlar/maʼlumot turlari röyxati"
+
+#: lib/kateapp.cpp:430
+#, kde-format
+msgid "Carsten Pfeiffer"
+msgstr "Carsten Pfeiffer"
+
+#: lib/kateapp.cpp:430
+#, kde-format
+msgid "Very nice help"
+msgstr "Juda katta yordam"
+
+#: lib/kateapp.cpp:431
+#, kde-format
+msgid "All people who have contributed and I have forgotten to mention"
+msgstr "Hissa qöşgan, ammo ularni yod etiş esdan çiqqan barça insonlar"
+
+#: lib/kateapp.cpp:601
+#, kde-format
+msgid "Folders can only be opened when the projects plugin is enabled"
+msgstr "Jildlarni faqat loyihalar plagini yoqilganda oçiş mumkin"
+
+#: lib/kateapp.cpp:694
+#, kde-format
+msgid ""
+"The file '%1' could not be opened: it is not a normal file, it is a folder."
+msgstr "'%1' faylini oçib bölmadi: u oddiy fayl emas, balki jilddir."
+
+#: lib/kateconfigdialog.cpp:57
+#, kde-format
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: lib/kateconfigdialog.cpp:113
+#, kde-format
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#: lib/kateconfigdialog.cpp:115
+#, kde-format
+msgid "Behavior Options"
+msgstr "Xatti-harakat parametrlari"
+
+#: lib/kateconfigdialog.cpp:122
+#, kde-format
+msgid "PATH"
+msgstr "PATH"
+
+#: lib/kateconfigdialog.cpp:128
+#, kde-format
+msgid ""
+"List of %1 separated directories where Kate will look for programs to run. Thi"
+"s list will be prepended to your PATH environment variable. E.g '/home/USER/my"
+"apps/bin/:/home/USER/.local/bin'"
+msgstr ""
+"Kate işga tuşiriladigan dasturlarni qidiradigan, %1 bilan ajratilgan katalogla"
+"r röyxati. Bu röyxat PATH muhit özgaruvçingizning boşiga qöşiladi. Masalan, '/"
+"home/USER/myapps/bin/:/home/USER/.local/bin'"
+
+#: lib/kateconfigdialog.cpp:144
+#, kde-format
+msgid "&Behavior"
+msgstr "&Xatti-harakat"
+
+#: lib/kateconfigdialog.cpp:149
+#, kde-format
+msgid "Open each document in its own window"
+msgstr "Har bir hujjatni alohida oynada oçiş"
+
+#: lib/kateconfigdialog.cpp:152
+#, kde-format
+msgid ""
+"If enabled, each document will be opened in its own window. If not enabled, ea"
+"ch document will be opened in a new tab in the current window."
+msgstr ""
+"Agar yoqilsa, har bir hujjat alohida oynada oçiladi. Agar yoqilmasa, har bir h"
+"ujjat joriy oynaning yangi varaqasida oçiladi."
+
+#: lib/kateconfigdialog.cpp:162
+#, kde-format
+msgid "&Switch to output view upon message type:"
+msgstr "Xabar turiga köra çiqiş körinişiga &ötiş:"
+
+#: lib/kateconfigdialog.cpp:167
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: lib/kateconfigdialog.cpp:167
+#, kde-format
+msgid "Info"
+msgstr "Maʼlumot"
+
+#: lib/kateconfigdialog.cpp:167
+#, kde-format
+msgid "Log"
+msgstr "Jurnal"
+
+#: lib/kateconfigdialog.cpp:173
+#, kde-format
+msgid "&Limit output view history:"
+msgstr "Çiqiş körinişi tarixini &çeklaş:"
+
+#: lib/kateconfigdialog.cpp:179 lib/kateconfigdialog.cpp:250
+#: lib/kateconfigdialog.cpp:402
+#, kde-format
+msgid "Unlimited"
+msgstr "Çeksiz"
+
+#: lib/kateconfigdialog.cpp:186
+#, kde-format
+msgid "Use a separate &dialog for handling externally modified files"
+msgstr ""
+"Taşqaridan özgartirilgan fayllarni qayta işlaş uçun alohida &muloqot oynasidan"
+" foydalaniş"
+
+#: lib/kateconfigdialog.cpp:189
+#, kde-format
+msgid ""
+"If enabled, a modal dialog will be used to show all of the modified files. If "
+"not enabled, you will be individually asked what to do for each modified file "
+"only when that file's view receives focus."
+msgstr ""
+"Agar yoqilsa, barça özgartirilgan fayllarni körsatiş uçun modal muloqot oynasi"
+" işlatiladi. Agar yoqilmasa, har bir özgartirilgan fayl böyiça nima qiliş kera"
+"kligi faqat öşa fayl körinişi fokus olgandagina alohida söraladi."
+
+#: lib/kateconfigdialog.cpp:194
+#, kde-format
+msgid "Output timestamps with date"
+msgstr "Vaqt belgilarini sana bilan çiqariş"
+
+#: lib/kateconfigdialog.cpp:196
+#, kde-format
+msgid ""
+"When enabled, the output line timestamp headers will be prefixed with date."
+msgstr ""
+"Yoqilganda, çiqiş satridagi vaqt belgisi sarlavhalari oldiga sana qöşiladi."
+
+#: lib/kateconfigdialog.cpp:204
+#, kde-format
+msgid "&Sidebars"
+msgstr "&Yon panellar"
+
+#: lib/kateconfigdialog.cpp:207
+#, kde-format
+msgid "Sync section size with tab positions"
+msgstr "Bölim ölçamini varaqalar joylaşuvi bilan sinxronlaş"
+
+#: lib/kateconfigdialog.cpp:210
+#, kde-format
+msgid ""
+"When enabled the section size will be determined by the position of the tabs."
+"\n"
+"This option does not affect the bottom sidebar."
+msgstr ""
+"Yoqilganda bölim ölçami varaqlarning joylaşuvi bilan belgilanadi.\nBu parametr"
+" pastki yon panelga taʼsir qilmaydi."
+
+#: lib/kateconfigdialog.cpp:215
+#, kde-format
+msgid "Show text for left and right sidebar buttons"
+msgstr "Çap va öng yon panel tugmalari uçun matnni körsatiş"
+
+#: lib/kateconfigdialog.cpp:220
+#, kde-format
+msgid "Icon size for left and right sidebar buttons:"
+msgstr "Çap va öng yon panel tugmalari uçun nişonça ölçami:"
+
+#: lib/kateconfigdialog.cpp:240
+#, kde-format
+msgid "&Tabs"
+msgstr "&Varaqalar"
+
+#: lib/kateconfigdialog.cpp:244
+#, kde-format
+msgid "&Limit number of tabs:"
+msgstr "Varaqalar sonini &çeklaş:"
+
+#: lib/kateconfigdialog.cpp:255
+#, kde-format
+msgid ""
+"A high limit can increase the window size, please enable 'Allow tab scrolling'"
+" to prevent it. Unlimited tabs are always scrollable."
+msgstr ""
+"Yuqori çegara oyna ölçamini kattalaştirişi mumkin, buni oldini oliş uçun 'Vara"
+"qalarni aylantirişga ruxsat beriş' parametrini yoqing. Çeklanmagan varaqalar d"
+"oimo aylantiriladi."
+
+#: lib/kateconfigdialog.cpp:259
+#, kde-format
+msgid "&Auto hide tabs"
+msgstr "Varaqalarni &avtomatik yaşiriş"
+
+#: lib/kateconfigdialog.cpp:261
+#, kde-format
+msgid "When checked tabs will be hidden if only one document is open."
+msgstr "Belgilanganda, faqat bitta hujjat oçiq bölsa varaqalar yaşiriladi."
+
+#: lib/kateconfigdialog.cpp:265
+#, kde-format
+msgid "&Show close button"
+msgstr "Yopiş tugmasini &körsatiş"
+
+#: lib/kateconfigdialog.cpp:267
+#, kde-format
+msgid "When checked each tab will display a close button."
+msgstr "Belgilanganda har bir varaqada yopiş tugmasi körsatiladi."
+
+#: lib/kateconfigdialog.cpp:271
+#, kde-format
+msgid "&Expand tabs"
+msgstr "Varaqalarni &kengaytiriş"
+
+#: lib/kateconfigdialog.cpp:273
+#, kde-format
+msgid "When checked tabs take as much size as possible."
+msgstr "Belgilanganda varaqalar imkon qadar katta joy egallaydi."
+
+#: lib/kateconfigdialog.cpp:277
+#, kde-format
+msgid "&Double click opens a new document"
+msgstr "&Ikki marta bosiş yangi hujjatni oçadi"
+
+#: lib/kateconfigdialog.cpp:279
+#, kde-format
+msgid "When checked double click opens a new document."
+msgstr "Belgilanganda siçqonça bilan ikki marta bosiş yangi hujjatni oçadi."
+
+#: lib/kateconfigdialog.cpp:283
+#, kde-format
+msgid "&Middle click closes a document"
+msgstr "&Örta tugmani bosiş hujjatni yopadi"
+
+#: lib/kateconfigdialog.cpp:285
+#, kde-format
+msgid "When checked middle click closes a document."
+msgstr "Belgilanganda siçqonçaning örta tugmasini bosiş hujjatni yopadi."
+
+#: lib/kateconfigdialog.cpp:289
+#, kde-format
+msgid "Allow tab scrolling"
+msgstr "Varaqalarni aylantirişga ruxsat beriş"
+
+#: lib/kateconfigdialog.cpp:291
+#, kde-format
+msgid ""
+"When checked this will allow scrolling in tab bar when number of tabs is large"
+"."
+msgstr ""
+"Belgilanganda varaqalar soni köp bölganda varaqalar panelini aylantiriş imkoni"
+"ni beradi."
+
+#: lib/kateconfigdialog.cpp:295
+#, kde-format
+msgid "Elide tab text"
+msgstr "Varaqa matnini qisqartiriş"
+
+#: lib/kateconfigdialog.cpp:297
+#, kde-format
+msgid "When checked tab text might be elided if it is too long."
+msgstr "Belgilanganda varaqa matni juda uzun bölsa qisqartirilişi mumkin."
+
+#: lib/kateconfigdialog.cpp:301
+#, kde-format
+msgid "Open new tabs to the right of the current tab"
+msgstr "Yangi varaqalarni joriy varaqaning öng tomonida oçiş"
+
+#: lib/kateconfigdialog.cpp:303
+#, kde-format
+msgid "If unchecked the new tab will open at the end."
+msgstr "Agar belgilanmasa, yangi varaqa oxirida oçiladi."
+
+#: lib/kateconfigdialog.cpp:314
+#, kde-format
+msgid "Allow cycling through tabs"
+msgstr "Varaqalar böylab davriy ötişga ruxsat beriş"
+
+#: lib/kateconfigdialog.cpp:316
+#, kde-format
+msgctxt "If 'Allow cycling through tabs' is disabled."
+msgid ""
+"If unchecked, the action '%1'/'%2' will not go to first/last tab after reachin"
+"g the end."
+msgstr ""
+"Agar belgilanmasa, '%1'/'%2' amali oxiriga yetgandan söng birinçi/oxirgi varaq"
+"aga ötmaydi."
+
+#: lib/kateconfigdialog.cpp:339
+#, kde-format
+msgid "&Mouse"
+msgstr "&Siçqonça"
+
+#: lib/kateconfigdialog.cpp:344
+#, kde-format
+msgid "&Backward button pressed:"
+msgstr "&Orqaga tugmasi bosilganda:"
+
+#: lib/kateconfigdialog.cpp:349
+#, kde-format
+msgid "Previous tab"
+msgstr "Oldingi varaqa"
+
+#: lib/kateconfigdialog.cpp:349
+#, kde-format
+msgid "History back"
+msgstr "Tarix böyiça orqaga"
+
+#: lib/kateconfigdialog.cpp:355
+#, kde-format
+msgid "&Forward button pressed:"
+msgstr "&Oldinga tugmasi bosilganda:"
+
+#: lib/kateconfigdialog.cpp:360
+#, kde-format
+msgid "Next tab"
+msgstr "Keyingi varaqa"
+
+#: lib/kateconfigdialog.cpp:360
+#, kde-format
+msgid "History forward"
+msgstr "Tarix böyiça oldinga"
+
+#: lib/kateconfigdialog.cpp:377
+#, kde-format
+msgid "Diff Style:"
+msgstr "Farqlar uslubi:"
+
+#: lib/kateconfigdialog.cpp:384
+#, kde-format
+msgid "Navigation Bar"
+msgstr "Navigatsiya paneli"
+
+#: lib/kateconfigdialog.cpp:389
+#, kde-format
+msgid "Show current symbol in navigation bar"
+msgstr "Navigatsiya panelida joriy belgini körsatiş"
+
+#: lib/kateconfigdialog.cpp:399
+#, kde-format
+msgid "Diagnostics limit:"
+msgstr "Diagnostika çegarasi:"
+
+#: lib/kateconfigdialog.cpp:404
+#, kde-format
+msgid "Max number of diagnostics allowed in the Diagnostics toolview."
+msgstr ""
+"Diagnostika vosita panelida ruxsat etilgan maksimal diagnostika maʼlumotlari s"
+"oni."
+
+#: lib/kateconfigdialog.cpp:409
+#, kde-format
+msgid "Show diagnostic messages at the end of the line"
+msgstr "Diagnostika xabarlarini satr oxirida körsatiş"
+
+#: lib/kateconfigdialog.cpp:411
+#, kde-format
+msgid ""
+"Show the message of the most severe diagnostic of a line after its text."
+msgstr ""
+"Satrning eng jiddiy diagnostika xabarini uning matnidan keyin körsatiş."
+
+#: lib/kateconfigdialog.cpp:415 lib/texthint/hintview.cpp:25
+#, kde-format
+msgid "Context"
+msgstr "Kontekst"
+
+#: lib/kateconfigdialog.cpp:420
+#, kde-format
+msgid "Enable tool view"
+msgstr "Vosita panelini yoqiş"
+
+#: lib/kateconfigdialog.cpp:422
+#, kde-format
+msgid ""
+"A tool view to display context associated with the current cursor position (LS"
+"P hints, diagnostics)"
+msgstr ""
+"Joriy kursor joylaşuvi bilan boğliq kontekstni (LSP maslahatlari, diagnostika)"
+" körsatiş uçun vosita paneli"
+
+#: lib/kateconfigdialog.cpp:437
+#, kde-format
+msgid "Session"
+msgstr "Seans"
+
+#: lib/kateconfigdialog.cpp:439
+#, kde-format
+msgid "Session Management"
+msgstr "Seansni boşqariş"
+
+#: lib/kateconfigdialog.cpp:451
+#, kde-format
+msgctxt "The special case of 'Delete unused meta-information after'"
+msgid "(never)"
+msgstr "(heç qaçon)"
+
+#: lib/kateconfigdialog.cpp:453
+#, kde-format
+msgctxt "The suffix of 'Delete unused meta-information after'"
+msgid "%v day"
+msgid_plural "%v days"
+msgstr[0] "%v kun"
+msgstr[1] "%v kun"
+
+#: lib/kateconfigdialog.cpp:483
+#, kde-format
+msgid ""
+"When a window is closed the documents opened only in this window are closed as"
+" well."
+msgstr "Oyna yopilganda faqat şu oynada oçilgan hujjatlar ham yopiladi."
+
+#: lib/kateconfigdialog.cpp:518
+#, kde-format
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#: lib/kateconfigdialog.cpp:520
+#, kde-format
+msgid "Plugin Manager"
+msgstr "Plagin boşqaruvçisi"
+
+#: lib/kateconfigdialog.cpp:538 lib/kateconfigdialog.cpp:540
+#, kde-format
+msgid "User Feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi"
+
+#: lib/kateconfigdialog.cpp:733
+#, kde-format
+msgid "Bad PATH value"
+msgstr "Notoğri PATH qiymati"
+
+#: lib/kateconfigdialog.cpp:733
+#, kde-format
+msgid "The path '%1' doesn't exist"
+msgstr "'%1' yöli mavjud emas"
+
+#: lib/kateconfigdialog.cpp:809
+#, kde-format
+msgid ""
+"You have unsaved changes. Do you want to apply the changes or discard them?"
+msgstr ""
+"Saqlanmagan özgartirişlar mavjud. Özgartirişlarni qöllaşni xohlaysizmi yoki ul"
+"arni rad etasizmi?"
+
+#: lib/kateconfigplugindialogpage.cpp:78
+#, kde-format
+msgid ""
+"Here you can see all available Kate plugins. Those with a check mark are loade"
+"d, and will be loaded again the next time Kate is started."
+msgstr ""
+"Bu yerda barça mavjud Kate plaginlarini körişingiz mumkin. Belgilangan plaginl"
+"ar yuklangan bölib, Kate keyingi safar işga tuşganda yana yuklanadi."
+
+#: lib/kateconfigplugindialogpage.cpp:82
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: lib/kateconfigplugindialogpage.cpp:82
+#, kde-format
+msgid "Description"
+msgstr "Tavsif"
+
+#: lib/katedocmanager.cpp:362
+#, kde-format
+msgid "Starting Up"
+msgstr "Işga tuşmoqda"
+
+#: lib/katedocmanager.cpp:363
+#, kde-format
+msgid "Reopening files from the last session..."
+msgstr "Oxirgi seansdagi fayllar qaytadan oçilmoqda..."
+
+#: lib/katedocmanager.cpp:538
+#, kde-format
+msgid "Cannot pin untitled documents."
+msgstr "Nomsiz hujjatlarni qadab bölmaydi."
+
+#: lib/katedocmanager.cpp:543
+#, kde-format
+msgid "Cannot pin non local documents."
+msgstr "Mahalliy bölmagan hujjatlarni qadab bölmaydi."
+
+#: lib/katefileactions.cpp:81
+#, kde-format
+msgid "Rename file"
+msgstr "Fayl nomini özgartiriş"
+
+#: lib/katefileactions.cpp:81
+#, kde-format
+msgid "New file name"
+msgstr "Yangi fayl nomi"
+
+#: lib/katefileactions.cpp:97
+#, kde-format
+msgid ""
+"File \"%1\" is already open in another document. Please close that document fi"
+"rst if you want to overwrite it or choose a different name."
+msgstr ""
+"\"%1\" fayli allaqaçon boşqa hujjatda oçiq. Agar uning ustiga yozmoqçi bölsang"
+"iz, avval öşa hujjatni yoping yoki boşqa nom tanlang."
+
+#: lib/katefileactions.cpp:130
+#, kde-format
+msgid "File \"%1\" could not be moved to \"%2\""
+msgstr "\"%1\" faylini \"%2\" ga köçirib bölmadi"
+
+#: lib/katefileactions.cpp:151
+#, kde-format
+msgid "Do you really want to delete file \"%1\"?"
+msgstr "Haqiqatan ham \"%1\" faylini öçirmoqçimisiz?"
+
+#: lib/katefileactions.cpp:152
+#, kde-format
+msgid "Delete file"
+msgstr "Faylni öçiriş"
+
+#: lib/katefileactions.cpp:175
+#, kde-format
+msgid "File \"%1\" could not be deleted."
+msgstr "\"%1\" faylini öçirib bölmadi."
+
+#: lib/katefileactions.cpp:234
+#, kde-format
+msgid "&Other Application..."
+msgstr "&Boşqa ilova..."
+
+#: lib/katemainwindow.cpp:306
+#, kde-format
+msgid "Use this command to show or hide the view's statusbar"
+msgstr ""
+"Körinişning holat panelini körsatiş yoki yaşiriş uçun uşbu buyruqdan foydalani"
+"ng"
+
+#: lib/katemainwindow.cpp:312
+#, kde-format
+msgid "Show &Tabs"
+msgstr "&Varaqalarni körsatiş"
+
+#: lib/katemainwindow.cpp:315
+#, kde-format
+msgid "Use this command to show or hide the tabs for the views"
+msgstr ""
+"Körinişlar uçun varaqalarni körsatiş yoki yaşiriş uçun uşbu buyruqdan foydalan"
+"ing"
+
+#: lib/katemainwindow.cpp:317
+#, kde-format
+msgid "Sho&w Path in Titlebar"
+msgstr "Sarlavha panelida &yölni körsatiş"
+
+#: lib/katemainwindow.cpp:322
+#, kde-format
+msgid "Show the complete document path in the window caption"
+msgstr "Oyna sarlavhasida hujjatning töliq yölini körsatiş"
+
+#: lib/katemainwindow.cpp:324
+#, kde-format
+msgid "Show Navigation Bar"
+msgstr "Navigatsiya panelini körsatiş"
+
+#: lib/katemainwindow.cpp:342
+#, kde-format
+msgid "&Window Color Scheme"
+msgstr "&Oyna rang sxemasi"
+
+#: lib/katemainwindow.cpp:346
+#, kde-format
+msgid "&Previous Tab"
+msgstr "&Oldingi varaqa"
+
+#: lib/katemainwindow.cpp:347
+#, kde-format
+msgid "Focus the previous tab."
+msgstr "Oldingi varaqaga ötiş."
+
+#: lib/katemainwindow.cpp:354
+#, kde-format
+msgid "&Next Tab"
+msgstr "&Keyingi varaqa"
+
+#: lib/katemainwindow.cpp:355
+#, kde-format
+msgid "Focus the next tab."
+msgstr "Keyingi varaqaga ötiş."
+
+#: lib/katemainwindow.cpp:364
+#, kde-format
+msgctxt "@action Shortcut entry"
+msgid "Switch to Tab %1"
+msgstr "%1-varaqaga ötiş"
+
+#: lib/katemainwindow.cpp:384
+#, kde-format
+msgid "&Quick Open"
+msgstr "&Tezkor oçiş"
+
+#: lib/katemainwindow.cpp:387
+#, kde-format
+msgid "Open a form to quick open documents."
+msgstr "Hujjatlarni tezkor oçiş şaklini oçiş."
+
+#: lib/katemainwindow.cpp:424
+#, kde-format
+msgid "Output"
+msgstr "Çiqiş"
+
+#: lib/katemainwindow.cpp:435
+#, kde-format
+msgid "Create a new document"
+msgstr "Yangi hujjat yaratiş"
+
+#: lib/katemainwindow.cpp:437
+#, kde-format
+msgid "Open an existing document for editing"
+msgstr "Tahrirlaş uçun mavjud hujjatni oçiş"
+
+#: lib/katemainwindow.cpp:447
+#, kde-format
+msgid ""
+"This lists files which you have opened recently, and allows you to easily open"
+" them again."
+msgstr ""
+"Bu yerda yaqinda oçilgan fayllar röyxati keltirilgan bölib, ularni osongina qa"
+"ytadan oçiş imkonini beradi."
+
+#: lib/katemainwindow.cpp:451
+#, kde-format
+msgid "Sa&ve All"
+msgstr "Barçasini &saqlaş"
+
+#: lib/katemainwindow.cpp:454
+#, kde-format
+msgid "Save all open, modified documents to disk."
+msgstr "Barça oçiq, özgartirilgan hujjatlarni diskka saqlaş."
+
+#: lib/katemainwindow.cpp:457
+#, kde-format
+msgid "Reload A&ll"
+msgstr "Barçasini &qayta yuklaş"
+
+#: lib/katemainwindow.cpp:459
+#, kde-format
+msgid "Reload all open documents."
+msgstr "Barça oçiq hujjatlarni qayta yuklaş."
+
+#: lib/katemainwindow.cpp:468
+#, kde-format
+msgid "Copies the file path of the current file to clipboard."
+msgstr "Joriy faylning yölini almaşiş buferiga nusxalaydi."
+
+#: lib/katemainwindow.cpp:472
+#, kde-format
+msgid "Copy Filename"
+msgstr "Fayl nomidan nusxa oliş"
+
+#: lib/katemainwindow.cpp:478
+#, kde-format
+msgid "Copies the file name of the current file to clipboard."
+msgstr "Joriy faylning nomini almaşiş buferiga nusxalaydi."
+
+#: lib/katemainwindow.cpp:482 lib/welcomeview/welcomeview.cpp:275
+#, kde-format
+msgid "&Open Containing Folder"
+msgstr "&Joylaşgan jildini oçiş"
+
+#: lib/katemainwindow.cpp:487
+#, kde-format
+msgid "Opens containing folder of the current file."
+msgstr "Joriy fayl joylaşgan jildni oçadi."
+
+#: lib/katemainwindow.cpp:491
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rename..."
+msgstr "Nomini özgartiriş..."
+
+#: lib/katemainwindow.cpp:496
+#, kde-format
+msgid "Renames the file belonging to the current document."
+msgstr "Joriy hujjatga tegişli fayl nomini özgartiradi."
+
+#: lib/katemainwindow.cpp:500
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: lib/katemainwindow.cpp:505 lib/katemainwindow.cpp:514
+#, kde-format
+msgid "Deletes the file belonging to the current document."
+msgstr "Joriy hujjatga tegişli faylni öçiradi."
+
+#: lib/katemainwindow.cpp:509
+#, kde-format
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: lib/katemainwindow.cpp:517 lib/katemainwindow.cpp:519
+#, kde-format
+msgid "Compare"
+msgstr "Soliştiriş"
+
+#: lib/katemainwindow.cpp:519
+#, kde-format
+msgid "Use the Tabbar context menu to compare two documents"
+msgstr ""
+"Ikkita hujjatni soliştiriş uçun varaqalar paneli kontekst menyusidan foydalani"
+"ng"
+
+#: lib/katemainwindow.cpp:521
+#, kde-format
+msgid "Shows a hint how to compare documents."
+msgstr "Hujjatlarni qanday soliştiriş haqida maslahat körsatadi."
+
+#: lib/katemainwindow.cpp:524
+#, kde-format
+msgid "Close Orp&haned"
+msgstr "&Yetim qolganlarini yopiş"
+
+#: lib/katemainwindow.cpp:526
+#, kde-format
+msgid ""
+"Close all documents in the file list that could not be reopened, because they "
+"are not accessible anymore."
+msgstr ""
+"Fayllar röyxatidagi endi mavjud bölmasligi sababli qayta oçib bölmaydigan barç"
+"a hujjatlarni yopiş."
+
+#: lib/katemainwindow.cpp:530
+#, kde-format
+msgid "Close the current document."
+msgstr "Joriy hujjatni yopiş."
+
+#: lib/katemainwindow.cpp:533
+#, kde-format
+msgid "Close O&ther"
+msgstr "&Boşqalarini yopiş"
+
+#: lib/katemainwindow.cpp:537
+#, kde-format
+msgid "Close other open documents."
+msgstr "Boşqa oçiq hujjatlarni yopiş."
+
+#: lib/katemainwindow.cpp:540
+#, kde-format
+msgid "Clos&e All"
+msgstr "Barçasini &yopiş"
+
+#: lib/katemainwindow.cpp:542
+#, kde-format
+msgid "Close all open documents."
+msgstr "Barça oçiq hujjatlarni yopiş."
+
+#: lib/katemainwindow.cpp:545
+#, kde-format
+msgid "&Reopen Latest Closed Document(s)"
+msgstr "Oxirgi yopilgan hujjat(lar)ni &qayta oçiş"
+
+#: lib/katemainwindow.cpp:547
+#, kde-format
+msgid "Reopen the document or documents that were most recently closed"
+msgstr "Eng oxirgi yopilgan hujjat yoki hujjatlarni qayta oçiş"
+
+#: lib/katemainwindow.cpp:550
+#, kde-format
+msgid "Close &Window"
+msgstr "&Oynani yopiş"
+
+#: lib/katemainwindow.cpp:554
+#, kde-format
+msgid "Close this window"
+msgstr "Uşbu oynani yopiş"
+
+#: lib/katemainwindow.cpp:559
+#, kde-format
+msgid "Quit the application"
+msgstr "Ilovadan çiqiş"
+
+#: lib/katemainwindow.cpp:563
+#, kde-format
+msgid "New &Window"
+msgstr "&Yangi oyna"
+
+#: lib/katemainwindow.cpp:566
+#, kde-format
+msgid "Create a new window."
+msgstr "Yangi oyna yaratiş."
+
+#: lib/katemainwindow.cpp:577
+#, kde-format
+msgid "Open W&ith"
+msgstr "...bilan &oçiş"
+
+#: lib/katemainwindow.cpp:579
+#, kde-format
+msgid ""
+"Open the current document using another application registered for its file ty"
+"pe, or an application of your choice."
+msgstr ""
+"Joriy hujjatni uşbu fayl turi uçun röyxatdan ötgan boşqa ilova yoki siz tanlag"
+"an ilova yordamida oçiş."
+
+#: lib/katemainwindow.cpp:587
+#, kde-format
+msgid "Configure the application's keyboard shortcut assignments."
+msgstr "Ilovaning klaviatura tezkor tugmalarini sozlaş."
+
+#: lib/katemainwindow.cpp:590
+#, kde-format
+msgid "Configure which items should appear in the toolbar(s)."
+msgstr "Asboblar panel(lar)ida qaysi elementlar körinişini sozlaş."
+
+#: lib/katemainwindow.cpp:593
+#, kde-format
+msgid ""
+"Configure various aspects of this application and the editing component."
+msgstr "Uşbu ilovaning turli jihatlarini va tahrirlaş komponentini sozlaş."
+
+#: lib/katemainwindow.cpp:597
+#, kde-format
+msgid "&Plugins Handbook"
+msgstr "&Plaginlar qöllanmasi"
+
+#: lib/katemainwindow.cpp:599
+#, kde-format
+msgid "This shows help files for various available plugins."
+msgstr "Bu mavjud plaginlar uçun yordam fayllarini körsatadi."
+
+#: lib/katemainwindow.cpp:620
+#, kde-format
+msgid "Sess&ions"
+msgstr "&Seanslar"
+
+#: lib/katemainwindow.cpp:626
+#, kde-format
+msgctxt "Menu entry Session->New Session"
+msgid "&New Session"
+msgstr "&Yangi seans"
+
+#: lib/katemainwindow.cpp:631
+#, kde-format
+msgid "&Recent Sessions"
+msgstr "&Yaqindagi seanslar"
+
+#: lib/katemainwindow.cpp:636
+#, kde-format
+msgid "&All Sessions"
+msgstr "&Barça seanslar"
+
+#: lib/katemainwindow.cpp:643
+#, kde-format
+msgid "&Manage Sessions..."
+msgstr "Seanslarni &boşqariş..."
+
+#: lib/katemainwindow.cpp:652
+#, kde-format
+msgid "&Save Session"
+msgstr "Seansni &saqlaş"
+
+#: lib/katemainwindow.cpp:658
+#, kde-format
+msgid "Save Session &As..."
+msgstr "Seansni ...&sifatida saqlaş..."
+
+#: lib/katemainwindow.cpp:666
+#, kde-format
+msgid "Pin/Unpin Active Document"
+msgstr "Faol hujjatni qadaş/böşatiş"
+
+#: lib/katemainwindow.cpp:675
+#, kde-format
+msgid "Open Next Pinned Document"
+msgstr "Keyingi qadalgan hujjatni oçiş"
+
+#: lib/katemainwindow.cpp:682 lib/kateviewspace.cpp:71
+#, kde-format
+msgid "Go to Previous Location"
+msgstr "Oldingi joylaşuvga ötiş"
+
+#: lib/katemainwindow.cpp:691 lib/kateviewspace.cpp:83
+#, kde-format
+msgid "Go to Next Location"
+msgstr "Keyingi joylaşuvga ötiş"
+
+#: lib/katemainwindow.cpp:699
+#, kde-format
+msgid "Show File Git History"
+msgstr "Faylning Git tarixini körsatiş"
+
+#: lib/katemainwindow.cpp:710
+#, kde-format
+msgid "&Windows"
+msgstr "&Oynalar"
+
+#: lib/katemainwindow.cpp:749
+#, kde-format
+msgid "This will close all open documents. Are you sure you want to continue?"
+msgstr "Bu barça oçiq hujjatlarni yopadi. Davom etişga işonçingiz komilmi?"
+
+#: lib/katemainwindow.cpp:750
+#, kde-format
+msgid "Close all documents?"
+msgstr "Barça hujjatlar yopilsinmi?"
+
+#: lib/katemainwindow.cpp:751
+#, kde-format
+msgid "Close All"
+msgstr "Barçasini yopiş"
+
+#: lib/katemainwindow.cpp:765
+#, kde-format
+msgid ""
+"This will close all open documents beside the current one. Are you sure you wa"
+"nt to continue?"
+msgstr ""
+"Bu joriy hujjatdan taşqari barça oçiq hujjatlarni yopadi. Davom etişga işonçin"
+"giz komilmi?"
+
+#: lib/katemainwindow.cpp:766
+#, kde-format
+msgid "Close all documents beside current one?"
+msgstr "Joriy hujjatdan taşqari barça hujjatlar yopilsinmi?"
+
+#: lib/katemainwindow.cpp:767
+#, kde-format
+msgid "Close Others"
+msgstr "Boşqalarini yopiş"
+
+#: lib/katemainwindow.cpp:842
+#, kde-format
+msgid "New file opened while trying to close Kate, closing aborted."
+msgstr "Kate yopilayotganda yangi fayl oçildi, yopiş töxtatildi."
+
+#: lib/katemainwindow.cpp:842
+#, kde-format
+msgid "Closing Aborted"
+msgstr "Yopiş töxtatildi"
+
+#: lib/katemainwindow.cpp:997
+#, kde-format
+msgid ""
+"This will hide the menu bar completely. You can show it again by typing %1."
+msgstr ""
+"Bu menyu panelini butunlay yaşiradi. Uni %1 tugmasini bosib qayta körsatişingi"
+"z mumkin."
+
+#: lib/katemainwindow.cpp:1000
+#, kde-format
+msgid "Hide menu bar"
+msgstr "Menyu panelini yaşiriş"
+
+#: lib/katemainwindow.cpp:1181
+#, kde-format
+msgid ""
+"You dropped the directory %1 into Kate. Do you want to open all files containe"
+"d in it?"
+msgstr ""
+"Siz %1 katalogini Kate oynasiga taşladingiz. Uning içidagi barça fayllarni oçi"
+"şni xohlaysizmi?"
+
+#: lib/katemainwindow.cpp:1184
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Files Recursively"
+msgstr "Fayllarni rekursiv oçiş"
+
+#: lib/katemainwindow.cpp:1185
+#, kde-format
+msgctxt "@action:button"
+msgid "Open All Files"
+msgstr "Barça fayllarni oçiş"
+
+#: lib/katemdi.cpp:83
+#, kde-format
+msgid "Toolview Manager"
+msgstr "Vosita panellarini boşqaruvçi"
+
+#: lib/katemdi.cpp:101
+#, kde-format
+msgid "Sidebar Buttons"
+msgstr "Yon panel tugmalari"
+
+#: lib/katemdi.cpp:104
+#, kde-format
+msgid "Focus Toolview"
+msgstr "Vosita paneliga fokuslaş"
+
+#: lib/katemdi.cpp:107
+#, kde-format
+msgid "Tool &Views"
+msgstr "Vosita &panellari"
+
+#: lib/katemdi.cpp:109
+#, kde-format
+msgid "Show Side&bars"
+msgstr "Yon &panellarni körsatiş"
+
+#: lib/katemdi.cpp:117
+#, kde-format
+msgid "Hide All Tool Views"
+msgstr "Barça vosita panellarini yaşiriş"
+
+#: lib/katemdi.cpp:165
+#, kde-format
+msgid "Show %1"
+msgstr "%1 panelini körsatiş"
+
+#: lib/katemdi.cpp:187
+#, kde-format
+msgid "Show %1 Button"
+msgstr "%1 tugmasini körsatiş"
+
+#: lib/katemdi.cpp:206
+#, kde-format
+msgid "Focus %1"
+msgstr "%1 paneliga fokuslaş"
+
+#: lib/katemdi.cpp:1127
+#, kde-format
+msgid "Configure..."
+msgstr "Sozlaş..."
+
+#: lib/katemdi.cpp:1131
+#, kde-format
+msgid "Hide Button"
+msgstr "Tugmani yaşiriş"
+
+#: lib/katemdi.cpp:1133
+#, kde-format
+msgid "Move To"
+msgstr "Köçiriş"
+
+#: lib/katemdi.cpp:1138
+#, kde-format
+msgid "Own Section"
+msgstr "Şaxsiy bölim"
+
+#: lib/katemdi.cpp:1144 lib/katemdi.cpp:1152
+#, kde-format
+msgid "One Down"
+msgstr "Bitta pastga"
+
+#: lib/katemdi.cpp:1146 lib/katemdi.cpp:1157
+#, kde-format
+msgid "One Right"
+msgstr "Bitta öngga"
+
+#: lib/katemdi.cpp:1150
+#, kde-format
+msgid "One Up"
+msgstr "Bitta yuqoriga"
+
+#: lib/katemdi.cpp:1155
+#, kde-format
+msgid "One Left"
+msgstr "Bitta çapga"
+
+#: lib/katemdi.cpp:1164
+#, kde-format
+msgid "Left Sidebar"
+msgstr "Çap yon panel"
+
+#: lib/katemdi.cpp:1168
+#, kde-format
+msgid "Right Sidebar"
+msgstr "Öng yon panel"
+
+#: lib/katemdi.cpp:1172
+#, kde-format
+msgid "Top Sidebar"
+msgstr "Yuqori yon panel"
+
+#: lib/katemdi.cpp:1176
+#, kde-format
+msgid "Bottom Sidebar"
+msgstr "Pastki yon panel"
+
+#: lib/katemdi.cpp:1793
+#, kde-format
+msgid ""
+"<qt>You are about to hide the sidebars. With hidden sidebars it is not possibl"
+"e to directly access the tool views with the mouse anymore, so if you need to "
+"access the sidebars again invoke <b>View &gt; Tool Views &gt; Show Sidebars</b"
+"> in the menu. It is still possible to show/hide the tool views with the assig"
+"ned shortcuts.</qt>"
+msgstr ""
+"<qt>Siz yon panellarni yaşirmoqçisiz. Yon panellar yaşirilganda siçqonça yorda"
+"mida vosita panellariga töğridan-töğri kirib bölmaydi, şuning uçun yon panella"
+"rga qayta kiriş kerak bölsa menyudan <b>Köriniş &gt; Vosita panellari &gt; Yon"
+" panellarni körsatiş</b> bandini tanlang. Biriktirilgan tezkor tugmalar yordam"
+"ida vosita panellarini körsatiş/yaşiriş imkoniyati saqlanib qoladi.</qt>"
+
+#: lib/katemwmodonhddialog.cpp:54
+#, kde-format
+msgid "Documents Modified on Disk"
+msgstr "Diskda özgartirilgan hujjatlar"
+
+#: lib/katemwmodonhddialog.cpp:69
+#, kde-format
+msgid ""
+"<qt>The documents listed below have changed on disk.<p>Select one or more at o"
+"nce, and press an action button until the list is empty.</p></qt>"
+msgstr ""
+"<qt>Quyida keltirilgan hujjatlar diskda özgartirilgan.<p>Bir yoki bir neçtasin"
+"i tanlang va röyxat böşagunça amal tugmasini bosing.</p></qt>"
+
+#: lib/katemwmodonhddialog.cpp:79
+#, kde-format
+msgid "Filename"
+msgstr "Fayl nomi"
+
+#: lib/katemwmodonhddialog.cpp:79
+#, kde-format
+msgid "Status on Disk"
+msgstr "Diskdagi holati"
+
+#: lib/katemwmodonhddialog.cpp:84
+#, kde-format
+msgid "Modified"
+msgstr "Özgargan:"
+
+#: lib/katemwmodonhddialog.cpp:84
+#, kde-format
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: lib/katemwmodonhddialog.cpp:84
+#, kde-format
+msgid "Deleted"
+msgstr "Öçirilgan"
+
+#: lib/katemwmodonhddialog.cpp:107
+#, kde-format
+msgid "&View Difference"
+msgstr "&Farqni köriş"
+
+#: lib/katemwmodonhddialog.cpp:108
+#, kde-format
+msgid ""
+"Calculates the difference between the editor contents and the disk file for th"
+"e selected document."
+msgstr ""
+"Tanlangan hujjat uçun tahrirçi tarkibi va diskdagi fayl örtasidagi farqni hiso"
+"blaydi."
+
+#: lib/katemwmodonhddialog.cpp:116
+#, kde-format
+msgid "&Ignore Changes"
+msgstr "Özgarişlarni &eʼtiborsiz qoldiriş"
+
+#: lib/katemwmodonhddialog.cpp:117
+#, kde-format
+msgid "Remove modified flag from selected documents"
+msgstr "Tanlangan hujjatlardan özgartirilganlik belgisini olib taşlaş"
+
+#: lib/katemwmodonhddialog.cpp:123
+#, kde-format
+msgid "Overwrite selected documents, discarding disk changes"
+msgstr ""
+"Diskdagi özgarişlarni rad etgan holda tanlangan hujjatlar ustidan yoziş"
+
+#: lib/katemwmodonhddialog.cpp:127
+#, kde-format
+msgid "&Reload"
+msgstr "&Qayta yuklaş"
+
+#: lib/katemwmodonhddialog.cpp:129
+#, kde-format
+msgid "Reload selected documents from disk"
+msgstr "Tanlangan hujjatlarni diskdan qayta yuklaş"
+
+#: lib/katemwmodonhddialog.cpp:191
+#, kde-format
+msgid ""
+"Could not save the document \n"
+"'%1'"
+msgstr "Hujjatni saqlab bölmadi \n'%1'"
+
+#: lib/katemwmodonhddialog.cpp:281
+#, kde-format
+msgid "Failed to create a temporary file"
+msgstr "Vaqtinçalik faylni yaratib bölmadi"
+
+#: lib/katemwmodonhddialog.cpp:292
+#, kde-format
+msgid "Please install git to view diffs"
+msgstr "Farqlarni köriş uçun git dasturini örnating"
+
+#: lib/katemwmodonhddialog.cpp:316
+#, kde-format
+msgid ""
+"The diff command failed. Please make sure that git is installed and in your PA"
+"TH."
+msgstr ""
+"diff buyruği bajarilmadi. git örnatilganligiga va PATH özgaruvçisida mavjudlig"
+"iga işonç hosil qiling."
+
+#: lib/katemwmodonhddialog.cpp:318
+#, kde-format
+msgid "Error Creating Diff"
+msgstr "Farqni yaratişda xatolik"
+
+#: lib/katemwmodonhddialog.cpp:325
+#, kde-format
+msgid "[OLD]"
+msgstr "[ESKI]"
+
+#: lib/katemwmodonhddialog.cpp:326
+#, kde-format
+msgid "[NEW]"
+msgstr "[YANGI]"
+
+#: lib/kateoutputview.cpp:176
+#, kde-format
+msgid "Search..."
+msgstr "Qidiriş..."
+
+#: lib/kateoutputview.cpp:192
+#, kde-format
+msgid "Copy all text to clipboard"
+msgstr "Barça matndan almaşiş buferiga nusxa oliş"
+
+#: lib/kateoutputview.cpp:197
+#, kde-format
+msgid "Clear all messages"
+msgstr "Barça xabarlarni tozalaş"
+
+#: lib/kateoutputview.cpp:411
+#, kde-format
+msgctxt "@info"
+msgid "Error"
+msgstr "Xato"
+
+#: lib/kateoutputview.cpp:415
+#, kde-format
+msgctxt "@info"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: lib/kateoutputview.cpp:419
+#, kde-format
+msgctxt "@info"
+msgid "Info"
+msgstr "Maʼlumot"
+
+#: lib/kateoutputview.cpp:424
+#, kde-format
+msgctxt "@info"
+msgid "Log"
+msgstr "Jurnal"
+
+#: lib/katesavemodifieddialog.cpp:80
+#, kde-format
+msgid "Save As (%1)"
+msgstr "...sifatida saqlaş (%1)"
+
+#: lib/katesavemodifieddialog.cpp:132
+#, kde-format
+msgid "Save Documents"
+msgstr "Hujjatlarni saqlaş"
+
+#: lib/katesavemodifieddialog.cpp:132
+#, kde-format
+msgid "Close Document"
+msgstr "Hujjatni yopiş"
+
+#: lib/katesavemodifieddialog.cpp:156
+#, kde-format
+msgid ""
+"The document \"%1\" has been modified. Do you want to save your changes or dis"
+"card them?"
+msgstr ""
+"\"%1\" hujjati özgartirildi. Özgarişlarni saqlaşni xohlaysizmi yoki ularni rad"
+" etasizmi?"
+
+#: lib/katesavemodifieddialog.cpp:160
+#, kde-format
+msgid ""
+"<qt>The following documents have been modified. Do you want to save them befor"
+"e closing?</qt>"
+msgstr ""
+"<qt>Quyidagi hujjatlar özgartirildi. Yopişdan oldin ularni saqlaşni xohlaysizm"
+"i?</qt>"
+
+#: lib/katesavemodifieddialog.cpp:169
+#, kde-format
+msgid "Documents"
+msgstr "Hujjatlar"
+
+#: lib/katesavemodifieddialog.cpp:169
+#, kde-format
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: lib/katesavemodifieddialog.cpp:179
+#, kde-format
+msgid "Se&lect All"
+msgstr "&Barçasini tanlaş"
+
+#: lib/katesavemodifieddialog.cpp:257
+#, kde-format
+msgid ""
+"Data you requested to be saved could not be written. Please choose how you wan"
+"t to proceed."
+msgstr ""
+"Saqlaş söralgan maʼlumotlarni yozib bölmadi. Qanday davom etişni tanlang."
+
+#: lib/kateurlbar.cpp:915
+#, kde-format
+msgctxt "@menu:action"
+msgid "Copy Location"
+msgstr "Manzilni nusxalaş"
+
+#: lib/kateurlbar.cpp:920
+#, kde-format
+msgctxt "@menu:action"
+msgid "Copy Filename"
+msgstr "Fayl nomidan nusxa oliş"
+
+#: lib/kateurlbar.cpp:926
+#, kde-format
+msgctxt "@menu:action"
+msgid "Copy Item"
+msgstr "Elementdan nusxa oliş"
+
+#: lib/kateviewmanager.cpp:150
+#, kde-format
+msgid "Split Ve&rtical"
+msgstr "&Vertikal böliş"
+
+#: lib/kateviewmanager.cpp:154
+#, kde-format
+msgid "Split the currently active view vertically into two views."
+msgstr "Joriy faol körinişni vertikal ravişda ikkita körinişga böliş."
+
+#: lib/kateviewmanager.cpp:158
+#, kde-format
+msgid "Split &Horizontal"
+msgstr "&Gorizontal böliş"
+
+#: lib/kateviewmanager.cpp:162
+#, kde-format
+msgid "Split the currently active view horizontally into two views."
+msgstr "Joriy faol körinişni gorizontal ravişda ikkita körinişga böliş."
+
+#: lib/kateviewmanager.cpp:166
+#, kde-format
+msgid "Move Document to New Vertical Split"
+msgstr "Hujjatni yangi vertikal bölinmaga köçiriş"
+
+#: lib/kateviewmanager.cpp:170
+#, kde-format
+msgid ""
+"Split the currently active view vertically into two views and move the current"
+"ly active document to right view."
+msgstr ""
+"Joriy faol körinişni vertikal ravişda ikkita körinişga böliş va joriy faol huj"
+"jatni öng körinişga köçiriş."
+
+#: lib/kateviewmanager.cpp:175
+#, kde-format
+msgid "Move Document to New Horizontal Split"
+msgstr "Hujjatni yangi gorizontal bölinmaga köçiriş"
+
+#: lib/kateviewmanager.cpp:179
+#, kde-format
+msgid ""
+"Split the currently active view horizontally into two views and move the curre"
+"ntly active document to view below."
+msgstr ""
+"Joriy faol körinişni gorizontal ravişda ikkita körinişga böliş va joriy faol h"
+"ujjatni pastki körinişga köçiriş."
+
+#: lib/kateviewmanager.cpp:184
+#, kde-format
+msgid "Cl&ose Current View"
+msgstr "Joriy &körinişni yopiş"
+
+#: lib/kateviewmanager.cpp:188
+#, kde-format
+msgid "Close the currently active split view"
+msgstr "Joriy faol bölingan körinişni yopiş"
+
+#: lib/kateviewmanager.cpp:192
+#, kde-format
+msgid "Close Inactive Views"
+msgstr "Nofaol körinişlarni yopiş"
+
+#: lib/kateviewmanager.cpp:195
+#, kde-format
+msgid "Close every view but the active one"
+msgstr "Faol körinişdan taşqari barça körinişlarni yopiş"
+
+#: lib/kateviewmanager.cpp:199
+#, kde-format
+msgid "Hide Inactive Views"
+msgstr "Nofaol körinişlarni yaşiriş"
+
+#: lib/kateviewmanager.cpp:203
+#, kde-format
+msgid "Hide every view but the active one"
+msgstr "Faol körinişdan taşqari barça körinişlarni yaşiriş"
+
+#: lib/kateviewmanager.cpp:206
+#, kde-format
+msgid "Toggle Orientation"
+msgstr "Yönalişni almaştiriş"
+
+#: lib/kateviewmanager.cpp:209
+#, kde-format
+msgid "Toggles the orientation of the current split view"
+msgstr "Joriy bölingan körinişning yönalişini almaştiradi"
+
+#: lib/kateviewmanager.cpp:212
+#, kde-format
+msgid "Next Split View"
+msgstr "Keyingi bölingan köriniş"
+
+#: lib/kateviewmanager.cpp:217
+#, kde-format
+msgid "Make the next split view the active one."
+msgstr "Keyingi bölingan körinişni faol qiliş."
+
+#: lib/kateviewmanager.cpp:220
+#, kde-format
+msgid "Previous Split View"
+msgstr "Oldingi bölingan köriniş"
+
+#: lib/kateviewmanager.cpp:225
+#, kde-format
+msgid "Make the previous split view the active one."
+msgstr "Oldingi bölingan körinişni faol qiliş."
+
+#: lib/kateviewmanager.cpp:228
+#, kde-format
+msgid "Left Split View"
+msgstr "Çap bölingan köriniş"
+
+#: lib/kateviewmanager.cpp:233
+#, kde-format
+msgid "Make the split view intuitively on the left the active one."
+msgstr "Çap tomondagi bölingan körinişni faol qiliş."
+
+#: lib/kateviewmanager.cpp:236
+#, kde-format
+msgid "Right Split View"
+msgstr "Öng bölingan köriniş"
+
+#: lib/kateviewmanager.cpp:241
+#, kde-format
+msgid "Make the split view intuitively on the right the active one."
+msgstr "Öng tomondagi bölingan körinişni faol qiliş."
+
+#: lib/kateviewmanager.cpp:244
+#, kde-format
+msgid "Upward Split View"
+msgstr "Yuqoridagi bölingan köriniş"
+
+#: lib/kateviewmanager.cpp:249
+#, kde-format
+msgid "Make the split view intuitively upward the active one."
+msgstr "Yuqori tomondagi bölingan körinişni faol qiliş."
+
+#: lib/kateviewmanager.cpp:252
+#, kde-format
+msgid "Downward Split View"
+msgstr "Pastdagi bölingan köriniş"
+
+#: lib/kateviewmanager.cpp:257
+#, kde-format
+msgid "Make the split view intuitively downward the active one."
+msgstr "Pastki tomondagi bölingan körinişni faol qiliş."
+
+#: lib/kateviewmanager.cpp:260
+#, kde-format
+msgid "Move Splitter Right"
+msgstr "Ajratgiçni öngga suriş"
+
+#: lib/kateviewmanager.cpp:263
+#, kde-format
+msgid "Move the splitter of the current view to the right"
+msgstr "Joriy köriniş ajratgiçini öngga suriş"
+
+#: lib/kateviewmanager.cpp:266
+#, kde-format
+msgid "Move Splitter Left"
+msgstr "Ajratgiçni çapga suriş"
+
+#: lib/kateviewmanager.cpp:269
+#, kde-format
+msgid "Move the splitter of the current view to the left"
+msgstr "Joriy köriniş ajratgiçini çapga suriş"
+
+#: lib/kateviewmanager.cpp:272
+#, kde-format
+msgid "Move Splitter Up"
+msgstr "Ajratgiçni yuqoriga suriş"
+
+#: lib/kateviewmanager.cpp:275
+#, kde-format
+msgid "Move the splitter of the current view up"
+msgstr "Joriy köriniş ajratgiçini yuqoriga suriş"
+
+#: lib/kateviewmanager.cpp:278
+#, kde-format
+msgid "Move Splitter Down"
+msgstr "Ajratgiçni pastga suriş"
+
+#: lib/kateviewmanager.cpp:281
+#, kde-format
+msgid "Move the splitter of the current view down"
+msgstr "Joriy köriniş ajratgiçini pastga suriş"
+
+#: lib/kateviewmanager.cpp:284
+#, kde-format
+msgid "Focus Navigation Bar"
+msgstr "Navigatsiya paneliga fokuslaş"
+
+#: lib/kateviewmanager.cpp:285
+#, kde-format
+msgid "Focus the navigation bar"
+msgstr "Navigatsiya paneliga fokuslaş"
+
+#: lib/kateviewmanager.cpp:292
+#, kde-format
+msgid "Welcome Page"
+msgstr "Xuş kelibsiz sahifasi"
+
+#: lib/kateviewmanager.cpp:297
+#, kde-format
+msgid "Show the welcome page"
+msgstr "Xuş kelibsiz sahifasini körsatiş"
+
+#: lib/kateviewmanager.cpp:303
+#, kde-format
+msgid "Toggle Scroll Synchronization"
+msgstr "Aylantiriş sinxronizatsiyasini yoqiş/öçiriş"
+
+#: lib/kateviewmanager.cpp:304
+#, kde-format
+msgid "Toggle scroll synchronization for the current view"
+msgstr "Joriy köriniş uçun aylantiriş sinxronizatsiyasini yoqiş/öçiriş"
+
+#: lib/kateviewmanager.cpp:314
+#, kde-format
+msgid "Detach Active Document"
+msgstr "Faol hujjatni ajratiş"
+
+#: lib/kateviewmanager.cpp:315
+#, kde-format
+msgid ""
+"Opens the active document in a new window and closes it in the current window"
+msgstr "Faol hujjatni yangi oynada oçadi va joriy oynada yopadi"
+
+#: lib/kateviewmanager.cpp:390
+#, kde-format
+msgid ""
+"<p>You are attempting to open one or more large files:</p><ul>%1</ul><p>Do you"
+" want to proceed?</p><p><strong>Beware that kate may stop responding for some "
+"time when opening large files.</strong></p>"
+msgstr ""
+"<p>Siz bir yoki bir neçta katta hajmli fayllarni oçişga urinmoqdasiz:</p><ul>%"
+"1</ul><p>Davom etişni xohlaysizmi?</p><p><strong>Katta fayllarni oçişda Kate b"
+"ir muddat javob bermay qolişi mumkinligini yodda tuting.</strong></p>"
+
+#: lib/kateviewmanager.cpp:393
+#, kde-format
+msgid "Opening Large File"
+msgstr "Katta fayl oçilmoqda"
+
+#: lib/kateviewmanager.cpp:596
+#, kde-format
+msgid "%1 cannot open folders"
+msgstr "%1 jildlarni oça olmaydi"
+
+#: lib/kateviewmanager.cpp:612
+#, kde-format
+msgid "The plugin required to open folders was not found"
+msgstr "Jildlarni oçiş uçun talab qilinadigan plagin topilmadi"
+
+#: lib/kateviewmanager.cpp:618
+#, kde-format
+msgid ""
+"In order to open folders, the <b>%1</b> plugin must be enabled. Enable it?"
+msgstr "Jildlarni oçiş uçun <b>%1</b> plagini yoqilişi kerak. U yoqilsinmi?"
+
+#: lib/kateviewmanager.cpp:621
+#, kde-format
+msgctxt "@title:window"
+msgid "Open Folder"
+msgstr "Jildni oçiş"
+
+#: lib/kateviewmanager.cpp:622
+#, kde-format
+msgctxt "@action:button"
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: lib/kateviewmanager.cpp:629
+#, kde-format
+msgid "Failed to enable <b>%1</b> plugin"
+msgstr "<b>%1</b> plaginini yoqib bölmadi"
+
+#: lib/kateviewmanager.cpp:650
+#, kde-format
+msgid "The file '%1' does not exist"
+msgstr "'%1' fayli mavjud emas"
+
+#: lib/kateviewspace.cpp:108
+#, kde-format
+msgid "Synchronize Scrolling"
+msgstr "Aylantirişni sinxronlaş"
+
+#: lib/kateviewspace.cpp:110
+#, kde-format
+msgid ""
+"Synchronize scrolling of this split-view with other synchronized split-views"
+msgstr ""
+"Uşbu bölingan körinişni aylantirişni boşqa sinxronlangan bölingan körinişlar b"
+"ilan sinxronlaş"
+
+#: lib/kateviewspace.cpp:132
+#, kde-format
+msgctxt "indicator for more documents"
+msgid "+%1"
+msgstr "+%1"
+
+#: lib/kateviewspace.cpp:137 lib/kateviewspace.cpp:270
+#, kde-format
+msgid "Click here to switch to the Quick Open view."
+msgstr "Tezkor oçiş körinişiga ötiş uçun şu yerga bosing."
+
+#: lib/kateviewspace.cpp:154
+#, kde-format
+msgid "Control view space splitting"
+msgstr "Köriniş maydonini bölişni boşqariş"
+
+#: lib/kateviewspace.cpp:271
+#, kde-format
+msgid ""
+"Currently, there is one more document open. To see all open documents, switch "
+"to the Quick Open view by clicking here."
+msgid_plural ""
+"Currently, there are %1 more documents open. To see all open documents, switch"
+" to the Quick Open view by clicking here."
+msgstr[0] ""
+"Hozirda yana bitta hujjat oçiq. Barça oçiq hujjatlarni köriş uçun şu yerga bos"
+"ib Tez oçiş körinişiga öting."
+msgstr[1] ""
+"Hozirda yana %1 ta hujjat oçiq. Barça oçiq hujjatlarni köriş uçun şu yerga bos"
+"ib Tez oçiş körinişiga öting."
+
+#: lib/kateviewspace.cpp:1165
+#, kde-format
+msgid "&Close Tab"
+msgstr "&Varaqani yopiş"
+
+#: lib/kateviewspace.cpp:1172
+#, kde-format
+msgid "Close &Other Tabs"
+msgstr "&Boşqa varaqalarni yopiş"
+
+#: lib/kateviewspace.cpp:1186
+#, kde-format
+msgid "Close All &Tabs"
+msgstr "Barça &varaqalarni yopiş"
+
+#: lib/kateviewspace.cpp:1219
+#, kde-format
+msgid "D&etach Document"
+msgstr "Hujjatni &ajratiş"
+
+#: lib/kateviewspace.cpp:1224
+#, kde-format
+msgid "Opens the document in a new window and closes it in the current window"
+msgstr "Hujjatni yangi oynada oçadi va joriy oynada yopadi"
+
+#: lib/kateviewspace.cpp:1265
+#, kde-format
+msgid "Compare with Active Document"
+msgstr "Faol hujjat bilan soliştiriş"
+
+#: lib/kateviewspace.cpp:1271
+#, kde-format
+msgid "Compare with Active Document Using"
+msgstr "Faol hujjat bilan quyidagi yordamida soliştiriş:"
+
+#: lib/kateviewspace.cpp:1279
+#, kde-format
+msgid "Unpin Document"
+msgstr "Hujjatni böşatiş"
+
+#: lib/kateviewspace.cpp:1281
+#, kde-format
+msgid "Pin Document"
+msgstr "Hujjatni qadaş"
+
+#: lib/ktexteditor_utils.cpp:254
+#, kde-format
+msgid "Can not open %1"
+msgstr "%1 ni oçib bölmadi"
+
+#: lib/mainwindow_commands.cpp:45
+#, kde-format
+msgid ""
+"No toolview found for name: '%1'. Is the plugin for it disabled or the name is"
+" misspelled?"
+msgstr ""
+"'%1' nomli vosita paneli topilmadi. Uning plagini öçirilganmi yoki nomi xato y"
+"ozilganmi?"
+
+#: lib/mainwindow_commands.cpp:48
+#, kde-format
+msgid "Script error. Expected a toolview name. Available: %1"
+msgstr "Skript xatosi. Vosita paneli nomi kutilgan edi. Mavjudlari: %1"
+
+#: lib/mainwindow_commands.cpp:56
+#, kde-format
+msgid "Scripting"
+msgstr "Skriptlar"
+
+#: lib/mainwindow_commands.cpp:77
+#, kde-format
+msgid ""
+"'showtoolview $toolview_name'. Show a toolview panel. Available panels: %1"
+msgstr ""
+"'showtoolview $toolview_name'. Vosita panelini körsatiş. Mavjud panellar: %1"
+
+#: lib/mainwindow_commands.cpp:79
+#, kde-format
+msgid ""
+"'showtoolview $toolview_name'. Hide a toolview panel. Available panels: %1"
+msgstr ""
+"'showtoolview $toolview_name'. Vosita panelini yaşiriş. Mavjud panellar: %1"
+
+#: lib/quickopen/katequickopenlineedit.cpp:51
+#, kde-format
+msgctxt ""
+"The text is shown as a placeholder in an input line edit, keep it short"
+msgid "Search files in all projects (right click to configure)"
+msgstr "Barça loyihalarda fayllarni qidiriş (sozlaş uçun öng tugmani bosing)"
+
+#: lib/quickopen/katequickopenlineedit.cpp:54
+#, kde-format
+msgctxt ""
+"The text is shown as a placeholder in an input line edit, keep it short"
+msgid "Search files in current project (right click to configure)"
+msgstr "Joriy loyihada fayllarni qidiriş (sozlaş uçun öng tugmani bosing)"
+
+#: lib/quickopen/katequickopenlineedit.cpp:76
+#, kde-format
+msgid "All Projects"
+msgstr "Barça loyihalar"
+
+#: lib/quickopen/katequickopenlineedit.cpp:89
+#, kde-format
+msgid "Current Project"
+msgstr "Joriy loyiha"
+
+#: lib/quickopen/katequickopenlineedit.cpp:105
+#, kde-format
+msgid "Fuzzy Filtering"
+msgstr "Noaniq filtrlaş"
+
+#: lib/quickopen/katequickopenlineedit.cpp:116
+#, kde-format
+msgid "Wildcard Filtering"
+msgstr "Andoza belgilari böyiça filtrlaş"
+
+#: lib/quickopen/katequickopenlineedit.cpp:129
+#, kde-format
+msgid "Match Folder Names"
+msgstr "Jild nomlariga moslaş"
+
+#: lib/quickopen/katequickopenmodel.cpp:174
+#, kde-format
+msgid "Project: %1"
+msgstr "Loyiha: %1"
+
+#: lib/session/katesessionmanagedialog.cpp:28
+#, kde-format
+msgid "Manage Sessions"
+msgstr "Seanslarni boşqariş"
+
+#: lib/session/katesessionmanagedialog.cpp:68
+#, kde-format
+msgid "Session Chooser"
+msgstr "Seans tanlagiç"
+
+#: lib/session/katesessionmanagedialog.cpp:151
+#, kde-format
+msgid "Restore"
+msgstr "Qayta tiklaş"
+
+#: lib/session/katesessionmanagedialog.cpp:315
+#, kde-format
+msgid "Session will be deleted on dialog close"
+msgstr "Muloqot oynasi yopilganda seans öçiriladi"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, m_filterBox)
+#: lib/session/katesessionmanagedialog.ui:30
+#, kde-format
+msgid "Filter Sessions"
+msgstr "Seanslarni filtrlaş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
+#: lib/session/katesessionmanagedialog.ui:55
+#, kde-format
+msgid "Session Name"
+msgstr "Seans nomi"
+
+#. i18n: The number of open documents
+#. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
+#: lib/session/katesessionmanagedialog.ui:60
+#, kde-format
+msgid "Files"
+msgstr "Fayllar"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_sessionList)
+#: lib/session/katesessionmanagedialog.ui:68
+#, kde-format
+msgid "Last opened"
+msgstr "Oxirgi marta oçilgan"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_openButton)
+#: lib/session/katesessionmanagedialog.ui:87
+#, kde-format
+msgid "&Open"
+msgstr "&Oçiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonNewSession)
+#. i18n: ectx: property (text), widget (QPushButton, m_newButton)
+#: lib/session/katesessionmanagedialog.ui:97
+#: lib/welcomeview/welcomeview.ui:363
+#, kde-format
+msgid "New Session"
+msgstr "Yangi seans"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_templateButton)
+#: lib/session/katesessionmanagedialog.ui:107
+#, kde-format
+msgid "Open as Template"
+msgstr "Andoza sifatida oçiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_dontAskCheckBox)
+#: lib/session/katesessionmanagedialog.ui:114
+#, kde-format
+msgid "Don't ask again"
+msgstr "Boşqa söralmasin"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_copyButton)
+#: lib/session/katesessionmanagedialog.ui:134
+#, kde-format
+msgid "Duplicate..."
+msgstr "Nusxa yaratiş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_renameButton)
+#: lib/session/katesessionmanagedialog.ui:141
+#, kde-format
+msgid "&Rename..."
+msgstr "No&mini özgartiriş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_deleteButton)
+#: lib/session/katesessionmanagedialog.ui:161
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_closeButton)
+#: lib/session/katesessionmanagedialog.ui:183
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: lib/session/katesessionmanager.cpp:148
+#, kde-format
+msgid ""
+"Session '%1' is already opened in another Kate instance. Switch to that or reo"
+"pen in this instance?"
+msgstr ""
+"'%1' seansi allaqaçon boşqa Kate nusxasida oçilgan. Öşanga ötasizmi yoki uşbu "
+"nusxada qayta oçasizmi?"
+
+#: lib/session/katesessionmanager.cpp:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Switch to Instance"
+msgstr "Nusxaga ötiş"
+
+#: lib/session/katesessionmanager.cpp:151
+#, kde-format
+msgctxt "@action:button"
+msgid "Reopen"
+msgstr "Qayta oçiş"
+
+#: lib/session/katesessionmanager.cpp:369
+#, kde-format
+msgid "The session could not be renamed to \"%1\". Failed to write to \"%2\""
+msgstr ""
+"Seans nomini \"%1\" ga özgartirib bölmadi. \"%2\" ga yozişda xatolik yuz berdi"
+
+#: lib/session/katesessionmanager.cpp:370
+#, kde-format
+msgid "Session Renaming"
+msgstr "Seans nomini özgartiriş"
+
+#: lib/session/katesessionmanager.cpp:554
+#, kde-format
+msgid "Session name:"
+msgstr "Seans nomi:"
+
+#: lib/session/katesessionmanager.cpp:556
+#, kde-format
+msgid ""
+"There is already an existing session with your chosen name: %1\n"
+"Please choose a different one."
+msgstr ""
+"Siz tanlagan nom bilan seans allaqaçon mavjud: %1\nIltimos, boşqasini tanlang."
+
+#: lib/session/katesessionmanager.cpp:558
+#, kde-format
+msgid "To save a session, you must specify a name."
+msgstr "Seansni saqlaş uçun uning nomini körsatiş kerak."
+
+#: lib/session/katesessionmanager.cpp:585
+#, kde-format
+msgid "Specify a name for this session"
+msgstr "Uşbu seans uçun nom körsating"
+
+#: lib/session/katesessionmanager.cpp:587
+#, kde-format
+msgid "Specify a new name for session: %1"
+msgstr "Seans uçun yangi nom körsating: %1"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gbAppStartup)
+#: lib/ui/sessionconfigwidget.ui:17
+#, kde-format
+msgid "Application Startup Behavior"
+msgstr "Ilova işga tuşişidagi xatti-harakat"
+
+#. i18n: ectx: property (text), widget (QRadioButton, startNewSessionRadioButton)
+#: lib/ui/sessionconfigwidget.ui:23
+#, kde-format
+msgid "&Start new session"
+msgstr "&Yangi seansni boşlaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, loadLastUserSessionRadioButton)
+#: lib/ui/sessionconfigwidget.ui:30
+#, kde-format
+msgid "&Load last used session"
+msgstr "Oxirgi işlatilgan seansni &yuklaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, manuallyChooseSessionRadioButton)
+#: lib/ui/sessionconfigwidget.ui:37
+#, kde-format
+msgid "&Manually choose a session"
+msgstr "Seansni &qölda tanlaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: lib/ui/sessionconfigwidget.ui:47
+#, kde-format
+msgid "Application Startup/Shutdown Behavior"
+msgstr "Ilova işga tuşişi/yopilişidagi xatti-harakat"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: lib/ui/sessionconfigwidget.ui:55
+#, kde-format
+msgid "Automatically save and restore:"
+msgstr "Avtomatik saqlaş va qayta tiklaş:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, stashNewUnsavedFiles)
+#: lib/ui/sessionconfigwidget.ui:67
+#, kde-format
+msgid "Newly-created unsaved files"
+msgstr "Yangi yaratilgan saqlanmagan fayllar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, stashUnsavedFilesChanges)
+#: lib/ui/sessionconfigwidget.ui:77
+#, kde-format
+msgid "Files with unsaved changes"
+msgstr "Saqlanmagan özgarişlari bor fayllar"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, showWelcomeViewForNewWindow)
+#: lib/ui/sessionconfigwidget.ui:88
+#, kde-format
+msgid "If disabled, an untitled document will be shown for new windows."
+msgstr "Agar öçirilsa, yangi oynalar uçun nomsiz hujjat körsatiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, showWelcomeViewForNewWindow)
+#: lib/ui/sessionconfigwidget.ui:91
+#, kde-format
+msgid "Show welcome view for new windows"
+msgstr "Yangi oynalar uçun xuş kelibsiz körinişini körsatiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, modCloseAfterLast)
+#: lib/ui/sessionconfigwidget.ui:98
+#, kde-format
+msgid ""
+"If enabled, the application will shutdown when the last file being edited is c"
+"losed, otherwise a blank page will open so that you can start a new file."
+msgstr ""
+"Agar yoqilsa, tahrirlanayotgan oxirgi fayl yopilganda ilova öz işini yakunlayd"
+"i, aks holda yangi faylni boşlaşingiz uçun böş sahifa oçiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, modCloseAfterLast)
+#: lib/ui/sessionconfigwidget.ui:101
+#, kde-format
+msgid "Close the application entirely when the last file is closed"
+msgstr "Oxirgi fayl yopilganda ilovani butunlay yopiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, winClosesDocuments)
+#: lib/ui/sessionconfigwidget.ui:108
+#, kde-format
+msgid "Close documents with the window they belong to"
+msgstr "Hujjatlarni ular tegişli bölgan oyna bilan birga yopiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, gbElements)
+#: lib/ui/sessionconfigwidget.ui:118
+#, kde-format
+msgid "Session Elements"
+msgstr "Seans elementlari"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: lib/ui/sessionconfigwidget.ui:124
+#, kde-format
+msgid ""
+"The session contains the list of open documents, recently opened files list, b"
+"ookmarks, cursor position etc. When the session is loaded all elements are res"
+"tored."
+msgstr ""
+"Seans oçiq hujjatlar röyxati, yaqinda oçilgan fayllar röyxati, xatçöplar, kurs"
+"or joylaşuvi va hokazolarni öz içiga oladi. Seans yuklanganda barça elementlar"
+" qayta tiklanadi."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: lib/ui/sessionconfigwidget.ui:136
+#, kde-format
+msgid "Maximum number of entries in recent file list:"
+msgstr "Yaqindagi fayllar röyxatidagi yozuvlarning maksimal soni:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, restoreVC)
+#: lib/ui/sessionconfigwidget.ui:164
+#, kde-format
+msgid ""
+"Check this if you want all your views and frames restored each time you open t"
+"he application."
+msgstr ""
+"Har safar ilovani oçganingizda barça körinişlar va freymlar qayta tiklanişini "
+"xohlasangiz, buni belgilang."
+
+#. i18n: ectx: property (text), widget (QCheckBox, restoreVC)
+#: lib/ui/sessionconfigwidget.ui:167
+#, kde-format
+msgid "Include &window configuration"
+msgstr "&Oyna moslamalarini qöşiş"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, saveMetaInfos)
+#: lib/ui/sessionconfigwidget.ui:177
+#, kde-format
+msgid ""
+"Check this if you want document configuration like for example bookmarks to be"
+" saved past editor sessions. The configuration will be restored if the documen"
+"t has not changed when reopened."
+msgstr ""
+"Agar xatçöplar kabi hujjat sozlamalari tahrirçi seanslaridan keyin ham saqlani"
+"b qolişini xohlasangiz, buni belgilang. Hujjat qayta oçilganda özgartirilmagan"
+" bölsa, sozlamalar tiklanadi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, saveMetaInfos)
+#: lib/ui/sessionconfigwidget.ui:180
+#, kde-format
+msgid "Keep &meta-information past sessions"
+msgstr "Seanslardan keyin &meta-maʼlumotlarni saqlab qoliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: lib/ui/sessionconfigwidget.ui:191
+#, kde-format
+msgid "Delete unused meta-information after:"
+msgstr "Foydalanilmayotgan meta-maʼlumotlarni quyidagi muddatdan keyin öçiriş:"
+
+#: lib/welcomeview/welcomeview.cpp:57
+#, kde-format
+msgid "Welcome to %1"
+msgstr "%1 dasturiga xuş kelibsiz"
+
+#: lib/welcomeview/welcomeview.cpp:61
+#, kde-format
+msgid "Recent Documents and Projects"
+msgstr "Yaqindagi hujjatlar va loyihalar"
+
+#: lib/welcomeview/welcomeview.cpp:61
+#, kde-format
+msgid "Recent Documents"
+msgstr "Yaqinda oçilgan hujjatlar"
+
+#: lib/welcomeview/welcomeview.cpp:64
+#, kde-format
+msgid "No recent documents or projects"
+msgstr "Yaqinda oçilgan hujjatlar yoki loyihalar yöq"
+
+#: lib/welcomeview/welcomeview.cpp:64
+#, kde-format
+msgid "No recent documents"
+msgstr "Yaqinda oçilgan hujjatlar yöq"
+
+#: lib/welcomeview/welcomeview.cpp:118
+#, kde-format
+msgid "No saved sessions"
+msgstr "Saqlangan seanslar yöq"
+
+#: lib/welcomeview/welcomeview.cpp:255
+#, kde-format
+msgid "Open Selected Files..."
+msgstr "Tanlangan fayllarni oçiş..."
+
+#: lib/welcomeview/welcomeview.cpp:268
+#, kde-format
+msgid "Copy &Location"
+msgstr "&Manzilidan nusxa oliş"
+
+#: lib/welcomeview/welcomeview.cpp:283
+#, kde-format
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QScrollArea, WelcomeView)
+#: lib/welcomeview/welcomeview.ui:17
+#, kde-format
+msgid "Welcome"
+msgstr "Xuş kelibsiz"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonNewFile)
+#: lib/welcomeview/welcomeview.ui:179
+#, kde-format
+msgid "New File"
+msgstr "Yangi fayl"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonOpenFolder)
+#: lib/welcomeview/welcomeview.ui:186
+#, kde-format
+msgid "Open Folder..."
+msgstr "Jildni oçiş..."
+
+#. i18n: ectx: property (text), widget (QLabel, labelRecentItems)
+#: lib/welcomeview/welcomeview.ui:193
+#, kde-format
+msgid "Recent Files"
+msgstr "Yaqinda oçilgan fayllar"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonOpenFile)
+#: lib/welcomeview/welcomeview.ui:203
+#, kde-format
+msgid "Open File..."
+msgstr "Faylni oçiş..."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, buttonClearRecentItems)
+#: lib/welcomeview/welcomeview.ui:242
+#, kde-format
+msgid "Clear Recent Files"
+msgstr "Yaqinda oçilgan fayllar röyxatini tozalaş"
+
+#. i18n: ectx: property (text), widget (QLabel, labelHelp)
+#: lib/welcomeview/welcomeview.ui:270
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, labelHomepage)
+#: lib/welcomeview/welcomeview.ui:280
+#, kde-format
+msgid "Visit homepage"
+msgstr "Boş sahifaga ötiş"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, labelContribute)
+#: lib/welcomeview/welcomeview.ui:293
+#, kde-format
+msgid "Get involved"
+msgstr "Iştirok etiş"
+
+#. i18n: ectx: property (text), widget (KUrlLabel, labelHandbook)
+#: lib/welcomeview/welcomeview.ui:306
+#, kde-format
+msgid "Read handbook"
+msgstr "Qöllanmani öqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, labelSavedSessions)
+#: lib/welcomeview/welcomeview.ui:353
+#, kde-format
+msgid "Saved Sessions"
+msgstr "Saqlangan seanslar"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonManageSessions)
+#: lib/welcomeview/welcomeview.ui:389
+#, kde-format
+msgid "Manage Sessions..."
+msgstr "Seanslarni boşqariş..."
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBoxShowForNewWindow)
+#: lib/welcomeview/welcomeview.ui:442
+#, kde-format
+msgid "Show welcome page for new window"
+msgstr "Yangi oyna uçun xuş kelibsiz sahifasini körsatiş"

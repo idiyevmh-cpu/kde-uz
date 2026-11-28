@@ -1,0 +1,82 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.juk.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.juk.metainfo.xml:7
+msgid "JuK"
+msgstr "JuK"
+
+#. (itstool) path: component/summary
+#: org.kde.juk.metainfo.xml:9
+msgid "Music Player"
+msgstr "Musiqa pleyeri"
+
+#. (itstool) path: description/p
+#: org.kde.juk.metainfo.xml:11
+msgid "JuK is an audio jukebox application, supporting collections of MP3, Ogg Vorbis, and FLAC audio files. It allows you to edit the \"tags\" of your audio files, and manage your collection and playlists. Its main focus, in fact, is on music management."
+msgstr "JuK — MP3, Ogg Vorbis va FLAC audio fayllar töplamlarini qöllab-quvvatlaydigan musiqa ilovasi. U audio fayllarning \"teg\"larini tahrirlaş, töplam va ijro röyxatlarini boşqariş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.juk.metainfo.xml:12
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:14
+msgid "Collection list and multiple user defined playlists"
+msgstr "Töplam röyxati va foydalanuvçi tomonidan yaratilgan köplab ijro röyxatlari"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:15
+msgid "Ability to scan directories to automatically import playlists and music files on start up"
+msgstr "Işga tuşganda ijro röyxatlari va musiqa fayllarini avtomatik import qiliş uçun jildlarni skanerlaş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:16
+msgid "Dynamic Search Playlists that are automatically updated as fields in the collection change"
+msgstr "Töplamdagi maydonlar özgarganda avtomatik yangilanadigan dinamik qidiruv ijro röyxatlari"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:17
+msgid "A Tree View mode where playlists are automatically generated for sets of albums, artists and genres"
+msgstr "Albomlar, ijroçilar va janrlar böyiça ijro röyxatlari avtomatik yaratiladigan daraxt körinişi rejimi"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:18
+msgid "Playlist history to indicate which files have been played and when"
+msgstr "Qaysi fayllar qaçon ijro etilganini körsatuvçi ijro röyxati tarixi"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:19
+msgid "Inline search for filtering the list of visible items"
+msgstr "Körinadigan elementlar röyxatini filtrlaş uçun tezkor qidiruv"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:20
+msgid "The ability to guess tag information based on the track's file name"
+msgstr "Trekning fayl nomi asosida teg maʼlumotlarini taxmin qiliş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:21
+msgid "File renamer that can rename files based on the tag content"
+msgstr "Teg tarkibiga köra fayllarni qayta nomlay oladigan vosita"
+
+#. (itstool) path: ul/li
+#: org.kde.juk.metainfo.xml:22
+msgid "Tag reading and editing support for many formats including ID3v1, ID3v2 and Ogg Vorbis"
+msgstr "ID3v1, ID3v2 va Ogg Vorbis kabi köplab formatlar uçun teglarni öqiş va tahrirlaş qöllab-quvvatlovi"

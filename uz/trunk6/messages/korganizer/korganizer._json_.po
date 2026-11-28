@@ -1,0 +1,217 @@
+# translation of desktop_kdepim.po to Uzbek
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: korganizer._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-06 00:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: plugins/datenums/datenums.json
+msgctxt "Name"
+msgid "Date Numbers"
+msgstr "Sana raqamlari"
+
+#: plugins/hebrewcalendar/hebrew.json
+msgctxt "Name"
+msgid "Jewish Calendar"
+msgstr "Yahudiy taqvimi"
+
+#: plugins/lunarphases/lunarphases.json
+msgctxt "Name"
+msgid "Lunar Phases"
+msgstr "Oy fazalari"
+
+#: plugins/picoftheday/picoftheday.json
+msgctxt "Name"
+msgid "Wikipedia Picture Of the Day"
+msgstr "Vikipediya kun surati"
+
+#: plugins/thisdayinhistory/thisdayinhistory.json
+msgctxt "Name"
+msgid "Wikipedia 'This Day in History'"
+msgstr "Vikipediya 'Tarixda bu kun'"
+
+#: src/kontactplugin/korganizer/journalplugin.json
+msgctxt "Name"
+msgid "Journal"
+msgstr "Jurnal"
+
+#: src/kontactplugin/korganizer/kcmapptsummary.json
+msgctxt "Name"
+msgid "Upcoming Events"
+msgstr "Yaqinlaşib kelayotgan tadbirlar"
+
+#: src/kontactplugin/korganizer/kcmtodosummary.json
+msgctxt "Name"
+msgid "Pending To-dos"
+msgstr "Kutilayotgan vazifalar"
+
+#: src/kontactplugin/korganizer/korganizerplugin.json
+msgctxt "Name"
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: src/kontactplugin/korganizer/todoplugin.json
+msgctxt "Name"
+msgid "To-do List"
+msgstr "Vazifalar röyxati"
+
+#: src/kontactplugin/specialdates/kcmsdsummary.json
+msgctxt "Name"
+msgid "Upcoming Special Dates"
+msgstr "Yaqinlaşib kelayotgan maxsus sanalar"
+
+#: src/kontactplugin/specialdates/specialdatesplugin.json
+msgctxt "Name"
+msgid "Special Dates"
+msgstr "Maxsus sanalar"
+
+#: src/prefs/korganizer_configcolorsandfonts.json
+msgctxt "Name"
+msgid "Colors and Fonts"
+msgstr "Ranglar va şriftlar"
+
+#: src/prefs/korganizer_configfreebusy.json
+msgctxt "Name"
+msgid "Free/Busy"
+msgstr "Böş/Band"
+
+#: src/prefs/korganizer_configgroupscheduling.json
+msgctxt "Name"
+msgid "Group Scheduling"
+msgstr "Guruh rejalaştirişi"
+
+#: src/prefs/korganizer_configmain.json
+msgctxt "Name"
+msgid "General"
+msgstr "Umumiy"
+
+#: src/prefs/korganizer_configplugins.json
+msgctxt "Name"
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#: src/prefs/korganizer_configtime.json
+msgctxt "Name"
+msgid "Time and Date"
+msgstr "Vaqt va sana"
+
+#: src/prefs/korganizer_configviews.json
+msgctxt "Name"
+msgid "Views"
+msgstr "Körinişlar"
+
+#: src/prefs/korganizer_userfeedback.json
+msgctxt "Name"
+msgid "User Feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi"
+
+#: plugins/datenums/datenums.json
+msgctxt "Description"
+msgid "For each day this plugin shows its daynumber of the year at the top of the agenda view. For example, February 1 is day 32 of the year."
+msgstr "Har bir kun uçun uşbu plagin kun tartibi körinişining yuqori qismida yilning kun raqamini körsatadi. Masalan, 1-fevral — yilning 32-kuni."
+
+#: plugins/hebrewcalendar/hebrew.json
+msgctxt "Description"
+msgid "Shows dates and Jewish holidays in the Hebrew calendar system."
+msgstr "Ibroniy taqvim tizimidagi sanalar va yahudiy bayramlarini körsatadi."
+
+#: plugins/lunarphases/lunarphases.json
+msgctxt "Description"
+msgid "This plugin shows the day's lunar phase (New, First, Last, Full) at noon according to your system timezone."
+msgstr "Uşbu plagin tizimingiz vaqt mintaqasiga köra tuş vaqtida kunning oy fazasini (Yangi, Birinçi, Oxirgi, Tölin) körsatadi."
+
+#: plugins/picoftheday/picoftheday.json
+msgctxt "Description"
+msgid "This plugin provides the Wikipedia Picture of the Day"
+msgstr "Uşbu plagin Vikipediya kun suratini taqdim etadi"
+
+#: plugins/thisdayinhistory/thisdayinhistory.json
+msgctxt "Description"
+msgid "This plugin provides links to Wikipedia's 'This Day in History' pages"
+msgstr "Uşbu plagin Vikipediyaning 'Tarixda bu kun' sahifalariga havolalarni taqdim etadi"
+
+#: src/kontactplugin/korganizer/journalplugin.json
+msgctxt "Description"
+msgid "Kontact KOrganizer Journal Plugin"
+msgstr "Kontact KOrganizer jurnal plagini"
+
+#: src/kontactplugin/korganizer/kcmapptsummary.json
+msgctxt "Description"
+msgid "Upcoming Events Summary Setup"
+msgstr "Yaqinlaşib kelayotgan tadbirlar xulosasini sozlaş"
+
+#: src/kontactplugin/korganizer/kcmtodosummary.json
+msgctxt "Description"
+msgid "Pending To-dos Summary Setup"
+msgstr "Kutilayotgan vazifalar xulosasini sozlaş"
+
+#: src/kontactplugin/korganizer/korganizerplugin.json
+msgctxt "Description"
+msgid "Kontact KOrganizer Plugin"
+msgstr "Kontact KOrganizer plagini"
+
+#: src/kontactplugin/korganizer/todoplugin.json
+msgctxt "Description"
+msgid "Kontact KOrganizer To-do List Plugin"
+msgstr "Kontact KOrganizer vazifalar röyxati plagini"
+
+#: src/kontactplugin/specialdates/kcmsdsummary.json
+msgctxt "Description"
+msgid "Upcoming Special Dates Summary Setup"
+msgstr "Yaqinlaşib kelayotgan maxsus sanalar xulosasini sozlaş"
+
+#: src/kontactplugin/specialdates/specialdatesplugin.json
+msgctxt "Description"
+msgid "Special Dates Plugin"
+msgstr "Maxsus sanalar plagini"
+
+#: src/prefs/korganizer_configcolorsandfonts.json
+msgctxt "Description"
+msgid "KOrganizer Colors and Fonts Configuration"
+msgstr "KOrganizer ranglar va şriftlar sozlamalari"
+
+#: src/prefs/korganizer_configfreebusy.json
+msgctxt "Description"
+msgid "KOrganizer Free/Busy Configuration"
+msgstr "KOrganizer Böş/Band sozlamalari"
+
+#: src/prefs/korganizer_configgroupscheduling.json
+msgctxt "Description"
+msgid "KOrganizer Group Scheduling Configuration"
+msgstr "KOrganizer guruh rejalaştirişi sozlamalari"
+
+#: src/prefs/korganizer_configmain.json
+msgctxt "Description"
+msgid "KOrganizer Main Configuration"
+msgstr "KOrganizer asosiy sozlamalari"
+
+#: src/prefs/korganizer_configplugins.json
+msgctxt "Description"
+msgid "KOrganizer Plugin Configuration"
+msgstr "KOrganizer plagin sozlamalari"
+
+#: src/prefs/korganizer_configtime.json
+msgctxt "Description"
+msgid "KOrganizer Time and Date Configuration"
+msgstr "KOrganizer vaqt va sana sozlamalari"
+
+#: src/prefs/korganizer_configviews.json
+msgctxt "Description"
+msgid "KOrganizer View Configuration"
+msgstr "KOrganizer köriniş sozlamalari"
+
+#: src/prefs/korganizer_userfeedback.json
+msgctxt "Description"
+msgid "KOrganizer User Feedback Configuration"
+msgstr "KOrganizer foydalanuvçi fikr-mulohazalari sozlamalari"

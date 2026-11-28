@@ -1,0 +1,1375 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kompare\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: app/kompare_shell.cpp:69
+#, kde-format
+msgid "Could not load our KompareViewPart: %1"
+msgstr "KompareViewPart'ni yuklab bölmadi: %1"
+
+#: app/kompare_shell.cpp:73
+#, kde-format
+msgctxt "@title:window"
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: app/kompare_shell.cpp:91
+#, kde-format
+msgid "Could not load our KompareNavigationPart: %1"
+msgstr "KompareNavigationPart'ni yuklab bölmadi: %1"
+
+#: app/kompare_shell.cpp:196
+#, kde-format
+msgctxt "@action"
+msgid "&Open Diff..."
+msgstr "Diff'ni &oçiş..."
+
+#: app/kompare_shell.cpp:199
+#, kde-format
+msgctxt "@action"
+msgid "&Compare Files..."
+msgstr "Fayllarni &taqqoslaş..."
+
+#: app/kompare_shell.cpp:202
+#, kde-format
+msgctxt "@action"
+msgid "&Blend URL with Diff..."
+msgstr "URL'ni Diff bilan &birlaştiriş..."
+
+#: app/kompare_shell.cpp:208
+#, kde-format
+msgctxt "@action"
+msgid "Show T&ext View"
+msgstr "&Matn körinişini körsatiş"
+
+#: app/kompare_shell.cpp:221
+#, kde-format
+msgid " 0 of 0 differences "
+msgstr " 0 tadan 0 farq "
+
+#: app/kompare_shell.cpp:222
+#, kde-format
+msgid " 0 of 0 files "
+msgstr " 0 tadan 0 fayl "
+
+#: app/kompare_shell.cpp:239
+#, kde-format
+msgid " %2 of %1 file "
+msgid_plural " %2 of %1 files "
+msgstr[0] " %1 fayldan %2 tasi "
+msgstr[1] " %1 fayldan %2 tasi "
+
+#: app/kompare_shell.cpp:241
+#, kde-format
+msgid " %1 file "
+msgid_plural " %1 files "
+msgstr[0] " %1 ta fayl "
+msgstr[1] " %1 ta fayl "
+
+#: app/kompare_shell.cpp:244
+#, kde-format
+msgid " %2 of %1 difference, %3 applied "
+msgid_plural " %2 of %1 differences, %3 applied "
+msgstr[0] " %1 farqdan %2 tasi, %3 tasi qöllanildi "
+msgstr[1] " %1 farqdan %2 tasi, %3 tasi qöllanildi "
+
+#: app/kompare_shell.cpp:247
+#, kde-format
+msgid " %1 difference "
+msgid_plural " %1 differences "
+msgstr[0] " %1 ta farq "
+msgstr[1] " %1 ta farq "
+
+#: app/kompare_shell.cpp:328
+#, kde-format
+msgctxt "@title:window"
+msgid "Blend File/Folder with diff Output"
+msgstr "Fayl/Jildni diff çiqişi bilan birlaştiriş"
+
+#: app/kompare_shell.cpp:329
+#, kde-format
+msgctxt "@title:group"
+msgid "File/Folder"
+msgstr "Fayl/Jild"
+
+#: app/kompare_shell.cpp:330
+#, kde-format
+msgctxt "@title:group"
+msgid "Diff Output"
+msgstr "Diff çiqişi"
+
+#: app/kompare_shell.cpp:333
+#, kde-format
+msgctxt "@action:button"
+msgid "Blend"
+msgstr "Birlaştiriş"
+
+#: app/kompare_shell.cpp:334
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Blend this file or folder with the diff output"
+msgstr "Uşbu fayl yoki jildni diff çiqişi bilan birlaştiriş"
+
+#: app/kompare_shell.cpp:335
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If you have entered a file or folder name and a file that contains diff output"
+" in the fields in this dialog then this button will be enabled and pressing it"
+" will open kompare's main view where the output of the entered file or files f"
+"rom the folder are mixed with the diff output so you can then apply the differ"
+"ence(s) to a file or to the files. "
+msgstr ""
+"Agar uşbu muloqot oynasidagi maydonlarga fayl yoki jild nomini hamda diff çiqi"
+"şini öz içiga olgan faylni kiritgan bölsangiz, bu tugma faollaşadi va uni bosi"
+"ş kompare'ning asosiy körinişini oçadi, u yerda kiritilgan fayl yoki jilddagi "
+"fayllar diff çiqişi bilan birlaştiriladi, şunda siz farq(lar)ni faylga yoki f"
+"ayllarga qöllaşingiz mumkin. "
+
+#: app/kompare_shell.cpp:358 app/main.cpp:195
+#, kde-format
+msgctxt "@title:window"
+msgid "Compare Files or Folders"
+msgstr "Fayllar yoki jildlarni taqqoslaş"
+
+#: app/kompare_shell.cpp:359 app/main.cpp:196
+#, kde-format
+msgctxt "@title:group"
+msgid "Source"
+msgstr "Manba"
+
+#: app/kompare_shell.cpp:360 app/main.cpp:197
+#, kde-format
+msgctxt "@title:group"
+msgid "Destination"
+msgstr "Manzil"
+
+#: app/kompare_shell.cpp:363 app/main.cpp:200
+#, kde-format
+msgctxt "@action:button"
+msgid "Compare"
+msgstr "Soliştiriş"
+
+#: app/kompare_shell.cpp:364 app/main.cpp:201
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Compare these files or folders"
+msgstr "Uşbu fayllar yoki jildlarni taqqoslaş"
+
+#: app/kompare_shell.cpp:365 app/main.cpp:202
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If you have entered 2 filenames or 2 folders in the fields in this dialog then"
+" this button will be enabled and pressing it will start a comparison of the en"
+"tered files or folders. "
+msgstr ""
+"Agar uşbu muloqot oynasidagi maydonlarga 2 ta fayl nomi yoki 2 ta jildni kirit"
+"gan bölsangiz, bu tugma faollaşadi va uni bosiş kiritilgan fayllar yoki jildla"
+"rni taqqoslaşni boşlaydi. "
+
+#: app/kompare_shell.cpp:399
+#, kde-format
+msgctxt "@title:window"
+msgid "Text View"
+msgstr "Matn körinişi"
+
+#. i18n: ectx: Menu (file)
+#: app/kompareui.rc:4 komparepart/komparepartui.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (settings)
+#: app/kompareui.rc:14 komparepart/komparepartui.rc:29
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: app/kompareui.rc:27
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: app/kompareurldialog.cpp:38
+#, kde-format
+msgctxt "@title:tab"
+msgid "Files"
+msgstr "Fayllar"
+
+#: app/kompareurldialog.cpp:40
+#, kde-format
+msgid "Here you can enter the files you want to compare."
+msgstr "Bu yerda taqqoslamoqçi bölgan fayllaringizni kiritişingiz mumkin."
+
+#: app/kompareurldialog.cpp:46 dialogpages/diffpage.cpp:185
+#: komparepart/kompareprefdlg.cpp:43
+#, kde-format
+msgctxt "@title:tab"
+msgid "Diff"
+msgstr "Diff"
+
+#: app/kompareurldialog.cpp:48
+#, kde-format
+msgid "Here you can change the options for comparing the files."
+msgstr "Bu yerda fayllarni taqqoslaş parametrlarini özgartirişingiz mumkin."
+
+#: app/kompareurldialog.cpp:53 dialogpages/viewpage.cpp:87
+#, kde-format
+msgctxt "@title:tab"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: app/kompareurldialog.cpp:55
+#, kde-format
+msgid "Here you can change the options for the view."
+msgstr "Bu yerda köriniş parametrlarini özgartirişingiz mumkin."
+
+#: app/kompareurldialog.cpp:101
+#, kde-format
+msgid ""
+"File used for excluding files cannot be found, please specify another file."
+msgstr ""
+"Fayllarni çiqarib taşlaş uçun işlatiladigan fayl topilmadi, iltimos, başqa fay"
+"lni körsating."
+
+#: app/main.cpp:46
+#, kde-format
+msgid "Kompare"
+msgstr "Kompare"
+
+#: app/main.cpp:48
+#, kde-format
+msgid ""
+"A program to view the differences between files and optionally generate a diff"
+msgstr ""
+"Fayllar orasidagi farqlarni köriş va ixtiyoriy ravişda diff yaratiş dasturi"
+
+#: app/main.cpp:50
+#, kde-format
+msgid ""
+"(c) 2001-2004 John Firebaugh, (c) 2001-2005,2009 Otto Bruggeman, (c) 2004-2005"
+" Jeff Snyder, (c) 2007-2012 Kevin Kofler"
+msgstr ""
+"(c) 2001-2004 John Firebaugh, (c) 2001-2005,2009 Otto Bruggeman, (c) 2004-2005"
+" Jeff Snyder, (c) 2007-2012 Kevin Kofler"
+
+#: app/main.cpp:53
+#, kde-format
+msgid "John Firebaugh"
+msgstr "John Firebaugh"
+
+#: app/main.cpp:53 app/main.cpp:54
+#, kde-format
+msgid "Author"
+msgstr "Muallif"
+
+#: app/main.cpp:54
+#, kde-format
+msgid "Otto Bruggeman"
+msgstr "Otto Bruggeman"
+
+#: app/main.cpp:55
+#, kde-format
+msgid "Jeff Snyder"
+msgstr "Jeff Snyder"
+
+#: app/main.cpp:55
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: app/main.cpp:56
+#, kde-format
+msgid "Kevin Kofler"
+msgstr "Kevin Kofler"
+
+#: app/main.cpp:56
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: app/main.cpp:57
+#, kde-format
+msgid "Chris Luetchford"
+msgstr "Chris Luetchford"
+
+#: app/main.cpp:57
+#, kde-format
+msgid "Kompare icon artist"
+msgstr "Kompare belgiçasi rassomi"
+
+#: app/main.cpp:58
+#, kde-format
+msgid "Malte Starostik"
+msgstr "Malte Starostik"
+
+#: app/main.cpp:58
+#, kde-format
+msgid "A lot of good advice"
+msgstr "Köplab yaxşi maslahatlar"
+
+#: app/main.cpp:59
+#, kde-format
+msgid "Bernd Gehrmann"
+msgstr "Bernd Gehrmann"
+
+#: app/main.cpp:59
+#, kde-format
+msgid "Cervisia diff viewer"
+msgstr "Cervisia diff köruvçisi"
+
+#: app/main.cpp:66
+#, kde-format
+msgid "This will compare URL1 with URL2"
+msgstr "Bu URL1 ni URL2 bilan taqqoslaydi"
+
+#: app/main.cpp:67
+#, kde-format
+msgid ""
+"This will open URL1 and expect it to be diff output. URL1 can also be a '-' an"
+"d then it will read from standard input. Can be used for instance for cvs diff"
+" | kompare -o -. Kompare will do a check to see if it can find the original fi"
+"le(s) and then blend the original file(s) into the diffoutput and show that in"
+" the viewer. -n disables the check."
+msgstr ""
+"Bu URL1 ni oçadi va uni diff çiqişi deb kutadi. URL1 şuningdek '-' bölişi ham "
+"mumkin, u holda standart kirişdan öqiydi. Masalan, cvs diff | kompare -o - uçu"
+"n işlatilişi mumkin. Kompare asl fayl(lar)ni topa olişini tekşiradi va söngra "
+"asl fayl(lar)ni diff çiqişiga birlaştirib, uni köruvçida körsatadi. -n tekşir"
+"uvni öçiradi."
+
+#: app/main.cpp:68
+#, kde-format
+msgid ""
+"This will blend URL2 into URL1, URL2 is expected to be diff output and URL1 th"
+"e file or folder that the diffoutput needs to be blended into. "
+msgstr ""
+"Bu URL2 ni URL1 ga birlaştiradi, URL2 diff çiqişi, URL1 esa diff çiqişi birla"
+"ştirilişi kerak bölgan fayl yoki jild bölişi kutiladi. "
+
+#: app/main.cpp:69
+#, kde-format
+msgid ""
+"Disables the check for automatically finding the original file(s) when using '"
+"-' as URL with the -o option."
+msgstr ""
+"-o parametri bilan URL sifatida '-' işlatilganda asl fayl(lar)ni avtomatik top"
+"iş tekşiruvini öçiradi."
+
+#: app/main.cpp:70
+#, kde-format
+msgid ""
+"Use this to specify the encoding when calling it from the command line. It wil"
+"l default to the local encoding if not specified."
+msgstr ""
+"Buyruq satridan çaqirganda kodlaşni körsatiş uçun bundan foydalaning. Agar kör"
+"satilmasa, sukut böyça mahalliy kodlaş işlatiladi."
+
+#: dialogpages/diffpage.cpp:174
+#, kde-format
+msgctxt "@title:group"
+msgid "Diff Program"
+msgstr "Diff dasturi"
+
+#: dialogpages/diffpage.cpp:179
+#, kde-format
+msgid ""
+"You can select a different diff program here. On Solaris the standard diff pro"
+"gram does not support all the options that the GNU version does. This way you "
+"can select that version."
+msgstr ""
+"Bu yerda başqa diff dasturini tanlaşingiz mumkin. Solaris'da standart diff das"
+"turi GNU versiyasi qöllab-quvvatlaydigan barça parametrlarni qöllab-quvvatlama"
+"ydi. Şu tarzda öşa versiyani tanlaşingiz mumkin."
+
+#: dialogpages/diffpage.cpp:196
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Select the format of the output generated by diff. Unified is the one that is "
+"used most frequently because it is very readable. The KDE developers like this"
+" format the best so use it for sending patches."
+msgstr ""
+"Diff tomonidan yaratilgan çiqiş formatini tanlang. Birlaştirilgan (Unified) f"
+"ormat juda öqişli bölgani uçun eng köp işlatiladi. KDE dasturçilari bu formatn"
+"i eng yaxşi körişadi, şuning uçun yamoqlarni yuborişda undan foydalaning."
+
+#: dialogpages/diffpage.cpp:199
+#, kde-format
+msgctxt "@title:group"
+msgid "Output Format"
+msgstr "Çiqiş formati"
+
+#: dialogpages/diffpage.cpp:201
+#, kde-format
+msgctxt "@option:radio format type"
+msgid "Context"
+msgstr "Kontekst"
+
+#: dialogpages/diffpage.cpp:204
+#, kde-format
+msgctxt "@option:radio format type"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: dialogpages/diffpage.cpp:207
+#, kde-format
+msgctxt "@option:radio format type"
+msgid "Unified"
+msgstr "Birlaştirilgan"
+
+#: dialogpages/diffpage.cpp:215
+#, kde-format
+msgctxt "@title:group"
+msgid "Lines of Context"
+msgstr "Kontekst satrlari"
+
+#: dialogpages/diffpage.cpp:216 dialogpages/diffpage.cpp:221
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"The number of context lines is normally 2 or 3. This makes the diff readable a"
+"nd applicable in most cases. More than 3 lines will only bloat the diff unnece"
+"ssarily."
+msgstr ""
+"Kontekst satrlari soni odatda 2 yoki 3 ta böladi. Bu diff'ni öqişli va köp hol"
+"larda qöllaniladigan qiladi. 3 satrdan köp bölişi diff'ni keraksiz ravişda ka"
+"ttalaştiradi."
+
+#: dialogpages/diffpage.cpp:220
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Number of context lines:"
+msgstr "Kontekst satrlari soni:"
+
+#: dialogpages/diffpage.cpp:225
+#, kde-format
+msgctxt "@title:tab"
+msgid "Format"
+msgstr "Format qiliş"
+
+#: dialogpages/diffpage.cpp:237
+#, kde-format
+msgctxt "@title:group"
+msgid "General"
+msgstr "Umumiy"
+
+#: dialogpages/diffpage.cpp:239
+#, kde-format
+msgctxt "@option:check"
+msgid "&Treat new files as empty"
+msgstr "Yangi fayllarni &böş deb hisoblaş"
+
+#: dialogpages/diffpage.cpp:240
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -N diff option."
+msgstr "Uşbu parametr -N diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:241
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"With this option enabled diff will treat a file that only exists in one of the"
+" directories as empty in the other directory. This means that the file is comp"
+"ared with an empty file and because of this will appear as one big insertion o"
+"r deletion."
+msgstr ""
+"Uşbu parametr yoqilganida, diff faqat jildlardan birida mavjud bölgan faylni b"
+"oşqa jildda böş deb hisoblaydi. Bu fayl böş fayl bilan taqqoslanişini va şu s"
+"ababli bitta katta qöşiş yoki öçiriş sifatida körinişini anglatadi."
+
+#: dialogpages/diffpage.cpp:244
+#, kde-format
+msgctxt "@option:check"
+msgid "&Look for smaller changes"
+msgstr "&Kiçikroq özgarişlarni qidiriş"
+
+#: dialogpages/diffpage.cpp:245
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This corresponds to the -d diff option."
+msgstr "Bu -d diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:246
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"With this option enabled diff will try a little harder (at the cost of more me"
+"mory) to find fewer changes."
+msgstr ""
+"Uşbu parametr yoqilganida, diff kamroq özgarişlarni topiş uçun biroz köproq h"
+"arakat qiladi (köproq xotira sarfi hisobiga)."
+
+#: dialogpages/diffpage.cpp:248
+#, kde-format
+msgctxt "@option:check"
+msgid "O&ptimize for large files"
+msgstr "Katta fayllar uçun &optimallaştiriş"
+
+#: dialogpages/diffpage.cpp:249
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This corresponds to the -H diff option."
+msgstr "Bu -H diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:250
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This option lets diff makes better diffs when using large files. The definitio"
+"n of large is nowhere to be found though."
+msgstr ""
+"Uşbu parametr katta fayllardan foydalanganda diff'ga yaxşiroq farqlarni yarati"
+"sh imkonini beradi. Ammo katta faylning aniq taʼrifi yöq."
+
+#: dialogpages/diffpage.cpp:252
+#, kde-format
+msgctxt "@option:check"
+msgid "&Ignore changes in case"
+msgstr "Harf registri özgarişlarini &eʼtiborsiz qoldiriş"
+
+#: dialogpages/diffpage.cpp:253
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This corresponds to the -i diff option."
+msgstr "Bu -i diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:254
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"With this option to ignore changes in case enabled, diff will not indicate a d"
+"ifference when something in one file is changed into SoMEthing in the other fi"
+"le."
+msgstr ""
+"Registr özgarişlarini eʼtiborsiz qoldiriş parametri yoqilganida, bir fayldagi"
+" biror söz boşqa faylda SoMEthing kabi özgartirilganda diff farqni körsatmayd"
+"i."
+
+#: dialogpages/diffpage.cpp:262
+#, kde-format
+msgctxt "@option:check"
+msgid "Ignore regexp:"
+msgstr "Muntazam ifodani eʼtiborsiz qoldiriş:"
+
+#: dialogpages/diffpage.cpp:263
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -I diff option."
+msgstr "Uşbu parametr -I diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:264
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"When this checkbox is enabled, an option to diff is given that will make diff "
+"ignore lines that match the regular expression."
+msgstr ""
+"Uşbu belgilaş katakçasi yoqilganida, diff'ga muntazam ifodaga mos keladigan s"
+"atrlarni eʼtiborsiz qoldirişga majbur qiladigan parametr beriladi."
+
+#: dialogpages/diffpage.cpp:268
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Add the regular expression here that you want to use\n"
+"to ignore lines that match it."
+msgstr ""
+"Unga mos keladigan satrlarni eʼtiborsiz qoldiriş uçun işlatmoqçi bölgan\n"
+"muntazam ifodani şu yerga qöşing."
+
+#: dialogpages/diffpage.cpp:274
+#, kde-format
+msgctxt "@title:group"
+msgid "Whitespace"
+msgstr "Böşliqlar"
+
+#: dialogpages/diffpage.cpp:276
+#, kde-format
+msgctxt "@option:check"
+msgid "E&xpand tabs to spaces in output"
+msgstr "Çiqişda tabulyatsiyalarni &böşliqlarga yoyiş"
+
+#: dialogpages/diffpage.cpp:277
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -t diff option."
+msgstr "Uşbu parametr -t diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:278
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This option does not always produce the right result. Due to this expansion Ko"
+"mpare may have problems applying the change to the destination file."
+msgstr ""
+"Uşbu parametr har doim ham töğri natija bermaydi. Bu yoyiş tufayli Kompare özg"
+"arişni manzil faylga qöllaşda muammolarga duç kelişi mumkin."
+
+#: dialogpages/diffpage.cpp:280
+#, kde-format
+msgctxt "@option:check"
+msgid "I&gnore added or removed empty lines"
+msgstr "Qöşilgan yoki olib taşlangan böş satrlarni &eʼtiborsiz qoldiriş"
+
+#: dialogpages/diffpage.cpp:281
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -B diff option."
+msgstr "Uşbu parametr -B diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:282
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This can be very useful in situations where code has been reorganized and empt"
+"y lines have been added or removed to improve legibility."
+msgstr ""
+"Bu kod qayta taşkil etilgan va öqilişini yaxşilaş uçun böş satrlar qöşilgan yo"
+"ki olib taşlangan vaziyatlarda juda foydali bölişi mumkin."
+
+#: dialogpages/diffpage.cpp:284
+#, kde-format
+msgctxt "@option:check"
+msgid "Ig&nore changes in the amount of whitespace"
+msgstr "Böşliqlar miqdoridagi özgarişlarni &eʼtiborsiz qoldiriş"
+
+#: dialogpages/diffpage.cpp:285
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -b diff option."
+msgstr "Uşbu parametr -b diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:286
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If you are uninterested in differences arising due to, for example, changes in"
+" indentation, then use this option."
+msgstr ""
+"Agar siz masalan çegirişlardagi özgarişlar tufayli yuzaga keladigan farqlarga"
+" qiziqmasangiz, uşbu parametrdan foydalaning."
+
+#: dialogpages/diffpage.cpp:288
+#, kde-format
+msgctxt "@option:check"
+msgid "Ign&ore all whitespace"
+msgstr "Barça böşliqlarni &eʼtiborsiz qoldiriş"
+
+#: dialogpages/diffpage.cpp:289
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -w diff option."
+msgstr "Uşbu parametr -w diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:290
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This is useful for seeing the significant changes without being overwhelmed by"
+" all the white space changes."
+msgstr ""
+"Bu barça böşliq özgarişlariga çalğimasdan muhim özgarişlarni köriş uçun foyd"
+"alidir."
+
+#: dialogpages/diffpage.cpp:292
+#, kde-format
+msgctxt "@option:check"
+msgid "Igno&re changes due to tab expansion"
+msgstr ""
+"Tabulyatsiyani yoyiş tufayli yuzaga kelgan özgarişlarni &eʼtiborsiz qoldiriş"
+
+#: dialogpages/diffpage.cpp:293
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "This option corresponds to the -E diff option."
+msgstr "Uşbu parametr -E diff parametriga mos keladi."
+
+#: dialogpages/diffpage.cpp:294
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"If there is a change because tabs have been expanded into spaces in the other "
+"file, then this option will make sure that these do not show up. Kompare curre"
+"ntly has some problems applying such changes so be careful when you use this o"
+"ption."
+msgstr ""
+"Agar boşqa faylda tabulyatsiyalar böşliqlarga yoyilganligi sababli özgariş b"
+"ölsa, uşbu parametr ular körsatilmasligini taʼminlaydi. Hozirda Kompare'da bun"
+"day özgarişlarni qöllaşda baʼzi muammolar mavjud, şuning uçun uşbu parametrda"
+"n foydalanganda ehtiyot böling."
+
+#: dialogpages/diffpage.cpp:299
+#, kde-format
+msgctxt "@title:tab"
+msgid "Options"
+msgstr "Parametrlar"
+
+#: dialogpages/diffpage.cpp:311
+#, kde-format
+msgctxt "@title:group"
+msgid "File Pattern to Exclude"
+msgstr "Çiqarib taşlanadigan fayl şabloni"
+
+#: dialogpages/diffpage.cpp:312
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"If this is checked you can enter a shell pattern in the text box on the right "
+"or select entries from the list."
+msgstr ""
+"Agar bu belgilansa, öng tomondagi matn maydoniga qobiq şablonini kiritişingiz "
+"yoki röyxatdan yozuvlarni tanlaşingiz mumkin."
+
+#: dialogpages/diffpage.cpp:318
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Here you can enter or remove a shell pattern or select one or more entries fro"
+"m the list."
+msgstr ""
+"Bu yerda qobiq şablonini kiritişingiz yoki olib taşlaşingiz yoxud röyxatdan bi"
+"r yoki bir neçta yozuvlarni tanlaşingiz mumkin."
+
+#: dialogpages/diffpage.cpp:328
+#, kde-format
+msgctxt "@title:group"
+msgid "File with Filenames to Exclude"
+msgstr "Çiqarib taşlanadigan fayl nomlari fayli"
+
+#: dialogpages/diffpage.cpp:329
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "If this is checked you can enter a filename in the combo box below."
+msgstr ""
+"Agar bu belgilansa, quyidagi oçiladigan röyxatga fayl nomini kiritişingiz mum"
+"kin."
+
+#: dialogpages/diffpage.cpp:333
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Here you can enter the URL of a file with shell patterns to ignore during the "
+"comparison of the folders."
+msgstr ""
+"Bu yerda jildlarni taqqoslaş vaqtida eʼtiborsiz qoldiriladigan qobiq şablonlar"
+"i faylining URL manzilini kiritişingiz mumkin."
+
+#: dialogpages/diffpage.cpp:337
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Any file you select in the dialog that pops up when you click it will be put i"
+"n the dialog to the left of this button."
+msgstr ""
+"Uni bosganingizda paydo böladigan muloqot oynasida tanlagan istalgan faylingiz"
+" uşbu tugmaning çap tomonidagi maydonga joylanadi."
+
+#: dialogpages/diffpage.cpp:344
+#, kde-format
+msgctxt "@title:tab"
+msgid "Exclude"
+msgstr "Çiqarib taşlaş"
+
+#: dialogpages/filespage.cpp:39 dialogpages/filespage.cpp:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select file"
+msgstr "Faylni tanlaş"
+
+#: dialogpages/filespage.cpp:51 dialogpages/filespage.cpp:80
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select folder"
+msgstr "Jildni tanlaş"
+
+#: dialogpages/filespage.cpp:87
+#, kde-format
+msgctxt "@title:group"
+msgid "Encoding"
+msgstr "Kodlaş"
+
+#: dialogpages/filespage.cpp:92
+#, kde-format
+msgctxt "@item:inlistbox encoding"
+msgid "Default"
+msgstr "Standart"
+
+#: dialogpages/filespage.cpp:126
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Folder"
+msgstr "Jildni tanlaş"
+
+#: dialogpages/filespage.cpp:130
+#, kde-format
+msgctxt "@title:window"
+msgid "Select File"
+msgstr "Faylni tanlang"
+
+#: dialogpages/viewpage.cpp:44
+#, kde-format
+msgctxt "@title:group"
+msgid "Colors"
+msgstr "Ranglar"
+
+#: dialogpages/viewpage.cpp:50
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Removed color:"
+msgstr "Olib taşlangan rangi:"
+
+#: dialogpages/viewpage.cpp:54
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Changed color:"
+msgstr "Özgartirilgan rangi:"
+
+#: dialogpages/viewpage.cpp:58
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Added color:"
+msgstr "Qöşilgan rangi:"
+
+#: dialogpages/viewpage.cpp:62
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Applied color:"
+msgstr "Qöllanilgan rangi:"
+
+#: dialogpages/viewpage.cpp:66
+#, kde-format
+msgctxt "@title:group"
+msgid "Mouse Wheel"
+msgstr "Siçqonça ğildiragi"
+
+#: dialogpages/viewpage.cpp:72
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Number of lines:"
+msgstr "Satrlar soni:"
+
+#: dialogpages/viewpage.cpp:77
+#, kde-format
+msgctxt "@title:group"
+msgid "Tabs to Spaces"
+msgstr "Tabulyatsiyalarni böşliqlarga"
+
+#: dialogpages/viewpage.cpp:83
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Number of spaces to convert a tab character to:"
+msgstr "Tabulyatsiya belgisini aylantiriş uçun böşliqlar soni:"
+
+#: dialogpages/viewpage.cpp:94
+#, kde-format
+msgctxt "@title:group"
+msgid "Text Font"
+msgstr "Matn şrifti"
+
+#: dialogpages/viewpage.cpp:98
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Font:"
+msgstr "Şrift:"
+
+#: dialogpages/viewpage.cpp:103
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Size:"
+msgstr "Ölçami:"
+
+#: dialogpages/viewpage.cpp:107
+#, kde-format
+msgctxt "@title:tab"
+msgid "Fonts"
+msgstr "Şriftlar"
+
+#: komparenavtreepart/komparenavtreepart.cpp:53
+#, kde-format
+msgctxt "@title:column"
+msgid "Source Folder"
+msgstr "Manba jildi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:59
+#, kde-format
+msgctxt "@title:column"
+msgid "Destination Folder"
+msgstr "Manzil jildi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:66
+#, kde-format
+msgctxt "@title:column"
+msgid "Source File"
+msgstr "Manba fayli"
+
+#: komparenavtreepart/komparenavtreepart.cpp:67
+#, kde-format
+msgctxt "@title:column"
+msgid "Destination File"
+msgstr "Manzil fayli"
+
+#: komparenavtreepart/komparenavtreepart.cpp:76
+#, kde-format
+msgctxt "@title:column"
+msgid "Source Line"
+msgstr "Manba satri"
+
+#: komparenavtreepart/komparenavtreepart.cpp:77
+#, kde-format
+msgctxt "@title:column"
+msgid "Destination Line"
+msgstr "Manzil satri"
+
+#: komparenavtreepart/komparenavtreepart.cpp:78
+#, kde-format
+msgctxt "@title:column"
+msgid "Difference"
+msgstr "Farq"
+
+#: komparenavtreepart/komparenavtreepart.cpp:453
+#, kde-format
+msgid "Applied: Changes made to %1 line undone"
+msgid_plural "Applied: Changes made to %1 lines undone"
+msgstr[0] "Qöllanildi: %1 satrga kiritilgan özgarişlar bekor qilindi"
+msgstr[1] "Qöllanildi: %1 satrga kiritilgan özgarişlar bekor qilindi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:456
+#, kde-format
+msgid "Changed %1 line"
+msgid_plural "Changed %1 lines"
+msgstr[0] "%1 satr özgartirildi"
+msgstr[1] "%1 satr özgartirildi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:461
+#, kde-format
+msgid "Applied: Insertion of %1 line undone"
+msgid_plural "Applied: Insertion of %1 lines undone"
+msgstr[0] "Qöllanildi: %1 satr qöşiş bekor qilindi"
+msgstr[1] "Qöllanildi: %1 satr qöşiş bekor qilindi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:464
+#, kde-format
+msgid "Inserted %1 line"
+msgid_plural "Inserted %1 lines"
+msgstr[0] "%1 satr qöşildi"
+msgstr[1] "%1 satr qöşildi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:469
+#, kde-format
+msgid "Applied: Deletion of %1 line undone"
+msgid_plural "Applied: Deletion of %1 lines undone"
+msgstr[0] "Qöllanildi: %1 satr öçiriş bekor qilindi"
+msgstr[1] "Qöllanildi: %1 satr öçiriş bekor qilindi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:472
+#, kde-format
+msgid "Deleted %1 line"
+msgid_plural "Deleted %1 lines"
+msgstr[0] "%1 satr öçirildi"
+msgstr[1] "%1 satr öçirildi"
+
+#: komparenavtreepart/komparenavtreepart.cpp:627
+#, kde-format
+msgctxt "@item directory name not known"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: komparepart/kompare_part.cpp:177
+#, kde-format
+msgctxt "@action"
+msgid "Save &All"
+msgstr "&Barçasini saqlaş"
+
+#: komparepart/kompare_part.cpp:179
+#, kde-format
+msgctxt "@action"
+msgid "Save &Diff..."
+msgstr "&Diff'ni saqlaş..."
+
+#: komparepart/kompare_part.cpp:181
+#, kde-format
+msgctxt "@action"
+msgid "Swap Source with Destination"
+msgstr "Manbani manzil bilan almaştiriş"
+
+#: komparepart/kompare_part.cpp:188
+#, kde-format
+msgctxt "@action"
+msgid "Show Statistics"
+msgstr "Statistikani körsatiş"
+
+#: komparepart/kompare_part.cpp:191
+#, kde-format
+msgctxt "@action"
+msgid "Refresh Diff"
+msgstr "Diff'ni yangilaş"
+
+#: komparepart/kompare_part.cpp:303 komparepart/kompare_part.cpp:316
+#, kde-format
+msgid "<qt>The URL <b>%1</b> cannot be downloaded.</qt>"
+msgstr "<qt><b>%1</b> URL manzilini yuklab olib bölmadi.</qt>"
+
+#: komparepart/kompare_part.cpp:354
+#, kde-format
+msgid "<qt>The URL <b>%1</b> does not exist on your system.</qt>"
+msgstr "<qt><b>%1</b> URL manzili tizimingizda mavjud emas.</qt>"
+
+#: komparepart/kompare_part.cpp:542
+#, kde-format
+msgctxt "@title:window"
+msgid "Diff Options"
+msgstr "Diff parametrlari"
+
+#: komparepart/kompare_part.cpp:561
+#, kde-format
+msgctxt "@title:window"
+msgid "Save .diff"
+msgstr ".diff ni saqlaş"
+
+#: komparepart/kompare_part.cpp:563
+#, kde-format
+msgid "Patch Files (*.diff *.dif *.patch)"
+msgstr "Yamoq fayllari (*.diff *.dif *.patch)"
+
+#: komparepart/kompare_part.cpp:624
+#, kde-format
+msgctxt "@info:status"
+msgid "Running diff..."
+msgstr "diff işga tuşirilmoqda..."
+
+#: komparepart/kompare_part.cpp:627
+#, kde-format
+msgctxt "@info:status"
+msgid "Parsing diff output..."
+msgstr "diff çiqişi tahlil qilinmoqda..."
+
+#: komparepart/kompare_part.cpp:683
+#, kde-format
+msgctxt "@info:status"
+msgid "Comparing file %1 with file %2"
+msgstr "%1 fayli %2 fayli bilan taqqoslanmoqda"
+
+#: komparepart/kompare_part.cpp:688
+#, kde-format
+msgctxt "@info:status"
+msgid "Comparing files in %1 with files in %2"
+msgstr "%1 dagi fayllar %2 dagi fayllar bilan taqqoslanmoqda"
+
+#: komparepart/kompare_part.cpp:693
+#, kde-format
+msgctxt "@info:status"
+msgid "Viewing diff output from %1"
+msgstr "%1 dan olingan diff çiqişi körilmoqda"
+
+#: komparepart/kompare_part.cpp:696
+#, kde-format
+msgctxt "@info:status"
+msgid "Blending diff output from %1 into file %2"
+msgstr "%1 dan olingan diff çiqişi %2 fayliga birlaştirilmoqda"
+
+#: komparepart/kompare_part.cpp:701
+#, kde-format
+msgctxt "@info:status"
+msgid "Blending diff output from %1 into folder %2"
+msgstr "%1 dan olingan diff çiqişi %2 jildiga birlaştirilmoqda"
+
+#: komparepart/kompare_part.cpp:752 komparepart/kompare_part.cpp:783
+#: komparepart/kompare_part.cpp:899
+#, kde-format
+msgid ""
+"You have made changes to the destination file(s).\n"
+"Would you like to save them?"
+msgstr ""
+"Siz manzil fayl(lar)iga özgartirişlar kiritdingiz.\n"
+"Ularni saqlamoqçimisiz?"
+
+#: komparepart/kompare_part.cpp:754 komparepart/kompare_part.cpp:785
+#: komparepart/kompare_part.cpp:901
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Changes?"
+msgstr "Özgartirişlar saqlansinmi?"
+
+#: komparepart/kompare_part.cpp:824
+#, kde-format
+msgctxt "@item diff format"
+msgid "Unified"
+msgstr "Birlaştirilgan"
+
+#: komparepart/kompare_part.cpp:827
+#, kde-format
+msgctxt "@item diff format"
+msgid "Context"
+msgstr "Kontekst"
+
+#: komparepart/kompare_part.cpp:830
+#, kde-format
+msgctxt "@item diff format"
+msgid "RCS"
+msgstr "RCS"
+
+#: komparepart/kompare_part.cpp:833
+#, kde-format
+msgctxt "@item diff format"
+msgid "Ed"
+msgstr "Ed"
+
+#: komparepart/kompare_part.cpp:836
+#, kde-format
+msgctxt "@item diff format"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: komparepart/kompare_part.cpp:840
+#, kde-format
+msgctxt "@item diff format"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: komparepart/kompare_part.cpp:856
+#, kde-format
+msgid ""
+"No diff file, or no 2 files have been diffed. Therefore no stats are available"
+"."
+msgstr ""
+"Diff fayli yöq yoki 2 ta fayl taqqoslanmagan. Şuning uçun statistika mavjud em"
+"as."
+
+#: komparepart/kompare_part.cpp:858 komparepart/kompare_part.cpp:872
+#: komparepart/kompare_part.cpp:888
+#, kde-format
+msgctxt "@title:window"
+msgid "Diff Statistics"
+msgstr "Diff statistikasi"
+
+#: komparepart/kompare_part.cpp:862
+#, kde-format
+msgid ""
+"Statistics:\n"
+"\n"
+"Old file: %1\n"
+"New file: %2\n"
+"\n"
+"Format: %3\n"
+"Number of hunks: %4\n"
+"Number of differences: %5"
+msgstr ""
+"Statistika:\n"
+"\n"
+"Eski fayl: %1\n"
+"Yangi fayl: %2\n"
+"\n"
+"Format: %3\n"
+"Bölimlar soni: %4\n"
+"Farqlar soni: %5"
+
+#: komparepart/kompare_part.cpp:875
+#, kde-format
+msgid ""
+"Statistics:\n"
+"\n"
+"Number of files in diff file: %1\n"
+"Format: %2\n"
+"\n"
+"Current old file: %3\n"
+"Current new file: %4\n"
+"\n"
+"Number of hunks: %5\n"
+"Number of differences: %6"
+msgstr ""
+"Statistika:\n"
+"\n"
+"Diff faylidagi fayllar soni: %1\n"
+"Format: %2\n"
+"\n"
+"Joriy eski fayl: %3\n"
+"Joriy yangi fayl: %4\n"
+"\n"
+"Bölimlar soni: %5\n"
+"Farqlar soni: %6"
+
+#. i18n: ectx: Menu (difference)
+#: komparepart/komparepartui.rc:17
+#, kde-format
+msgid "&Difference"
+msgstr "&Farq"
+
+#: komparepart/kompareprefdlg.cpp:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Preferences"
+msgstr "Afzalliklar"
+
+#: komparepart/kompareprefdlg.cpp:37
+#, kde-format
+msgctxt "@title:tab"
+msgid "View"
+msgstr "Köriniş"
+
+#: komparepart/kompareprefdlg.cpp:39
+#, kde-format
+msgctxt "@title"
+msgid "View Settings"
+msgstr "Köriniş sozlamalari"
+
+#: komparepart/kompareprefdlg.cpp:45
+#, kde-format
+msgctxt "@title"
+msgid "Diff Settings"
+msgstr "Diff sozlamalari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_FormatGB)
+#: komparepart/komparesaveoptionsbase.ui:29
+#, kde-format
+msgid "Format"
+msgstr "Format qiliş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_ContextRB)
+#: komparepart/komparesaveoptionsbase.ui:35
+#, kde-format
+msgid "&Context"
+msgstr "&Kontekst"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_EdRB)
+#: komparepart/komparesaveoptionsbase.ui:42
+#, kde-format
+msgid "Ed"
+msgstr "Ed"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_NormalRB)
+#: komparepart/komparesaveoptionsbase.ui:49
+#, kde-format
+msgid "&Normal"
+msgstr "&Oddiy"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_RCSRB)
+#: komparepart/komparesaveoptionsbase.ui:56
+#, kde-format
+msgid "RCS"
+msgstr "RCS"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_UnifiedRB)
+#: komparepart/komparesaveoptionsbase.ui:63
+#, kde-format
+msgid "&Unified"
+msgstr "&Birlaştirilgan"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_SideBySideRB)
+#: komparepart/komparesaveoptionsbase.ui:73
+#, kde-format
+msgid "&Side-by-side"
+msgstr "&Yonma-yon"
+
+#. i18n: ectx: property (text), widget (QLabel, m_ContextLinesLabel)
+#: komparepart/komparesaveoptionsbase.ui:85
+#, kde-format
+msgid "Number of context lines:"
+msgstr "Kontekst satrlari soni:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_OptionsGB)
+#: komparepart/komparesaveoptionsbase.ui:126
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_SmallerChangesCB)
+#: komparepart/komparesaveoptionsbase.ui:132
+#, kde-format
+msgid "Look for smaller changes"
+msgstr "Kiçikroq özgarişlarni qidiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_LargeFilesCB)
+#: komparepart/komparesaveoptionsbase.ui:142
+#, kde-format
+msgid "Optimize for large files"
+msgstr "Katta fayllar uçun optimallaştiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_IgnoreCaseCB)
+#: komparepart/komparesaveoptionsbase.ui:152
+#, kde-format
+msgid "Ignore changes in case"
+msgstr "Harf registri özgarişlarini eʼtiborsiz qoldiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_ExpandTabsCB)
+#: komparepart/komparesaveoptionsbase.ui:159
+#, kde-format
+msgid "Expand tabs to spaces"
+msgstr "Tabulyatsiyalarni böşliqlarga yoyiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_IgnoreEmptyLinesCB)
+#: komparepart/komparesaveoptionsbase.ui:166
+#, kde-format
+msgid "Ignore added or removed empty lines"
+msgstr "Qöşilgan yoki olib taşlangan böş satrlarni eʼtiborsiz qoldiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_IgnoreWhiteSpaceCB)
+#: komparepart/komparesaveoptionsbase.ui:173
+#, kde-format
+msgid "Ignore changes in whitespace"
+msgstr "Böşliqlardagi özgarişlarni eʼtiborsiz qoldiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_FunctionNamesCB)
+#: komparepart/komparesaveoptionsbase.ui:180
+#, kde-format
+msgid "Show function names"
+msgstr "Funksiya nomlarini körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_RecursiveCB)
+#: komparepart/komparesaveoptionsbase.ui:190
+#, kde-format
+msgid "Compare folders recursively"
+msgstr "Jildlarni rekursiv taqqoslaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_NewFilesCB)
+#: komparepart/komparesaveoptionsbase.ui:200
+#, kde-format
+msgid "Treat new files as empty"
+msgstr "Yangi fayllarni böş deb hisoblaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, GroupBox2)
+#: komparepart/komparesaveoptionsbase.ui:222
+#, kde-format
+msgid "Run Diff In"
+msgstr "Diff'ni şunda işga tuşiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_CommandLineGB)
+#: komparepart/komparesaveoptionsbase.ui:247
+#, kde-format
+msgid "Command Line"
+msgstr "Buyruqlar satri"
+
+#. i18n: ectx: property (text), widget (QLabel, m_CommandLineLabel)
+#: komparepart/komparesaveoptionsbase.ui:256
+#, kde-format
+msgid "cd dir && diff -udHprNa -- source destination"
+msgstr "cd dir && diff -udHprNa -- source destination"

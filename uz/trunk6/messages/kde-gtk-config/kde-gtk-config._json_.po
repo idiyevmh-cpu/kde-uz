@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kde-gtk-config._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-09 01:06+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kded/gtkconfig.json
+msgctxt "Name"
+msgid "GNOME/GTK Settings Synchronization Service"
+msgstr "GNOME/GTK sozlamalarini sinxronlaş xizmati"
+
+#: kded-xsettingsd/gtkconfig-xsettings.json
+msgctxt "Name"
+msgid "GNOME/GTK XSettings Service"
+msgstr "GNOME/GTK XSettings xizmati"
+
+#: kded/gtkconfig.json
+msgctxt "Description"
+msgid "Automatically applies settings to GNOME/GTK applications"
+msgstr "Sozlamalarni GNOME/GTK ilovalariga avtomatik qöllaydi"
+
+#: kded-xsettingsd/gtkconfig-xsettings.json
+msgctxt "Description"
+msgid "Applies XSettings-related values to GNOME/GTK applications"
+msgstr "XSettings bilan boğliq qiymatlarni GNOME/GTK ilovalariga qöllaydi"

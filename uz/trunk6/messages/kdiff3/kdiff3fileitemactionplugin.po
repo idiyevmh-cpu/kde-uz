@@ -1,0 +1,98 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdiff3fileitemactionplugin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-23 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kdiff3fileitemaction.cpp:88
+#, kde-format
+msgctxt "Contexualmenu title"
+msgid "KDiff3..."
+msgstr "KDiff3..."
+
+#: kdiff3fileitemaction.cpp:110
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Compare with %1"
+msgstr "%1 bilan soliştiriş"
+
+#: kdiff3fileitemaction.cpp:116
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Merge with %1"
+msgstr "%1 bilan birlaştiriş"
+
+#: kdiff3fileitemaction.cpp:122
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Save '%1' for later"
+msgstr "'%1' ni keyinroq uçun saqlaş"
+
+#: kdiff3fileitemaction.cpp:128
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "3-way merge with base"
+msgstr "Asos bilan 3 tomonlama birlaştiriş"
+
+#: kdiff3fileitemaction.cpp:135
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Compare with..."
+msgstr "Bilan soliştiriş..."
+
+#: kdiff3fileitemaction.cpp:148
+#, kde-format
+msgctxt "Contexualmenu option to cleat comparison list"
+msgid "Clear list"
+msgstr "Röyxatni tozalaş"
+
+#: kdiff3fileitemaction.cpp:156
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "Compare"
+msgstr "Soliştiriş"
+
+#: kdiff3fileitemaction.cpp:162
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "3 way comparison"
+msgstr "3 tomonlama soliştiriş"
+
+#: kdiff3fileitemaction.cpp:166
+#, kde-format
+msgctxt "Contexualmenu option"
+msgid "About KDiff3 menu plugin..."
+msgstr "KDiff3 menyu plagini haqida..."
+
+#: kdiff3fileitemaction.cpp:277
+#, kde-format
+msgid ""
+"KDiff3 File Item Action Plugin: Copyright ©2011 Joachim Eibl\n"
+msgstr "KDiff3 fayl elementi amallari plagini: Mualliflik huquqi ©2011 Joachim Eibl\n"
+
+#: kdiff3fileitemaction.cpp:278
+#, kde-format
+msgid ""
+"Using the context menu extension:\n"
+"For simple comparison of two selected files choose \"Compare\".\n"
+"If the other file is somewhere else \"Save\" the first file for later. It will appear in the \"Compare with...\" submenu. Then use \"Compare With\" on the second file.\n"
+"For a 3-way merge first \"Save\" the base file, then the branch to merge and choose \"3-way merge with base\" on the other branch which will be used as destination.\n"
+"Same also applies to folder comparison and merge."
+msgstr "Kontekst menyusi kengaytmasidan foydalaniş:\nTanlangan ikkita faylni oddiy soliştiriş uçun \"Soliştiriş\" ni tanlang.\nAgar boşqa fayl boşqa joyda bölsa, birinçi faylni keyinroq uçun \"Saqlaş\" qiling. U \"Bilan soliştiriş...\" içki menyusida paydo böladi. Söng ikkinçi faylda \"Bilan soliştiriş\" dan foydalaning.\n3 tomonlama birlaştiriş uçun avval asosiy faylni \"Saqlaş\" qiling, keyin birlaştiriladigan tarmoqni tanlang.\nXuddi şu qoida jildlarni soliştiriş va birlaştirişga ham tatbiq etiladi."
+
+#: kdiff3fileitemaction.cpp:286
+#, kde-format
+msgid "About KDiff3 File Item Action Plugin"
+msgstr "KDiff3 fayl elementi amallari plagini haqida"

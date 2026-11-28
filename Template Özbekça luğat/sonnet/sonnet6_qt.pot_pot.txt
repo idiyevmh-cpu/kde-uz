@@ -1,0 +1,78 @@
+Source text - Tarjima text
+40 - 40
+60 - 60
+80 - 80
+-ise suffixes - -ise qöşimçalari
+-ize suffixes - -ize qöşimçalari
+-ise suffixes and with accents - -ise qöşimçalari va urğu belgilari bilan
+-ise suffixes and without accents - -ise qöşimçalari va urğu belgilarisiz
+-ize suffixes and with accents - -ize qöşimçalari va urğu belgilari bilan
+-ize suffixes and without accents - -ize qöşimçalari va urğu belgilarisiz
+large - katta
+medium - örtaça
+small - kiçik
+variant 0 - 0-variant
+variant 1 - 1-variant
+variant 2 - 2-variant
+without accents - urğu belgilarisiz
+with accents - urğu belgilari bilan
+with ye, modern russian - ye bilan, zamonaviy rusça
+with yeyo, modern and old russian - ye va yo bilan, zamonaviy va eski rusça
+with yo, old russian - yo bilan, eski rusça
+extended - kengaytirilgan
+%1 (%2) [%3] - %1 (%2) [%3]
+%1 (%2) - %1 (%2)
+As-you-type spell checking enabled. - Yozayotganda imloni tekşiriş yoqildi.
+Too many misspelled words. As-you-type spell checking disabled. - Xato yozilgan sözlar juda köp. Yozayotganda imloni tekşiriş öçirildi.
+As-you-type spell checking disabled. - Yozayotganda imloni tekşiriş öçirildi.
+Spell Checking Configuration - Imlo tekşiruvi konfiguratsiyasi
+No backend like hunspell/aspell/myspell installed - hunspell/aspell/myspell kabi tizim örnatilmagan
+Default language: - Standart til:
+Preferred Languages - Afzal körilgan tillar
+Choose your preferred languages - Afzal körilgan tillaringizni tanlang
+Options - Parametrlar
+Enable autodetection of &language - Tilni &avtomatik aniqlaşni yoqiş
+Enable &background spellchecking - &Fonda imloni tekşirişni yoqiş
+&Automatic spell checking enabled by default - &Avtomatik imlo tekşiruvi standart sifatida yoqilgan
+Skip all &uppercase words - Barça &katta harfli sözlarni ötkazib yuboriş
+S&kip run-together words - &Qöşib yozilgan sözlarni ötkazib yuboriş
+Ignored Words - Eʼtiborsiz qoldirilgan sözlar
+&Add - &Qöşiş
+&Remove - &Öçiriş
+Check Spelling - Imloni tekşiriş
+Spell checking in progress… - Imlo tekşirilmoqda…
+Spell check stopped. - Imlo tekşiruvi töxtatildi.
+Spell check canceled. - Imlo tekşiruvi bekor qilindi.
+Spell check complete. - Imlo tekşiruvi yakunlandi.
+As-you-type spell checking enabled. - Yozayotganda imloni tekşiriş yoqildi.
+Too many misspelled words. As-you-type spell checking disabled. - Xato yozilgan sözlar juda köp. Yozayotganda imloni tekşiriş öçirildi.
+As-you-type spell checking disabled. - Yozayotganda imloni tekşiriş öçirildi.
+<qt><p>This word was considered to be an "unknown word" because it does not match any entry in the dictionary currently in use. It may also be a word in a foreign language.</p>\n<p>If the word is not misspelled, you may add it to the dictionary by clicking <b>Add to Dictionary</b>. If you do not want to add the unknown word to the dictionary, but you want to leave it unchanged, click <b>Ignore</b> or <b>Ignore All</b>.</p>\n<p>However, if the word is misspelled, you can try to find the correct replacement in the list below. If you cannot find a replacement there, you may type it in the text box below, and click <b>Replace</b> or <b>Replace All</b>.</p>\n</qt> - <qt><p>Uşbu söz "nomaʼlum söz" deb hisoblandi, çunki u hozirgi luğatdagi birorta ham yozuvga mos kelmaydi. U çet tilidagi söz ham bölişi mumkin.</p>\n<p>Agar söz xato yozilmagan bölsa, <b>Luğatga qöşiş</b> tugmasini bosib uni luğatga qöşişingiz mumkin. Agar nomaʼlum sözni luğatga qöşmasdan, özgarışsiz qoldirmoqçi bölsangiz, <b>Eʼtiborsiz qoldiriş</b> yoki <b>Barçasini eʼtiborsiz qoldiriş</b> tugmasini bosing.</p>\n<p>Biroq agar söz xato yozilgan bölsa, quyidagi röyxatdan töğri almaştirişni topişga harakat qilişingiz mumkin. Agar u yerda mos variant topilmasa, quyidagi matn maydoniga töğri variantni kiritib, <b>Almaştiriş</b> yoki <b>Barçasini almaştiriş</b> tugmasini bosişingiz mumkin.</p>\n</qt>
+Unknown word: - Nomaʼlum söz:
+Unknown word - Nomaʼlum söz
+<b>misspelled</b> - <b>xato yozilgan</b>
+<qt>\n<p>Select the language of the document you are proofing here.</p>\n</qt> - <qt>\n<p>Tekşirilayotgan hujjat tilini şu yerda tanlang.</p>\n</qt>
+&Language: - &Til:
+Text excerpt showing the unknown word in its context. - Nomaʼlum sözni kontekstida körsatuvçi matn parçasi.
+<qt>\n<p>Here you can see a text excerpt showing the unknown word in its context. If this information is not sufficient to choose the best replacement for the unknown word, you can click on the document you are proofing, read a larger part of the text and then return here to continue proofing.</p>\n</qt> - <qt>\n<p>Bu yerda nomaʼlum sözni kontekstida körsatuvçi matn parçasini körişingiz mumkin. Agar bu maʼlumot eng yaxşi almaştirişni tanlaş uçun yetarli bölmasa, tekşirilayotgan hujjatni bosib matnning kattaroq qismini öqişingiz va söngra tekşirişni davom ettiriş uçun şu yerga qaytişingiz mumkin.</p>\n</qt>
+... the <b>misspelled</b> word shown in context ... - ... kontekstda körsatilgan <b>xato yozilgan</b> söz ...
+<qt>\n<p>The unknown word was detected and considered unknown because it is not included in the dictionary.<br>\nClick here if you consider the unknown word not to be misspelled, and you want to avoid wrongly detecting it again in the future. If you want to let it remain as is, but not add it to the dictionary, then click <b>Ignore</b> or <b>Ignore All</b> instead.</p>\n</qt> - <qt>\n<p>Nomaʼlum söz aniqlandi va luğatga kiritilmagani sababli nomaʼlum deb topildi.<br>\nAgar nomaʼlum söz xato yozilmagan deb hisoblasangiz va kelajakda uni yana notöğri aniqlaşning oldini olmoqçi bölsangiz, şu yerni bosing. Agar uni şundayligiça qoldirib, luğatga qöşmoqçi bölmasangiz, buning örniga <b>Eʼtiborsiz qoldiriş</b> yoki <b>Barçasini eʼtiborsiz qoldiriş</b> tugmasini bosing.</p>\n</qt>
+<< Add to Dictionary - << Luğatga qöşiş
+Suggestion List - Takliflar röyxati
+<qt>\n<p>If the unknown word is misspelled, you should check if the correction for it is available and if it is, click on it. If none of the words in this list is a good replacement you may type the correct word in the edit box above.</p>\n<p>To correct this word click <b>Replace</b> if you want to correct only this occurrence or <b>Replace All</b> if you want to correct all occurrences.</p>\n</qt> - <qt>\n<p>Agar nomaʼlum söz xato yozilgan bölsa, uning tuzatilgan varianti borligini tekşiring va agar bölsa, ustiga bosing. Agar uşbu röyxatdagi birorta söz mos kelmasa, yuqoridagi tahrirlaş maydoniga töğri sözni kiritişingiz mumkin.</p>\n<p>Uşbu sözni tuzatiş uçun faqat şu öçraşuvni tuzatmoqçi bölsangiz <b>Almaştiriş</b> tugmasini yoki barça uçraşuvlarni tuzatmoqçi bölsangiz <b>Barçasini almaştiriş</b> tugmasini bosing.</p>\n</qt>
+<qt>\n<p>If the unknown word is misspelled, you should type the correction for your misspelled word here or select it from the list below.</p>\n<p>You can then click <b>Replace</b> if you want to correct only this occurrence of the word or <b>Replace All</b> if you want to correct all occurrences.</p>\n</qt> - <qt>\n<p>Agar nomaʼlum söz xato yozilgan bölsa, xato sözning töğri şaklini şu yerga kiriting yoki quyidagi röyxatdan tanlang.</p>\n<p>Söngra faqat şu öçraşuvni tuzatiş uçun <b>Almaştiriş</b> tugmasini yoki barça uçraşuvlarni tuzatiş uçun <b>Barçasini almaştiriş</b> tugmasini bosişingiz mumkin.</p>\n</qt>
+Replace &with: - &Bilan almaştiriş:
+Language Selection - Tilni tanlaş
+S&uggest - &Taklif qiliş
+<qt>\n<p>Click here to replace this occurrence of the unknown text with the text in the edit box above (to the left).</p>\n</qt> - <qt>\n<p>Nomaʼlum matnning uşbu uçraşuvini yuqoridagi (çapdagi) tahrirlaş maydonidagi matn bilan almaştiriş uçun şu yerni bosing.</p>\n</qt>
+&Replace - &Almaştiriş
+<qt>\n<p>Click here to replace all occurrences of the unknown text with the text in the edit box above (to the left).</p>\n</qt> - <qt>\n<p>Nomaʼlum matnning barça uçraşuvlarini yuqoridagi (çapdagi) tahrirlaş maydonidagi matn bilan almaştiriş uçun şu yerni bosing.</p>\n</qt>
+R&eplace All - Barçasini &almaştiriş
+<qt>\n<p>Click here to let this occurrence of the unknown word remain as is.</p>\n<p>This action is useful when the word is a name, an acronym, a foreign word or any other unknown word that you want to use but not add to the dictionary.</p>\n</qt> - <qt>\n<p>Nomaʼlum sözning uşbu uçraşuvini özgarışsiz qoldiriş uçun şu yerni bosing.</p>\n<p>Bu amal söz ism, qisqartma, çet söz yoki siz işlatmoqçi bölgan, ammo luğatga qöşmoqçi bölmagan boşqa nomaʼlum söz bölganida foydali.</p>\n</qt>
+&Ignore - &Eʼtiborsiz qoldiriş
+<qt>\n<p>Click here to let all occurrences of the unknown word remain as they are.</p>\n<p>This action is useful when the word is a name, an acronym, a foreign word or any other unknown word that you want to use but not add to the dictionary.</p>\n</qt> - <qt>\n<p>Nomaʼlum sözning barça uçraşuvlarini özgarışsiz qoldiriş uçun şu yerni bosing.</p>\n<p>Bu amal söz ism, qisqartma, çet söz yoki siz işlatmoqçi bölgan, ammo luğatga qöşmoqçi bölmagan boşqa nomaʼlum söz bölganida foydali.</p>\n</qt>
+I&gnore All - Barçasini &eʼtiborsiz qoldiriş
+Autocorrect - Avtotuzatiş
+No suggestions for %1 - %1 uçun takliflar yöq
+Ignore - Eʼtiborsiz qoldiriş
+Add to Dictionary - Luğatga qöşiş

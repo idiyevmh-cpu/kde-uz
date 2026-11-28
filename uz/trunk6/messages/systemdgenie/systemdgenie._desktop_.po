@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: systemdgenie._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-12 01:11+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/helper/systemdgenie.actions:2
+msgctxt "Name"
+msgid "Systemd Genie"
+msgstr "Systemd Genie"
+
+#: src/helper/systemdgenie.actions:50
+msgctxt "Name"
+msgid "Save a systemd unit file"
+msgstr "systemd birlik faylini saqlaş"
+
+#: src/helper/systemdgenie.actions:96
+msgctxt "Description"
+msgid "Administrator authorization is required to save the systemd unit file"
+msgstr "systemd birlik faylini saqlaş uçun maʼmur tasdiği talab qilinadi"
+
+#: src/helper/systemdgenie.actions:145
+msgctxt "Name"
+msgid "Manipulate systemd over D-Bus"
+msgstr "D-Bus orqali systemdʼni boşqariş"
+
+#: src/helper/systemdgenie.actions:190
+msgctxt "Description"
+msgid "Administrator authorization is required to manipulate systemd"
+msgstr "systemdʼni boşqariş uçun maʼmur tasdiği talab qilinadi"
+
+#: src/org.kde.systemdgenie.desktop:2
+msgctxt "Name"
+msgid "systemdGenie"
+msgstr "systemdGenie"
+
+#: src/org.kde.systemdgenie.desktop:38
+msgctxt "GenericName"
+msgid "systemd Management Tool"
+msgstr "systemd boşqaruv vositasi"
+
+#: src/org.kde.systemdgenie.desktop:75
+msgctxt "Comment"
+msgid "Manage systemd units, timers, sessions and config files"
+msgstr "systemd birliklari, taymerlari, seanslari va konfiguratsiya fayllarini boşqaring"

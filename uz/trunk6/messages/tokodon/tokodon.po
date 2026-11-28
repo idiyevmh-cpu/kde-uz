@@ -1,0 +1,6125 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: tokodon\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-12 01:01+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: account/abstractaccount.cpp:50
+#, kde-format
+msgid ""
+"All supported formats (*.jpg *.jpeg *.png *.gif *.webp *.heic *.heif *.avif *."
+"webm *.mp4 *.m4v *.mov)"
+msgstr ""
+
+#: account/abstractaccount.cpp:51
+#, kde-format
+msgid "JPEG image (*.jpg *.jpeg)"
+msgstr ""
+
+#: account/abstractaccount.cpp:52
+#, kde-format
+msgid "PNG image (*.png)"
+msgstr ""
+
+#: account/abstractaccount.cpp:53
+#, kde-format
+msgid "GIF image (*.gif)"
+msgstr ""
+
+#: account/abstractaccount.cpp:54
+#, kde-format
+msgid "WebP image (*.webp)"
+msgstr ""
+
+#: account/abstractaccount.cpp:55
+#, kde-format
+msgid "HEIC image(*.heic)"
+msgstr ""
+
+#: account/abstractaccount.cpp:56
+#, kde-format
+msgid "HEIF image (*.heif)"
+msgstr ""
+
+#: account/abstractaccount.cpp:57
+#, kde-format
+msgid "AVIF image (*.avif)"
+msgstr ""
+
+#: account/abstractaccount.cpp:58
+#, kde-format
+msgid "WebM video (*.webm)"
+msgstr ""
+
+#: account/abstractaccount.cpp:59
+#, kde-format
+msgid "MPEG-4 video (*.mp4)"
+msgstr ""
+
+#: account/abstractaccount.cpp:60
+#, kde-format
+msgid "M4V video (*.m4v)"
+msgstr ""
+
+#: account/abstractaccount.cpp:61
+#, kde-format
+msgid "QuickTime video (*.mov)"
+msgstr ""
+
+#: account/abstractaccount.cpp:62 account/abstractaccount.cpp:554
+#, kde-format
+msgid "All files (*)"
+msgstr "Barça fayllar (*)"
+
+#: account/abstractaccount.cpp:553
+#, kde-format
+msgid "All supported formats (%1)"
+msgstr ""
+
+#: account/abstractaccount.cpp:713
+#, kde-format
+msgid "Could not follow account"
+msgstr ""
+
+#: account/abstractaccount.cpp:714
+#, kde-format
+msgid "Could not unfollow account"
+msgstr ""
+
+#: account/abstractaccount.cpp:715
+#, kde-format
+msgid "Could not remove account as your follower"
+msgstr ""
+
+#: account/abstractaccount.cpp:716
+#, kde-format
+msgid "Could not block account"
+msgstr ""
+
+#: account/abstractaccount.cpp:717
+#, kde-format
+msgid "Could not unblock account"
+msgstr ""
+
+#: account/abstractaccount.cpp:718
+#, kde-format
+msgid "Could not mute account"
+msgstr ""
+
+#: account/abstractaccount.cpp:719
+#, kde-format
+msgid "Could not unmute account"
+msgstr ""
+
+#: account/abstractaccount.cpp:720
+#, kde-format
+msgid "Could not feature account"
+msgstr ""
+
+#: account/abstractaccount.cpp:721
+#, kde-format
+msgid "Could not unfeature account"
+msgstr ""
+
+#: account/abstractaccount.cpp:722
+#, kde-format
+msgid "Could not edit note about an account"
+msgstr ""
+
+#: account/account.cpp:352
+#, kde-format
+msgctxt "@info:label Error message"
+msgid "Network request was interrupted"
+msgstr ""
+
+#: account/account.cpp:361 account/account.cpp:368
+#, kde-format
+msgctxt "@info:label Error message"
+msgid "Failed to parse credentials"
+msgstr ""
+
+#: account/notificationhandler.cpp:36 account/notificationhandler.cpp:37
+#, kde-format
+msgid "View Post"
+msgstr ""
+
+#: account/notificationhandler.cpp:57 account/notificationhandler.cpp:58
+#, kde-format
+msgid "View Profile"
+msgstr ""
+
+#: account/notificationhandler.cpp:80 qml/Notifications/UserInteractionLabel.qml:87
+#, kde-format
+msgid "%1 mentioned you"
+msgstr ""
+
+#: account/notificationhandler.cpp:88 qml/Notifications/UserInteractionLabel.qml:95
+#, kde-format
+msgid "%1 wrote a new post"
+msgstr ""
+
+#: account/notificationhandler.cpp:96 qml/Notifications/UserInteractionLabel.qml:85
+#, kde-format
+msgid "%1 boosted your post"
+msgstr ""
+
+#: account/notificationhandler.cpp:104 qml/Notifications/FollowDelegate.qml:84
+#, kde-format
+msgid "%1 followed you"
+msgstr ""
+
+#: account/notificationhandler.cpp:112 qml/Notifications/FollowDelegate.qml:82
+#, kde-format
+msgid "%1 requested to follow you"
+msgstr ""
+
+#: account/notificationhandler.cpp:120 qml/Notifications/UserInteractionLabel.qml:89
+#, kde-format
+msgid "%1 favorited your post"
+msgstr ""
+
+#: account/notificationhandler.cpp:128
+#, kde-format
+msgid "Poll by %1 has ended"
+msgstr ""
+
+#: account/notificationhandler.cpp:136
+#, kde-format
+msgid "%1 edited a post"
+msgstr ""
+
+#: account/notificationhandler.cpp:147
+#, kde-format
+msgctxt ""
+"@title this is used for notifications, when an annual report is available. It'"
+"s similar to spotify wrapped, it shows profile stats / it's a recap of the yea"
+"r. The variable is the current year e.g. 2024. Please don't translate the hash"
+"tag."
+msgid "Your %1 #FediWrapped awaits!"
+msgstr ""
+
+#: account/notificationhandler.cpp:149
+#, kde-format
+msgid "Unveil your year's highlights and memorable moments on Mastodon!"
+msgstr ""
+
+#: account/notificationhandler.cpp:156 qml/Notifications/UserInteractionLabel.qml:97
+#, kde-format
+msgid "%1 quoted your post"
+msgstr ""
+
+#: account/notificationhandler.cpp:164
+#, kde-format
+msgid "%1 added you to their collection"
+msgstr ""
+
+#: account/notificationhandler.cpp:171
+#, kde-format
+msgid "%1 updated their collection"
+msgstr ""
+
+#: account/notificationhandler.cpp:175
+#, kde-format
+msgctxt "@title"
+msgid "New Notification"
+msgstr ""
+
+#: account/notificationhandler.cpp:176
+#, kde-format
+msgid "You received a new notification."
+msgstr ""
+
+#: account/notificationhandler.cpp:190
+#, kde-kuit-format
+msgid "<b>Content Notice</b>: %1"
+msgstr ""
+
+#: account/notificationhandler.cpp:194
+#, kde-format
+msgid "This post has no text."
+msgstr ""
+
+#: account/notificationhandler.cpp:201
+#, kde-format
+msgid ""
+"The moderators of your server has limited this user, view this in Tokodon to s"
+"ee their profile."
+msgstr ""
+
+#: account/notificationhandler.cpp:205
+#, kde-format
+msgid "This user doesn't have a description."
+msgstr ""
+
+#: account/profileeditor.cpp:188
+#, kde-format
+msgid "Image is too big"
+msgstr ""
+
+#: account/profileeditor.cpp:201
+#, kde-format
+msgid "Unsupported image file. Only jpeg, png and gif are supported."
+msgstr ""
+
+#: account/profileeditor.cpp:345
+#, kde-format
+msgid "Account details saved"
+msgstr ""
+
+#: account/rulesmodel.cpp:104 account/rulesmodel.cpp:119
+#, kde-format
+msgid ""
+"This server provided no rules. Please see their website for more information."
+msgstr ""
+
+#: account/scheduledstatusesmodel.cpp:72
+#, kde-format
+msgctxt "@title:window"
+msgid "Draft Posts"
+msgstr ""
+
+#: account/scheduledstatusesmodel.cpp:72
+#, kde-format
+msgctxt "@title:window"
+msgid "Scheduled Posts"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:32
+#, kde-format
+msgctxt "@title"
+msgid "Follow Requests"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:35
+#, kde-format
+msgctxt "@title"
+msgid "Followers"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:38
+#, kde-format
+msgctxt "@title"
+msgid "Following"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:41
+#, kde-format
+msgctxt "@title"
+msgid "Muted Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:44
+#, kde-format
+msgctxt "@title"
+msgid "Blocked Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:47
+#, kde-format
+msgctxt "@title"
+msgid "Featured Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:50
+#, kde-format
+msgctxt "@title"
+msgid "%1 favorite"
+msgid_plural "%1 favorites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: account/socialgraphmodel.cpp:53
+#, kde-format
+msgctxt "@title"
+msgid "%1 boost"
+msgid_plural "%1 boosts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: account/socialgraphmodel.cpp:56
+#, kde-format
+msgctxt "@title"
+msgid "Familiar Followers"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:59
+#, kde-format
+msgctxt "@title"
+msgid "Manage List Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:62
+#, kde-format
+msgctxt "@title"
+msgid "Manage Collection Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:70
+#, kde-format
+msgid "No Follow Requests"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:73
+#, kde-format
+msgid "No Followers"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:76
+#, kde-format
+msgid "No Followed Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:79
+#, kde-format
+msgid "No Muted Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:82
+#, kde-format
+msgid "No Blocked Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:85
+#, kde-format
+msgid "No Featured Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:88
+#, kde-format
+msgid "No Users Favorited This Post"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:91
+#, kde-format
+msgid "No Users Boosted This Post"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:94
+#, kde-format
+msgid "No Familiar Followers"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:97
+#, kde-format
+msgid "No Users"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:105
+#, kde-format
+msgid ""
+"Some users need to be manually approved before they can follow you, and will s"
+"how up here."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:108
+#, kde-format
+msgctxt "@info:placeholder"
+msgid ""
+"No one is following this user, or they have chosen to hide this information."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:111
+#, kde-format
+msgctxt "@info:placeholder"
+msgid ""
+"This user isn't following anyone, or has chosen to hide this information."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:114
+#, kde-format
+msgid "Mute users to stop them from showing up in your notifications."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:117
+#, kde-format
+msgid "Block users to hide the user from your timeline entirely."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:120
+#, kde-format
+msgid "Users you like can be featured and shown on your profile."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:123
+#, kde-format
+msgid "No one has favorited this post yet. Maybe you'll be the first?"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:126
+#, kde-format
+msgid ""
+"No one has boosted this post yet. You should boost it to expand its reach!"
+msgstr ""
+
+#: account/socialgraphmodel.cpp:132
+#, kde-format
+msgid "There is no one in this list yet."
+msgstr ""
+
+#: account/socialgraphmodel.cpp:135
+#, kde-format
+msgid "There is no one in this collection yet."
+msgstr ""
+
+#: account/suggestionsmodel.cpp:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Suggested Users"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:298
+#, kde-format
+msgid "Could not accept account"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:299
+#, kde-format
+msgid "Could not reject account"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:300
+#, kde-format
+msgid "Could not take action against the account"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:301
+#, kde-format
+msgid "Could not enable the disabled account"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:302
+#, kde-format
+msgid "Could not unsilence the account"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:303
+#, kde-format
+msgid "Could not unsuspend the account"
+msgstr ""
+
+#: admin/accounttoolmodel.cpp:304
+#, kde-format
+msgid "Could not mark the account as not sensitive"
+msgstr ""
+
+#: admin/adminaccountinfo.cpp:24
+#, kde-format
+msgctxt "login status"
+msgid "Suspended"
+msgstr "Töxtatib turilgan"
+
+#: admin/adminaccountinfo.cpp:26
+#, kde-format
+msgctxt "login status"
+msgid "Limited"
+msgstr "Çeklangan"
+
+#: admin/adminaccountinfo.cpp:28
+#, kde-format
+msgctxt "login status"
+msgid "Sensitized"
+msgstr ""
+
+#: admin/adminaccountinfo.cpp:30
+#, kde-format
+msgctxt "login status"
+msgid "Frozen"
+msgstr ""
+
+#: admin/adminaccountinfo.cpp:32
+#, kde-format
+msgctxt "login status"
+msgid "Email Not confirmed"
+msgstr ""
+
+#: admin/adminaccountinfo.cpp:34
+#, kde-format
+msgctxt "login status"
+msgid "Not Approved"
+msgstr "Tasdiqlanmagan"
+
+#: admin/adminaccountinfo.cpp:36
+#, kde-format
+msgctxt "login status"
+msgid "No Limits Imposed"
+msgstr ""
+
+#: admin/federationtoolmodel.cpp:164 admin/iprulestoolmodel.cpp:127
+#, kde-format
+msgid "Error occurred when making a PUT request to update the domain block."
+msgstr ""
+
+#: admin/reporttoolmodel.cpp:198
+#, kde-format
+msgid "Could not resolve report"
+msgstr ""
+
+#: admin/reporttoolmodel.cpp:199
+#, kde-format
+msgid "Could not unresolve report"
+msgstr ""
+
+#: admin/reporttoolmodel.cpp:200
+#, kde-format
+msgid "Could not assign report"
+msgstr ""
+
+#: admin/reporttoolmodel.cpp:201
+#, kde-format
+msgid "Could not unassign report"
+msgstr ""
+
+#: conversation/conversationmodel.cpp:61
+#, kde-format
+msgid "Empty conversation"
+msgstr ""
+
+#: conversation/conversationmodel.cpp:65
+#, kde-format
+msgid "%1 and %2"
+msgstr "%1 va %2"
+
+#: conversation/conversationmodel.cpp:67
+#, kde-format
+msgid "%2 and one other"
+msgid_plural "%2 and %1 others"
+msgstr[0] ""
+msgstr[1] ""
+
+#: editor/languagemodel.cpp:37
+#, kde-format
+msgctxt ""
+"@info:label %1 is the native language name, and %2 is the localized name. For "
+"example, 'dansk (Danish)'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: editor/listeditorbackend.cpp:121
+#, kde-format
+msgid "No one"
+msgstr ""
+
+#: editor/listeditorbackend.cpp:121
+#, kde-format
+msgid "Members of the list"
+msgstr ""
+
+#: editor/listeditorbackend.cpp:121
+#, kde-format
+msgid "Any followed users"
+msgstr ""
+
+#: editor/polltimemodel.cpp:14
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "5 minutes"
+msgstr "5 daqiqa"
+
+#: editor/polltimemodel.cpp:15
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "30 minutes"
+msgstr "30 daqiqa"
+
+#: editor/polltimemodel.cpp:16
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "1 hour"
+msgstr "1 soat"
+
+#: editor/polltimemodel.cpp:17
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "6 hours"
+msgstr ""
+
+#: editor/polltimemodel.cpp:18
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "12 hours"
+msgstr ""
+
+#: editor/polltimemodel.cpp:19
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "1 day"
+msgstr "1 kun"
+
+#: editor/polltimemodel.cpp:20
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "3 days"
+msgstr ""
+
+#: editor/polltimemodel.cpp:21
+#, kde-format
+msgctxt "@item:inlistbox Poll expire times"
+msgid "7 days"
+msgstr ""
+
+#: editor/posteditorbackend.cpp:289
+#, kde-format
+msgid "An unknown error occurred."
+msgstr "Nomaʼlum xatolik yuz berdi."
+
+#: main.cpp:87
+#, kde-format
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:88 main.cpp:93
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:92
+#, kde-format
+msgid "Joshua Goins"
+msgstr "Joshua Goins"
+
+#: main.cpp:97
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: main.cpp:97
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: main.cpp:105
+#, kde-format
+msgid "Browse the Fediverse"
+msgstr ""
+
+#: main.cpp:106
+#, kde-format
+msgid "Supports https, and web+ap url schemes."
+msgstr ""
+
+#: network/networkcontroller.cpp:307
+#, kde-format
+msgid "Receiving push notifications"
+msgstr ""
+
+#: notification/notificationmodel.cpp:189
+#, kde-format
+msgid "Error occurred when fetching the latest notification."
+msgstr ""
+
+#: qml/AccountHeader.qml:72
+#, kde-format
+msgctxt "@info %1 is a display name"
+msgid "%1 has moved to a new account:"
+msgstr ""
+
+#: qml/AccountHeader.qml:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Go to Profile"
+msgstr ""
+
+#: qml/AccountHeader.qml:122
+#, kde-format
+msgctxt "@info:label"
+msgid "Account memorialized"
+msgstr ""
+
+#: qml/AccountHeader.qml:134
+#, kde-format
+msgctxt "@info:label"
+msgid "Account suspended"
+msgstr ""
+
+#: qml/AccountHeader.qml:212
+#, kde-format
+msgctxt ""
+"'Mutual' is the common English word used in social media platforms describe pe"
+"ople who follow you back. This the same meaning as 'mutual friends', for examp"
+"le."
+msgid "Mutual"
+msgstr ""
+
+#: qml/AccountHeader.qml:212
+#, kde-format
+msgid "Follows you"
+msgstr ""
+
+#: qml/AccountHeader.qml:218
+#, kde-format
+msgctxt "@info:label This account is a bot and automated"
+msgid "Bot"
+msgstr ""
+
+#: qml/AccountHeader.qml:314
+#, kde-format
+msgctxt "@action:inmenu Copy user handle such as @foo@bar.com"
+msgid "Copy Handle"
+msgstr ""
+
+#: qml/AccountHeader.qml:319
+#, kde-format
+msgid "Profile handle copied."
+msgstr ""
+
+#: qml/AccountHeader.qml:344
+#, kde-format
+msgid "Follow Requested"
+msgstr ""
+
+#: qml/AccountHeader.qml:347
+#, kde-format
+msgid "Unfollow"
+msgstr ""
+
+#: qml/AccountHeader.qml:349
+#, kde-format
+msgid "Follow"
+msgstr ""
+
+#: qml/AccountHeader.qml:374
+#, kde-format
+msgid "Stop notifying me when %1 posts."
+msgstr ""
+
+#: qml/AccountHeader.qml:376
+#, kde-format
+msgid "Notify me when %1 posts."
+msgstr ""
+
+#: qml/AccountHeader.qml:392
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show a QR code for this account"
+msgstr ""
+
+#: qml/AccountHeader.qml:405
+#, kde-format
+msgid "Mention…"
+msgstr ""
+
+#: qml/AccountHeader.qml:411
+#, kde-format
+msgid "Start a Conversation…"
+msgstr ""
+
+#: qml/AccountHeader.qml:420
+#, kde-format
+msgid "Hide Boosts from %1"
+msgstr ""
+
+#: qml/AccountHeader.qml:422
+#, kde-format
+msgid "Show Boosts from %1"
+msgstr ""
+
+#: qml/AccountHeader.qml:438
+#, kde-format
+msgid "Stop Featuring This Profile"
+msgstr ""
+
+#: qml/AccountHeader.qml:440
+#, kde-format
+msgid "Feature This Profile"
+msgstr ""
+
+#: qml/AccountHeader.qml:456
+#, kde-format
+msgid "Unmute"
+msgstr "Ovozni yoqiş"
+
+#: qml/AccountHeader.qml:458
+#, kde-format
+msgid "Mute"
+msgstr "Ovozni öçiriş"
+
+#: qml/AccountHeader.qml:474
+#, kde-format
+msgid "Unblock"
+msgstr "Blokdan çiqariş"
+
+#: qml/AccountHeader.qml:476
+#, kde-format
+msgid "Block"
+msgstr "Blok"
+
+#: qml/AccountHeader.qml:490 qml/PostDelegate/PostMenu.qml:196
+#, kde-format
+msgctxt "@action:inmenu Report this post"
+msgid "Report…"
+msgstr ""
+
+#: qml/AccountHeader.qml:496
+#, kde-format
+msgid "Edit Profile"
+msgstr "Profilni tahrirlaş"
+
+#: qml/AccountHeader.qml:500
+#, kde-format
+msgid "Account editor"
+msgstr ""
+
+#: qml/AccountHeader.qml:511
+#, kde-format
+msgctxt "@action:inmenu View this account's favorited posts"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: qml/AccountHeader.qml:516
+#, kde-format
+msgid "No Favorites"
+msgstr ""
+
+#: qml/AccountHeader.qml:517
+#, kde-format
+msgid ""
+"Posts that you favorite will show up here. If you appreciate someone's post, f"
+"avorite it!"
+msgstr ""
+
+#: qml/AccountHeader.qml:523
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Scheduled Posts"
+msgstr ""
+
+#: qml/AccountHeader.qml:537
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Draft Posts"
+msgstr ""
+
+#: qml/AccountHeader.qml:550 qml/PostDelegate/LinkMenu.qml:28
+#: qml/PostDelegate/PostMenu.qml:57
+#, kde-format
+msgctxt "@action:inmenu 'Browser' being a web browser"
+msgid "Open in Browser"
+msgstr "Brauzerda oçiş"
+
+#: qml/AccountHeader.qml:555
+#, kde-format
+msgid "Copy Link"
+msgstr "Havoladan nusxa oliş"
+
+#: qml/AccountHeader.qml:558
+#, kde-format
+msgid "Profile link copied."
+msgstr ""
+
+#: qml/AccountHeader.qml:629
+#, kde-format
+msgctxt "@info:label Joined at"
+msgid "Joined"
+msgstr ""
+
+#: qml/AccountHeader.qml:669
+#, kde-format
+msgid "Ownership of this link was checked on %1"
+msgstr ""
+
+#: qml/AccountHeader.qml:748
+#, kde-format
+msgctxt "@label:textfield"
+msgid "Private Note:"
+msgstr ""
+
+#: qml/AccountHeader.qml:756
+#, kde-format
+msgid "Saved"
+msgstr "Saqlandi"
+
+#: qml/AccountHeader.qml:771
+#, kde-format
+msgid ""
+"Write down something about this user, this isn't visible to anyone but you."
+msgstr ""
+
+#: qml/AccountHeader.qml:833
+#, kde-format
+msgctxt "@info:label Featuring the following users:"
+msgid "Featuring:"
+msgstr ""
+
+#: qml/AccountHeader.qml:863
+#, kde-format
+msgctxt "@action:button See all featured users"
+msgid "View %1 More"
+msgstr ""
+
+#: qml/AccountHeader.qml:863
+#, kde-format
+msgctxt "@action:button See all featured users"
+msgid "View All"
+msgstr ""
+
+#: qml/AccountHeader.qml:890
+#, kde-format
+msgid "Also followed by:"
+msgstr ""
+
+#: qml/AccountHeader.qml:920
+#, kde-format
+msgctxt "@action:button See all familiar followers"
+msgid "View %1 More"
+msgstr ""
+
+#: qml/AccountHeader.qml:920
+#, kde-format
+msgctxt "@action:button See all familiar followers"
+msgid "View All"
+msgstr ""
+
+#: qml/AccountHeader.qml:960
+#, kde-format
+msgctxt "@label User's number of statuses"
+msgid "<b>%1</b> post"
+msgid_plural "<b>%1</b> posts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/AccountHeader.qml:975
+#, kde-format
+msgctxt "@label User's number of followed accounts"
+msgid "<b>%1</b> follows"
+msgid_plural "<b>%1</b> following"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/AccountHeader.qml:990
+#, kde-format
+msgctxt "@label User's number of followers"
+msgid "<b>%1</b> follower"
+msgid_plural "<b>%1</b> followers"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/AccountHeader.qml:1024
+#, kde-format
+msgctxt "@item:inmenu Filter for posts only"
+msgid "Posts"
+msgstr ""
+
+#: qml/AccountHeader.qml:1028
+#, kde-format
+msgctxt "@item:inmenu Filter for posts and replies"
+msgid "Posts & Replies"
+msgstr ""
+
+#: qml/AccountHeader.qml:1033
+#, kde-format
+msgctxt "@item:inmenu Filter for media only"
+msgid "Media"
+msgstr "Media"
+
+#: qml/AccountHeader.qml:1065
+#, kde-format
+msgctxt "@option:check"
+msgid "Hide boosts"
+msgstr ""
+
+#: qml/AccountHeader.qml:1085
+#, kde-format
+msgctxt "@action:button Show all of a profile's posts"
+msgid "All"
+msgstr "Hammasi"
+
+#: qml/AccountInfo.qml:32 qml/AccountInfo.qml:41
+#, kde-format
+msgctxt "@title:window"
+msgid "Profile"
+msgstr "Profil"
+
+#: qml/AccountInfo.qml:136 qml/FollowingPage.qml:164
+#, kde-format
+msgctxt "@label"
+msgid "No Posts"
+msgstr ""
+
+#: qml/AccountInfo.qml:137 qml/FollowingPage.qml:165
+#, kde-format
+msgid "This user hasn't posted anything yet."
+msgstr ""
+
+#: qml/AccountInfo.qml:268
+#, kde-format
+msgctxt "@label"
+msgid "No Media"
+msgstr ""
+
+#: qml/AccountInfo.qml:269
+#, kde-format
+msgid "This user hasn't posted any media yet."
+msgstr ""
+
+#: qml/AccountSwitchDialog.qml:30
+#, kde-format
+msgctxt "@title: dialog to switch between logged in accounts"
+msgid "Switch Account"
+msgstr ""
+
+#: qml/AccountSwitchDialog.qml:57
+#, kde-format
+msgctxt "@button: login to or register a new account."
+msgid "Add Account"
+msgstr "Hisob qöşiş"
+
+#: qml/AccountSwitchDialog.qml:60
+#, kde-format
+msgid "Log in or create a new account"
+msgstr ""
+
+#: qml/AccountSwitchDialog.qml:160 qml/Settings/AccountsPage.qml:83
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"This account has an issue and can't login, switch to it for more details."
+msgstr ""
+
+#: qml/Android/ShareAction.qml:18 qml/ShareAction.qml:22
+#, kde-format
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: qml/Android/ShareAction.qml:19 qml/ShareAction.qml:23
+#, kde-format
+msgid "Share the selected media"
+msgstr "Tanlangan mediani ulaşiş"
+
+#: qml/AnnouncementsPage.qml:21
+#, kde-format
+msgctxt "@title Server-wide announcements set by admins."
+msgid "Announcements"
+msgstr ""
+
+#: qml/AnnouncementsPage.qml:47
+#, kde-format
+msgctxt "@label An announcement was published on a date"
+msgid "Announcement on %1"
+msgstr ""
+
+#: qml/AnnouncementsPage.qml:138
+#, kde-format
+msgctxt "@label"
+msgid "No Announcements"
+msgstr ""
+
+#: qml/AnnouncementsPage.qml:139
+#, kde-format
+msgid "Your server has not made any announcements yet."
+msgstr ""
+
+#: qml/CollectionPage.qml:67
+#, kde-format
+msgctxt "@action:button Edit current collection"
+msgid "Edit…"
+msgstr "Tahrirlaş…"
+
+#: qml/CollectionPage.qml:132
+#, kde-format
+msgctxt "@action:button Remove from collection"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/CollectionPage.qml:149
+#, kde-format
+msgctxt "@info:placeholder No accounts in this collection"
+msgid "No Accounts"
+msgstr ""
+
+#: qml/CollectionsPage.qml:25
+#, kde-format
+msgctxt "@title"
+msgid "Collections"
+msgstr ""
+
+#: qml/CollectionsPage.qml:28
+#, kde-format
+msgctxt "@action:button Create new collection"
+msgid "Create New…"
+msgstr "Yangi yaratiş…"
+
+#: qml/CollectionsPage.qml:69
+#, kde-format
+msgid "No Collections"
+msgstr ""
+
+#: qml/CollectionsPage.qml:70
+#, kde-format
+msgid ""
+"Collections allow you to categorize accounts you want other people to follow."
+msgstr ""
+
+#: qml/Components/BoostAltTextReminderDialog.qml:18
+#, kde-format
+msgctxt "@title"
+msgid "Boost Alt Text Reminder"
+msgstr ""
+
+#: qml/Components/BoostAltTextReminderDialog.qml:22
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Some media in this post is missing alt text, which hinders those who are visua"
+"lly impaired."
+msgstr ""
+
+#: qml/Components/BoostAltTextReminderDialog.qml:33
+#, kde-format
+msgctxt "@action:button Boost/Reblog this post anyway"
+msgid "Boost"
+msgstr ""
+
+#: qml/Components/BoostConfirmationDialog.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Confirm Boost"
+msgstr ""
+
+#: qml/Components/BoostConfirmationDialog.qml:25
+#, kde-format
+msgctxt "@action:button Boost this post"
+msgid "Boost"
+msgstr ""
+
+#: qml/Components/ClickableIdentityInfo.qml:46
+#: qml/Notifications/UserInteractionLabel.qml:74
+#: qml/PostDelegate/QuotePost.qml:61
+#, kde-format
+msgid "View profile"
+msgstr ""
+
+#: qml/Components/Emoji/EmojiGrid.qml:85
+#, kde-format
+msgid "No emojis"
+msgstr ""
+
+#: qml/Components/ServerInformationCard.qml:27
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Information"
+msgstr ""
+
+#: qml/Components/ServerInformationCard.qml:32
+#, kde-format
+msgctxt "@info Last updated: relative date and time (e.g. 2 years ago)"
+msgid "Last updated: %1"
+msgstr ""
+
+#: qml/Components/TimelineView.qml:88
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Post"
+msgstr ""
+
+#: qml/Components/TimelineView.qml:97
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Return to Top"
+msgstr ""
+
+#: qml/Components/TimelineView.qml:182
+#, kde-format
+msgctxt "@info:status"
+msgid "Some replies are not available"
+msgstr ""
+
+#: qml/Components/TimelineView.qml:183
+#, kde-format
+msgid "To view all replies, open the post on the original server."
+msgstr ""
+
+#: qml/Components/TimelineView.qml:186
+#, kde-format
+msgctxt "@action:button 'Browser' being a web browser"
+msgid "Open in Browser"
+msgstr "Brauzerda oçiş"
+
+#: qml/Components/TimelineView.qml:195
+#, kde-format
+msgctxt "@info:status No more posts to read"
+msgid "No More Posts"
+msgstr ""
+
+#: qml/ConversationPage.qml:20
+#, kde-format
+msgid "Conversations"
+msgstr ""
+
+#: qml/ConversationPage.qml:25
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "New Conversation…"
+msgstr ""
+
+#: qml/ConversationPage.qml:36
+#, kde-format
+msgctxt "@title"
+msgid "Search Users"
+msgstr ""
+
+#: qml/ConversationPage.qml:108
+#, kde-format
+msgid "Search for user…"
+msgstr ""
+
+#: qml/ConversationPage.qml:147
+#, kde-format
+msgid "No Conversations"
+msgstr "Suhbatlar yöq"
+
+#: qml/ConversationPage.qml:148
+#, kde-format
+msgid ""
+"Direct messages to other users will show up here. Do not share any sensitive i"
+"nformation over a conversation."
+msgstr ""
+
+#: qml/Debug/DebugPage.qml:22
+#, kde-format
+msgctxt "@action:button"
+msgid "Increase follow request count"
+msgstr ""
+
+#: qml/Debug/DebugPage.qml:26
+#, kde-format
+msgctxt "@action:button"
+msgid "Decrease follow request count"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Create Collection"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Collection"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:73
+#, kde-format
+msgctxt "@label:textbox Collection title"
+msgid "Name"
+msgstr "Nomi"
+
+#: qml/EditCollectionPage.qml:78
+#, kde-format
+msgctxt "@label:textbox Collection description"
+msgid "Description"
+msgstr "Tavsif"
+
+#: qml/EditCollectionPage.qml:83
+#, kde-format
+msgctxt "@label:textbox Whether this collection should be marked sensitive"
+msgid "Sensitive"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:88
+#, kde-format
+msgctxt ""
+"@label:textbox Whether this collection should be discoverable by other users"
+msgid "Discoverable"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:94
+#, kde-format
+msgctxt "@action:intoolbar Add users to collection"
+msgid "Add Users"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:105
+#, kde-format
+msgctxt "@title"
+msgid "Add Users to Collection…"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:143
+#, kde-format
+msgctxt "@action:button Add user to this collection"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: qml/EditCollectionPage.qml:190 qml/EditListPage.qml:206
+#, kde-format
+msgid "Search among users you follow…"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:223
+#, kde-format
+msgctxt "@action:button Create the collection"
+msgid "Create"
+msgstr "Yaratiş"
+
+#: qml/EditCollectionPage.qml:225
+#, kde-format
+msgctxt "@action:button Save the edited collection"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/EditCollectionPage.qml:234
+#, kde-format
+msgctxt "@action:button Delete the collection"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/EditCollectionPage.qml:241
+#, kde-format
+msgctxt "@title"
+msgid "Deleting Collection"
+msgstr ""
+
+#: qml/EditCollectionPage.qml:242
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to delete this collection?"
+msgstr ""
+
+#: qml/EditListPage.qml:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Create List"
+msgstr ""
+
+#: qml/EditListPage.qml:31
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit List"
+msgstr ""
+
+#: qml/EditListPage.qml:68
+#, kde-format
+msgctxt "@label:textbox List title"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: qml/EditListPage.qml:74
+#, kde-format
+msgctxt "@label"
+msgid "Show replies for"
+msgstr ""
+
+#: qml/EditListPage.qml:84
+#, kde-format
+msgctxt "@label If the list is exclusive"
+msgid "Exclusive"
+msgstr ""
+
+#: qml/EditListPage.qml:85
+#, kde-format
+msgid "Posts in an exclusive list are excluded from the Home timeline."
+msgstr ""
+
+#: qml/EditListPage.qml:91
+#, kde-format
+msgctxt "@label If the list is favorited"
+msgid "Favorite"
+msgstr "Sevimli"
+
+#: qml/EditListPage.qml:92
+#, kde-format
+msgid "This list will show up in the sidebar."
+msgstr ""
+
+#: qml/EditListPage.qml:98
+#, kde-format
+msgctxt "@action:button Delete the list"
+msgid "Manage Users"
+msgstr ""
+
+#: qml/EditListPage.qml:110
+#, kde-format
+msgctxt "@action:intoolbar Add users to list"
+msgid "Add Users"
+msgstr ""
+
+#: qml/EditListPage.qml:121
+#, kde-format
+msgctxt "@title"
+msgid "Add Users to List…"
+msgstr ""
+
+#: qml/EditListPage.qml:159
+#, kde-format
+msgctxt "@action:button Add user to this list"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: qml/EditListPage.qml:241
+#, kde-format
+msgctxt "@action:button Create the list"
+msgid "Create"
+msgstr "Yaratiş"
+
+#: qml/EditListPage.qml:243
+#, kde-format
+msgctxt "@action:button Save the edited list"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/EditListPage.qml:252
+#, kde-format
+msgctxt "@action:button Delete the list"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/EditListPage.qml:259
+#, kde-format
+msgctxt "@title"
+msgid "Deleting List"
+msgstr ""
+
+#: qml/EditListPage.qml:260
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to delete this list?"
+msgstr ""
+
+#: qml/ExplorePage.qml:19
+#, kde-format
+msgid "Explore"
+msgstr "Kaşf etiş"
+
+#: qml/ExplorePage.qml:36 search/searchmodel.cpp:155
+#, kde-format
+msgid "Posts"
+msgstr ""
+
+#: qml/ExplorePage.qml:42 search/searchmodel.cpp:153
+#, kde-format
+msgid "Hashtags"
+msgstr ""
+
+#: qml/ExplorePage.qml:48
+#, kde-format
+msgid "News"
+msgstr "Yangiliklar"
+
+#: qml/ExplorePage.qml:54 search/searchmodel.cpp:151
+#, kde-format
+msgid "Users"
+msgstr "Foydalanuvçilar"
+
+#: qml/ExplorePage.qml:105 qml/PublicFeedsPage.qml:83
+#: qml/PublicFeedsPage.qml:109
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Posts"
+msgstr ""
+
+#: qml/ExplorePage.qml:132
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Tags"
+msgstr "Teglar yöq"
+
+#: qml/ExplorePage.qml:166
+#, kde-format
+msgid "%1 person is talking"
+msgid_plural "%1 people are talking"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/ExplorePage.qml:251
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Open in Browser"
+msgstr "Brauzerda oçiş"
+
+#: qml/ExplorePage.qml:309
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No News"
+msgstr ""
+
+#: qml/ExplorePage.qml:346
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Users"
+msgstr ""
+
+#: qml/FollowingPage.qml:23
+#, kde-format
+msgctxt "@title 'Following' as in the users you're following on Mastodon."
+msgid "Following"
+msgstr ""
+
+#: qml/FollowingPage.qml:44 qml/Settings/SafetyPage.qml:28
+#: qml/TimelinePage.qml:111
+#, kde-format
+msgctxt "@action:button"
+msgid "Filters"
+msgstr "Filtrlar"
+
+#: qml/FollowingPage.qml:49
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Boosts"
+msgstr ""
+
+#: qml/FollowingPage.qml:57
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Replies"
+msgstr ""
+
+#: qml/FollowingPage.qml:68 qml/TimelinePage.qml:140
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Configure Filters…"
+msgstr ""
+
+#: qml/FollowingPage.qml:69 qml/TimelinePage.qml:141
+#, kde-format
+msgctxt "@title:window"
+msgid "Filters"
+msgstr "Filtrlar"
+
+#: qml/FollowingPage.qml:158
+#, kde-format
+msgid "No User Selected"
+msgstr ""
+
+#: qml/FollowingPage.qml:159
+#, kde-format
+msgid ""
+"With the Following view, easily check on each user you're following and only t"
+"heir posts - sorted by recent activity."
+msgstr ""
+
+#: qml/FullScreenImage.qml:32
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Open Post"
+msgstr ""
+
+#: qml/GenericServerInformationPage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "About Server"
+msgstr ""
+
+#: qml/InitialSetup/SetupNotifications.qml:17
+#, kde-format
+msgctxt "@title:window"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: qml/InitialSetup/SetupNotifications.qml:20
+#: qml/InitialSetup/SetupPassword.qml:19
+#, kde-format
+msgid "Setup Required"
+msgstr ""
+
+#: qml/InitialSetup/SetupNotifications.qml:27
+#, kde-format
+msgid ""
+"Tokodon can show notifications for activity such as users boosting or replying"
+" to your posts.\n"
+"\n"
+"The types of notifications shown can be fine tuned when logged in."
+msgstr ""
+
+#: qml/InitialSetup/SetupNotifications.qml:32
+#, kde-format
+msgid "Allow Notifications"
+msgstr ""
+
+#: qml/InitialSetup/SetupNotifications.qml:44
+#: qml/InitialSetup/SetupWelcome.qml:43 qml/LoginFlow/CodeAuthorization.qml:34
+#, kde-format
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: qml/InitialSetup/SetupPassword.qml:16
+#, kde-format
+msgctxt "@title:window"
+msgid "Password Service"
+msgstr ""
+
+#: qml/InitialSetup/SetupPassword.qml:25
+#, kde-format
+msgid ""
+"Tokodon requires a password service to be running to save personally sensitive"
+" information.\n"
+"\n"
+"Tokodon can use KWallet, GNOME Keyring or any libsecret-compatible service.\n"
+"\n"
+"After you installed the service, make sure it's running and restart Tokodon."
+msgstr ""
+
+#: qml/InitialSetup/SetupPassword.qml:30
+#, kde-format
+msgid "Quit Tokodon"
+msgstr ""
+
+#: qml/InitialSetup/SetupWelcome.qml:19 qml/LoginFlow/WelcomePage.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Welcome"
+msgstr "Xuş kelibsiz"
+
+#: qml/InitialSetup/SetupWelcome.qml:32
+#, kde-format
+msgid "Welcome to Tokodon"
+msgstr ""
+
+#: qml/InitialSetup/SetupWelcome.qml:38
+#, kde-format
+msgid "Some initial setup is required before you can use Tokodon."
+msgstr ""
+
+#: qml/LanguageSelector.qml:27
+#, kde-format
+msgctxt "@title"
+msgid "Select Language"
+msgstr ""
+
+#: qml/LanguageSelector.qml:52
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Yopiş"
+
+#: qml/ListsPage.qml:26
+#, kde-format
+msgctxt "@title"
+msgid "Lists"
+msgstr "Röyxatlar"
+
+#: qml/ListsPage.qml:39
+#, kde-format
+msgctxt "@action:button Create new list"
+msgid "Create New…"
+msgstr "Yangi yaratiş…"
+
+#: qml/ListsPage.qml:80
+#, kde-format
+msgid "No Lists"
+msgstr ""
+
+#: qml/ListsPage.qml:81
+#, kde-format
+msgid "Lists allow you to categorize who you're following."
+msgstr ""
+
+#: qml/ListTimelinePage.qml:21 qml/Main.qml:292
+#, kde-format
+msgid "No Posts"
+msgstr ""
+
+#: qml/ListTimelinePage.qml:22
+#, kde-format
+msgid ""
+"There are no posts from the users in your list. Only new posts will appear in "
+"a list."
+msgstr ""
+
+#: qml/ListTimelinePage.qml:27
+#, kde-format
+msgctxt "@action:button Edit current list"
+msgid "Edit…"
+msgstr "Tahrirlaş…"
+
+#: qml/LoginFlow/BaseAuthorization.qml:29
+#, kde-format
+msgctxt "@title:window"
+msgid "Authorization"
+msgstr ""
+
+#: qml/LoginFlow/BaseAuthorization.qml:78
+#, kde-format
+msgid "To continue, you must authorize Tokodon to access your account."
+msgstr ""
+
+#: qml/LoginFlow/BaseAuthorization.qml:83
+#, kde-format
+msgid "Open Authorization Page"
+msgstr ""
+
+#: qml/LoginFlow/BaseAuthorization.qml:90
+#, kde-format
+msgid "Copy Link to Authorization Page"
+msgstr ""
+
+#: qml/LoginFlow/BaseAuthorization.qml:94
+#, kde-format
+msgid "Link copied."
+msgstr ""
+
+#: qml/LoginFlow/BrowserAuthorization.qml:26
+#, kde-format
+msgid "Use Authorization Code"
+msgstr ""
+
+#: qml/LoginFlow/BrowserAuthorization.qml:27
+#, kde-format
+msgid "Use this login method if the above link does not work."
+msgstr ""
+
+#: qml/LoginFlow/CodeAuthorization.qml:27
+#, kde-format
+msgid "Enter authorization token:"
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:18
+#, kde-format
+msgctxt "@title:window"
+msgid "Login Issue"
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:28
+#, kde-format
+msgid "There was an issue logging into %1:<br><b>%2</b>"
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:40
+#, kde-format
+msgid ""
+"Please check if the password service is running. For other login issues, you c"
+"an try logging into the server's website.\n"
+"\n"
+"You can attempt to log in again with the button below, or restart Tokodon."
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:48
+#, kde-format
+msgid "View Website"
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:55
+#, kde-format
+msgid "Re-Attempt Log In"
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:65 qml/Settings/AccountPage.qml:43
+#, kde-format
+msgid "Logout…"
+msgstr ""
+
+#: qml/LoginFlow/LoginIssuePage.qml:72 qml/Settings/AccountPage.qml:63
+#, kde-format
+msgctxt "@title"
+msgid "Logout"
+msgstr "Tizimdan çiqiş"
+
+#: qml/LoginFlow/LoginIssuePage.qml:73
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to log out?"
+msgstr ""
+
+#: qml/LoginFlow/RegistrationPage.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Registration"
+msgstr ""
+
+#: qml/LoginFlow/RegistrationPage.qml:27 qml/LoginFlow/RegistrationPage.qml:38
+#: qml/LoginFlow/RulesPage.qml:27 qml/LoginFlow/ServersPage.qml:30
+#, kde-format
+msgctxt "@info:status Network status"
+msgid "Failed to contact server: %1. Please check your proxy settings."
+msgstr ""
+"Server bilan boğlanib bölmadi: %1. Iltimos, proksi sozlamalaringizni tekşiring"
+"."
+
+#: qml/LoginFlow/RegistrationPage.qml:87 qml/LoginFlow/RulesPage.qml:42
+#: qml/LoginFlow/ServersPage.qml:170 qml/Settings/NetworkProxyPage.qml:70
+#, kde-format
+msgid "Proxy Settings"
+msgstr "Proksi sozlamalari"
+
+#: qml/LoginFlow/RegistrationPage.qml:96
+#, kde-format
+msgctxt "@title:group"
+msgid "Register"
+msgstr ""
+
+#: qml/LoginFlow/RegistrationPage.qml:103
+#, kde-format
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#: qml/LoginFlow/RegistrationPage.qml:110
+#, kde-format
+msgid "Email Address"
+msgstr "E-poçta manzili"
+
+#: qml/LoginFlow/RegistrationPage.qml:117
+#: qml/Settings/NetworkProxyPage.qml:121
+#, kde-format
+msgid "Password"
+msgstr "Parol"
+
+#: qml/LoginFlow/RegistrationPage.qml:125
+#, kde-format
+msgid "Date of Birth"
+msgstr ""
+
+#: qml/LoginFlow/RegistrationPage.qml:131
+#, kde-format
+msgid "Reason"
+msgstr ""
+
+#: qml/LoginFlow/RegistrationPage.qml:140
+#, kde-format
+msgid "Register"
+msgstr ""
+
+#: qml/LoginFlow/RulesPage.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Rules"
+msgstr ""
+
+#: qml/LoginFlow/RulesPage.qml:49
+#, kde-format
+msgctxt "@title:group"
+msgid "Rules"
+msgstr ""
+
+#: qml/LoginFlow/RulesPage.qml:88
+#, kde-format
+msgctxt "@action:button Agree to server rules"
+msgid "Agree"
+msgstr ""
+
+#: qml/LoginFlow/RulesPage.qml:101
+#, kde-format
+msgctxt "@action:button Disagree to server rules"
+msgid "Disagree"
+msgstr ""
+
+#: qml/LoginFlow/ServersPage.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Pick a Server"
+msgstr ""
+
+#: qml/LoginFlow/ServersPage.qml:21
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose your Existing Server"
+msgstr ""
+
+#: qml/LoginFlow/ServersPage.qml:38
+#, kde-format
+msgid "This server is closed for registration: %1"
+msgstr ""
+
+#: qml/LoginFlow/ServersPage.qml:40
+#, kde-format
+msgid "This server is closed for registration, and did not provide a reason."
+msgstr ""
+
+#: qml/LoginFlow/ServersPage.qml:178
+#, kde-format
+msgid "Search or enter URL…"
+msgstr "Qidiruv yoki URL manzilni kiriting…"
+
+#: qml/LoginFlow/ServersPage.qml:217
+#, kde-format
+msgid "Custom Server"
+msgstr "Maxsus server"
+
+#: qml/LoginFlow/ServersPage.qml:226
+#, kde-format
+msgid "Public Servers"
+msgstr "Ommaviy serverlar"
+
+#: qml/LoginFlow/ServersPage.qml:256
+#, kde-format
+msgid "No Public Servers"
+msgstr "Ommaviy serverlar yöq"
+
+#: qml/LoginFlow/ServersPage.qml:257
+#, kde-format
+msgid "Enter a server URL manually in the search field."
+msgstr "Qidiruv maydoniga server URL manzilini qölda kiriting."
+
+#: qml/LoginFlow/WebViewAuthorization.qml:25
+#, kde-format
+msgctxt "@action:button Open in external web browser"
+msgid "Open Externally"
+msgstr ""
+
+#: qml/LoginFlow/WelcomePage.qml:58
+#, kde-format
+msgctxt "@info"
+msgid "Tokodon"
+msgstr ""
+
+#: qml/LoginFlow/WelcomePage.qml:67
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Browse the Fediverse and connect with people on Mastodon (and other compatible"
+" software)."
+msgstr ""
+
+#: qml/LoginFlow/WelcomePage.qml:84
+#, kde-format
+msgctxt "@action:button Pick a Mastodon server"
+msgid "Register"
+msgstr ""
+
+#: qml/LoginFlow/WelcomePage.qml:92
+#, kde-format
+msgctxt "@action:button Use an existing Mastodon account"
+msgid "Login"
+msgstr "Kiriş"
+
+#: qml/LoginFlow/WelcomePage.qml:99
+#, kde-format
+msgctxt "@action:button Use an existing Mastodon account"
+msgid "Use System Account"
+msgstr ""
+
+#: qml/LoginFlow/WelcomePage.qml:117
+#, kde-format
+msgctxt "@action:button Application settings"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/LoginFlow/WelcomePage.qml:128
+#, kde-format
+msgctxt "@action:button"
+msgid "Compatible with Mastodon"
+msgstr ""
+
+#: qml/LoginFlow/WelcomePage.qml:134
+#, kde-format
+msgctxt "@info Compatible with Mastodon"
+msgid "Compatible with"
+msgstr ""
+
+#: qml/Main.qml:156
+#, kde-format
+msgctxt "@title"
+msgid "Open As…"
+msgstr ""
+
+#: qml/Main.qml:158
+#, kde-format
+msgctxt "@title"
+msgid "Reply As…"
+msgstr ""
+
+#: qml/Main.qml:160
+#, kde-format
+msgctxt "@title"
+msgid "Favorite As…"
+msgstr ""
+
+#: qml/Main.qml:162
+#, kde-format
+msgctxt "@title"
+msgid "Boost As…"
+msgstr ""
+
+#: qml/Main.qml:164
+#, kde-format
+msgctxt "@title"
+msgid "Bookmark As…"
+msgstr ""
+
+#: qml/Main.qml:166
+#, kde-format
+msgctxt "@title"
+msgid "Unknown Action"
+msgstr ""
+
+#: qml/Main.qml:293
+#, kde-format
+msgid "It seems pretty quiet right now, try posting something!"
+msgstr ""
+
+#: qml/Main.qml:339
+#, kde-format
+msgid "No Bookmarks"
+msgstr "Xatçöplar yöq"
+
+#: qml/Main.qml:340
+#, kde-format
+msgid ""
+"Bookmark posts and they will show up here. Bookmarks are always kept private, "
+"even to the post's author."
+msgstr ""
+
+#: qml/Main.qml:464
+#, kde-format
+msgid "Write a New Post"
+msgstr ""
+
+#: qml/Main.qml:491
+#, kde-format
+msgid "Write a new post"
+msgstr ""
+
+#: qml/Main.qml:536
+#, kde-format
+msgid "Reply to post"
+msgstr ""
+
+#: qml/Main.qml:634
+#, kde-format
+msgctxt "@action:button Home Timeline"
+msgid "Home"
+msgstr "Home"
+
+#: qml/Main.qml:639
+#, kde-format
+msgctxt "@action:button Account Notifications"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: qml/Main.qml:644
+#, kde-format
+msgctxt "@action:button Follows that require explicit allow/deny"
+msgid "Follow Requests"
+msgstr ""
+
+#: qml/Main.qml:649
+#, kde-format
+msgctxt ""
+"@action:button Feed of public posts from the account's own server or others"
+msgid "Public Feeds"
+msgstr ""
+
+#: qml/Main.qml:653
+#, kde-format
+msgctxt "@action:button Direct one-on-one messages between users"
+msgid "Conversations"
+msgstr ""
+
+#: qml/Main.qml:657
+#, kde-format
+msgctxt "@action:button This account's bookmarked posts"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: qml/Main.qml:661
+#, kde-format
+msgctxt "@action:button Explore this server's trending posts, news, and more"
+msgid "Explore"
+msgstr "Kaşf etiş"
+
+#: qml/Main.qml:665
+#, kde-format
+msgctxt "@action:button A list of this account's followed accounts"
+msgid "Following"
+msgstr ""
+
+#: qml/Main.qml:669
+#, kde-format
+msgctxt "@action:button Search for users, posts and tags"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: qml/Main.qml:677
+#, kde-format
+msgctxt ""
+"@action:button This account's lists, or timelines consisting of a groups of ac"
+"counts"
+msgid "Lists"
+msgstr "Röyxatlar"
+
+#: qml/Main.qml:681
+#, kde-format
+msgctxt "@action:button This account's profile"
+msgid "Profile"
+msgstr "Profil"
+
+#: qml/Main.qml:688
+#, kde-format
+msgctxt "@action:button Open debug page"
+msgid "Debug"
+msgstr "Nosozliklarni tuzatiş (Debug)"
+
+#: qml/Main.qml:694
+#, kde-format
+msgctxt "@action:button This account's collections (a group of accounts)"
+msgid "Collections"
+msgstr ""
+
+#: qml/Main.qml:705
+#, kde-format
+msgctxt "@action:button Open moderation tools"
+msgid "Moderation Tools"
+msgstr ""
+
+#: qml/Main.qml:712
+#, kde-format
+msgctxt "@action:button Open settings dialog"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/Main.qml:845
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Unfollow"
+msgstr ""
+
+#: qml/Main.qml:845
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Follow"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:35
+#: qml/ModerationTools/AccountToolPage.qml:214
+#, kde-format
+msgid "Advanced Search"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:42
+#, kde-format
+msgctxt "@info:Search button to initiate searching accounts"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: qml/ModerationTools/AccountToolPage.qml:46
+#, kde-format
+msgctxt "@info:Reset button to reset all the text fields"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: qml/ModerationTools/AccountToolPage.qml:64
+#, kde-format
+msgctxt "@info:placeholder Username for searching accounts"
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: qml/ModerationTools/AccountToolPage.qml:69
+#, kde-format
+msgctxt "@info:placeholder display name for searching accounts"
+msgid "Display Name:"
+msgstr "Körsatiladigan nomi:"
+
+#: qml/ModerationTools/AccountToolPage.qml:74
+#, kde-format
+msgctxt "@info:placeholder email for searching accounts"
+msgid "Email:"
+msgstr "Email:"
+
+#: qml/ModerationTools/AccountToolPage.qml:79
+#, kde-format
+msgctxt "@info:placeholder ip for searching accounts"
+msgid "IP:"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:93
+#, kde-format
+msgctxt "@info:Location combobox to choose location filters"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: qml/ModerationTools/AccountToolPage.qml:106
+#, kde-format
+msgctxt "@info:Filter out accounts from any location"
+msgid "All"
+msgstr "Hammasi"
+
+#: qml/ModerationTools/AccountToolPage.qml:110
+#, kde-format
+msgctxt "@info:Filter out local accounts"
+msgid "Local"
+msgstr "Mahalliy"
+
+#: qml/ModerationTools/AccountToolPage.qml:114
+#, kde-format
+msgctxt "@info:Filter out remote accounts"
+msgid "Remote"
+msgstr "Masofaviy"
+
+#: qml/ModerationTools/AccountToolPage.qml:129
+#, kde-format
+msgctxt ""
+"@info:Moderation Status combobox to choose between different moderation status"
+" filters"
+msgid "Moderation Status"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:140
+#, kde-format
+msgctxt "@info:Filter out accounts with any moderation status"
+msgid "All"
+msgstr "Hammasi"
+
+#: qml/ModerationTools/AccountToolPage.qml:144
+#, kde-format
+msgctxt "@info:Filter out accounts with active moderation status"
+msgid "Active"
+msgstr "Faol"
+
+#: qml/ModerationTools/AccountToolPage.qml:148
+#, kde-format
+msgctxt "@info:Filter out accounts with pending moderation status"
+msgid "Pending"
+msgstr "Kutilmoqda"
+
+#: qml/ModerationTools/AccountToolPage.qml:152
+#, kde-format
+msgctxt "@info:Filter out accounts with disabled moderation status"
+msgid "Disabled"
+msgstr "Öçirilgan"
+
+#: qml/ModerationTools/AccountToolPage.qml:156
+#, kde-format
+msgctxt "@info:Filter out accounts with silenced moderation status"
+msgid "Silenced"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:160
+#, kde-format
+msgctxt "@info:Filter out accounts with suspended moderation status"
+msgid "Suspended"
+msgstr "Töxtatib turilgan"
+
+#: qml/ModerationTools/AccountToolPage.qml:174
+#, kde-format
+msgctxt "@info:Role combobox to choose between different role filters"
+msgid "Role"
+msgstr "Roli"
+
+#: qml/ModerationTools/AccountToolPage.qml:188
+#, kde-format
+msgctxt "@info:Filter out accounts with any role"
+msgid "All"
+msgstr "Hammasi"
+
+#: qml/ModerationTools/AccountToolPage.qml:192
+#, kde-format
+msgctxt "@info:Filter out accounts with moderator role"
+msgid "Moderator"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:196
+#, kde-format
+msgctxt "@info:Filter out accounts with admin role"
+msgid "Admin"
+msgstr ""
+
+#: qml/ModerationTools/AccountToolPage.qml:200
+#, kde-format
+msgctxt "@info:Filter out accounts with owner role"
+msgid "Owner"
+msgstr "Egasi"
+
+#: qml/ModerationTools/AccountToolPage.qml:298
+#, kde-format
+msgid "No accounts found"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:19
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Email Block"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:34
+#, kde-format
+msgctxt "@title"
+msgid "E-Mail Domain Info"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:41
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete email block"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:47
+#, kde-format
+msgid "Email block deleted"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:54
+#, kde-format
+msgctxt "@info The domain on which the block is imposed"
+msgid "Email domain name"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:59
+#, kde-format
+msgctxt "@info Time when the block was imposed."
+msgid "Block created at"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:64
+#, kde-format
+msgctxt ""
+"@info The counted accounts signup attempts using that email domain within the "
+"last week."
+msgid "Account sign-up attempts in this week"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:69
+#, kde-format
+msgctxt ""
+"@info The counted IP signup attempts of that email domain within that day."
+msgid "IP sign-up attempts in this week"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:78
+#, kde-format
+msgctxt "@title"
+msgid "New E-Mail Domain Block"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:85
+#, kde-format
+msgctxt "@action:button"
+msgid "Resolve domain"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:91
+#, kde-format
+msgid "New email block added"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:100
+#, kde-format
+msgctxt "@info The domain on which the block will be imposed"
+msgid "Domain *"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:101
+#, kde-format
+msgid ""
+"This can be the domain name that shows up in the e-mail address or the MX reco"
+"rd it uses. They will be checked upon sign-up."
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:141
+#, kde-format
+msgctxt "@info"
+msgid "%1 sign-up attempts over the last week"
+msgstr ""
+
+#: qml/ModerationTools/EmailBlockToolPage.qml:163
+#, kde-format
+msgid "No email blocks found"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:23
+#, kde-format
+msgid "Add New Domain Block"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:29
+#: qml/ModerationTools/FederationToolPage.qml:157
+#, kde-format
+msgid "Allow Federation with Domain"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:43
+#, kde-format
+msgid "Allowed Domain Info"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:50
+#, kde-format
+msgid "Disallow Federation with Domain"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:56
+#, kde-format
+msgid "Disallowed federation with the domain"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:63
+#, kde-format
+msgctxt "@info:The domain that is allowed to federate"
+msgid "Domain"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:68
+#, kde-format
+msgctxt "@info:Time when the domain was allowed to federate."
+msgid "Created at"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:77
+#, kde-format
+msgid "Add Domain Block"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:84
+#: qml/ModerationTools/FederationToolPage.qml:164
+#, kde-format
+msgctxt "@info:Button to create a domain block"
+msgid "Create Block"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:91
+#, kde-format
+msgid "New domain block added"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:99
+#, kde-format
+msgctxt "@info:Enter the domain address of the domain block"
+msgid "Domain*"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:104
+#: qml/ModerationTools/MainFederationToolPage.qml:93
+#: qml/ModerationTools/MainFederationToolPage.qml:137
+#, kde-format
+msgid "Public comment"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:109
+#, kde-format
+msgid "Private Comment"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:114
+#: qml/ModerationTools/MainFederationToolPage.qml:69
+#, kde-format
+msgid "Moderation"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:119
+#: qml/ModerationTools/MainFederationToolPage.qml:74
+#, kde-format
+msgctxt "@info:Filter out all the allowed domains"
+msgid "Silence"
+msgstr "Jimlik"
+
+#: qml/ModerationTools/FederationToolPage.qml:123
+#: qml/ModerationTools/MainFederationToolPage.qml:78
+#, kde-format
+msgctxt "@info:Filter out all the blocked domains"
+msgid "Suspend"
+msgstr "Kutiş rejimiga ötkaziş"
+
+#: qml/ModerationTools/FederationToolPage.qml:127
+#: qml/ModerationTools/MainFederationToolPage.qml:82
+#, kde-format
+msgctxt "@info:Filter out all the blocked domains"
+msgid "None"
+msgstr "Yöq"
+
+#: qml/ModerationTools/FederationToolPage.qml:136
+#: qml/ModerationTools/MainFederationToolPage.qml:104
+#, kde-format
+msgid "Reject media files"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:137
+#: qml/ModerationTools/MainFederationToolPage.qml:105
+#, kde-format
+msgid ""
+"Removes locally stored media files and refuses to download any in the future. "
+"Irrelevant for suspensions"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:142
+#: qml/ModerationTools/MainFederationToolPage.qml:112
+#, kde-format
+msgid "Reject reports"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:143
+#: qml/ModerationTools/MainFederationToolPage.qml:113
+#, kde-format
+msgid "Ignore all reports coming from this domain. Irrelevant for suspensions"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:148
+#: qml/ModerationTools/MainFederationToolPage.qml:120
+#, kde-format
+msgid "Obfuscate domain name"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:149
+#: qml/ModerationTools/MainFederationToolPage.qml:121
+#, kde-format
+msgid ""
+"Partially obfuscate the domain name in the list if advertising the list of dom"
+"ain limitations is enabled"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:170
+#, kde-format
+msgid "New Allowed Domain Added"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:178
+#, kde-format
+msgctxt ""
+"@info:This domain will be able to fetch data from this server and incoming dat"
+"a from it will be processed and stored"
+msgid "Domain*"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:188
+#, kde-format
+msgid ""
+"Allowed domain option is available for instances with limited federation mode "
+"enabled"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:196
+#, kde-format
+msgctxt "@info:Choose between allowed and limited domains"
+msgid "Moderation"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:211
+#, kde-format
+msgctxt "@info:Filter out all the blocked domains"
+msgid "Blocked domains"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:215
+#, kde-format
+msgctxt "@info:Filter out all the allowed domains in limited federation mode"
+msgid "Allowed domains"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:281
+#, kde-format
+msgid "Allowed for federation"
+msgstr ""
+
+#: qml/ModerationTools/FederationToolPage.qml:304
+#, kde-format
+msgid "No federations found"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:19
+#, kde-format
+msgctxt "@action:button"
+msgid "Create Rule"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:30
+#, kde-format
+msgid "New IP Rule"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:37
+#, kde-format
+msgctxt "@info:Button to create a IP rule"
+msgid "Create IP rule"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:43
+#, kde-format
+msgid "New IP rule added"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:51
+#, kde-format
+msgctxt "@info:Enter the domain address of the domain block"
+msgid "IP*"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:57
+#, kde-format
+msgctxt "@info:Time after which the rule will be lifted"
+msgid "Expire After"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:62
+#, kde-format
+msgctxt "@info:Option to block out the IP for 1 day"
+msgid "1 day"
+msgstr "1 kun"
+
+#: qml/ModerationTools/IpRulePage.qml:66
+#, kde-format
+msgctxt "@info:Option to block out the IP for 2 weeks"
+msgid "2 weeks"
+msgstr "2 hafta"
+
+#: qml/ModerationTools/IpRulePage.qml:70
+#, kde-format
+msgctxt "@info:Option to block out the IP for 1 month"
+msgid "1 month"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:74
+#, kde-format
+msgctxt "@info:Option to block out the IP for 6 months"
+msgid "6 month"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:78
+#, kde-format
+msgctxt "@info:Option to block out the IP for 1 year"
+msgid "1 year"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:82
+#, kde-format
+msgctxt "@info:Option to block out the IP for 3 years"
+msgid "3 year"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:92
+#, kde-format
+msgctxt "@info: The comment attached with the ip rule"
+msgid "Comment"
+msgstr "Izoh"
+
+#: qml/ModerationTools/IpRulePage.qml:93 qml/ModerationTools/MainIpRulePage.qml:123
+#, kde-format
+msgid "Optional. Remember why you added this rule."
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:97
+#, kde-format
+msgctxt "@info:The rule attached with the ip rule"
+msgid "Rule *"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:98 qml/ModerationTools/MainIpRulePage.qml:128
+#, kde-format
+msgid "Choose what will happen with requests from this IP"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:103
+#: qml/ModerationTools/MainIpRulePage.qml:133
+#, kde-format
+msgid "Limit sign-ups"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:104
+#: qml/ModerationTools/MainIpRulePage.qml:134
+#, kde-format
+msgid "New sign-ups will require your approval"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:110
+#: qml/ModerationTools/MainIpRulePage.qml:140
+#, kde-format
+msgid "Block sign-ups"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:111
+#: qml/ModerationTools/MainIpRulePage.qml:141
+#, kde-format
+msgid "New sign-ups will not be possible"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:116
+#: qml/ModerationTools/MainIpRulePage.qml:147
+#, kde-format
+msgid "Block access"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:117
+#: qml/ModerationTools/MainIpRulePage.qml:148
+#, kde-format
+msgid "Block access to all resources"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:140
+#: qml/ModerationTools/MainIpRulePage.qml:30
+#, kde-format
+msgctxt "@label"
+msgid "Limit sign-ups"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:142
+#: qml/ModerationTools/MainIpRulePage.qml:32
+#, kde-format
+msgctxt "@label"
+msgid "Block sign-ups"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:144
+#: qml/ModerationTools/MainIpRulePage.qml:34
+#, kde-format
+msgctxt "@label"
+msgid "Block access"
+msgstr ""
+
+#: qml/ModerationTools/IpRulePage.qml:191
+#, kde-format
+msgid "No IP rules found"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:32
+#, kde-format
+msgid "Not Available"
+msgstr "Mavjud emas"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:41
+#, kde-format
+msgid "Perform moderation action on %1"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:48
+#, kde-format
+msgctxt ""
+"@info: Use this to send a warning to the user, without triggering any other ac"
+"tion."
+msgid "Warn"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:52
+#, kde-format
+msgctxt ""
+"@info: Prevent the user from using their account, but do not delete or hide th"
+"eir contents."
+msgid "Freeze"
+msgstr "Muzlatiş"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:57
+#, kde-format
+msgctxt ""
+"@info: Force all this user's media attachments to be flagged as sensitive."
+msgid "Force-Sensitive"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:62
+#, kde-format
+msgctxt ""
+"@info: Prevent the user from being able to post with public visibility, hide t"
+"heir posts and notifications from people not following them."
+msgid "Limit"
+msgstr "Çeklov"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:67
+#, kde-format
+msgctxt ""
+"@info: Prevent any interaction from or to this account and delete its contents"
+". Revertible within 30 days."
+msgid "Suspend"
+msgstr "Kutiş rejimiga ötkaziş"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:72
+#, kde-format
+msgctxt ""
+"@info: The user will receive an explanation of what happened with their accoun"
+"t"
+msgid "Notify the user per e-mail"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:78
+#, kde-format
+msgctxt "@info: Send a warning note to the user."
+msgid "Custom warning"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:87
+#, kde-format
+msgctxt "@info:Button to submit the action aginst the user."
+msgid "Submit"
+msgstr "Yuboriş"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:105
+#, kde-format
+msgid "Action taken successfully"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:120
+#, kde-format
+msgid "Are you sure?"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:121
+#, kde-format
+msgid "Action will be taken against the account."
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:129
+#, kde-format
+msgid "Successfully approved %1's sign-up application"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:133
+#, kde-format
+msgid "Successfully rejected %1's sign-up application"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:137
+#, kde-format
+msgid "Successfully unfreezed %1's account"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:141
+#, kde-format
+msgid "Successfully unsilenced %1's account"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:145
+#, kde-format
+msgid "Successfully unsuspended %1's account"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:149
+#, kde-format
+msgid "Successfully undo force-sensitive %1's account"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:153
+#, kde-format
+msgid "Successfully deleted %1's account data"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:191
+#, kde-format
+msgid "Reasons for joining"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:207
+#, kde-format
+msgctxt "@info Role of the account on this server."
+msgid "Role"
+msgstr "Roli"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:208
+#, kde-format
+msgid "No role"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:211
+#, kde-format
+msgctxt "@info The last time the account was active."
+msgid "Last Active"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:215
+#, kde-format
+msgctxt "@info The current login status of the account."
+msgid "Login Status"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:220
+#, kde-format
+msgctxt "@info: Locale of the user."
+msgid "Account Locale"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:225
+#, kde-format
+msgctxt "@info: Email of the user."
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:230
+#, kde-format
+msgctxt "@info: Email confirmation status of the user."
+msgid "Email Status"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:231
+#, kde-format
+msgid "Confirmed"
+msgstr "Tasdiqlangan"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:231
+#, kde-format
+msgid "Not Confirmed"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:235
+#, kde-format
+msgctxt "@info: Joining date of the user"
+msgid "Joined"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:240
+#, kde-format
+msgid "Invited By"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:248
+#, kde-format
+msgid "Most recent IP"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:276
+#, kde-format
+msgctxt "@info: Approve the user's request"
+msgid "Approve"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:288
+#, kde-format
+msgctxt "@info: Reject the user's request"
+msgid "Reject"
+msgstr "Rad etiş"
+
+#: qml/ModerationTools/MainAccountToolPage.qml:299
+#, kde-format
+msgid "Delete Account Data"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:311
+#, kde-format
+msgctxt "@info: Unfreeze the user's account"
+msgid "Unfreeze"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:321
+#, kde-format
+msgid "Undo Limit"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:331
+#, kde-format
+msgid "Undo Suspension"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:341
+#, kde-format
+msgid "Undo force-sensitive"
+msgstr ""
+
+#: qml/ModerationTools/MainAccountToolPage.qml:352
+#, kde-format
+msgid "Take action against this account"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:33
+#, kde-format
+msgid "Remove Domain Block"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:36
+#, kde-format
+msgid "Domain Block Removed"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:46
+#, kde-format
+msgid "Edit domain block"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:53
+#, kde-format
+msgctxt "@info:Button to update the domain block with new values"
+msgid "Update Block"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:61
+#, kde-format
+msgid "Domain block updated"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:99
+#: qml/ModerationTools/MainFederationToolPage.qml:142
+#, kde-format
+msgid "Private comment"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:132
+#: qml/ModerationTools/MainIpRulePage.qml:158
+#, kde-format
+msgid "Blocked at"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:138
+#, kde-format
+msgctxt "@info: No public comment provided"
+msgid "None"
+msgstr "Yöq"
+
+#: qml/ModerationTools/MainFederationToolPage.qml:143
+#, kde-format
+msgctxt "@info: No private comment provided"
+msgid "None"
+msgstr "Yöq"
+
+#: qml/ModerationTools/MainFederationToolPage.qml:147
+#, kde-format
+msgctxt "@info:The policy to be applied by this domain block"
+msgid "Policy"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:152
+#, kde-format
+msgctxt "@info:Whether to obfuscate public displays of this domain block"
+msgid "Obfuscate"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:157
+#, kde-format
+msgctxt "@info:Whether to reject incoming media from this domain"
+msgid "Reject media"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:162
+#, kde-format
+msgctxt "@info:Whether to reject incoming reports from this domain"
+msgid "Reject reports"
+msgstr ""
+
+#: qml/ModerationTools/MainFederationToolPage.qml:173
+#, kde-format
+msgid "Edit Domain Block"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:42
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Remove IP Rule"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:45
+#, kde-format
+msgid "IP Rule Removed"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:57
+#, kde-format
+msgctxt "@title:window"
+msgid "Update IP Rule"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:64
+#, kde-format
+msgctxt "@info Button to update an IP rule"
+msgid "Update IP rule"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:71
+#, kde-format
+msgid "IP rule updated"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:79
+#, kde-format
+msgctxt "@info IP address of the ip block"
+msgid "IP"
+msgstr "IP"
+
+#: qml/ModerationTools/MainIpRulePage.qml:86
+#, kde-format
+msgctxt "@info Time after which the rule will be lifted"
+msgid "Expire After"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:91
+#, kde-format
+msgctxt "@info Option to block out the IP for 1 day"
+msgid "1 day"
+msgstr "1 kun"
+
+#: qml/ModerationTools/MainIpRulePage.qml:95
+#, kde-format
+msgctxt "@info Option to block out the IP for 2 weeks"
+msgid "2 weeks"
+msgstr "2 hafta"
+
+#: qml/ModerationTools/MainIpRulePage.qml:99
+#, kde-format
+msgctxt "@info Option to block out the IP for 1 month"
+msgid "1 month"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:103
+#, kde-format
+msgctxt "@info Option to block out the IP for 6 months"
+msgid "6 month"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:107
+#, kde-format
+msgctxt "@info Option to block out the IP for 1 year"
+msgid "1 year"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:111
+#, kde-format
+msgctxt "@info Option to block out the IP for 3 years"
+msgid "3 year"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:121
+#: qml/ModerationTools/MainIpRulePage.qml:168
+#, kde-format
+msgctxt "@info The comment attached with the ip rule"
+msgid "Comment"
+msgstr "Izoh"
+
+#: qml/ModerationTools/MainIpRulePage.qml:127
+#, kde-format
+msgctxt "@info The rule attached with the ip rule"
+msgid "Rule *"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:163
+#, kde-format
+msgctxt "@info Time after which the rule will be lifted"
+msgid "Expires at"
+msgstr ""
+
+#: qml/ModerationTools/MainIpRulePage.qml:169
+#, kde-format
+msgctxt "@info No public comment provided"
+msgid "None"
+msgstr "Yöq"
+
+#: qml/ModerationTools/MainIpRulePage.qml:173
+#, kde-format
+msgctxt "@info The severity to be applied by this IP rule"
+msgid "Severity"
+msgstr "Jiddiylik"
+
+#: qml/ModerationTools/MainIpRulePage.qml:184
+#, kde-format
+msgctxt "@action:button"
+msgid "Update IP Rule"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:50
+#, kde-format
+msgid "Report #%1"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:54
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Mark as unresolved"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:54
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Mark as resolved"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:58
+#, kde-format
+msgctxt "@info"
+msgid "Report Unresolved"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:61
+#, kde-format
+msgctxt "@info"
+msgid "Report Resolved"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:99
+#, kde-format
+msgctxt "@info Time at which the report was made"
+msgid "Reported"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:104
+#, kde-format
+msgctxt "@info The last time the reported account was active."
+msgid "Last Active"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:109
+#, kde-format
+msgctxt "@info Time at which the reported account joined."
+msgid "Joined"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:115
+#, kde-format
+msgctxt "@label"
+msgid "Reported By"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:128
+#, kde-format
+msgctxt "@label"
+msgid "Report Status"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:129
+#, kde-format
+msgctxt "@info"
+msgid "Resolved"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:129
+#, kde-format
+msgctxt "@info"
+msgid "Unresolved"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:134
+#, kde-format
+msgctxt "@label"
+msgid "Action taken by"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:145
+#, kde-format
+msgctxt "@label"
+msgid "Assigned moderator"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:146
+#, kde-format
+msgctxt "@info"
+msgid "No one"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:154
+#, kde-format
+msgctxt "@action:button"
+msgid "Unassign"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:154
+#, kde-format
+msgctxt "@action:button"
+msgid "Assign to me"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:162
+#, kde-format
+msgctxt "@label"
+msgid "Forwarded"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:163
+#, kde-format
+msgctxt "@info:The report is forwarded"
+msgid "Yes"
+msgstr "Ha"
+
+#: qml/ModerationTools/MainReportToolPage.qml:163
+#, kde-format
+msgctxt "@info:The report is not forwarded"
+msgid "No"
+msgstr "Yöq"
+
+#: qml/ModerationTools/MainReportToolPage.qml:168
+#, kde-format
+msgctxt "@title:group"
+msgid "Category"
+msgstr "Turkum"
+
+#: qml/ModerationTools/MainReportToolPage.qml:174
+#, kde-format
+msgid ""
+"The reason this account and/or content was reported will be cited in communica"
+"tion with the reported account"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:182
+#, kde-format
+msgid "Other"
+msgstr "Boşqa"
+
+#: qml/ModerationTools/MainReportToolPage.qml:187
+#, kde-format
+msgid "Category changed to other"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:196
+#, kde-format
+msgid "Spam"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:200
+#, kde-format
+msgid "Category changed to spam"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:209
+#, kde-format
+msgid "Content violates one or more server rules"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:213
+#, kde-format
+msgid "Category changed to rule violation"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:252
+#, kde-format
+msgctxt "@title:group"
+msgid "To provide more information, %1 wrote:"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:262
+#, kde-format
+msgctxt "@info:Account didn't provide any comment on the report "
+msgid "N/A"
+msgstr "N/A"
+
+#: qml/ModerationTools/MainReportToolPage.qml:273
+#, kde-format
+msgctxt "@title:group"
+msgid "Reported Content"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:282
+#, kde-format
+msgid ""
+"Offending content will be cited in communication with the reported account"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:312
+#, kde-format
+msgid "<b>Content Warning</b><br /> %1"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:318
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Less"
+msgstr ""
+
+#: qml/ModerationTools/MainReportToolPage.qml:318
+#, kde-format
+msgctxt "@action:button"
+msgid "Show More"
+msgstr "Köproq körsatiş"
+
+#: qml/ModerationTools/ModerationToolsView.qml:17
+#, kde-format
+msgctxt "@title"
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: qml/ModerationTools/ModerationToolsView.qml:23
+#, kde-format
+msgid "Reports"
+msgstr "Hisobotlar"
+
+#: qml/ModerationTools/ModerationToolsView.qml:29
+#, kde-format
+msgctxt "@title"
+msgid "Federation"
+msgstr "Federatsiya"
+
+#: qml/ModerationTools/ModerationToolsView.qml:35
+#, kde-format
+msgctxt "@title"
+msgid "IP Rules"
+msgstr ""
+
+#: qml/ModerationTools/ModerationToolsView.qml:41
+#, kde-format
+msgctxt "@title"
+msgid "Email Blocks"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:18
+#, kde-format
+msgid "Accounts Tool Page"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:37
+#, kde-format
+msgctxt "@info:Combobox to choose Report Status"
+msgid "Report Status"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:49
+#, kde-format
+msgctxt "@info:Filter out unresolved reports"
+msgid "Unresolved"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:53
+#, kde-format
+msgctxt "@info:Filter out resolved reports"
+msgid "Resolved"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:68
+#, kde-format
+msgctxt "@info:Combobox to choose the origin of report"
+msgid "Report Origin"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:81
+#, kde-format
+msgctxt "@info:Filter out accounts with any origin"
+msgid "All"
+msgstr "Hammasi"
+
+#: qml/ModerationTools/ReportToolPage.qml:85
+#, kde-format
+msgctxt "@info:Filter out accounts with local origin"
+msgid "Local"
+msgstr "Mahalliy"
+
+#: qml/ModerationTools/ReportToolPage.qml:89
+#, kde-format
+msgctxt "@info:Filter out accounts with remote origin"
+msgid "Remote"
+msgstr "Masofaviy"
+
+#: qml/ModerationTools/ReportToolPage.qml:162
+#, kde-format
+msgid "Reported By:"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:205
+#, kde-format
+msgid "Comment:"
+msgstr "Izoh:"
+
+#: qml/ModerationTools/ReportToolPage.qml:228
+#, kde-format
+msgid "Assigned Account:"
+msgstr ""
+
+#: qml/ModerationTools/ReportToolPage.qml:253
+#, kde-format
+msgctxt "@info: No account assigned to the report"
+msgid "N/A"
+msgstr "N/A"
+
+#: qml/ModerationTools/ReportToolPage.qml:291
+#, kde-format
+msgid "No reports found"
+msgstr ""
+
+#: qml/NotificationPage.qml:19 qml/Settings/TokodonConfigurationView.qml:26
+#, kde-format
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: qml/NotificationPage.qml:44
+#, kde-format
+msgctxt "@action:intoolbar Mark all notifications as read"
+msgid "Mark All As Read"
+msgstr ""
+
+#: qml/NotificationPage.qml:50
+#, kde-format
+msgctxt "@action:intoolbar Configure Notifications"
+msgid "Configure…"
+msgstr "Moslaş…"
+
+#: qml/NotificationPage.qml:51
+#, kde-format
+msgctxt "@title:window"
+msgid "Notification Settings"
+msgstr ""
+
+#: qml/NotificationPage.qml:65
+#, kde-format
+msgctxt "@action:intoolbar Show all notifications"
+msgid "All"
+msgstr "Hammasi"
+
+#: qml/NotificationPage.qml:78
+#, kde-format
+msgctxt "@action:intoolbar Show only mentions"
+msgid "Mentions"
+msgstr ""
+
+#: qml/NotificationPage.qml:91
+#, kde-format
+msgctxt "@action:intoolbar More filter categories"
+msgid "More"
+msgstr "Köproq"
+
+#: qml/NotificationPage.qml:113
+#, kde-format
+msgctxt "Show only boosts"
+msgid "Boosts"
+msgstr ""
+
+#: qml/NotificationPage.qml:122
+#, kde-format
+msgctxt "Show only favorites"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: qml/NotificationPage.qml:131
+#, kde-format
+msgctxt "Show only poll results"
+msgid "Poll Results"
+msgstr ""
+
+#: qml/NotificationPage.qml:140
+#, kde-format
+msgctxt "Show only followed statuses"
+msgid "Posts"
+msgstr ""
+
+#: qml/NotificationPage.qml:149
+#, kde-format
+msgctxt "Show only follows"
+msgid "Follows"
+msgstr ""
+
+#: qml/NotificationPage.qml:158
+#, kde-format
+msgctxt "Show only quotes"
+msgid "Quotes"
+msgstr "Qöştirnoqlar"
+
+#: qml/NotificationPage.qml:167
+#, kde-format
+msgctxt "Show only quotes"
+msgid "Collections"
+msgstr ""
+
+#: qml/NotificationPage.qml:218
+#, kde-format
+msgctxt "@info:label New notifications"
+msgid "New"
+msgstr "Yangi"
+
+#: qml/NotificationPage.qml:218
+#, kde-format
+msgctxt "@info:label Previous notifications"
+msgid "Previous"
+msgstr "Oldingi"
+
+#: qml/NotificationPage.qml:379
+#, kde-format
+msgid "No Notifications"
+msgstr ""
+
+#: qml/NotificationPage.qml:380
+#, kde-format
+msgid ""
+"You have no notifications yet. When people reply, favorite or boost your posts"
+" they will show up here!"
+msgstr ""
+
+#: qml/Notifications/AccountWarningDelegate.qml:68
+#, kde-format
+msgid "%1 has issued a warning against your account"
+msgstr ""
+
+#: qml/Notifications/AnnualReportDelegate.qml:65
+#, kde-kuit-format
+msgctxt ""
+"@info:label this is used for notifications, when an annual report is available"
+". It's similar to spotify wrapped, it shows profile stats / it's a recap of th"
+"e year. The variable is the current year e.g. 2024. Please don't translate the"
+" hashtag."
+msgid ""
+"Your %1 #FediWrapped awaits! Unveil your year's highlights and memorable momen"
+"ts on Mastodon!"
+msgstr ""
+
+#: qml/Notifications/AnnualReportDelegate.qml:72
+#, kde-format
+msgctxt "@action:button"
+msgid "View #FediWrapped"
+msgstr ""
+
+#: qml/Notifications/CollectionDelegate.qml:82
+#, kde-format
+msgid "%1 added you to a collection"
+msgstr ""
+
+#: qml/Notifications/CollectionDelegate.qml:84
+#, kde-format
+msgid "%1 updated a collection"
+msgstr ""
+
+#: qml/Notifications/CollectionDelegate.qml:104
+#, kde-format
+msgctxt "@action:button"
+msgid "View Collection"
+msgstr ""
+
+#: qml/Notifications/FollowDelegate.qml:80
+#, kde-format
+msgid "%1 signed up"
+msgstr ""
+
+#: qml/Notifications/FollowDelegate.qml:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Manage Follow Requests"
+msgstr ""
+
+#: qml/Notifications/GroupInteractionLabel.qml:67
+#, kde-format
+msgid "View %1's Profile"
+msgstr ""
+
+#: qml/Notifications/GroupInteractionLabel.qml:76
+#, kde-format
+msgid "%1 users favorited your post"
+msgstr ""
+
+#: qml/Notifications/GroupInteractionLabel.qml:78
+#, kde-format
+msgid "%1 users boosted your post"
+msgstr ""
+
+#: qml/Notifications/MinimalPostDelegate.qml:69
+#: qml/PostDelegate/PostDelegate.qml:108
+#, kde-format
+msgid "Normal Status"
+msgstr ""
+
+#: qml/Notifications/MinimalPostDelegate.qml:69
+#: qml/PostDelegate/PostDelegate.qml:108
+#, kde-format
+msgid "Spoiler Status"
+msgstr ""
+
+#: qml/Notifications/RelationshipSeveranceDelegate.qml:64
+#, kde-kuit-format
+msgctxt "@info:label"
+msgid ""
+"Moderation has blocked <b>%1</b>, including %2 of your followers and %3 accoun"
+"t you follow."
+msgstr ""
+
+#: qml/Notifications/ReportDelegate.qml:62
+#, kde-format
+msgctxt "@info:label"
+msgid "A report has been filed against a user in your server."
+msgstr ""
+
+#: qml/Notifications/UnknownNotificationDelegate.qml:48
+#, kde-format
+msgctxt "@info"
+msgid "Unknown notification"
+msgstr ""
+
+#: qml/Notifications/UserInteractionLabel.qml:91
+#, kde-format
+msgid "A poll has ended"
+msgstr ""
+
+#: qml/Notifications/UserInteractionLabel.qml:93
+#, kde-format
+msgid "%1 updated their post"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:99
+#, kde-format
+msgid "Status with image attachment"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:101
+#, kde-format
+msgid "Status with gif attachment"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:103
+#, kde-format
+msgid "Status with video attachment"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:105
+#, kde-format
+msgid "Status with audio attachment"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:150
+#: qml/PostDelegate/AttachmentGrid.qml:248
+#: qml/PostDelegate/AttachmentGrid.qml:291
+#: qml/PostDelegate/AttachmentGrid.qml:345
+#, kde-format
+msgctxt "@info"
+msgid "Sensitive media"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:203
+#, kde-format
+msgid "Not available"
+msgstr "Mavjud emas"
+
+#: qml/PostDelegate/AttachmentGrid.qml:388
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide Media"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:392
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide media"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentGrid.qml:403
+#, kde-format
+msgid "Show Media"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentMenu.qml:47
+#, kde-format
+msgid "Save Image As…"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentMenu.qml:49
+#, kde-format
+msgid "Save Gif As…"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentMenu.qml:51
+#, kde-format
+msgid "Save Video As…"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentMenu.qml:53
+#, kde-format
+msgid "Save Audio As…"
+msgstr ""
+
+#: qml/PostDelegate/AttachmentMenu.qml:72
+#, kde-format
+msgid "Copy Image"
+msgstr "Rasmdan nusxa oliş"
+
+#: qml/PostDelegate/AttachmentMenu.qml:85
+#: qml/PostDelegate/LinkMenu.qml:52
+#, kde-format
+msgctxt "@title"
+msgid "Post"
+msgstr ""
+
+#: qml/PostDelegate/AudioAttachment.qml:84
+#: qml/PostDelegate/VideoAttachment.qml:127
+#, kde-format
+msgctxt "@action:button Start media playback"
+msgid "Play"
+msgstr "Ijro"
+
+#: qml/PostDelegate/ContentNotice.qml:28
+#, kde-format
+msgctxt "@info"
+msgid "Content Notice"
+msgstr ""
+
+#: qml/PostDelegate/ContentNotice.qml:46
+#, kde-format
+msgid "<b>Content Notice</b><br /> %1"
+msgstr ""
+
+#: qml/PostDelegate/ContentNotice.qml:53
+#, kde-format
+msgid "Show Less"
+msgstr ""
+
+#: qml/PostDelegate/ContentNotice.qml:53
+#, kde-format
+msgid "Show More"
+msgstr "Köproq körsatiş"
+
+#: qml/PostDelegate/FilterNotice.qml:30
+#, kde-format
+msgctxt "@info"
+msgid "Filter"
+msgstr "Filtr"
+
+#: qml/PostDelegate/FilterNotice.qml:48
+#, kde-format
+msgid "<b>Filtered</b><br /> %1"
+msgstr ""
+
+#: qml/PostDelegate/FilterNotice.qml:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Show Anyway"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:37
+#, kde-format
+msgctxt "Posted on 26 March 2024 Tuesday 20:43:18 +03"
+msgid "Posted on %1"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:67
+#: qml/PostDelegate/InformationBar.qml:75
+#, kde-format
+msgid "Public"
+msgstr "Ommaviy"
+
+#: qml/PostDelegate/InformationBar.qml:69
+#, kde-format
+msgid "Unlisted"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:71
+#, kde-format
+msgid "Private"
+msgstr "Xususiy"
+
+#: qml/PostDelegate/InformationBar.qml:73
+#, kde-format
+msgid "Direct Message"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:95
+#, kde-format
+msgid "No favorites"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:97
+#, kde-format
+msgid "%1 favorite"
+msgid_plural "%1 favorites"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/PostDelegate/InformationBar.qml:118
+#, kde-format
+msgid "No boosts"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:120
+#, kde-format
+msgid "%1 boost"
+msgid_plural "%1 boosts"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/PostDelegate/InformationBar.qml:142
+#, kde-format
+msgid "No quotes"
+msgstr ""
+
+#: qml/PostDelegate/InformationBar.qml:144
+#, kde-format
+msgid "%1 quote"
+msgid_plural "%1 quotes"
+msgstr[0] ""
+msgstr[1] ""
+
+#: qml/PostDelegate/LinkMenu.qml:36 qml/PostDelegate/PostMenu.qml:65
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Link"
+msgstr "Havoladan nusxa oliş"
+
+#: qml/PostDelegate/LinkMenu.qml:39 qml/PostDelegate/PostMenu.qml:68
+#, kde-format
+msgid "Post link copied."
+msgstr ""
+
+#: qml/PostDelegate/LinkPreview.qml:28
+#, kde-format
+msgid "Link preview: %1"
+msgstr ""
+
+#: qml/PostDelegate/LinkPreview.qml:205
+#, kde-format
+msgctxt ""
+"@info:label 'More from [this author]', where we put the user's avatar and name"
+" next to this label"
+msgid "More from"
+msgstr ""
+
+#: qml/PostDelegate/LinkPreview.qml:242
+#, kde-format
+msgctxt "@info:label 'This is written by %1'"
+msgid "By %1"
+msgstr "Muallif: %1"
+
+#: qml/PostDelegate/MediaContainer.qml:69
+#, kde-format
+msgctxt "Attachment has alt-text, Short for alt-text"
+msgid "Alt"
+msgstr "Alt"
+
+#: qml/PostDelegate/MediaContainer.qml:83
+#, kde-format
+msgid "Text description available"
+msgstr ""
+
+#: qml/PostDelegate/MediaContainer.qml:91
+#, kde-format
+msgid "GIF"
+msgstr ""
+
+#: qml/PostDelegate/MediaContainer.qml:100
+#, kde-format
+msgid "Video"
+msgstr "Video"
+
+#: qml/PostDelegate/MediaContainer.qml:130
+#, kde-format
+msgctxt "@title"
+msgid "Media Description"
+msgstr ""
+
+#: qml/PostDelegate/PostContent.qml:32
+#, kde-format
+msgctxt "@info"
+msgid "Post content"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:175
+#, kde-format
+msgctxt "@label"
+msgid "Pinned Post"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:244
+#, kde-format
+msgctxt "@title"
+msgid "Delete Post"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:245
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to delete this post?"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:260
+#, kde-format
+msgctxt "@title"
+msgid "Delete & Re-draft Post"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:261
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Are you sure you want to redraft this post? This will delete the original post"
+"."
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:418
+#, kde-format
+msgctxt "Reply to a post"
+msgid "Reply"
+msgstr "Javob beriş"
+
+#: qml/PostDelegate/PostDelegate.qml:445
+#, kde-format
+msgid "Cannot boost direct messages"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:447
+#, kde-format
+msgid "Cannot boost private posts"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:449
+#, kde-format
+msgctxt "Share a post"
+msgid "Boost"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:491
+#, kde-format
+msgid "Boosted"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:491
+#, kde-format
+msgid "Boost"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:511
+#, kde-format
+msgctxt "Favorite a post"
+msgid "Favorite"
+msgstr "Sevimli"
+
+#: qml/PostDelegate/PostDelegate.qml:514
+#, kde-format
+msgid "Favorited"
+msgstr ""
+
+#: qml/PostDelegate/PostDelegate.qml:514
+#, kde-format
+msgid "Favorite"
+msgstr "Sevimli"
+
+#: qml/PostDelegate/PostDelegate.qml:533
+#, kde-format
+msgid "Remove bookmark"
+msgstr "Xatçöpni olib taşlaş"
+
+#: qml/PostDelegate/PostDelegate.qml:533
+#, kde-format
+msgctxt "Bookmark a post"
+msgid "Bookmark"
+msgstr "Xatçöp"
+
+#: qml/PostDelegate/PostDelegate.qml:536
+#, kde-format
+msgid "Bookmarked"
+msgstr "Xatçöplarga qöşildi"
+
+#: qml/PostDelegate/PostDelegate.qml:536
+#, kde-format
+msgid "Bookmark"
+msgstr "Xatçöp"
+
+#: qml/PostDelegate/PostDelegate.qml:570
+#, kde-format
+msgid ""
+"This post has been marked private. Some posts may be missing because its repli"
+"es are marked as private by default."
+msgstr ""
+
+#: qml/PostDelegate/PostInfoBar.qml:29
+#, kde-format
+msgctxt "@info"
+msgid "Post Author"
+msgstr ""
+
+#: qml/PostDelegate/PostInfoBar.qml:58
+#, kde-format
+msgctxt "Edited on <datetime>"
+msgid "Edited on %1"
+msgstr ""
+
+#: qml/PostDelegate/PostInfoBar.qml:68
+#, kde-format
+msgctxt "Show more options"
+msgid "More actions"
+msgstr "Boşqa amallar"
+
+#: qml/PostDelegate/PostInteractionLabel.qml:62
+#, kde-format
+msgctxt "@info Loading user that started this interaction"
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#: qml/PostDelegate/PostInteractionLabel.qml:66
+#, kde-format
+msgid "%1 boosted"
+msgstr ""
+
+#: qml/PostDelegate/PostInteractionLabel.qml:68
+#, kde-format
+msgid "In reply to %1"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:49
+#, kde-format
+msgctxt "@action:inmenu 'Thread' is a series of posts."
+msgid "Open Thread"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:74
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Text"
+msgstr "Matnni nusxalaş"
+
+#: qml/PostDelegate/PostMenu.qml:78
+#, kde-format
+msgid "Post text copied."
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:91
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open as…"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:99
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reply as…"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:107
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Favorite as…"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:115
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Boost as…"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:123
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Bookmark as…"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:136
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unpin on Profile"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:136
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Pin on Profile"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:148
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Unmute Conversation"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:148
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Mute Conversation"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:158
+#, kde-format
+msgctxt "@action:inmenu Unmute account"
+msgid "Unmute @%1"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:160
+#, kde-format
+msgctxt "@action:inmenu Mute account"
+msgid "Mute @%1"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:178
+#, kde-format
+msgctxt "@action:inmenu Unblock account"
+msgid "Unblock @%1"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:180
+#, kde-format
+msgctxt "@action:inmenu Block account"
+msgid "Block @%1"
+msgstr ""
+
+#: qml/PostDelegate/PostMenu.qml:208 qml/StatusComposer/EditorAttachmentGrid.qml:61
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: qml/PostDelegate/PostMenu.qml:216
+#, kde-format
+msgid "Delete…"
+msgstr "Öçiriş…"
+
+#: qml/PostDelegate/PostMenu.qml:224
+#, kde-format
+msgid "Delete & Re-draft…"
+msgstr ""
+
+#: qml/PostDelegate/PostPoll.qml:47
+#, kde-format
+msgctxt "Votes percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: qml/PostDelegate/PostPoll.qml:66
+#, kde-format
+msgid "You voted for this option"
+msgstr ""
+
+#: qml/PostDelegate/PostPoll.qml:89
+#, kde-format
+msgid "(No votes)"
+msgstr ""
+
+#: qml/PostDelegate/PostPoll.qml:134
+#, kde-format
+msgid "Vote"
+msgstr ""
+
+#: qml/PostDelegate/PostPoll.qml:156
+#, kde-format
+msgctxt "@option:check Show poll results"
+msgid "Show Results"
+msgstr ""
+
+#: qml/PostDelegate/PostPoll.qml:162
+#, kde-format
+msgid "Poll has closed"
+msgstr ""
+
+#: qml/PostDelegate/PostTags.qml:52
+#, kde-format
+msgctxt "@info"
+msgid "Tag"
+msgstr "Teg"
+
+#: qml/PostDelegate/PostTags.qml:58
+#, kde-format
+msgctxt "@action:button expand the number of shown tags"
+msgid "…and %1 more"
+msgstr ""
+
+#: qml/PostDelegate/QuotePost.qml:67
+#, kde-format
+msgid "Post from %1"
+msgstr ""
+
+#: qml/PostDelegate/QuotePost.qml:86
+#, kde-format
+msgid "Quoted post"
+msgstr ""
+
+#: qml/PostDelegate/QuotePost.qml:155
+#, kde-format
+msgctxt "@info:label"
+msgid "Poll"
+msgstr ""
+
+#: qml/PostDelegate/VideoAttachment.qml:208
+#, kde-format
+msgctxt "@action:button"
+msgid "Volume"
+msgstr "Tovuş"
+
+#: qml/PublicFeedsPage.qml:22
+#, kde-format
+msgctxt "@title:window Public feeds of this or other servers"
+msgid "Public Feeds"
+msgstr ""
+
+#: qml/PublicFeedsPage.qml:31
+#, kde-format
+msgctxt "@action:button Filter for public posts from the user's current server"
+msgid "This Server"
+msgstr ""
+
+#: qml/PublicFeedsPage.qml:37
+#, kde-format
+msgctxt ""
+"@action:button Filter for public posts from other servers other than the curre"
+"nt user's"
+msgid "Other Servers"
+msgstr ""
+
+#: qml/ReadMarker.qml:16
+#, kde-format
+msgctxt "Last read on this date"
+msgid "Last read on %1"
+msgstr ""
+
+#: qml/ReportDialog.qml:25
+#, kde-format
+msgctxt "@title"
+msgid "Report Post"
+msgstr ""
+
+#: qml/ReportDialog.qml:25
+#, kde-format
+msgctxt "@title"
+msgid "Report User"
+msgstr ""
+
+#: qml/ReportDialog.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Reason for reporting this post"
+msgstr ""
+
+#: qml/ReportDialog.qml:48
+#, kde-format
+msgctxt "@title"
+msgid "Reason for reporting this user"
+msgstr ""
+
+#: qml/ReportDialog.qml:68
+#, kde-format
+msgctxt "@action:button 'Report' as in 'Report this to moderators'"
+msgid "Report"
+msgstr ""
+
+#: qml/ReportDialog.qml:78
+#, kde-format
+msgctxt "@action"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: qml/SearchDelegate.qml:105
+#, kde-format
+msgid "Hashtag"
+msgstr ""
+
+#: qml/SearchPage.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Search"
+msgstr "Qidiriş"
+
+#: qml/SearchView.qml:36
+#, kde-format
+msgctxt "@action:button Pop out search results into its own page"
+msgid "Pop Out"
+msgstr ""
+
+#: qml/SearchView.qml:38
+#, kde-format
+msgctxt "@info"
+msgid "Pop out search results to a full page"
+msgstr ""
+
+#: qml/SearchView.qml:66
+#, kde-format
+msgid "Loading..."
+msgstr "Yuklanmoqda..."
+
+#: qml/SearchView.qml:74
+#, kde-format
+msgid "No search results"
+msgstr "Qidiruv natijalari yöq"
+
+#: qml/SearchView.qml:82
+#, kde-format
+msgid "Search for users, tags and posts"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:26
+#, kde-format
+msgctxt "@title:window Server rules"
+msgid "Rules"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:59
+#, kde-format
+msgctxt "@action:button"
+msgid "Rules"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:66
+#, kde-format
+msgctxt "@action:button"
+msgid "Announcements"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:73
+#, kde-format
+msgctxt "@action:button"
+msgid "Privacy Policy"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:74
+#, kde-format
+msgctxt "@title:window"
+msgid "Privacy Policy"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:80
+#, kde-format
+msgctxt "@action:button"
+msgid "Terms of Service"
+msgstr ""
+
+#: qml/ServerInformationPage.qml:81
+#, kde-format
+msgctxt "@title:window"
+msgid "Terms of Service"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:29
+#, kde-format
+msgid "Edit Account"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:38
+#, kde-format
+msgctxt "@abel Account preferences"
+msgid "Open In Browser"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:55 qml/Settings/ProfileEditor.qml:36
+#, kde-format
+msgid "Please choose a file"
+msgstr "Iltimos, faylni tanlang"
+
+#: qml/Settings/AccountPage.qml:64
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to log out of %1?"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:80
+#, kde-format
+msgid "Profile"
+msgstr "Profil"
+
+#: qml/Settings/AccountPage.qml:87
+#, kde-format
+msgid "Account"
+msgstr "Hisob"
+
+#: qml/Settings/AccountPage.qml:140
+#, kde-format
+msgid "Require approval for new followers"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:141
+#, kde-format
+msgid ""
+"By default new followers are automatically accepted. Uncheck if you want to ma"
+"nually approve or deny new ones. You always have the option to force someone t"
+"o unfollow you."
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:147
+#, kde-format
+msgid "Is automated"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:148
+#, kde-format
+msgid ""
+"Whether to publicly mark this account as doing any kind of automated actions."
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:154
+#, kde-format
+msgid "Feature profile and posts"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:155
+#, kde-format
+msgid "Your public profile and posts may be featured to other users."
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:161
+#, kde-format
+msgid "Publicly list follows and followers"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:162
+#, kde-format
+msgid "By default everyone you follow and everyone who follows you is public."
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:168
+#, kde-format
+msgctxt "@label Account preferences"
+msgid "Mark uploaded media as sensitive by default"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:174
+#, kde-format
+msgctxt "@label Account preferences"
+msgid "Include public posts in search results"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:180
+#, kde-format
+msgctxt "@label Account preferences"
+msgid "Default post language"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:203
+#, kde-format
+msgctxt "@label Account preferences"
+msgid "Default post visibility"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:205
+#, kde-format
+msgctxt "@item:inlistbox Default post visibility rule"
+msgid "Public"
+msgstr "Ommaviy"
+
+#: qml/Settings/AccountPage.qml:206
+#, kde-format
+msgctxt "@item:inlistbox Default post visibility rule"
+msgid "Unlisted"
+msgstr ""
+
+#: qml/Settings/AccountPage.qml:207
+#, kde-format
+msgctxt "@item:inlistbox Default post visibility rule"
+msgid "Private"
+msgstr "Xususiy"
+
+#: qml/Settings/AppearancePage.qml:19
+#, kde-format
+msgctxt "@title:group"
+msgid "General"
+msgstr "Umumiy"
+
+#: qml/Settings/AppearancePage.qml:27
+#, kde-format
+msgid "Color theme"
+msgstr "Rang mavzusi"
+
+#: qml/Settings/AppearancePage.qml:41
+#, kde-format
+msgid "Pop out the post composer by default"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:53
+#, kde-format
+msgid "Continue reading where you last left off"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:54
+#, kde-format
+msgid ""
+"If checked, the Home timeline will begin where you last read. The position in "
+"the timeline is shared with other clients."
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:65
+#, kde-format
+msgid "Auto-update timelines"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:66
+#, kde-format
+msgid ""
+"If checked, Tokodon will automatically update certain timelines as new posts c"
+"ome in."
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:77
+#, kde-format
+msgctxt "@option:check Boosting means to repost, or retweet"
+msgid "Ask before boosting"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:88
+#, kde-format
+msgctxt "@title:group"
+msgid "Posts"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:95
+#, kde-format
+msgid "Show number of favorites and boosts"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:106
+#, kde-format
+msgid "Show link previews"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:117
+#, kde-format
+msgid "Content font"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:123
+#, kde-format
+msgid "Please choose a font"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:134
+#, kde-format
+msgctxt "@title:group"
+msgid "Media"
+msgstr "Media"
+
+#: qml/Settings/AppearancePage.qml:141
+#, kde-format
+msgid "Crop images on the timeline"
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:142
+#, kde-format
+msgid ""
+"If unchecked, posts with only one image attached will be uncropped and shown i"
+"n full."
+msgstr ""
+
+#: qml/Settings/AppearancePage.qml:152
+#, kde-format
+msgid "Auto-play animated GIFs"
+msgstr ""
+
+#: qml/Settings/BlockedDomainsPage.qml:20
+#, kde-format
+msgctxt "@title"
+msgid "Blocked Domains"
+msgstr ""
+
+#: qml/Settings/BlockedDomainsPage.qml:52
+#, kde-format
+msgctxt "@action:button"
+msgid "Unblock"
+msgstr "Blokdan çiqariş"
+
+#: qml/Settings/BlockedDomainsPage.qml:66
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Blocked Domains"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Create Filter"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Filter"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:84
+#, kde-format
+msgctxt "@label:textbox Filter title"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: qml/Settings/EditFilterPage.qml:89
+#, kde-format
+msgctxt "@info:header"
+msgid "Contexts"
+msgstr "Kontekstlar"
+
+#: qml/Settings/EditFilterPage.qml:96
+#, kde-format
+msgctxt "@info"
+msgid "Select one or more contexts where this filter should apply:"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:101
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Home and Lists"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:106
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Notifications"
+msgstr "Xabarnomalar"
+
+#: qml/Settings/EditFilterPage.qml:111
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Public Timelines"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:116
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Conversations"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:121
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Profiles"
+msgstr "Profillar"
+
+#: qml/Settings/EditFilterPage.qml:126
+#, kde-format
+msgctxt "@info:header"
+msgid "Action"
+msgstr "Amal"
+
+#: qml/Settings/EditFilterPage.qml:134
+#, kde-format
+msgctxt "@label:radiobutton"
+msgid "Hide with Content Notice"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:140
+#, kde-format
+msgctxt "@label:radiobutton"
+msgid "Hide Media with Content Notice"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:147
+#, kde-format
+msgctxt "@label:radiobutton"
+msgid "Hide Completely"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:153
+#, kde-format
+msgctxt "@info:header"
+msgid "Keywords"
+msgstr "Kalit sözlar"
+
+#: qml/Settings/EditFilterPage.qml:156
+#, kde-format
+msgctxt "@action:button Add keyword"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: qml/Settings/EditFilterPage.qml:166
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No keywords"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:194
+#, kde-format
+msgctxt "@label:checkbox"
+msgid "Whole word"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:200
+#, kde-format
+msgctxt "@action:button Remove keyword"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/Settings/EditFilterPage.qml:228
+#, kde-format
+msgctxt "@action:button Create the filter"
+msgid "Create"
+msgstr "Yaratiş"
+
+#: qml/Settings/EditFilterPage.qml:230
+#, kde-format
+msgctxt "@action:button Save the edited filter"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/Settings/EditFilterPage.qml:240
+#, kde-format
+msgctxt "@action:button Delete the filter"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/Settings/EditFilterPage.qml:247
+#, kde-format
+msgctxt "@title"
+msgid "Deleting Filter"
+msgstr ""
+
+#: qml/Settings/EditFilterPage.qml:248
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to delete this filter?"
+msgstr ""
+
+#: qml/Settings/EditProfilePage.qml:19
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Profile"
+msgstr "Profilni tahrirlaş"
+
+#: qml/Settings/ErrorLogPage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Error Log"
+msgstr "Xatolar jurnali"
+
+#: qml/Settings/ErrorLogPage.qml:24
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Clear All"
+msgstr "Hammasini tozalaş"
+
+#: qml/Settings/ErrorLogPage.qml:65
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy To Clipboard"
+msgstr ""
+
+#: qml/Settings/ErrorLogPage.qml:84
+#, kde-format
+msgctxt "@label"
+msgid "No Errors"
+msgstr ""
+
+#: qml/Settings/FiltersPage.qml:21
+#, kde-format
+msgctxt "@title"
+msgid "Filters"
+msgstr "Filtrlar"
+
+#: qml/Settings/FiltersPage.qml:28
+#, kde-format
+msgctxt "@action:intoolbar"
+msgid "Create Filter"
+msgstr ""
+
+#: qml/Settings/FiltersPage.qml:79
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Filters"
+msgstr ""
+
+#: qml/Settings/NetworkProxyPage.qml:20
+#, kde-format
+msgctxt "@title:window"
+msgid "Network Proxy"
+msgstr "Tarmoq proksisi"
+
+#: qml/Settings/NetworkProxyPage.qml:30
+#, kde-format
+msgid "System Default"
+msgstr "Tizimning birlamçi holati"
+
+#: qml/Settings/NetworkProxyPage.qml:40
+#, kde-format
+msgid "No Proxy"
+msgstr ""
+
+#: qml/Settings/NetworkProxyPage.qml:50
+#, kde-format
+msgid "HTTP"
+msgstr "HTTP"
+
+#: qml/Settings/NetworkProxyPage.qml:60
+#, kde-format
+msgid "Socks5"
+msgstr ""
+
+#: qml/Settings/NetworkProxyPage.qml:80
+#, kde-format
+msgid "Host"
+msgstr "Xost"
+
+#: qml/Settings/NetworkProxyPage.qml:92
+#, kde-format
+msgid "Port"
+msgstr "Port"
+
+#: qml/Settings/NetworkProxyPage.qml:112
+#, kde-format
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: qml/Settings/NetworkProxyPage.qml:139 qml/Settings/ProfileEditor.qml:310
+#, kde-format
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: qml/Settings/NotificationsPage.qml:29
+#, kde-format
+msgid "Enable notifications for this account"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:33
+#, kde-format
+msgid "Notifications can appear even when Tokodon isn't running."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:35
+#, kde-format
+msgid ""
+"Push notifications are available but could not be enabled. Please log out and "
+"log back in."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:38
+#, kde-format
+msgid "Notifications will only appear when Tokodon is running."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:51
+#, kde-format
+msgctxt "@title:group"
+msgid "Filtering Policy"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:61
+#, kde-format
+msgctxt "@info:Option Accept and show this in notifications"
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: qml/Settings/NotificationsPage.qml:65
+#, kde-format
+msgctxt "@info:Option Filter and send to the filtered inbox"
+msgid "Filter"
+msgstr "Filtr"
+
+#: qml/Settings/NotificationsPage.qml:69
+#, kde-format
+msgctxt "@info:Option Ignore completely, do not show notification"
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: qml/Settings/NotificationsPage.qml:78
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "People you don't follow"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:79
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "Until you manually approve them."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:84
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "People not following you"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:85
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "Including people who have been following you fewer than 3 days."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:90
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "New accounts"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:91
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "Created within the past 30 days."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:96
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "Unsolicited conversations"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:97
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid ""
+"Filtered unless it's in reply to your own mention or if you follow the sender."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:102
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "Moderated accounts"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:103
+#, kde-format
+msgctxt "@label Notification preferences"
+msgid "Limited by server moderators."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:110
+#, kde-format
+msgctxt "@title:group"
+msgid "Events"
+msgstr "Voqealar"
+
+#: qml/Settings/NotificationsPage.qml:151
+#, kde-format
+msgctxt "@action:button"
+msgid "Hide in All"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:151
+#, kde-format
+msgctxt "@action:button"
+msgid "Show in All"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:170
+#, kde-format
+msgctxt "@action:button"
+msgid "Disable notifications"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:170
+#, kde-format
+msgctxt "@action:button"
+msgid "Enable notifications"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:199
+#, kde-format
+msgid "Mentions"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:200
+#, kde-format
+msgid ""
+"When someone mentions you in a new post, or replies to one of your threads."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:212
+#, kde-format
+msgid "Quotes"
+msgstr "Qöştirnoqlar"
+
+#: qml/Settings/NotificationsPage.qml:213
+#, kde-format
+msgid "When someone quotes you in a new post"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:225
+#, kde-format
+msgid "Statuses"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:226
+#, kde-format
+msgid "When a user you have notifications turned on for makes a new post."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:238
+#, kde-format
+msgid "Boosts"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:239
+#, kde-format
+msgid "When someone boosted one of your posts."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:251
+#, kde-format
+msgid "New followers"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:252
+#, kde-format
+msgid "When someone follows you."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:264
+#, kde-format
+msgid "New follow requests"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:265
+#, kde-format
+msgid "When an account who requires manual approval wants to follow you."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:277
+#, kde-format
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: qml/Settings/NotificationsPage.qml:278
+#, kde-format
+msgid "When a post you made was favorited by another user."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:290
+#, kde-format
+msgid "Polls"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:291
+#, kde-format
+msgid "When a poll you voted in has ended."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:303
+#, kde-format
+msgid "Edits"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:304
+#, kde-format
+msgid "When a post you interacted with was edited by the author."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:316
+#, kde-format
+msgid "Server Sign-ups"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:317
+#, kde-format
+msgid "When someone signs up to your server."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:330
+#, kde-format
+msgid "Server Reports"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:331
+#, kde-format
+msgid "When someone files a report against a user on your server."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:344
+#, kde-format
+msgid "Severed Relationships"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:345
+#, kde-format
+msgid ""
+"When you or your server moderates another server, which you are following user"
+"s or have followers with."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:357
+#, kde-format
+msgctxt "@option:check"
+msgid "Annual Report"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:358
+#, kde-format
+msgid "When you receive your #FediWrapped at the end of the year."
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:370
+#, kde-format
+msgctxt "@option:check"
+msgid "Collections"
+msgstr ""
+
+#: qml/Settings/NotificationsPage.qml:371
+#, kde-format
+msgid "When you're added to collections or collections were updated."
+msgstr ""
+
+#: qml/Settings/ProfileEditor.qml:66
+#, kde-format
+msgid "Display Name"
+msgstr "Körsatiladigan nom"
+
+#: qml/Settings/ProfileEditor.qml:84
+#, kde-format
+msgid "Bio"
+msgstr ""
+
+#: qml/Settings/ProfileEditor.qml:108
+#, kde-format
+msgid "Header"
+msgstr "Sarlavha"
+
+#: qml/Settings/ProfileEditor.qml:143
+#, kde-format
+msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 1500x500px"
+msgstr ""
+
+#: qml/Settings/ProfileEditor.qml:156 qml/Settings/ProfileEditor.qml:216
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: qml/Settings/ProfileEditor.qml:169
+#, kde-format
+msgid "Avatar"
+msgstr "Avatar"
+
+#: qml/Settings/ProfileEditor.qml:202
+#, kde-format
+msgid "PNG, GIF or JPG. At most 2 MB. Will be downscaled to 400x400px"
+msgstr ""
+
+#: qml/Settings/ProfileEditor.qml:231
+#, kde-format
+msgctxt "Profile fields"
+msgid "Fields"
+msgstr ""
+
+#: qml/Settings/ProfileEditor.qml:276
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/Settings/ProfileEditor.qml:287
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: qml/Settings/ProfileEditor.qml:303
+#, kde-format
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: qml/Settings/SafetyPage.qml:34
+#, kde-format
+msgid "Muted Users"
+msgstr ""
+
+#: qml/Settings/SafetyPage.qml:40
+#, kde-format
+msgid "Blocked Users"
+msgstr ""
+
+#: qml/Settings/SafetyPage.qml:46
+#, kde-format
+msgid "Blocked Domains"
+msgstr ""
+
+#: qml/Settings/TokodonConfigurationView.qml:20
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: qml/Settings/TokodonConfigurationView.qml:33
+#, kde-format
+msgid "Safety"
+msgstr ""
+
+#: qml/Settings/TokodonConfigurationView.qml:40
+#, kde-format
+msgid "Accounts"
+msgstr "Hisoblar"
+
+#: qml/Settings/TokodonConfigurationView.qml:53
+#, kde-format
+msgid "Network Proxy"
+msgstr "Tarmoq proksisi"
+
+#: qml/Settings/TokodonConfigurationView.qml:62
+#, kde-format
+msgid "Error Log"
+msgstr "Xatolar jurnali"
+
+#: qml/Settings/TokodonConfigurationView.qml:68
+#, kde-format
+msgid "About Tokodon"
+msgstr ""
+
+#: qml/Settings/TokodonConfigurationView.qml:71
+#: qml/Settings/TokodonConfigurationView.qml:78
+#, kde-format
+msgctxt "@title:group"
+msgid "About"
+msgstr "Haqida"
+
+#: qml/Settings/TokodonConfigurationView.qml:75
+#, kde-format
+msgid "About KDE"
+msgstr "KDE haqida"
+
+#: qml/ShareDialog.qml:36
+#, kde-format
+msgid "Sharing failed"
+msgstr "Ulaşiş muvaffaqiyatsiz tugadi"
+
+#: qml/SocialGraphPage.qml:78
+#, kde-format
+msgctxt "@action:button Allow follow request"
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: qml/SocialGraphPage.qml:85
+#, kde-format
+msgctxt "@action:button Deny follow request"
+msgid "Deny"
+msgstr "Rad etiş"
+
+#: qml/SocialGraphPage.qml:92
+#, kde-format
+msgctxt "@action:button Deny follow request"
+msgid "Unfollow"
+msgstr ""
+
+#: qml/SocialGraphPage.qml:99
+#, kde-format
+msgctxt "@action:button Deny follow request"
+msgid "Remove Follower"
+msgstr ""
+
+#: qml/SocialGraphPage.qml:106
+#, kde-format
+msgctxt "@action:button Deny follow request"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/SocialGraphPage.qml:113
+#, kde-format
+msgctxt "@action:button Unblock this user"
+msgid "Unblock"
+msgstr "Blokdan çiqariş"
+
+#: qml/SocialGraphPage.qml:119
+#, kde-format
+msgctxt "@action:button Unmute this user"
+msgid "Unmute"
+msgstr "Ovozni yoqiş"
+
+#: qml/StandaloneComposer.qml:58
+#, kde-format
+msgid "No accounts available"
+msgstr ""
+
+#: qml/StatusComposer/AttachmentInfoDialog.qml:101
+#, kde-format
+msgctxt "@title:group Alternate text or description of the image"
+msgid "Description"
+msgstr "Tavsif"
+
+#: qml/StatusComposer/AttachmentInfoDialog.qml:120
+#, kde-format
+msgctxt "@title:group"
+msgid "Focal point"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:49
+#, kde-format
+msgctxt "@label:textbox Poll choice"
+msgid "Choice %1"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:74
+#, kde-format
+msgctxt "@action:intoolbar Poll toolbar"
+msgid "Add Choice"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:75
+#, kde-format
+msgctxt "@info:tooltip Poll toolbar"
+msgid "Add a new poll choice"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:94
+#, kde-format
+msgctxt "@info:tooltip Poll toolbar"
+msgid "When the poll will expire"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:103
+#, kde-format
+msgctxt "@option:check Poll toolbar"
+msgid "Multiple choice"
+msgstr "Köp variantli"
+
+#: qml/StatusComposer/ComposerPoll.qml:109
+#, kde-format
+msgctxt "@info:tooltip Poll toolbar"
+msgid "Allow multiple choices"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:118
+#, kde-format
+msgctxt "@option:check Poll toolbar"
+msgid "Hide totals"
+msgstr ""
+
+#: qml/StatusComposer/ComposerPoll.qml:124
+#, kde-format
+msgctxt "@info:tooltip Poll toolbar"
+msgid "Hide vote count until the poll ends"
+msgstr ""
+
+#: qml/StatusComposer/EditorAttachmentGrid.qml:98
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:83
+#, kde-format
+msgctxt "Draft, unfinished post"
+msgid "Created %1 ago"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:83
+#, kde-format
+msgctxt "Scheduled for this date"
+msgid "Scheduled for %1"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:91
+#, kde-format
+msgctxt "@action:button Re-schedule this post"
+msgid "Re-schedule…"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:102
+#, kde-format
+msgctxt "@action:button Discard this post"
+msgid "Discard…"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:114
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Drafts"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:114
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No Scheduled Posts"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:123
+#: qml/StatusComposer/StatusComposer.qml:184
+#, kde-format
+msgctxt "@title"
+msgid "Discard Draft"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:123
+#, kde-format
+msgctxt "@title"
+msgid "Discard Scheduled Post"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:124
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to discard this draft?"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:124
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to discard this scheduled post?"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:130
+#, kde-format
+msgctxt "@action:button Discard this draft"
+msgid "Discard"
+msgstr "Rad etiş"
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:146
+#, kde-format
+msgctxt "@title"
+msgid "Re-Schedule Post"
+msgstr ""
+
+#: qml/StatusComposer/ScheduledPostsPage.qml:153
+#, kde-format
+msgctxt "@action:button Set this post's schedule to when it should be posted"
+msgid "Set New Schedule"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:65
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit This Post"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:67
+#, kde-format
+msgctxt "@title:window"
+msgid "Reply to This Post"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:69
+#, kde-format
+msgctxt "@title:window"
+msgid "Rewrite This Post"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:71
+#, kde-format
+msgctxt "@title:window"
+msgid "Write a New Post"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:77
+#, kde-format
+msgctxt "@action:intoolbar Draft or unfinished posts"
+msgid "Drafts"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:85
+#, kde-format
+msgctxt "@action Pop out the status composer"
+msgid "Pop Out"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:151
+#, kde-format
+msgid "Saving an edited post that has a poll will clear existing results."
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:171
+#, kde-format
+msgctxt "@action:button Send a post"
+msgid "Send"
+msgstr "Yuboriş"
+
+#: qml/StatusComposer/StatusComposer.qml:173
+#, kde-format
+msgctxt "@action:button Reply to a post"
+msgid "Reply"
+msgstr "Javob beriş"
+
+#: qml/StatusComposer/StatusComposer.qml:175
+#, kde-format
+msgctxt "@action:button Send the same post again"
+msgid "Repost"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:177
+#, kde-format
+msgctxt "@action:Button Save an edited a post"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/StatusComposer/StatusComposer.qml:185
+#, kde-format
+msgctxt "@label"
+msgid "Are you sure you want to discard your draft?"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:191
+#, kde-format
+msgctxt "@action:button Keep this draft"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: qml/StatusComposer/StatusComposer.qml:199
+#, kde-format
+msgctxt "@action:button Go back to editing"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: qml/StatusComposer/StatusComposer.qml:218
+#, kde-format
+msgctxt "@title"
+msgid "Schedule Post"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:225
+#, kde-format
+msgctxt "@action:button Set this post's schedule to when it should be posted"
+msgid "Set Schedule"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:340
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Content notice"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:354
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "What's new?"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:493
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose a File"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:498
+#, kde-format
+msgctxt "@action:button"
+msgid "Attach File"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:503
+#: qml/StatusComposer/StatusComposer.qml:533
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You can't have attachments and a poll in the same post."
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:507
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You have the maximum allowed number of attachments."
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:510
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Attach file"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:522
+#, kde-format
+msgctxt "@action:button"
+msgid "Attach Poll"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:529
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "You can't modify or add a poll to an existing post."
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:536
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add poll"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:546
+#, kde-format
+msgctxt "@action:button"
+msgid "Content Notice"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:558
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Content notice"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:584
+#, kde-format
+msgctxt "@action:button"
+msgid "Visibility"
+msgstr "Körinuvçanlik"
+
+#: qml/StatusComposer/StatusComposer.qml:592
+#, kde-format
+msgctxt "@title"
+msgid "Visibility"
+msgstr "Körinuvçanlik"
+
+#: qml/StatusComposer/StatusComposer.qml:596
+#, kde-format
+msgctxt "@item:inmenu Local to this server"
+msgid "Local"
+msgstr "Mahalliy"
+
+#: qml/StatusComposer/StatusComposer.qml:602
+#, kde-format
+msgctxt "@item:inmenu Public to the world"
+msgid "Public"
+msgstr "Ommaviy"
+
+#: qml/StatusComposer/StatusComposer.qml:607
+#, kde-format
+msgctxt "@item:inmenu Public but less so"
+msgid "Unlisted"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:612
+#, kde-format
+msgctxt "@item:inmenu Only to followers"
+msgid "Private"
+msgstr "Xususiy"
+
+#: qml/StatusComposer/StatusComposer.qml:617
+#, kde-format
+msgctxt "@item:inmenu Only to who is explicitly mentioned"
+msgid "Direct Message"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:622
+#, kde-format
+msgctxt "@info:tooltip Post visibility"
+msgid "Visibility"
+msgstr "Körinuvçanlik"
+
+#: qml/StatusComposer/StatusComposer.qml:630
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Post language"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:663
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Emoji"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:674
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add emoji"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:704
+#, kde-format
+msgctxt "@label Character count in the status composer"
+msgid "<b>%1/%2</b> characters"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:714
+#: qml/StatusComposer/StatusComposer.qml:792
+#, kde-format
+msgctxt "@action:button Schedule something to be posted later"
+msgid "Schedule"
+msgstr "Jadval"
+
+#: qml/StatusComposer/StatusComposer.qml:766
+#, kde-format
+msgctxt "@title"
+msgid "Alt Text Reminder"
+msgstr ""
+
+#: qml/StatusComposer/StatusComposer.qml:770
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Some of your media is missing alt text. Adding descriptions help everyone, esp"
+"ecially the visually impaired."
+msgstr ""
+
+#: qml/TimelinePage.qml:42 timeline/accountmodel.cpp:41
+#, kde-format
+msgid "Loading"
+msgstr "Yuklanmoqda"
+
+#: qml/TimelinePage.qml:44
+#, kde-format
+msgid "Home (%1)"
+msgstr ""
+
+#: qml/TimelinePage.qml:116
+#, kde-format
+msgid "Show Boosts"
+msgstr ""
+
+#: qml/TimelinePage.qml:123
+#, kde-format
+msgid "Show Quotes"
+msgstr ""
+
+#: qml/TimelinePage.qml:130
+#, kde-format
+msgid "Show Replies"
+msgstr ""
+
+#: qml/TimelinePage.qml:151
+#, kde-format
+msgctxt "@info:status Network status"
+msgid "Failed to contact server: %1. Please check your settings."
+msgstr ""
+
+#: qml/TimelinePage.qml:192
+#, kde-format
+msgctxt "@action:button Load more posts above this"
+msgid "Load More"
+msgstr ""
+
+#: qml/UserInfo.qml:107
+#, kde-format
+msgid "Switch Account"
+msgstr ""
+
+#: qml/UserInfo.qml:110
+#, kde-format
+msgid "Switch account"
+msgstr ""
+
+#: timeline/maintimelinemodel.cpp:29
+#, kde-format
+msgctxt "@title"
+msgid "Home"
+msgstr "Home"
+
+#: timeline/maintimelinemodel.cpp:32
+#, kde-format
+msgctxt "@title"
+msgid "Local"
+msgstr "Mahalliy"
+
+#: timeline/maintimelinemodel.cpp:35
+#, kde-format
+msgctxt "@title"
+msgid "Global"
+msgstr "Global"
+
+#: timeline/maintimelinemodel.cpp:38
+#, kde-format
+msgctxt "@title"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: timeline/maintimelinemodel.cpp:41
+#, kde-format
+msgctxt "@title"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: timeline/maintimelinemodel.cpp:44
+#, kde-format
+msgctxt "@title"
+msgid "Trending"
+msgstr "Ommabop"
+
+#: timeline/tagsmodel.cpp:27
+#, kde-format
+msgid "Trending"
+msgstr "Ommabop"
+
+#: timeline/threadmodel.cpp:45
+#, kde-format
+msgctxt "@title:window"
+msgid "Loading…"
+msgstr "Yuklanmoqda…"
+
+#: timeline/threadmodel.cpp:50
+#, kde-format
+msgctxt "@title"
+msgid "Post by %1"
+msgstr ""
+
+#: timeline/trendingnewsmodel.cpp:55
+#, kde-format
+msgctxt "@title:window"
+msgid "Trending News"
+msgstr ""
+
+#: tokodonapplication.cpp:17
+#, kde-format
+msgctxt "@title:group Title for the group of account related actions"
+msgid "Account"
+msgstr "Hisob"
+
+#: tokodonapplication.cpp:64
+#, kde-format
+msgctxt "@action:button"
+msgid "Switch to '%1'"
+msgstr ""
+
+#: tokodonapplication.cpp:65 tokodonapplication.cpp:223
+#, kde-format
+msgctxt "@action:button"
+msgid "Configure '%1'"
+msgstr ""
+
+#: tokodonapplication.cpp:72
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Account"
+msgstr "Hisob qöşiş"
+
+#: tokodonapplication.cpp:91
+#, kde-format
+msgctxt "@action:button"
+msgid "Write a New Post"
+msgstr ""
+
+#: tokodonapplication.cpp:98
+#, kde-format
+msgctxt "@action:button Home Timeline"
+msgid "Open Home Timeline"
+msgstr ""
+
+#: tokodonapplication.cpp:104
+#, kde-format
+msgctxt "@action:button Account Notifications"
+msgid "Open Notifications"
+msgstr ""
+
+#: tokodonapplication.cpp:110
+#, kde-format
+msgctxt "@action:button Follows that require explicit allow/deny"
+msgid "Open Follow Requests"
+msgstr ""
+
+#: tokodonapplication.cpp:116
+#, kde-format
+msgctxt ""
+"@action:button Feed of public posts from the account's own server or others"
+msgid "Open Public Feeds"
+msgstr ""
+
+#: tokodonapplication.cpp:122
+#, kde-format
+msgctxt "@action:button Direct one-on-one messages between users"
+msgid "Open Conversations"
+msgstr ""
+
+#: tokodonapplication.cpp:128
+#, kde-format
+msgctxt "@action:button This account's bookmarked posts"
+msgid "Open Bookmarks"
+msgstr ""
+
+#: tokodonapplication.cpp:134
+#, kde-format
+msgctxt "@action:button Explore this server's trending posts, news, and more"
+msgid "Open Explore"
+msgstr ""
+
+#: tokodonapplication.cpp:140
+#, kde-format
+msgctxt "@action:button A list of this account's followed accounts"
+msgid "Open Following"
+msgstr ""
+
+#: tokodonapplication.cpp:146
+#, kde-format
+msgctxt "@action:button Search for users, posts and tags"
+msgid "Open Search"
+msgstr ""
+
+#: tokodonapplication.cpp:152
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Server Information"
+msgstr ""
+
+#: tokodonapplication.cpp:158
+#, kde-format
+msgctxt ""
+"@action:button This account's lists, or timelines consisting of a groups of ac"
+"counts"
+msgid "Open Lists"
+msgstr ""
+
+#: tokodonapplication.cpp:164
+#, kde-format
+msgctxt "@action:button This account's collections (a group of accounts)"
+msgid "Open Collections"
+msgstr ""
+
+#: tokodonapplication.cpp:170
+#, kde-format
+msgctxt "@action:button This account's profile"
+msgid "Open Profile"
+msgstr ""
+
+#: tokodonapplication.cpp:174
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Account Switcher"
+msgstr ""
+
+#: tokodonapplication.cpp:179
+#, kde-format
+msgctxt "@action:button"
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: tokodonapplication.cpp:215
+#, kde-format
+msgctxt "@action:button"
+msgid "Switch '%1'"
+msgstr ""
+
+#: utils/emojimodel.cpp:139
+#, kde-format
+msgctxt "Previously used emojis"
+msgid "History"
+msgstr "Tarix"
+
+#: utils/emojimodel.cpp:144
+#, kde-format
+msgctxt "'Custom' is a category of emoji"
+msgid "Custom"
+msgstr "Maxsus"
+
+#: utils/emojimodel.cpp:149
+#, kde-format
+msgctxt "'Smileys' is a category of emoji"
+msgid "Smileys"
+msgstr ""
+
+#: utils/emojimodel.cpp:154
+#, kde-format
+msgctxt "'People' is a category of emoji"
+msgid "People"
+msgstr ""
+
+#: utils/emojimodel.cpp:159
+#, kde-format
+msgctxt "'Nature' is a category of emoji"
+msgid "Nature"
+msgstr ""
+
+#: utils/emojimodel.cpp:164
+#, kde-format
+msgctxt "'Food' is a category of emoji"
+msgid "Food"
+msgstr ""
+
+#: utils/emojimodel.cpp:169
+#, kde-format
+msgctxt "'Activities' is a category of emoji"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: utils/emojimodel.cpp:174
+#, kde-format
+msgctxt "'Travel' is  a category of emoji"
+msgid "Travel"
+msgstr ""
+
+#: utils/emojimodel.cpp:179
+#, kde-format
+msgctxt "'Objects' is a category of emoji"
+msgid "Objects"
+msgstr "Buyumlar"
+
+#: utils/emojimodel.cpp:184
+#, kde-format
+msgctxt "'Symbols' is a category of emoji"
+msgid "Symbols"
+msgstr "Belgilar"
+
+#: utils/emojimodel.cpp:189
+#, kde-format
+msgctxt "'Flags' is a category of emoji"
+msgid "Flags"
+msgstr "Bayroqlar"
+
+#: utils/filetransferjob.cpp:36
+#, kde-format
+msgid "Could not open the temporary download file"
+msgstr ""
+
+#: utils/filetransferjob.cpp:78
+#, kde-format
+msgid "Could not reserve disk space for download"
+msgstr ""
+
+#: utils/filetransferjob.cpp:86
+#, kde-format
+msgctxt "Job heading, like 'Copying'"
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: utils/filetransferjob.cpp:87
+#, kde-format
+msgctxt "The URL being downloaded/uploaded"
+msgid "Source"
+msgstr "Manba"
+
+#: utils/filetransferjob.cpp:88
+#, kde-format
+msgctxt "The location being downloaded to"
+msgid "Destination"
+msgstr "Manzil"
+
+#: utils/texthandler.cpp:174
+#, kde-format
+msgid "in the future"
+msgstr ""
+
+#: utils/texthandler.cpp:176
+#, kde-format
+msgid "%1s"
+msgstr "%1 s"
+
+#: utils/texthandler.cpp:178
+#, kde-format
+msgid "%1m"
+msgstr "%1d"
+
+#: utils/texthandler.cpp:180
+#, kde-format
+msgid "%1h"
+msgstr "%1s"
+
+#: utils/texthandler.cpp:191
+#, kde-format
+msgid "Today"
+msgstr "Bugun"
+
+#: utils/texthandler.cpp:193
+#, kde-format
+msgid "%1d"
+msgstr ""
+
+#: utils/texthandler.cpp:197
+#, kde-format
+msgid "1 week ago"
+msgid_plural "%1 weeks ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: utils/texthandler.cpp:200
+#, kde-format
+msgid "1 month ago"
+msgid_plural "%1 months ago"
+msgstr[0] ""
+msgstr[1] ""
+
+#: utils/texthandler.cpp:204
+#, kde-format
+msgid "1 year ago"
+msgid_plural "%1 years ago"
+msgstr[0] ""
+msgstr[1] ""

@@ -1,0 +1,106 @@
+# translation of desktop_kdegames.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdiamond._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-23 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kdiamond.notifyrc:4
+msgctxt "Comment"
+msgid "KDiamond Game"
+msgstr "KDiamond öyini"
+
+#: src/kdiamond.notifyrc:58
+msgctxt "Name"
+msgid "Game"
+msgstr "Öyin"
+
+#: src/kdiamond.notifyrc:119
+msgctxt "Comment"
+msgid "Sounds that appear during a game"
+msgstr "Öyin davomida çiqadigan tovuşlar"
+
+#: src/kdiamond.notifyrc:175
+msgctxt "Name"
+msgid "Diamonds removed"
+msgstr "Olmoslar olib taşlandi"
+
+#: src/kdiamond.notifyrc:230
+msgctxt "Comment"
+msgid "Diamonds were removed."
+msgstr "Olmoslar olib taşlandi."
+
+#: src/kdiamond.notifyrc:290
+msgctxt "Name"
+msgid "Diamonds moving"
+msgstr "Olmoslar harakatlanmoqda"
+
+#: src/kdiamond.notifyrc:345
+msgctxt "Comment"
+msgid "Diamonds are moving."
+msgstr "Olmoslar harakatlanmoqda."
+
+#: src/kdiamond.notifyrc:405
+msgctxt "Name"
+msgid "Game over"
+msgstr "Öyin tugadi"
+
+#: src/kdiamond.notifyrc:465
+msgctxt "Comment"
+msgid "Time is up."
+msgstr "Vaqt tugadi."
+
+#: src/org.kde.kdiamond.desktop:4
+msgctxt "Name"
+msgid "KDiamond"
+msgstr "KDiamond"
+
+#: src/org.kde.kdiamond.desktop:62
+msgctxt "GenericName"
+msgid "Three-in-a-row game"
+msgstr "Qatorda uçta öyini"
+
+#: src/org.kde.kdiamond.desktop:119
+msgctxt "Comment"
+msgid "Logic game"
+msgstr "Mantiqiy öyin"
+
+#: themes/default.desktop:3
+msgctxt "Name"
+msgid "Egyptian"
+msgstr "Misrça"
+
+#: themes/default.desktop:57
+msgctxt "Description"
+msgid "Egyptian style theme."
+msgstr "Misr uslubidagi mavzu."
+
+#: themes/diamonds.desktop:3
+msgctxt "Name"
+msgid "Diamonds"
+msgstr "Olmoslar"
+
+#: themes/diamonds.desktop:57
+msgctxt "Description"
+msgid "A theme based on real looking diamonds."
+msgstr "Haqiqiy olmoslarga öxşaş mavzu."
+
+#: themes/funny_zoo.desktop:3
+msgctxt "Name"
+msgid "Funny Zoo"
+msgstr "Quvnoq hayvonot boği"
+
+#: themes/funny_zoo.desktop:56
+msgctxt "Description"
+msgid "It is a fun time in the jungle! Help animals find their families. And watch out for those hard to find frogs."
+msgstr "Çangalzorda quvnoq vaqt! Hayvonlarga öz oilalarini topişda yordam bering. Va topiş qiyin bölgan qurbaqalardan ehtiyot böling."

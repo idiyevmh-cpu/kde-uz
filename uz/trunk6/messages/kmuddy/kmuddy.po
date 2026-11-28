@@ -1,0 +1,5207 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kmuddy\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:54+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kmuddy/cbuttoneditor.cpp:65 kmuddy/cgaugeeditor.cpp:72
+#: kmuddy/cstatusvareditor.cpp:70
+#, kde-format
+msgid "&Caption"
+msgstr "&Sarlavha"
+
+#: kmuddy/cbuttoneditor.cpp:68
+#, kde-format
+msgid "Caption of this button."
+msgstr "Uşbu tugma sarlavhasi."
+
+#: kmuddy/cbuttoneditor.cpp:71
+#, kde-format
+msgid "Co&mmand"
+msgstr "&Buyruq"
+
+#: kmuddy/cbuttoneditor.cpp:74
+#, kde-format
+msgid ""
+"Command that will be executed if you click on the button. Note that you can en"
+"ter multiple commands here (separated by semi-colons, or another character def"
+"ined in <b>global settings</b>)."
+msgstr "Tugmani bosganingizda bajariladigan buyruq. Bu yerga bir neçta buyruq kiritişingiz mumkin (nuqtali vergul yoki <b>umumiy sozlamalar</b>da belgilangan boşqa belgi bilan ajratilgan)."
+
+#: kmuddy/cbuttoneditor.cpp:83
+#, kde-format
+msgid "Icon displayed on the button toolbar."
+msgstr "Tugmalar panelida körsatiladigan nişonça."
+
+#: kmuddy/cbuttoneditor.cpp:91
+#, kde-format
+msgid "&Un-press command"
+msgstr "&Qöyib yuboriş buyruği"
+
+#: kmuddy/cbuttoneditor.cpp:94
+#, kde-format
+msgid ""
+"Command that will be executed if you click on the push-down button while it's "
+"pushed down."
+msgstr "Bosib turiladigan tugma bosilgan holatda bölganda uni bosganingizda bajariladigan buyruq."
+
+#: kmuddy/cbuttoneditor.cpp:123 kmuddy/cshortcuteditor.cpp:114
+#: kmuddy/ctimereditor.cpp:132
+#, kde-format
+msgid "&General"
+msgstr "&Umumiy"
+
+#: kmuddy/cbuttoneditor.cpp:124 kmuddy/cshortcuteditor.cpp:115
+#: kmuddy/ctimereditor.cpp:133 kmuddy/ctriggereditor.cpp:512
+#: libs/caliaseditor.cpp:227
+#, kde-format
+msgid "&Script"
+msgstr "&Skript"
+
+#: kmuddy/cbuttoneditor.cpp:125
+#, kde-format
+msgid "Script when &released"
+msgstr "&Qöyib yuborilgandagi skript"
+
+#: kmuddy/cconnection.cpp:262
+#, kde-format
+msgid "Network error: %1"
+msgstr "Tarmoq xatoligi: %1"
+
+#: kmuddy/cconnection.cpp:422
+#, kde-format
+msgid "Do you want to close connection to %1?"
+msgstr "%1 bilan ulanişni yopişni istaysizmi?"
+
+#: kmuddy/cconnection.cpp:423
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: kmuddy/cconnection.cpp:423
+#, kde-format
+msgid "Close connection"
+msgstr "Ulanişni yopiş"
+
+#: kmuddy/cconnection.cpp:423
+#, kde-format
+msgid "Stay connected"
+msgstr "Ulangan holda qoliş"
+
+#: kmuddy/cconnection.cpp:507
+#, kde-format
+msgid "(password is hidden)"
+msgstr "(parol yaşirilgan)"
+
+#: kmuddy/cconnection.cpp:726
+#, kde-format
+msgid "Aliases are now enabled."
+msgstr "Taxalluslar (alias) endi yoqildi."
+
+#: kmuddy/cconnection.cpp:726
+#, kde-format
+msgid "Aliases are now disabled."
+msgstr "Taxalluslar (alias) endi öçirildi."
+
+#: kmuddy/cconnection.cpp:737
+#, kde-format
+msgid "Triggers are now enabled."
+msgstr "Triggerlar endi yoqildi."
+
+#: kmuddy/cconnection.cpp:737
+#, kde-format
+msgid "Triggers are now disabled."
+msgstr "Triggerlar endi öçirildi."
+
+#: kmuddy/cconnection.cpp:748
+#, kde-format
+msgid "Timers are now enabled."
+msgstr "Taymerlar endi yoqildi."
+
+#: kmuddy/cconnection.cpp:748
+#, kde-format
+msgid "Timers are now disabled."
+msgstr "Taymerlar endi öçirildi."
+
+#: kmuddy/cconnection.cpp:759
+#, kde-format
+msgid "Macro keys are now enabled."
+msgstr "Makro tugmalar endi yoqildi."
+
+#: kmuddy/cconnection.cpp:759
+#, kde-format
+msgid "Macro keys are now disabled."
+msgstr "Makro tugmalar endi öçirildi."
+
+#: kmuddy/cconnection.cpp:812
+#, kde-format
+msgid "Aliases"
+msgstr "Taxalluslar"
+
+#: kmuddy/cconnection.cpp:813
+#, kde-format
+msgid "Triggers"
+msgstr "Triggerlar"
+
+#: kmuddy/cconnection.cpp:814
+#, kde-format
+msgid "Buttons"
+msgstr "Tugmalar"
+
+#: kmuddy/cconnection.cpp:815
+#, kde-format
+msgid "Timers"
+msgstr "Taymerlar"
+
+#: kmuddy/cconnection.cpp:816
+#, kde-format
+msgid "Macro Keys"
+msgstr "Makro tugmalar"
+
+#: kmuddy/cconnection.cpp:817
+#, kde-format
+msgid "Status variables"
+msgstr "Holat özgaruvçilari"
+
+#: kmuddy/cconnection.cpp:818
+#, kde-format
+msgid "Gauges"
+msgstr "Indikatorlar"
+
+#: kmuddy/cgaugeeditor.cpp:58 kmuddy/cstatusvareditor.cpp:56
+#: plugins/vartrigs/cvartriggereditor.cpp:57
+#, kde-format
+msgid "&Variable name"
+msgstr "&Özgaruvçi nomi"
+
+#: kmuddy/cgaugeeditor.cpp:62
+#, kde-format
+msgid "Variable displayed by this gauge."
+msgstr "Uşbu indikator tomonidan körsatiladigan özgaruvçi."
+
+#: kmuddy/cgaugeeditor.cpp:65 kmuddy/cstatusvareditor.cpp:63
+#, kde-format
+msgid "&Max. variable (optional)"
+msgstr "&Maks. özgaruvçi (ixtiyoriy)"
+
+#: kmuddy/cgaugeeditor.cpp:69 kmuddy/cstatusvareditor.cpp:67
+#, kde-format
+msgid "Variable holding the maximum value (default=100)"
+msgstr "Maksimal qiymatni saqlovçi özgaruvçi (standart=100)"
+
+#: kmuddy/cgaugeeditor.cpp:75 kmuddy/cstatusvareditor.cpp:73
+#, kde-format
+msgid "Caption shown next to variable value."
+msgstr "Özgaruvçi qiymati yonida körsatiladigan sarlavha."
+
+#: kmuddy/cgaugeeditor.cpp:78
+#, kde-format
+msgid "&Color"
+msgstr "&Rang"
+
+#: kmuddy/cgaugeeditor.cpp:81
+#, kde-format
+msgid "Color used to paint this gauge."
+msgstr "Uşbu indikatorni böyaş uçun işlatiladigan rang."
+
+#: kmuddy/cmxpmanager.cpp:299
+#, kde-format
+msgid "line tag"
+msgstr "satr tegi"
+
+#: kmuddy/cmxpmanager.cpp:300
+#, kde-format
+msgid "expire link"
+msgstr "havolani eskitiş"
+
+#: kmuddy/cmxpmanager.cpp:301
+#, kde-format
+msgid "horizontal line"
+msgstr "gorizontal çiziq"
+
+#: kmuddy/cmxpmanager.cpp:302
+#, kde-format
+msgid "create window"
+msgstr "oyna yaratiş"
+
+#: kmuddy/cmxpmanager.cpp:303
+#, kde-format
+msgid "create internal window"
+msgstr "içki oyna yaratiş"
+
+#: kmuddy/cmxpmanager.cpp:304
+#, kde-format
+msgid "close window"
+msgstr "oynani yopiş"
+
+#: kmuddy/cmxpmanager.cpp:305
+#, kde-format
+msgid "set active window"
+msgstr "faol oynani belgilaş"
+
+#: kmuddy/cmxpmanager.cpp:306
+#, kde-format
+msgid "move cursor"
+msgstr "kursorni siljitiş"
+
+#: kmuddy/cmxpmanager.cpp:307
+#, kde-format
+msgid "erase text"
+msgstr "matnni öçiriş"
+
+#: kmuddy/cmxpmanager.cpp:308
+#, kde-format
+msgid "relocate"
+msgstr "qayta joylaştiriş"
+
+#: kmuddy/cmxpmanager.cpp:309
+#, kde-format
+msgid "send username/password"
+msgstr "foydalanuvçi nomi/parolni yuboriş"
+
+#: kmuddy/cmxpmanager.cpp:310
+#, kde-format
+msgid "image"
+msgstr "rasm"
+
+#: kmuddy/cmxpmanager.cpp:311
+#, kde-format
+msgid "image map"
+msgstr "rasm xaritasi"
+
+#: kmuddy/cmxpmanager.cpp:312
+#, kde-format
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: kmuddy/cmxpmanager.cpp:314
+#, kde-format
+msgid "Ignoring unsupported MXP request (%1)"
+msgstr "Qöllab-quvvatlanmaydigan MXP sörovi e’tiborsiz qoldirilmoqda (%1)"
+
+#: kmuddy/csession.cpp:82
+#, kde-format
+msgid "Ctrl+Enter adds new line, unless changed in settings"
+msgstr "Agar sozlamalarda özgartirilmagan bölsa, Ctrl+Enter yangi satr qöşadi"
+
+#: kmuddy/csession.cpp:86
+#, kde-format
+msgid "Switches between standard and multi-line input line."
+msgstr "Standart va köp satrli kiriş satri örtasida almaştiradi."
+
+#: kmuddy/csessionmanager.cpp:150 kmuddy/csessionmanager.cpp:182
+#, kde-format
+msgid "No connection"
+msgstr "Ulaniş yöq"
+
+#: kmuddy/csessionmanager.cpp:211
+#, kde-format
+msgid "Connection closed."
+msgstr "Ulaniş yopildi."
+
+#: kmuddy/cshortcut.cpp:126
+#, kde-format
+msgid "(unknown)"
+msgstr "(nomalum)"
+
+#: kmuddy/cshortcut.cpp:128
+#, kde-format
+msgid "(none)"
+msgstr "(yöq)"
+
+#: kmuddy/cshortcut.cpp:132
+#, kde-format
+msgid "Shift"
+msgstr "Shift"
+
+#: kmuddy/cshortcut.cpp:134
+#, kde-format
+msgid "Ctrl"
+msgstr "Ctrl"
+
+#: kmuddy/cshortcut.cpp:136
+#, kde-format
+msgid "Alt"
+msgstr "Alt"
+
+#: kmuddy/cshortcut.cpp:138
+#, kde-format
+msgid "Meta"
+msgstr "Meta"
+
+#: kmuddy/cshortcuteditor.cpp:68 kmuddy/ctimereditor.cpp:67
+#: kmuddy/kmuddy.cpp:278
+#, kde-format
+msgid "&Command"
+msgstr "&Buyruq"
+
+#: kmuddy/cshortcuteditor.cpp:71
+#, kde-format
+msgid ""
+"Command that will be executed when you press the defined key combination.\n"
+"Command can include aliases, script calls and similar stuff."
+msgstr ""
+"Belgilangan tugmalar birikmasini bosganingizda bajariladigan buyruq.\n"
+"Buyruq taxalluslar, skript çaqiruvlari va şunga öxşaşlarni öz içiga olişi mumkin."
+
+#: kmuddy/cshortcuteditor.cpp:76
+#, kde-format
+msgid "Shortcut"
+msgstr "Tugmalar birikmasi"
+
+#: kmuddy/cshortcuteditor.cpp:80
+#, kde-format
+msgid "Grab shortcut..."
+msgstr "Tugmalar birikmasini oliş..."
+
+#: kmuddy/cshortcuteditor.cpp:83
+#, kde-format
+msgid "&Send command"
+msgstr "Buyruqni &yuboriş"
+
+#: kmuddy/cshortcuteditor.cpp:84
+#, kde-format
+msgid ""
+"If checked, the command will be sent to the MUD. Otherwise, it will be put in "
+"the inputline."
+msgstr "Agar belgilansa, buyruq MUD ga yuboriladi. Aks holda u kiriş satriga qöyiladi."
+
+#: kmuddy/cshortcuteditor.cpp:87
+#, kde-format
+msgid "&Overwrite existing text"
+msgstr "Mavjud matn ustidan &yoziş"
+
+#: kmuddy/cshortcuteditor.cpp:88
+#, kde-format
+msgid ""
+"If there already is some text in the input line, should it be overwritten?"
+msgstr "Agar kiriş satrida allaqaçon matn bölsa, uning ustidan yozilsinmi?"
+
+#: kmuddy/cstatusvareditor.cpp:60
+#, kde-format
+msgid "Variable displayed by this status variable."
+msgstr "Uşbu holat özgaruvçisi tomonidan körsatiladigan özgaruvçi."
+
+#: kmuddy/cstatusvareditor.cpp:76
+#, kde-format
+msgid "&Show as percentage"
+msgstr "&Foizda körsatiş"
+
+#: kmuddy/cstatusvareditor.cpp:77
+#, kde-format
+msgid ""
+"When enabled, this variable will be shown as percentage. (of max.value, or of "
+"100 if no max.value given)"
+msgstr "Yoqilganda, uşbu özgaruvçi foizda körsatiladi (maksimal qiymatdan yoki maksimal qiymat berilmagan bölsa 100 dan)."
+
+#: kmuddy/ctelnet.cpp:236 kmuddy/ctelnet.cpp:318
+#, kde-format
+msgid "--- A connection has been established ---"
+msgstr "--- Ulaniş örnatildi ---"
+
+#: kmuddy/ctelnet.cpp:246
+#, kde-format
+msgid "Connecting..."
+msgstr "Ulanmoqda..."
+
+#: kmuddy/ctelnet.cpp:1070
+#, kde-format
+msgid "The remote server has been found, attempting connection."
+msgstr "Masofaviy server topildi, ulanişga urinilmoqda."
+
+#: kmuddy/ctimer.cpp:78
+#, kde-format
+msgid " sec"
+msgstr " soniya"
+
+#: kmuddy/ctimer.cpp:80
+#, kde-format
+msgid ", single-shot"
+msgstr ", bir martalik"
+
+#: kmuddy/ctimereditor.cpp:70
+#, kde-format
+msgid ""
+"Command that will be executed on each tick.\n"
+"Command can include aliases, script calls and similar stuff."
+msgstr ""
+"Har bir taktda bajariladigan buyruq.\n"
+"Buyruq taxalluslar, skript çaqiruvlari va şunga öxşaşlarni öz içiga olişi mumkin."
+
+#: kmuddy/ctimereditor.cpp:74
+#, kde-format
+msgid "&Interval"
+msgstr "&Oraliq"
+
+#: kmuddy/ctimereditor.cpp:77 kmuddy/ctimereditor.cpp:94
+#, kde-format
+msgid " secs"
+msgstr " soniya"
+
+#: kmuddy/ctimereditor.cpp:81
+#, kde-format
+msgid "&Single-shot"
+msgstr "&Bir martalik"
+
+#: kmuddy/ctimereditor.cpp:82
+#, kde-format
+msgid "When enabled, the timer will only be executed once and then disabled."
+msgstr "Yoqilganda, taymer faqat bir marta bajariladi va keyin öçiriladi."
+
+#: kmuddy/ctimereditor.cpp:84
+#, kde-format
+msgid "&Run a command in advance"
+msgstr "Buyruqni &oldindan işga tüşiriş"
+
+#: kmuddy/ctimereditor.cpp:85
+#, kde-format
+msgid "Run a command a given number of seconds before each timer tick."
+msgstr "Har bir taymer taktidan berilgan soniya oldin buyruqni işga tüşiriş."
+
+#: kmuddy/ctimereditor.cpp:87
+#, kde-format
+msgid "Advance command"
+msgstr "Oldindan buyruq"
+
+#: kmuddy/ctimereditor.cpp:90
+#, kde-format
+msgid "&Seconds before tick"
+msgstr "Taktgaça bölgan &soniyalar"
+
+#: kmuddy/ctimereditor.cpp:97
+#, kde-format
+msgid "C&ommand"
+msgstr "&Buyruq"
+
+#: kmuddy/ctimereditor.cpp:100
+#, kde-format
+msgid ""
+"Command that will be executed the specified time before each tick.\n"
+"Command can include aliases, script calls and similar stuff."
+msgstr ""
+"Har bir taktdan körsatilgan vaqt oldin bajariladigan buyruq.\n"
+"Buyruq taxalluslar, skript çaqiruvlari va şunga öxşaşlarni öz içiga olişi mumkin."
+
+#: kmuddy/ctranscript.cpp:172
+#, kde-format
+msgid "Session transcript has been stopped."
+msgstr "Seans yozuvi töxtatildi."
+
+#: kmuddy/ctranscript.cpp:206
+#, kde-format
+msgid "Advanced session transcript has been stopped."
+msgstr "Kengaytirilgan seans yozuvi töxtatildi."
+
+#: kmuddy/ctranscript.cpp:257
+#, kde-format
+msgid "Transcript file could not be opened."
+msgstr "Yozuv faylini oçib bölmadi."
+
+#: kmuddy/ctranscript.cpp:258
+#, kde-format
+msgid "Session transcript could not be started."
+msgstr "Seans yozuvini boşlab bölmadi."
+
+#: kmuddy/ctranscript.cpp:277
+#, kde-format
+msgid "Session transcript has just started."
+msgstr "Seans yozuvi hozirgina boşlandi."
+
+#: kmuddy/ctranscript.cpp:286
+#, kde-format
+msgid "Session transcript has been started."
+msgstr "Seans yozuvi boşlandi."
+
+#: kmuddy/ctranscript.cpp:313
+#, kde-format
+msgid "Advanced transcript file could not be opened."
+msgstr "Kengaytirilgan yozuv faylini oçib bölmadi."
+
+#: kmuddy/ctranscript.cpp:314
+#, kde-format
+msgid "Advanced session transcript could not be started."
+msgstr "Kengaytirilgan seans yozuvini boşlab bölmadi."
+
+#: kmuddy/ctranscript.cpp:330
+#, kde-format
+msgid "Advanced session transcript has just started."
+msgstr "Kengaytirilgan seans yozuvi hozirgina boşlandi."
+
+#: kmuddy/ctranscript.cpp:335
+#, kde-format
+msgid "Advanced session transcript has been started."
+msgstr "Kengaytirilgan seans yozuvi boşlandi."
+
+#: kmuddy/ctranscript.cpp:339
+#, kde-format
+msgid "Session transcript will be rotated at midnight."
+msgstr "Seans yozuvi yarim tunda yangilanadi."
+
+#: kmuddy/ctranscript.cpp:425
+#, kde-format
+msgid "Dump file could not be opened."
+msgstr "Damp faylini oçib bölmadi."
+
+#: kmuddy/ctriggereditor.cpp:114
+#, kde-format
+msgid "Keep"
+msgstr "Qoldiriş"
+
+#: kmuddy/ctriggereditor.cpp:115 kmuddy/dialogs/dlgappsettings.cpp:70
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: kmuddy/ctriggereditor.cpp:116 kmuddy/dialogs/dlgappsettings.cpp:70
+#, kde-format
+msgid "Red"
+msgstr "Qizil"
+
+#: kmuddy/ctriggereditor.cpp:117 kmuddy/dialogs/dlgappsettings.cpp:70
+#, kde-format
+msgid "Green"
+msgstr "Yaşil"
+
+#: kmuddy/ctriggereditor.cpp:118 kmuddy/dialogs/dlgappsettings.cpp:71
+#, kde-format
+msgid "Yellow"
+msgstr "Sariq"
+
+#: kmuddy/ctriggereditor.cpp:119 kmuddy/dialogs/dlgappsettings.cpp:71
+#, kde-format
+msgid "Blue"
+msgstr "Kök"
+
+#: kmuddy/ctriggereditor.cpp:120 kmuddy/dialogs/dlgappsettings.cpp:71
+#, kde-format
+msgid "Magenta"
+msgstr "Qirmizi (Magenta)"
+
+#: kmuddy/ctriggereditor.cpp:121 kmuddy/dialogs/dlgappsettings.cpp:71
+#, kde-format
+msgid "Cyan"
+msgstr "Moviy (Cyan)"
+
+#: kmuddy/ctriggereditor.cpp:122 kmuddy/dialogs/dlgappsettings.cpp:71
+#, kde-format
+msgid "Gray"
+msgstr "Kulrang"
+
+#: kmuddy/ctriggereditor.cpp:123 kmuddy/dialogs/dlgappsettings.cpp:72
+#, kde-format
+msgid "Dark gray"
+msgstr "Töq kulrang"
+
+#: kmuddy/ctriggereditor.cpp:124 kmuddy/dialogs/dlgappsettings.cpp:72
+#, kde-format
+msgid "Bright red"
+msgstr "Yorqin qizil"
+
+#: kmuddy/ctriggereditor.cpp:125 kmuddy/dialogs/dlgappsettings.cpp:72
+#, kde-format
+msgid "Bright green"
+msgstr "Yorqin yaşil"
+
+#: kmuddy/ctriggereditor.cpp:126 kmuddy/dialogs/dlgappsettings.cpp:73
+#, kde-format
+msgid "Bright yellow"
+msgstr "Yorqin sariq"
+
+#: kmuddy/ctriggereditor.cpp:127 kmuddy/dialogs/dlgappsettings.cpp:73
+#, kde-format
+msgid "Bright blue"
+msgstr "Yorqin kök"
+
+#: kmuddy/ctriggereditor.cpp:128 kmuddy/dialogs/dlgappsettings.cpp:73
+#, kde-format
+msgid "Bright magenta"
+msgstr "Yorqin qirmizi"
+
+#: kmuddy/ctriggereditor.cpp:129 kmuddy/dialogs/dlgappsettings.cpp:74
+#, kde-format
+msgid "Bright cyan"
+msgstr "Yorqin zangori"
+
+#: kmuddy/ctriggereditor.cpp:130 kmuddy/dialogs/dlgappsettings.cpp:74
+#, kde-format
+msgid "White"
+msgstr "Oq"
+
+#: kmuddy/ctriggereditor.cpp:131
+#, kde-format
+msgid "Other"
+msgstr "Boşqa"
+
+#: kmuddy/ctriggereditor.cpp:136
+#, kde-format
+msgid "Whole line"
+msgstr "Butun satr"
+
+#: kmuddy/ctriggereditor.cpp:137
+#, kde-format
+msgid "Matching text"
+msgstr "Mos keluvçi matn"
+
+#: kmuddy/ctriggereditor.cpp:138
+#, kde-format
+msgid "Prefix"
+msgstr "Prefiks"
+
+#: kmuddy/ctriggereditor.cpp:139
+#, kde-format
+msgid "Suffix"
+msgstr "Suffiks"
+
+#: kmuddy/ctriggereditor.cpp:140
+#, kde-format
+msgid "Full prefix"
+msgstr "Töliq prefiks"
+
+#: kmuddy/ctriggereditor.cpp:141
+#, kde-format
+msgid "Full suffix"
+msgstr "Töliq suffiks"
+
+#: kmuddy/ctriggereditor.cpp:142
+#, kde-format
+msgid "Backreference"
+msgstr "Orqaga havola"
+
+#: kmuddy/ctriggereditor.cpp:165
+#, kde-format
+msgid "&Trigger text"
+msgstr "&Trigger matni"
+
+#: kmuddy/ctriggereditor.cpp:168 libs/caliaseditor.cpp:91
+#, kde-format
+msgid "Command that will be replaced if you enter it."
+msgstr "Agar kiritsangiz almaştiriladigan buyruq."
+
+#: kmuddy/ctriggereditor.cpp:178 libs/caliaseditor.cpp:101
+#, kde-format
+msgid "Exact match"
+msgstr "Aniq moslik"
+
+#: kmuddy/ctriggereditor.cpp:179 libs/caliaseditor.cpp:102
+#, kde-format
+msgid "Sub-string"
+msgstr "Qism-satr"
+
+#: kmuddy/ctriggereditor.cpp:180 libs/caliaseditor.cpp:103
+#, kde-format
+msgid "Begins with"
+msgstr "Bilan boşlanadi"
+
+#: kmuddy/ctriggereditor.cpp:181 libs/caliaseditor.cpp:104
+#, kde-format
+msgid "Ends with"
+msgstr "Bilan tugaydi"
+
+#: kmuddy/ctriggereditor.cpp:182 libs/caliaseditor.cpp:105
+#, kde-format
+msgid "Regular expression"
+msgstr "Doimiy ifoda"
+
+#: kmuddy/ctriggereditor.cpp:183
+#, kde-format
+msgid ""
+"Type of matching. Trigger will only be activated if this passes this type of t"
+"est. Note that triggers are always matched as whole words."
+msgstr "Moslaş turi. Trigger faqat uşbu turdagi tekşiruvdan ötsa faollaşadi. E’tibor bering, triggerlar har doim butun sözlar sifatida soliştiriladi."
+
+#: kmuddy/ctriggereditor.cpp:191 libs/caliaseditor.cpp:114
+#, kde-format
+msgid ""
+"Conditional triggering. If this is set, the actions will only fire if the cond"
+"ition is true (that means, if it evaluates as non-zero)."
+msgstr "Şartli işga tüşiriş. Agar bu belgilansa, amallar faqat şart rost bölganda (ya’ni noldan farqli qiymatga ega bölganda) bajariladi."
+
+#: kmuddy/ctriggereditor.cpp:195
+#, kde-format
+msgid "&Command(s) to send:"
+msgstr "Yuboriladigan &buyruq(lar):"
+
+#: kmuddy/ctriggereditor.cpp:199
+#, kde-format
+msgid "Command(s) that will replace command you've entered."
+msgstr "Siz kiritgan buyruqni almaştiradigan buyruq(lar)."
+
+#: kmuddy/ctriggereditor.cpp:202 libs/caliaseditor.cpp:125
+#, kde-format
+msgid "Test area"
+msgstr "Sinov maydoni"
+
+#: kmuddy/ctriggereditor.cpp:204 libs/caliaseditor.cpp:127
+#, kde-format
+msgid "&Text: "
+msgstr "&Matn: "
+
+#: kmuddy/ctriggereditor.cpp:210 libs/caliaseditor.cpp:133
+#: plugins/converter/converterdialog.cpp:54
+#: plugins/scripting/crunninglist.cpp:57
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: kmuddy/ctriggereditor.cpp:210 kmuddy/dialogs/dlgstatistics.cpp:53
+#: libs/caliaseditor.cpp:133 plugins/varviewer/dlgvarviewer.cpp:71
+#, kde-format
+msgid "Value"
+msgstr "Qiymat"
+
+#: kmuddy/ctriggereditor.cpp:214
+#, kde-format
+msgid ""
+"This is testing area. You can test your trigger here to see if it does what yo"
+"u want it to do. Simply type in some text and see what happens."
+msgstr "Bu sinov maydoni. Bu yerda triggeringiz siz xohlagan işni qilişini tekşirişingiz mumkin. Şunçaki biror matn kiriting va nima bölişini köring."
+
+#: kmuddy/ctriggereditor.cpp:248 kmuddy/ctriggereditor.cpp:513
+#: libs/caliaseditor.cpp:171 libs/caliaseditor.cpp:228
+#: plugins/scripting/cscripteditor.cpp:86
+#, kde-format
+msgid "&Options"
+msgstr "&Parametrlar"
+
+#: kmuddy/ctriggereditor.cpp:251 libs/caliaseditor.cpp:180
+#, kde-format
+msgid "Whole words only"
+msgstr "Faqat butun sözlar"
+
+#: kmuddy/ctriggereditor.cpp:252
+#, kde-format
+msgid ""
+"When enabled, this trigger will only match the text if there are spaces or not"
+"hing before/after the matched string."
+msgstr "Yoqilganda, uşbu trigger faqat mos kelgan satrdan oldin/keyin böşliqlar bölsa yoki heç narsa bölmasa mos keladi."
+
+#: kmuddy/ctriggereditor.cpp:255 libs/caliaseditor.cpp:184
+#, kde-format
+msgid "Case sensitive"
+msgstr "Katta-kiçik harfni inobatga oliş"
+
+#: kmuddy/ctriggereditor.cpp:256 libs/caliaseditor.cpp:185
+#, kde-format
+msgid ""
+"When this option is on, upper case and lower case letters are treated as diffe"
+"rent characters, otherwise they're considered to be the same."
+msgstr "Bu parametr yoqilganda, katta va kiçik harflar har xil belgilar deb hisoblanadi, aks holda ular bir xil deb qaraladi."
+
+#: kmuddy/ctriggereditor.cpp:260
+#, kde-format
+msgid "Show but do not send"
+msgstr "Körsatiş, lekin yubormaslik"
+
+#: kmuddy/ctriggereditor.cpp:261
+#, kde-format
+msgid ""
+"When enabled, the text will not be sent to the MUD, it will only be displayed "
+"on the screen."
+msgstr "Yoqilganda, matn MUD ga yuborilmaydi, u faqat ekranda körsatiladi."
+
+#: kmuddy/ctriggereditor.cpp:264 libs/caliaseditor.cpp:193
+#, kde-format
+msgid "Global matching"
+msgstr "Global moslaş"
+
+#: kmuddy/ctriggereditor.cpp:265
+#, kde-format
+msgid ""
+"<p>With global matching, one trigger/trigger can match multiple times, if it c"
+"ontains the pattern more than once. For example, if pattern is abc, it matches"
+" only once on abcdabcd of global matching is off, but twice if it's on. For ea"
+"ch match, the requested actions are performed - so the commands can be sent mu"
+"ltiple times, once per match.</p><p>Note that failing the condition does not t"
+"erminate scanning, so you can use this to highlight names from a list (using t"
+"he condition to check if a match is in the list), or something like that."
+msgstr ""
+"<p>Global moslaşuv bilan bitta trigger bir neça marta mos kelişi mumkin, "
+"agar u namunani bir martadan köproq öz içiga olsa. Masalan, agar namuna "
+"abc bölsa, global moslaşuv öçirilganda abcdabcd da faqat bir marta mos "
+"keladi, yoqilganda esa ikki marta. Har bir moslik uçun söralgan "
+"harakatlar bajariladi - şuning uçun buyruqlar bir neça marta, har bir "
+"moslikda bir martadan yuborilişi mumkin.</p><p>Şuni yodda tutingki, "
+"şartning bajarilmasligi tekşiruvni töxtatmaydi, şuning uçun bundan "
+"röyxatdagi nomlarni ajratib körsatiş (moslik röyxatda borligini tekşiriş "
+"uçun şartdan foydalanib) yoki şunga öxşaş maqsadlarda foydalanişingiz "
+"mumkin."
+
+#: kmuddy/ctriggereditor.cpp:287 kmuddy/ctriggereditor.cpp:294
+#, kde-format
+msgid "Continue matching"
+msgstr "Moslaşni davom ettiriş"
+
+#: kmuddy/ctriggereditor.cpp:288 kmuddy/ctriggereditor.cpp:295
+#, kde-format
+msgid "Stop matching"
+msgstr "Moslaşni töxtatiş"
+
+#: kmuddy/ctriggereditor.cpp:289 kmuddy/ctriggereditor.cpp:296
+#, kde-format
+msgid "Leave group"
+msgstr "Guruhdan çiqiş"
+
+#: kmuddy/ctriggereditor.cpp:315
+#, kde-format
+msgid "&Enable color replacement"
+msgstr "Rang &almaştirişni yoqiş"
+
+#: kmuddy/ctriggereditor.cpp:316 kmuddy/ctriggereditor.cpp:514
+#, kde-format
+msgid "Color replacement"
+msgstr "Rang almaştiriş"
+
+#: kmuddy/ctriggereditor.cpp:339
+#, kde-format
+msgid "&Add"
+msgstr "&Qöşiş"
+
+#: kmuddy/ctriggereditor.cpp:340
+#, kde-format
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#: kmuddy/ctriggereditor.cpp:341
+#, kde-format
+msgid "&Colorize"
+msgstr "&Ranglaş"
+
+#: kmuddy/ctriggereditor.cpp:343
+#, kde-format
+msgid "&Foreground"
+msgstr "&Old plan"
+
+#: kmuddy/ctriggereditor.cpp:345
+#, kde-format
+msgid "&Background"
+msgstr "&Orqa fon"
+
+#: kmuddy/ctriggereditor.cpp:347 kmuddy/ctriggereditor.cpp:397
+#, kde-format
+msgid "&Back-reference"
+msgstr "&Orqaga havola"
+
+#: kmuddy/ctriggereditor.cpp:364
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#: kmuddy/ctriggereditor.cpp:364
+#, kde-format
+msgid "Foreground"
+msgstr "Matn rangi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraBackground)
+#: kmuddy/ctriggereditor.cpp:364 plugins/mapper/dialogs/dlgmapcolorbase.ui:572
+#, kde-format
+msgid "Background"
+msgstr "Orqa fon"
+
+#: kmuddy/ctriggereditor.cpp:386
+#, kde-format
+msgid "Text &rewrite trigger"
+msgstr "Matnni &qayta yoziş triggeri"
+
+#: kmuddy/ctriggereditor.cpp:389 kmuddy/ctriggereditor.cpp:515
+#, kde-format
+msgid "Rewrite text"
+msgstr "Matnni qayta yoziş"
+
+#: kmuddy/ctriggereditor.cpp:393
+#, kde-format
+msgid "&Change this part of line:"
+msgstr "Satrning uşbu qismini &özgartiriş:"
+
+#: kmuddy/ctriggereditor.cpp:401
+#, kde-format
+msgid "&To this value:"
+msgstr "&Uşbu qiymatga:"
+
+#: kmuddy/ctriggereditor.cpp:426
+#, kde-format
+msgid "Do not show (&gag) the line"
+msgstr "Satrni körsatmaslik (&gag)"
+
+#: kmuddy/ctriggereditor.cpp:427
+#, kde-format
+msgid ""
+"This will prevent the matched line from being displayed in the output window."
+msgstr "Bu mos kelgan satrning çiqiş oynasida körsatilişining oldini oladi."
+
+#: kmuddy/ctriggereditor.cpp:429
+#, kde-format
+msgid "&Notify"
+msgstr "&Xabardor qiliş"
+
+#: kmuddy/ctriggereditor.cpp:430
+#, kde-format
+msgid ""
+"This setting only takes effect if you have disabled the \"Always notify\" opti"
+"on in Global settings and at least one of global/local notification is enabled"
+". It will activate notification if the KMuddy window and/or this session is no"
+"t active at the moment.\n"
+"Useful if you only want to be notified of some events (tells, combat, ...)."
+msgstr ""
+"Uşbu sozlama faqat Umumiy sozlamalarda \"Doimo xabardor qiliş\" parametrini öçirgan bölsangiz va kamida bitta umumiy/mahalliy bildirişnoma yoqilgan bölsa kuçga kiradi. Agar KMuddy oynasi va/yoki uşbu seans hozirda faol bölmasa, u bildirişnomani faollaştiradi.\n"
+"Faqat ba’zi hodisalar (xabarlar, jang, ...) haqida xabardor bölişni istasangiz foydali."
+
+#: kmuddy/ctriggereditor.cpp:437
+#, kde-format
+msgid "&Prompt-detection trigger"
+msgstr "&Taklifni (prompt) aniqlaş triggeri"
+
+#: kmuddy/ctriggereditor.cpp:438
+#, kde-format
+msgid ""
+"Enabling this will turn this trigger into a prompt detection trigger, that is,"
+" text will be passed to these triggers even if no newline was received, the te"
+"xt will be displayed as a prompt if the trigger gets matched, and most other o"
+"ptions will NOT be taken into effect - prompt-detect trigger cannot send out t"
+"ext, gag lines, do notification. Colorization is still possible."
+msgstr "Buni yoqiş uşbu triggerni taklifni aniqlaş triggeriga aylantiradi, ya’ni yangi satr belgisi olinmagan bölsa ham matn uşbu triggerlarga uzatiladi, trigger mos kelsa matn taklif sifatida körsatiladi va boşqa aksariyat parametrlar işlamaydi — taklifni aniqlaş triggeri matn yubora olmaydi, satrlarni yaşira olmaydi, bildirişnoma bera olmaydi. Ranglaş hali ham mumkin."
+
+#: kmuddy/ctriggereditor.cpp:444
+#, kde-format
+msgid "Play s&ound file"
+msgstr "&Tovuş faylini ijro etiş"
+
+#: kmuddy/ctriggereditor.cpp:445
+#, kde-format
+msgid ""
+"This trigger will play a sound. Useful as a notification of important events, "
+"or to assign sounds to some events."
+msgstr "Uşbu trigger tovuşni ijro etadi. Muhim hodisalar haqida bildirişnoma sifatida yoki ba’zi hodisalarga tovuş tayinlaş uçun foydali."
+
+#: kmuddy/ctriggereditor.cpp:464
+#, kde-format
+msgid "Send output to a separate window"
+msgstr "Çiqişni alohida oynaga yuboriş"
+
+#: kmuddy/ctriggereditor.cpp:465
+#, kde-format
+msgid "This will send the matched text to a separate output window"
+msgstr "Bu mos kelgan matnni alohida çiqiş oynasiga yuboradi"
+
+#: kmuddy/ctriggereditor.cpp:467 kmuddy/dialogs/dlgwindows.cpp:51
+#, kde-format
+msgid "Output Windows"
+msgstr "Çiqiş oynalari"
+
+#: kmuddy/ctriggereditor.cpp:478
+#, kde-format
+msgid "&Gag output in main window"
+msgstr "Asosiy oynada çiqişni &yaşiriş"
+
+#: kmuddy/ctriggereditor.cpp:479
+#, kde-format
+msgid ""
+"This will cause output sent to a separate window not to be displayed in main K"
+"Muddy session window"
+msgstr "Bu alohida oynaga yuborilgan çiqişning asosiy KMuddy seans oynasida körsatilmasligiga olib keladi"
+
+#: kmuddy/ctriggereditor.cpp:482
+#, kde-format
+msgid "&Window name"
+msgstr "&Oyna nomi"
+
+#: kmuddy/ctriggereditor.cpp:486
+#, kde-format
+msgid "&Create window"
+msgstr "Oyna &yaratiş"
+
+#: kmuddy/ctriggereditor.cpp:511 libs/caliaseditor.cpp:226
+#, kde-format
+msgid "&Basic"
+msgstr "&Asosiy"
+
+#: kmuddy/ctriggereditor.cpp:516
+#, kde-format
+msgid "Special trigger"
+msgstr "Maxsus trigger"
+
+#: kmuddy/ctriggereditor.cpp:517
+#, kde-format
+msgid "Output windows"
+msgstr "Çiqiş oynalari"
+
+#: kmuddy/ctriggereditor.cpp:547
+#, kde-format
+msgid "This text did not match your trigger."
+msgstr "Uşbu matn triggeringizga mos kelmadi."
+
+#: kmuddy/ctriggereditor.cpp:552
+#, kde-format
+msgid "This text matches your trigger."
+msgstr "Uşbu matn triggeringizga mos keladi."
+
+#: kmuddy/ctriggereditor.cpp:580
+#, kde-format
+msgid "Maximum number of colorizations reached."
+msgstr "Ranglaşlarning maksimal soniga yetildi."
+
+#: kmuddy/ctriggereditor.cpp:663 plugins/mapper/cmapviewstatusbar.cpp:61
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: kmuddy/ctriggereditor.cpp:684
+#, kde-format
+msgid "Choose sound file"
+msgstr "Ovoz faylini tanlaş"
+
+#: kmuddy/ctriggereditor.cpp:703
+#, kde-format
+msgid "Window name is empty!"
+msgstr "Oyna nomi böş!"
+
+#: kmuddy/dialogs/cdirlist.cpp:35
+#, kde-format
+msgid "&Add..."
+msgstr "&Qöşiş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdPathDelete)
+#: kmuddy/dialogs/cdirlist.cpp:36 kmuddy/dialogs/dlgconnect.cpp:239
+#: libs/clistviewer.cpp:168 plugins/mapper/cmapclipboard.cpp:76
+#: plugins/mapper/cmapview.cpp:606 plugins/mapper/cmapview.cpp:622
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:523
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: kmuddy/dialogs/cdirlist.cpp:37
+#, kde-format
+msgid "Move &up"
+msgstr "&Yuqoriga"
+
+#: kmuddy/dialogs/cdirlist.cpp:38
+#, kde-format
+msgid "Move &down"
+msgstr "&Pastga"
+
+#: kmuddy/dialogs/cdirlist.cpp:72
+#, kde-format
+msgid "Choose sound directory"
+msgstr "Tovuşlar jildini tanlang"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:77
+#, kde-format
+msgid "Application settings"
+msgstr "Dastur sozlamalari"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:84
+#, kde-format
+msgid "Window"
+msgstr "Oyna"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:87
+#, kde-format
+msgid "Output area"
+msgstr "Çiqiş maydoni"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:90
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:93
+#, kde-format
+msgid "Input line"
+msgstr "Kiriş satri"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:96
+#, kde-format
+msgid "Colors"
+msgstr "Ranglar"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:99
+#, kde-format
+msgid "Strings"
+msgstr "Satrlar"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:102
+#, kde-format
+msgid "Sounds"
+msgstr "Tovuşlar"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:105
+#, kde-format
+msgid "Shortcuts"
+msgstr "Tugmalar birikmalari"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:111
+#, kde-format
+msgid "S&how the tab bar even if not needed"
+msgstr "Kerak bölmasa ham vkladkalar panelini &körsatiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:112
+#, kde-format
+msgid ""
+"If this is checked, the tab bar will always be shown. Otherwise, it will be hi"
+"dden if it contains only one tab."
+msgstr "Agar bu belgilansa, vkladkalar paneli har doim körsatiladi. Aks holda, unda faqat bitta vkladka bölsa yaşiriladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:115
+#, kde-format
+msgid "Show au&xiliary input line"
+msgstr "&Qöşimça kiriş satrini körsatiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:116
+#, kde-format
+msgid "You will have two input lines instead of one."
+msgstr "Sizda bitta örniga ikkita kiriş satri böladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:118
+#, kde-format
+msgid "&Always notify"
+msgstr "&Doimo xabardor qiliş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:119
+#, kde-format
+msgid ""
+"If this is checked, output notification will be used whenever some text comes "
+"from the server. Otherwise, it will only be used when a notification trigger i"
+"s activated. Note that this option only takes effect if global or local notifi"
+"cation is enabled."
+msgstr "Agar bu belgilansa, serverdan biror matn kelganda har safar çiqiş bildirişnomasi işlatiladi. Aks holda, u faqat bildirişnoma triggeri faollaşganda işlatiladi. E’tibor bering, uşbu parametr faqat global yoki mahalliy bildirişnoma yoqilganda kuçga kiradi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:124
+#, kde-format
+msgid "&Global notification"
+msgstr "&Global bildirişnoma"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:125
+#, kde-format
+msgid ""
+"When some text comes from the server and KMuddy is not currently active, windo"
+"w caption and the taskbar will try to attract your attention (some characters "
+"will blink there)."
+msgstr "Serverdan biror matn kelganda va KMuddy hozirda faol bölmasa, oyna sarlavhasi va vazifalar paneli e’tiboringizni tortişga harakat qiladi (u yerda ba’zi belgilar miltillaydi)."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:129
+#, kde-format
+msgid "&Local notification"
+msgstr "&Mahalliy bildirişnoma"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:130
+#, kde-format
+msgid ""
+"When some text comes from the server and this session is not currently active,"
+" its tab will try to attract your attention (some characters will blink there)"
+"."
+msgstr "Serverdan biror matn kelganda va uşbu seans hozirda faol bölmasa, uning vkladkasi e’tiboringizni tortişga harakat qiladi (u yerda ba’zi belgilar miltillaydi)."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:135
+#, kde-format
+msgid "Display system tray icon"
+msgstr "Tizim treyi nişonçasini körsatiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:136
+#, kde-format
+msgid ""
+"This option toggles the presence of the system tray icon. The icon can be used"
+" to hide the application window without taking up space in the taskbar. You ca"
+"n click on the icon to hide the window and then click again to restore it. You"
+"r connection will remain active even if the window is hidden and you will stil"
+"l receive notification messages. "
+msgstr "Uşbu parametr tizim treyida nişonça mavjudligini almaştiradi. Nişonçadan vazifalar panelidan joy egallamasdan dastur oynasini yaşiriş uçun foydalaniş mumkin. Oynani yaşiriş uçun nişonçaga bosing, tiklaş uçun esa yana bosing. Oyna yaşirilgan bölsa ham ulanişingiz faol qoladi va siz bildirişnoma xabarlarini olişda davom etasiz. "
+
+#: kmuddy/dialogs/dlgappsettings.cpp:144
+#, kde-format
+msgid "Use passive popups"
+msgstr "Passiv qalqib çiquvçi oynalardan foydalaniş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:145
+#, kde-format
+msgid ""
+"This option toggles the use of passive popups. Passive popups appear near the "
+"system tray icon when you are in another window and alert you to the presence "
+"of activity in one of your connections. "
+msgstr "Uşbu parametr passiv qalqib çiquvçi oynalardan foydalanişni almaştiradi. Siz boşqa oynada bölganingizda passiv oynalar tizim treyi nişonçasi yonida paydo böladi va ulanişlaringizdan birida faollik borligi haqida ogohlantiradi. "
+
+#: kmuddy/dialogs/dlgappsettings.cpp:151
+#, kde-format
+msgid "Auto-connect on startup"
+msgstr "Işga tüşganda avtomatik ulaniş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:152
+#, kde-format
+msgid ""
+"With this option set, the selected connection will be automatically initiated "
+"immediately after starting KMuddy. Handy when you connect using one profile mo"
+"st of the time."
+msgstr "Bu parametr belgilanganda, tanlangan ulaniş KMuddy işga tüşirilgandan söng darhol avtomatik boşlanadi. Köpinça bitta profildan foydalanib ulanganingizda qulay."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:155
+#, kde-format
+msgid "Auto-connect to:"
+msgstr "Avtomatik ulaniş:"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:193
+#, kde-format
+msgid "Default &background color"
+msgstr "Standart &orqa fon rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:196
+#, kde-format
+msgid "This color will be used as a standard background color."
+msgstr "Uşbu rang standart orqa fon rangi sifatida işlatiladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:198
+#, kde-format
+msgid "Default &text color"
+msgstr "Standart &matn rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:201
+#, kde-format
+msgid "This color will be used to display standard text with no defined color."
+msgstr "Uşbu rang rangi belgilanmagan standart matnni körsatiş uçun işlatiladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:203
+#, kde-format
+msgid "Command &echo color"
+msgstr "Buyruq &aks-sadosi rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:206
+#, kde-format
+msgid "This color will be used to display commands that you have entered."
+msgstr "Uşbu rang siz kiritgan buyruqlarni körsatiş uçun işlatiladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:208
+#, kde-format
+msgid "&System message color"
+msgstr "&Tizim xabari rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:211
+#, kde-format
+msgid "This color will be used for various system messages."
+msgstr "Uşbu rang turli tizim xabarlari uçun işlatiladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:236
+#, kde-format
+msgid "&Indentation"
+msgstr "&Çekiniş (abzats)"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:236
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:237
+#, kde-format
+msgid ""
+"When a line is too long, part of it will be moved to the next line. Indentatio"
+"n says how many spaces will be put to the beginning of the continued line."
+msgstr "Satr juda uzun bölganda, uning bir qismi keyingi satrga ötkaziladi. Çekiniş davom etgan satr boşiga neçta böşliq qöyilişini belgilaydi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:241
+#, kde-format
+msgid "&History buffer size"
+msgstr "&Tarix buferi ölçami"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:241
+#, kde-format
+msgid ""
+"Size of output scroll-back buffer. Please note that this setting will only aff"
+"ect new connections, existing ones will keep their history setting."
+msgstr "Çiqişni orqaga aylantiriş buferi ölçami. E’tibor bering, bu sozlama faqat yangi ulanişlarga ta’sir qiladi, mavjudlari öz tarix sozlamasini saqlab qoladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:244
+#, kde-format
+msgid "lines"
+msgstr "satr"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:247
+#, kde-format
+msgid "Enable co&mmand echo"
+msgstr "&Buyruq aks-sadosini yoqiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:248
+#, kde-format
+msgid ""
+"Enables displaying of commands in the console.<p><b>Please note:</b> This will"
+" also disable command echo in session transcript."
+msgstr "Konsolda buyruqlarni körsatişni yoqadi.<p><b>E’tibor bering:</b> Bu seans yozuvida ham buyruq aks-sadosini öçiradi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:251
+#, kde-format
+msgid "Enable s&ystem messages"
+msgstr "&Tizim xabarlarini yoqiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:252
+#, kde-format
+msgid "Enables displaying of system messages in the console."
+msgstr "Konsolda tizim xabarlarini körsatişni yoqadi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:255
+#, kde-format
+msgid "Enable b&linking"
+msgstr "&Miltillaşni yoqiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:256
+#, kde-format
+msgid "Enables support for blinking. Currently not supported."
+msgstr "Miltillaşni qöllab-quvvatlaşni yoqadi. Hozirça qöllab-quvvatlanmaydi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:272
+#, kde-format
+msgid "&Server output"
+msgstr "&Server çiqişi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:275 kmuddy/dialogs/dlgappsettings.cpp:285
+#: kmuddy/dialogs/dlgappsettings.cpp:295
+#, kde-format
+msgid "Choose..."
+msgstr "Tanlaş..."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:278
+#, kde-format
+msgid "Here you can select a font that will be used for main display."
+msgstr "Bu yerda asosiy ekran uçun işlatiladigan şriftni tanlaşingiz mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:282
+#, kde-format
+msgid "&Input line"
+msgstr "&Kiriş satri"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:288
+#, kde-format
+msgid "Here you can select a font that will be used for the input line."
+msgstr "Bu yerda kiriş satri uçun işlatiladigan şriftni tanlaşingiz mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:292
+#, kde-format
+msgid "&Multi-line input"
+msgstr "&Köp satrli kiriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:298
+#, kde-format
+msgid ""
+"Here you can select a font that will be used for the multi-line input window."
+msgstr "Bu yerda köp satrli kiriş oynasi uçun işlatiladigan şriftni tanlaşingiz mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:317
+#, kde-format
+msgid "&Keep sent text"
+msgstr "Yuborilgan matnni &saqlab qoliş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:318
+#, kde-format
+msgid ""
+"If you enable this option, commands will remain in the input line after you se"
+"nd them (by pressing ENTER); otherwise it will be cleared."
+msgstr "Agar bu parametrni yoqsangiz, buyruqlar yuborilgandan keyin (ENTER tugmasini bosib) kiriş satrida qoladi; aks holda u tozalanadi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:321
+#, kde-format
+msgid "&Select kept text after it's sent"
+msgstr "Yuborilgandan keyin saqlangan matnni &tanlaş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:322
+#, kde-format
+msgid ""
+"If you enable this option, entered command will be selected. This allows you t"
+"o immediately type another command without deleting the old one and still be a"
+"ble to reuse previous command easily."
+msgstr "Agar bu parametrni yoqsangiz, kiritilgan buyruq tanlanadi. Bu eskisini öçirmasdan darhol boşqa buyruq yoziş va avvalgi buyruqni oson qayta işlatiş imkonini beradi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:327
+#, kde-format
+msgid "&Cursor keys browse history"
+msgstr "&Kursor tugmalari tarixni körişi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:328
+#, kde-format
+msgid ""
+"If you enable this option, you will be able to choose previously entered comma"
+"nds with Up and Down keys."
+msgstr "Agar bu parametrni yoqsangiz, avval kiritilgan buyruqlarni Yuqori va Past tugmalari bilan tanlaşingiz mumkin böladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:330
+#, kde-format
+msgid "Telnet-style &paste"
+msgstr "Telnet uslubida &qöyiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:331
+#, kde-format
+msgid ""
+"Enables telnet-style pasting, i.e. if multi-line text is pasted, all lines but"
+" the last are sent as commands immediately."
+msgstr "Telnet uslubida qöyişni yoqadi, ya’ni köp satrli matn qöyilsa, oxirgisidan taşqari barça satrlar darhol buyruq sifatida yuboriladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:334
+#, kde-format
+msgid "T&rim spaces"
+msgstr "Böşliqlarni &qirqiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:335
+#, kde-format
+msgid ""
+"Enables trimming of spaces from commands. Note that with this option disabled,"
+" you should avoid including spaces when typing multiple commands on one line, "
+"or you will encounter problems with special sequences not being detected prope"
+"rly."
+msgstr "Buyruqlardan böşliqlarni qirqişni yoqadi. E’tibor bering, bu parametr öçirilganda bir satrda bir neçta buyruq yozişda böşliqlardan saqlanişingiz kerak, aks holda maxsus ketma-ketliklar töğri aniqlanmasligi mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:340
+#, kde-format
+msgid "Enable &auto-completion"
+msgstr "&Avto-töldirişni yoqiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:341
+#, kde-format
+msgid ""
+"Auto-completion is a feature that offers you possible completions for commands"
+", as you type them. It can also finish the command for you."
+msgstr "Avto-töldiriş — buyruqlarni yozayotganingizda ular uçun mumkin bölgan davomlarini taklif qiluvçi funksiya. U buyruqni sizning örningizga tugallab qöyişi ham mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:349
+#, kde-format
+msgid "T&ype of auto-completion"
+msgstr "Avto-töldiriş &turi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:351
+#, kde-format
+msgid "Auto-fill"
+msgstr "Avto-töldiriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:352
+#, kde-format
+msgid "Shortest-match auto-fill"
+msgstr "Eng qisqa moslikda avto-töldiriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:353
+#, kde-format
+msgid "Popup list-box"
+msgstr "Qalqib çiquvçi röyxat"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:357
+#, kde-format
+msgid "&Background color"
+msgstr "&Orqa fon rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:360
+#, kde-format
+msgid "Background color of the input line"
+msgstr "Kiriş satrining orqa fon rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:362
+#, kde-format
+msgid "&Text color"
+msgstr "&Matn rangi"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:365
+#, kde-format
+msgid "Color of text that you type in the input line."
+msgstr "Kiriş satriga yozadigan matningiz rangi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:381
+#, kde-format
+msgid "S&wap ENTER and CTRL+ENTER for multi-line"
+msgstr "Köp satrli rejim uçun ENTER va CTRL+ENTER ni &almaştiriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:382
+#, kde-format
+msgid ""
+"When turned off, CTRL+ENTER will insert another line in the multi-line input l"
+"ine, and ENTER will send commands to the server. If turned on, then the behavi"
+"our of these keys gets swapped."
+msgstr "Öçirilganda CTRL+ENTER köp satrli kirişda yangi satr qöşadi, ENTER esa serverga buyruqlarni yuboradi. Yoqilganda esa uşbu tugmalarning vazifasi almaşadi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:400
+#, kde-format
+msgid "Dark colors"
+msgstr "Töq ranglar"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:401
+#, kde-format
+msgid "Bright colors"
+msgstr "Yorqin ranglar"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:427
+#, kde-format
+msgid "&Command separator string"
+msgstr "&Buyruq ajratuvçi satr"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:430
+#, kde-format
+msgid ""
+"You can enter multiple commands at once, they will get executed together. Here"
+" you can enter string that can be used to separate individual commands."
+msgstr "Bir vaqtda bir neçta buyruq kiritişingiz mumkin, ular birgalikda bajariladi. Bu yerda alohida buyruqlarni ajratiş uçun işlatiladigan satrni kiritişingiz mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:434
+#, kde-format
+msgid "&Speed-walk string"
+msgstr "&Tez yuriş (speed-walk) satri"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:437
+#, kde-format
+msgid ""
+"If you start a command with this string, the command will be interpreted as sp"
+"eed-walking. Every character is treated as one command: n, s, w, e, j(=ne), k("
+"=se), l(=sw), m(=nw), u, d.<p>Commands that will be sent for each direction ca"
+"n be set up in <i>MUD preferences</i> (<b>profile-based</b> connections only)."
+msgstr "Agar buyruqni şu satr bilan boşlasangiz, u tez yuriş sifatida talqin qilinadi. Har bir belgi bitta buyruq sifatida qaraladi: n, s, w, e, j(=ne), k(=se), l(=sw), m(=nw), u, d.<p>Har bir yönaliş uçun yuboriladigan buyruqlarni <i>MUD sozlamalari</i>da (faqat <b>profilga asoslangan</b> ulanişlar uçun) sozlaş mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:443
+#, kde-format
+msgid "S&peed-walk even if empty"
+msgstr "Böş bölsa ham &tez yuriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:444
+#, kde-format
+msgid ""
+"Enabling this will cause KMuddy to expand speed-walk strings even if no speed-"
+"walk string has been given. This allows faster speed-walking, but keep in mind"
+" that EVERY command that consists only of valid speed-walk characters (news, f"
+"or example) will be treated as speed-walking. To avoid this, you'll have to ty"
+"pe at least one character in upper-case."
+msgstr "Buni yoqiş KMuddy ning tez yuriş satri berilmagan bölsa ham tez yuriş satrlarini kengaytirişiga olib keladi. Bu tezroq harakatlaniş imkonini beradi, lekin yodda tutingki, faqat yaroqli tez yuriş belgilaridan iborat HAR QANDAY buyruq (masalan, news) tez yuriş deb qaraladi. Bundan qoçiş uçun kamida bitta harfni boş harfda yozişingiz kerak böladi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:451
+#, kde-format
+msgid "Macro-ca&ll string"
+msgstr "Makro-&çaqiriş satri"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:454
+#, kde-format
+msgid ""
+"If you start a command with this string, the command will be interpreted as a "
+"macro-call.<br>Syntax is &lt;this string&gt; &lt;command&gt; [parameters]  (/e"
+"xec calls external scripts)"
+msgstr "Agar buyruqni şu satr bilan boşlasangiz, u makro-çaqiriş sifatida talqin qilinadi.<br>Sintaksis: &lt;uşbu satr&gt; &lt;buyruq&gt; [parametrlar] (/exec taşqi skriptlarni çaqiradi)"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:459
+#, kde-format
+msgid "&Repeater string"
+msgstr "&Takrorlovçi satr"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:462
+#, kde-format
+msgid ""
+"Allows you to repeat some command. For example, typing <i>#10 say hello</i> se"
+"nds that command 10 times. <br>Note that this also works with aliases and macr"
+"o execution.<br>Repeater and number may be separated by a space (spaces)."
+msgstr "Biror buyruqni takrorlaş imkonini beradi. Masalan, <i>#10 say hello</i> deb yoziş uşbu buyruqni 10 marta yuboradi. <br>E’tibor bering, bu taxalluslar va makro bajarilişi bilan ham işlaydi.<br>Takrorlovçi va raqam böşliq(lar) bilan ajratilişi mumkin."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:468
+#, kde-format
+msgid "&Focus string"
+msgstr "&Fokus satri"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:471
+#, kde-format
+msgid ""
+"If a command is started with this string, the command will be interpreted as a"
+" command-focus-call. This will allow you to send commands to other connected c"
+"haracters.<br>Syntax is &lt;this string&gt; &lt;focus tab&gt; &lt;this string&"
+"gt; &lt;command&gt;"
+msgstr "Agar buyruq şu satr bilan boşlansa, u fokus-buyruq çaqirişi sifatida talqin qilinadi. Bu boşqa ulangan personajlarga buyruqlar yuboriş imkonini beradi.<br>Sintaksis: &lt;uşbu satr&gt; &lt;fokus vkladkasi&gt; &lt;uşbu satr&gt; &lt;buyruq&gt;"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:477
+#, kde-format
+msgid "Send &as-is"
+msgstr "&Özgarişsiz yuboriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:480
+#, kde-format
+msgid ""
+"If a command is started with this string, it will be sent as-is, without any p"
+"arsing. This string will be removed first."
+msgstr "Agar buyruq şu satr bilan boşlansa, u heç qanday tahlilsiz, öz holiça yuboriladi. Avval uşbu satr olib taşlanadi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:484
+#, kde-format
+msgid "&Expand backslashes"
+msgstr "Teskari qiya çiziqlarni &kengaytiriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:485
+#, kde-format
+msgid ""
+"This will enable backslash expansion, that is: \\n is end-of-line, \\t is "
+"TAB, \\\\ is \\, \\<anything else> means <anything else>."
+msgstr ""
+"Bu teskari qiyşiq çiziqni yoyişni yoqadi, ya'ni: \\n satr oxiri, \\t TAB, "
+"\\\\ esa \\, \\<boşqa har qanday belgi> <boşqa har qanday belgi> ni anglatadi."
+
+#: kmuddy/dialogs/dlgappsettings.cpp:509
+#, kde-format
+msgid "&Enable sounds globally"
+msgstr "Tovuşlarni &global yoqiş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:510
+#, kde-format
+msgid ""
+"<qt>Enable playing sounds for all connections.\n"
+"Note that you can override this setting in MUD Preferences dialog.\n"
+"Also note that this will only work if your MUD supports <b>MSP</b> (MUD Sound "
+"Protocol).</qt>"
+msgstr ""
+"<qt>Barça ulanişlar uçun tovuşlarni ijro etişni yoqiş.\n"
+"E’tibor bering, uşbu sozlamani MUD sozlamalari oynasida bekor qilişingiz mumkin.\n"
+"Şuningdek, bu faqat MUD ingiz <b>MSP</b> (MUD Sound Protocol) ni qöllab-quvvatlasa işlaydi.</qt>"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:514
+#, kde-format
+msgid "Allow &downloading sounds"
+msgstr "Tovuşlarni &yuklab olişga ruxsat beriş"
+
+#: kmuddy/dialogs/dlgappsettings.cpp:516
+#, kde-format
+msgid ""
+"MSP version 0.3 supports downloading of sound files directly from the web or F"
+"TP. You can enable this functionality here. Note that every sound will only be"
+" downloaded once. The downloaded files are stored in your homedir in directory"
+"\n"
+msgstr ""
+"MSP 0.3 versiyasi tovuş fayllarini töğridan-töğri veb yoki FTP dan yuklab olişni qöllab-quvvatlaydi. Bu funksiyani şu yerda yoqişingiz mumkin. E’tibor bering, har bir tovuş faqat bir marta yuklab olinadi. Yuklab olingan fayllar uy jildingizdagi quyidagi jildda saqlanadi:\n"
+""
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkBold)
+#: kmuddy/dialogs/dlgappsettings.cpp:707 kmuddy/dialogs/dlgappsettings.cpp:718
+#: kmuddy/dialogs/dlgappsettings.cpp:729 kmuddy/dialogs/dlgappsettings.cpp:738
+#: kmuddy/dialogs/dlgappsettings.cpp:747 kmuddy/dialogs/dlgappsettings.cpp:756
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:95
+#, kde-format
+msgid "Bold"
+msgstr "Qalin (Bold)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkItalic)
+#: kmuddy/dialogs/dlgappsettings.cpp:708 kmuddy/dialogs/dlgappsettings.cpp:719
+#: kmuddy/dialogs/dlgappsettings.cpp:730 kmuddy/dialogs/dlgappsettings.cpp:739
+#: kmuddy/dialogs/dlgappsettings.cpp:748 kmuddy/dialogs/dlgappsettings.cpp:757
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:102
+#, kde-format
+msgid "Italic"
+msgstr "Kursiv (Italic)"
+
+#: kmuddy/dialogs/dlgconnect.cpp:40
+#, kde-format
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:57
+#, kde-format
+msgid ""
+"This list shows currently defined profiles.<p><b>Profiles</b> allow you to spe"
+"ed up connecting to your MUD, as well as to use more advanced features like <i"
+">aliases</i> or <i>triggers</i>."
+msgstr "Bu röyxat hozirda belgilangan profillarni körsatadi.<p><b>Profillar</b> MUD ga ulanişni tezlaştiriş hamda <i>taxalluslar</i> yoki <i>triggerlar</i> kabi ilgör imkoniyatlardan foydalaniş imkonini beradi."
+
+#: kmuddy/dialogs/dlgconnect.cpp:64
+#, kde-format
+msgid "&New profile"
+msgstr "&Yangi profil"
+
+#: kmuddy/dialogs/dlgconnect.cpp:65
+#, kde-format
+msgid "&Modify profile"
+msgstr "Profilni &özgartiriş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:66
+#, kde-format
+msgid "&Delete profile"
+msgstr "Profilni &öçiriş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:67
+#, kde-format
+msgid "&Duplicate profile"
+msgstr "Profilni &nusxalaş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:73
+#, kde-format
+msgid "Do not &send login sequence"
+msgstr "Kiriş ketma-ketligini &yubormaslik"
+
+#: kmuddy/dialogs/dlgconnect.cpp:74
+#, kde-format
+msgid ""
+"Login sequence won't be sent for this connect. Useful when you're creating a n"
+"ew character and you want to use QuickConnect for some reason."
+msgstr "Uşbu ulaniş uçun kiriş ketma-ketligi yuborilmaydi. Yangi personaj yaratayotganingizda va biror sababga köra TezkorUlanişdan foydalanmoqçi bölganingizda foydali."
+
+#: kmuddy/dialogs/dlgconnect.cpp:79
+#, kde-format
+msgid "&Offline editing"
+msgstr "&Oflayn tahrirlaş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:80
+#, kde-format
+msgid "This allows offline editing of profiles."
+msgstr "Bu profillarni oflayn rejimda tahrirlaş imkonini beradi."
+
+#: kmuddy/dialogs/dlgconnect.cpp:86 kmuddy/dialogs/dlgquickconnect.cpp:55
+#, kde-format
+msgid "&Connect"
+msgstr "&Ulaniş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:87 kmuddy/dialogs/dlgquickconnect.cpp:56
+#, kde-format
+msgid "Establishes connection with specified parameters."
+msgstr "Körsatilgan parametrlar bilan ulanişni örnatadi."
+
+#: kmuddy/dialogs/dlgconnect.cpp:89
+#, kde-format
+msgid "C&lose"
+msgstr "&Yopiş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:90
+#, kde-format
+msgid "Closes this dialog box without connecting."
+msgstr "Ulanmasdan uşbu muloqot oynasini yopadi."
+
+#: kmuddy/dialogs/dlgconnect.cpp:235
+#, kde-format
+msgid ""
+"This profile cannot be deleted, because you have a connection open using this "
+"profile."
+msgstr "Uşbu profilni öçirib bölmaydi, çunki sizda şu profildan foydalanayotgan oçiq ulaniş mavjud."
+
+#: kmuddy/dialogs/dlgconnect.cpp:235
+#, kde-format
+msgid "Unable to delete"
+msgstr "Öçirib bölmadi"
+
+#: kmuddy/dialogs/dlgconnect.cpp:239
+#, kde-format
+msgid "Do you really want to delete profile %1?"
+msgstr "Haqiqatan ham %1 profilini öçirmoqçimisiz?"
+
+#: kmuddy/dialogs/dlgconnect.cpp:239
+#, kde-format
+msgid "Delete profile"
+msgstr "Profilni öçiriş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:255
+#, kde-format
+msgid "Duplicate Profile"
+msgstr "Profilni nusxalaş"
+
+#: kmuddy/dialogs/dlgconnect.cpp:255
+#, kde-format
+msgid "Please enter name for the duplicated profile"
+msgstr "Iltimos, nusxalangan profil uçun nom kiriting"
+
+#: kmuddy/dialogs/dlgconnect.cpp:257
+#, kde-format
+msgid ""
+"There was an error trying to duplicate the profile. Please ensure that you hav"
+"e write access to the profile directory."
+msgstr "Profilni nusxalaşga urinişda xatolik yuz berdi. Iltimos, profil jildiga yoziş huquqingiz borligiga işonç hosil qiling."
+
+#: kmuddy/dialogs/dlgconnect.cpp:257
+#, kde-format
+msgid "Unable to duplicate"
+msgstr "Nusxalab bölmadi"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:38
+#, kde-format
+msgid "Dump output buffer"
+msgstr "Çiqiş buferini saqlaş (dump)"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:44
+#, kde-format
+msgid "&Start at current position"
+msgstr "&Joriy örindan boşlaş"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:45
+#, kde-format
+msgid ""
+"When this is enabled, only the part of history buffer from currently displayed"
+" part up to the end of buffer will be dumped. Otherwise entire buffer will be "
+"dumped (default)."
+msgstr "Bu yoqilganda, tarix buferining faqat hozir körsatilayotgan qismidan bufer oxirigaça bölgan qismi saqlanadi. Aks holda butun bufer saqlanadi (standart)."
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:52 kmuddy/dialogs/dlgtranscript.cpp:86
+#, kde-format
+msgid "&File:"
+msgstr "&Fayl:"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:55 kmuddy/dialogs/dlgtranscript.cpp:89
+#, kde-format
+msgid "&Browse..."
+msgstr "&Köriş..."
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:65
+#, kde-format
+msgid "&Dump format:"
+msgstr "&Saqlaş formati:"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:67
+#, kde-format
+msgid "HTML"
+msgstr "HTML"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:68
+#, kde-format
+msgid "Plain text"
+msgstr "Oddiy matn"
+
+#: kmuddy/dialogs/dlgdumpbuffer.cpp:69
+#, kde-format
+msgid "Text with ANSI colors"
+msgstr "ANSI rangli matn"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:38 kmuddy/dialogs/dlgeditprofile.cpp:180
+#: kmuddy/dialogs/dlgeditprofile.cpp:185
+#, kde-format
+msgid "Edit profile"
+msgstr "Profilni tahrirlaş"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:44
+#, kde-format
+msgid "Profile &name:"
+msgstr "Profil &nomi:"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:46
+#, kde-format
+msgid ""
+"Enter profile name here. You can enter any name, but it must be <b>unique</b>."
+msgstr "Bu yerga profil nomini kiriting. Istalgan nomni kiritişingiz mumkin, lekin u <b>noyob</b> bölişi kerak."
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:47
+#, kde-format
+msgid "&Server:"
+msgstr "&Server:"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:49
+#, kde-format
+msgid "Enter address of the server where your MUD is running."
+msgstr "MUD işlayotgan server manzilini kiriting."
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:50 kmuddy/dialogs/dlgquickconnect.cpp:40
+#, kde-format
+msgid "&Port:"
+msgstr "&Port:"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:54
+#, kde-format
+msgid "Enter port on which your MUD is running (usually some 4-digit number)."
+msgstr "MUD işlayotgan portni kiriting (odatda 4 xonali raqam)."
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:55
+#, kde-format
+msgid "&Login name:"
+msgstr "&Login nomi:"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:57
+#, kde-format
+msgid ""
+"Enter your login name on the MUD here.<p><i>This setting is optional.</i>"
+msgstr "Bu yerga MUD dagi login nomingizni kiriting.<p><i>Uşbu sozlama ixtiyoriy.</i>"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:58
+#, kde-format
+msgid "Pass&word:"
+msgstr "&Parol:"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:61
+#, kde-format
+msgid "Enter your password on the MUD here.<p><i>This setting is optional.</i>"
+msgstr "Bu yerga MUD dagi parolingizni kiriting.<p><i>Uşbu sozlama ixtiyoriy.</i>"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:62
+#, kde-format
+msgctxt "Commands sent after connection is established"
+msgid "&Connect sequence"
+msgstr "&Ulaniş ketma-ketligi"
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:66
+#, kde-format
+msgid ""
+"Commands to be sent to the MUD after logging in.<br><b>$name</b> expands to us"
+"ername.<br><b>$password</b> expands to your password.<p><b>Important:</b> thes"
+"e commands are sent exactly as you type them, with leading/trailing spaces rem"
+"oved. No aliases, no macros, no speed-walk. Also note that empty lines will al"
+"so be sent, including the very last line."
+msgstr "Tizimga kirgandan keyin MUD ga yuboriladigan buyruqlar.<br><b>$name</b> foydalanuvçi nomiga aylanadi.<br><b>$password</b> parolingizga aylanadi.<p><b>Muhim:</b> bu buyruqlar boşidagi/oxiridagi böşliqlar olib taşlangan holda xuddi yozganingizdek yuboriladi. Taxalluslar, makrolar, tez yuriş işlamaydi. Şuningdek, böş satrlar ham (eng oxirgi satrni ham qöşib) yuborilişini unutmang."
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:180
+#, kde-format
+msgid "Profile name cannot be empty."
+msgstr "Profil nomi böş bölişi mumkin emas."
+
+#: kmuddy/dialogs/dlgeditprofile.cpp:185
+#, kde-format
+msgid "Profile name cannot contain '/' character."
+msgstr "Profil nomida '/' belgisi bölişi mumkin emas."
+
+#: kmuddy/dialogs/dlggrabkey.cpp:34
+#, kde-format
+msgid "Keygrabber"
+msgstr "Tugma tutgiç"
+
+#: kmuddy/dialogs/dlggrabkey.cpp:37
+#, kde-format
+msgid "Press the desired shortcut..."
+msgstr "Kerakli tugmalar birikmasini bosing..."
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:37
+#, kde-format
+msgid "Import profile"
+msgstr "Profilni import qiliş"
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:37
+#, kde-format
+msgid "Export profile"
+msgstr "Profilni eksport qiliş"
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:41
+#, kde-format
+msgid "&Profile name"
+msgstr "&Profil nomi"
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:54
+#, kde-format
+msgid "&Import from"
+msgstr "&Import manbai"
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:55
+#, kde-format
+msgid "&Export to"
+msgstr "&Eksport manzili"
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:58
+#: kmuddy/dialogs/dlgprofilesettings.cpp:154
+#: kmuddy/dialogs/dlgprofilesettings.cpp:161
+#: kmuddy/dialogs/dlgprofilesettings.cpp:168
+#: plugins/scripting/cscripteditor.cpp:72
+#: plugins/scripting/cscripteditor.cpp:81
+#, kde-format
+msgid "Browse..."
+msgstr "Tanlaş..."
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:91
+#, kde-format
+msgid ""
+"I am sorry, but import and export is currently disabled. The functionality sho"
+"uld be re-enabled before the final release."
+msgstr "Keçirasiz, hozirda import va eksport öçirilgan. Bu funksiya yakuniy çiqarişdan oldin qayta yoqilişi kerak."
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:131
+#, kde-format
+msgid "Choose file with profile"
+msgstr "Profilli faylni tanlang"
+
+#: kmuddy/dialogs/dlgimportexportprofile.cpp:137
+#, kde-format
+msgid "Enter target file"
+msgstr "Maqsadli faylni kiriting"
+
+#: kmuddy/dialogs/dlgmultiline.cpp:33
+#, kde-format
+msgid "Multi-line input"
+msgstr "Köp satrli kiriş"
+
+#: kmuddy/dialogs/dlgmultiline.cpp:45
+#, kde-format
+msgid ""
+"Enter commands that are to be sent to the MUD. Each line represents one comman"
+"d."
+msgstr "MUD ga yuboriladigan buyruqlarni kiriting. Har bir satr bitta buyruqni bildiradi."
+
+#: kmuddy/dialogs/dlgmultiline.cpp:56
+#, kde-format
+msgid "&Prefix:"
+msgstr "&Prefiks:"
+
+#: kmuddy/dialogs/dlgmultiline.cpp:59
+#, kde-format
+msgid "&Suffix:"
+msgstr "&Suffiks:"
+
+#: kmuddy/dialogs/dlgmultiline.cpp:69
+#, kde-format
+msgid ""
+"Prefix and suffix may contain text, that will be added to the beginning (prefi"
+"x) or ending (suffix) of every line written to the multi-line editor."
+msgstr "Prefiks va suffiksda köp satrli muharrirga yozilgan har bir satrning boşiga (prefiks) yoki oxiriga (suffiks) qöşiladigan matn bölişi mumkin."
+
+#: kmuddy/dialogs/dlgmultiline.cpp:79
+#, kde-format
+msgid "&Send"
+msgstr "&Yuboriş"
+
+#: kmuddy/dialogs/dlgmultiline.cpp:80
+#, kde-format
+msgid "Sends current text to the MUD."
+msgstr "Joriy matnni MUD ga yuboradi."
+
+#: kmuddy/dialogs/dlgmultiline.cpp:81
+#, kde-format
+msgid ""
+"This will send all the commands you've entered to the MUD. If you've entered p"
+"refix and/or suffix, they will be added to the beginning and ending of each co"
+"mmand."
+msgstr "Bu siz kiritgan barça buyruqlarni MUD ga yuboradi. Agar prefiks va/yoki suffiks kiritgan bölsangiz, ular har bir buyruqning boşi va oxiriga qöşiladi."
+
+#: kmuddy/dialogs/dlgmultiline.cpp:84
+#, kde-format
+msgid "&Clear"
+msgstr "&Tozalaş"
+
+#: kmuddy/dialogs/dlgmultiline.cpp:85
+#, kde-format
+msgid "Clears window contents."
+msgstr "Oyna tarkibini tozalaydi."
+
+#: kmuddy/dialogs/dlgmxpconsole.cpp:48
+#, kde-format
+msgid "MXP Console"
+msgstr "MXP konsoli"
+
+#: kmuddy/dialogs/dlgobjects.cpp:64
+#, kde-format
+msgid "Object Manager"
+msgstr "Obyektlar boşqaruvçisi"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblUpLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblUpShort)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcUp)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestUp)
+#: kmuddy/dialogs/dlgobjects.cpp:90 plugins/mapper/dialogs/dlgmapdirectionsbase.ui:111
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:256
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:168
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:542
+#, kde-format
+msgid "Up"
+msgstr "Yuqoriga"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblDownLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblDownShort)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcDown)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestDown)
+#: kmuddy/dialogs/dlgobjects.cpp:94 plugins/mapper/dialogs/dlgmapdirectionsbase.ui:121
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:266
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:102
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:356
+#, kde-format
+msgid "Down"
+msgstr "Pastga"
+
+#: kmuddy/dialogs/dlgobjects.cpp:98
+#, kde-format
+msgid "Left"
+msgstr "Çapga"
+
+#: kmuddy/dialogs/dlgobjects.cpp:102
+#, kde-format
+msgid "Right"
+msgstr "Öngga"
+
+#: kmuddy/dialogs/dlgoutputwindow.cpp:33
+#, kde-format
+msgid "Output window"
+msgstr "Çiqiş oynasi"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:43
+#, kde-format
+msgid "MUD preferences"
+msgstr "MUD sozlamalari"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:50
+#, kde-format
+msgid "Connection"
+msgstr "Ulaniş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabCommands)
+#: kmuddy/dialogs/dlgprofilesettings.cpp:53
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:641
+#, kde-format
+msgid "Commands"
+msgstr "Buyruqlar"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:56
+#, kde-format
+msgid "Folders"
+msgstr "Jildlar"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:59
+#, kde-format
+msgid "Sound"
+msgstr "Tovuş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:63
+#, kde-format
+msgid "MXP"
+msgstr "MXP"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:69
+#, kde-format
+msgid "&Use colorized output (if available)"
+msgstr "&Rangli çiqişdan foydalaniş (agar mavjud bölsa)"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:70
+#, kde-format
+msgid "&Do not allow more than 100 repeated commands"
+msgstr "100 tadan ortiq takrorlangan buyruqlarga &ruxsat bermaslik"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:76
+#, kde-format
+msgid "Enable telnet &negotiation on startup"
+msgstr "Işga tüşganda telnet &kelişuvini yoqiş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:77
+#, kde-format
+msgid ""
+"Enables telnet negotiation for some option. Disabling it may resolve problems "
+"with some servers that do not understand these."
+msgstr "Ba’zi parametrlar uçun telnet kelişuvini yoqadi. Uni öçiriş buni tüşunmaydigan ba’zi serverlar bilan muammolarni hal qilişi mumkin."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:81
+#, kde-format
+msgid "&Encoding:"
+msgstr "&Kodirovka:"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:84
+#, kde-format
+msgid ""
+"Lets you pick the output character encoding used by the server. This usually o"
+"nly needs to be set for non-English servers."
+msgstr "Server işlatadigan çiqiş belgilar kodirovkasini tanlaş imkonini beradi. Odatda buni faqat ingliz tilida bölmağan serverlar uçun sozlaş kerak."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:90
+#, kde-format
+msgid "&Auto-append newlines after prompt"
+msgstr "Taklifdan söng yangi satrni &avto-qöşiş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:91
+#, kde-format
+msgid ""
+"Enables adding linefeeds after GA-terminated prompts to have properly aligned "
+"output."
+msgstr "Çiqişni töğri tekislaş uçun GA bilan tugaydigan takliflardan keyin yangi satr qöşişni yoqadi."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:94
+#, kde-format
+msgid "&Show prompt in a separate field"
+msgstr "Taklifni &alohida maydonda körsatiş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:98
+#, kde-format
+msgid "Show prompt in the s&tatus bar"
+msgstr "Taklifni &holat satrida körsatiş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:101
+#, kde-format
+msgid "Show prompt in the &console"
+msgstr "Taklifni &konsolda körsatiş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:104
+#, kde-format
+msgid "Start advanced transcript when session starts"
+msgstr "Seans boşlanganda kengaytirilgan yozuvni boşlaş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:126
+#, kde-format
+msgid "&North"
+msgstr "&Şimol"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:126
+#, kde-format
+msgid "No&rtheast"
+msgstr "Şimoli-&şarq"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:126
+#, kde-format
+msgid "&East"
+msgstr "Şa&rq"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:127
+#, kde-format
+msgid "So&utheast"
+msgstr "Janubi-&şarq"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:127
+#, kde-format
+msgid "&South"
+msgstr "&Janub"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:127
+#, kde-format
+msgid "Sou&thwest"
+msgstr "Janubi-&ğarb"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:128
+#, kde-format
+msgid "&West"
+msgstr "&Ğarb"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:128
+#, kde-format
+msgid "Nort&hwest"
+msgstr "Şimoli-&ğarb"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:128
+#, kde-format
+msgid "&Up"
+msgstr "&Yuqoriga"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:128
+#, kde-format
+msgid "&Down"
+msgstr "&Pastga"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:129
+#, kde-format
+msgid ""
+"This is a movement command. It is used by speed-walking and will also be used "
+"by the auto-mapper."
+msgstr "Bu harakat buyruği. U tez yurişda işlatiladi va avtomatik xarita tuzuvçi tomonidan ham işlatiladi."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:151
+#, kde-format
+msgid "External &scripts directory"
+msgstr "Taşqi &skriptlar jildi"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:155
+#, kde-format
+msgid "Default directory where we will look for scripts."
+msgstr "Skriptlar qidiriladigan standart jild."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:158
+#: plugins/scripting/cscripteditor.cpp:78
+#, kde-format
+msgid "&Working directory"
+msgstr "&Işçi jild"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:162
+#, kde-format
+msgid ""
+"Default working directory for your scripts. Making this the same as above is u"
+"sually a good choice."
+msgstr "Skriptlaringiz uçun standart işçi jild. Uni yuqoridagi bilan bir xil qiliş odatda yaxşi tanlovdir."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:165
+#, kde-format
+msgid "&Transcripts directory"
+msgstr "&Yozuvlar jildi"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:169
+#, kde-format
+msgid "Directory where session transcripts will be saved by default."
+msgstr "Seans yozuvlari standart holatda saqlanadigan jild."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:190
+#, kde-format
+msgid "&Enable sounds for this profile"
+msgstr "Uşbu profil uçun &tovuşlarni yoqiş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:191
+#, kde-format
+msgid ""
+"Enable playing sounds with this profile.\n"
+"Note that this will only work if you enable sounds in global preferences.\n"
+"Also note that this will only work if your MUD supports <b>MSP</b> (MUD Sound "
+"Protocol)."
+msgstr ""
+"Uşbu profil bilan tovuşlarni ijro etişni yoqiş.\n"
+"E’tibor bering, bu faqat umumiy sozlamalarda tovuşlarni yoqsangiz işlaydi.\n"
+"Şuningdek, bu faqat MUD ingiz <b>MSP</b> (MUD Sound Protocol) ni qöllab-quvvatlasa işlaydi."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:196
+#, kde-format
+msgid "Only enable these if you need them:"
+msgstr "Bularni faqat kerak bölsa yoqing:"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:197
+#, kde-format
+msgid "&Use MSP even if not negotiated"
+msgstr "Kelişilmagan bölsa ham &MSP dan foydalaniş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:198
+#, kde-format
+msgid ""
+"When this option is enabled, KMuddy will interpret MSP sequences all the time,"
+" even if no negotiation took place. Useful for MUDs that don't support telnet "
+"negotiation of MSP.\n"
+"But beware - only turn this on if your MUD really supports MSP to prevent othe"
+"r players from sending malicious MSP sequences, if you allow downloading of so"
+"unds."
+msgstr ""
+"Bu parametr yoqilganda, KMuddy heç qanday kelişuv bölmağan bölsa ham doimo MSP ketma-ketliklarini talqin qiladi. MSP ning telnet kelişuvini qöllab-quvvatlamaydigan MUD lar uçun foydali.\n"
+"Ammo ehtiyot böling — agar tovuşlarni yuklab olişga ruxsat bersangiz, boşqa öyinçilar zararli MSP ketma-ketliklarini yuborişining oldini oliş uçun buni faqat MUD ingiz haqiqatan ham MSP ni qöllab-quvvatlasa yoqing."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:204
+#, kde-format
+msgid "Allow &mid-line MSP sequences"
+msgstr "Satr &örtasidagi MSP ketma-ketliklariga ruxsat beriş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:205
+#, kde-format
+msgid ""
+"Mid-line MSP sequences are a zMUD's extension to the MSP spec that some MUDs s"
+"eem to be using. You can enable support for this feature here, but ensure that"
+" other players cannot say/tell/whatever these sequences, or disable downloadin"
+"g support; otherwise players could instruct your client to download any file o"
+"n the net..."
+msgstr "Satr örtasidagi MSP ketma-ketliklari — bu ba’zi MUD lar işlatadigan zMUD ning MSP spetsifikatsiyasiga kengaytmasi. Uşbu imkoniyatni şu yerda yoqişingiz mumkin, lekin boşqa öyinçilar bu ketma-ketliklarni yubora olmasligiga işonç hosil qiling yoki yuklab olişni öçiring; aks holda öyinçilar mijozingizga tarmoqdagi istalgan faylni yuklab olişni buyurişi mumkin..."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:221
+#, kde-format
+msgid "&Use MXP"
+msgstr "&MXP dan foydalaniş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:224
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:225
+#, kde-format
+msgid "If negotiated"
+msgstr "Kelişilgan bölsa"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:226
+#, kde-format
+msgid "Auto-detect"
+msgstr "Avtomatik aniqlaş"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:227
+#, kde-format
+msgid "Always on"
+msgstr "Har doim yokik"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:228
+#, kde-format
+msgid ""
+"<qt><p>Here you can choose when will MXP be used.</p><ul><li><b>Never</b> MXP "
+"tags will never be parsed</li><li><b>If negotiated</b> MXP support will depend"
+" on successful telnet negotiation.</li><li><b>Auto-detect</b> MXP support will"
+" be auto-detected.</li><li><b>Always on</b> KMuddy will always look for MXP se"
+"quences.</li></ul></qt>"
+msgstr "<qt><p>Bu yerda MXP qaçon işlatilişini tanlaşingiz mumkin.</p><ul><li><b>Heç qaçon</b> — MXP teglari heç qaçon tahlil qilinmaydi</li><li><b>Kelişilgan bölsa</b> — MXP qöllab-quvvatlaşi muvaffaqiyatli telnet kelişuviga boğliq böladi.</li><li><b>Avtomatik aniqlaş</b> — MXP qöllab-quvvatlaşi avtomatik aniqlanadi.</li><li><b>Doimo yoqilgan</b> — KMuddy har doim MXP ketma-ketliklarini qidiradi.</li></ul></qt>"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:234
+#, kde-format
+msgid "MXP &variable prefix"
+msgstr "MXP &özgaruvçisi prefiksi"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:237
+#, kde-format
+msgid ""
+"Prefix prepended to each MXP variable from the server. Note that changing the "
+"prefix won't affect existing variables with old prefix."
+msgstr "Serverdan keladigan har bir MXP özgaruvçisi oldiga qöşiladigan prefiks. E’tibor bering, prefiksni özgartiriş eski prefiksli mavjud özgaruvçilarga ta’sir qilmaydi."
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:397
+#, kde-format
+msgid "Choose default script location"
+msgstr "Standart skript joylaşuvini tanlang"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:402
+#, kde-format
+msgid "Choose default script working directory"
+msgstr "Standart skript işçi jildini tanlang"
+
+#: kmuddy/dialogs/dlgprofilesettings.cpp:407
+#, kde-format
+msgid "Choose default transcript directory"
+msgstr "Standart yozuv jildini tanlang"
+
+#: kmuddy/dialogs/dlgquickconnect.cpp:33
+#, kde-format
+msgid "Quick Connect"
+msgstr "Tezkor ulaniş"
+
+#: kmuddy/dialogs/dlgquickconnect.cpp:38
+#, kde-format
+msgid "&Host:"
+msgstr "&Xost:"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:41
+#, kde-format
+msgid "Connection statistics"
+msgstr "Ulaniş statistikasi"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:50
+#, kde-format
+msgid "&Statistics, updated every second:"
+msgstr "Har soniyada yangilanadigan &statistika:"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:53
+#, kde-format
+msgid "Counter"
+msgstr "Hisoblagiç"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:118
+#, kde-format
+msgid "Using MCCP"
+msgstr "MCCP işlatilmoqda"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:119 kmuddy/dialogs/dlgstatistics.cpp:123
+#: kmuddy/dialogs/dlgstatistics.cpp:126
+#, kde-format
+msgid "Yes"
+msgstr "Ha"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:119 kmuddy/dialogs/dlgstatistics.cpp:123
+#: kmuddy/dialogs/dlgstatistics.cpp:126
+#, kde-format
+msgid "No"
+msgstr "Yöq"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:120
+#, kde-format
+msgid "MCCP version"
+msgstr "MCCP versiyasi"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:121
+#, kde-format
+msgid "N/A"
+msgstr "N/A"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:122
+#, kde-format
+msgid "Using MSP"
+msgstr "MSP işlatilmoqda"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:125
+#, kde-format
+msgid "Using MXP"
+msgstr "MXP işlatilmoqda"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:128
+#, kde-format
+msgid "Sent bytes"
+msgstr "Yuborilgan baytlar"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:130
+#, kde-format
+msgid "Sent commands"
+msgstr "Yuborilgan buyruqlar"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:132
+#, kde-format
+msgid "Received bytes"
+msgstr "Qabul qilingan baytlar"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:134
+#, kde-format
+msgid "... after decompression"
+msgstr "... dekompressiyadan söng"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:136
+#, kde-format
+msgid "Received lines"
+msgstr "Qabul qilingan satrlar"
+
+#: kmuddy/dialogs/dlgstatistics.cpp:138
+#, kde-format
+msgid "Connection time"
+msgstr "Ulaniş vaqti"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:38
+#, kde-format
+msgid "Session Transcript"
+msgstr "Seans yozuvi"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:45
+#, kde-format
+msgid "Basic"
+msgstr "Asosiy"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:46
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:54
+#, kde-format
+msgid "&Enable basic transcript"
+msgstr "&Oddiy yozuvni yoqiş"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:56
+#, kde-format
+msgid ""
+"Enables or disabled the session transcript. Note that session transcript is au"
+"tomatically disabled when you disconnect."
+msgstr "Seans yozuvini yoqadi yoki öçiradi. E’tibor bering, uzilganingizda seans yozuvi avtomatik ravişda öçiriladi."
+
+#: kmuddy/dialogs/dlgtranscript.cpp:60
+#, kde-format
+msgid "Transcript settings"
+msgstr "Yozuv sozlamalari"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:66 kmuddy/dialogs/dlgtranscript.cpp:121
+#, kde-format
+msgid "Transcript &format"
+msgstr "Yozuv &formati"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:75
+#, kde-format
+msgid "&Overwrite existing file"
+msgstr "Mavjud fayl ustidan &yoziş"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:76
+#, kde-format
+msgid ""
+"If you enable this option, existing transcript file will be overwritten. Other"
+"wise, new transcript will be appended to the end of an existing file (if it ex"
+"ists :))."
+msgstr "Agar bu parametrni yoqsangiz, mavjud yozuv fayli ustidan yoziladi. Aks holda, yangi yozuv mavjud fayl oxiriga qöşiladi (agar u mavjud bölsa :))."
+
+#: kmuddy/dialogs/dlgtranscript.cpp:79
+#, kde-format
+msgid "Include buffer &dump"
+msgstr "Bufer &dampini qöşiş"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:80
+#, kde-format
+msgid ""
+"This will cause KMuddy to add complete buffer dump to the beginning of the tra"
+"nscript file."
+msgstr "Bu KMuddy ning yozuv fayli boşiga töliq bufer dampini qöşişiga olib keladi."
+
+#: kmuddy/dialogs/dlgtranscript.cpp:109
+#, kde-format
+msgid "Enable &advanced transcript"
+msgstr "&Kengaytirilgan yozuvni yoqiş"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:110
+#, kde-format
+msgid ""
+"This will enable advanced transcript, which allows you to have transcript runn"
+"ing all the time, rotates it at midnight and so. Note that normal and advanced"
+" transcripts can both be running at the same time, if you want."
+msgstr "Bu yozuvni doimo işlab turişiga, yarim tunda yangilanişiga va hokazolarga imkon beruvçi kengaytirilgan yozuvni yoqadi. E’tibor bering, xohlasangiz oddiy va kengaytirilgan yozuvlar bir vaqtning özida işlaşi mumkin."
+
+#: kmuddy/dialogs/dlgtranscript.cpp:115
+#, kde-format
+msgid "Advanced transcript settings"
+msgstr "Kengaytirilgan yozuv sozlamalari"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:130
+#, kde-format
+msgid "&Rotate log at midnight every day"
+msgstr "Jurnalni har kuni yarim tunda &yangilaş"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:131
+#, kde-format
+msgid ""
+"This will cause KMuddy to rotate session transcript every day at midnight"
+msgstr "Bu KMuddy ning har kuni yarim tunda seans yozuvini yangilaşiga olib keladi"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:134
+#, kde-format
+msgid "Prepend lines with &timestamp"
+msgstr "Satrlar oldiga &vaqt tamğasini qöyiş"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:135
+#, kde-format
+msgid ""
+"This option will cause KMuddy to insert local timestamp in front of every line"
+" of logging"
+msgstr "Bu parametr KMuddy ning har bir jurnal satri oldiga mahalliy vaqt tamğasini qöyişiga olib keladi"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:141
+#, kde-format
+msgid "Log name format"
+msgstr "Jurnal nomi formati"
+
+#: kmuddy/dialogs/dlgtranscript.cpp:142
+#, kde-format
+msgid ""
+"Here you can specify log format. You can use the following options: $W - world"
+" name, $h - hour, $m - minute, $D - day, $M - month, $Y - year, and any combin"
+"ation of alpha-numeric characters."
+msgstr "Bu yerda jurnal formatini belgilaşingiz mumkin. Quyidagi parametrlardan foydalanişingiz mumkin: $W - dunyo nomi, $h - soat, $m - daqiqa, $D - kun, $M - oy, $Y - yil hamda harf-raqam belgilarining istalgan birikmasi."
+
+#: kmuddy/dialogs/dlgwindows.cpp:57
+#, kde-format
+msgid "&List of output windows"
+msgstr "Çiqiş oynalari &röyxati"
+
+#: kmuddy/dialogs/dlgwindows.cpp:64
+#, kde-format
+msgid "&Show"
+msgstr "&Körsatiş"
+
+#: kmuddy/dialogs/dlgwindows.cpp:65
+#, kde-format
+msgid "&Hide"
+msgstr "&Yaşiriş"
+
+#: kmuddy/dialogs/dlgwindows.cpp:66
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: kmuddy/kmuddy.cpp:240
+#, kde-format
+msgid "&Connect..."
+msgstr "&Ulaniş..."
+
+#: kmuddy/kmuddy.cpp:247
+#, kde-format
+msgid "&QuickConnect..."
+msgstr "&Tezkor ulaniş..."
+
+#: kmuddy/kmuddy.cpp:253
+#, kde-format
+msgid "&Disconnect"
+msgstr "&Uziliş"
+
+#: kmuddy/kmuddy.cpp:259
+#, kde-format
+msgid "&Reconnect"
+msgstr "&Qayta ulaniş"
+
+#: kmuddy/kmuddy.cpp:264
+#, kde-format
+msgid "Close &tab"
+msgstr "&Vkladkani yopiş"
+
+#: kmuddy/kmuddy.cpp:273
+#, kde-format
+msgid "Paste &As"
+msgstr "&Sifatida qöyiş"
+
+#: kmuddy/kmuddy.cpp:282
+#, kde-format
+msgid "&Input"
+msgstr "&Kiriş"
+
+#: kmuddy/kmuddy.cpp:289
+#, kde-format
+msgid "Copy &Selection"
+msgstr "&Tanlovni nusxalaş"
+
+#: kmuddy/kmuddy.cpp:295
+#, kde-format
+msgid "Enable command &parsing"
+msgstr "Buyruq &tahlilini yoqiş"
+
+#: kmuddy/kmuddy.cpp:302
+#, kde-format
+msgid "Ca&ncel pending commands"
+msgstr "Kutilayotgan buyruqlarni &bekor qiliş"
+
+#: kmuddy/kmuddy.cpp:313
+#, kde-format
+msgid "Show &gaugebar"
+msgstr "&Indikatorlar panelini körsatiş"
+
+#: kmuddy/kmuddy.cpp:326
+#, kde-format
+msgid "&Object Editor..."
+msgstr "&Obyektlar muharriri..."
+
+#: kmuddy/kmuddy.cpp:331
+#, kde-format
+msgid "&Output windows..."
+msgstr "&Çiqiş oynalari..."
+
+#: kmuddy/kmuddy.cpp:335
+#, kde-format
+msgid "A&liases enabled"
+msgstr "&Taxalluslar yoqilgan"
+
+#: kmuddy/kmuddy.cpp:341
+#, kde-format
+msgid "Tri&ggers enabled"
+msgstr "&Triggerlar yoqilgan"
+
+#: kmuddy/kmuddy.cpp:347
+#, kde-format
+msgid "Tim&ers enabled"
+msgstr "&Taymerlar yoqilgan"
+
+#: kmuddy/kmuddy.cpp:352
+#, kde-format
+msgid "Macro &keys enabled"
+msgstr "&Makro tugmalar yoqilgan"
+
+#: kmuddy/kmuddy.cpp:357
+#, kde-format
+msgid "&MUD Preferences..."
+msgstr "&MUD sozlamalari..."
+
+#: kmuddy/kmuddy.cpp:362
+#, kde-format
+msgid "&Save Profile"
+msgstr "Profilni &saqlaş"
+
+#: kmuddy/kmuddy.cpp:369
+#, kde-format
+msgid "&Session transcript..."
+msgstr "&Seans yozuvi..."
+
+#: kmuddy/kmuddy.cpp:374
+#, kde-format
+msgid "Dump output &buffer..."
+msgstr "Çiqiş &buferini saqlaş..."
+
+#: kmuddy/kmuddy.cpp:378
+#, kde-format
+msgid "&Decision assistant"
+msgstr "&Qaror yordamçisi"
+
+#: kmuddy/kmuddy.cpp:392
+#, kde-format
+msgid "&Global settings..."
+msgstr "&Umumiy sozlamalar..."
+
+#: kmuddy/kmuddy.cpp:397
+#, kde-format
+msgid "&Plugins..."
+msgstr "&Plaginlar..."
+
+#: kmuddy/kmuddy.cpp:402
+#, kde-format
+msgid "F&ull screen mode"
+msgstr "&Töliq ekran rejimi"
+
+#: kmuddy/kmuddy.cpp:412
+#, kde-format
+msgid "Shift line up"
+msgstr "Satrni yuqoriga siljitiş"
+
+#: kmuddy/kmuddy.cpp:417
+#, kde-format
+msgid "Shift line down"
+msgstr "Satrni pastga siljitiş"
+
+#: kmuddy/kmuddy.cpp:422
+#, kde-format
+msgid "Shift page up"
+msgstr "Sahifani yuqoriga siljitiş"
+
+#: kmuddy/kmuddy.cpp:427
+#, kde-format
+msgid "Shift page down"
+msgstr "Sahifani pastga siljitiş"
+
+#: kmuddy/kmuddy.cpp:432
+#, kde-format
+msgid "Split-screen up"
+msgstr "Bölingan ekranni yuqoriga"
+
+#: kmuddy/kmuddy.cpp:437
+#, kde-format
+msgid "Split-screen down"
+msgstr "Bölingan ekranni pastga"
+
+#: kmuddy/kmuddy.cpp:442
+#, kde-format
+msgid "Previous tab"
+msgstr "Oldingi varaqa"
+
+#: kmuddy/kmuddy.cpp:447
+#, kde-format
+msgid "Next tab"
+msgstr "Keyingi varaqa"
+
+#: kmuddy/kmuddy.cpp:453 kmuddy/kmuddy.cpp:458 kmuddy/kmuddy.cpp:463
+#: kmuddy/kmuddy.cpp:468 kmuddy/kmuddy.cpp:473 kmuddy/kmuddy.cpp:478
+#: kmuddy/kmuddy.cpp:483 kmuddy/kmuddy.cpp:488 kmuddy/kmuddy.cpp:493
+#: kmuddy/kmuddy.cpp:498
+#, kde-format
+msgctxt "%1 - tab number"
+msgid "Switch to tab %1"
+msgstr "%1-vkladkaga ötiş"
+
+#: kmuddy/kmuddy.cpp:521
+#, kde-format
+msgid "&Connection"
+msgstr "&Ulaniş"
+
+#: kmuddy/kmuddy.cpp:522
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (View)
+#: kmuddy/kmuddy.cpp:523 plugins/mapper/kmuddymapperpart.rc:4
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#: kmuddy/kmuddy.cpp:524
+#, kde-format
+msgid "&Profile"
+msgstr "&Profil"
+
+#: kmuddy/kmuddy.cpp:525
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#: kmuddy/kmuddy.cpp:526
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#: kmuddy/kmuddy.cpp:527
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#: kmuddy/kmuddy.cpp:903
+#, kde-format
+msgid "To reconnect, press %1 or use Connection / Reconnect."
+msgstr "Qayta ulaniş uçun %1 ni bosing yoki Ulaniş / Qayta ulaniş dan foydalaning."
+
+#: kmuddy/kmuddy.cpp:989
+#, kde-format
+msgid "Activity in the KMuddy Window"
+msgstr "KMuddy oynasidagi faollik"
+
+#: kmuddy/kmuddy.cpp:1161
+#, kde-format
+msgid ""
+"Profile has been saved. Note that profiles are automatically saved upon discon"
+"necting, and also every five minutes."
+msgstr "Profil saqlandi. E’tibor bering, profillar uzilganda hamda har beş daqiqada avtomatik ravişda saqlanadi."
+
+#: kmuddy/macros.cpp:67
+#, kde-format
+msgid "/setval: Expression parsing failed."
+msgstr "/setval: Ifodani tahlil qilib bölmadi."
+
+#: kmuddy/macros.cpp:170
+#, kde-format
+msgid "No free resources of that type."
+msgstr "Uşbu turdagi böş resurslar yöq."
+
+#: kmuddy/macros.cpp:192
+#, kde-format
+msgid "/tick: syntax: /tick timer-name"
+msgstr "/tick: sintaksis: /tick taymer-nomi"
+
+#: kmuddy/macros.cpp:200 kmuddy/macros.cpp:229
+#, kde-format
+msgid "/tick: a timer with that name does not exist."
+msgstr "/tick: bunday nomli taymer mavjud emas."
+
+#: kmuddy/macros.cpp:204 kmuddy/macros.cpp:233
+#, kde-format
+msgid "/tick: this timer is currently disabled."
+msgstr "/tick: uşbu taymer hozirda öçirilgan."
+
+#: kmuddy/macros.cpp:209
+#, kde-format
+msgid "Timer ticks in 1 second."
+msgid_plural "Timer ticks in %1 seconds."
+msgstr[0] "Taymer 1 soniyada işga tüşadi."
+msgstr[1] "Taymer %1 soniyada işga tüşadi."
+
+#: kmuddy/macros.cpp:211
+#, kde-format
+msgid "Timer ticks right now."
+msgstr "Taymer hozir işga tüşadi."
+
+#: kmuddy/macros.cpp:221
+#, kde-format
+msgid "/ticknow: syntax: /ticknow timer-name"
+msgstr "/ticknow: sintaksis: /ticknow taymer-nomi"
+
+#: kmuddy/macros.cpp:363
+#, kde-format
+msgid "/else: called without the matching /if."
+msgstr "/else: mos /if siz çaqirildi."
+
+#: kmuddy/macros.cpp:380
+#, kde-format
+msgid "/endif: called without the matching /if."
+msgstr "/endif: mos /if siz çaqirildi."
+
+#: kmuddy/macros.cpp:398
+#, kde-format
+msgid "/oadd: syntax: /oadd parent name"
+msgstr "/oadd: sintaksis: /oadd ona-guruh nomi"
+
+#: kmuddy/macros.cpp:406
+#, kde-format
+msgid "/oadd: parent group does not exist."
+msgstr "/oadd: ona guruh mavjud emas."
+
+#: kmuddy/macros.cpp:410
+#, kde-format
+msgid "/oadd: parent must be a group."
+msgstr "/oadd: ona obyekt guruh bölişi kerak."
+
+#: kmuddy/macros.cpp:415
+#, kde-format
+msgid "/oadd: object with this name already exists."
+msgstr "/oadd: bunday nomli obyekt allaqaçon mavjud."
+
+#: kmuddy/macros.cpp:432
+#, kde-format
+msgid "/gadd: syntax: /gadd parent name"
+msgstr "/gadd: sintaksis: /gadd ona-guruh nomi"
+
+#: kmuddy/macros.cpp:439
+#, kde-format
+msgid "/gadd: parent group does not exist."
+msgstr "/gadd: ona guruh mavjud emas."
+
+#: kmuddy/macros.cpp:443
+#, kde-format
+msgid "/gadd: the parent must be a group"
+msgstr "/gadd: ona obyekt guruh bölişi kerak"
+
+#: kmuddy/macros.cpp:449
+#, kde-format
+msgid "/gadd: such group already exists in that list"
+msgstr "/gadd: bunday guruh uşbu röyxatda allaqaçon mavjud"
+
+#: kmuddy/macros.cpp:465
+#, kde-format
+msgid "/odel: object does not exist."
+msgstr "/odel: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:470
+#, kde-format
+msgid "/odel: root group may not be deleted."
+msgstr "/odel: ildiz guruhini öçirib bölmaydi."
+
+#: kmuddy/macros.cpp:488
+#, kde-format
+msgid "/omove: syntax: /omove object group [position]"
+msgstr "/omove: sintaksis: /omove obyekt guruh [örin]"
+
+#: kmuddy/macros.cpp:495
+#, kde-format
+msgid "/omove: object does not exist."
+msgstr "/omove: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:499
+#, kde-format
+msgid "/omove: root group may not be moved."
+msgstr "/omove: ildiz guruhini köçirib bölmaydi."
+
+#: kmuddy/macros.cpp:505
+#, kde-format
+msgid "/omove: group does not exist."
+msgstr "/omove: guruh mavjud emas."
+
+#: kmuddy/macros.cpp:509
+#, kde-format
+msgid "/omove: target must be a group."
+msgstr "/omove: maqsad guruh bölişi kerak."
+
+#: kmuddy/macros.cpp:513
+#, kde-format
+msgid "/omove: object and target must be in the same list."
+msgstr "/omove: obyekt va maqsad bir xil röyxatda bölişi kerak."
+
+#: kmuddy/macros.cpp:525
+#, kde-format
+msgid "/omove: position out of range"
+msgstr "/omove: örin çegaradan taşqarida"
+
+#: kmuddy/macros.cpp:540
+#, kde-format
+msgid "/oren: syntax: /oren object new-name"
+msgstr "/oren: sintaksis: /oren obyekt yangi-nom"
+
+#: kmuddy/macros.cpp:547
+#, kde-format
+msgid "/oren: object does not exist."
+msgstr "/oren: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:553
+#, kde-format
+msgid "/oren: root group cannot be renamed."
+msgstr "/oren: ildiz guruhi nomini özgartirib bölmaydi."
+
+#: kmuddy/macros.cpp:559
+#, kde-format
+msgid "/oren: a group with this name already exists."
+msgstr "/oren: bunday nomli guruh allaqaçon mavjud."
+
+#: kmuddy/macros.cpp:566
+#, kde-format
+msgid "/oren: an object with this name already exists."
+msgstr "/oren: bunday nomli obyekt allaqaçon mavjud."
+
+#: kmuddy/macros.cpp:581
+#, kde-format
+msgid "/opriority: syntax: /opriority object priority"
+msgstr "/opriority: sintaksis: /opriority obyekt ustuvorlik"
+
+#: kmuddy/macros.cpp:588
+#, kde-format
+msgid "/opriority: object does not exist."
+msgstr "/opriority: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:594
+#, kde-format
+msgid "/opriority: priority must be in the 1-1000 range."
+msgstr "/opriority: ustuvorlik 1-1000 oraliğida bölişi kerak."
+
+#: kmuddy/macros.cpp:610
+#, kde-format
+msgid "/oenable: object does not exist."
+msgstr "/oenable: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:626
+#, kde-format
+msgid "/odisable: object does not exist."
+msgstr "/odisable: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:641
+#, kde-format
+msgid "/osetbattr: syntax: /osetbattr object parameter value"
+msgstr "/osetbattr: sintaksis: /osetbattr obyekt parametr qiymat"
+
+#: kmuddy/macros.cpp:648
+#, kde-format
+msgid "/osetbattr: object does not exist."
+msgstr "/osetbattr: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:665 kmuddy/macros.cpp:689
+#, kde-format
+msgid "/osetiattr: syntax: /osetbattr object parameter value"
+msgstr "/osetiattr: sintaksis: /osetbattr obyekt parametr qiymat"
+
+#: kmuddy/macros.cpp:672
+#, kde-format
+msgid "/osetiattr: object does not exist."
+msgstr "/osetiattr: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:696
+#, kde-format
+msgid "/osetsattr: object does not exist."
+msgstr "/osetsattr: obyekt mavjud emas."
+
+#: kmuddy/macros.cpp:713
+#, kde-format
+msgid "/tgroupon: group does not exist."
+msgstr "/tgroupon: guruh mavjud emas."
+
+#: kmuddy/macros.cpp:728
+#, kde-format
+msgid "/tgroupoff: group does not exist."
+msgstr "/tgroupoff: guruh mavjud emas."
+
+#: kmuddy/macros.cpp:744
+#, kde-format
+msgid "/agroupon: group does not exist."
+msgstr "/agroupon: guruh mavjud emas."
+
+#: kmuddy/macros.cpp:760
+#, kde-format
+msgid "/agroupoff: group does not exist."
+msgstr "/agroupoff: guruh mavjud emas."
+
+#: kmuddy/main.cpp:29
+#, kde-format
+msgid ""
+"KMuddy is a MUD (Multi-User Dungeon) client by KDE with a variety of features."
+msgstr "KMuddy — köplab imkoniyatlarga ega KDE ning MUD (Multi-User Dungeon) mijoz dasturi."
+
+#: kmuddy/main.cpp:35 kmuddy/main.cpp:37 plugins/mapper/dialogs/dlgmapmovement.cpp:85
+#: plugins/mapper/dialogs/dlgmapmovement.cpp:96
+#, kde-format
+msgid "KMuddy"
+msgstr "KMuddy"
+
+#: kmuddy/main.cpp:39
+#, kde-format
+msgid "(c) 2002-2018, Tomas Mecir"
+msgstr "© 2002-2018, Tomas Mecir"
+
+#: kmuddy/main.cpp:40
+#, kde-format
+msgid "Tomas Mecir"
+msgstr "Tomas Mecir"
+
+#: kmuddy/main.cpp:41
+#, kde-format
+msgid "Main developer and maintainer"
+msgstr "Asosiy işlab çiquvçi va ta’minotçi"
+
+#: kmuddy/main.cpp:42
+#, kde-format
+msgid "Alex Bache"
+msgstr "Alex Bache"
+
+#: kmuddy/main.cpp:43
+#, kde-format
+msgid ""
+"Many improvements in external scripting, internal script parser, output view a"
+"nd aliases/triggers, bugfixes"
+msgstr "Taşqi skriptlaş, içki skript tahlilçisi, çiqiş körinişi va taxalluslar/triggerlarda köplab yaxşilaşlar, xatolarni tuzatiş"
+
+#: kmuddy/main.cpp:44
+#, kde-format
+msgid "Alsherok staff"
+msgstr "Alsherok jamoasi"
+
+#: kmuddy/main.cpp:45
+#, kde-format
+msgid "for releasing AFKMud codebase, used to test MCCP/MSP"
+msgstr "MCCP/MSP ni sinovdan ötkaziş uçun işlatilgan AFKMud kod bazasini çiqargani uçun"
+
+#: kmuddy/main.cpp:46
+#, kde-format
+msgid "Andrea Cascio"
+msgstr "Andrea Cascio"
+
+#: kmuddy/main.cpp:47
+#, kde-format
+msgid "SuSE RPMs, speed-walking improvements"
+msgstr "SuSE RPM paketlari, tez yurişni yaxşilaş"
+
+#: kmuddy/main.cpp:48
+#, kde-format
+msgid "Orion Elder"
+msgstr "Orion Elder"
+
+#: kmuddy/main.cpp:49
+#, kde-format
+msgid "KMuddy forum, many ideas"
+msgstr "KMuddy forumi, köplab ğoyalar"
+
+#: kmuddy/main.cpp:50
+#, kde-format
+msgid "Scott Monachello"
+msgstr "Scott Monachello"
+
+#: kmuddy/main.cpp:51
+#, kde-format
+msgid "Improvements in scripting, bugfixes"
+msgstr "Skriptlaşda yaxşilaşlar, xatolarni tuzatiş"
+
+#: kmuddy/main.cpp:52
+#, kde-format
+msgid "Tyler Montbriand"
+msgstr "Tyler Montbriand"
+
+#: kmuddy/main.cpp:53
+#, kde-format
+msgid "Help with SDL support"
+msgstr "SDL qöllab-quvvatlaşda yordam"
+
+#: kmuddy/main.cpp:54
+#, kde-format
+msgid "Marco Mastroddi"
+msgstr "Marco Mastroddi"
+
+#: kmuddy/main.cpp:55
+#, kde-format
+msgid "Tick timers"
+msgstr "Takt taymerlari"
+
+#: kmuddy/main.cpp:56
+#, kde-format
+msgid "Henrikki Almusa"
+msgstr "Henrikki Almusa"
+
+#: kmuddy/main.cpp:57
+#, kde-format
+msgid "Commands to enable/disable groups"
+msgstr "Guruhlarni yoqiş/öçiriş buyruqlari"
+
+#: kmuddy/main.cpp:58
+#, kde-format
+msgid "Drossos Stamboulakis"
+msgstr "Drossos Stamboulakis"
+
+#: kmuddy/main.cpp:59
+#, kde-format
+msgid "Selection improvements, full screen mode, cross-tab commands"
+msgstr "Tanlaşni yaxşilaş, töliq ekran rejimi, vkladkalararo buyruqlar"
+
+#: kmuddy/main.cpp:60
+#, kde-format
+msgid "Antonio J. Soler Sanchez"
+msgstr "Antonio J. Soler Sanchez"
+
+#: kmuddy/main.cpp:61
+#, kde-format
+msgid "Spanish translation"
+msgstr "Ispança tarjima"
+
+#: kmuddy/main.cpp:62
+#, kde-format
+msgid "lontau"
+msgstr "lontau"
+
+#: kmuddy/main.cpp:63
+#, kde-format
+msgid "Code to access KMuddy variables in Ruby"
+msgstr "Ruby da KMuddy özgaruvçilariga kiriş kodi"
+
+#: kmuddy/main.cpp:64
+#, kde-format
+msgid "Magnus Lundborg"
+msgstr "Magnus Lundborg"
+
+#: kmuddy/main.cpp:64
+#, kde-format
+msgid "Tab-expansion improvements"
+msgstr "Tab kengaytmasini yaxşilaş"
+
+#: kmuddy/main.cpp:65
+#, kde-format
+msgid "Vladimir Lazarenko"
+msgstr "Vladimir Lazarenko"
+
+#: kmuddy/main.cpp:66
+#, kde-format
+msgid "Many improvements. Hosting KMuddy CVS."
+msgstr "Köplab yaxşilaşlar. KMuddy CVS xostingi."
+
+#: kmuddy/main.cpp:67
+#, kde-format
+msgid "Stuart Henshall"
+msgstr "Stuart Henshall"
+
+#: kmuddy/main.cpp:68
+#, kde-format
+msgid "Speed improvements."
+msgstr "Tezlikni oşiriş."
+
+#: kmuddy/main.cpp:69
+#, kde-format
+msgid "Vadim Peretokin"
+msgstr "Vadim Peretokin"
+
+#: kmuddy/main.cpp:70
+#, kde-format
+msgid "Many improvements, website"
+msgstr "Köplab yaxşilaşlar, veb-sayt"
+
+#: kmuddy/main.cpp:71
+#, kde-format
+msgid "Heiko Koehn"
+msgstr "Heiko Koehn"
+
+#: kmuddy/main.cpp:72
+#, kde-format
+msgid "Scripting improvements"
+msgstr "Skriptlaşni yaxşilaş"
+
+#: kmuddy/main.cpp:73
+#, kde-format
+msgid "Robert Marmorstein"
+msgstr "Robert Marmorstein"
+
+#: kmuddy/main.cpp:74
+#, kde-format
+msgid "Systray icon support"
+msgstr "Tizim treyi nişonçasini qöllab-quvvatlaş"
+
+#: libs/caliaseditor.cpp:88
+#, kde-format
+msgid "&Alias text"
+msgstr "&Taxallus matni"
+
+#: libs/caliaseditor.cpp:106
+#, kde-format
+msgid ""
+"Type of matching. Alias will only be activated if this passes this type of tes"
+"t. Note that aliases are always matched as whole words."
+msgstr "Moslaş turi. Taxallus faqat uşbu turdagi tekşiruvdan ötsa faollaşadi. E’tibor bering, taxalluslar har doim butun sözlar sifatida soliştiriladi."
+
+#: libs/caliaseditor.cpp:118
+#, kde-format
+msgid "&Replacement text(s)"
+msgstr "&Almaştiruvçi matn(lar)"
+
+#: libs/caliaseditor.cpp:122
+#, kde-format
+msgid "Command(s) that will replace command you have entered."
+msgstr "Siz kiritgan buyruqni almaştiradigan buyruq(lar)."
+
+#: libs/caliaseditor.cpp:137
+#, kde-format
+msgid ""
+"This is testing area. You can test your alias here to see if it does what you "
+"want it to do. Simply type in some text and see what happens."
+msgstr "Bu sinov maydoni. Bu yerda taxallusingiz siz xohlagan işni qilişini tekşirişingiz mumkin. Şunçaki biror matn kiriting va nima bölişini köring."
+
+#: libs/caliaseditor.cpp:174
+#, kde-format
+msgid "Send original command"
+msgstr "Asl buyruqni yuboriş"
+
+#: libs/caliaseditor.cpp:175
+#, kde-format
+msgid ""
+"If this alias matches your command, a replacement command will be sent. If you"
+" enable this option, both original and replacement commands are sent (original"
+" command is sent first)."
+msgstr "Agar uşbu taxallus buyruğingizga mos kelsa, almaştiruvçi buyruq yuboriladi. Agar bu parametrni yoqsangiz, asl buyruq ham, almaştiruvçi buyruq ham yuboriladi (avval asl buyruq yuboriladi)."
+
+#: libs/caliaseditor.cpp:181
+#, kde-format
+msgid ""
+"When enabled, this alias will only match the text if there are spaces or nothi"
+"ng before/after the matched string."
+msgstr "Yoqilganda, uşbu taxallus faqat mos kelgan satrdan oldin/keyin böşliqlar bölsa yoki heç narsa bölmasa mos keladi."
+
+#: libs/caliaseditor.cpp:189
+#, kde-format
+msgid "Include prefix/suffix"
+msgstr "Prefiks/suffiksni qöşiş"
+
+#: libs/caliaseditor.cpp:190
+#, kde-format
+msgid ""
+"Prefix/suffix of matched text will be automatically appended to the expanded t"
+"ext."
+msgstr "Mos kelgan matnning prefiksi/suffiksi kengaytirilgan matnga avtomatik qöşiladi."
+
+#: libs/caliaseditor.cpp:194
+#, kde-format
+msgid ""
+"<p>With global matching, one alias/trigger can match multiple times, if it con"
+"tains the pattern more than once. For example, if pattern is abc, it matches o"
+"nly once on abcdabcd of global matching is off, but twice if it is on. For eac"
+"h match, the requested actions are performed - so the commands can be sent mul"
+"tiple times, once per match.</p><p>Note that failing the condition doesn't ter"
+"minate scanning, so you can use this to highlight names from a list (using the"
+" condition to check if a match is in the list), or something like that."
+msgstr ""
+"<p>Global moslaşuv bilan bitta taxallus/trigger bir neça marta mos kelişi "
+"mumkin, agar u namunani bir martadan köproq öz içiga olsa. Masalan, agar "
+"namuna abc bölsa, global moslaşuv öçirilganda abcdabcd da faqat bir marta "
+"mos keladi, yoqilganda esa ikki marta. Har bir moslik uçun söralgan harakatlar "
+"bajariladi - şuning uçun buyruqlar bir neça marta, har bir moslikda bir "
+"martadan yuborilişi mumkin.</p><p>Şuni yodda tutingki, şartning bajarilmasligi "
+"tekşiruvni töxtatmaydi, şuning uçun bundan röyxatdagi nomlarni ajratib "
+"körsatiş (moslik röyxatda borligini tekşiriş uçun şartdan foydalanib) yoki "
+"şunga öxşaş maqsadlarda foydalanişingiz mumkin."
+
+#: libs/caliaseditor.cpp:260
+#, kde-format
+msgid "This text did not match your alias."
+msgstr "Uşbu matn taxallusingizga mos kelmadi."
+
+#: libs/caliaseditor.cpp:265
+#, kde-format
+msgid "This text matches your alias."
+msgstr "Uşbu matn taxallusingizga mos keladi."
+
+#: libs/caliaseditor.cpp:279
+#, kde-format
+msgid "Command: "
+msgstr "Buyruq: "
+
+#: libs/ccmdparser.cpp:431
+#, kde-format
+msgid "Sorry, count is limited to 100.\n"
+msgstr ""
+"Keçirasiz, soni 100 ta bilan çeklangan.\n"
+""
+
+#: libs/ccmdparser.cpp:434
+#, kde-format
+msgid "You can disable this limit in Profile / MUD Preferences."
+msgstr "Uşbu çeklovni Profil / MUD sozlamalarida öçirişingiz mumkin."
+
+#: libs/ccmdprocessor.cpp:285
+#, kde-format
+msgid "Sorry, but macro calls are only available for profile connections."
+msgstr "Keçirasiz, makro çaqiruvlari faqat profil ulanişlari uçun mavjud."
+
+#: libs/ccmdprocessor.cpp:296
+#, kde-format
+msgid "This macro does not exist."
+msgstr "Uşbu makro mavjud emas."
+
+#: libs/cconsole.cpp:134
+#, kde-format
+msgid "now"
+msgstr "darhol"
+
+#: libs/cconsole.cpp:144
+#, kde-format
+msgid "hour"
+msgstr "soat"
+
+#: libs/cconsole.cpp:144
+#, kde-format
+msgid "hours"
+msgstr "soat"
+
+#: libs/cconsole.cpp:149
+#, kde-format
+msgid "minute"
+msgstr "daqiqa"
+
+#: libs/cconsole.cpp:149
+#, kde-format
+msgid "minutes"
+msgstr "daqiqa"
+
+#: libs/cconsole.cpp:155
+#, kde-format
+msgid "second"
+msgstr "soniya"
+
+#: libs/cconsole.cpp:155
+#, kde-format
+msgid "seconds"
+msgstr "soniya"
+
+#: libs/cconsole.cpp:157
+#, kde-format
+msgid "ago"
+msgstr "oldin"
+
+#: libs/cexpresolver.cpp:54
+#, kde-format
+msgid "Function %1 does not exist - assuming empty return value."
+msgstr "%1 funksiyasi mavjud emas — qaytariş qiymati böş deb olinmoqda."
+
+#: libs/clist.cpp:466
+#, kde-format
+msgid ""
+"This file does not contain the root group, and therefore cannot be loaded."
+msgstr "Uşbu faylda ildiz guruhi mavjud emas, şuning uçun uni yuklab bölmaydi."
+
+#: libs/clist.cpp:469 libs/cvariablelist.cpp:373 plugins/mapper/cmapzonemanager.cpp:230
+#, kde-format
+msgid ""
+"This file was created by a newer version of KMuddy, and this version is unable"
+" to open it."
+msgstr "Uşbu fayl KMuddy ning yangiroq versiyasi tomonidan yaratilgan va bu versiya uni oça olmaydi."
+
+#: libs/clist.cpp:471
+#, kde-format
+msgid "This is not a KMuddy object file."
+msgstr "Bu KMuddy obyekt fayli emas."
+
+#: libs/clist.cpp:473 libs/cvariablelist.cpp:377 plugins/mapper/cmapzonemanager.cpp:234
+#, kde-format
+msgid "This file is corrupted."
+msgstr "Uşbu fayl buzilgan."
+
+#: libs/clist.cpp:477 libs/cvariablelist.cpp:381 plugins/mapper/cmapzonemanager.cpp:237
+#, kde-format
+msgid "Error at line %1, column %2: %3"
+msgstr "%1-satr, %2-ustunda xatolik: %3"
+
+#: libs/clisteditor.cpp:75
+#, kde-format
+msgid "&Apply changes"
+msgstr "Özgartirişlarni &qöllaş"
+
+#: libs/clisteditor.cpp:76
+#, kde-format
+msgid "&Undo changes"
+msgstr "Özgartirişlarni &bekor qiliş"
+
+#: libs/clisteditor.cpp:217
+#, kde-format
+msgid "&Enabled"
+msgstr "&Yoqilgan"
+
+#: libs/clisteditor.cpp:222
+#, kde-format
+msgid "&Priority"
+msgstr "&Ustuvorlik"
+
+#: libs/clisteditor.cpp:224
+#, kde-format
+msgid "&Name"
+msgstr "&Nomi"
+
+#: libs/clisteditor.cpp:286
+#, kde-format
+msgid "Cannot rename the group, as a group with this name already exists."
+msgstr "Guruh nomini özgartirib bölmadi, çunki bunday nomli guruh allaqaçon mavjud."
+
+#: libs/clisteditor.cpp:293
+#, kde-format
+msgid "Cannot rename the object, as an object with this name already exists."
+msgstr "Obyekt nomini özgartirib bölmadi, çunki bunday nomli obyekt allaqaçon mavjud."
+
+#: libs/clistgroup.cpp:229
+#, kde-format
+msgid "Error in file - group with no name."
+msgstr "Faylda xato - nomsiz guruh."
+
+#: libs/clistgroup.cpp:233
+#, kde-format
+msgid "Error in file - duplicate group name."
+msgstr "Faylda xato - takrorlangan guruh nomi."
+
+#: libs/clistviewer.cpp:63
+#, kde-format
+msgid "Delete object"
+msgstr "Obyektni öçiriş"
+
+#: libs/clistviewer.cpp:68 libs/clistviewer.cpp:163
+#, kde-format
+msgid "Delete group"
+msgstr "Guruhni öçiriş"
+
+#: libs/clistviewer.cpp:72
+#, kde-format
+msgid "Add subgroup"
+msgstr "Içki guruh qöşiş"
+
+#: libs/clistviewer.cpp:77
+#, kde-format
+msgid "Add group"
+msgstr "Guruh qöşiş"
+
+#: libs/clistviewer.cpp:82
+#, kde-format
+msgid "Add object"
+msgstr "Obyekt qöşiş"
+
+#: libs/clistviewer.cpp:162
+#, kde-format
+msgid "Do you really want to delete this group?"
+msgstr "Haqiqatan ham uşbu guruhni öçirmoqçimisiz?"
+
+#: libs/clistviewer.cpp:165
+#, kde-format
+msgid "Do you really want to delete this %1?"
+msgstr "Haqiqatan ham uşbu %1 ni öçirmoqçimisiz?"
+
+#: libs/clistviewer.cpp:166
+#, kde-format
+msgid "Delete %1"
+msgstr "%1 ni öçiriş"
+
+#: libs/clistviewer.cpp:192
+#, kde-format
+msgid "Create Group"
+msgstr "Guruh yaratiş"
+
+#: libs/clistviewer.cpp:192
+#, kde-format
+msgid "Please enter the group name:"
+msgstr "Iltimos, guruh nomini kiriting:"
+
+#: libs/clistviewer.cpp:196
+#, kde-format
+msgid "Cannot create the group, as the provided name is not valid."
+msgstr "Guruhni yaratib bölmadi, çunki berilgan nom yaroqsiz."
+
+#: libs/clistviewer.cpp:203
+#, kde-format
+msgid "Cannot create the group, as a group with this name already exists."
+msgstr "Guruhni yaratib bölmadi, çunki bunday nomli guruh allaqaçon mavjud."
+
+#: libs/cmsp.cpp:284
+#, kde-format
+msgid "MSP: Received corrupted sound trigger!"
+msgstr "MSP: Buzilgan tovuş triggeri qabul qilindi!"
+
+#: libs/cmsp.cpp:285
+#, kde-format
+msgid "MSP: Problem was: %1"
+msgstr "MSP: Muammo: %1"
+
+#: libs/cmsp.cpp:315
+#, kde-format
+msgid "Parameter names must be followed by '='."
+msgstr "Parametr nomlaridan keyin '=' kelişi kerak."
+
+#: libs/cmsp.cpp:340
+#, kde-format
+msgid "Parameter %1 requires a numeric argument"
+msgstr "%1 parametri raqamli argument talab qiladi"
+
+#: libs/cmsp.cpp:351
+#, kde-format
+msgid "Value of param V is out of 0-100 range."
+msgstr "V parametri qiymati 0-100 oraliğidan taşqarida."
+
+#: libs/cmsp.cpp:360
+#, kde-format
+msgid "Value of param L is out of -1;1-100 range."
+msgstr "L parametri qiymati -1;1-100 oraliğidan taşqarida."
+
+#: libs/cmsp.cpp:373
+#, kde-format
+msgid "Value of param P is out of 0-100 range."
+msgstr "P parametri qiymati 0-100 oraliğidan taşqarida."
+
+#: libs/cmsp.cpp:382
+#, kde-format
+msgid "Value of param C must be 0 or 1."
+msgstr "C parametri qiymati 0 yoki 1 bölişi kerak."
+
+#: libs/cmsp.cpp:393
+#, kde-format
+msgid "Received unfinished sequence."
+msgstr "Tugallanmagan ketma-ketlik qabul qilindi."
+
+#: libs/cmsp.cpp:449
+#, kde-format
+msgid "MSP: Multiple downloads not supported, request ignored."
+msgstr "MSP: Bir neçta yuklab oliş qöllab-quvvatlanmaydi, sörov e’tiborsiz qoldirildi."
+
+#: libs/cmsp.cpp:469
+#, kde-format
+msgid "MSP: downloading of sounds disabled - request ignored."
+msgstr "MSP: tovuşlarni yuklab oliş öçirilgan — sörov e’tiborsiz qoldirildi."
+
+#: libs/coutput.cpp:228
+#, kde-format
+msgid "No, no, no!"
+msgstr "Yöq, yöq, yöq!"
+
+#: libs/coutput.cpp:229
+#, kde-format
+msgid "I don't agree with it."
+msgstr "Men bunga qöşilmayman."
+
+#: libs/coutput.cpp:230
+#, kde-format
+msgid "Better not."
+msgstr "Yaxşisi kerak emas."
+
+#: libs/coutput.cpp:231
+#, kde-format
+msgid "I'd probably suggest to reject."
+msgstr "Ehtimol, rad etişni taklif qilardim."
+
+#: libs/coutput.cpp:232
+#, kde-format
+msgid "Saying no seems a bit better."
+msgstr "Yöq deyiş biroz yaxşiroq körinadi."
+
+#: libs/coutput.cpp:233
+#, kde-format
+msgid "Saying yes seems a bit better."
+msgstr "Ha deyiş biroz yaxşiroq körinadi."
+
+#: libs/coutput.cpp:234
+#, kde-format
+msgid "I'd probably suggest to accept."
+msgstr "Ehtimol, qabul qilişni taklif qilardim."
+
+#: libs/coutput.cpp:235
+#, kde-format
+msgid "Sounds good."
+msgstr "Yaxşi eşitiladi."
+
+#: libs/coutput.cpp:236
+#, kde-format
+msgid "I agree with it."
+msgstr "Men bunga qöşilaman."
+
+#: libs/coutput.cpp:237
+#, kde-format
+msgid "Definitely yes!"
+msgstr "Albatta ha!"
+
+#: libs/coutput.cpp:239
+#, kde-format
+msgid "My decision: %1"
+msgstr "Mening qarorim: %1"
+
+#: libs/cpluginmanager.cpp:267
+#, kde-format
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#: libs/cprofilemanager.cpp:71
+#, kde-format
+msgid "Profile name"
+msgstr "Profil nomi"
+
+#: libs/cprofilemanager.cpp:72
+#, kde-format
+msgid "Server"
+msgstr "Server"
+
+#: libs/cprofilemanager.cpp:73
+#, kde-format
+msgid "Port"
+msgstr "Port"
+
+#: libs/cprofilemanager.cpp:74
+#, kde-format
+msgid "Login name"
+msgstr "Login nomi"
+
+#: libs/cscripteditor.cpp:46
+#, kde-format
+msgid "Enter your script here."
+msgstr "Skriptingizni bu yerga kiriting."
+
+#: libs/cscripteditor.cpp:47
+#, kde-format
+msgid ""
+"Enter a Javascript script that will be executed when the object is triggered.<"
+"br /><br />The following routines are available in the script in addition to s"
+"tandard Javascript tools:<br /><br /><b>window.message(text)</b> - display a m"
+"essage<br /><b>window.send(command)</b> - send a command<br /><b>window.sendra"
+"w(command)</b> - send a command with no processing<br /><b>window.get(name)</b"
+"> - retrieve the value of a variable<br /><b>window.set(name, value)</b> - set"
+" the value of a variable<br /><br />You can also use the following variables: "
+"<b>prefix, prefixfull, suffix, suffixfull, matched, line, matches[]</b>"
+msgstr "Obyekt işga tüşganda bajariladigan Javascript skriptini kiriting.<br /><br />Standart Javascript vositalaridan taşqari skriptda quyidagi funksiyalar mavjud:<br /><br /><b>window.message(text)</b> - xabar körsatiş<br /><b>window.send(command)</b> - buyruq yuboriş<br /><b>window.sendraw(command)</b> - qayta işlamasdan buyruq yuboriş<br /><b>window.get(name)</b> - özgaruvçi qiymatini oliş<br /><b>window.set(name, value)</b> - özgaruvçi qiymatini belgilaş<br /><br />Şuningdek, quyidagi özgaruvçilardan ham foydalanişingiz mumkin: <b>prefix, prefixfull, suffix, suffixfull, matched, line, matches[]</b>"
+
+#: libs/cstatus.cpp:42 libs/cstatus.cpp:189
+#, kde-format
+msgid "Off-line"
+msgstr "Oflayn"
+
+#: libs/cstatus.cpp:51 libs/cstatus.cpp:175 libs/cstatus.cpp:183
+#: libs/cstatus.cpp:219 libs/cstatus.cpp:268
+#, kde-format
+msgid "idle"
+msgstr "böş"
+
+#: libs/cstatus.cpp:181
+#, kde-format
+msgid "Connected"
+msgstr "Ulangan"
+
+#: libs/cstatus.cpp:184
+#, kde-format
+msgid "Connected."
+msgstr "Ulandi."
+
+#: libs/cstatus.cpp:190
+#, kde-format
+msgid "Disconnected."
+msgstr "Uzildi."
+
+#: libs/cstatus.cpp:192
+#, kde-format
+msgid "Connection has been closed."
+msgstr "Ulaniş yopildi."
+
+#: libs/cvariablelist.cpp:375
+#, kde-format
+msgid "This is not a KMuddy variable list file."
+msgstr "Bu KMuddy özgaruvçilar röyxati fayli emas."
+
+#: plugins/converter/converterdialog.cpp:41
+#, kde-format
+msgid "Profile Converter"
+msgstr "Profil konverteri"
+
+#: plugins/converter/converterdialog.cpp:49
+#, kde-format
+msgid ""
+"Pick profiles that you would like to convert and press Ok. This tool will crea"
+"te a new profile containing the information from the chosen profiles. Existing"
+" profiles will not be overwritten, even if they have the same name. The old pr"
+"ofiles will be kept intact."
+msgstr "Konvertatsiya qilmoqçi bölgan profillarni tanlang va OK ni bosing. Uşbu vosita tanlangan profillardagi ma’lumotlarni öz içiga olgan yangi profil yaratadi. Mavjud profillar, hatto nomi bir xil bölsa ham, ustidan yozilmaydi. Eski profillar özgarişsiz saqlab qolinadi."
+
+#: plugins/converter/converterdialog.cpp:54
+#, kde-format
+msgid "Path"
+msgstr "Qöyiş"
+
+#: plugins/converter/converterplugin.cpp:73
+#, kde-format
+msgid "Profile &Converter..."
+msgstr "Profil &konverteri..."
+
+#: plugins/converter/converterplugin.cpp:129
+#, kde-format
+msgid "The profiles have been successfully converted."
+msgstr "Profillar muvaffaqiyatli konvertatsiya qilindi."
+
+#: plugins/converter/converterplugin.cpp:131
+#, kde-format
+msgid "You did not specify any profiles to convert."
+msgstr "Konvertatsiya qiliş uçun heç qanday profil körsatmadingiz."
+
+#: plugins/mapper/cmapclipboard.cpp:64
+#, kde-format
+msgid "Select All"
+msgstr "Yangi jild"
+
+#: plugins/mapper/cmapclipboard.cpp:68
+#, kde-format
+msgid "Unselect All"
+msgstr "Barçasidan tanlovni olib taşlaş"
+
+#: plugins/mapper/cmapclipboard.cpp:72
+#, kde-format
+msgid "Invert Selection"
+msgstr "Tanlovni teskari qiliş"
+
+#: plugins/mapper/cmapclipboard.cpp:80
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: plugins/mapper/cmapclipboard.cpp:84
+#, kde-format
+msgid "Cut"
+msgstr "Kesiş"
+
+#: plugins/mapper/cmapclipboard.cpp:88
+#, kde-format
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: plugins/mapper/cmapclipboard.cpp:298 plugins/mapper/cmapclipboard.cpp:443
+#, kde-format
+msgid "Paste Element"
+msgstr "Elementni qöyiş"
+
+#: plugins/mapper/cmapclipboard.cpp:311 plugins/mapper/cmapclipboard.cpp:453
+#, kde-format
+msgid "Update Properties"
+msgstr "Xossalarni yangilaş"
+
+#: plugins/mapper/cmapclipboard.cpp:375
+#, kde-format
+msgid "Paste Path"
+msgstr "Yölni qöyiş"
+
+#: plugins/mapper/cmapclipboard.cpp:466
+#, kde-format
+msgid "Delete Elements"
+msgstr "Elementlarni öçiriş"
+
+#: plugins/mapper/cmapelement.cpp:337
+#, kde-format
+msgid "Resize Element"
+msgstr "Element ölçamini özgartiriş"
+
+#: plugins/mapper/cmaplevel.cpp:32 plugins/mapper/cmaplevel.cpp:95
+#, kde-format
+msgid "Level %1"
+msgstr "%1-bosqiç"
+
+#: plugins/mapper/cmapmanager.cpp:122 plugins/mapper/cmapzonemanager.cpp:122
+#, kde-format
+msgid "Map #1"
+msgstr "Xarita №1"
+
+#: plugins/mapper/cmapmanager.cpp:194
+#, kde-format
+msgid "Mapper: Directions"
+msgstr "Xarita tuzuvçi: Yönalişlar"
+
+#: plugins/mapper/cmapmanager.cpp:197
+#, kde-format
+msgid "Mapper: Movement"
+msgstr "Xarita tuzuvçi: Harakat"
+
+#: plugins/mapper/cmapmanager.cpp:200
+#, kde-format
+msgid "Mapper: Colors"
+msgstr "Xarita tuzuvçi: Ranglar"
+
+#: plugins/mapper/cmapmanager.cpp:203
+#, kde-format
+msgid "Mapper: Speedwalk"
+msgstr "Xarita tuzuvçi: Tez yuriş"
+
+#: plugins/mapper/cmapmanager.cpp:408
+#, kde-format
+msgid "Change Login Room"
+msgstr "Kiriş xonasini özgartiriş"
+
+#: plugins/mapper/cmapmanager.cpp:411
+#, kde-format
+msgid "Remove Login Room Status"
+msgstr "Kiriş xonasi holatini olib taşlaş"
+
+#: plugins/mapper/cmapmanager.cpp:418
+#, kde-format
+msgid "Set Login Room Status"
+msgstr "Kiriş xonasi holatini belgilaş"
+
+#: plugins/mapper/cmapmanager.cpp:450
+#, kde-format
+msgid "Change Current Room"
+msgstr "Joriy xonani özgartiriş"
+
+#: plugins/mapper/cmapmanager.cpp:452
+#, kde-format
+msgid "Remove Current Room Status"
+msgstr "Joriy xona holatini olib taşlaş"
+
+#: plugins/mapper/cmapmanager.cpp:457
+#, kde-format
+msgid "Set Current Room Status"
+msgstr "Joriy xona holatini belgilaş"
+
+#: plugins/mapper/cmapmanager.cpp:565
+#, kde-format
+msgid "Create Level"
+msgstr "Qavat yaratiş"
+
+#: plugins/mapper/cmapmanager.cpp:634 plugins/mapper/plugins/standard/tools/cmaptoolroom.cpp:29
+#, kde-format
+msgid "Create Room"
+msgstr "Xona yaratiş"
+
+#: plugins/mapper/cmapmanager.cpp:662 plugins/mapper/cmapmanager.cpp:691
+#, kde-format
+msgid "Create Text"
+msgstr "Matn yaratiş"
+
+#: plugins/mapper/cmapmanager.cpp:761
+#, kde-format
+msgid "A path already exists at this location"
+msgstr "Uşbu joyda yöl allaqaçon mavjud"
+
+#: plugins/mapper/cmapmanager.cpp:761 plugins/mapper/cmapmanager.cpp:1444
+#: plugins/mapper/cmapmanager.cpp:1498 plugins/mapper/cmapmanager.cpp:1532
+#: plugins/mapper/cmapview.cpp:584 plugins/mapper/cmapview.cpp:606
+#: plugins/mapper/cmapview.cpp:613 plugins/mapper/cmapview.cpp:622
+#, kde-format
+msgid "KMuddy Mapper"
+msgstr "KMuddy Xarita tuzuvçisi"
+
+#: plugins/mapper/cmapmanager.cpp:774 plugins/mapper/cmapmanager.cpp:808
+#: plugins/mapper/plugins/standard/tools/cmaptoolpath.cpp:40
+#, kde-format
+msgid "Create Path"
+msgstr "Yöl yaratiş"
+
+#: plugins/mapper/cmapmanager.cpp:854
+#, kde-format
+msgid "Delete Level"
+msgstr "Qavatni öçiriş"
+
+#: plugins/mapper/cmapmanager.cpp:888 plugins/mapper/cmapmanager.cpp:897
+#, kde-format
+msgid "Delete Element"
+msgstr "Elementni öçiriş"
+
+#: plugins/mapper/cmapmanager.cpp:1444
+#, kde-format
+msgid "Speedwalking is already in progress"
+msgstr "Tez yuriş allaqaçon davom etmoqda"
+
+#: plugins/mapper/cmapmanager.cpp:1498
+#, kde-format
+msgid "The automapper was unable to find a path to requested room"
+msgstr "Avtomatik xarita tuzuvçi söralgan xonaga yöl topa olmadi"
+
+#: plugins/mapper/cmapmanager.cpp:1532
+#, kde-format
+msgid "Speedwalk abort because move limit was reached"
+msgstr "Harakatlar çegarasiga yetilgani sababli tez yuriş töxtatildi"
+
+#: plugins/mapper/cmapmanager.cpp:1631
+#, kde-format
+msgid "Move Elements in map"
+msgstr "Xaritadagi elementlarni köçiriş"
+
+#: plugins/mapper/cmapmanager.cpp:1640
+#, kde-format
+msgid "Make Path Two-Way"
+msgstr "Yölni ikki tomonlama qiliş"
+
+#: plugins/mapper/cmapmanager.cpp:1650
+#, kde-format
+msgid "Make Path One-Way"
+msgstr "Yölni bir tomonlama qiliş"
+
+#: plugins/mapper/cmapmanager.cpp:1686 plugins/mapper/cmapmanager.cpp:1695
+#, kde-format
+msgid "Change Element Property"
+msgstr "Element xossasini özgartiriş"
+
+#: plugins/mapper/cmapmanager.cpp:1768
+#, kde-format
+msgid "Root Zone"
+msgstr "Ildiz zonasi"
+
+#: plugins/mapper/cmapmanager.cpp:1784
+#, kde-format
+msgid "Test room 1"
+msgstr "Sinov xonasi 1"
+
+#: plugins/mapper/cmapmanager.cpp:1787
+#, kde-format
+msgid "Test room 2"
+msgstr "Sinov xonasi 2"
+
+#: plugins/mapper/cmapmanager.cpp:1790
+#, kde-format
+msgid "Test room 3"
+msgstr "Sinov xonasi 3"
+
+#: plugins/mapper/cmapmanager.cpp:1793
+#, kde-format
+msgid "Test room 4"
+msgstr "Sinov xonasi 4"
+
+#: plugins/mapper/cmapmanager.cpp:1809
+#, kde-format
+msgid "Set Special Exit"
+msgstr "Maxsus çiqişni belgilaş"
+
+#: plugins/mapper/cmappath.cpp:602 plugins/mapper/cmapview.cpp:684
+#, kde-format
+msgid "Add Bend"
+msgstr "Buriliş qöşiş"
+
+#: plugins/mapper/cmappath.cpp:614 plugins/mapper/plugins/standard/tools/cmaptoolselect.cpp:210
+#, kde-format
+msgid "Move Bend"
+msgstr "Burilişni siljitiş"
+
+#: plugins/mapper/cmappath.cpp:629 plugins/mapper/cmapview.cpp:702
+#, kde-format
+msgid "Delete Path Segment"
+msgstr "Yöl qismini öçiriş"
+
+#: plugins/mapper/cmapview.cpp:52 plugins/mapper/kmuddy_mapper.cpp:59
+#, kde-format
+msgid "Mapper"
+msgstr "Xarita tuzuvçi"
+
+#: plugins/mapper/cmapview.cpp:79
+#, kde-format
+msgid "Follow Moves"
+msgstr "Harakatlarni kuzatiş"
+
+#: plugins/mapper/cmapview.cpp:85
+#, kde-format
+msgid "Auto Create"
+msgstr "Avto yaratiş"
+
+#: plugins/mapper/cmapview.cpp:122
+#, kde-format
+msgid "&Grid"
+msgstr "&Tör"
+
+#: plugins/mapper/cmapview.cpp:127
+#, kde-format
+msgid "Display Upper Level"
+msgstr "Yuqori qavatni körsatiş"
+
+#: plugins/mapper/cmapview.cpp:132
+#, kde-format
+msgid "Display Lower Level"
+msgstr "Quyi qavatni körsatiş"
+
+#: plugins/mapper/cmapview.cpp:137
+#, kde-format
+msgid "Delete Current Level"
+msgstr "Joriy darajani öçiriş"
+
+#: plugins/mapper/cmapview.cpp:142
+#, kde-format
+msgid "Create New Zone"
+msgstr "Yangi hudud yaratiş"
+
+#: plugins/mapper/cmapview.cpp:147
+#, kde-format
+msgid "Delete Current Zone"
+msgstr "Joriy hududni öçiriş"
+
+#: plugins/mapper/cmapview.cpp:154
+#, kde-format
+msgid "Map Upper Level"
+msgstr "Yuqori daraja xaritasi"
+
+#: plugins/mapper/cmapview.cpp:158
+#, kde-format
+msgid "Map Lower Level"
+msgstr "Quyi daraja xaritasi"
+
+#: plugins/mapper/cmapview.cpp:165
+#, kde-format
+msgid "Set &Current Position"
+msgstr "&Joriy örinni belgilaş"
+
+#: plugins/mapper/cmapview.cpp:169
+#, kde-format
+msgid "Set Room to &Login Point"
+msgstr "Xonani &kiriş nuqtasi sifatida belgilaş"
+
+#: plugins/mapper/cmapview.cpp:173
+#, kde-format
+msgid "&Speed walk to room"
+msgstr "Xonaga &tez yuriş"
+
+#: plugins/mapper/cmapview.cpp:177
+#, kde-format
+msgid "&Delete room"
+msgstr "Xonani &öçiriş"
+
+#: plugins/mapper/cmapview.cpp:182 plugins/mapper/cmapview.cpp:194
+#: plugins/mapper/cmapview.cpp:226
+#, kde-format
+msgid "&Properties"
+msgstr "&Xossalari"
+
+#: plugins/mapper/cmapview.cpp:189
+#, kde-format
+msgid "&Delete Text"
+msgstr "Matnni &öçiriş"
+
+#: plugins/mapper/cmapview.cpp:201
+#, kde-format
+msgid "&One way"
+msgstr "&Bir tomonlama"
+
+#: plugins/mapper/cmapview.cpp:205
+#, kde-format
+msgid "&Two way"
+msgstr "&Ikki tomonlama"
+
+#: plugins/mapper/cmapview.cpp:209
+#, kde-format
+msgid "&Add Bend"
+msgstr "Buriliş &qöşiş"
+
+#: plugins/mapper/cmapview.cpp:213
+#, kde-format
+msgid "&Remove Segment"
+msgstr "Qismni &olib taşlaş"
+
+#: plugins/mapper/cmapview.cpp:217
+#, kde-format
+msgid "&Edit Bends"
+msgstr "Burilişlarni &tahrirlaş"
+
+#: plugins/mapper/cmapview.cpp:221
+#, kde-format
+msgid "&Delete Path"
+msgstr "Yölni &öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdHide)
+#: plugins/mapper/cmapview.cpp:231 plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:390
+#, kde-format
+msgid "Hide"
+msgstr "Yarişiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdCustom)
+#: plugins/mapper/cmapview.cpp:240 plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:380
+#, kde-format
+msgid "Custom"
+msgstr "Maxsus"
+
+#: plugins/mapper/cmapview.cpp:243
+#, kde-format
+msgid "&Label"
+msgstr "&Yorliq"
+
+#: plugins/mapper/cmapview.cpp:584
+#, kde-format
+msgid "There is no level in that direction. Do you want to create a new one?"
+msgstr "Bu yönalişda daraja yöq. Yangisini yaratişni xohlaysizmi?"
+
+#: plugins/mapper/cmapview.cpp:584
+#, kde-format
+msgid "Create New Level"
+msgstr "Yangi daraja yaratiş"
+
+#: plugins/mapper/cmapview.cpp:606
+#, kde-format
+msgid "Are you sure that you want to delete the current level?"
+msgstr "Joriy darajani öçirişga işonçingiz komilmi?"
+
+#: plugins/mapper/cmapview.cpp:613
+#, kde-format
+msgid "Please enter the name of the new zone:"
+msgstr "Iltimos, yangi hudud nomini kiriting:"
+
+#: plugins/mapper/cmapview.cpp:622
+#, kde-format
+msgid ""
+"Are you sure that you want to delete the current zone? This cannot be undone."
+msgstr "Joriy hududni öçirişga işonçingiz komilmi? Buni bekor qilib bölmaydi."
+
+#: plugins/mapper/cmapview.cpp:759
+#, kde-format
+msgid "Change room label position"
+msgstr "Xona yorliği örnini özgartiriş"
+
+#: plugins/mapper/cmapview.cpp:785
+#, kde-format
+msgid "Change zone label position"
+msgstr "Hudud yorliği örnini özgartiriş"
+
+#: plugins/mapper/cmapviewstatusbar.cpp:55
+#, kde-format
+msgid "Current Room : "
+msgstr "Joriy xona : "
+
+#: plugins/mapper/cmapviewstatusbar.cpp:56
+#, kde-format
+msgid "Level : "
+msgstr "Daraja : "
+
+#: plugins/mapper/cmapviewstatusbar.cpp:57
+#, kde-format
+msgid "Zone : "
+msgstr "Hudud : "
+
+#: plugins/mapper/cmapzone.cpp:34
+#, kde-format
+msgid "Unnamed Zone"
+msgstr "Nomsiz hudud"
+
+#: plugins/mapper/cmapzonemanager.cpp:232
+#, kde-format
+msgid "This is not a KMuddy map list."
+msgstr "Bu KMuddy xarita röyxati emas."
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DlgMapColorBase)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:14
+#, kde-format
+msgid "Mapper Colors Options"
+msgstr "Xaritaçi ranglari parametrlari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraCurrentLevel)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:26
+#, kde-format
+msgid "Current Level"
+msgstr "Joriy daraja"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDefaultPath)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:57
+#, kde-format
+msgid "Default Path Color"
+msgstr "Standart yöl rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDefaultRoom)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:67
+#, kde-format
+msgid "Default Room Color"
+msgstr "Standart xona rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblCurrentPosition)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:115
+#, kde-format
+msgid "Current Position Color"
+msgstr "Joriy örin rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSpecialExit)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:125
+#, kde-format
+msgid "Special Exit Color"
+msgstr "Maxsus çiqiş rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLoginRoom)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:135
+#, kde-format
+msgid "Login Room Color"
+msgstr "Kiriş xonasi rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblEdit)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:183
+#, kde-format
+msgid "Edit Mode Color"
+msgstr "Tahrirlaş rejimi rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDefaultText)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:212
+#, kde-format
+msgid "Default Text Color"
+msgstr "Standart matn rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDefaultZone)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:222
+#, kde-format
+msgid "Default Zone Color"
+msgstr "Standart hudud rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSelected)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:289
+#, kde-format
+msgid "Selected Color"
+msgstr "Tanlangan rang"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraLowerLevel)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:310
+#, kde-format
+msgid "Lower Level"
+msgstr "Quyi daraja"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLowerRoom)
+#. i18n: ectx: property (text), widget (QLabel, lblUpperRoom)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:322
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:482
+#, kde-format
+msgid "Room Color"
+msgstr "Xona rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLowerPath)
+#. i18n: ectx: property (text), widget (QLabel, lblUpperPath)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:351
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:472
+#, kde-format
+msgid "Path Color"
+msgstr "Yöl rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLowerText)
+#. i18n: ectx: property (text), widget (QLabel, lblUpperText)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:361
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:502
+#, kde-format
+msgid "Text Color"
+msgstr "Matnning rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLowerZone)
+#. i18n: ectx: property (text), widget (QLabel, lblUpperZone)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:371
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:492
+#, kde-format
+msgid "Zone Color"
+msgstr "Hudud rangi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraUpperLevel)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:441
+#, kde-format
+msgid "Upper Level"
+msgstr "Yuqori daraja"
+
+#. i18n: ectx: property (text), widget (QLabel, lblBackground)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:578
+#, kde-format
+msgid "Background Color"
+msgstr "Qöşimça orqa fon rangi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblGrid)
+#: plugins/mapper/dialogs/dlgmapcolorbase.ui:607
+#, kde-format
+msgid "Grid Color"
+msgstr "Tör rangi"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DlgMapDirectionsBase)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:17
+#, kde-format
+msgid "Directions"
+msgstr "Yönalişlar"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_fraDirectionsLong)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:29
+#, kde-format
+msgid "Long Directions Commands"
+msgstr "Uzun yönaliş buyruqlari"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblNorthLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblNorthShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:71
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:216
+#, kde-format
+msgid "North"
+msgstr "Şimol"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblEastLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblEastShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:81
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:226
+#, kde-format
+msgid "East"
+msgstr "Şarq"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblSouthLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblSouthShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:91
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:236
+#, kde-format
+msgid "South"
+msgstr "Janub"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblWestLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblWestShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:101
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:246
+#, kde-format
+msgid "West"
+msgstr "Ğarb"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblNorthEastLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblNorthEastShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:131
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:276
+#, kde-format
+msgid "North East"
+msgstr "Şimoliy Şarq"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblSouthEastLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblSouthEastShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:141
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:286
+#, kde-format
+msgid "South East"
+msgstr "Janubiy Şarq"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblSouthWestLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblSouthWestShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:151
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:296
+#, kde-format
+msgid "South West"
+msgstr "Janubiy Ğarb"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblNorthWestLong)
+#. i18n: ectx: property (text), widget (QLabel, m_lblNorthWestShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:161
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:306
+#, kde-format
+msgid "North West"
+msgstr "Şimoliy Ğarb"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_fraDirectionsShort)
+#: plugins/mapper/dialogs/dlgmapdirectionsbase.ui:174
+#, kde-format
+msgid "Short Directions Commands"
+msgstr "Qisqa yönaliş buyruqlari"
+
+#: plugins/mapper/dialogs/dlgmapmovement.cpp:85
+#: plugins/mapper/dialogs/dlgmapmovement.cpp:96
+#, kde-format
+msgid "Enter invalid movement string as a regular expression"
+msgstr "Notöğri harakat satrini muntazam ifoda sifatida kiriting"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_fraMovement)
+#: plugins/mapper/dialogs/dlgmapmovementbase.ui:17
+#, kde-format
+msgid "Valid Room Checking"
+msgstr "Töğri xonani tekşiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_chkEnableValidRoomChecking)
+#: plugins/mapper/dialogs/dlgmapmovementbase.ui:23
+#, kde-format
+msgid "Enable valid room checking"
+msgstr "Töğri xonani tekşirişni yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblInvalidMoveStrs)
+#: plugins/mapper/dialogs/dlgmapmovementbase.ui:30
+#, kde-format
+msgid "Invalid Move Strings"
+msgstr "Notöğri harakat satrlari"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_cmdAdd)
+#: plugins/mapper/dialogs/dlgmapmovementbase.ui:61
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_cmdEdit)
+#: plugins/mapper/dialogs/dlgmapmovementbase.ui:68
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_cmdRemove)
+#: plugins/mapper/dialogs/dlgmapmovementbase.ui:75
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: plugins/mapper/dialogs/dlgmappathproperties.cpp:298
+#: plugins/mapper/dialogs/dlgmappathproperties.cpp:300
+#, kde-format
+msgid "Changed Path Properties"
+msgstr "Özgartirilgan yöl xossalari"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, DlgMapPathPropertiesBase)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:14
+#, kde-format
+msgid "Path Properties"
+msgstr "Yöl xossalari"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabExits)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:30
+#, kde-format
+msgid "Exits"
+msgstr "Çiqişlar"
+
+#. i18n: ectx: property (title), widget (QGroupBox, grdExits)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:42
+#, kde-format
+msgid "Exit Details"
+msgstr "Çiqiş tafsilotlari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, optTwoWay)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:54
+#, kde-format
+msgid "Two Way Exit"
+msgstr "Ikki tomonlama çiqiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, chkNormal)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:61
+#, kde-format
+msgid "Nor&mal exit"
+msgstr "Oddiy &çiqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSrc)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:84
+#, kde-format
+msgid "Source Directions"
+msgstr "Manba yönalişlari"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdE)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcE)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestE)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:124
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:488
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:322
+#, kde-format
+msgid "E"
+msgstr "E"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdS)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcS)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestS)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:146
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:510
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:190
+#, kde-format
+msgid "S"
+msgstr "S"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdW)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcW)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestW)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:190
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:466
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:256
+#, kde-format
+msgid "W"
+msgstr "Vt"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdNE)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcNE)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestNE)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:212
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:378
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:344
+#, kde-format
+msgid "NE"
+msgstr "ŞŞ"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdNW)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcNW)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestNW)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:234
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:444
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:278
+#, kde-format
+msgid "NW"
+msgstr "ŞĞ"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdSE)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcSE)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestSE)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:256
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:400
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:212
+#, kde-format
+msgid "SE"
+msgstr "JŞ"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdN)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcN)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestN)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:278
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:422
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:300
+#, kde-format
+msgid "N"
+msgstr "N"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdSW)
+#. i18n: ectx: property (text), widget (QPushButton, cmdSrcSW)
+#. i18n: ectx: property (text), widget (QPushButton, cmdDestSW)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:300
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:532
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:234
+#, kde-format
+msgid "SW"
+msgstr "JĞ"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDest)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:338
+#, kde-format
+msgid "Destination Direction"
+msgstr "Manzil yönalişi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, chkSpecial)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:574
+#, kde-format
+msgid "Spec&ial Exit"
+msgstr "Max&sus çiqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSpecial)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:581
+#, kde-format
+msgid "Special Command"
+msgstr "Maxsus buyruq"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSrcToDest)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:599
+#, kde-format
+msgid "Source To Destination:"
+msgstr "Manbadan manzilga:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDestToSrc)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:622
+#, kde-format
+msgid "Destination To Source:"
+msgstr "Manzildan manbaga:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraSrcDestCommands)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:653
+#, kde-format
+msgid "Src To Destination Commands"
+msgstr "Manbadan manzilga buyruqlar"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSrcBefore)
+#. i18n: ectx: property (text), widget (QLabel, lblDestBefore)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:665
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:706
+#, kde-format
+msgid "Before walking path:"
+msgstr "Yöldan ötişdan oldin:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSrcAfter)
+#. i18n: ectx: property (text), widget (QLabel, lblDestAfter)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:678
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:719
+#, kde-format
+msgid "After walking path:"
+msgstr "Yöldan ötgandan keyin:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraDestSrcCommands)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:694
+#, kde-format
+msgid "Destination To Source Commands"
+msgstr "Manzildan manbaga buyruqlar"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdOk)
+#. i18n: ectx: property (text), widget (QPushButton, cmdOK)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:779
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:643
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:458
+#, kde-format
+msgid "OK"
+msgstr "OK"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdCancel)
+#: plugins/mapper/dialogs/dlgmappathpropertiesbase.ui:786
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:653
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:468
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: plugins/mapper/dialogs/dlgmaproomproperties.cpp:96
+#: plugins/mapper/dialogs/dlgmaptextproperties.cpp:216
+#, kde-format
+msgid "Changed Room Properties"
+msgstr "Özgartirilgan xona xossalari"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, DlgMapRoomPropertiesBase)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:14
+#, kde-format
+msgid "Room Properties"
+msgstr "Xona xossalari"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabDescription)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:30
+#, kde-format
+msgid "&Description"
+msgstr "&Tavsif"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLabel)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:42
+#, kde-format
+msgid "Label:"
+msgstr "Yorliq:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDescription)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:55
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabAppearance)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:69
+#, kde-format
+msgid "&Appearance"
+msgstr "&Taşqi köriniş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraColor)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:81
+#, kde-format
+msgid "Color"
+msgstr "Rang"
+
+#. i18n: ectx: property (text), widget (QLabel, lblRoomColor)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:101
+#, kde-format
+msgid "Room Color:"
+msgstr "Xona rangi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkUseDefaltColor)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:148
+#, kde-format
+msgid "Default room color"
+msgstr "Standart xona rangi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraLabelPos)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:158
+#, kde-format
+msgid "LabelPosition"
+msgstr "Yorliq örni"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabExits)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:438
+#, kde-format
+msgid "&Exits"
+msgstr "&Çiqişlar"
+
+#. i18n: ectx: property (text), widget (QLabel, lblExits)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:458
+#, kde-format
+msgid "Room Exits:"
+msgstr "Xona çiqişlari:"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, lstPaths)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:472
+#, kde-format
+msgid "Direction"
+msgstr "Yönaliş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, lstPaths)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:477
+#, kde-format
+msgid "Before command"
+msgstr "Oldingi buyruq"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, lstPaths)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:482
+#, kde-format
+msgid "After command"
+msgstr "Keyingi buyruq"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdPathProperties)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:516
+#, kde-format
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabContents)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:533
+#, kde-format
+msgid "&Contents"
+msgstr "&Tarkibi"
+
+#. i18n: ectx: property (text), widget (QLabel, lblContents)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:553
+#, kde-format
+msgid "RoomContents:"
+msgstr "Xona tarkibi:"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdAddItem)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:599
+#, kde-format
+msgid "New Item"
+msgstr "Yangi band"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdRemoveItem)
+#: plugins/mapper/dialogs/dlgmaproompropertiesbase.ui:606
+#, kde-format
+msgid "Remove Item"
+msgstr "Elementni olib taşlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DlgMapSpeedwalkBase)
+#: plugins/mapper/dialogs/dlgmapspeedwalkbase.ui:14
+#, kde-format
+msgid "Speedwalk Options"
+msgstr "Tez yuriş parametrlari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraLimit)
+#: plugins/mapper/dialogs/dlgmapspeedwalkbase.ui:26
+#, kde-format
+msgid "Limit Speedwalk Moves"
+msgstr "Tez yuriş harakatlarini çeklaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, chkLimitSpeedwalk)
+#: plugins/mapper/dialogs/dlgmapspeedwalkbase.ui:38
+#, kde-format
+msgid "Limit speedwalk moves"
+msgstr "Tez yuriş harakatlarini çeklaş"
+
+#. i18n: ectx: property (text), widget (QLabel, lblLimitSpeedwalk)
+#: plugins/mapper/dialogs/dlgmapspeedwalkbase.ui:53
+#, kde-format
+msgid "Number of moves before aborting:"
+msgstr "Bekor qilişdan oldingi harakatlar soni:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, fraDelay)
+#: plugins/mapper/dialogs/dlgmapspeedwalkbase.ui:106
+#, kde-format
+msgid "Delay Speedwalk Moves"
+msgstr "Tez yuriş harakatlarini keçiktiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, lblDelay)
+#: plugins/mapper/dialogs/dlgmapspeedwalkbase.ui:118
+#, kde-format
+msgid "Delay before sending next command (centi secconds)"
+msgstr "Keyingi buyruqni yuborişdan oldingi keçikiş (santisoniyalar)"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, DlgMapTextPropertiesBase)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:14
+#, kde-format
+msgid "Text Properties"
+msgstr "Matn xossalari"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab1)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:27
+#, kde-format
+msgid "&Font"
+msgstr "&Şrift"
+
+#. i18n: ectx: property (text), widget (QLabel, lblFamily)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:55
+#, kde-format
+msgid "Family:"
+msgstr "Oila:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblColor_2)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:117
+#, kde-format
+msgid "Color:"
+msgstr "Rang:"
+
+#. i18n: ectx: property (text), widget (KColorButton, cmdColor)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:139
+#, kde-format
+msgid "Button"
+msgstr "Tugma"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab2)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:169
+#, kde-format
+msgid "S&ize"
+msgstr "&Ölçam"
+
+#. i18n: ectx: property (title), widget (QGroupBox, GroupBox1)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:189
+#, kde-format
+msgid "Actual Size "
+msgstr "Haqiqiy ölçam "
+
+#. i18n: ectx: property (text), widget (QLabel, Width_2)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:219
+#, kde-format
+msgid "Width (pixels):"
+msgstr "Kenglik (piksel):"
+
+#. i18n: ectx: property (text), widget (QLabel, lblHeight_2)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:229
+#, kde-format
+msgid "Height (pixels):"
+msgstr "Balandlik (piksel):"
+
+#. i18n: ectx: property (title), widget (QGroupBox, GroupBox2)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:254
+#, kde-format
+msgid "Font Size"
+msgstr "Şrift ölçami"
+
+#. i18n: ectx: property (text), widget (QLabel, lblSize_2)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:300
+#, kde-format
+msgid "Enter font size:"
+msgstr "Şrift ölçamini kiriting:"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdSetSize)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:346
+#, kde-format
+msgid "Set Size"
+msgstr "Ölçamni belgilaş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab3)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:379
+#: plugins/mapper/plugins/standard/tools/cmaptooltext.cpp:33
+#, kde-format
+msgid "Text"
+msgstr "Matn"
+
+#. i18n: ectx: property (text), widget (QLabel, lblText)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:391
+#, kde-format
+msgid "Text:"
+msgstr "Matn:"
+
+#. i18n: ectx: property (text), widget (QLabel, lblPreview)
+#: plugins/mapper/dialogs/dlgmaptextpropertiesbase.ui:408
+#, kde-format
+msgid "Preview:"
+msgstr "Oldindan köriş:"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DlgSpeedwalkProgressBase)
+#: plugins/mapper/dialogs/dlgspeedwalkprogressbase.ui:26
+#, kde-format
+msgid "Speedwalk Progress"
+msgstr "Tez yuriş jarayoni"
+
+#. i18n: ectx: property (text), widget (QPushButton, cmdAbort)
+#: plugins/mapper/dialogs/dlgspeedwalkprogressbase.ui:44
+#, kde-format
+msgid "x"
+msgstr "x"
+
+#: plugins/mapper/kmuddy_mapper.cpp:70
+#, kde-format
+msgid "Show &mapper"
+msgstr "&Xaritaçini körsatiş"
+
+#. i18n: ectx: ToolBar (tools)
+#: plugins/mapper/kmuddymapperpart.rc:10
+#, kde-format
+msgid "Tools"
+msgstr "Asboblar"
+
+#. i18n: ectx: ToolBar (navigation)
+#: plugins/mapper/kmuddymapperpart.rc:21
+#, kde-format
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: plugins/mapper/plugins/standard/cmapcmdmoveelements.cpp:28
+#, kde-format
+msgid "Move Elements"
+msgstr "Elementlarni köçiriş"
+
+#: plugins/mapper/plugins/standard/cmapcmdnotes.cpp:27
+#, kde-format
+msgid "Change element notes"
+msgstr "Element izohlarini özgartiriş"
+
+#: plugins/mapper/plugins/standard/cmappluginstandard.cpp:70
+#, kde-format
+msgid "Notes"
+msgstr "Eslatmalar"
+
+#: plugins/mapper/plugins/standard/propertyPanes/cmapnotespane.cpp:36
+#, kde-format
+msgid "Notes:"
+msgstr "Eslatmalar:"
+
+#: plugins/mapper/plugins/standard/tools/cmaptooleraser.cpp:57
+#, kde-format
+msgid "Eraser"
+msgstr "Öçirğiç"
+
+#: plugins/mapper/plugins/standard/tools/cmaptoolselect.cpp:34
+#, kde-format
+msgid "Select"
+msgstr "Tanlang"
+
+#: plugins/scripting/cscript.cpp:68
+#, kde-format
+msgid "Sorry, single-instance script."
+msgstr "Keçirasiz, yagona nusxali skript."
+
+#: plugins/scripting/cscripteditor.cpp:61
+#, kde-format
+msgid "Script &name"
+msgstr "Skript &nomi"
+
+#: plugins/scripting/cscripteditor.cpp:65
+#, kde-format
+msgid "Name of this script."
+msgstr "Bu skriptning nomi."
+
+#: plugins/scripting/cscripteditor.cpp:69
+#, kde-format
+msgid "&Command to execute"
+msgstr "Bajariladigan &buyruq"
+
+#: plugins/scripting/cscripteditor.cpp:73
+#, kde-format
+msgid ""
+"Command to execute, including parameters. Note that you can specify more param"
+"eters when executing the command from the input line, if you enable the Allow "
+"parameters checkbox."
+msgstr ""
+"Bajariladigan buyruq, jumladan parametrlar. Agar \"Parametrlarga ruxsat "
+"beriş\" katakçasini yoqsangiz, buyruqni kiriş satridan bajarayotganda "
+"köproq parametrlar körsatişingiz mumkinligini yodda tuting."
+
+#: plugins/scripting/cscripteditor.cpp:82
+#, kde-format
+msgid ""
+"Working directory for the script. Script will behave exactly as if it was run "
+"from this directory in console."
+msgstr ""
+"Skript uçun işçi katalog. Skript xuddi konsolda uşbu katalogdan işga "
+"tuşirilgandek işlaydi."
+
+#: plugins/scripting/cscripteditor.cpp:90
+#, kde-format
+msgid "Send user commands"
+msgstr "Foydalanuvçi buyruqlarini yuboriş"
+
+#: plugins/scripting/cscripteditor.cpp:91
+#, kde-format
+msgid ""
+"If script input is enabled, this enables sending of all sent commands to the s"
+"cript."
+msgstr ""
+"Agar skript kirişi yoqilgan bölsa, bu yuborilgan barça buyruqlarni "
+"skriptga yuborişni yoqadi."
+
+#: plugins/scripting/cscripteditor.cpp:94
+#, kde-format
+msgid "Enable communication"
+msgstr "Aloqani yoqiş"
+
+#: plugins/scripting/cscripteditor.cpp:95
+#, kde-format
+msgid ""
+"Enables identification of lines of server output. Refer to the manual for more"
+" information."
+msgstr ""
+"Server çiqiş satrlarini aniqlaşni yoqadi. Qöşimça ma'lumot uçun "
+"qöllanmaga qarang."
+
+#: plugins/scripting/cscripteditor.cpp:98
+#, kde-format
+msgid "Single-instance script"
+msgstr "Yagona nusxali skript"
+
+#: plugins/scripting/cscripteditor.cpp:99
+#, kde-format
+msgid ""
+"If an instance of this script is already running, another one can not be start"
+"ed."
+msgstr ""
+"Agar bu skriptning bir nusxasi allaqaçon işlayotgan bölsa, boşqasini işga "
+"tuşirib bölmaydi."
+
+#: plugins/scripting/cscripteditor.cpp:102
+#, kde-format
+msgid "Use flow control"
+msgstr "Oqim boşqaruvidan foydalaniş"
+
+#: plugins/scripting/cscripteditor.cpp:103
+#, kde-format
+msgid ""
+"<p>If enabled, flow control will be used for this script. Flow control ensures"
+" that scripts are kept in sync, that means, that if two lines arrive from the "
+"server, the second one is not sent to the scripts until all running scripts ha"
+"ve received the first one. However, in some situations, it's better not to use"
+" this feature.</p><p>If you don't need to disable flow control for some reason"
+", leave this on.</p>"
+msgstr ""
+"<p>Agar yoqilgan bölsa, bu skript uçun oqim boşqaruvi işlatiladi. Oqim "
+"boşqaruvi skriptlarning sinxron saqlanişini ta'minlaydi, ya'ni agar "
+"serverdan ikkita satr kelsa, işlayotgan barça skriptlar birinçisini "
+"olmagunça ikkinçisi skriptlarga yuborilmaydi. Biroq ba'zi vaziyatlarda bu "
+"funksiyani işlatmagan ma'qul.</p><p>Agar biror sababga köra oqim "
+"boşqaruvini öçiriş zarur bölmagan bölsa, buni yoqilgan holda "
+"qoldiring.</p>"
+
+#: plugins/scripting/cscripteditor.cpp:111
+#, kde-format
+msgid "Communicate variables"
+msgstr "Özgaruvçilarni almaşiş"
+
+#: plugins/scripting/cscripteditor.cpp:112
+#, kde-format
+msgid ""
+"If enabled, a UNIX domain socket will be created, allowing you to obtain and m"
+"odify actual variable values. More information in the documentation."
+msgstr ""
+"Agar yoqilgan bölsa, haqiqiy özgaruvçi qiymatlarini oliş va özgartiriş "
+"imkonini beruvçi UNIX domen soketi yaratiladi. Qöşimça ma'lumot "
+"hujjatlarda."
+
+#: plugins/scripting/cscripteditor.cpp:145
+#, kde-format
+msgid "Choose script"
+msgstr "Skriptni tanlaş"
+
+#: plugins/scripting/cscripteditor.cpp:153
+#, kde-format
+msgid "Choose working directory"
+msgstr "Işçi katalogni tanlaş"
+
+#: plugins/scripting/cscriptlist.cpp:87
+#, kde-format
+msgid "Such external script does not exist!"
+msgstr "Bunday taşqi skript mavjud emas!"
+
+#: plugins/scripting/dlgrunninglist.cpp:31
+#, kde-format
+msgid "Running scripts"
+msgstr "Işlayotgan skriptlar"
+
+#: plugins/scripting/dlgrunninglist.cpp:39
+#, kde-format
+msgid "&Running scripts"
+msgstr "&Işlayotgan skriptlar"
+
+#: plugins/scripting/dlgrunninglist.cpp:50
+#, kde-format
+msgid "&Terminate"
+msgstr "&Tugatiş"
+
+#: plugins/scripting/dlgrunninglist.cpp:54
+#, kde-format
+msgid "&Kill"
+msgstr "&Majburiy töxtatiş"
+
+#: plugins/scripting/scriptingplugin.cpp:62
+#, kde-format
+msgid "/exec: Script list is not available."
+msgstr "/exec: Skriptlar röyxati mavjud emas."
+
+#: plugins/scripting/scriptingplugin.cpp:122
+#, kde-format
+msgid "Scripts"
+msgstr "Skriptlar"
+
+#: plugins/vartrigs/cvartriggereditor.cpp:61
+#, kde-format
+msgid "Variable name that this trigger will be reacting on."
+msgstr "Bu trigger javob beradigan özgaruvçi nomi."
+
+#: plugins/vartrigs/cvartriggereditor.cpp:63
+#, kde-format
+msgid "&Commands"
+msgstr "&Buyruqlar"
+
+#: plugins/vartrigs/cvartriggereditor.cpp:66
+#, kde-format
+msgid "Commands that will be executed when this trigger matches."
+msgstr "Bu trigger mos kelganda bajariladigan buyruqlar."
+
+#: plugins/vartrigs/vartrigplugin.cpp:39
+#, kde-format
+msgid "Variable Triggers"
+msgstr "Özgaruvçi triggerlari"
+
+#: plugins/varviewer/dlgvarviewer.cpp:70
+#, kde-format
+msgid "Variable"
+msgstr "Özgaruvçi"
+
+#: plugins/varviewer/dlgvarviewer.cpp:141
+#, kde-format
+msgid "Variables"
+msgstr "Ö&zgaruvçilar:"

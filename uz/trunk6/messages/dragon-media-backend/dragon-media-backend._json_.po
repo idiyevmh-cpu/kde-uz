@@ -1,0 +1,53 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dragon-media-backend._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 01:07+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/sink/pipewire_sink.json
+msgctxt "Name"
+msgid "PipeWire Audio Sink"
+msgstr "PipeWire audio çiqişi"
+
+#: src/sink/pulseaudio_sink.json
+msgctxt "Name"
+msgid "PulseAudio Audio Sink"
+msgstr "PulseAudio audio çiqişi"
+
+#: src/sink/sdl_sink.json
+msgctxt "Name"
+msgid "SDL3 Audio Sink"
+msgstr "SDL3 audio çiqişi"
+
+#: src/sink/pipewire_sink.json
+msgctxt "Description"
+msgid "PipeWire audio output for Dragon Media Backend"
+msgstr "Dragon Media Backend uçun PipeWire audio çiqişi"
+
+#: src/sink/pulseaudio_sink.json
+msgctxt "Description"
+msgid "PulseAudio audio output for Dragon Media Backend"
+msgstr "Dragon Media Backend uçun PulseAudio audio çiqişi"
+
+#: src/sink/sdl_sink.json
+msgctxt "Description"
+msgid "SDL3 audio output for Dragon Media Backend"
+msgstr "Dragon Media Backend uçun SDL3 audio çiqişi"
+
+#: src/sink/pipewire_sink.json src/sink/pulseaudio_sink.json
+#: src/sink/sdl_sink.json
+msgctxt "Authors Name"
+msgid "Ian Monroe"
+msgstr "Ian Monroe"

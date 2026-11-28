@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kshisen.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kshisen.appdata.xml:9
+msgid "KShisen"
+msgstr "KShisen"
+
+#. (itstool) path: component/summary
+#: org.kde.kshisen.appdata.xml:10
+msgid "Shisen-Sho Mahjongg-like Tile Game"
+msgstr "Shisen-Sho Mahjongg turidagi toş öyini"
+
+#. (itstool) path: description/p
+#: org.kde.kshisen.appdata.xml:12
+msgid "KShisen is a solitaire-like game played using the standard set of Mahjong tiles. Unlike Mahjong however, KShisen has only one layer of scrambled tiles."
+msgstr "KShisen — Mahjong toşlarining standart töplami bilan öynaladigan pasyansga öxşaş öyin. Biroq Mahjongʼdan farqli ölaroq, KŞisenʼda aralaştirilgan toşlarning faqat bitta qatlami mavjud."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kshisen.appdata.xml:23
+msgid "Playing KShisen"
+msgstr "KShisen öynaş"

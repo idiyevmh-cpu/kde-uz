@@ -1,0 +1,1221 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kgraphviewer\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kgrapheditor.cpp:126 kgraphviewer.cpp:107
+#, kde-format
+msgid "Session Restore"
+msgstr "Seansni tiklaş"
+
+#: kgrapheditor.cpp:126
+#, kde-format
+msgid "Do you want to reload files from previous session?"
+msgstr "Oldingi sessiyadagi fayllarni qayta yuklaşni xohlaysizmi?"
+
+#: kgrapheditor.cpp:142
+#, kde-format
+msgid "Unable to start"
+msgstr "Işga tuşirib bölmadi"
+
+#: kgrapheditor.cpp:142 kgraphviewer.cpp:129
+#, kde-format
+msgid "Could not find the KGraphViewer part."
+msgstr "KGraphViewer qismini topib bölmadi."
+
+#: kgrapheditor.cpp:223 kgraphviewer.cpp:208
+#, kde-format
+msgid "Closes the current file"
+msgstr "Joriy faylni yopadi"
+
+#: kgrapheditor.cpp:234
+#, kde-format
+msgid "Create a New Vertex"
+msgstr "Yangi uş (tugun) yaratiş"
+
+#: kgrapheditor.cpp:239
+#, kde-format
+msgid "Create a New Edge"
+msgstr "Yangi qirra yaratiş"
+
+#: kgrapheditor.cpp:494
+#, kde-format
+msgid "Save current graph"
+msgstr "Joriy grafni saqlaş"
+
+#: kgrapheditorConfigDialog.cpp:48 kgraphviewerConfigDialog.cpp:55
+#, kde-format
+msgid "Parsing"
+msgstr "Tahlil qilinmoqda"
+
+#: kgrapheditorConfigDialog.cpp:49 kgraphviewerConfigDialog.cpp:56
+#, kde-format
+msgid "Reloading"
+msgstr "Qayta yuklanmoqda"
+
+#: kgrapheditorConfigDialog.cpp:50 kgraphviewerConfigDialog.cpp:57
+#, kde-format
+msgid "Opening"
+msgstr "Oçilmoqda"
+
+#: kgrapheditorConfigDialog.cpp:51 kgraphviewerConfigDialog.cpp:58
+#, kde-format
+msgid "Session Management"
+msgstr "Seansni boşqariş"
+
+#: KGraphEditorElementTreeWidget.cpp:50 KGraphEditorNodesTreeWidget.cpp:54
+#, kde-format
+msgid "Add a new attribute"
+msgstr "Yangi atribut qöşiş"
+
+#: KGraphEditorElementTreeWidget.cpp:56 KGraphEditorNodesTreeWidget.cpp:60
+#, kde-format
+msgid "Remove this attribute"
+msgstr "Uşbu atributni olib taşlaş"
+
+#: kgrapheditormain.cpp:40
+#, kde-format
+msgid "KGraphEditor"
+msgstr "KGraphEditor"
+
+#: kgrapheditormain.cpp:42
+#, kde-format
+msgid "A Graphviz DOT graph editor by KDE"
+msgstr "KDE tomonidan yaratilgan Graphviz DOT graf muharriri"
+
+#: kgrapheditormain.cpp:44
+#, kde-format
+msgid "© 2005–2010 Gaël de Chalendar"
+msgstr "© 2005–2010 Gaël de Chalendar"
+
+#: kgrapheditormain.cpp:57 main.cpp:59
+#, kde-format
+msgid "Path or URL to scan"
+msgstr "Tekşiriladigan yöl yoki URL"
+
+#: kgrapheditormain.cpp:57 main.cpp:59
+#, kde-format
+msgid "[url]"
+msgstr "[url]"
+
+#: kgrapheditormain.cpp:82 main.cpp:84
+#, kde-format
+msgid "Opening in new window confirmation"
+msgstr "Yangi oynada oçiş tasdiği"
+
+#: kgrapheditormain.cpp:82
+#, kde-format
+msgid ""
+"A KGraphEditor window is already open, do you want to open the file in it?"
+msgstr "KGraphEditor oynasi allaqaçon oçiq, faylni uning içida oçişni xohlaysizmi?"
+
+#: KGraphEditorNodesTreeWidget.cpp:65
+#, kde-format
+msgid "Remove this node"
+msgstr "Uşbu tugunni olib taşlaş"
+
+#. i18n: ectx: label, entry (reloadOnChangeMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:9 kgraphviewersettings.kcfg:9
+#, kde-format
+msgid "The answer to the question 'File modified, do you want to reload it'"
+msgstr "«Fayl özgartirildi, uni qayta yuklaşni xohlaysizmi» savoliga javob"
+
+#. i18n: ectx: label, entry (parsingMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:13 kgraphviewersettings.kcfg:13
+#, kde-format
+msgid ""
+"To choose whether to parse using an external command (usually dot) or the grap"
+"hviz library"
+msgstr "Taşqi buyruq (odatda dot) yoki graphviz kutubxonasi yordamida tahlil qilişni tanlaş uçun"
+
+#. i18n: ectx: label, entry (openInExistingWindowMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:17 kgraphviewersettings.kcfg:17
+#, kde-format
+msgid ""
+"The answer to the question 'If another window already exist when launching kgr"
+"aphviewer, should we open in it, open a new window or ask?'"
+msgstr "«kgraphviewer ni işga tuşirişda boşqa oyna allaqaçon mavjud bölsa, unda oçiş kerakmi, yangi oyna oçiş kerakmi yoki söraş kerakmi?» savoliga javob"
+
+#. i18n: ectx: label, entry (reopenPreviouslyOpenedFilesMode), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:21 kgraphviewersettings.kcfg:21
+#, kde-format
+msgid ""
+"The answer to the question 'Should the files that were opened in previous sess"
+"ions be reopened at startup?'"
+msgstr "«Oldingi sessiyalarda oçilgan fayllar işga tuşganda qayta oçilişi kerakmi?» savoliga javob"
+
+#. i18n: ectx: label, entry (birdsEyeViewEnabled), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:25 kgraphviewersettings.kcfg:25
+#: part/kgraphviewer_partsettings.kcfg:9
+#, kde-format
+msgid "If true, the bird's eye view will be shown if needed."
+msgstr "Agar rost bölsa, zarur bölganda quş nazari körinişi körsatiladi."
+
+#. i18n: ectx: label, entry (PreviouslyOpenedFiles), group (Notification Messages)
+#: kgrapheditorsettings.kcfg:29 kgraphviewersettings.kcfg:29
+#, kde-format
+msgid "The list of files that were opened in past instances of kgraphviewer"
+msgstr "kgraphviewer ning oldingi nusxalarida oçilgan fayllar röyxati"
+
+#. i18n: ectx: ToolBar (viewToolBar)
+#: kgrapheditorui.rc:22 kgraphviewerui.rc:16
+#, kde-format
+msgid "View Toolbar"
+msgstr "Köriniş asboblar paneli"
+
+#. i18n: ectx: ToolBar (helpToolBar)
+#: kgrapheditorui.rc:25 kgraphviewerui.rc:19
+#, kde-format
+msgid "Help Toolbar"
+msgstr "Yordam asboblar paneli"
+
+#. i18n: ectx: ToolBar (editToolBar)
+#: kgrapheditorui.rc:30
+#, kde-format
+msgid "Edit Toolbar"
+msgstr "Tahrirlaş asboblar paneli"
+
+#: kgraphviewer.cpp:106
+#, kde-format
+msgid "Do you want to reload files from the previous session?"
+msgstr "Oldingi sessiyadagi fayllarni qayta yuklaşni xohlaysizmi?"
+
+#: kgraphviewer.cpp:108
+#, kde-format
+msgctxt "@action:button"
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: kgraphviewer.cpp:109
+#, kde-format
+msgctxt "@action:button"
+msgid "Do Not Reload"
+msgstr "Qayta yuklanmasin"
+
+#: kgraphviewer.cpp:196
+#, kde-format
+msgid "Opens a new empty KGraphViewer window."
+msgstr "Yangi böş KGraphViewer oynasini oçadi."
+
+#: kgraphviewer.cpp:199
+#, kde-format
+msgid "Shows the file open dialog to choose a Graphviz DOT file to open."
+msgstr "Oçiş uçun Graphviz DOT faylini tanlaş uçun fayl oçiş muloqot oynasini körsatadi."
+
+#: kgraphviewer.cpp:202
+#, kde-format
+msgid ""
+"This lists files which you have opened recently, and allows you to easily open"
+" them again."
+msgstr ""
+"Bu yerda yaqinda oçilgan fayllar röyxati keltirilgan bölib, ularni osongina qa"
+"ytadan oçiş imkonini beradi."
+
+#: kgraphviewer.cpp:212
+#, kde-format
+msgid "Quits KGraphViewer."
+msgstr "KGraphViewer dan çiqadi."
+
+#: kgraphviewer.cpp:215
+#, kde-format
+msgid "Shows or hides the status bar."
+msgstr "Holat satrini körsatadi yoki yaşiradi."
+
+#: kgraphviewer.cpp:218
+#, kde-format
+msgid "Toolbar configuration."
+msgstr "Asboblar panelini sozlaş."
+
+#: kgraphviewer.cpp:221
+#, kde-format
+msgid "Main KGraphViewer configuration options."
+msgstr "Asosiy KGraphViewer sozlama parametrlari."
+
+#: kgraphviewerConfigDialog.cpp:54
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#. i18n: ectx: label, entry (backgroundColor), group (Appearance)
+#: kgraphviewersettings.kcfg:34
+#, kde-format
+msgid "Background color of the graph view."
+msgstr "Graf körinişining fon rangi."
+
+#: main.cpp:39
+#, kde-format
+msgid "KGraphViewer"
+msgstr "KGraphViewer"
+
+#: main.cpp:41
+#, kde-format
+msgid "A Graphviz DOT graph viewer"
+msgstr "Graphviz DOT graf köruvçisi"
+
+#: main.cpp:43
+#, kde-format
+msgid "(C) 2005-2010 Gaël de Chalendar"
+msgstr "(C) 2005-2010 Gaël de Chalendar"
+
+#: main.cpp:46
+#, kde-format
+msgid "Gaël de Chalendar"
+msgstr "Gaël de Chalendar"
+
+#: main.cpp:46
+#, kde-format
+msgid "Original Author and current maintainer"
+msgstr "Asl muallif va joriy qöllab-quvvatlovçi"
+
+#: main.cpp:47
+#, kde-format
+msgid "Reimar Döffinger"
+msgstr "Reimar Döffinger"
+
+#: main.cpp:47 main.cpp:48 main.cpp:49 main.cpp:50
+#, kde-format
+msgid "Contributor"
+msgstr "Hissa qöşuvçi"
+
+#: main.cpp:48
+#, kde-format
+msgid "Matthias Peinhardt"
+msgstr "Matthias Peinhardt"
+
+#: main.cpp:49
+#, kde-format
+msgid "Sandro Andrade"
+msgstr "Sandro Andrade"
+
+#: main.cpp:50
+#, kde-format
+msgid "Milian Wolff"
+msgstr "Milian Wolff"
+
+#: main.cpp:51
+#, kde-format
+msgid "Martin Sandsmark"
+msgstr "Martin Sandsmark"
+
+#: main.cpp:51
+#, kde-format
+msgid "Port to KF5"
+msgstr "KF5 ga portlaş"
+
+#: main.cpp:84
+#, kde-format
+msgid ""
+"A KGraphViewer window is already open, where do you want to open this file in "
+"the existing window?"
+msgstr "KGraphViewer oynasi allaqaçon oçiq, uşbu faylni mavjud oynaning qayerida oçişni xohlaysiz?"
+
+#: part/canvasedge.cpp:70
+#, kde-format
+msgid ""
+"%1 -> %2\n"
+"label='%3'"
+msgstr ""
+"%1 -> %2\n"
+"yorliq='%3'"
+
+#: part/canvasedge.cpp:74
+#, kde-format
+msgid "Remove selected edge(s)"
+msgstr "Tanlangan qirra(lar)ni olib taşlaş"
+
+#: part/canvaselement.cpp:87
+#, kde-format
+msgid "Remove selected element(s)"
+msgstr "Tanlangan element(lar)ni olib taşlaş"
+
+#: part/canvasnode.cpp:51
+#, kde-format
+msgid ""
+"id='%1'\n"
+"label='%2'"
+msgstr ""
+"id='%1'\n"
+"yorliq='%2'"
+
+#: part/dotgraph.cpp:260 part/dotgraph.cpp:263 part/dotgraph.cpp:266
+#: part/dotgraph.cpp:269 part/dotgraph.cpp:272 part/dotgraph.cpp:275
+#, kde-format
+msgid "Layout process failed"
+msgstr "Joylaştiriş jarayoni muvaffaqiyatsiz tugadi"
+
+#: part/dotgraph.cpp:260
+#, kde-format
+msgid "Unable to start %1."
+msgstr "%1 ni işga tuşirib bölmadi."
+
+#: part/dotgraph.cpp:263
+#, kde-format
+msgid "%1 crashed."
+msgstr "%1 işdan çiqdi."
+
+#: part/dotgraph.cpp:266
+#, kde-format
+msgid "%1 timed out."
+msgstr "%1 ning kutiş vaqti tugadi."
+
+#: part/dotgraph.cpp:269
+#, kde-format
+msgid "Was not able to write data to the %1 process."
+msgstr "%1 jarayoniga ma‘lumotlarni yozib bölmadi."
+
+#: part/dotgraph.cpp:272
+#, kde-format
+msgid "Was not able to read data from the %1 process."
+msgstr "%1 jarayonidan ma‘lumotlarni öqib bölmadi."
+
+#: part/dotgraph.cpp:275
+#, kde-format
+msgid "Unknown error running %1."
+msgstr "%1 ni bajarişda noma‘lum xato."
+
+#: part/dotgraphview.cpp:407
+#, kde-format
+msgctxt "@title:menu"
+msgid "Layout Algorithm"
+msgstr "Joylaştiriş algoritmi"
+
+#: part/dotgraphview.cpp:410
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Dot"
+msgstr "Dot"
+
+#: part/dotgraphview.cpp:411
+#, kde-format
+msgid "Layout the graph using the dot program."
+msgstr "dot dasturi yordamida grafni joylaştiriş."
+
+#: part/dotgraphview.cpp:415
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Neato"
+msgstr "Neato"
+
+#: part/dotgraphview.cpp:416
+#, kde-format
+msgid "Layout the graph using the neato program."
+msgstr "neato dasturi yordamida grafni joylaştiriş."
+
+#: part/dotgraphview.cpp:420
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Twopi"
+msgstr "Twopi"
+
+#: part/dotgraphview.cpp:421
+#, kde-format
+msgid "Layout the graph using the twopi program."
+msgstr "twopi dasturi yordamida grafni joylaştiriş."
+
+#: part/dotgraphview.cpp:425
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Fdp"
+msgstr "Fdp"
+
+#: part/dotgraphview.cpp:426
+#, kde-format
+msgid "Layout the graph using the fdp program."
+msgstr "fdp dasturi yordamida grafni joylaştiriş."
+
+#: part/dotgraphview.cpp:430
+#, kde-format
+msgctxt "@item:inmenu algorithm program"
+msgid "Circo"
+msgstr "Circo"
+
+#: part/dotgraphview.cpp:431
+#, kde-format
+msgid "Layout the graph using the circo program."
+msgstr "circo dasturi yordamida grafni joylaştiriş."
+
+#: part/dotgraphview.cpp:443
+#, kde-format
+msgid "Choose a Graphviz layout algorithm or edit your own one."
+msgstr "Graphviz joylaştiriş algoritmini tanlang yoki öz algoritmingizni tahrirlang."
+
+#: part/dotgraphview.cpp:445
+#, kde-format
+msgid ""
+"Choose a Graphviz layout algorithm or type in your own command that will gener"
+"ate a graph in the xdot format on its standard output. For example, to manuall"
+"y specify the <tt>G</tt> option to the dot command, type in: <tt>dot -Gname=My"
+"GraphName -Txdot </tt>"
+msgstr "Graphviz joylaştiriş algoritmini tanlang yoki standart çiqişida xdot formatida graf yaratadigan öz buyruğingizni kiriting. Masalan, dot buyruğiga <tt>G</tt> parametrini qölda körsatiş uçun quyidagini kiriting: <tt>dot -Gname=MyGraphName -Txdot </tt>"
+
+#: part/dotgraphview.cpp:453
+#, kde-format
+msgctxt "@title:menu"
+msgid "Export Graph"
+msgstr "Grafni eksport qiliş"
+
+#: part/dotgraphview.cpp:454
+#, kde-format
+msgid "Allows the graph to be exported in another format."
+msgstr "Grafni boşqa formatda eksport qiliş imkonini beradi."
+
+#: part/dotgraphview.cpp:456
+#, kde-format
+msgid ""
+"Use the Export Graph menu to export the graph in another format. There is curr"
+"ently only one export format supported: as a PNG image."
+msgstr "Grafni boşqa formatda eksport qiliş uçun «Grafni eksport qiliş» menyusidan foydalaning. Hozirda faqat bitta eksport formati qöllab-quvvatlanadi: PNG tasvir sifatida."
+
+#: part/dotgraphview.cpp:459
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "As Image…"
+msgstr "Tasvir sifatida…"
+
+#: part/dotgraphview.cpp:460
+#, kde-format
+msgid "Export the graph to an image file."
+msgstr "Grafni tasvir fayliga eksport qiliş."
+
+#: part/dotgraphview.cpp:470
+#, no-c-format, kde-format
+msgid "Zoom in by 10% on the currently viewed graph"
+msgstr "Hozirda körilayotgan grafni 10% ga yaqinlaştiriş"
+
+#: part/dotgraphview.cpp:474
+#, no-c-format, kde-format
+msgid "Zoom out by 10% from the currently viewed graph"
+msgstr "Hozirda körilayotgan grafni 10% ga uzoqlaştiriş"
+
+#: part/dotgraphview.cpp:477
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Bird's-Eye View"
+msgstr "Quş nazari körinişini yoqiş"
+
+#: part/dotgraphview.cpp:478
+#, kde-format
+msgid "Enables or disables the Bird's-eye View"
+msgstr "Quş nazari körinişini yoqadi yoki öçiradi"
+
+#: part/dotgraphview.cpp:484
+#, kde-format
+msgctxt "@title:menu"
+msgid "Bird's-Eye View Position"
+msgstr "Quş nazari körinişi örni"
+
+#: part/dotgraphview.cpp:485
+#, kde-format
+msgid "Allows the Bird's-eye View to be setup."
+msgstr "Quş nazari körinişini sozlaş imkonini beradi."
+
+#: part/dotgraphview.cpp:487
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Top Left"
+msgstr "Yuqori Çap"
+
+#: part/dotgraphview.cpp:488
+#, kde-format
+msgid "Puts the Bird's-eye View in the top-left corner."
+msgstr "Quş nazari körinişini yuqori çap burçakka qöyadi."
+
+#: part/dotgraphview.cpp:493
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Top Right"
+msgstr "Yuqori Öng"
+
+#: part/dotgraphview.cpp:494
+#, kde-format
+msgid "Puts the Bird's-eye View in the top-right corner."
+msgstr "Quş nazari körinişini yuqori öng burçakka qöyadi."
+
+#: part/dotgraphview.cpp:499
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Bottom Left"
+msgstr "Pastki Çap"
+
+#: part/dotgraphview.cpp:500
+#, kde-format
+msgid "Puts the Bird's-eye View in the bottom-left corner."
+msgstr "Quş nazari körinişini pastki çap burçakka qöyadi."
+
+#: part/dotgraphview.cpp:505
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Bottom Right"
+msgstr "Pastki Öng"
+
+#: part/dotgraphview.cpp:506
+#, kde-format
+msgid "Puts the Bird's-eye View in the bottom-right corner."
+msgstr "Quş nazari körinişini pastki öng burçakka qöyadi."
+
+#: part/dotgraphview.cpp:511
+#, kde-format
+msgctxt "@item:inmenu bev position"
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: part/dotgraphview.cpp:512
+#, kde-format
+msgid ""
+"Let KGraphViewer automatically choose the position of the Bird's-eye View."
+msgstr "KGraphViewer quş nazari körinişining örnini avtomatik tanlaşiga ruxsat beriş."
+
+#: part/dotgraphview.cpp:557
+#, kde-format
+msgctxt "@title:menu"
+msgid "Layout"
+msgstr "Tartib"
+
+#: part/dotgraphview.cpp:560
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Specify Layout Command…"
+msgstr "Joylaştiriş buyruğini körsatiş…"
+
+#: part/dotgraphview.cpp:562
+#, kde-format
+msgid ""
+"Specify yourself the layout command to use. Given a dot file, it should produc"
+"e an xdot file on its standard output."
+msgstr "Foydalaniladigan joylaştiriş buyruğini özingiz belgilang. Berilgan dot fayli uçun u standart çiqişda xdot faylini yaratişi kerak."
+
+#: part/dotgraphview.cpp:564
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Reset Layout Command to Default"
+msgstr "Joylaştiriş buyruğini standart holatga qaytariş"
+
+#: part/dotgraphview.cpp:566
+#, kde-format
+msgid ""
+"Resets the layout command to use to the default depending on the graph type (d"
+"irected or not)."
+msgstr "Foydalaniladigan joylaştiriş buyruğini graf turiga (yönaltirilgan yoki yönaltirilmagan) qarab standart holatga qaytaradi."
+
+#: part/dotgraphview.cpp:600
+#, kde-format
+msgid "Select file"
+msgstr "Faylni tanlaş"
+
+#: part/dotgraphview.cpp:614
+#, kde-format
+msgid "Graph SVG Generated by KGraphViewer"
+msgstr "KGraphViewer tomonidan yaratilgan graf SVG si"
+
+#: part/dotgraphview.cpp:615
+#, kde-format
+msgid "Graph SVG Generated by KGraphViewer."
+msgstr "KGraphViewer tomonidan yaratilgan graf SVG si."
+
+#: part/dotgraphview.cpp:662
+#, kde-format
+msgid ""
+"<h1>Graphviz DOT format graph visualization</h1><p>If the graph is larger than"
+" the widget area, an overview panner is shown in one edge. Choose through the "
+"context menu if the optimal position of this overview should be automatically "
+"computed or put it where you want.</p><h2>How to work with it?</h2><ul><li>To "
+"move the graph, you can:  <ul>    <li>click & drag it</li>    <li>use the elev"
+"ators</li>    <li>press the arrows keys</li>    <li>click somewhere in the pan"
+"ner view</li>    <li>use the mouse wheel (up and down with no modifier, left a"
+"nd right with the <Alt> key pressed)</li>    <li>or click & drag the panner vi"
+"ew</li>  </ul></li><li>To zoom, you can either use the zoom in and zoom out to"
+"olbar buttons, or click on the <Shift> key while rolling your mouse wheel.</li"
+"><li>Try the contextual menu (usually by right-clicking) to discover other pos"
+"sibilities.</li><li>Try the <tt>Print preview</tt> or the <tt>Page setup</tt> "
+"buttons to explore the printing options.</li></ul>"
+msgstr "<h1>Graphviz DOT formatidagi graf vizualizatsiyasi</h1><p>Agar graf vidjet maydonidan kattaroq bölsa, bir çetida umumiy köriniş oynasi körsatiladi. Uşbu umumiy körinişning optimal joylaşuvi avtomatik hisoblanişi yoki uni özingiz xohlagan joyga qöyişingiz kerakligini kontekst menyusi orqali tanlang.</p><h2>U bilan qanday işlaş kerak?</h2><ul><li>Grafni siljitiş uçun siz:  <ul>    <li>uni bosib sudraşingiz</li>    <li>aylantiriş polzunklaridan foydalanişingiz</li>    <li>strelka tugmalarini bosişingiz</li>    <li>umumiy köriniş oynasining biror joyiga bosişingiz</li>    <li>siçqonça ğildiragidan foydalanişingiz (modifikatorsiz yuqoriga va pastga, <Alt> tugmasi bosilgan holda çapga va öngga)</li>    <li>yoki umumiy köriniş oynasini bosib sudraşingiz mumkin</li>  </ul></li><li>Masştabni özgartiriş uçun asboblar panelidagi yaqinlaştiriş va uzoqlaştiriş tugmalaridan foydalanişingiz yoki siçqonça ğildiragini aylantirayotganda <Şift> tugmasini bosib turişingiz mumkin.</li><li>Boşqa imkoniyatlarni kaşf qiliş uçun kontekst menyusini (odatda öng tugmani bosib) sinab köring.</li><li>Çop etiş parametrlarini örganiş uçun <tt>Çopdan oldingi köriniş</tt> yoki <tt>Sahifa sozlamalari</tt> tugmalarini sinab köring.</li></ul>"
+
+#: part/dotgraphview.cpp:817
+#, kde-format
+msgid "no graph loaded"
+msgstr "graf yuklanmagan"
+
+#: part/dotgraphview.cpp:933 part/dotgraphview.cpp:954
+#: part/dotgraphview.cpp:1001
+#, kde-format
+msgid "graph %1 is getting loaded…"
+msgstr "%1 grafi yuklanmoqda…"
+
+#: part/dotgraphview.cpp:941
+#, kde-format
+msgid "error parsing file %1"
+msgstr "%1 faylini tahlil qilişda xato"
+
+#: part/dotgraphview.cpp:1646
+#, kde-format
+msgid "Reload Confirmation"
+msgstr "Qayta yuklaş tasdiği"
+
+#: part/dotgraphview.cpp:1646
+#, kde-format
+msgid ""
+"The file %1 has been modified on disk.\n"
+"Do you want to reload it?"
+msgstr ""
+"%1 fayli diskda özgartirilgan.\n"
+"Uni qayta yuklaşni xohlaysizmi?"
+
+#: part/dotgraphview.cpp:1732
+#, kde-format
+msgid "Layout Command"
+msgstr "Joylaştiriş buyruği"
+
+#: part/dotgraphview.cpp:1733
+#, kde-format
+msgid ""
+"Specify here the command that will be used to layout the graph.\n"
+"The command MUST write its results on stdout in xdot format."
+msgstr ""
+"Bu yerda grafni joylaştiriş uçun işlatiladigan buyruqni körsating.\n"
+"Buyruq öz natijalarini stdout ga xdot formatida yozişi ŞART."
+
+#: part/dotgraphview.cpp:2182
+#, kde-format
+msgid "Failed to open %1"
+msgstr "%1 ni oçib bölmadi"
+
+#: part/kgraphviewer_part.cpp:84
+#, kde-format
+msgid "Print the graph using current page setup settings"
+msgstr "Joriy sahifa sozlamalari yordamida grafni çop etiş"
+
+#: part/kgraphviewer_part.cpp:87
+#, kde-format
+msgid "Open the print preview window"
+msgstr "Çopdan oldingi köriniş oynasini oçiş"
+
+#: part/kgraphviewer_part.cpp:92
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Page Setup…"
+msgstr "Sahifa sozlamalari…"
+
+#: part/kgraphviewer_part.cpp:93
+#, kde-format
+msgid "Opens the Page Setup dialog to allow graph printing to be setup"
+msgstr "Graf çop etişni sozlaş uçun «Sahifa sozlamalari» muloqot oynasini oçadi"
+
+#: part/kgraphviewer_part.cpp:96
+#, kde-format
+msgid "Reload the current graph from file"
+msgstr "Joriy grafni fayldan qayta yuklaş"
+
+#. i18n: ectx: Menu (file)
+#: part/kgraphviewer_part.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (view)
+#: part/kgraphviewer_part.rc:11
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#: part/KgvPageLayout.cpp:69
+msgctxt "Page size"
+msgid "Screen"
+msgstr "Ekran"
+
+#: part/KgvPageLayout.cpp:70
+msgctxt "Page size"
+msgid "Custom"
+msgstr "Maxsus"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: part/KgvPageLayoutColumnsBase.ui:27
+#, kde-format
+msgid "Columns:"
+msgstr "Ustunlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, labelSpacing)
+#: part/KgvPageLayoutColumnsBase.ui:37
+#, kde-format
+msgid "Column spacing:"
+msgstr "Ustunlar oraliği:"
+
+#: part/KgvPageLayoutDia.cpp:53
+#, kde-format
+msgid "Page Preview"
+msgstr "Sahifani oldindan köriş"
+
+#: part/KgvPageLayoutDia.cpp:268
+#, kde-format
+msgid "Page Size & Margins"
+msgstr "Sahifa ölçami va hoşiyalari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
+#: part/KgvPageLayoutHeaderBase.ui:17
+#, kde-format
+msgid "Header"
+msgstr "Sarlavha"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rhFirst)
+#: part/KgvPageLayoutHeaderBase.ui:23
+#, kde-format
+msgid "Different header for the first page"
+msgstr "Birinçi sahifa uçun boşqa yuqori sarlavha"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rhEvenOdd)
+#: part/KgvPageLayoutHeaderBase.ui:30
+#, kde-format
+msgid "Different header for even and odd pages"
+msgstr "Juft va toq sahifalar uçun boşqa yuqori sarlavha"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: part/KgvPageLayoutHeaderBase.ui:55
+#, kde-format
+msgid "Spacing between header and body:"
+msgstr "Yuqori sarlavha va asosiy matn orasidagi oraliq:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox2)
+#: part/KgvPageLayoutHeaderBase.ui:77
+#, kde-format
+msgid "Footer"
+msgstr "Pastki kolontitul"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rfFirst)
+#: part/KgvPageLayoutHeaderBase.ui:83
+#, kde-format
+msgid "Different footer for the first page"
+msgstr "Birinçi sahifa uçun boşqa pastki kolontitul"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rfEvenOdd)
+#: part/KgvPageLayoutHeaderBase.ui:90
+#, kde-format
+msgid "Different footer for even and odd pages"
+msgstr "Juft va toq sahifalar uçun boşqa pastki kolontitul"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: part/KgvPageLayoutHeaderBase.ui:115
+#, kde-format
+msgid "Spacing between footer and body:"
+msgstr "Pastki kolontitul va asosiy matn orasidagi oraliq:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox3)
+#: part/KgvPageLayoutHeaderBase.ui:137
+#, kde-format
+msgid "Footnote/Endnote"
+msgstr "Izoh/Oxirgi izoh"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: part/KgvPageLayoutHeaderBase.ui:159
+#, kde-format
+msgid "Spacing between footnote and body:"
+msgstr "Izoh va asosiy matn orasidagi oraliq:"
+
+#: part/KgvPageLayoutSize.cpp:59
+#, kde-format
+msgid "Unit:"
+msgstr "Birlik:"
+
+#: part/KgvPageLayoutSize.cpp:72
+#, kde-format
+msgid "All values are given in %1."
+msgstr "Barça qiymatlar %1 da berilgan."
+
+#: part/KgvPageLayoutSize.cpp:77
+#, kde-format
+msgid "Page Size"
+msgstr "Sahifa ölçami"
+
+#: part/KgvPageLayoutSize.cpp:86
+#, kde-format
+msgid "&Size:"
+msgstr "&Ölçami:"
+
+#: part/KgvPageLayoutSize.cpp:107
+#, kde-format
+msgid "&Width:"
+msgstr "&Qalinligi:"
+
+#: part/KgvPageLayoutSize.cpp:118
+#, kde-format
+msgid "&Height:"
+msgstr "&Balandlik:"
+
+#: part/KgvPageLayoutSize.cpp:132
+#, kde-format
+msgid "Orientation"
+msgstr "Yönaliş"
+
+#: part/KgvPageLayoutSize.cpp:136
+#, kde-format
+msgid "&Portrait"
+msgstr "&Tik (Portret)"
+
+#: part/KgvPageLayoutSize.cpp:140
+#, kde-format
+msgid "La&ndscape"
+msgstr "&Yotiq (Albom)"
+
+#: part/KgvPageLayoutSize.cpp:148
+#, kde-format
+msgid "Margins"
+msgstr "Hoşiyalar"
+
+#: part/KgvPageLayoutSize.cpp:371 part/KgvPageLayoutSize.cpp:375
+#, kde-format
+msgid "Page Layout Problem"
+msgstr "Sahifa joylaşuvi muammosi"
+
+#: part/KgvPageLayoutSize.cpp:371
+#, kde-format
+msgid "The page width is smaller than the left and right margins."
+msgstr "Sahifa kengligi çap va öng hoşiyalardan kiçik."
+
+#: part/KgvPageLayoutSize.cpp:375
+#, kde-format
+msgid "The page height is smaller than the top and bottom margins."
+msgstr "Sahifa balandligi yuqori va pastki hoşiyalardan kiçik."
+
+#: part/KgvUnit.cpp:52
+#, kde-format
+msgid "Millimeters (mm)"
+msgstr "Millimetr (mm)"
+
+#: part/KgvUnit.cpp:54
+#, kde-format
+msgid "Centimeters (cm)"
+msgstr "Santimetr (sm)"
+
+#: part/KgvUnit.cpp:56
+#, kde-format
+msgid "Decimeters (dm)"
+msgstr "Detsimetr (dm)"
+
+#: part/KgvUnit.cpp:58
+#, kde-format
+msgid "Inches (in)"
+msgstr "Dyuym (in)"
+
+#: part/KgvUnit.cpp:60
+#, kde-format
+msgid "Pica (pi)"
+msgstr "Pika (pi)"
+
+#: part/KgvUnit.cpp:62
+#, kde-format
+msgid "Didot (dd)"
+msgstr "Dido (dd)"
+
+#: part/KgvUnit.cpp:64
+#, kde-format
+msgid "Cicero (cc)"
+msgstr "Tsitsero (cc)"
+
+#: part/KgvUnit.cpp:66
+#, kde-format
+msgid "Points (pt)"
+msgstr "Punkt (pt)"
+
+#: part/KgvUnit.cpp:68
+#, kde-format
+msgid "Error."
+msgstr "Xato."
+
+#: part/pannerview.cpp:59
+#, kde-format
+msgid "View of the complete graph. Click and drag to move the visible part."
+msgstr "Töliq graf körinişi. Körinadigan qismini siljitiş uçun bosing va sudrang."
+
+#: part/pannerview.cpp:61
+#, kde-format
+msgid ""
+"<h1>View of the Complete Graph</h1><p>Single clicking somewhere without the re"
+"d square will move the center of the view to where the mouse was clicked.</p><"
+"p>Clicking and dragging within the red square will cause the view to follow th"
+"e movement.</p>"
+msgstr "<h1>Töliq graf körinişi</h1><p>Qizil kvadratdan taşqaridagi biror joyga bir marta bosiş köriniş markazini siçqonça bosilgan joyga siljitadi.</p><p>Qizil kvadrat içida bosib sudraş körinişning harakatga ergaşişiga olib keladi.</p>"
+
+#: part/simpleprintingcommand.cpp:78
+#, kde-format
+msgid "Print Preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: part/simpleprintingengine.cpp:190 part/simpleprintpreviewwindow.cpp:209
+#: part/simpleprintpreviewwindow.cpp:227
+#, kde-format
+msgctxt "Page (number) of (total)"
+msgid "Page %1 of %2"
+msgstr "%2 dan %1-sahifa"
+
+#: part/simpleprintingengine.cpp:192
+#, kde-format
+msgid "Page %1"
+msgstr "Sahifa %1"
+
+#: part/simpleprintingpagesetup.cpp:85
+#, kde-format
+msgid "Print Preview…"
+msgstr "Çopdan oldingi köriniş…"
+
+#: part/simpleprintingpagesetup.cpp:88
+#, kde-format
+msgid "Font…"
+msgstr "Şrift…"
+
+#: part/simpleprintingpagesetup.cpp:89
+#, kde-format
+msgid "Changes font for title text."
+msgstr "Sarlavha matni şriftini özgartiradi."
+
+#: part/simpleprintingpagesetup.cpp:95
+#, kde-format
+msgid "<qt><h2>Page Setup for Printing Graph \"%1\"</h2></qt>"
+msgstr "<qt><h2>«%1» grafini çop etiş uçun sahifa sozlamalari</h2></qt>"
+
+#: part/simpleprintingpagesetup.cpp:100
+#, kde-format
+msgid "Saves settings for this setup as default."
+msgstr "Uşbu sozlama uçun sozlamalarni standart sifatida saqlaydi."
+
+#: part/simpleprintingpagesetup.cpp:103
+#, kde-format
+msgid "Adds date and time to the header."
+msgstr "Yuqori sarlavhaga sana va vaqtni qöşadi."
+
+#: part/simpleprintingpagesetup.cpp:104
+#, kde-format
+msgid "Adds page numbers to the footer."
+msgstr "Pastki kolontitulga sahifa raqamlarini qöşadi."
+
+#: part/simpleprintingpagesetup.cpp:105
+#, kde-format
+msgid "Adds table borders."
+msgstr "Jadval çegaralarini qöşadi."
+
+#: part/simpleprintingpagesetup.cpp:113
+#, kde-format
+msgid "Change Page Size and Margins…"
+msgstr "Sahifa ölçami va hoşiyalarini özgartiriş…"
+
+#: part/simpleprintingpagesetup.cpp:114
+#, kde-format
+msgid "Changes page size and margins."
+msgstr "Sahifa ölçami va hoşiyalarini özgartiradi."
+
+#: part/simpleprintingpagesetup.cpp:164
+#, kde-format
+msgid "Chosen font looks like this"
+msgstr "Tanlangan şrift şunday körinadi"
+
+#: part/simpleprintingpagesetup.cpp:180
+#, kde-format
+msgid "Portrait"
+msgstr "Tik (Portret)"
+
+#: part/simpleprintingpagesetup.cpp:180
+#, kde-format
+msgid "Landscape"
+msgstr "Yotiq (Albom)"
+
+#: part/simpleprintingpagesetup.cpp:180
+#, kde-format
+msgid "margins:"
+msgstr "hoşiyalar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: part/simpleprintingpagesetupbase.ui:64
+#, kde-format
+msgid "Pa&ge font:"
+msgstr "&Sahifa şrifti:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox1)
+#: part/simpleprintingpagesetupbase.ui:93
+#, kde-format
+msgid "Page Size && Margins"
+msgstr "Sahifa ölçami && hoşiyalar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addTableBordersCheckbox)
+#: part/simpleprintingpagesetupbase.ui:118
+#, kde-format
+msgid "Add &borders"
+msgstr "&Çegaralarni qöşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addDateTimeCheckbox)
+#: part/simpleprintingpagesetupbase.ui:125
+#, kde-format
+msgid "Add date and time"
+msgstr "Sana va vaqtni qöşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, addPageNumbersCheckbox)
+#: part/simpleprintingpagesetupbase.ui:148
+#, kde-format
+msgid "Add page numbers"
+msgstr "Sahifa raqamlarini qöşiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox4)
+#: part/simpleprintingpagesetupbase.ui:159
+#, kde-format
+msgid "Number of pages to fit on"
+msgstr "Joylaştiriladigan sahifalar soni"
+
+#. i18n: ectx: property (text), widget (QRadioButton, naturalSizeRadioButton)
+#: part/simpleprintingpagesetupbase.ui:167
+#, kde-format
+msgid "&Natural size"
+msgstr "&Tabiiy ölçam"
+
+#. i18n: ectx: property (text), widget (QRadioButton, fitToOnePageRadioButton)
+#: part/simpleprintingpagesetupbase.ui:174
+#, kde-format
+msgid "Fit &to one page"
+msgstr "&Bitta sahifaga moslaştiriş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, fitToSeveralPagesRadioButton)
+#: part/simpleprintingpagesetupbase.ui:181
+#, kde-format
+msgid "F&it to several pages"
+msgstr "Bir &neçta sahifaga moslaştiriş"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: part/simpleprintingpagesetupbase.ui:192
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Horizontally:"
+msgstr "Gorizontal:"
+
+#. i18n: ectx: property (text), widget (QLabel)
+#: part/simpleprintingpagesetupbase.ui:202
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Vertically:"
+msgstr "Vertikal:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, maintainAspectCheckBox)
+#: part/simpleprintingpagesetupbase.ui:212
+#, kde-format
+msgctxt "@option:check"
+msgid "Preserve aspect ratio:"
+msgstr "Tomonlar nisbatini saqlaş:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel6)
+#: part/simpleprintingpagesetupbase.ui:228
+#, kde-format
+msgid "Related actions:"
+msgstr "Boğliq amallar:"
+
+#: part/simpleprintpreviewwindow.cpp:58
+#, kde-format
+msgid "%1 - Print Preview - %2"
+msgstr "%1 - Çopdan oldingi köriniş - %2"
+
+#: part/simpleprintpreviewwindow.cpp:73
+#, kde-format
+msgid "&Page setup"
+msgstr "&Sahifa sozlamalari"
+
+#: part/simpleprintpreviewwindow.cpp:112
+#, kde-format
+msgid "Previous Page"
+msgstr "Oldingi sahifa"
+
+#: part/simpleprintpreviewwindow.cpp:122
+#, kde-format
+msgid "Next Page"
+msgstr "Keyingi sahifa"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: preferencesAppearance.ui:19
+#, kde-format
+msgid "Default background color:"
+msgstr "Standart fon rangi:"
+
+#. i18n: ectx: property (text), widget (QLabel, note)
+#: preferencesAppearance.ui:51
+#, kde-format
+msgid "Note: this will be overridden if the graph has its own background color"
+msgstr "Eslatma: agar grafning öz fon rangi bölsa, bu bekor qilinadi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, openInExistingWindowMode)
+#: preferencesOpenInExistingWindow.ui:17
+#, kde-format
+msgid "Open in existing window"
+msgstr "Mavjud oynada oçiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, yes)
+#: preferencesOpenInExistingWindow.ui:23 preferencesReload.ui:26
+#: preferencesReopenPreviouslyOpenedFiles.ui:29
+#, kde-format
+msgid "&Yes"
+msgstr "&Ha"
+
+#. i18n: ectx: property (text), widget (QRadioButton, no)
+#: preferencesOpenInExistingWindow.ui:30 preferencesReload.ui:33
+#: preferencesReopenPreviouslyOpenedFiles.ui:36
+#, kde-format
+msgid "&No"
+msgstr "&Yöq"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ask)
+#: preferencesOpenInExistingWindow.ui:37 preferencesReopenPreviouslyOpenedFiles.ui:43
+#, kde-format
+msgid "As&k"
+msgstr "&Söraş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, parsingMode)
+#: preferencesParsing.ui:17
+#, kde-format
+msgid "Parse using:"
+msgstr "Tahlil qilişda foydalaniş:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, external)
+#: preferencesParsing.ui:26
+#, kde-format
+msgid "E&xternal command"
+msgstr "&Taşqi buyruq"
+
+#. i18n: ectx: property (text), widget (QRadioButton, internal)
+#: preferencesParsing.ui:33
+#, kde-format
+msgid "Internal &library"
+msgstr "Içki &kutubxona"
+
+#. i18n: ectx: property (title), widget (QGroupBox, reloadOnChangeMode)
+#: preferencesReload.ui:17
+#, kde-format
+msgid "Reload files modified on disk"
+msgstr "Diskda özgartirilgan fayllarni qayta yuklaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ask)
+#: preferencesReload.ui:40
+#, kde-format
+msgid "&Ask"
+msgstr "&Söraş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, reopenPreviouslyOpenedFilesMode)
+#: preferencesReopenPreviouslyOpenedFiles.ui:17
+#, kde-format
+msgid "Reopen previously opened files"
+msgstr "Oldin oçilgan fayllarni qayta oçiş"

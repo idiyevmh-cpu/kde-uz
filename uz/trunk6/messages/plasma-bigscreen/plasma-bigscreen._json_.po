@@ -1,0 +1,159 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-bigscreen._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-12 01:16+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: containments/homescreen/package/metadata.json
+msgctxt "Name"
+msgid "Plasma Bigscreen Homescreen"
+msgstr "Plasma Bigscreen boş ekrani"
+
+#: containments/homescreen/plugin/metadata.json lookandfeel/metadata.json
+#: shell/metadata.json
+msgctxt "Name"
+msgid "Plasma Bigscreen"
+msgstr "Plasma Bigscreen (Katta ekran)"
+
+#: kcms/audio-device-chooser/kcm_mediacenter_audiodevice.json
+msgctxt "Name"
+msgid "Audio"
+msgstr "Audio"
+
+#: kcms/bigscreen-settings/kcm_mediacenter_bigscreen_settings.json
+msgctxt "Name"
+msgid "System"
+msgstr "Tizim"
+
+#: kcms/display/kcm_mediacenter_display.json
+msgctxt "Name"
+msgid "Display"
+msgstr "Displey"
+
+#: kcms/input/kcm_mediacenter_input.json
+msgctxt "Name"
+msgid "Input"
+msgstr "Kiritiş"
+
+#: kcms/kdeconnect/kcm_mediacenter_kdeconnect.json
+msgctxt "Name"
+msgid "KDE Connect"
+msgstr "KDE Connect"
+
+#: kcms/wallpaper/kcm_mediacenter_wallpaper.json
+msgctxt "Name"
+msgid "Wallpaper"
+msgstr "Fon rasmi"
+
+#: kcms/webapps/kcm_mediacenter_webapps.json
+msgctxt "Name"
+msgid "Web Apps"
+msgstr "Veb-ilovalar"
+
+#: kcms/wifi/kcm_mediacenter_wifi.json
+msgctxt "Name"
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: kded/start/kded_plasma_bigscreen_start.json
+msgctxt "Name"
+msgid "Plasma Bigscreen Start"
+msgstr "Plasma Bigscreen Start"
+
+#: containments/homescreen/package/metadata.json
+msgctxt "Description"
+msgid "Bigscreen homescreen with a focus on customizability."
+msgstr "Moslaşuvçanlikka yönaltirilgan Bigscreen boş ekrani."
+
+#: containments/homescreen/plugin/metadata.json
+msgctxt "Description"
+msgid "Homescreen for Plasma based TVs"
+msgstr "Plasma asosidagi televizorlar uçun boş ekran"
+
+#: kcms/audio-device-chooser/kcm_mediacenter_audiodevice.json
+msgctxt "Description"
+msgid "Manage mediacenter audio devices"
+msgstr "Mediamarkaz audio qurilmalarini boşqariş"
+
+#: kcms/bigscreen-settings/kcm_mediacenter_bigscreen_settings.json
+msgctxt "Description"
+msgid "Look and Feel"
+msgstr "Taşqi köriniş"
+
+#: kcms/display/kcm_mediacenter_display.json
+msgctxt "Description"
+msgid "Display Settings"
+msgstr "Displeyning moslamalari"
+
+#: kcms/input/kcm_mediacenter_input.json
+msgctxt "Description"
+msgid "Configure remote and game controller input"
+msgstr "Masofaviy pult va geympad kiritişini sozlaş"
+
+#: kcms/kdeconnect/kcm_mediacenter_kdeconnect.json
+msgctxt "Description"
+msgid "Connect and sync your devices"
+msgstr "Qurilmalaringizni ulang va sinxronlang"
+
+#: kcms/wallpaper/kcm_mediacenter_wallpaper.json
+msgctxt "Description"
+msgid "Change the system wallpaper"
+msgstr "Tizim fon rasmini özgartiriş"
+
+#: kcms/webapps/kcm_mediacenter_webapps.json
+msgctxt "Description"
+msgid "Create and manage web applications"
+msgstr "Veb-ilovalarni yaratiş va boşqariş"
+
+#: kcms/wifi/kcm_mediacenter_wifi.json
+msgctxt "Description"
+msgid "Connect to Wi-Fi networks"
+msgstr "Wi-Fi tarmoqlariga ulaniş"
+
+#: kded/start/kded_plasma_bigscreen_start.json
+msgctxt "Description"
+msgid "Run initial tasks for Plasma Bigscreen during session startup"
+msgstr "Seans işga tuşganda Plasma Bigscreen uçun dastlabki vazifalarni bajariş"
+
+#: lookandfeel/metadata.json
+msgctxt "Description"
+msgid "Plasma Bigscreen look and feel"
+msgstr "Plasma Bigscreen taşqi körinişi"
+
+#: shell/metadata.json
+msgctxt "Description"
+msgid "Plasma shell for TVs"
+msgstr "Televizorlar uçun Plasma qobiği"
+
+#: containments/homescreen/package/metadata.json
+#: containments/homescreen/plugin/metadata.json
+msgctxt "Authors Name"
+msgid "Aditya Mehra"
+msgstr "Aditya Mehra"
+
+#: lookandfeel/metadata.json shell/metadata.json
+msgctxt "Authors Name"
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: kcms/bigscreen-settings/kcm_mediacenter_bigscreen_settings.json
+msgctxt "X-KDE-Keywords"
+msgid "theme, look, feel"
+msgstr "mavzu, köriniş, hissiyot"
+
+#: kcms/input/kcm_mediacenter_input.json
+msgctxt "X-KDE-Keywords"
+msgid "input,controller,gamepad,cec,remote"
+msgstr "kiritiş,kontroller,geympad,cec,pult"

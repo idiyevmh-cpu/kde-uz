@@ -1,0 +1,920 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kirigamigallery_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: contents/ui/gallery/BadgeGallery.qml:19
+msgctxt "BadgeGallery|"
+msgid "Badges"
+msgstr "Nišonlar"
+
+#: contents/ui/gallery/BadgeGallery.qml:30
+msgctxt "BadgeGallery|"
+msgid "Number badges"
+msgstr "Raqamli nišonlar"
+
+#: contents/ui/gallery/BadgeGallery.qml:34
+msgctxt "BadgeGallery|"
+msgid "Short number:"
+msgstr "Qisqa raqam:"
+
+#: contents/ui/gallery/BadgeGallery.qml:38
+msgctxt "BadgeGallery|"
+msgid "Skinny Roman numeral:"
+msgstr "Ingiçka rim raqami:"
+
+#: contents/ui/gallery/BadgeGallery.qml:42
+msgctxt "BadgeGallery|"
+msgid "Medium number:"
+msgstr "Örtaça raqam:"
+
+#: contents/ui/gallery/BadgeGallery.qml:46
+msgctxt "BadgeGallery|"
+msgid "Large number:"
+msgstr "Katta raqam:"
+
+#: contents/ui/gallery/BadgeGallery.qml:50
+msgctxt "BadgeGallery|"
+msgid "Very large number:"
+msgstr "Juda katta raqam:"
+
+#: contents/ui/gallery/BadgeGallery.qml:51
+msgctxt "BadgeGallery|"
+msgid "99,999"
+msgstr "99,999"
+
+#: contents/ui/gallery/BadgeGallery.qml:54
+msgctxt "BadgeGallery|"
+msgid "Negative number:"
+msgstr "Manfiy raqam:"
+
+#: contents/ui/gallery/BadgeGallery.qml:55
+msgctxt "BadgeGallery|"
+msgid "-666"
+msgstr "-666"
+
+#: contents/ui/gallery/BadgeGallery.qml:60
+msgctxt "BadgeGallery|"
+msgid "Badges with text"
+msgstr "Matnli nišonlar"
+
+#: contents/ui/gallery/BadgeGallery.qml:64
+msgctxt "BadgeGallery|"
+msgid "Default background and text color:"
+msgstr "Standart fon va matn rangi:"
+
+#: contents/ui/gallery/BadgeGallery.qml:65
+msgctxt "BadgeGallery|"
+msgid "New!"
+msgstr "Yangi!"
+
+#: contents/ui/gallery/BadgeGallery.qml:68
+msgctxt "BadgeGallery|"
+msgid "Icon + label, positive:"
+msgstr "Belgiça + yorliq, ijobiy:"
+
+#: contents/ui/gallery/BadgeGallery.qml:70
+msgctxt "BadgeGallery|"
+msgid "Encrypted"
+msgstr "Şifrlangan"
+
+#: contents/ui/gallery/BadgeGallery.qml:74
+msgctxt "BadgeGallery|"
+msgid "Icon + label, warning:"
+msgstr "Belgiça + yorliq, ogohlantiriş:"
+
+#: contents/ui/gallery/BadgeGallery.qml:76
+msgctxt "BadgeGallery|"
+msgid "Unencrypted"
+msgstr "Şifrlanmagan"
+
+#: contents/ui/gallery/BadgeGallery.qml:80
+msgctxt "BadgeGallery|"
+msgid "Icon + label with custom  background color:"
+msgstr "Maxsus fon rangiga ega belgiça + yorliq:"
+
+#: contents/ui/gallery/BadgeGallery.qml:82
+msgctxt "BadgeGallery|"
+msgid "Favorite"
+msgstr "Sevimli"
+
+#: contents/ui/gallery/BadgeGallery.qml:86
+msgctxt "BadgeGallery|"
+msgid "Super compact versions with icons and all custom colors:"
+msgstr "Belgiçalar va barça maxsus ranglarga ega öta ixçam versiyalar:"
+
+#: contents/ui/gallery/BadgeGallery.qml:87
+msgctxt "BadgeGallery|"
+msgid "Integrated GPU"
+msgstr "Integrallaşgan GPU"
+
+#: contents/ui/gallery/BadgeGallery.qml:94
+msgctxt "BadgeGallery|"
+msgid "Dedicated GPU"
+msgstr "Alohida GPU"
+
+#: contents/ui/gallery/BadgeGallery.qml:101
+msgctxt "BadgeGallery|"
+msgid "Awkwardly long string, bounded length:"
+msgstr "Noqulay uzun satr, çeklangan uzunlik:"
+
+#: contents/ui/gallery/BadgeGallery.qml:103
+msgctxt "BadgeGallery|"
+msgid "Turbo-encabulated; always fresh, never frozen"
+msgstr "Turbo-enkabulyatsiyalangan; har doim yangi, heç qaçon muzlatilmagan"
+
+#: contents/ui/gallery/BadgeGallery.qml:107
+msgctxt "BadgeGallery|"
+msgid "Icon + awkwardly long string, bounded length:"
+msgstr "Belgiça + noqulay uzun satr, çeklangan uzunlik:"
+
+#: contents/ui/gallery/BadgeGallery.qml:110
+msgctxt "BadgeGallery|"
+msgid "The computer is about to explode; please proceed calmly to the nearest exit"
+msgstr "Kompyuter portlaş arafasida; iltimos, xotirjamlik bilan eng yaqin çiqişga boring"
+
+#: contents/ui/gallery/BadgeGallery.qml:119
+msgctxt "BadgeGallery|"
+msgid "Symbolic icon:"
+msgstr "Ramziy belgiça:"
+
+#: contents/ui/gallery/BadgeGallery.qml:124
+msgctxt "BadgeGallery|"
+msgid "Large symbolic re-colored icon:"
+msgstr "Katta ramziy qayta böyalgan belgiça:"
+
+#: contents/ui/gallery/BadgeGallery.qml:132
+msgctxt "BadgeGallery|"
+msgid "Non-symbolic icon:"
+msgstr "Ramziy bölmagan belgiça:"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:32
+msgctxt "CardsLayoutGallery|"
+msgid "Cards Layout"
+msgstr "Kartalar joylaşuvi"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:45
+msgctxt "CardsLayoutGallery|"
+msgid "AbstractCard"
+msgstr "AbstractCard"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:50
+msgctxt "CardsLayoutGallery|"
+msgid "An AbstractCard is the simplest form of card. It's just a rectangle with a shadow, which can contain any Item in it. It can also have items assigned to the Header or Footer properties. In this case a Kirigami.Heading is its header and a Kirigami.SelectableLabel with WordWrap is the contentItem."
+msgstr "AbstractCard — bu kartaning eng oddiy şakli. U şunçaki soyali törtburçak bölib, içida istalgan Item'ni saqlaşi mumkin. Unga Header yoki Footer xossalariga tayinlangan elementlar ham bölişi mumkin. Bu holatda Kirigami.Heading uning sarlavhasi, WordWrap bilan Kirigami.SelectableLabel esa contentItem hisoblanadi."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:58
+msgctxt "CardsLayoutGallery|"
+msgid ""
+"This is an AbstractCard with a Kirigami.SelectableLabel with WordWrap in it and nothing else, it's the simplest form Cards can be found in.\n"
+"An AbstractCard can be clicked itself, with the usual onClicked signal handler and the showClickFeedback property can be used if the click should show any kind of visual feedback. It is recommended to set it to true if you plan to make the card reactive on any kind of click."
+msgstr ""
+"Bu içida WordWrap bilan Kirigami.SelectableLabel va başqa heç narsa bölmagan AbstractCard bölib, bu Kartalarning eng oddiy şaklidir.\n"
+"AbstractCard'ning özini odatiy onClicked signal işlovçisi bilan bosiş mumkin va agar bosiş biror vizual aks-sado körsatişi kerak bölsa, showClickFeedback xossasidan foydalaniş mumkin. Agar kartani istalgan turdagi bosişga javob beradigan qilişni rejalaştirsangiz, uni true qilib belgilaş tavsiya etiladi."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:60
+msgctxt "CardsLayoutGallery|"
+msgid "Card clicked"
+msgstr "Karta bosildi"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:66
+#: contents/ui/gallery/CardsLayoutGallery.qml:88
+#: contents/ui/gallery/CardsLayoutGallery.qml:126
+#: contents/ui/gallery/CardsLayoutGallery.qml:200
+msgctxt "CardsLayoutGallery|"
+msgid "Action1"
+msgstr "1-amal"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:70
+#: contents/ui/gallery/CardsLayoutGallery.qml:92
+#: contents/ui/gallery/CardsLayoutGallery.qml:130
+#: contents/ui/gallery/CardsLayoutGallery.qml:204
+msgctxt "CardsLayoutGallery|"
+msgid "Action2"
+msgstr "2-amal"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:76
+msgctxt "CardsLayoutGallery|"
+msgid "Card"
+msgstr "Karta"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:80
+msgctxt "CardsLayoutGallery|"
+msgid "This is an instance of the Card type: it can optionally have an image, a title and an icon assigned to its banner group property, one or all of the properties together. A Card can also have Actions that will appear in the footer."
+msgstr "Bu Card turining namunasidir: uning banner guruh xossasiga ixtiyoriy ravişda rasm, sarlavha va belgiça — xossalarning bittasi yoki barçasi birgalikda tayinlanişi mumkin. Şuningdek, Card'da pastki qismda paydo böladigan Amallar ham bölişi mumkin."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:96
+msgctxt "CardsLayoutGallery|"
+msgid "Action3"
+msgstr "3-amal"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:100
+msgctxt "CardsLayoutGallery|"
+msgid "Action4"
+msgstr "4-amal"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:104
+msgctxt "CardsLayoutGallery|"
+msgid "Action5"
+msgstr "5-amal"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:108
+msgctxt "CardsLayoutGallery|"
+msgid "Action6"
+msgstr "6-amal"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:119
+msgctxt "CardsLayoutGallery|"
+msgid ""
+"The title can be aligned to all corners or centered with a combination of Qt.Alignment flags.\n"
+"When there are too many actions, they go in an overflow menu."
+msgstr ""
+"Sarlavhani Qt.Alignment bayroqlari birikmasi yordamida barça burçaklarga tekislaş yoki markazlaştiriş mumkin.\n"
+"Amallar haddan taşqari köp bölganida, ular toşib ketiş menyusiga ötadi."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:134
+msgctxt "CardsLayoutGallery|"
+msgid "Action always hidden"
+msgstr "Amal har doim yaşirin"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:145
+msgctxt "CardsLayoutGallery|"
+msgid "The Banner can contain only the title and/or an icon, even if there is no banner image."
+msgstr "Bannerda hatto banner rasmi bölmasa ham, faqat sarlavha va/yoki belgiça bölişi mumkin."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:168
+msgctxt "CardsLayoutGallery|"
+msgid "It's possible to have custom contents overlapping the image, for cases where a more personalized design is needed."
+msgstr "Yanada şaxiylaştirilgan dizayn kerak bölgan holatlar uçun rasm ustiga tuşadigan maxsus tarkibga ega böliş mumkin."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:183
+msgctxt "CardsLayoutGallery|"
+msgid "It's possible to customize the look and feel for Cards too, if the no padding behavior for headers is needed. This is usually discouraged in order to have greater consistency, but in some cases the design requires a more fancy layout, as shown in this example of a Card. If a custom header is used, the title and icon in the banner property shouldn't be used. If a custom footer is used (which is discouraged), actions shouldn't be used."
+msgstr "Agar sarlavhalar uçun içki çegirişlarsiz xatti-harakat kerak bölsa, Kartalarning körinişi va hissiyotini ham moslaştiriş mumkin. Odatda yuqori darajadagi izçillikni saqlaş uçun bunga tavsiya etilmaydi, ammo baʼzi hollarda dizayn yanada bezakli joylaşuvni talab qiladi (Karta misolida körsatilganidek). Agar maxsus sarlavha işlatilsa, banner xossasidagi sarlavha va belgiça işlatilmasligi kerak. Agar maxsus pastki qism işlatilsa (bu tavsiya etilmaydi), amallar işlatilmasligi kerak."
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:188
+msgctxt "CardsLayoutGallery|"
+msgid "Custom footer"
+msgstr "Maxsus pastki qism"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:191
+msgctxt "CardsLayoutGallery|"
+msgid "Ok"
+msgstr "OK"
+
+#: contents/ui/gallery/CardsLayoutGallery.qml:214
+msgctxt "CardsLayoutGallery|"
+msgid ""
+"A card can optionally have horizontal orientation.\n"
+"In this case will be wider than tall, so is fit to be used also in a ColumnLayout.\n"
+"If you need to put it in a CardsLayout, it will have by default a columnSpan of 2 (which can be overridden)."
+msgstr ""
+"Karta ixtiyoriy ravişda gorizontal yönalişga ega bölişi mumkin.\n"
+"Bu holatda u balandligidan kengroq böladi, şuning uçun ColumnLayout'da ham foydalanişga mos keladi.\n"
+"Agar uni CardsLayout'ga qöşişingiz kerak bölsa, sukut böyça uning columnSpan qiymati 2 ga teng böladi (uni bekor qiliş mumkin)."
+
+#: contents/ui/gallery/CardsListViewGallery.qml:32
+msgctxt "CardsListViewGallery|"
+msgid "List view of simple cards"
+msgstr "Oddiy kartalarning röyxat körinişi"
+
+#: contents/ui/gallery/CardsListViewGallery.qml:73
+msgctxt "CardsListViewGallery|"
+msgid "Product "
+msgstr "Mahsulot "
+
+#: contents/ui/gallery/CardsListViewGallery.qml:81
+msgctxt "CardsListViewGallery|"
+msgid "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam id risus id augue euismod accumsan."
+msgstr "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nullam id risus id augue euismod accumsan."
+
+#: contents/ui/gallery/CardsListViewGallery.qml:87
+msgctxt "CardsListViewGallery|"
+msgid "Install"
+msgstr "Örnatiş"
+
+#: contents/ui/gallery/ChipGallery.qml:33
+msgctxt "ChipGallery|"
+msgid "Chips"
+msgstr "Çip'lar"
+
+#: contents/ui/gallery/ChipGallery.qml:48
+msgctxt "ChipGallery|"
+msgid "Closable Chips"
+msgstr "Yopiladigan çip'lar"
+
+#: contents/ui/gallery/ChipGallery.qml:81
+msgctxt "ChipGallery|"
+msgid "Informative Chips"
+msgstr "Maʼlumot beruvçi çip'lar"
+
+#: contents/ui/gallery/ChipGallery.qml:120
+msgctxt "ChipGallery|"
+msgid "Checkable Chips"
+msgstr "Belgiladigan çip'lar"
+
+#: contents/ui/gallery/ColorsGallery.qml:31
+msgctxt "ColorsGallery|"
+msgid "Colors"
+msgstr "Ranglar"
+
+#: contents/ui/gallery/components/InfoSheet.qml:52
+msgctxt "InfoSheet|"
+msgid "HIG…"
+msgstr "HIG…"
+
+#: contents/ui/gallery/components/InfoSheet.qml:57
+msgctxt "InfoSheet|"
+msgid "Source code…"
+msgstr "Manba kodi…"
+
+#: contents/ui/gallery/components/InfoSheet.qml:62
+msgctxt "InfoSheet|"
+msgid "API…"
+msgstr "API…"
+
+#: contents/ui/gallery/components/InfoSheetAction.qml:18
+msgctxt "InfoSheetAction|"
+msgid "Info"
+msgstr "Maʼlumot"
+
+#: contents/ui/gallery/DialogGallery.qml:34
+msgctxt "DialogGallery|"
+msgid "Dialogs"
+msgstr "Muloqot oynalari"
+
+#: contents/ui/gallery/DialogGallery.qml:58
+msgctxt "DialogGallery|"
+msgid "Create Folder"
+msgstr "Jild yaratiş"
+
+#: contents/ui/gallery/DialogGallery.qml:66
+msgctxt "DialogGallery|"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: contents/ui/gallery/DialogGallery.qml:75
+msgctxt "DialogGallery|"
+msgid "Folder name..."
+msgstr "Jild nomi..."
+
+#: contents/ui/gallery/DialogGallery.qml:81
+msgctxt "DialogGallery|"
+msgid "Alarm Snooze Length"
+msgstr "Uyğotkiçni keyinga qoldiriş davomiyligi"
+
+#: contents/ui/gallery/DialogGallery.qml:89
+msgctxt "DialogGallery|"
+msgid "1 minute"
+msgstr "1 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:90
+msgctxt "DialogGallery|"
+msgid "2 minutes"
+msgstr "2 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:91
+msgctxt "DialogGallery|"
+msgid "3 minutes"
+msgstr "3 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:92
+msgctxt "DialogGallery|"
+msgid "4 minutes"
+msgstr "4 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:93
+msgctxt "DialogGallery|"
+msgid "5 minutes"
+msgstr "5 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:94
+msgctxt "DialogGallery|"
+msgid "10 minutes"
+msgstr "10 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:95
+msgctxt "DialogGallery|"
+msgid "30 minutes"
+msgstr "30 daqiqa"
+
+#: contents/ui/gallery/DialogGallery.qml:96
+msgctxt "DialogGallery|"
+msgid "1 hour"
+msgstr "1 soat"
+
+#: contents/ui/gallery/DialogGallery.qml:120
+#: contents/ui/gallery/DialogGallery.qml:139
+msgctxt "DialogGallery|"
+msgid "Select Number"
+msgstr "Raqamni tanlang"
+
+#: contents/ui/gallery/DialogGallery.qml:129
+msgctxt "DialogGallery|"
+msgid "Subtitle text"
+msgstr "Subtitr matni"
+
+#: contents/ui/gallery/DialogGallery.qml:161
+#: contents/ui/gallery/DialogGallery.qml:232
+msgctxt "DialogGallery|"
+msgid "No Footer Dialog"
+msgstr "Pastki qismsiz muloqot oynasi"
+
+#: contents/ui/gallery/DialogGallery.qml:162
+msgctxt "DialogGallery|"
+msgid "This dialog has no footer buttons.<br/>It also has no close button."
+msgstr "Uşbu muloqot oynasida pastki tugmalar yöq.<br/>Unda yopiş tugmasi ham yöq."
+
+#: contents/ui/gallery/DialogGallery.qml:170
+msgctxt "DialogGallery|"
+msgid "Track Options"
+msgstr "Trek parametrlari"
+
+#: contents/ui/gallery/DialogGallery.qml:175
+msgctxt "DialogGallery|Start playback of the selected track"
+msgid "Play"
+msgstr "Ijro"
+
+#: contents/ui/gallery/DialogGallery.qml:176
+msgctxt "DialogGallery|"
+msgid "Start playback of the selected track"
+msgstr "Tanlangan trekni ijro etişni boşlaş"
+
+#: contents/ui/gallery/DialogGallery.qml:181
+msgctxt "DialogGallery|Show the file for this song in the file manager"
+msgid "Show in folder"
+msgstr "Jildda körsatiş"
+
+#: contents/ui/gallery/DialogGallery.qml:182
+msgctxt "DialogGallery|"
+msgid "Show the file for this song in the file manager"
+msgstr "Uşbu qöşiq faylini fayl menejerida körsatiş"
+
+#: contents/ui/gallery/DialogGallery.qml:186
+msgctxt "DialogGallery|Show track metadata"
+msgid "View details"
+msgstr "Tafsilotlarni köriş"
+
+#: contents/ui/gallery/DialogGallery.qml:187
+msgctxt "DialogGallery|"
+msgid "Show track metadata"
+msgstr "Trek metamaʼlumotlarini körsatiş"
+
+#: contents/ui/gallery/DialogGallery.qml:191
+msgctxt "DialogGallery|Add the track to the queue, right after the current track"
+msgid "Play next"
+msgstr "Keyingisini ijro etiş"
+
+#: contents/ui/gallery/DialogGallery.qml:192
+msgctxt "DialogGallery|"
+msgid "Add the track to the queue, right after the current track"
+msgstr "Trekni joriy trekdan darhol keyin navbatga qöşiş"
+
+#: contents/ui/gallery/DialogGallery.qml:196
+msgctxt "DialogGallery|Enqueue current track"
+msgid "Add to queue"
+msgstr "Navbatga qöşiş"
+
+#: contents/ui/gallery/DialogGallery.qml:197
+msgctxt "DialogGallery|"
+msgid "Enqueue current track"
+msgstr "Joriy trekni navbatga qöşiş"
+
+#: contents/ui/gallery/DialogGallery.qml:207
+msgctxt "DialogGallery|"
+msgid "Prompt Dialog"
+msgstr "Sörov muloqot oynasi"
+
+#: contents/ui/gallery/DialogGallery.qml:212
+msgctxt "DialogGallery|"
+msgid "Text Prompt Dialog"
+msgstr "Matn sörovi muloqot oynasi"
+
+#: contents/ui/gallery/DialogGallery.qml:217
+msgctxt "DialogGallery|"
+msgid "Selection Dialog"
+msgstr "Tanlaş muloqot oynasi"
+
+#: contents/ui/gallery/DialogGallery.qml:222
+msgctxt "DialogGallery|"
+msgid "Selection Dialog with subtitles"
+msgstr "Subtitrli tanlaş muloqot oynasi"
+
+#: contents/ui/gallery/DialogGallery.qml:227
+msgctxt "DialogGallery|"
+msgid "Scrollable Dialog"
+msgstr "Aylantiriladigan muloqot oynasi"
+
+#: contents/ui/gallery/DialogGallery.qml:237
+msgctxt "DialogGallery|"
+msgid "Menu Dialog"
+msgstr "Menyu muloqot oynasi"
+
+#: contents/ui/gallery/DrawerGallery.qml:32
+msgctxt "DrawerGallery|"
+msgid "Drawers"
+msgstr "Tortma panellar"
+
+#: contents/ui/gallery/DrawerGallery.qml:40
+msgctxt "DrawerGallery|"
+msgid "Action 1"
+msgstr "1-amal"
+
+#: contents/ui/gallery/DrawerGallery.qml:42
+msgctxt "DrawerGallery|"
+msgid "Action 1 clicked"
+msgstr "1-amal bosildi"
+
+#: contents/ui/gallery/DrawerGallery.qml:45
+msgctxt "DrawerGallery|"
+msgid "Disabled Action"
+msgstr "Öçirilgan amal"
+
+#: contents/ui/gallery/DrawerGallery.qml:50
+msgctxt "DrawerGallery|"
+msgid "Action 3"
+msgstr "3-amal"
+
+#: contents/ui/gallery/DrawerGallery.qml:51
+msgctxt "DrawerGallery|"
+msgid "Action 3 clicked"
+msgstr "3-amal bosildi"
+
+#: contents/ui/gallery/DrawerGallery.qml:63
+msgctxt "DrawerGallery|"
+msgid "A modal bottom drawer will span for the whole application window width and will darken the rest of the app. Clicking on a darkened will dismiss the drawer."
+msgstr "Modal pastki tortma panel butun ilova oynasi kengligini egallaydi va ilovaning qolgan qismini qoronğilaştiradi. Qoronğilaştirilgan joyga bosiş tortma panelni yopadi."
+
+#: contents/ui/gallery/DrawerGallery.qml:67
+#: contents/ui/gallery/DrawerGallery.qml:86
+#: contents/ui/gallery/DrawerGallery.qml:104
+#: contents/ui/gallery/DrawerGallery.qml:123
+msgctxt "DrawerGallery|"
+msgid "Close"
+msgstr "Yopiş"
+
+#: contents/ui/gallery/DrawerGallery.qml:82
+msgctxt "DrawerGallery|"
+msgid "An inline bottom drawer covers the whole application width but lets the uncovered pieces to still be interacted with."
+msgstr "Içki pastki tortma panel butun ilova kengligini qoplaydi, ammo yopilmagan qismlar bilan hali ham muloqot qiliş imkonini beradi."
+
+#: contents/ui/gallery/DrawerGallery.qml:100
+msgctxt "DrawerGallery|"
+msgid "A modal top drawer will span for the whole application window width and will darken the rest of the app. Clicking on the darkened area will dismiss the drawer."
+msgstr "Modal yuqori tortma panel butun ilova oynasi kengligini egallaydi va ilovaning qolgan qismini qoronğilaştiradi. Qoronğilaştirilgan maydonga bosiş tortma panelni yopadi."
+
+#: contents/ui/gallery/DrawerGallery.qml:119
+msgctxt "DrawerGallery|"
+msgid "An inline top drawer covers the whole application width but lets the uncovered pieces to still be interacted with."
+msgstr "Içki yuqori tortma panel butun ilova kengligini qoplaydi, ammo yopilmagan qismlar bilan hali ham muloqot qiliş imkonini beradi."
+
+#: contents/ui/gallery/DrawerGallery.qml:134
+msgctxt "DrawerGallery|"
+msgid "Left Global Drawer"
+msgstr "Çap global tortma panel"
+
+#: contents/ui/gallery/DrawerGallery.qml:139
+msgctxt "DrawerGallery|"
+msgid "Right Context Drawer"
+msgstr "Öng kontekst tortma paneli"
+
+#: contents/ui/gallery/DrawerGallery.qml:145
+msgctxt "DrawerGallery|"
+msgid "Modal Bottom Drawer"
+msgstr "Modal pastki tortma panel"
+
+#: contents/ui/gallery/DrawerGallery.qml:155
+msgctxt "DrawerGallery|"
+msgid "Modal Top Drawer"
+msgstr "Modal yuqori tortma panel"
+
+#: contents/ui/gallery/FormLayoutGallery.qml:69
+msgctxt "FormLayoutGallery|"
+msgid "Expanding Button"
+msgstr "Kengayuvçi tugma"
+
+#: contents/ui/gallery/FormLayoutGallery.qml:118
+msgctxt "FormLayoutGallery|"
+msgid "Twin Layout:"
+msgstr "Egizak joylaşuv:"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:33
+msgctxt "InlineMessagesGallery|"
+msgid "Inline Messages"
+msgstr "Içki xabarlar"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:48
+msgctxt "InlineMessagesGallery|"
+msgid "This is an informational inline message (the default type). Use it for example to announce a result or provide commentary."
+msgstr "Bu maʼlumot beruvçi içki xabar (standart tur). Undan masalan, natijani eʼlon qiliş yoki şarh beriş uçun foydalaning."
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:58
+msgctxt "InlineMessagesGallery|"
+msgid "This is a positive inline message. Use it for example to announce a successful result or the successful completion of a procedure."
+msgstr "Bu ijobiy içki xabar. Undan masalan, muvaffaqiyatli natijani yoki jarayonning muvaffaqiyatli yakunlanganini eʼlon qiliş uçun foydalaning."
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:68
+msgctxt "InlineMessagesGallery|"
+msgid "This is a warning inline message. Use it for example to provide critical guidance or warn about something that is not going to work."
+msgstr "Bu ogohlantiruvçi içki xabar. Undan masalan, muhim körsatma beriş yoki işlamaydigan narsa haqida ogohlantiriş uçun foydalaning."
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:78
+msgctxt "InlineMessagesGallery|"
+msgid "This is an error inline message. Use it for example to announce something has gone wrong or that input will not be accepted."
+msgstr "Bu xatolik haqidagi içki xabar. Undan masalan, nimadir notöğri ketganini yoki kiritiş qabul qilinmasligini eʼlon qiliş uçun foydalaning."
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:92
+msgctxt "InlineMessagesGallery|"
+msgid "Inline messages can optionally have a custom icon set."
+msgstr "Içki xabarlarda ixtiyoriy ravişda maxsus belgiça örnatilişi mumkin."
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:100
+msgctxt "InlineMessagesGallery|"
+msgid "You can use rich text in inline messages and optionally handle clicks on links (opens in browser): <a href=\"https://www.kde.org\">https://www.kde.org/<a/>"
+msgstr "Içki xabarlarda formatlangan matndan foydalanişingiz va ixtiyoriy ravişda havolalarga bosişni qayta işlaşingiz mumkin (brauzerda oçiladi): <a href=\"https://www.kde.org\">https://www.kde.org/<a/>"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:112
+msgctxt "InlineMessagesGallery|"
+msgid "Inline messages can have an optional close button."
+msgstr "Içki xabarlarda ixtiyoriy yopiş tugmasi bölişi mumkin."
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:130
+msgctxt "InlineMessagesGallery|"
+msgid "Add text"
+msgstr "Matn qöşiş"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:140
+msgctxt "InlineMessagesGallery|"
+msgid "Reset text"
+msgstr "Matnni tiklaş"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:162
+msgctxt "InlineMessagesGallery|"
+msgid "Inline messages are initially hidden and animate when revealed. Try it!"
+msgstr "Içki xabarlar dastlab yaşirin böladi va körsatilganda animatsiya bilan çiqadi. Sinab köring!"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:171
+msgctxt "InlineMessagesGallery|"
+msgid "Show additional message"
+msgstr "Qöşimça xabarni körsatiş"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:187
+msgctxt "InlineMessagesGallery|"
+msgid "Boo!"
+msgstr "Buv!"
+
+#: contents/ui/gallery/InlineMessagesGallery.qml:191
+msgctxt "InlineMessagesGallery|"
+msgid "Shush"
+msgstr "Jim"
+
+#: contents/ui/gallery/ListViewGallery.qml:45
+msgctxt "ListViewGallery|"
+msgid "Main Action Text"
+msgstr "Asosiy amal matni"
+
+#: contents/ui/gallery/ListViewGallery.qml:56
+msgctxt "ListViewGallery|"
+msgid "Footer:"
+msgstr "Pastki qism:"
+
+#: contents/ui/gallery/ListViewGallery.qml:71
+#, qt-format
+msgctxt "ListViewGallery|"
+msgid "Item in sheet %n"
+msgid_plural "Item in sheet %n"
+msgstr[0] "Varaqdadagi element %n"
+msgstr[1] "Varaqdadagi element %n"
+
+#: contents/ui/gallery/ListViewGallery.qml:126
+msgctxt "ListViewGallery|"
+msgid "Action 1"
+msgstr "1-amal"
+
+#: contents/ui/gallery/ListViewGallery.qml:127
+#: contents/ui/gallery/ListViewGallery.qml:133
+#, qt-format
+msgctxt "ListViewGallery|"
+msgid "%1: %2 clicked"
+msgstr "%1: %2 bosildi"
+
+#: contents/ui/gallery/ListViewGallery.qml:132
+msgctxt "ListViewGallery|"
+msgid "Action 2"
+msgstr "2-amal"
+
+#: contents/ui/gallery/ListViewGallery.qml:154
+#, qt-format
+msgctxt "ListViewGallery|"
+msgid "Item %1"
+msgstr "%1-element"
+
+#: contents/ui/gallery/ListViewGallery.qml:172
+#, qt-format
+msgctxt "ListViewGallery|"
+msgid "Section %1"
+msgstr "Bölim %1"
+
+#: contents/ui/gallery/MetricsGallery.qml:50
+msgctxt "MetricsGallery|"
+msgid "Heading 1"
+msgstr "1-sarlavha"
+
+#: contents/ui/gallery/MetricsGallery.qml:55
+#: contents/ui/gallery/MetricsGallery.qml:65
+#: contents/ui/gallery/MetricsGallery.qml:75
+#: contents/ui/gallery/MetricsGallery.qml:85
+#, qt-format
+msgctxt "MetricsGallery|"
+msgid "%1 points"
+msgstr "%1 punkt"
+
+#: contents/ui/gallery/MetricsGallery.qml:60
+msgctxt "MetricsGallery|"
+msgid "Heading 2"
+msgstr "2-sarlavha"
+
+#: contents/ui/gallery/MetricsGallery.qml:70
+msgctxt "MetricsGallery|"
+msgid "Heading 3"
+msgstr "3-sarlavha"
+
+#: contents/ui/gallery/MetricsGallery.qml:80
+msgctxt "MetricsGallery|"
+msgid "Heading 4"
+msgstr "4-sarlavha"
+
+#: contents/ui/gallery/MiscGallery.qml:79
+msgctxt "MiscGallery|"
+msgid "Text Beside Icon"
+msgstr "Belgiça yonida matn"
+
+#: contents/ui/gallery/MiscGallery.qml:94
+msgctxt "MiscGallery|"
+msgid "Text Under Icon"
+msgstr "Belgiça ostida matn"
+
+#: contents/ui/gallery/MiscGallery.qml:109
+msgctxt "MiscGallery|"
+msgid "Text Only"
+msgstr "Faqat matn"
+
+#: contents/ui/gallery/MiscGallery.qml:124
+msgctxt "MiscGallery|"
+msgid "Icon Only"
+msgstr "Faqat belgiça"
+
+#: contents/ui/gallery/MultipleColumnsGallery.qml:124
+msgctxt "MultipleColumnsGallery|"
+msgid "Pin page"
+msgstr "Sahifani qadaş"
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:34
+msgctxt "OverlaySheetGallery|"
+msgid "Overlay Sheets"
+msgstr "Qoplama varaqlar"
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:68
+msgctxt "OverlaySheetGallery|"
+msgid "Close"
+msgstr "Yopiş"
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:79
+#: contents/ui/gallery/OverlaySheetGallery.qml:147
+#: contents/ui/gallery/OverlaySheetGallery.qml:173
+msgctxt "OverlaySheetGallery|"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:83
+#: contents/ui/gallery/OverlaySheetGallery.qml:151
+#: contents/ui/gallery/OverlaySheetGallery.qml:177
+msgctxt "OverlaySheetGallery|"
+msgid "Footer:"
+msgstr "Pastki qism:"
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:94
+msgctxt "OverlaySheetGallery|"
+msgid "A sheet can have optional header and footer items which will not scroll away when the sheet overflows."
+msgstr "Varaq toşib ketganda aylantirilmaydigan ixtiyoriy sarlavha va pastki qism elementlariga ega bölişi mumkin."
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:113
+msgctxt "OverlaySheetGallery|"
+msgid ""
+"A sheet will take the maximum available width in the page by default.\n"
+"However, if the main item sets an implicitWidth or Layout.preferredWidth, the sheet won't grow in width more than such given value."
+msgstr ""
+"Varaq sukut böyça sahifadagi maksimal mavjud kenglikni egallaydi.\n"
+"Biroq, agar asosiy element implicitWidth yoki Layout.preferredWidth qiymatini örnatsa, varaq kengligi berilgan qiymatdan oşib ketmaydi."
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:134
+msgctxt "OverlaySheetGallery|"
+msgid ""
+"A sheet by default will be over a single page, even if the app is in wide mode. By changing the sheet parent to applicationWindow().overlay it will display the sheet as an overlay on top of the whole application window.\n"
+"In this case the sheet will cover the page Action buttons too."
+msgstr ""
+"Varaq sukut böyça, hatto ilova keng rejimda bölsa ham, bitta sahifa ustida böladi. Varaqning asosiy elementini applicationWindow().overlay ga özgartiriş orqali u varaqni butun ilova oynasi ustida qoplama sifatida körsatadi.\n"
+"Bu holatda varaq sahifa Amallar tugmalarini ham qoplaydi."
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:165
+msgctxt "OverlaySheetGallery|"
+msgid "Item in sheet "
+msgstr "Varaqdadagi element "
+
+#: contents/ui/gallery/OverlaySheetGallery.qml:209
+msgctxt "OverlaySheetGallery|"
+msgid "Very Long Sheet"
+msgstr "Juda uzun varaq"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:33
+msgctxt "SelectionControlsGallery|"
+msgid "Selection Controls"
+msgstr "Tanlaş boşqaruvlari"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:46
+msgctxt "SelectionControlsGallery|"
+msgid "Checkable List Items"
+msgstr "Belgiladigan röyxat elementlari"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:56
+#: contents/ui/gallery/SelectionControlsGallery.qml:78
+#: contents/ui/gallery/SelectionControlsGallery.qml:100
+#, qt-format
+msgctxt "SelectionControlsGallery|"
+msgid "Delegate %1"
+msgstr "Delegat %1"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:68
+#: contents/ui/gallery/SelectionControlsGallery.qml:90
+msgctxt "SelectionControlsGallery|"
+msgid "Radio List Items"
+msgstr "Radio röyxat elementlari"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:108
+msgctxt "SelectionControlsGallery|"
+msgid "Checkboxes"
+msgstr "Belgilaş katakçalari"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:112
+#: contents/ui/gallery/SelectionControlsGallery.qml:130
+#: contents/ui/gallery/SelectionControlsGallery.qml:148
+msgctxt "SelectionControlsGallery|"
+msgid "Item selected"
+msgstr "Element tanlandi"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:116
+#: contents/ui/gallery/SelectionControlsGallery.qml:134
+#: contents/ui/gallery/SelectionControlsGallery.qml:152
+msgctxt "SelectionControlsGallery|"
+msgid "Item not selected"
+msgstr "Element tanlanmadi"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:120
+msgctxt "SelectionControlsGallery|"
+msgid "Checkable List View"
+msgstr "Belgiladigan röyxat körinişi"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:126
+msgctxt "SelectionControlsGallery|"
+msgid "Radio buttons"
+msgstr "Radio tugmalar"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:139
+msgctxt "SelectionControlsGallery|"
+msgid "Radio List View"
+msgstr "Radio röyxat körinişi"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:145
+msgctxt "SelectionControlsGallery|"
+msgid "Switches"
+msgstr "Ötkazgiçlar"
+
+#: contents/ui/gallery/SelectionControlsGallery.qml:156
+msgctxt "SelectionControlsGallery|"
+msgid "Switch List View"
+msgstr "Ötkazgiçli röyxat körinişi"
+
+#: contents/ui/MainPage.qml:37
+msgctxt "MainPage|"
+msgid "Kirigami Gallery"
+msgstr "Kirigami galereyasi"
+
+#: contents/ui/MainPage.qml:42
+msgctxt "MainPage|"
+msgid "Home"
+msgstr "Home"
+

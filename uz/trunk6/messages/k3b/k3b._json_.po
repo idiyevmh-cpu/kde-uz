@@ -1,0 +1,197 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: k3b._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 12:01+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: plugins/decoder/ffmpeg/k3bffmpegdecoder.json
+msgctxt "Name"
+msgid "K3b FFMpeg Decoder"
+msgstr "K3b FFMpeg dekoderi"
+
+#: plugins/decoder/flac/k3bflacdecoder.json
+msgctxt "Name"
+msgid "K3b FLAC Decoder"
+msgstr "K3b FLAC dekoderi"
+
+#: plugins/decoder/libsndfile/k3blibsndfiledecoder.json
+msgctxt "Name"
+msgid "K3b Libsndfile Decoder"
+msgstr "K3b Libsndfile dekoderi"
+
+#: plugins/decoder/mp3/k3bmaddecoder.json
+msgctxt "Name"
+msgid "K3b MAD Decoder"
+msgstr "K3b MAD dekoderi"
+
+#: plugins/decoder/musepack/k3bmpcdecoder.json
+msgctxt "Name"
+msgid "K3b Musepack Decoder"
+msgstr "K3b Musepack dekoderi"
+
+#: plugins/decoder/ogg/k3boggvorbisdecoder.json
+msgctxt "Name"
+msgid "K3b Ogg Vorbis Decoder"
+msgstr "K3b Ogg Vorbis dekoderi"
+
+#: plugins/decoder/skeleton.json
+msgctxt "Name"
+msgid "K3b ??? Decoder"
+msgstr "K3b ??? dekoderi"
+
+#: plugins/decoder/wave/k3bwavedecoder.json
+msgctxt "Name"
+msgid "K3b Wave Decoder"
+msgstr "K3b Wave dekoderi"
+
+#: plugins/encoder/external/k3bexternalencoder.json
+msgctxt "Name"
+msgid "K3b External Audio Encoder"
+msgstr "K3b taşqi audio enkoderi"
+
+#: plugins/encoder/lame/k3blameencoder.json
+msgctxt "Name"
+msgid "K3b Lame MP3 Encoder"
+msgstr "K3b Lame MP3 enkoderi"
+
+#: plugins/encoder/ogg/k3boggvorbisencoder.json
+msgctxt "Name"
+msgid "K3b Ogg Vorbis Encoder"
+msgstr "K3b Ogg Vorbis enkoderi"
+
+#: plugins/encoder/skeleton.json
+msgctxt "Name"
+msgid "K3b ??? Encoder"
+msgstr "K3b ??? enkoderi"
+
+#: plugins/encoder/sox/k3bsoxencoder.json
+msgctxt "Name"
+msgid "K3b SoX Audio Encoder"
+msgstr "K3b SoX audio enkoderi"
+
+#: plugins/project/audiometainforenamer/k3baudiometainforenamerplugin.json
+msgctxt "Name"
+msgid "K3b Audio Metainfo Renamer"
+msgstr "K3b audio meta-maʼlumotlari böyiça qayta nomlovçi"
+
+#: plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.json
+msgctxt "Name"
+msgid "K3b CDDB Audio Plugin"
+msgstr "K3b CDDB audio plagini"
+
+#: plugins/decoder/ffmpeg/k3bffmpegdecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode WMA files"
+msgstr "WMA fayllarini dekodlaş moduli"
+
+#: plugins/decoder/flac/k3bflacdecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode FLAC files"
+msgstr "FLAC fayllarini dekodlaş moduli"
+
+#: plugins/decoder/libsndfile/k3blibsndfiledecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode audio files supported by libsndfile"
+msgstr "libsndfile qöllab-quvvatlaydigan audio fayllarni dekodlaş moduli"
+
+#: plugins/decoder/mp3/k3bmaddecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode MPEG 1 Layer III files"
+msgstr "MPEG 1 Layer III fayllarini dekodlaş moduli"
+
+#: plugins/decoder/musepack/k3bmpcdecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode Musepack audio files"
+msgstr "Musepack audio fayllarini dekodlaş moduli"
+
+#: plugins/decoder/ogg/k3boggvorbisdecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode Ogg Vorbis files"
+msgstr "Ogg Vorbis fayllarini dekodlaş moduli"
+
+#: plugins/decoder/skeleton.json
+msgctxt "Description"
+msgid "Decoding module to decode ??? files"
+msgstr "??? fayllarini dekodlaş moduli"
+
+#: plugins/decoder/wave/k3bwavedecoder.json
+msgctxt "Description"
+msgid "Decoding module to decode wave files"
+msgstr "Wave fayllarini dekodlaş moduli"
+
+#: plugins/encoder/external/k3bexternalencoder.json
+msgctxt "Description"
+msgid "Encoding module that allows specifying an encoding command"
+msgstr "Kodlaş buyruğini körsatişga imkon beruvçi kodlaş moduli"
+
+#: plugins/encoder/lame/k3blameencoder.json
+msgctxt "Description"
+msgid "Encoding module to encode MPEG1 Layer III (MP3) files"
+msgstr "MPEG1 Layer III (MP3) fayllarini kodlaş moduli"
+
+#: plugins/encoder/ogg/k3boggvorbisencoder.json
+msgctxt "Description"
+msgid "Encoding module to encode Ogg Vorbis files"
+msgstr "Ogg Vorbis fayllarini kodlaş moduli"
+
+#: plugins/encoder/skeleton.json
+msgctxt "Description"
+msgid "Encoding module to encode <name> files"
+msgstr "<name> fayllarini kodlaş moduli"
+
+#: plugins/encoder/sox/k3bsoxencoder.json
+msgctxt "Description"
+msgid "Encoding module to encode many file formats using SoX"
+msgstr "SoX yordamida köplab fayl formatlarini kodlaş moduli"
+
+#: plugins/project/audiometainforenamer/k3baudiometainforenamerplugin.json
+msgctxt "Description"
+msgid "Plugin to rename audio files in a data project based on the meta info."
+msgstr "Maʼlumotlar loyihasidagi audio fayllarni meta-maʼlumotlar asosida qayta nomlaş plagini."
+
+#: plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.json
+msgctxt "Description"
+msgid "Plugin to query a CDDB server for information about an audio project."
+msgstr "Audio loyiha haqida maʼlumot oliş uçun CDDB serveriga sörov yuboriş plagini."
+
+#: plugins/decoder/ffmpeg/k3bffmpegdecoder.json
+#: plugins/decoder/mp3/k3bmaddecoder.json
+#: plugins/decoder/musepack/k3bmpcdecoder.json
+#: plugins/decoder/ogg/k3boggvorbisdecoder.json
+#: plugins/decoder/wave/k3bwavedecoder.json
+#: plugins/encoder/external/k3bexternalencoder.json
+#: plugins/encoder/lame/k3blameencoder.json
+#: plugins/encoder/ogg/k3boggvorbisencoder.json
+#: plugins/encoder/sox/k3bsoxencoder.json
+#: plugins/project/audiometainforenamer/k3baudiometainforenamerplugin.json
+#: plugins/project/audioprojectcddb/k3baudioprojectcddbplugin.json
+msgctxt "Authors Name"
+msgid "Sebastian Trueg"
+msgstr "Sebastian Trueg"
+
+#: plugins/decoder/flac/k3bflacdecoder.json
+msgctxt "Authors Name"
+msgid "John Steele Scott"
+msgstr "John Steele Scott"
+
+#: plugins/decoder/libsndfile/k3blibsndfiledecoder.json
+msgctxt "Authors Name"
+msgid "Matthieu Bedouet"
+msgstr "Matthieu Bedouet"
+
+#: plugins/decoder/skeleton.json plugins/encoder/skeleton.json
+msgctxt "Authors Name"
+msgid "???"
+msgstr "???"

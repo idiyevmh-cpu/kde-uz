@@ -1,0 +1,157 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma_applet_org.kde.merkuro.contact\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 00:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: qml/ContactPage.qml:53
+#, kde-format
+msgid "Return to Contact List"
+msgstr "Kontaktlar röyxatiga qaytiş"
+
+#: qml/ContactPage.qml:61 qml/ContactPage.qml:62 qml/ContactPage.qml:274
+#, kde-format
+msgid "Call"
+msgstr "Qönğiroq qiliş"
+
+#: qml/ContactPage.qml:82 qml/ContactPage.qml:115
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: qml/ContactPage.qml:94 qml/ContactPage.qml:95
+#, kde-format
+msgid "Send SMS"
+msgstr "SMS jönatiş"
+
+#: qml/ContactPage.qml:125 qml/ContactPage.qml:126 qml/ContactPage.qml:236
+#, kde-format
+msgid "Send Email"
+msgstr "Elektron xat yuboriş"
+
+#: qml/ContactPage.qml:134 qml/ContactPage.qml:135
+#, kde-format
+msgid "Show QR Code"
+msgstr "QR kodni körsatiş"
+
+#: qml/ContactPage.qml:166
+#, kde-format
+msgid "Nickname: %1"
+msgstr "Taxallus: %1"
+
+#: qml/ContactPage.qml:181
+#, kde-format
+msgctxt "Day month format"
+msgid "dd.MM."
+msgstr "dd.MM."
+
+#: qml/ContactPage.qml:183
+#, kde-format
+msgid "Birthday:"
+msgstr "Tuğilgan kun:"
+
+#: qml/ContactPage.qml:192
+#, kde-format
+msgid "Address"
+msgid_plural "Addresses"
+msgstr[0] "Manzil"
+msgstr[1] "Manzillar"
+
+#: qml/ContactPage.qml:209
+#, kde-format
+msgctxt "%1 is the type of the address, e.g. home, work, ..."
+msgid "%1:"
+msgstr "%1:"
+
+#: qml/ContactPage.qml:218
+#, kde-format
+msgid "Email Address"
+msgid_plural "Email Addresses"
+msgstr[0] "Elektron poçta manzili"
+msgstr[1] "Elektron poçta manzillari"
+
+#: qml/ContactPage.qml:253
+#, kde-format
+msgid "Phone number"
+msgid_plural "Phone numbers"
+msgstr[0] "Telefon raqami"
+msgstr[1] "Telefon raqamlari"
+
+#: qml/ContactPage.qml:271
+#, kde-format
+msgid "%1:"
+msgstr "%1:"
+
+#: qml/ContactPage.qml:287
+#, kde-format
+msgid "Copy phone number"
+msgstr "Telefon raqamini nusxalaş"
+
+#: qml/ContactPage.qml:288
+#, kde-format
+msgid "Copy phone number to clipboard"
+msgstr "Telefon raqamini vaqtinçalik xotiraga nusxalaş"
+
+#: qml/ContactsPage.qml:20
+#, kde-format
+msgid "Contacts"
+msgstr "Kontaktlar"
+
+#: qml/ContactsPage.qml:93
+#, kde-format
+msgctxt "Placeholder"
+msgid "No Name"
+msgstr "Nomsiz"
+
+#: qml/main.qml:42
+#, kde-format
+msgid "Contact"
+msgstr "Aloqa"
+
+#: qml/QrCodePage.qml:24 qml/QrCodePage.qml:56
+#, kde-format
+msgid "QR Code"
+msgstr "QR kod"
+
+#: qml/QrCodePage.qml:39
+#, kde-format
+msgid "Return to Contact"
+msgstr "Kontaktga qaytiş"
+
+#: qml/QrCodePage.qml:57
+#, kde-format
+msgid "Data Matrix"
+msgstr "Data Matrix"
+
+#: qml/QrCodePage.qml:58
+#, kde-format
+msgctxt "Aztec barcode"
+msgid "Aztec"
+msgstr "Aztec"
+
+#: qml/QrCodePage.qml:81
+#, kde-format
+msgid "Change the QR code type"
+msgstr "QR kod turini özgartiriş"
+
+#: qml/QrCodePage.qml:105
+#, kde-format
+msgid "Creating QR code failed"
+msgstr "QR kodni yaratiş muvaffaqiyatsiz tugadi"
+
+#: qml/QrCodePage.qml:114
+#, kde-format
+msgid "The QR code is too large to be displayed"
+msgstr "QR kod körsatiş uçun juda katta"

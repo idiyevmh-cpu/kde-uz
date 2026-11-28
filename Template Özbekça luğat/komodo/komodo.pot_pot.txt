@@ -1,0 +1,73 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+KomoDo - KomoDo
+Work on To-Do lists - Vazifalar röyxatlari bilan işlaş
+© 2025 Akseli Lahtinen - © 2025 Akseli Lahtinen
+Akseli Lahtinen - Akseli Lahtinen
+Author - Muallif
+<p>KomoDo is a todo manager that uses todo.txt specification. It parses any compliant todo.txt files and turns them into easy to use list of tasks.</p> - <p>KomoDo — todo.txt spetsifikatsiyasidan foydalanadigan vazifalar boşqaruvçisi. U har qanday mos keladigan todo.txt fayllarini tahlil qiladi va ularni foydalanişga qulay vazifalar röyxatiga aylantiradi.</p>
+Insert the given text in the search bar. - Berilgan matnni qidiruv satriga kiritiş.
+Open the file with the given name. The filename in the config will be ignored. - Berilgan nomli faylni oçiş. Konfiguratsiyadagi fayl nomi eʼtiborsiz qoldiriladi.
+KomoDo - KomoDo
+General - Umumiy
+Show number of incomplete tasks when on a panel - Panelda bölganda tugallanmagan vazifalar sonini körsatiş
+Tasks which are hidden by the search filter are not counted. - Qidiruv filtri bilan yaşirilgan vazifalar hisobga olinmaydi.
+File path: - Fayl yöli:
+Path to To-Do list… - Vazifalar röyxatiga yöl…
+Choose To-Do list… - Vazifalar röyxatini tanlaş…
+Choose a To-Do list - Vazifalar röyxatini tanlang
+Text files (*.txt) - Matn fayllari (*.txt)
+Search bar: - Qidiruv satri:
+Show - Körsatiş
+Hide, use these values instead: - Yaşiriş, buning örniga uşbu qiymatlardan foydalaniş:
+Search term… - Qidiruv sörovi…
+Show All - Barçasini körsatiş
+Due Date - Muddat
+Incomplete - Tugallanmagan
+Completed - Bajarilgan
+No To-Dos found. - Vazifalar topilmadi.
+Edit in KomoDo… - KomoDoʼda tahrirlaş…
+Welcome to KomoDo! - KomoDoʼga xuş kelibsiz!
+Open To-Do List… - Vazifalar röyxatini oçiş…
+KomoDo Tasks - KomoDo vazifalari
+Manage your tasks at a glance - Vazifalaringizni bir qaraşda boşqaring
+Manage Tasks… - Vazifalarni boşqariş…
+Delete To-Do - Vazifani öçiriş
+Are you sure you wish to delete this To-Do? - Haqiqatan ham uşbu vazifani öçirmoqçimisiz?
+Filter: - Filtr:
+Show All - Barçasini körsatiş
+Due Date - Muddat
+Incomplete - Tugallanmagan
+Completed - Bajarilgan
+This To-Do list has been changed externally. Reloading it is strongly advised! - Bu vazifalar röyxati taşqaridan özgartirildi. Uni qayta yuklaş qatʼiy tavsiya etiladi!
+Reload - Qayta yuklaş
+This To-Do list has been deleted! Open another To-Do list or create new one. - Bu vazifalar röyxati öçirilgan! Boşqa vazifalar röyxatini oçing yoki yangisini yarating.
+Create New To-Do List… - Yangi vazifalar röyxatini yaratiş…
+New To-Do… - Yangi vazifa…
+Open To-Do List… - Vazifalar röyxatini oçiş…
+Help… - Yordam…
+Auto-insert creation date - Yaratilgan sanani avtomatik kiritiş
+Insert a creation date for any new task automatically - Har qanday yangi vazifa uçun yaratilgan sanani avtomatik kiritiş
+Auto-reload on external changes - Taşqi özgarışlarda avtomatik qayta yuklaş
+Reload the to-do list automatically when it changes on disk, such as through cloud sync - Diskda özgarış bölganda (masalan, bulutli sinxronlaş orqali) vazifalar röyxatini avtomatik qayta yuklaş
+About KomoDo - KomoDo haqida
+About KDE - KDE haqida
+<p>KomoDo is a To-Do list application that uses <a href='https://github.com/todotxt/todo.txt'>todo.txt</a> rules.</p><p>The rules are fairly quick to learn and KomoDo has help sections for it: <br>On the toolbar, click the <i><interface>Help…</interface></i> button.<br>While editing a task, click the <i><interface>Syntax Information…</interface></i> button.</p><p>You can follow the rules as much or as little as you wish.<br> Feel free to experiment to find out your ideal way of managing tasks.</p><p>Click <i><interface>Open To-Do list…</interface></i> to use an existing list or <i><interface>Create New To-Do list…</interface></i> to start a new list.</p> - <p>KomoDo — <a href='https://github.com/todotxt/todo.txt'>todo.txt</a> qoidalaridan foydalanadigan vazifalar röyxati ilovasi.</p><p>Qoidalarni örganiş juda oson va KomoDoʼda buning uçun yordam bölimlari mavjud: <br>Asboblar panelida <i><interface>Yordam…</interface></i> tugmasini bosing.<br>Vazifani tahrirlayotganda <i><interface>Sintaksis maʼlumoti…</interface></i> tugmasini bosing.</p><p>Qoidalarga istalgança amal qilişingiz mumkin.<br> Vazifalarni boşqarişning öz ideal usulini topiş uçun bemalol tajriba qilib köring.</p><p>Mavjud röyxatdan foydalaniş uçun <i><interface>Vazifalar röyxatini oçiş…</interface></i> ni yoki yangi röyxat boşlaş uçun <i><interface>Yangi vazifalar röyxatini yaratiş…</interface></i> ni bosing.</p>
+Toggle completion status - Bajariliş holatini özgartiriş
+Priority - Ustuvorlik
+Task completion date - Vazifa bajarilgan sana
+Task due date - Vazifa muddati
+Task creation date - Vazifa yaratilgan sana
+Edit in KomoDo… - KomoDoʼda tahrirlaş…
+Edit - Tahrirlaş
+Delete - Öçiriş
+(A) YYYY-MM-DD Description +Project @Context key:value - (A) YYYY-OO-KK Tavsif +Loyiha @Kontekst kalit:qiymat
+Insert Date… - Sana kiritiş…
+Open a date picker and insert it at cursor position - Sana tanlagiçni oçadi va uni kursor turgan joyga kiritadi
+Syntax Information - Sintaksis maʼlumoti
+<p>Order of items matters:</p><pre>Completion Priority Creation-Date Description</pre><ul><li>x : Completion status. Remove to set task incompleted.</li><li>(A) : Priority. Can be from A to Z. Optional.</li><li>Completion Date: Date in Year-Month-Day format. Add only if there is creation date and task is completed.</li><li>Creation date: Date in Year-Month-Day format. Optional, but recommended.</li><li>Description: General task description. Mandatory.<ul><li>+Project: Projects this task is relevant to. Optional.</li><li>@Context: In which contexts this task is relevant in. Optional.</li><li>key:value: Various key-value pairs of information. Optional.</li></ul></li></ul><p>Description, contexts, key:value-pairs and projects can be mixed with each other.</p><p>For more detailed information and examples, click on the Help button.</p><br> - <p>Elementlar tartibi muhim:</p><pre>Bajariliş Ustuvorlik Yaratilgan-Sana Tavsif</pre><ul><li>x : Bajariliş holati. Vazifani tugallanmagan deb belgilaş uçun olib taşlang.</li><li>(A) : Ustuvorlik. A dan Z gaça bölişi mumkin. Ixtiyoriy.</li><li>Bajarilgan sana: Yil-Oy-Kun formatidagi sana. Faqat yaratilgan sana mavjud bölsa va vazifa bajarilgan bölsa qöşing.</li><li>Yaratilgan sana: Yil-Oy-Kun formatidagi sana. Ixtiyoriy, lekin tavsiya etiladi.</li><li>Tavsif: Umumiy vazifa tavsifi. Majburiy.<ul><li>+Loyiha: Uşbu vazifa tegişli bölgan loyihalar. Ixtiyoriy.</li><li>@Kontekst: Uşbu vazifa qaysi kontekstda dolzarb ekanligi. Ixtiyoriy.</li><li>kalit:qiymat: Turli kalit-qiymat juftliklari. Ixtiyoriy.</li></ul></li></ul><p>Tavsif, kontekstlar, kalit:qiymat juftliklari va loyihalar bir-biri bilan aralaştirilişi mumkin.</p><p>Batafsil maʼlumot va misollar uçun Yordam tugmasini bosing.</p><br>
+Syntax Information… - Sintaksis maʼlumoti…
+Show todo.txt syntax reference - todo.txt sintaksis maʼlumotnomasini körsatiş
+Save - Saqlaş
+Cancel - Bekor qiliş

@@ -1,0 +1,144 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kweather.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kweather.appdata.xml:12
+msgid "Weather"
+msgstr "Ob-havo"
+
+#. (itstool) path: component/summary
+#: org.kde.kweather.appdata.xml:13
+msgid "View real-time weather forecasts"
+msgstr "Haqiqiy vaqtdagi ob-havo maʼlumotlarini köriş"
+
+#. (itstool) path: description/p
+#: org.kde.kweather.appdata.xml:28
+msgid "A convergent weather application for Plasma. Has flat and dynamic/animated views for showing forecasts and other information."
+msgstr "Plasma uçun konvergent ob-havo ilovasi. Ob-havo maʼlumotlari va boşqa axborotlarni körsatiş uçun tekis va dinamik/animatsiyali körinişlarga ega."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kweather.appdata.xml:32 org.kde.kweather.appdata.xml:40
+msgid "Desktop dynamic view"
+msgstr "Iş stoli dinamik körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kweather.appdata.xml:36
+msgid "Desktop Welcome Screen"
+msgstr "Iş stoli xuş kelibsiz ekrani"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kweather.appdata.xml:44 org.kde.kweather.appdata.xml:48
+msgid "Desktop flat view"
+msgstr "Iş stoli tekis körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kweather.appdata.xml:52 org.kde.kweather.appdata.xml:60
+msgid "Mobile dynamic view"
+msgstr "Mobil dinamik köriniş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kweather.appdata.xml:56
+msgid "Mobile Welcome Screen"
+msgstr "Mobil xuş kelibsiz ekrani"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kweather.appdata.xml:64 org.kde.kweather.appdata.xml:68
+msgid "Mobile flat view"
+msgstr "Mobil tekis köriniş"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:144 org.kde.kweather.appdata.xml:152
+#: org.kde.kweather.appdata.xml:160
+msgid "User interface improvements and bugfixes"
+msgstr "Foydalanuvçi interfeysi yaxşilaşlari va xatolarni tuzatiş"
+
+#. (itstool) path: description/p
+#: org.kde.kweather.appdata.xml:167 org.kde.kweather.appdata.xml:182
+#: org.kde.kweather.appdata.xml:193
+msgid "Changes:"
+msgstr "Özgarişlar:"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:169
+msgid "Performance improvements in Dynamic view"
+msgstr "Dinamik körinişda unumdorlikni oşiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:170
+msgid "Dynamic view action bar rewritten to be inline to content"
+msgstr "Dinamik köriniş amal paneli kontent bilan bir qatorda bölişi uçun qayta yozildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:171
+msgid "Allow setting non-current location in default forecasts page"
+msgstr "Andoza ob-havo sahifasida joriy bölmağan joylaşuvni örnatişga ruxsat beriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:172
+msgid "Added ability to fetch temperature units from system locale"
+msgstr "Tizim lokalidan harorat birliklarini oliş imkoniyati qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:173
+msgid "Fixed timezone format not being correctly read for local location time"
+msgstr "Mahalliy joylaşuv vaqti uçun vaqt mintaqasi formati töğri öqilmasliği tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:184
+msgid "Rewrote the weather plasmoid"
+msgstr "Ob-havo plazmoidi qayta yozildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:185
+msgid "Use inline page indicator for flat mode forecasts"
+msgstr "Tekis rejimdagi ob-havo uçun satr içidagi sahifa körsatkiçidan foydalaniş"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:186
+msgid "Fix location ordering not persisting"
+msgstr "Joylaşuv tartibi saqlanmasliği tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:195
+msgid "Reworked the locations page to better handle long location names"
+msgstr "Uzun joylaşuv nomlarini yaxşiroq qayta işlaş uçun joylaşuvlar sahifasi qayta işlandi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:196
+msgid "Add maximum width to dynamic forecast to better deal with widescreen"
+msgstr "Keng ekranlar bilan yaxşiroq işlaş uçun dinamik ob-havoga maksimal kenglik qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:197
+msgid "Remove plasmoid (it is being reworked!)"
+msgstr "Plazmoid olib taşlandi (u qayta işlanmoqda!)"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:198
+msgid "Fixed default page not being loaded when new locations are added"
+msgstr "Yangi joylaşuvlar qöşilganda andoza sahifa yuklanmasliği tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:199
+msgid "Unify application settings location"
+msgstr "Ilova sozlamalari joylaşuvini birlaştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kweather.appdata.xml:200
+msgid "Enable qml debugging when in debug mode"
+msgstr "Sozlaş rejimida qml sozlaşni yoqiş"

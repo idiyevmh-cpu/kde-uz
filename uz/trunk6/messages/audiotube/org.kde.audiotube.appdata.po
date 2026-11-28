@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.audiotube.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-04 01:01+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.audiotube.appdata.xml:9
+msgid "AudioTube"
+msgstr "AudioTube"
+
+#. (itstool) path: component/summary
+#: org.kde.audiotube.appdata.xml:10
+msgid "YouTube Music app"
+msgstr "YouTube Music ilovasi"
+
+#. (itstool) path: ul/li
+#: org.kde.audiotube.appdata.xml:76
+msgid "Add library page which shows favorites and most played songs"
+msgstr "Sevimlilar va eng köp tinglangan qöşiqlarni körsatuvçi kutubxona sahifasini qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.audiotube.appdata.xml:77
+msgid "Improve layout of the search popup"
+msgstr "Qidiruv oynasi joylaşuvini yaxşilaş"
+
+#. (itstool) path: ul/li
+#: org.kde.audiotube.appdata.xml:78
+msgid "General performance improvements including startup"
+msgstr "Umumiy unumdorlikni, jumladan işga tuşiş tezligini oşiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.audiotube.appdata.xml:86 org.kde.audiotube.appdata.xml:95
+msgid "Update the version of ytmusicapi"
+msgstr "ytmusicapi versiyasini yangilaş"
+
+#. (itstool) path: ul/li
+#: org.kde.audiotube.appdata.xml:87
+msgid "General code-refactoring and translation updates"
+msgstr "Umumiy kodni refaktoring qiliş va tarjimalarni yangilaş"
+
+#. (itstool) path: description/p
+#: org.kde.audiotube.appdata.xml:133
+msgid "AudioTube can search YouTube Music, list albums and artists, play automatically generated playlists, albums and allows to put your own playlist together. It is adapted to mobile phones and desktop computers."
+msgstr "AudioTube YouTube Music da qidiriş, albomlar va ijroçilarni röyxatlaş, avtomatik yaratilgan pleylistlar va albomlarni ijro etiş hamda öz pleylistingizni tuziş imkonini beradi. U mobil telefonlar va iş stoli kompyuterlariga moslaştirilgan."

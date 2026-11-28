@@ -1,0 +1,15 @@
+Source text - Tarjima text
+ELF Dissector - ELF Dissector
+Static analysis tool for ELF files - ELF fayllari uçun statik tahlil vositasi
+ELF Dissector is useful if you need to do one or more of the following tasks: - ELF Dissector agar quyidagi vazifalardan birini yoki bir neçtasini bajarişingiz kerak bölsa foydalidir:
+Inspecting forward and backward dependencies, on library and symbol level. - Kutubxona va belgi darajasida töğridan-töğri va teskari boğliqliklarni tekşiriş.
+Identifying load-time performance bottlenecks such as expensive static constructors or excessive relocations. - Qimmat statik konstruktorlar yoki haddan taşqari relokatsiyalar kabi yuklaş vaqtidagi unumdorlik muammolarini aniqlaş.
+Size profiling of ELF files. - ELF fayllarining hajmini profillaş.
+Main features: - Asosiy imkoniyatlar:
+ELF structure browser. - ELF tuzilişi brauzeri.
+Tree map visualization of the size of the various parts of an ELF file. - ELF faylining turli qismlari hajmini daraxt xaritasi körinişida vizuallaştiriş.
+Relocation heatmap. - Relokatsiya issiqlik xaritasi.
+Built-in disassembler for x86 and AArch64. - x86 va AArch64 uçun örnatilgan dizassembler.
+Browser for data type memory layouts extracted from DWARF debug information. - DWARF sozlaş maʼlumotlaridan olingan maʼlumotlar turi xotira joylaşuvi brauzeri.
+Forward and backward dependency viewer. - Töğridan-töğri va teskari boğliqliklarni köruvçi.
+Size treemap views - Hajm daraxt xaritasi körinişlari

@@ -1,0 +1,1006 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kimagemapeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: arealistview.cpp:43 kimagemapeditor.cpp:106 kimagemapeditor.cpp:139
+#, kde-format
+msgid "Areas"
+msgstr "Sohalar"
+
+#: arealistview.cpp:44 kimedialogs.cpp:593
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#: imagemapchoosedialog.cpp:46
+#, kde-format
+msgid "Choose Map & Image to Edit"
+msgstr "Tahrirlaş uçun xarita va rasmni tanlang"
+
+#: imagemapchoosedialog.cpp:55
+#, kde-format
+msgid "Select an image and/or a map that you want to edit"
+msgstr "Tahrirlamoqçi bölgan rasm va/yoki xaritani tanlang"
+
+#: imagemapchoosedialog.cpp:67
+#, kde-format
+msgid "&Maps"
+msgstr "&Xaritalar"
+
+#: imagemapchoosedialog.cpp:79
+#, kde-format
+msgid "Image Preview"
+msgstr "Rasmni oldindan köriş"
+
+#: imagemapchoosedialog.cpp:104
+#, kde-format
+msgid "No maps found"
+msgstr "Xaritalar topilmadi"
+
+#: imagemapchoosedialog.cpp:140
+#, kde-format
+msgid "No images found"
+msgstr "Rasmlar topilmadi"
+
+#: imagemapchoosedialog.cpp:153
+#, kde-format
+msgid "&Images"
+msgstr "&Rasmlar"
+
+#: imagemapchoosedialog.cpp:162
+#, kde-format
+msgid "Path"
+msgstr "Qöyiş"
+
+#: imageslistview.cpp:56 kimagemapeditor.cpp:108 kimagemapeditor.cpp:141
+#, kde-format
+msgid "Images"
+msgstr "Rasmlar"
+
+#: imageslistview.cpp:57
+#, kde-format
+msgid "Usemap"
+msgstr "Usemap"
+
+#: kimagemapeditor.cpp:107 kimagemapeditor.cpp:140 mapslistview.cpp:37
+#, kde-format
+msgid "Maps"
+msgstr "Xaritalar"
+
+#: kimagemapeditor.cpp:258 mapslistview.cpp:166
+#, kde-format
+msgid "unnamed"
+msgstr "nomsiz"
+
+#: kimagemapeditor.cpp:454
+#, kde-format
+msgid ""
+"<h3>Open File</h3>Click this to <em>open</em> a new picture or HTML file."
+msgstr ""
+"<h3>Faylni oçiş</h3>Yangi rasm yoki HTML faylini <em>oçiş</em> uçun buni bosin"
+"g."
+
+#: kimagemapeditor.cpp:455
+#, kde-format
+msgid "Open new picture or HTML file"
+msgstr "Yangi rasm yoki HTML faylini oçiş"
+
+#: kimagemapeditor.cpp:462
+#, kde-format
+msgid ""
+"<h3>Save File</h3>Click this to <em>save</em> the changes to the HTML file."
+msgstr ""
+"<h3>Faylni saqlaş</h3>Özgartirişlarni HTML fayliga <em>saqlaş</em> uçun buni b"
+"osing."
+
+#: kimagemapeditor.cpp:463
+#, kde-format
+msgid "Save HTML file"
+msgstr "HTML faylini saqlaş"
+
+#: kimagemapeditor.cpp:471
+#, kde-format
+msgid ""
+"<h3>Close File</h3>Click this to <em>close</em> the currently open HTML file."
+msgstr ""
+"<h3>Faylni yopiş</h3>Hozir oçiq bölgan HTML faylini <em>yopiş</em> uçun buni b"
+"osing."
+
+#: kimagemapeditor.cpp:472
+#, kde-format
+msgid "Close HTML file"
+msgstr "HTML faylini yopiş"
+
+#: kimagemapeditor.cpp:476
+#, kde-format
+msgid "<h3>Copy</h3>Click this to <em>copy</em> the selected area."
+msgstr ""
+"<h3>Nusxa oliş</h3>Tanlangan sohadan <em>nusxa oliş</em> uçun buni bosing."
+
+#: kimagemapeditor.cpp:482
+#, kde-format
+msgid "<h3>Cut</h3>Click this to <em>cut</em> the selected area."
+msgstr ""
+"<h3>Kesib oliş</h3>Tanlangan sohani <em>kesib oliş</em> uçun buni bosing."
+
+#: kimagemapeditor.cpp:488
+#, kde-format
+msgid "<h3>Paste</h3>Click this to <em>paste</em> the copied area."
+msgstr "<h3>Joylaş</h3>Nusxalangan sohani <em>joylaş</em> uçun buni bosing."
+
+#: kimagemapeditor.cpp:495 kimagemapeditor.cpp:2701
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: kimagemapeditor.cpp:499
+#, kde-format
+msgid "<h3>Delete</h3>Click this to <em>delete</em> the selected area."
+msgstr "<h3>Öçiriş</h3>Tanlangan sohani <em>öçiriş</em> uçun buni bosing."
+
+#: kimagemapeditor.cpp:509
+#, kde-format
+msgid "Pr&operties"
+msgstr "&Xossalar"
+
+#: kimagemapeditor.cpp:520
+#, kde-format
+msgid "Zoom"
+msgstr "Massştab"
+
+#: kimagemapeditor.cpp:523
+#, kde-format
+msgid "<h3>Zoom</h3>Choose the desired zoom level."
+msgstr "<h3>Masştab</h3>Kerakli masştab darajasini tanlang."
+
+#: kimagemapeditor.cpp:526
+#, kde-format
+msgid "25%"
+msgstr "25%"
+
+#: kimagemapeditor.cpp:527
+#, kde-format
+msgid "50%"
+msgstr "50%"
+
+#: kimagemapeditor.cpp:528
+#, kde-format
+msgid "100%"
+msgstr "100%"
+
+#: kimagemapeditor.cpp:529
+#, kde-format
+msgid "150%"
+msgstr "150%"
+
+#: kimagemapeditor.cpp:530
+#, kde-format
+msgid "200%"
+msgstr "200%"
+
+#: kimagemapeditor.cpp:531
+#, kde-format
+msgid "250%"
+msgstr "250%"
+
+#: kimagemapeditor.cpp:532
+#, kde-format
+msgid "300%"
+msgstr "300%"
+
+#: kimagemapeditor.cpp:533
+#, kde-format
+msgid "500%"
+msgstr "500%"
+
+#: kimagemapeditor.cpp:534
+#, kde-format
+msgid "750%"
+msgstr "750%"
+
+#: kimagemapeditor.cpp:535
+#, kde-format
+msgid "1000%"
+msgstr "1000%"
+
+#: kimagemapeditor.cpp:540
+#, kde-format
+msgid "Highlight Areas"
+msgstr "Sohalarni ajratib körsatiş"
+
+#: kimagemapeditor.cpp:546
+#, kde-format
+msgid "Show Alt Tag"
+msgstr "Alt tegini körsatiş"
+
+#: kimagemapeditor.cpp:549
+#, kde-format
+msgid "Map &Name..."
+msgstr "Xarita &nomi..."
+
+#: kimagemapeditor.cpp:553
+#, kde-format
+msgid "Ne&w Map..."
+msgstr "Yan&gi xarita..."
+
+#: kimagemapeditor.cpp:556
+#, kde-format
+msgid "Create a new map"
+msgstr "Yangi xarita yaratiş"
+
+#: kimagemapeditor.cpp:558
+#, kde-format
+msgid "D&elete Map"
+msgstr "Xaritani &öçiriş"
+
+#: kimagemapeditor.cpp:561
+#, kde-format
+msgid "Delete the current active map"
+msgstr "Joriy faol xaritani öçiriş"
+
+#: kimagemapeditor.cpp:563
+#, kde-format
+msgid "Edit &Default Area..."
+msgstr "&Standart sohani tahrirlaş..."
+
+#: kimagemapeditor.cpp:566
+#, kde-format
+msgid "Edit the default area of the current active map"
+msgstr "Joriy faol xaritaning standart sohasini tahrirlaş"
+
+#: kimagemapeditor.cpp:568
+#, kde-format
+msgid "&Preview"
+msgstr "&Oldindan köriş"
+
+#: kimagemapeditor.cpp:571
+#, kde-format
+msgid "Show a preview"
+msgstr "Oldindan körişni körsatiş"
+
+#. i18n: ectx: Menu (images)
+#: kimagemapeditor.cpp:574 kimagemapeditorpartui.rc:61
+#, kde-format
+msgid "&Image"
+msgstr "&Tasvir"
+
+#: kimagemapeditor.cpp:576
+#, kde-format
+msgid "Add Image..."
+msgstr "Rasm qöşiş..."
+
+#: kimagemapeditor.cpp:579
+#, kde-format
+msgid "Add a new image"
+msgstr "Yangi rasm qöşiş"
+
+#: kimagemapeditor.cpp:581
+#, kde-format
+msgid "Remove Image"
+msgstr "Rasmni olib taşlaş"
+
+#: kimagemapeditor.cpp:584
+#, kde-format
+msgid "Remove the current visible image"
+msgstr "Joriy körinib turgan rasmni olib taşlaş"
+
+#: kimagemapeditor.cpp:586
+#, kde-format
+msgid "Edit Usemap..."
+msgstr "Usemap'ni tahrirlaş..."
+
+#: kimagemapeditor.cpp:589
+#, kde-format
+msgid "Edit the usemap tag of the current visible image"
+msgstr "Joriy körinib turgan rasmning usemap tegini tahrirlaş"
+
+#: kimagemapeditor.cpp:591
+#, kde-format
+msgid "Show &HTML"
+msgstr "&HTML'ni körsatiş"
+
+#: kimagemapeditor.cpp:598
+#, kde-format
+msgid "&Selection"
+msgstr "&Tanlaş"
+
+#: kimagemapeditor.cpp:602
+#, kde-format
+msgid "<h3>Selection</h3>Click this to select areas."
+msgstr "<h3>Tanlaş</h3>Sohalarni tanlaş uçun buni bosing."
+
+#: kimagemapeditor.cpp:608
+#, kde-format
+msgid "&Circle"
+msgstr "&Aylana"
+
+#: kimagemapeditor.cpp:613
+#, kde-format
+msgid "<h3>Circle</h3>Click this to start drawing a circle."
+msgstr "<h3>Aylana</h3>Aylana çizişni boşlaş uçun buni bosing."
+
+#: kimagemapeditor.cpp:618
+#, kde-format
+msgid "&Rectangle"
+msgstr "&Törtburçak"
+
+#: kimagemapeditor.cpp:622
+#, kde-format
+msgid "<h3>Rectangle</h3>Click this to start drawing a rectangle."
+msgstr "<h3>Törtburçak</h3>Törtburçak çizişni boşlaş uçun buni bosing."
+
+#: kimagemapeditor.cpp:627
+#, kde-format
+msgid "&Polygon"
+msgstr "&Köpburçak"
+
+#: kimagemapeditor.cpp:631
+#, kde-format
+msgid "<h3>Polygon</h3>Click this to start drawing a polygon."
+msgstr "<h3>Köpburçak</h3>Köpburçak çizişni boşlaş uçun buni bosing."
+
+#: kimagemapeditor.cpp:636
+#, kde-format
+msgid "&Freehand Polygon"
+msgstr "&Erkin köpburçak"
+
+#: kimagemapeditor.cpp:640
+#, kde-format
+msgid "<h3>Freehandpolygon</h3>Click this to start drawing a freehand polygon."
+msgstr ""
+"<h3>Erkin köpburçak</h3>Erkin köpburçak çizişni boşlaş uçun buni bosing."
+
+#: kimagemapeditor.cpp:645
+#, kde-format
+msgid "&Add Point"
+msgstr "Nuqta &qöşiş"
+
+#: kimagemapeditor.cpp:649
+#, kde-format
+msgid "<h3>Add Point</h3>Click this to add points to a polygon."
+msgstr "<h3>Nuqta qöşiş</h3>Köpburçakka nuqtalar qöşiş uçun buni bosing."
+
+#: kimagemapeditor.cpp:654
+#, kde-format
+msgid "&Remove Point"
+msgstr "Nuqtani &olib taşlaş"
+
+#: kimagemapeditor.cpp:659
+#, kde-format
+msgid "<h3>Remove Point</h3>Click this to remove points from a polygon."
+msgstr ""
+"<h3>Nuqtani olib taşlaş</h3>Köpburçakdan nuqtalarni olib taşlaş uçun buni bosi"
+"ng."
+
+#: kimagemapeditor.cpp:663
+#, kde-format
+msgid "Cancel Drawing"
+msgstr "Çizişni bekor qiliş"
+
+#: kimagemapeditor.cpp:668
+#, kde-format
+msgid "Move Left"
+msgstr "Çapga köçiriş"
+
+#: kimagemapeditor.cpp:674
+#, kde-format
+msgid "Move Right"
+msgstr "Öngga köçiriş"
+
+#: kimagemapeditor.cpp:679
+#, kde-format
+msgid "Move Up"
+msgstr "Yuqoriga köçiriş"
+
+#: kimagemapeditor.cpp:684
+#, kde-format
+msgid "Move Down"
+msgstr "Oynani joyidan köçiriş"
+
+#: kimagemapeditor.cpp:689
+#, kde-format
+msgid "Increase Width"
+msgstr "Enini oşiriş"
+
+#: kimagemapeditor.cpp:694
+#, kde-format
+msgid "Decrease Width"
+msgstr "Enini kamaytiriş"
+
+#: kimagemapeditor.cpp:699
+#, kde-format
+msgid "Increase Height"
+msgstr "Balandligini oşiriş"
+
+#: kimagemapeditor.cpp:704
+#, kde-format
+msgid "Decrease Height"
+msgstr "Balandligini kamaytiriş"
+
+#: kimagemapeditor.cpp:709
+#, kde-format
+msgid "Bring to Front"
+msgstr "Oldinga çiqariş"
+
+#: kimagemapeditor.cpp:713
+#, kde-format
+msgid "Send to Back"
+msgstr "Orqaga yuboriş"
+
+#: kimagemapeditor.cpp:717
+#, kde-format
+msgid "Bring Forward One"
+msgstr "Bir qadam oldinga"
+
+#: kimagemapeditor.cpp:720
+#, kde-format
+msgid "Send Back One"
+msgstr "Bir qadam orqaga"
+
+#: kimagemapeditor.cpp:730
+#, kde-format
+msgid "Configure KImageMapEditor..."
+msgstr "KImageMapEditor'ni sozlaş..."
+
+#: kimagemapeditor.cpp:739
+#, kde-format
+msgid "Show Area List"
+msgstr "Sohalar röyxatini körsatiş"
+
+#: kimagemapeditor.cpp:744
+#, kde-format
+msgid "Show Map List"
+msgstr "Xaritalar röyxatini körsatiş"
+
+#: kimagemapeditor.cpp:748
+#, kde-format
+msgid "Show Image List"
+msgstr "Rasmlar röyxatini körsatiş"
+
+#. i18n(" Cursor")+" : x: 0 ,y: 0",STATUS_CURSOR);
+#. i18n(" Selection")+" : - ",STATUS_SELECTION);
+#: kimagemapeditor.cpp:763
+#, kde-format
+msgid " Selection: -  Cursor: x: 0, y: 0 "
+msgstr " Tanlov: -  Kursor: x: 0, y: 0 "
+
+#: kimagemapeditor.cpp:847
+#, kde-format
+msgid " Cursor: x: %1, y: %2 "
+msgstr " Kursor: x: %1, y: %2 "
+
+#: kimagemapeditor.cpp:855 kimagemapeditor.cpp:868
+#, kde-format
+msgid " Selection: x: %1, y: %2, w: %3, h: %4 "
+msgstr " Tanlov: x: %1, y: %2, e: %3, b: %4 "
+
+#: kimagemapeditor.cpp:860
+#, kde-format
+msgid " Selection: - "
+msgstr " Tanlov: - "
+
+#: kimagemapeditor.cpp:913
+#, kde-format
+msgid "Drop an image or HTML file"
+msgstr "Rasm yoki HTML faylini şu yerga taşlang"
+
+#: kimagemapeditor.cpp:1562
+#, kde-format
+msgid "Enter Map Name"
+msgstr "Xarita nomini kiriting"
+
+#: kimagemapeditor.cpp:1562
+#, kde-format
+msgid "Enter the name of the map:"
+msgstr "Xarita nomini kiriting:"
+
+#: kimagemapeditor.cpp:1567
+#, kde-format
+msgid "The name <em>%1</em> already exists."
+msgstr "<em>%1</em> nomi allaqaçon mavjud."
+
+#: kimagemapeditor.cpp:1579
+#, kde-format
+msgid "HTML Code of Map"
+msgstr "Xaritaning HTML kodi"
+
+#: kimagemapeditor.cpp:1629
+#, kde-format
+msgid "Choose File to Open"
+msgstr "Oçiş uçun faylni tanlang"
+
+#: kimagemapeditor.cpp:1630 kimeshell.cpp:201
+#, kde-format
+msgid ""
+"Web File (*.png *.jpg *.jpeg *.gif *.htm *.html);;Images (*.png *.jpg *.jpeg *"
+".gif *.bmp *.xbm *.xpm *.pnm *.mng);;HTML Files (*.htm *.html);;All Files (*)"
+msgstr ""
+"Veb-fayl (*.png *.jpg *.jpeg *.gif *.htm *.html);;Rasmlar (*.png *.jpg *.jpeg "
+"*.gif *.bmp *.xbm *.xpm *.pnm *.mng);;HTML fayllari (*.htm *.html);;Barça fayl"
+"lar (*)"
+
+#: kimagemapeditor.cpp:1668
+#, kde-format
+msgid "HTML File (*.htm *.html);;Text File (*.txt);;All Files (*)"
+msgstr "HTML fayli (*.htm *.html);;Matnli fayl (*.txt);;Barça fayllar (*)"
+
+#: kimagemapeditor.cpp:1688
+#, kde-format
+msgid "<qt>The file <b>%1</b> does not exist.</qt>"
+msgstr "<qt><b>%1</b> fayli mavjud emas.</qt>"
+
+#: kimagemapeditor.cpp:1689
+#, kde-format
+msgid "File Does Not Exist"
+msgstr "Fayl mavjud emas"
+
+#: kimagemapeditor.cpp:2384
+#, kde-format
+msgid ""
+"<qt>The file <i>%1</i> could not be saved, because you do not have the require"
+"d write permissions.</qt>"
+msgstr ""
+"<qt><i>%1</i> faylini saqlab bölmadi, çunki sizda kerakli yoziş ruxsatlari yöq"
+".</qt>"
+
+#: kimagemapeditor.cpp:2699
+#, kde-format
+msgid ""
+"<qt>Are you sure you want to delete the map <i>%1</i>? <br /><b>There is no wa"
+"y to undo this.</b></qt>"
+msgstr ""
+"<qt>Rostdan ham <i>%1</i> xaritasini öçirmoqçimisiz? <br /><b>Buni bekor qilib"
+" bölmaydi.</b></qt>"
+
+#: kimagemapeditor.cpp:2701
+#, kde-format
+msgid "Delete Map?"
+msgstr "Xarita öçirilsinmi?"
+
+#: kimagemapeditor.cpp:2749
+#, kde-format
+msgid ""
+"<qt>The file <i>%1</i> has been modified.<br />Do you want to save it?</qt>"
+msgstr "<qt><i>%1</i> fayli özgartirilgan.<br />Uni saqlaşni xohlaysizmi?</qt>"
+
+#: kimagemapeditor.cpp:2833
+#, kde-format
+msgid "Select image"
+msgstr "Tasvirni tanlaş"
+
+#: kimagemapeditor.cpp:2834
+#, kde-format
+msgid ""
+"Images (*.png *.jpg *.jpeg *.gif *.bmp *.xbm *.xpm *.pnm *.mng);;All Files (*)"
+msgstr ""
+"Rasmlar (*.png *.jpg *.jpeg *.gif *.bmp *.xbm *.xpm *.pnm *.mng);;Barça faylla"
+"r (*)"
+
+#: kimagemapeditor.cpp:2880
+#, kde-format
+msgid "Enter Usemap"
+msgstr "Usemap'ni kiriting"
+
+#: kimagemapeditor.cpp:2881
+#, kde-format
+msgid "Enter the usemap value:"
+msgstr "Usemap qiymatini kiriting:"
+
+#. i18n: ectx: Menu (edit)
+#: kimagemapeditorpartui.rc:14
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: kimagemapeditorpartui.rc:31
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (tools)
+#: kimagemapeditorpartui.rc:40
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: Menu (map)
+#: kimagemapeditorpartui.rc:50
+#, kde-format
+msgid "&Map"
+msgstr "&Xarita"
+
+#. i18n: ectx: Menu (settings)
+#: kimagemapeditorpartui.rc:66
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kimagemapeditorpartui.rc:77 kimagemapeditorui.rc:15
+#, kde-format
+msgid "KImageMapEditor Main Toolbar"
+msgstr "KImageMapEditor asosiy vositalar paneli"
+
+#. i18n: ectx: ToolBar (kImageMapEditorPartDrawToolBar)
+#: kimagemapeditorpartui.rc:96
+#, kde-format
+msgid "KImageMapEditor Draw Toolbar"
+msgstr "KImageMapEditor çiziş vositalar paneli"
+
+#. i18n: ectx: Menu (file)
+#: kimagemapeditorui.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#: kimearea.cpp:142
+#, kde-format
+msgid "noname"
+msgstr "nomsiz"
+
+#: kimearea.cpp:1401
+#, kde-format
+msgid "Number of Areas"
+msgstr "Sohalar soni"
+
+#: kimearea.h:229 kimedialogs.cpp:360
+#, kde-format
+msgid "Rectangle"
+msgstr "Töğri törtburçak"
+
+#: kimearea.h:252 kimedialogs.cpp:361
+#, kde-format
+msgid "Circle"
+msgstr "Doira"
+
+#: kimearea.h:278 kimedialogs.cpp:362
+#, kde-format
+msgid "Polygon"
+msgstr "Köpburçak"
+
+#: kimearea.h:302 kimedialogs.cpp:387
+#, kde-format
+msgid "Default"
+msgstr "Standart"
+
+#: kimecommands.cpp:26
+#, kde-format
+msgid "Cut %1"
+msgstr "%1 ni kesib oliş"
+
+#: kimecommands.cpp:70
+#, kde-format
+msgid "Delete %1"
+msgstr "%1 ni öçiriş"
+
+#: kimecommands.cpp:74
+#, kde-format
+msgid "Paste %1"
+msgstr "%1 ni joylaş"
+
+#: kimecommands.cpp:113
+#, kde-format
+msgid "Move %1"
+msgstr "Köçiriş: %1"
+
+#: kimecommands.cpp:169
+#, kde-format
+msgid "Resize %1"
+msgstr "%1 ölçamini özgartiriş"
+
+#: kimecommands.cpp:210
+#, kde-format
+msgid "Add point to %1"
+msgstr "%1 ga nuqta qöşiş"
+
+#: kimecommands.cpp:254
+#, kde-format
+msgid "Remove point from %1"
+msgstr "%1 dan nuqtani olib taşlaş"
+
+#: kimecommands.cpp:301
+#, kde-format
+msgid "Create %1"
+msgstr "%1 yaratiş"
+
+#: kimedialogs.cpp:75
+#, kde-format
+msgid "Top &X:"
+msgstr "Yuqori &X:"
+
+#: kimedialogs.cpp:82
+#, kde-format
+msgid "Top &Y:"
+msgstr "Yuqori &Y:"
+
+#: kimedialogs.cpp:89
+#, kde-format
+msgid "&Width:"
+msgstr "&Qalinligi:"
+
+#: kimedialogs.cpp:96
+#, kde-format
+msgid "Hei&ght:"
+msgstr "Balan&dlik:"
+
+#: kimedialogs.cpp:118
+#, kde-format
+msgid "Center &X:"
+msgstr "Markaz &X:"
+
+#: kimedialogs.cpp:125
+#, kde-format
+msgid "Center &Y:"
+msgstr "Markaz &Y:"
+
+#: kimedialogs.cpp:132
+#, kde-format
+msgid "&Radius:"
+msgstr "&Radius:"
+
+#: kimedialogs.cpp:165
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#: kimedialogs.cpp:168
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kimedialogs.cpp:243
+#, kde-format
+msgid "Top &X"
+msgstr "Yuqori &X"
+
+#: kimedialogs.cpp:251
+#, kde-format
+msgid "Top &Y"
+msgstr "Yuqori &Y"
+
+#: kimedialogs.cpp:284
+#, kde-format
+msgid "&HREF:"
+msgstr "&HREF:"
+
+#: kimedialogs.cpp:290
+#, kde-format
+msgid "Alt. &Text:"
+msgstr "Muqobil &matn:"
+
+#: kimedialogs.cpp:293
+#, kde-format
+msgid "Tar&get:"
+msgstr "Maq&sad:"
+
+#: kimedialogs.cpp:296
+#, kde-format
+msgid "Tit&le:"
+msgstr "Sar&lavha:"
+
+#: kimedialogs.cpp:299 kimedialogs.cpp:536
+#, kde-format
+msgid "On"
+msgstr "Yoqilgan"
+
+#: kimedialogs.cpp:303
+#, kde-format
+msgid "Enable default map"
+msgstr "Standart xaritani yoqiş"
+
+#: kimedialogs.cpp:327
+#, kde-format
+msgid "OnClick:"
+msgstr "OnClick:"
+
+#: kimedialogs.cpp:328
+#, kde-format
+msgid "OnDblClick:"
+msgstr "OnDblClick:"
+
+#: kimedialogs.cpp:329
+#, kde-format
+msgid "OnMouseDown:"
+msgstr "OnMouseDown:"
+
+#: kimedialogs.cpp:330
+#, kde-format
+msgid "OnMouseUp:"
+msgstr "OnMouseUp:"
+
+#: kimedialogs.cpp:331
+#, kde-format
+msgid "OnMouseOver:"
+msgstr "OnMouseOver:"
+
+#: kimedialogs.cpp:332
+#, kde-format
+msgid "OnMouseMove:"
+msgstr "OnMouseMove:"
+
+#: kimedialogs.cpp:333
+#, kde-format
+msgid "OnMouseOut:"
+msgstr "OnMouseOut:"
+
+#: kimedialogs.cpp:341
+#, kde-format
+msgid "Area Tag Editor"
+msgstr "Soha tegi muharriri"
+
+#: kimedialogs.cpp:363
+#, kde-format
+msgid "Selection"
+msgstr "Tanlov"
+
+#: kimedialogs.cpp:382
+#, kde-format
+msgid "&General"
+msgstr "&Umumiy"
+
+#: kimedialogs.cpp:389
+#, kde-format
+msgid "Coor&dinates"
+msgstr "Koor&dinatalar"
+
+#: kimedialogs.cpp:391
+#, kde-format
+msgid "&JavaScript"
+msgstr "&JavaScript"
+
+#: kimedialogs.cpp:435
+#, kde-format
+msgid "Choose File"
+msgstr "Faylni tanlang"
+
+#: kimedialogs.cpp:435
+#, kde-format
+msgid "All Files (*)"
+msgstr "Barça fayllar (*)"
+
+#: kimedialogs.cpp:504
+#, kde-format
+msgid "Preferences"
+msgstr "Afzalliklar"
+
+#: kimedialogs.cpp:518
+#, kde-format
+msgid "&Maximum image preview height:"
+msgstr "Rasmni oldindan körişning &maksimal balandligi:"
+
+#: kimedialogs.cpp:527
+#, kde-format
+msgid "&Undo limit:"
+msgstr "&Bekor qiliş limiti:"
+
+#: kimedialogs.cpp:534
+#, kde-format
+msgid "&Redo limit:"
+msgstr "&Qaytariş limiti:"
+
+#: kimedialogs.cpp:538
+#, kde-format
+msgid "&Start with last used document"
+msgstr "Oxirgi işlatilgan hujjat bilan &boşlaş"
+
+#: kimeshell.cpp:76
+#, kde-format
+msgid "Could not find kimagemapeditorpart part!"
+msgstr "kimagemapeditorpart qismi topilmadi!"
+
+#: kimeshell.cpp:89
+#, kde-format
+msgid "Could not create kimagemapeditorpart part!"
+msgstr "kimagemapeditorpart qismini yaratib bölmadi!"
+
+#: kimeshell.cpp:200
+#, kde-format
+msgid "Choose Picture to Open"
+msgstr "Oçiş uçun rasmni tanlang"
+
+#: main.cpp:34
+#, kde-format
+msgid "KImageMapEditor"
+msgstr "KImageMapEditor"
+
+#: main.cpp:35
+#, kde-format
+msgid "An HTML imagemap editor"
+msgstr "HTML imagemap muharriri"
+
+#: main.cpp:36
+#, kde-format
+msgid "(c) 2001-2007 Jan Schaefer"
+msgstr "(c) 2001-2007 Jan Schaefer"
+
+#: main.cpp:38
+#, kde-format
+msgid "Jan Schaefer"
+msgstr "Jan Schaefer"
+
+#: main.cpp:39
+#, kde-format
+msgid "Joerg Jaspert"
+msgstr "Joerg Jaspert"
+
+#: main.cpp:39
+#, kde-format
+msgid "For helping me with the Makefiles, and creating the Debian package"
+msgstr "Makefile'lar bilan yordam bergani va Debian paketini yaratgani uçun"
+
+#: main.cpp:40
+#, kde-format
+msgid "Aaron Seigo and Michael"
+msgstr "Aaron Seigo va Michael"
+
+#: main.cpp:40
+#, kde-format
+msgid "For helping me fixing --enable-final mode"
+msgstr "--enable-final rejimini tuzatişda yordam berganlari uçun"
+
+#: main.cpp:41
+#, kde-format
+msgid "Antonio Crevillen"
+msgstr "Antonio Crevillen"
+
+#: main.cpp:41
+#, kde-format
+msgid "For the Spanish translation"
+msgstr "Ispança tarjima uçun"
+
+#: main.cpp:42
+#, kde-format
+msgid "Fabrice Mous"
+msgstr "Fabrice Mous"
+
+#: main.cpp:42
+#, kde-format
+msgid "For the Dutch translation"
+msgstr "Gollandça tarjima uçun"
+
+#: main.cpp:43
+#, kde-format
+msgid "Germain Chazot"
+msgstr "Germain Chazot"
+
+#: main.cpp:43
+#, kde-format
+msgid "For the French translation"
+msgstr "Fransuzça tarjima uçun"
+
+#: main.cpp:56
+#, kde-format
+msgid "Write HTML-Code to stdout on exit"
+msgstr "Çiqişda HTML kodini stdout'ga yoziş"
+
+#: main.cpp:57
+#, kde-format
+msgid "File to open"
+msgstr "Oçiladigan fayl"

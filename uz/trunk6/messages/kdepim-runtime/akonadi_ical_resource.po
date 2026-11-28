@@ -1,0 +1,92 @@
+# Uzbek translations for kdepim-runtime package.
+# Copyright (C) 2026 This file is copyright:
+# This file is distributed under the same license as the kdepim-runtime package.
+# Automatically generated, 2026.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdepim-runtime\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-26 00:50+0000\n"
+"PO-Revision-Date: 2026-10-26 00:50+0000\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: icalresource.cpp:53 icalresource.cpp:130 icalresource.cpp:172
+#: icalresource.cpp:212
+#, kde-format
+msgid "Calendar not loaded."
+msgstr "Taqvim yuklanmagan."
+
+#: icalresource.cpp:65
+#, kde-format
+msgid "Incidence with uid '%1' not found."
+msgstr "'%1' uid ga ega hodisa topilmadi."
+
+#: icalresource.cpp:198
+#, kde-format
+msgid "Failed to save calendar file to %1"
+msgstr "Taqvim faylini %1 ga saqlab bölmadi"
+
+#: icalresource.cpp:217
+#, kde-format
+msgid "Unable to retrieve added item %1."
+msgstr "Qöşilgan %1 elementini olib bölmadi."
+
+#: icalresource.cpp:217
+#, kde-format
+msgid "Unable to retrieve modified item %1."
+msgstr "Özgartirilgan %1 elementini olib bölmadi."
+
+#. i18n: ectx: label, entry (Path), group (General)
+#: icalresource.kcfg:10
+#, kde-format
+msgid "Path to iCal file."
+msgstr "iCal fayliga yöl."
+
+#. i18n: ectx: label, entry (DisplayName), group (General)
+#: icalresource.kcfg:14
+#, kde-format
+msgid "Display name."
+msgstr "Körsatiladigan nom."
+
+#. i18n: ectx: label, entry (ReadOnly), group (General)
+#: icalresource.kcfg:18
+#, kde-format
+msgid "Do not change the actual backend data."
+msgstr "Haqiqiy tayanç maʼlumotlarini özgartirmaslik."
+
+#. i18n: ectx: label, entry (MonitorFile), group (General)
+#: icalresource.kcfg:22
+#, kde-format
+msgid "Monitor file for changes."
+msgstr "Özgarişlar uçun faylni kuzatiş."
+
+#. i18n: ectx: label, entry (PeriodicUpdate), group (General)
+#: icalresource.kcfg:26
+#, kde-format
+msgid "Periodically update the file."
+msgstr "Faylni davriy ravişda yangilaş."
+
+#. i18n: ectx: label, entry (UpdatePeriod), group (General)
+#: icalresource.kcfg:30
+#, kde-format
+msgid "Automatic update period in minutes."
+msgstr "Avtomatik yangilaş davri (daqiqalarda)."
+
+#. i18n: ectx: label, entry (ActivitiesEnabled), group (Activities)
+#: icalresource.kcfg:36
+#, kde-format
+msgid "Whether the activities support of the agent is enabled"
+msgstr "Agentning faoliyatlarni qöllab-quvvatlaşi yoqilganmi"
+
+#. i18n: ectx: label, entry (Activities), group (Activities)
+#: icalresource.kcfg:40
+#, kde-format
+msgid "The activities of the agent"
+msgstr "Agent faoliyatlari"

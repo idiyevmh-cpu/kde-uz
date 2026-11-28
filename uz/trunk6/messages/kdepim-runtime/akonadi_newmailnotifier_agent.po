@@ -1,0 +1,228 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: akonadi_newmailnotifier_agent\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#, kde-format
+msgctxt "%f is a variable for agent. Do not change it"
+msgid "A message was received from %f"
+msgstr "%f dan xabar qabul qilindi"
+
+#: newmailnotificationhistorydialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "Notification History"
+msgstr "Bildirişnomalar tarixi"
+
+#: newmailnotificationhistorymanager.cpp:28
+#, kde-format
+msgid "[Open Folder]"
+msgstr "[Jildni oçiş]"
+
+#: newmailnotificationhistorymanager.cpp:38
+#, kde-format
+msgid "[Show Mail]"
+msgstr "[Xatni körsatiş]"
+
+#: newmailnotificationhistorywidget.cpp:23
+#: newmailnotifiersettingswidget.cpp:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Enabled"
+msgstr "Yoqilgan"
+
+#: newmailnotifieragent.cpp:368
+#, kde-format
+msgctxt "%2 = name of mail folder; %3 = name of Akonadi POP3/IMAP/etc resource (as user named it)"
+msgid "One new email in %2 from \"%3\""
+msgid_plural "%1 new emails in %2 from \"%3\""
+msgstr[0] "%2 da \"%3\" dan bitta yangi xat"
+msgstr[1] "%2 da \"%3\" dan %1 ta yangi xat"
+
+#: newmailnotifieragent.cpp:405
+#, kde-format
+msgid "New mail arrived"
+msgstr "Yangi xat keldi"
+
+#: newmailnotifieropenfolderjob.cpp:36 newmailnotifierreplymessagejob.cpp:37
+#: newmailnotifiershowmessagejob.cpp:35
+#, kde-format
+msgid "Unable to start KMail application."
+msgstr "KMail ilovasini işga tuşirib bölmadi."
+
+#: newmailnotifieropenfolderjob.cpp:46
+#, kde-format
+msgid "Impossible to access the DBus interface."
+msgstr "D-Bus interfeysiga kirib bölmadi."
+
+#: newmailnotifierselectcollectionwidget.cpp:96
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Select which folders to monitor for new message notifications:"
+msgstr "Yangi xabar bildirişnomalari uçun qaysi jildlar kuzatilişini tanlang:"
+
+#: newmailnotifierselectcollectionwidget.cpp:125
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: newmailnotifierselectcollectionwidget.cpp:140
+#, kde-format
+msgctxt "@action:button"
+msgid "&Select All"
+msgstr "&Hammasini tanlaş"
+
+#: newmailnotifierselectcollectionwidget.cpp:144
+#, kde-format
+msgctxt "@action:button"
+msgid "&Unselect All"
+msgstr "Barçasidan tanlovni &olib taşlaş"
+
+#: newmailnotifiersettingswidget.cpp:32
+#, c-format
+msgid "<qt><p>Here you can define message. You can use:</p><ul><li>%s set subject</li><li>%f set from</li></ul></qt>"
+msgstr "<qt><p>Bu yerda xabarni belgilaşingiz mumkin:</p><ul><li>%s mavzu</li><li>%f kimdan</li></ul></qt>"
+
+#: newmailnotifiersettingswidget.cpp:53
+#, kde-format
+msgid "Choose which fields to show:"
+msgstr "Qaysi maydonlar körsatilişini tanlang:"
+
+#: newmailnotifiersettingswidget.cpp:58
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Photo"
+msgstr "Suratni körsatiş"
+
+#: newmailnotifiersettingswidget.cpp:62
+#, kde-format
+msgctxt "@option:check"
+msgid "Show From"
+msgstr "Kimdan ekanligini körsatiş"
+
+#: newmailnotifiersettingswidget.cpp:66
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Subject"
+msgstr "Mavzuni körsatiş"
+
+#: newmailnotifiersettingswidget.cpp:70
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Folders"
+msgstr "Jildlarni körsatiş"
+
+#: newmailnotifiersettingswidget.cpp:74
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not notify when email was sent by me"
+msgstr "Xat men tomonimdan yuborilgan bölsa, bildirişnoma körsatmaslik"
+
+#: newmailnotifiersettingswidget.cpp:78
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep Persistent Notification"
+msgstr "Doimiy bildirişnomani saqlab qoliş"
+
+#: newmailnotifiersettingswidget.cpp:82
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Action Buttons"
+msgstr "Amal tugmalarini körsatiş"
+
+#: newmailnotifiersettingswidget.cpp:90
+#, kde-format
+msgctxt "@option:check"
+msgid "Reply Mail"
+msgstr "Xatga javob beriş"
+
+#: newmailnotifiersettingswidget.cpp:98 specialnotifierjob.cpp:164
+#, kde-format
+msgid "Reply to Author"
+msgstr "Muallifga javob beriş"
+
+#: newmailnotifiersettingswidget.cpp:98 specialnotifierjob.cpp:167
+#, kde-format
+msgid "Reply to All"
+msgstr "Barçaga javob beriş"
+
+#: newmailnotifiersettingswidget.cpp:107
+#, kde-format
+msgid "Display"
+msgstr "Displey"
+
+#: newmailnotifiersettingswidget.cpp:116
+#, kde-format
+msgctxt "@label:textbox"
+msgid "<a href=\"whatsthis\">How does this work?</a>"
+msgstr "<a href=\"whatsthis\">Bu qanday işlaydi?</a>"
+
+#: newmailnotifiersettingswidget.cpp:125
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Message:"
+msgstr "Xabar:"
+
+#: newmailnotifiersettingswidget.cpp:137
+#, kde-format
+msgid "Text to Speak"
+msgstr "Matnni öqiş"
+
+#: newmailnotifiersettingswidget.cpp:143
+#, kde-format
+msgid "Notify"
+msgstr "Xabar beriş"
+
+#: newmailnotifiersettingswidget.cpp:146
+#, kde-format
+msgid "Folders"
+msgstr "Jildlar"
+
+#: specialnotifierjob.cpp:112
+#, kde-format
+msgid "From: %1"
+msgstr "Kimdan: %1"
+
+#: specialnotifierjob.cpp:120
+#, kde-format
+msgid "Subject: %1"
+msgstr "Mavzu: %1"
+
+#: specialnotifierjob.cpp:124
+#, kde-format
+msgid "In: %1"
+msgstr "Jild: %1"
+
+#: specialnotifierjob.cpp:126
+#, kde-format
+msgid "In: %1 (%2)"
+msgstr "Jild: %1 (%2)"
+
+#: specialnotifierjob.cpp:151
+#, kde-format
+msgid "Show mail…"
+msgstr "Xatni körsatiş…"
+
+#: specialnotifierjob.cpp:154
+#, kde-format
+msgid "Mark As Read"
+msgstr "Öqilgan deb belgilaş"
+
+#: specialnotifierjob.cpp:157
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"

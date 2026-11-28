@@ -1,0 +1,142 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevflatpak\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: flatpakplugin.cpp:49
+#, kde-format
+msgctxt "@action"
+msgid "Rebuild Environment"
+msgstr "Muhitni qayta yiğiş"
+
+#: flatpakplugin.cpp:50
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Recompiles all dependencies for a fresh environment."
+msgstr "Yangi muhit uçun barça boğliqliklarni qayta kompilyatsiya qiladi."
+
+#: flatpakplugin.cpp:55
+#, kde-format
+msgctxt "@action"
+msgid "Export Flatpak Bundle..."
+msgstr "Flatpak paketini eksport qiliş..."
+
+#: flatpakplugin.cpp:56
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Exports the current build into a 'bundle.flatpak' file."
+msgstr "Joriy yiğmani 'bundle.flatpak' fayliga eksport qiladi."
+
+#: flatpakplugin.cpp:61
+#, kde-format
+msgctxt "@action"
+msgid "Send to Device..."
+msgstr "Qurilmaga yuboriş..."
+
+#: flatpakplugin.cpp:113
+#, kde-format
+msgctxt "@title:window"
+msgid "Export %1"
+msgstr "%1 ni eksport qiliş"
+
+#: flatpakplugin.cpp:113
+#, kde-format
+msgid "Flatpak Bundle (*.flatpak)"
+msgstr "Flatpak paketi (*.flatpak)"
+
+#: flatpakplugin.cpp:117
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Export Bundle %1"
+msgstr "%1 Flatpak paketini eksport qiliş"
+
+#: flatpakplugin.cpp:237
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Rebuild Flatpak Environment: %1"
+msgstr "Flatpak muhitini qayta yiğiş: %1"
+
+#: flatpakplugin.cpp:244
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Build Flatpak Environment %1 for %2"
+msgstr "%2 uçun %1 Flatpak muhitini yiğiş"
+
+#: flatpakplugin.cpp:268
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose Tag Name"
+msgstr "Teg nomini tanlaş"
+
+#: flatpakplugin.cpp:269
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Device hostname:"
+msgstr "Qurilma xost nomi:"
+
+#: flatpakruntime.cpp:61
+#, kde-format
+msgctxt "@title:window"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: flatpakruntime.cpp:123
+#, kde-format
+msgctxt "%1 - application ID or name"
+msgid "Flatpak Create %1"
+msgstr "%1 Flatpak yaratiş"
+
+#: flatpakruntime.cpp:227
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Finalize %1"
+msgstr "%1 Flatpak yakunlaş"
+
+#: flatpakruntime.cpp:233
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Export %1"
+msgstr "%1 Flatpak eksport qiliş"
+
+#: flatpakruntime.cpp:236
+#, kde-format
+msgctxt "%1 - application ID"
+msgid "Flatpak Bundle %1"
+msgstr "%1 Flatpak paketi"
+
+#: flatpakruntime.cpp:253
+#, kde-format
+msgctxt "%1 - application ID, %2 - device host name"
+msgid "Flatpak Run %1 on %2"
+msgstr "%2 da %1 Flatpak'ni işga tuşiriş"
+
+#: flatpakruntime.cpp:258
+#, kde-format
+msgctxt "%1 - device host name"
+msgid "Transfer .flatpak to %1"
+msgstr ".flatpak faylini %1 ga uzatiş"
+
+#: flatpakruntime.cpp:260
+#, kde-format
+msgctxt "%1 - device host name"
+msgid "Transfer replicate.sh to %1"
+msgstr "replicate.sh faylini %1 ga uzatiş"
+
+#: flatpakruntime.cpp:264
+#, kde-format
+msgctxt "%1 - application ID, %2 - device host name"
+msgid "Flatpak Install %1 to %2"
+msgstr "%1 Flatpak'ni %2 ga örnatiş"

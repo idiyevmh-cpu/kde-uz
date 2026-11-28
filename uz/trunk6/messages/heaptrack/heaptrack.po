@@ -1,0 +1,1344 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: heaptrack\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-07-10 00:47+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: gui/callercalleemodel.cpp:40 gui/callercalleemodel.h:333
+#: gui/treemodel.cpp:73
+#, kde-format
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: gui/callercalleemodel.cpp:42 gui/callercalleemodel.h:335
+#, kde-format
+msgid "Allocations (Self)"
+msgstr "Ajratişlar (Özi)"
+
+#: gui/callercalleemodel.cpp:44 gui/callercalleemodel.h:337
+#, kde-format
+msgid "Temporary (Self)"
+msgstr "Vaqtinçalik (Özi)"
+
+#: gui/callercalleemodel.cpp:46 gui/callercalleemodel.h:339
+#, kde-format
+msgid "Peak (Self)"
+msgstr "Çöqqi (Özi)"
+
+#: gui/callercalleemodel.cpp:48 gui/callercalleemodel.h:341
+#, kde-format
+msgid "Leaked (Self)"
+msgstr "Sizib çiqqan (Özi)"
+
+#: gui/callercalleemodel.cpp:50 gui/callercalleemodel.h:343
+#, kde-format
+msgid "Allocations (Incl.)"
+msgstr "Ajratişlar (Jumladan)"
+
+#: gui/callercalleemodel.cpp:52 gui/callercalleemodel.h:345
+#, kde-format
+msgid "Temporary (Incl.)"
+msgstr "Vaqtinçalik (Jumladan)"
+
+#: gui/callercalleemodel.cpp:54 gui/callercalleemodel.h:347
+#, kde-format
+msgid "Peak (Incl.)"
+msgstr "Çöqqi (Jumladan)"
+
+#: gui/callercalleemodel.cpp:56 gui/callercalleemodel.h:349
+#, kde-format
+msgid "Leaked (Incl.)"
+msgstr "Sizib çiqqan (Jumladan)"
+
+#: gui/callercalleemodel.cpp:63
+#, kde-format
+msgid ""
+"<qt>The parent symbol that called an allocation function. The function name ma"
+"y be unresolved when debug information is missing.</qt>"
+msgstr ""
+"<qt>Ajratiş funksiyasini çaqirgan ota belgi. Sozlaş maʼlumotlari yetişmaganda "
+"funksiya nomi aniqlanmasligi mumkin.</qt>"
+
+#: gui/callercalleemodel.cpp:66 gui/callercalleemodel.h:359
+#, kde-format
+msgid ""
+"<qt>The number of times an allocation function was directly called from this l"
+"ocation.</qt>"
+msgstr ""
+"<qt>Ajratiş funksiyasi uşbu manzildan töğridan-töğri neça marta çaqirilgani.</"
+"qt>"
+
+#: gui/callercalleemodel.cpp:69 gui/callercalleemodel.h:362
+#, kde-format
+msgid ""
+"<qt>The number of direct temporary allocations. These allocations are directly"
+" followed by a free without any other allocations in-between.</qt>"
+msgstr ""
+"<qt>Töğridan-töğri vaqtinçalik ajratişlar soni. Uşbu ajratişlardan keyin orada"
+" bošqa ajratişlarsiz darhol böşatiş keladi.</qt>"
+
+#: gui/callercalleemodel.cpp:73 gui/callercalleemodel.h:366
+#, kde-format
+msgid ""
+"<qt>The maximum heap memory in bytes consumed from allocations originating dir"
+"ectly at this location. This takes deallocations into account.</qt>"
+msgstr ""
+"<qt>Töğridan-töğri şu manzildan kelib çiqqan ajratişlar tomonidan sarflangan m"
+"aksimal heap xotirasi (baytlarda). Bu böşatişlarni hisobga oladi.</qt>"
+
+#: gui/callercalleemodel.cpp:78 gui/callercalleemodel.h:371
+#, kde-format
+msgid ""
+"<qt>The bytes allocated directly at this location that have not been deallocat"
+"ed.</qt>"
+msgstr ""
+"<qt>Töğridan-töğri şu manzilda ajratilgan, ammo böşatilmagan baytlar.</qt>"
+
+#: gui/callercalleemodel.cpp:81 gui/callercalleemodel.h:181
+#: gui/callercalleemodel.h:374
+#, kde-format
+msgid ""
+"<qt>The inclusive number of times an allocation function was called from this "
+"location or any functions called from here.</qt>"
+msgstr ""
+"<qt>Ajratiş funksiyasi uşbu manzildan yoki bu yerdan çaqirilgan har qanday fun"
+"ksiyalardan jami neça marta çaqirilgani.</qt>"
+
+#: gui/callercalleemodel.cpp:85 gui/callercalleemodel.h:185
+#: gui/callercalleemodel.h:378
+#, kde-format
+msgid ""
+"<qt>The number of inclusive temporary allocations. These allocations are direc"
+"tly followed by a free without any other allocations in-between.</qt>"
+msgstr ""
+"<qt>Umumiy vaqtinçalik ajratişlar soni. Uşbu ajratişlardan keyin orada bošqa a"
+"jratişlarsiz darhol böşatiş keladi.</qt>"
+
+#: gui/callercalleemodel.cpp:89 gui/callercalleemodel.h:173
+#: gui/callercalleemodel.h:382
+#, kde-format
+msgid ""
+"<qt>The inclusive maximum heap memory in bytes consumed from allocations origi"
+"nating at this location or from functions called from here. This takes dealloc"
+"ations into account.</qt>"
+msgstr ""
+"<qt>Uşbu manzildan yoki bu yerdan çaqirilgan funksiyalardan kelib çiqqan ajrat"
+"işlar tomonidan sarflangan maksimal heap xotirasi (baytlarda). Bu böşatişlarni"
+" hisobga oladi.</qt>"
+
+#: gui/callercalleemodel.cpp:94 gui/callercalleemodel.h:178
+#: gui/callercalleemodel.h:387 gui/treemodel.cpp:91
+#, kde-format
+msgid ""
+"<qt>The bytes allocated at this location that have not been deallocated.</qt>"
+msgstr "<qt>Uşbu manzilda ajratilgan, ammo böşatilmagan baytlar.</qt>"
+
+#: gui/callercalleemodel.cpp:202
+#, kde-format
+msgid "Caller"
+msgstr "Çaqiruvçi"
+
+#: gui/callercalleemodel.cpp:214
+#, kde-format
+msgid "Callee"
+msgstr "Çaqiriluvçi"
+
+#: gui/callercalleemodel.h:156 gui/treemodel.cpp:69 gui/util.cpp:112
+#: gui/util.cpp:141 gui/util.cpp:170
+#, kde-format
+msgid "Peak"
+msgstr "Eng yuqori"
+
+#: gui/callercalleemodel.h:158 gui/flamegraph.cpp:429 gui/treemodel.cpp:71
+#: gui/util.cpp:113 gui/util.cpp:142 gui/util.cpp:171
+#, kde-format
+msgid "Leaked"
+msgstr "Sizib çiqqan"
+
+#: gui/callercalleemodel.h:160 gui/flamegraph.cpp:434 gui/mainwindow.cpp:460
+#: gui/treemodel.cpp:65 gui/util.cpp:114 gui/util.cpp:143 gui/util.cpp:172
+#, kde-format
+msgid "Allocations"
+msgstr "Ajratişlar"
+
+#: gui/callercalleemodel.h:162 gui/treemodel.cpp:67
+#, kde-format
+msgid "Temporary"
+msgstr "Vaqtinçalik"
+
+#: gui/callercalleemodel.h:170
+#, kde-format
+msgid ""
+"The location of the %1. The function name may be unresolved when debug informa"
+"tion is missing."
+msgstr ""
+"%1 manzili. Sozlaş maʼlumotlari yetişmaganda funksiya nomi aniqlanmasligi mumk"
+"in."
+
+#: gui/callercalleemodel.h:356
+#, kde-format
+msgid ""
+"<qt>The source code location that called an allocation function. May be unknow"
+"n when debug information is missing.</qt>"
+msgstr ""
+"<qt>Ajratiş funksiyasini çaqirgan manba kodi manzili. Sozlaş maʼlumotlari yeti"
+"şmaganda nomaʼlum bölişi mumkin.</qt>"
+
+#: gui/chartmodel.cpp:52
+#, kde-format
+msgid "Memory Allocations"
+msgstr "Xotira ajratişlari"
+
+#: gui/chartmodel.cpp:54
+#, kde-format
+msgid "Memory Consumed"
+msgstr "Sarflangan xotira"
+
+#: gui/chartmodel.cpp:56 gui/flamegraph.cpp:439 gui/mainwindow.cpp:462
+#: gui/util.cpp:115 gui/util.cpp:144 gui/util.cpp:173
+#, kde-format
+msgid "Temporary Allocations"
+msgstr "Vaqtinçalik ajratişlar"
+
+#: gui/chartmodel.cpp:76 gui/chartwidget.cpp:457
+#, kde-format
+msgid "Elapsed Time"
+msgstr "Ötgan vaqt"
+
+#: gui/chartmodel.cpp:83
+#, kde-format
+msgid "Total Memory Allocations"
+msgstr "Jami xotira ajratişlari"
+
+#: gui/chartmodel.cpp:85
+#, kde-format
+msgid "Total Memory Consumption"
+msgstr "Jami xotira sarfi"
+
+#: gui/chartmodel.cpp:87
+#, kde-format
+msgid "Total Temporary Allocations"
+msgstr "Jami vaqtinçalik ajratişlar"
+
+#: gui/chartmodel.cpp:113
+#, kde-format
+msgid "%1"
+msgstr "%1"
+
+#: gui/chartmodel.cpp:166
+#, kde-format
+msgctxt ""
+"%1: the formatted byte size, e.g. \"1.2KB\", %2: the raw byte size, e.g. \"130"
+"0\""
+msgid "%1 (%2 bytes)"
+msgstr "%1 (%2 bayt)"
+
+#: gui/chartmodel.cpp:174
+#, kde-format
+msgid "<qt>%1 allocations in total after %2</qt>"
+msgstr "<qt>%2 dan keyin jami %1 ta ajratiş</qt>"
+
+#: gui/chartmodel.cpp:176
+#, kde-format
+msgid "<qt>%1 temporary allocations in total after %2</qt>"
+msgstr "<qt>%2 dan keyin jami %1 ta vaqtinçalik ajratiş</qt>"
+
+#: gui/chartmodel.cpp:178
+#, kde-format
+msgid "<qt>%1 consumed in total after %2</qt>"
+msgstr "<qt>%2 dan keyin jami %1 sarflandi</qt>"
+
+#: gui/chartmodel.cpp:184
+#, kde-format
+msgid ""
+"<qt>%2 allocations after %3 from:<p style='margin-left:10px;'>%1</p></qt>"
+msgstr ""
+"<qt>%3 dan keyin quyidagidan %2 ta ajratiş:<p style='margin-left:10px;'>%1</p>"
+"</qt>"
+
+#: gui/chartmodel.cpp:188
+#, kde-format
+msgid ""
+"<qt>%2 temporary allocations after %3 from:<p style='margin-left:10px'>%1</p><"
+"/qt>"
+msgstr ""
+"<qt>%3 dan keyin quyidagidan %2 ta vaqtinçalik ajratiş:<p style='margin-left:1"
+"0px'>%1</p></qt>"
+
+#: gui/chartmodel.cpp:192
+#, kde-format
+msgid "<qt>%2 consumed after %3 from:<p style='margin-left:10px'>%1</p></qt>"
+msgstr ""
+"<qt>%3 dan keyin quyidagidan %2 sarflandi:<p style='margin-left:10px'>%1</p></"
+"qt>"
+
+#: gui/chartwidget.cpp:153
+#, kde-format
+msgid "Export As..."
+msgstr "Boşqa formatda eksport qiliş..."
+
+#: gui/chartwidget.cpp:156
+#, kde-format
+msgid "Show legend"
+msgstr "Tuşuntirişni (legendani) körsatiş"
+
+#: gui/chartwidget.cpp:163
+#, kde-format
+msgid "Show total cost graph"
+msgstr "Umumiy xarajat grafigini körsatiş"
+
+#: gui/chartwidget.cpp:171
+#, kde-format
+msgid "Show detailed cost graph"
+msgstr "Batafsil xarajat grafigini körsatiş"
+
+#: gui/chartwidget.cpp:178
+#, kde-format
+msgid "Stacked diagrams:"
+msgstr "Ustma-ust diagrammalar:"
+
+#: gui/chartwidget.cpp:225
+#, kde-format
+msgid "Filter In On Selection"
+msgstr "Tanlov böyiça filtrlaş"
+
+#. i18n: ectx: property (text), widget (QMenu, menuFilter)
+#: gui/chartwidget.cpp:235 gui/mainwindow.ui:895
+#, kde-format
+msgid "Reset Filter"
+msgstr "Filtrni tiklaş"
+
+#: gui/chartwidget.cpp:374
+#, kde-format
+msgid "Save %1"
+msgstr "%1 ni saqlaş"
+
+#: gui/chartwidget.cpp:375
+#, kde-format
+msgid "Raster Image (*.png *.jpg *.tiff);;Vector Image (*.svg)"
+msgstr "Rastr tasvir (*.png *.jpg *.tiff);;Vektor tasvir (*.svg)"
+
+#: gui/chartwidget.cpp:391
+#, kde-format
+msgid "Failed to save the image to %1"
+msgstr "Tasvirni %1 ga saqlab bölmadi"
+
+#: gui/chartwidget.cpp:411
+#, kde-format
+msgid "<tr><th></th><th>Start</th><th>End</th><th>Delta</th></tr>"
+msgstr "<tr><th></th><th>Boşlaniş</th><th>Tugaş</th><th>Farq</th></tr>"
+
+#: gui/chartwidget.cpp:412
+#, kde-format
+msgid "<tr><th>Time</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+msgstr "<tr><th>Vaqt</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+
+#: gui/chartwidget.cpp:416
+#, kde-format
+msgid "<tr><th>Consumed</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+msgstr "<tr><th>Sarflangan</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+
+#: gui/chartwidget.cpp:420
+#, kde-format
+msgid "<tr><th>Allocations</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+msgstr "<tr><th>Ajratişlar</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+
+#: gui/chartwidget.cpp:424
+#, kde-format
+msgid ""
+"<tr><th>Temporary Allocations</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+msgstr ""
+"<tr><th>Vaqtinçalik ajratişlar</th><td>%1</td><td>%2</td><td>%3</td></tr>"
+
+#: gui/chartwidget.cpp:432
+#, kde-format
+msgid ""
+"<qt>Shows the heap memory consumption over time.<br>Click and drag to select a"
+" time range for filtering.</qt>"
+msgstr ""
+"<qt>Vaqt ötişi bilan heap xotirasi sarfini körsatadi.<br>Filtrlaş uçun vaqt or"
+"aliğini tanlaşga bosing va sudrang.</qt>"
+
+#: gui/chartwidget.cpp:436
+#, kde-format
+msgid ""
+"<qt>Shows number of memory allocations over time.<br>Click and drag to select "
+"a time range for filtering.</qt>"
+msgstr ""
+"<qt>Vaqt ötişi bilan xotira ajratişlari sonini körsatadi.<br>Filtrlaş uçun vaq"
+"t oraliğini tanlaşga bosing va sudrang.</qt>"
+
+#: gui/chartwidget.cpp:440
+#, kde-format
+msgid ""
+"<qt>Shows number of temporary memory allocations over time. A temporary alloca"
+"tion is one that is followed immediately by its corresponding deallocation, wi"
+"thout other allocations happening in-between.<br>Click and drag to select a ti"
+"me range for filtering.</qt>"
+msgstr ""
+"<qt>Vaqt ötişi bilan vaqtinçalik xotira ajratişlari sonini körsatadi. Vaqtinça"
+"lik ajratiş — bu orada bošqa ajratişlar sodir bölmasdan darhol tegişli böşatiş"
+" keladigan ajratişdir.<br>Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudr"
+"ang.</qt>"
+
+#: gui/chartwidget.cpp:462
+#, kde-format
+msgid "%1 (filtered from %2 to %3, Δ%4)"
+msgstr "%1 (%2 dan %3 gaça filtrlangan, Δ%4)"
+
+#: gui/chartwidget.cpp:466
+#, kde-format
+msgid "%1 (filtered delta)"
+msgstr "%1 (filtrlangan farq)"
+
+#: gui/chartwidget.cpp:555
+#, kde-format
+msgid "Click and drag to select time range for filtering."
+msgstr "Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudrang."
+
+#: gui/chartwidget.cpp:561
+#, kde-format
+msgid ""
+"T = %1, Consumed: %2. Click and drag to select time range for filtering."
+msgstr ""
+"T = %1, Sarflangan: %2. Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudran"
+"g."
+
+#: gui/chartwidget.cpp:565
+#, kde-format
+msgid ""
+"T = %1, Allocations: %2. Click and drag to select time range for filtering."
+msgstr ""
+"T = %1, Ajratişlar: %2. Filtrlaş uçun vaqt oraliğini tanlaşga bosing va sudran"
+"g."
+
+#: gui/chartwidget.cpp:569
+#, kde-format
+msgid ""
+"T = %1, Temporary Allocations: %2. Click and drag to select time range for fil"
+"tering."
+msgstr ""
+"T = %1, Vaqtinçalik ajratişlar: %2. Filtrlaş uçun vaqt oraliğini tanlaşga bosi"
+"ng va sudrang."
+
+#: gui/flamegraph.cpp:174 gui/histogrammodel.cpp:63
+#, kde-format
+msgid "%1 allocations in total"
+msgstr "Jami %1 ta ajratiş"
+
+#: gui/flamegraph.cpp:176
+#, kde-format
+msgid "%1 temporary allocations in total"
+msgstr "Jami %1 ta vaqtinçalik ajratiş"
+
+#: gui/flamegraph.cpp:178
+#, kde-format
+msgid "%1 peak memory consumption"
+msgstr "%1 çöqqi xotira sarfi"
+
+#: gui/flamegraph.cpp:180
+#, kde-format
+msgid "%1 leaked in total"
+msgstr "Jami %1 sizib çiqqan"
+
+#: gui/flamegraph.cpp:233
+#, kde-format
+msgctxt "%1: number of allocations, %2: relative number, %3: function label"
+msgid "%1 (%2%) allocations in %3 and below."
+msgstr "%3 va undan pastda %1 (%2%) ta ajratiş."
+
+#: gui/flamegraph.cpp:238
+#, kde-format
+msgctxt ""
+"%1: number of temporary allocations, %2: relative number, %3 function label"
+msgid "%1 (%2%) temporary allocations in %3 and below."
+msgstr "%3 va undan pastda %1 (%2%) ta vaqtinçalik ajratiş."
+
+#: gui/flamegraph.cpp:243
+#, kde-format
+msgctxt ""
+"%1: peak consumption in bytes, %2: relative number, %3: function label"
+msgid "%1 (%2%) contribution to peak consumption in %3 and below."
+msgstr "%3 va undan pastda çöqqi sarfiga %1 (%2%) hissa."
+
+#: gui/flamegraph.cpp:247
+#, kde-format
+msgctxt "%1: leaked bytes, %2: relative number, %3: function label"
+msgid "%1 (%2%) leaked in %3 and below."
+msgstr "%3 va undan pastda %1 (%2%) sizib çiqqan."
+
+#: gui/flamegraph.cpp:424
+#, kde-format
+msgid "Memory Peak"
+msgstr "Xotira çöqqisi"
+
+#: gui/flamegraph.cpp:426
+#, kde-format
+msgid ""
+"Show a flame graph over the contributions to the peak heap memory consumption "
+"of your application."
+msgstr ""
+"Ilovanigizning çöqqi heap xotirasi sarfiga qöşgan hissalari böyiça alanga graf"
+"igini körsatiş."
+
+#: gui/flamegraph.cpp:431
+#, kde-format
+msgid ""
+"Show a flame graph over the leaked heap memory of your application. Memory is "
+"considered to be leaked when it never got deallocated. "
+msgstr ""
+"Ilovanigizning sizib çiqqan heap xotirasi böyiça alanga grafigini körsatiş. Xo"
+"tira heç qaçon böşatilmagan bölsa, sizib çiqqan deb hisoblanadi. "
+
+#: gui/flamegraph.cpp:436
+#, kde-format
+msgid ""
+"Show a flame graph over the number of allocations triggered by functions in yo"
+"ur code."
+msgstr ""
+"Kodingizdagi funksiyalar tomonidan çiqarilgan ajratişlar soni böyiça alanga gr"
+"afigini körsatiş."
+
+#: gui/flamegraph.cpp:441
+#, kde-format
+msgid ""
+"Show a flame graph over the number of temporary allocations triggered by funct"
+"ions in your code. Allocations are marked as temporary when they are immediate"
+"ly followed by their deallocation."
+msgstr ""
+"Kodingizdagi funksiyalar tomonidan çiqarilgan vaqtinçalik ajratişlar soni böyi"
+"ça alanga grafigini körsatiş. Ajratişlardan keyin darhol ularning böşatilişi k"
+"elsa, ular vaqtinçalik deb belgilanadi."
+
+#: gui/flamegraph.cpp:448
+#, kde-format
+msgid "Select the data source that should be visualized in the flame graph."
+msgstr ""
+"Alanga grafigida vizuallaştirilişi kerak bölgan maʼlumot manbasini tanlang."
+
+#: gui/flamegraph.cpp:463
+#, kde-format
+msgid "Bottom-Up View"
+msgstr "Pastdan yuqoriga köriniş"
+
+#: gui/flamegraph.cpp:464
+#, kde-format
+msgid ""
+"Enable the bottom-up flame graph view. When this is unchecked, the top-down vi"
+"ew is enabled by default."
+msgstr ""
+"Pastdan yuqoriga alanga grafigi körinişini yoqiş. Bu belgilanmaganda standart "
+"böyiça yuqoridan pastga köriniş yoqilgan böladi."
+
+#: gui/flamegraph.cpp:472
+#, kde-format
+msgid "Collapse Recursion"
+msgstr "Rekursiyani yiğiş"
+
+#: gui/flamegraph.cpp:474
+#, kde-format
+msgid ""
+"Collapse stack frames for functions calling themselves. When this is unchecked"
+", recursive frames will be visualized separately."
+msgstr ""
+"Özini-özi çaqiruvçi funksiyalar uçun stek kadrlarini yiğiş. Bu belgilanmaganda"
+" rekursiv kadrlar alohida vizuallaştiriladi."
+
+#: gui/flamegraph.cpp:486
+#, kde-format
+msgid "Cost Threshold: "
+msgstr "Xarajat çegarasi: "
+
+#: gui/flamegraph.cpp:490
+#, kde-format
+msgid ""
+"<qt>The cost threshold defines a fractional cut-off value. Items with a relati"
+"ve cost below this value will not be shown in the flame graph. This is done as"
+" an optimization to quickly generate graphs for large data sets with low memor"
+"y overhead. If you need more details, decrease the threshold value, or set it "
+"to zero.</qt>"
+msgstr ""
+"<qt>Xarajat çegarasi kasrli kesiş qiymatini belgilaydi. Nisbiy xarajati uşbu q"
+"iymatdan past bölgan elementlar alanga grafigida körsatilmaydi. Bu katta maʼlu"
+"motlar töplamlari uçun kam xotira sarfi bilan grafiklarni tez yaratiş uçun opt"
+"imizatsiya sifatida qilinadi. Agar köproq tafsilotlar kerak bölsa, çegara qiym"
+"atini kamaytiring yoki nolga örnating.</qt>"
+
+#: gui/flamegraph.cpp:502
+#, kde-format
+msgid "Search..."
+msgstr "Qidiriş..."
+
+#: gui/flamegraph.cpp:503
+#, kde-format
+msgid "<qt>Search the flame graph for a symbol.</qt>"
+msgstr "<qt>Alanga grafigidan belgini qidiriş.</qt>"
+
+#: gui/flamegraph.cpp:541
+#, kde-format
+msgid "Reset View"
+msgstr "Körinişni tiklaş"
+
+#: gui/flamegraph.cpp:551 gui/mainwindow.cpp:125
+#, kde-format
+msgid "View Caller/Callee"
+msgstr "Çaqiruvçi/Çaqiriluvçini köriş"
+
+#: gui/flamegraph.cpp:707
+#, kde-format
+msgid "generating flame graph..."
+msgstr "alanga grafigi yaratilmoqda..."
+
+#: gui/flamegraph.cpp:784
+#, kde-format
+msgid "%1 (%2% of total of %3) allocations matched by search."
+msgstr "Qidiruv böyiça %1 (%3 jami sonidan %2%) ta ajratiş mos keldi."
+
+#: gui/flamegraph.cpp:789
+#, kde-format
+msgid "%1 (%2% of total of %3) matched by search."
+msgstr "Qidiruv böyiça %1 (%3 jami sonidan %2%) mos keldi."
+
+#: gui/gui.cpp:62
+#, kde-format
+msgid "Heaptrack GUI"
+msgstr "Heaptrack grafik interfeysi"
+
+#: gui/gui.cpp:63
+#, kde-format
+msgid "A visualizer for heaptrack data files."
+msgstr "Heaptrack maʼlumot fayllari uçun vizuallaştiruvçi."
+
+#: gui/gui.cpp:64
+#, kde-format
+msgid "Copyright 2015, Milian Wolff <mail@milianw.de>"
+msgstr "Mualliflik huquqi 2015, Milian Wolff <mail@milianw.de>"
+
+#: gui/gui.cpp:67
+#, kde-format
+msgid "Milian Wolff"
+msgstr "Milian Wolff"
+
+#: gui/gui.cpp:67
+#, kde-format
+msgid "Original author, maintainer"
+msgstr "Asl muallif, qöllab-quvvatlovçi"
+
+#: gui/gui.cpp:79
+#, kde-format
+msgid "Base profile data to compare other files to."
+msgstr "Bošqa fayllarni soliştiş uçun asosiy profil maʼlumotlari."
+
+#: gui/gui.cpp:84
+#, kde-format
+msgid ""
+"Load list of leak suppressions from the specified file. Specify one suppressio"
+"n per line, and start each line with 'leak:', i.e. use the LSAN suppression fi"
+"le format."
+msgstr ""
+"Körsatilgan fayldan sizib çiqişlarni bostiriş röyxatini yuklaş. Har bir qatorg"
+"a bitta bostirişni körsating va har bir qatorni 'leak:' bilan boşlang, yaʼni L"
+"SAN bostiriş fayli formatidan foydalaning."
+
+#: gui/gui.cpp:90 gui/mainwindow.cpp:621
+#, kde-format
+msgid ""
+"Ignore suppression definitions that are embedded into the heaptrack data file."
+" By default, heaptrack will copy the suppressions optionally defined via a `co"
+"nst char *__lsan_default_suppressions()` symbol in the debuggee application.  "
+"These are then always applied when analyzing the data, unless this feature is "
+"explicitly disabled using this command line option."
+msgstr ""
+"Heaptrack maʼlumot fayliga örnatilgan bostiriş taʼriflarini eʼtiborsiz qoldiri"
+"ş. Standart böyiça heaptrack sozlanayotgan ilovadagi `const char *__lsan_defau"
+"lt_suppressions()` belgisi orqali ixtiyoriy ravişda belgilangan bostirişlarni "
+"nusxalaydi. Agar uşbu buyruq satri parametri yordamida aniq öçirilmasa, maʼlum"
+"otlarni tahlil qilişda ular doimo qöllaniladi."
+
+#: gui/gui.cpp:98
+#, kde-format
+msgid ""
+"Ignore suppression definitions that are built into heaptrack. By default, heap"
+"track will suppress certain known leaks in common system libraries."
+msgstr ""
+"Heaptrack i¸iga örnatilgan bostiriş taʼriflarini eʼtiborsiz qoldiriş. Standart"
+" böyiça heaptrack umumiy tizim kutubxonalaridagi baʼzi maʼlum sizib çiqişlarni"
+" bostiradi."
+
+#: gui/gui.cpp:101
+#, kde-format
+msgid "Files to load"
+msgstr "Yuklanadigan fayllar"
+
+#: gui/gui.cpp:101
+#, kde-format
+msgid "[FILE...]"
+msgstr "[FAYL...]"
+
+#: gui/histogrammodel.cpp:65
+#, kde-format
+msgid ""
+"%1 allocations from %2, totalling %3 allocated with an average of %4 per alloc"
+"ation"
+msgstr ""
+"%2 dan %1 ta ajratiş, jami %3 ajratilgan (har bir ajratiş uçun örtaça %4)"
+
+#: gui/histogramwidget.cpp:97
+#, kde-format
+msgid "Requested Allocation Size"
+msgstr "Söralgan ajratiş ölçami"
+
+#: gui/histogramwidget.cpp:103
+#, kde-format
+msgid "Number of Allocations"
+msgstr "Ajratişlar soni"
+
+#: gui/mainwindow.cpp:154
+#, kde-format
+msgid "Open file in editor"
+msgstr "Faylni muharrirda oçiş"
+
+#: gui/mainwindow.cpp:377
+#, kde-format
+msgid ""
+"<dt><b>debuggee</b>:</dt><dd style='font-family:monospace;'>%1 <i>(attached)</"
+"i></dd>"
+msgstr ""
+"<dt><b>sozlanuvçi</b>:</dt><dd style='font-family:monospace;'>%1 <i>(ulangan)<"
+"/i></dd>"
+
+#: gui/mainwindow.cpp:380
+#, kde-format
+msgid "<dt><b>debuggee</b>:</dt><dd style='font-family:monospace;'>%1</dd>"
+msgstr "<dt><b>sozlanuvçi</b>:</dt><dd style='font-family:monospace;'>%1</dd>"
+
+#: gui/mainwindow.cpp:384
+#, kde-format
+msgid "<dt><b>total runtime</b>:</dt><dd>%1, filtered from %2 to %3 (%4)</dd>"
+msgstr ""
+"<dt><b>jami işlaş vaqti</b>:</dt><dd>%1, %2 dan %3 gaça filtrlangan (%4)</dd>"
+
+#: gui/mainwindow.cpp:389
+#, kde-format
+msgid "<dt><b>total runtime</b>:</dt><dd>%1</dd>"
+msgstr "<dt><b>jami işlaş vaqti</b>:</dt><dd>%1</dd>"
+
+#: gui/mainwindow.cpp:391
+#, kde-format
+msgid "<dt><b>total system memory</b>:</dt><dd>%1</dd>"
+msgstr "<dt><b>jami tizim xotirasi</b>:</dt><dd>%1</dd>"
+
+#: gui/mainwindow.cpp:398
+#, kde-format
+msgid "<dt><b>calls to allocation functions</b>:</dt><dd>%1 (%2/s)</dd>"
+msgstr "<dt><b>ajratiş funksiyalariga çaqiruvlar</b>:</dt><dd>%1 (%2/s)</dd>"
+
+#: gui/mainwindow.cpp:401
+#, kde-format
+msgid "<dt><b>temporary allocations</b>:</dt><dd>%1 (%2%, %3/s)</dd>"
+msgstr "<dt><b>vaqtinçalik ajratişlar</b>:</dt><dd>%1 (%2%, %3/s)</dd>"
+
+#: gui/mainwindow.cpp:411
+#, kde-format
+msgid "<dt><b>peak heap memory consumption</b>:</dt><dd>%1 after %2</dd>"
+msgstr "<dt><b>çöqqi heap xotirasi sarfi</b>:</dt><dd>%2 dan keyin %1</dd>"
+
+#: gui/mainwindow.cpp:414
+#, kde-format
+msgid "<dt><b>peak RSS</b> (including heaptrack overhead):</dt><dd>%1</dd>"
+msgstr ""
+"<dt><b>çöqqi RSS</b> (heaptrack qöşimça xarajatlari bilan):</dt><dd>%1</dd>"
+
+#: gui/mainwindow.cpp:418
+#, kde-format
+msgid "<dt><b>memory consumption delta</b>:</dt><dd>%1</dd>"
+msgstr "<dt><b>xotira sarfi farqi</b>:</dt><dd>%1</dd>"
+
+#: gui/mainwindow.cpp:422
+#, kde-format
+msgid "<dt><b>total memory leaked</b>:</dt><dd>%1 (%2 suppressed)</dd>"
+msgstr "<dt><b>jami sizib çiqqan xotira</b>:</dt><dd>%1 (%2 bostirilgan)</dd>"
+
+#: gui/mainwindow.cpp:425
+#, kde-format
+msgid "<dt><b>total memory leaked</b>:</dt><dd>%1</dd>"
+msgstr "<dt><b>jami sizib çiqqan xotira</b>:</dt><dd>%1</dd>"
+
+#: gui/mainwindow.cpp:453
+#, kde-format
+msgid "Failed to parse file %1."
+msgstr "%1 faylini tahlil qilib bölmadi."
+
+#: gui/mainwindow.cpp:458
+#, kde-format
+msgid "Consumed"
+msgstr "Sarflangan"
+
+#: gui/mainwindow.cpp:474
+#, kde-format
+msgid "Sizes"
+msgstr "Ölçamlar"
+
+#: gui/mainwindow.cpp:538
+#, kde-format
+msgid "Input data %1 does not exist."
+msgstr "%1 kiriş maʼlumotlari mavjud emas."
+
+#: gui/mainwindow.cpp:540
+#, kde-format
+msgid "Input data %1 is not a file."
+msgstr "%1 kiriş maʼlumotlari fayl emas."
+
+#: gui/mainwindow.cpp:542
+#, kde-format
+msgid "Input data %1 is not readable."
+msgstr "%1 kiriş maʼlumotlarini öqib bölmaydi."
+
+#: gui/mainwindow.cpp:576
+#, kde-format
+msgid "Failed to parse suppression file."
+msgstr "Bostiriş faylini tahlil qilib bölmadi."
+
+#: gui/mainwindow.cpp:591
+#, kde-format
+msgid "Heaptrack"
+msgstr "Heaptrack"
+
+#: gui/mainwindow.cpp:619
+#, kde-format
+msgid "Disable Embedded Suppressions"
+msgstr "Örnatilgan bostirişlarni öçiriş"
+
+#: gui/mainwindow.cpp:631
+#, kde-format
+msgid "Disable Builtin Suppressions"
+msgstr "I¸ki bostirişlarni öçiriş"
+
+#: gui/mainwindow.cpp:633
+#, kde-format
+msgid ""
+"Ignore suppression definitions that are built into heaptrack. By default, heap"
+"track will suppress certain known leaks from common system libraries."
+msgstr ""
+"Heaptrack içiga örnatilgan bostiriş taʼriflarini eʼtiborsiz qoldiriş. Standart"
+" holatda heaptrack umumiy tizim kutubxonalaridagi maʼlum sizib çiqişlarni bost"
+"iradi."
+
+#: gui/mainwindow.cpp:661
+#, kde-format
+msgid "Loading file %1, please wait..."
+msgstr "%1 fayli yuklanmoqda, iltimos kuting..."
+
+#: gui/mainwindow.cpp:663
+#, kde-format
+msgctxt "%1: file name that is open"
+msgid "Heaptrack - %1"
+msgstr "Heaptrack - %1"
+
+#: gui/mainwindow.cpp:666
+#, kde-format
+msgctxt "%1, %2: file names that are open"
+msgid "Heaptrack - %1 compared to %2"
+msgstr "Heaptrack - %1 va %2 taqqoslanişi"
+
+#: gui/mainwindow.cpp:682
+#, kde-format
+msgid "Reparsing file, please wait..."
+msgstr "Fayl qayta tahlil qilinmoqda, iltimos kuting..."
+
+#: gui/mainwindow.cpp:725
+#, kde-format
+msgid " / %1"
+msgstr " / %1"
+
+#: gui/mainwindow.cpp:765
+#, kde-format
+msgid "Code Navigation"
+msgstr "Kod böyiça harakatlaniş"
+
+#: gui/mainwindow.cpp:791
+#, kde-format
+msgid "Custom..."
+msgstr "Maxsus..."
+
+#: gui/mainwindow.cpp:803
+#, kde-format
+msgid "Automatic (No Line numbers)"
+msgstr "Avtomatik (Qator raqamlarisiz)"
+
+#: gui/mainwindow.cpp:823
+#, kde-format
+msgid "Custom Code Navigation"
+msgstr "Maxsus kod böyiça harakatlaniş"
+
+#: gui/mainwindow.cpp:824
+#, kde-format
+msgid ""
+"Specify command to use for code navigation, '%f' will be replaced by the file "
+"name, '%l' by the line number and '%c' by the column number."
+msgstr ""
+"Kod böyiça harakatlaniş uçun işlatiladigan buyruqni körsating, '%f' fayl nomi,"
+" '%l' qator raqami va '%c' ustun raqami bilan almaştiriladi."
+
+#: gui/mainwindow.cpp:857
+#, kde-format
+msgid "Failed to parse command: %1"
+msgstr "Buyruqni tahlil qilib bölmadi: %1"
+
+#: gui/mainwindow.cpp:871
+#, kde-format
+msgid "Failed to launch command: %1 %2"
+msgstr "Buyruqni işga tuşirib bölmadi: %1 %2"
+
+#. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
+#: gui/mainwindow.ui:14
+#, kde-format
+msgid "MainWindow"
+msgstr "Asosiy oyna"
+
+#. i18n: ectx: property (toolTip), widget (QMainWindow, MainWindow)
+#. i18n: ectx: property (toolTip), widget (QLabel, suppressionsLabel)
+#: gui/mainwindow.ui:17 gui/mainwindow.ui:112
+#, kde-format
+msgid "Path to a file containing leak suppression rules in the LSAN format."
+msgstr ""
+"LSAN formatidagi sizib çiqişni bostiriş qoidalarini öz içiga olgan faylga yöl."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: gui/mainwindow.ui:63
+#, kde-format
+msgid "Open Heaptrack Data"
+msgstr "Heaptrack maʼlumotlarini oçiş"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, openFile)
+#: gui/mainwindow.ui:72
+#, kde-format
+msgid ""
+"<qt><p>This field specifies the primary heaptrack data file. These files are c"
+"alled <tt>heaptrack.$APP.$PID.gz</tt> or <tt>heaptrack.$APP.$PID.zst</tt>. You"
+" can produce such a file by profiling your application, e.g. via:</p>\n"
+"<pre><code>heaptrack &lt;yourapplication&gt; ...</code></pre>\n"
+"<p>Or, alternatively, you can attach to a running process via</p>\n"
+"<pre><code>heaptrack --pid $(pidof &lt;yourapplication&gt;)</code></pre></qt>"
+msgstr ""
+"<qt><p>Uşbu maydon asosiy heaptrack maʼlumot faylini belgilaydi. Bu fayllar <t"
+"t>heaptrack.$APP.$PID.gz</tt> yoki <tt>heaptrack.$APP.$PID.zst</tt> deb atalad"
+"i. Siz bunday faylni ilovangizni profillaş orqali yaratişingiz mumkin, masalan"
+":</p>\n"
+"<pre><code>heaptrack &lt;ilovangiz&gt; ...</code></pre>\n"
+"<p>Yoki muqobil ravişda işlayotgan jarayonga quyidagi orqali ulanişingiz mumki"
+"n:</p>\n"
+"<pre><code>heaptrack --pid $(pidof &lt;ilovangiz&gt;)</code></pre></qt>"
+
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, openFile)
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, compareTo)
+#: gui/mainwindow.ui:75 gui/mainwindow.ui:85
+#, kde-format
+msgid "path/to/heaptrack.$APP.$PID.{gz,zst}"
+msgstr "yöl/heaptrack.$APP.$PID.{gz,zst}"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, compareTo)
+#: gui/mainwindow.ui:82
+#, kde-format
+msgid ""
+"<qt>You can optionally specify a second heaptrack data file to compare to. If "
+"set, this file will be used as a base and its cost gets subtracted from the pr"
+"imary data costs.</qt>"
+msgstr ""
+"<qt>Ixtiyoriy ravişda soliştiş uçun ikkinçi heaptrack maʼlumot faylini körsati"
+"şingiz mumkin. Agar belgilansa, uşbu fayl asos sifatida işlatiladi va uning xa"
+"rajati asosiy maʼlumotlar xarajatidan ayiriladi.</qt>"
+
+#. i18n: ectx: property (text), widget (QLabel, openFileLabel)
+#: gui/mainwindow.ui:92
+#, kde-format
+msgid "Profile &Data:"
+msgstr "Profil &maʼlumotlari:"
+
+#. i18n: ectx: property (text), widget (QLabel, compareToLabel)
+#: gui/mainwindow.ui:102
+#, kde-format
+msgid "Compare to:"
+msgstr "Quyidagi bilan soliştiş:"
+
+#. i18n: ectx: property (text), widget (QLabel, suppressionsLabel)
+#: gui/mainwindow.ui:115
+#, kde-format
+msgid "Suppressions:"
+msgstr "Bostirişlar:"
+
+#. i18n: ectx: property (placeholderText), widget (KUrlRequester, suppressions)
+#: gui/mainwindow.ui:125
+#, kde-format
+msgid "path/to/lsan_suppressions.txt"
+msgstr "yöl/lsan_suppressions.txt"
+
+#. i18n: ectx: attribute (title), widget (QWidget, summaryTab)
+#: gui/mainwindow.ui:241
+#, kde-format
+msgid "Summary"
+msgstr "Qisqaça mazmun"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, topPeakLabel)
+#. i18n: ectx: property (toolTip), widget (QTreeView, topPeak)
+#: gui/mainwindow.ui:342 gui/mainwindow.ui:355
+#, kde-format
+msgid "List of functions that allocated the most memory at a given time."
+msgstr "Muayyan vaqtda eng köp xotira ajratgan funksiyalar röyxati."
+
+#. i18n: ectx: property (text), widget (QLabel, topPeakLabel)
+#: gui/mainwindow.ui:345
+#, kde-format
+msgid "Peak Contributions"
+msgstr "Çöqqi hissalari"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, topLeakedLabel)
+#. i18n: ectx: property (toolTip), widget (QTreeView, topLeaked)
+#: gui/mainwindow.ui:381 gui/mainwindow.ui:394
+#, kde-format
+msgid "List of functions that leak the most memory."
+msgstr "Eng köp xotira sizdirgan funksiyalar röyxati."
+
+#. i18n: ectx: property (text), widget (QLabel, topLeakedLabel)
+#: gui/mainwindow.ui:384
+#, kde-format
+msgid "Largest Memory Leaks"
+msgstr "Eng katta xotira sizib çiqişlari"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, topAllocationsLabel)
+#. i18n: ectx: property (toolTip), widget (QTreeView, topAllocations)
+#: gui/mainwindow.ui:420 gui/mainwindow.ui:433
+#, kde-format
+msgid "List of functions that allocate memory most often."
+msgstr "Xotirani eng tez-tez ajratadigan funksiyalar röyxati."
+
+#. i18n: ectx: property (text), widget (QLabel, topAllocationsLabel)
+#: gui/mainwindow.ui:423
+#, kde-format
+msgid "Most Memory Allocations"
+msgstr "Eng köp xotira ajratişlari"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, topTemporaryLabel)
+#. i18n: ectx: property (toolTip), widget (QTreeView, topTemporary)
+#: gui/mainwindow.ui:462 gui/mainwindow.ui:475
+#, kde-format
+msgid "List of functions that produced the most temporary memory allocations."
+msgstr ""
+"Eng köp vaqtinçalik xotira ajratişlarini hosil qilgan funksiyalar röyxati."
+
+#. i18n: ectx: property (text), widget (QLabel, topTemporaryLabel)
+#: gui/mainwindow.ui:465
+#, kde-format
+msgid "Most Temporary Allocations"
+msgstr "Eng köp vaqtinçalik ajratişlar"
+
+#. i18n: ectx: property (title), widget (KCollapsibleGroupBox, suppressionBox)
+#: gui/mainwindow.ui:498
+#, kde-format
+msgid "Suppressions"
+msgstr "Bostirişlar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, bottomUpTab)
+#: gui/mainwindow.ui:530
+#, kde-format
+msgid "Bottom-Up"
+msgstr "Pastdan yuqoriga"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, bottomUpFilterFunction)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, callerCalleeFilterFunction)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, topDownFilterFunction)
+#: gui/mainwindow.ui:554 gui/mainwindow.ui:622 gui/mainwindow.ui:750
+#, kde-format
+msgid "filter by function..."
+msgstr "funksiya böyiça filtrlaş..."
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, bottomUpFilterFile)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, topDownFilterFile)
+#: gui/mainwindow.ui:561 gui/mainwindow.ui:757
+#, kde-format
+msgid "filter by file..."
+msgstr "fayl böyiça filtrlaş..."
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, bottomUpFilterModule)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, callerCalleeFilterModule)
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, topDownFilterModule)
+#: gui/mainwindow.ui:568 gui/mainwindow.ui:629 gui/mainwindow.ui:764
+#, kde-format
+msgid "filter by module..."
+msgstr "modul böyiça filtrlaş..."
+
+#. i18n: ectx: attribute (title), widget (QWidget, callerCalleeTab)
+#: gui/mainwindow.ui:598
+#, kde-format
+msgid "Caller / Callee"
+msgstr "Çaqiruvçi / Çaqiriluvçi"
+
+#. i18n: ectx: attribute (title), widget (QWidget, topDownTab)
+#: gui/mainwindow.ui:729
+#, kde-format
+msgid "Top-Down"
+msgstr "Yuqoridan pastga"
+
+#. i18n: ectx: attribute (title), widget (FlameGraph, flameGraphTab)
+#: gui/mainwindow.ui:794
+#, kde-format
+msgid "Flame Graph"
+msgstr "Alanga grafigi"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, stacksDock)
+#: gui/mainwindow.ui:810
+#, kde-format
+msgid "S&tacks"
+msgstr "S&teklar"
+
+#. i18n: ectx: property (text), widget (QLabel, stackSpinnerLabel)
+#: gui/mainwindow.ui:835
+#, kde-format
+msgid "Selected Stack:"
+msgstr "Tanlangan stek:"
+
+#. i18n: ectx: property (title), widget (QMenu, menu_File)
+#: gui/mainwindow.ui:872
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: property (title), widget (QMenu, menu_Settings)
+#: gui/mainwindow.ui:877
+#, kde-format
+msgid "Setti&ngs"
+msgstr "Mosla&malar"
+
+#. i18n: ectx: property (title), widget (QMenu, menuFilter)
+#: gui/mainwindow.ui:882
+#, kde-format
+msgid "Filter"
+msgstr "Filtr"
+
+#: gui/parser.cpp:388
+#, kde-format
+msgid "merging allocations... %1%"
+msgstr "ajratişlar birlaştirilmoqda... %1%"
+
+#: gui/parser.cpp:559
+#, kde-format
+msgid "total"
+msgstr "jami"
+
+#: gui/parser.cpp:561
+#, kde-format
+msgid "0B to 8B"
+msgstr "0B dan 8B gaça"
+
+#: gui/parser.cpp:562
+#, kde-format
+msgid "9B to 16B"
+msgstr "9B dan 16B gaça"
+
+#: gui/parser.cpp:563
+#, kde-format
+msgid "17B to 32B"
+msgstr "17B dan 32B gaça"
+
+#: gui/parser.cpp:564
+#, kde-format
+msgid "33B to 64B"
+msgstr "33B dan 64B gaça"
+
+#: gui/parser.cpp:565
+#, kde-format
+msgid "65B to 128B"
+msgstr "65B dan 128B gaça"
+
+#: gui/parser.cpp:566
+#, kde-format
+msgid "129B to 256B"
+msgstr "129B dan 256B gaça"
+
+#: gui/parser.cpp:567
+#, kde-format
+msgid "257B to 512B"
+msgstr "257B dan 512B gaça"
+
+#: gui/parser.cpp:568
+#, kde-format
+msgid "512B to 1KB"
+msgstr "512B dan 1KB gaça"
+
+#: gui/parser.cpp:569
+#, kde-format
+msgid "more than 1KB"
+msgstr "1KB dan ortiq"
+
+#: gui/parser.cpp:647
+#, kde-format
+msgid "reparsing data"
+msgstr "maʼlumotlar qayta tahlil qilinmoqda"
+
+#: gui/parser.cpp:647
+#, kde-format
+msgid "parsing data"
+msgstr "maʼlumotlar tahlil qilinmoqda"
+
+#: gui/parser.cpp:661
+#, kde-format
+msgid "%1 pass: %2/%3  spent: %4  remaining: %5"
+msgstr "%1 ötiş: %2/%3  sarflandi: %4  qoldi: %5"
+
+#: gui/parser.cpp:719
+#, kde-format
+msgid "merging allocations..."
+msgstr "ajratişlar birlaştirilmoqda..."
+
+#: gui/parser.cpp:731
+#, kde-format
+msgid "building size histogram..."
+msgstr "ölçam gistogrammasi tuzilmoqda..."
+
+#: gui/parser.cpp:745
+#, kde-format
+msgid "building charts..."
+msgstr "grafiklar tuzilmoqda..."
+
+#: gui/stacksmodel.cpp:99
+#, kde-format
+msgid "Backtrace"
+msgstr "Stek izi"
+
+#: gui/treemodel.cpp:80
+#, kde-format
+msgid ""
+"<qt>The number of times an allocation function was called from this location.<"
+"/qt>"
+msgstr "<qt>Ajratiş funksiyasi uşbu manzildan neça marta çaqirilgani.</qt>"
+
+#: gui/treemodel.cpp:83
+#, kde-format
+msgid ""
+"<qt>The number of temporary allocations. These allocations are directly follow"
+"ed by a free without any other allocations in-between.</qt>"
+msgstr ""
+"<qt>Vaqtinçalik ajratişlar soni. Uşbu ajratişlardan keyin orada bošqa ajratişl"
+"arsiz darhol böşatiş keladi.</qt>"
+
+#: gui/treemodel.cpp:87
+#, kde-format
+msgid ""
+"<qt>The contributions from a given location to the maximum heap memory consump"
+"tion in bytes. This takes deallocations into account.</qt>"
+msgstr ""
+"<qt>Berilgan manzildan maksimal heap xotirasi sarfiga qöşilgan hissa (baytlard"
+"a). Bu böşatişlarni hisobga oladi.</qt>"
+
+#: gui/treemodel.cpp:94
+#, kde-format
+msgid ""
+"<qt>The location from which an allocation function was called. Function symbol"
+" and file information may be unknown when debug information was missing when h"
+"eaptrack was run.</qt>"
+msgstr ""
+"<qt>Ajratiş funksiyasi çaqirilgan manzil. Heaptrack işga tuşirilganda sozlaş m"
+"aʼlumotlari yetişmagan bölsa, funksiya belgisi va fayl maʼlumotlari nomaʼlum b"
+"ölişi mumkin.</qt>"
+
+#: gui/treemodel.cpp:149 gui/treemodel.cpp:173
+#, kde-format
+msgctxt "1: function, 2: module, 3: module path"
+msgid ""
+"%1\n"
+"  in %2 (%3)"
+msgstr ""
+"%1\n"
+"  %2 (%3) da"
+
+#: gui/treemodel.cpp:159
+#, kde-format
+msgid "peak contribution: %1 (%2% of total)\n"
+msgstr "çöqqi hissasi: %1 (jamidan %2%)\n"
+
+#: gui/treemodel.cpp:160
+#, kde-format
+msgid "leaked: %1 (%2% of total)\n"
+msgstr "sizib çiqqan: %1 (jamidan %2%)\n"
+
+#: gui/treemodel.cpp:161
+#, kde-format
+msgid "allocations: %1 (%2% of total)\n"
+msgstr "ajratişlar: %1 (jamidan %2%)\n"
+
+#: gui/treemodel.cpp:162
+#, kde-format
+msgid "temporary: %1 (%2% of allocations, %3% of total)\n"
+msgstr "vaqtinçalik: %1 (ajratişlardan %2%, jamidan %3%)\n"
+
+#: gui/treemodel.cpp:168
+#, kde-format
+msgid "backtrace:"
+msgstr "stek izi:"
+
+#: gui/treemodel.cpp:180
+#, kde-format
+msgid "called from one location"
+msgid_plural "called from %1 locations"
+msgstr[0] "bitta joydan çaqirilgan"
+msgstr[1] "%1 ta joydan çaqirilgan"
+
+#: gui/util.cpp:32
+#, kde-format
+msgid "??"
+msgstr "??"
+
+#: gui/util.cpp:108
+#, kde-format
+msgid "%1: %2<br/>&nbsp;&nbsp;%4% out of %3 total"
+msgstr "%1: %2<br/>&nbsp;&nbsp;jami %3 dan %4%"
+
+#: gui/util.cpp:134 gui/util.cpp:163
+#, kde-format
+msgid "%1 (self): %2<br/>&nbsp;&nbsp;%4% out of %3 total"
+msgstr "%1 (özi): %2<br/>&nbsp;&nbsp;jami %3 dan %4%"
+
+#: gui/util.cpp:137 gui/util.cpp:166
+#, kde-format
+msgid "%1 (inclusive): %2<br/>&nbsp;&nbsp;%4% out of %3 total"
+msgstr "%1 (jumladan): %2<br/>&nbsp;&nbsp;jami %3 dan %4%"
+
+#: gui/util.cpp:183
+#, kde-format
+msgid "symbol: <tt>%1</tt><br/>binary: <tt>%2 (%3)</tt>"
+msgstr "belgi: <tt>%1</tt><br/>bajariluvçi fayl: <tt>%2 (%3)</tt>"
+
+#: gui/util.cpp:187
+#, kde-format
+msgctxt "%1: function name, %2: binary basename"
+msgid "%1 in %2"
+msgstr "%1 (%2 da)"
+
+#: gui/util.cpp:209
+#, kde-format
+msgid "<unresolved function>"
+msgstr "<aniqlanmagan funksiya>"

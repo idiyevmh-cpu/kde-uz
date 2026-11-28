@@ -1,0 +1,47 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.onlinequoteseditor.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.onlinequoteseditor.appdata.xml.cmake:6
+msgid "Online Quotes Editor"
+msgstr "Onlayn kotirovkalar muharriri"
+
+#. (itstool) path: component/summary
+#: org.kde.onlinequoteseditor.appdata.xml.cmake:7
+msgid "Editor for online price quotes used by finance applications"
+msgstr "Moliyaviy ilovalar tomonidan işlatiladigan onlayn narx kotirovkalari muharriri"
+
+#. (itstool) path: description/p
+#: org.kde.onlinequoteseditor.appdata.xml.cmake:9
+msgid "Online Quotes Editor is a graphical user interface application for editing and checking online quotes. Available online quote sources can be added from the KDE store, created locally, edited and checked for correct execution."
+msgstr "Onlayn kotirovkalar muharriri — onlayn kotirovkalarni tahrirlaş va tekşiriş uçun grafik foydalanuvçi interfeysli ilova. Mavjud onlayn kotirovka manbalarini KDE Store dan qöşiş, mahalliy yaratiş, tahrirlaş va töğri bajarilişini tekşiriş mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.onlinequoteseditor.appdata.xml.cmake:10
+msgid "The interface is divided into customizable sub-windows for profiles, profile details, assigned online quotes, quote attributes, debug, and browser, allowing for flexible interface setup."
+msgstr "Interfeys profillar, profil tafsilotlari, biriktirilgan onlayn kotirovkalar, kotirovka atributlari, sozlaş va brauzer uçun moslanuvçi quyi oynalarga bölingan bölib, interfeysni moslaşuvçan sozlaş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.onlinequoteseditor.appdata.xml.cmake:11
+msgid "Multiple applications can be supported via profiles."
+msgstr "Profillar orqali bir neçta ilovalarni qöllab-quvvatlaş mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.onlinequoteseditor.appdata.xml.cmake:12
+msgid "Financial applications that do not contain their own user interface for editing online quote sources can call the online quote editor for this purpose."
+msgstr "Onlayn kotirovka manbalarini tahrirlaş uçun öz foydalanuvçi interfeysiga ega bölmagan moliyaviy ilovalar şu maqsadda onlayn kotirovkalar muharririni çaqirişi mumkin."

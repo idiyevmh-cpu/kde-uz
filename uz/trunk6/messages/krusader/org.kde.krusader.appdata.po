@@ -1,0 +1,92 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.krusader.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.krusader.appdata.xml:7
+msgid "Krusader"
+msgstr "Krusader"
+
+#. (itstool) path: component/summary
+#: org.kde.krusader.appdata.xml:8
+msgid "File Manager"
+msgstr "Fayl boşqaruvçisi"
+
+#. (itstool) path: description/p
+#: org.kde.krusader.appdata.xml:13
+msgid "Krusader is an advanced twin panel (commander style) file manager for KDE Plasma and other desktops in the *nix world"
+msgstr "Krusader — KDE Plasma va boşqa *nix iş stollari uçun ilğor ikki panelli (commander uslubidagi) fayl boşqaruvçisi"
+
+#. (itstool) path: description/p
+#: org.kde.krusader.appdata.xml:14
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:16
+msgid "Extensive archive handling"
+msgstr "Keng qamrovli arxivlar bilan işlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:17
+msgid "Mounted filesystem support"
+msgstr "Ulangan fayl tizimlarini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:18
+msgid "FTP support"
+msgstr "FTP qöllab-quvvatlovi"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:19
+msgid "Advanced search module"
+msgstr "Ilğor qidiruv moduli"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:20
+msgid "Internal viewer/editor"
+msgstr "Içki köruvçi/muharrir"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:21
+msgid "Folder synchronisation"
+msgstr "Jildlarni sinxronlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:22
+msgid "File content comparisons"
+msgstr "Fayl tarkibini soliştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:23
+msgid "Powerful batch renaming"
+msgstr "Kuçli ommaviy qayta nomlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:24
+msgid "Support for a wide variety of archive formats and can handle other KIO slaves such as smb or fish."
+msgstr "Turli xil arxiv formatlarini qöllab-quvvatlaydi va smb yoki fish kabi boşqa KIO modullari bilan işlay oladi."
+
+#. (itstool) path: ul/li
+#: org.kde.krusader.appdata.xml:25
+msgid "Completely customizable and very user friendly"
+msgstr "Töliq moslaştiriladigan va foydalanişga juda qulay"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.krusader.appdata.xml:33
+msgid "File management in Krusader"
+msgstr "Krusader'da fayllarni boşqariş"

@@ -1,0 +1,157 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevprojectfilter\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-01 00:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: filtermodel.cpp:84
+#, kde-format
+msgctxt "@title:column"
+msgid "Pattern"
+msgstr "Andoza"
+
+#: filtermodel.cpp:86
+#, kde-format
+msgctxt "@title:column"
+msgid "Targets"
+msgstr "Nişonlar"
+
+#: filtermodel.cpp:88
+#, kde-format
+msgctxt "@title:column"
+msgid "Action"
+msgstr "Amal"
+
+#: filtermodel.cpp:117
+#, kde-format
+msgid "The wildcard pattern defines whether a file or folder is included in a project or not.<br />The pattern is matched case-sensitively against the items relative path to the project root. The relative path starts with a forward slash, trailing slashes of folders are removed.<br />Patterns ending on <code>\"/\"</code> are implicitly considered to match against folders only.<br />Patterns which do not explicitly start with either <code>\"/\"</code> or <code>\"*\"</code> implicitly get <code>\"*/\"</code> prepended and thus match any item with a relative path ending on the given pattern."
+msgstr "Andoza fayl yoki jildning loyihaga kiritiliş-kiritilmasligini belgilaydi.<br />Andoza loyiha ildiziga nisbatan nisbiy yöl bilan katta-kiçik harflarni farqlagan holda soliştiriladi.<br /><code>\"/\"</code> bilan tugaydigan andozalar faqat jildlarga mos keladi deb hisoblanadi.<br /><code>\"/\"</code> yoki <code>\"*\"</code> bilan boşlanmaydigan andozalarga avtomatik ravişda <code>\"*/\"</code> qöşiladi."
+
+#: filtermodel.cpp:129
+#, kde-format
+msgid "The target defines what type of item the filter is matched against.<br />Filters either apply only to files, only to folders or to both."
+msgstr "Maqsad filtr qaysi turdagi elementga qöllanişini belgilaydi.<br />Filtrlar faqat fayllarga, faqat jildlarga yoki har ikkalasiga qöllanilişi mumkin."
+
+#: filtermodel.cpp:135 projectfilterconfigpage.cpp:46
+#, kde-format
+msgctxt "@item"
+msgid "Files and Folders"
+msgstr "Fayllar va jildlar"
+
+#: filtermodel.cpp:140 projectfilterconfigpage.cpp:45
+#, kde-format
+msgctxt "@item"
+msgid "Folders"
+msgstr "Jildlar"
+
+#: filtermodel.cpp:145 projectfilterconfigpage.cpp:44
+#, kde-format
+msgctxt "@item"
+msgid "Files"
+msgstr "Fayllar"
+
+#: filtermodel.cpp:151
+#, kde-format
+msgid "Filters by default exclude items from the project. Inclusive patterns can be used to include items which where matched by previous exclusive patterns.<br />E.g. to only include files ending on <code>\".cpp\"</code> in your project, you could exclude all files via <code>\"*\"</code> and then apply an inclusive <code>\"*.cpp\"</code> pattern."
+msgstr "Filtrlar sukut böyiça elementlarni loyihadan çiqarib taşlaydi. Qöşuvçi andozalardan avvalgi çiqarib taşlovçi andozalarga mos kelgan elementlarni loyihaga qayta kiritiş uçun foydalaniş mumkin.<br />Masalan, loyihangizga faqat <code>\".cpp\"</code> bilan tugaydigan fayllarni kiritiş uçun avval <code>\"*\"</code> orqali barça fayllarni çiqarib taşlab, söng <code>\"*.cpp\"</code> qöşuvçi andozasini qöllaşingiz mumkin."
+
+#: filtermodel.cpp:157 projectfilterconfigpage.cpp:51
+#, kde-format
+msgctxt "@item"
+msgid "Include"
+msgstr "Kiritiş"
+
+#: filtermodel.cpp:162 projectfilterconfigpage.cpp:50
+#, kde-format
+msgctxt "@item"
+msgid "Exclude"
+msgstr "Çiqarib taşlaş"
+
+#: projectfilterconfigpage.cpp:172
+#, kde-format
+msgid "A filter with an empty pattern will match all items. Use <code>\"*\"</code> to make this explicit."
+msgstr "Böş andozali filtr barça elementlarga mos keladi. Buni aniq körsatiş uçun <code>\"*\"</code> dan foydalaning."
+
+#: projectfilterconfigpage.cpp:175
+#, kde-format
+msgid "A filter ending on <code>\"/\"</code> can never match a file."
+msgstr "<code>\"/\"</code> bilan tugaydigan filtr heç qaçon faylga mos kelmaydi."
+
+#: projectfilterconfigpage.cpp:198
+#, kde-format
+msgctxt "@title:tab"
+msgid "Configure Project Filter"
+msgstr "Loyiha filtrini sozlaş"
+
+#: projectfilterconfigpage.cpp:208
+#, kde-format
+msgctxt "@title:tab"
+msgid "Project Filter"
+msgstr "Loyiha filtri"
+
+#: projectfilterprovider.cpp:77
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Exclude Item from Project"
+msgid_plural "Exclude Items from Project"
+msgstr[0] "Elementni loyihadan çiqarib taşlaş"
+msgstr[1] "Elementlarni loyihadan çiqarib taşlaş"
+
+#: projectfilterprovider.cpp:116
+#, kde-format
+msgid "A filter for the item was added. To undo, use the project filter settings."
+msgid_plural "A filter for the items was added. To undo, use the project filter settings."
+msgstr[0] "Element uçun filtr qöşildi. Bekor qiliş uçun loyiha filtri sozlamalaridan foydalaning."
+msgstr[1] "Elementlar uçun filtr qöşildi. Bekor qiliş uçun loyiha filtri sozlamalaridan foydalaning."
+
+#: projectfilterprovider.cpp:118
+#, kde-format
+msgctxt "@title:window"
+msgid "Project Filter Added"
+msgstr "Loyiha filtri qöşildi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: projectfiltersettings.ui:20
+#, kde-format
+msgid "Configure which files and folders inside the project folder should be included or excluded:"
+msgstr "Loyiha jildi içidagi qaysi fayl va jildlar kiritilişi yoki çiqarib taşlanişini sozlang:"
+
+#. i18n: ectx: property (text), widget (QPushButton, add)
+#: projectfiltersettings.ui:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, remove)
+#: projectfiltersettings.ui:47
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, moveUp)
+#: projectfiltersettings.ui:57
+#, kde-format
+msgctxt "@action:button"
+msgid "Move Up"
+msgstr "Yuqoriga köçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, moveDown)
+#: projectfiltersettings.ui:67
+#, kde-format
+msgctxt "@action:button"
+msgid "Move Down"
+msgstr "Pastga köçiriş"

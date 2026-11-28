@@ -1,0 +1,65 @@
+msgid ""
+msgstr ""
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+"Project-Id-Version: amarokcollectionscanner_qt\n"
+"PO-Revision-Date: 2026-11-23 10:38+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"Language: uz\n"
+
+#: utilities/collectionscanner/CollectionScanner.cpp:117
+#: utilities/collectionscanner/CollectionScanner.cpp:140
+#, qt-format
+msgctxt "CollectionScanner::Scanner|"
+msgid "File \"%1\" not found."
+msgstr "\"%1\" fayli topilmadi."
+
+#: utilities/collectionscanner/CollectionScanner.cpp:120
+#, qt-format
+msgctxt "CollectionScanner::Scanner|"
+msgid "Could not open file \"%1\"."
+msgstr "\"%1\" faylini oçib bölmadi."
+
+#: utilities/collectionscanner/CollectionScanner.cpp:368
+#, qt-format
+msgctxt "CollectionScanner::Scanner|"
+msgid "Missing argument for option %1"
+msgstr "%1 parametri uçun argument yetişmayapti"
+
+#: utilities/collectionscanner/CollectionScanner.cpp:402
+msgctxt "CollectionScanner::Scanner|"
+msgid ""
+"Amarok Collection Scanner\n"
+"Scans directories and outputs a xml file with the results.\n"
+"For more information see http://community.kde.org/Amarok/Development/"
+"BatchMode\n"
+"\n"
+"Usage: amarokcollectionscanner [options] <Folder(s)>\n"
+"User-modifiable Options:\n"
+"<Folder(s)>             : list of folders to scan\n"
+"-h, --help              : This help text\n"
+"-v, --version           : Print the version of this tool\n"
+"-r, --recursive         : Scan folders recursively\n"
+"-i, --incremental       : Incremental scan (modified folders only)\n"
+"-s, --restart           : After a crash, restart the scanner in its last "
+"position\n"
+"    --idlepriority      : Run at idle priority\n"
+"    --sharedmemory <key> : A shared memory segment to be used for restarting "
+"a scan\n"
+"    --newer <path>      : Only scan directories if modification time is "
+"newer than <path>\n"
+"                          Only useful in incremental scan mode\n"
+"    --batch <path>      : Add the directories from the batch xml file\n"
+"                          batch file format should look like this:\n"
+"   <scanner>\n"
+"    <directory>\n"
+"     <path>/absolute/path/of/directory</path>\n"
+"     <mtime>1234</mtime>   (this is optional)\n"
+"    </directory>\n"
+"   </scanner>\n"
+"                          You can also use a previous scan result for that.\n"
+msgstr "Amarok töplam skaneri\nKataloglarni skanerlaydi va natijalarni xml fayliga çiqaradi.\nKöproq maʼlumot uçun http://community.kde.org/Amarok/Development/BatchMode ga qarang\n\nFoydalaniş: amarokcollectionscanner [parametrlar] <Folder(s)>\nFoydalanuvçi özgartira oladigan parametrlar:\n<Folder(s)>             : skanerlanadigan jildlar röyxati\n-h, --help              : Uşbu yordam matni\n-v, --version           : Uşbu vositaning versiyasini çiqariş\n-r, --recursive         : Jildlarni rekursiv skanerlaş\n-i, --incremental       : Inkremental skanerlaş (faqat özgartirilgan jildlar)\n-s, --restart           : Uzilişdan keyin skanerni oxirgi örnidan qayta işga tuşiriş\n    --idlepriority      : Böş ustuvorlikda işga tuşiriş\n    --sharedmemory <key> : Skanerlaşni qayta boşlaş uçun işlatiladigan umumiy xotira segmenti\n    --newer <path>      : Faqat özgartiriş vaqti <path> dan yangiroq bölgan kataloglarni skanerlaş\n                          Faqat inkremental skanerlaş rejimida foydali\n    --batç <path>      : Ommaviy xml fayldan kataloglarni qöşiş\n                          ommaviy fayl formati şunday körinişda bölişi kerak:\n   <scanner>\n    <directory>\n     <path>/katalogning/mutlaq/yöli</path>\n     <mtime>1234</mtime>   (bu ixtiyoriy)\n    </directory>\n   </scanner>\n                          Buning uçun avvalgi skanerlaş natijasidan ham foydalanişingiz mumkin.\n"

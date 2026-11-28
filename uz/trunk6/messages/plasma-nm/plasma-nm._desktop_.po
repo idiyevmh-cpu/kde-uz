@@ -1,0 +1,117 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-nm._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-05 00:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kded/networkmanagement.notifyrc:3
+msgctxt "Name"
+msgid "Network Management"
+msgstr "Tarmoq boşqaruvi"
+
+#: kded/networkmanagement.notifyrc:57
+msgctxt "Comment"
+msgid "Network management"
+msgstr "Tarmoqni boşqariş"
+
+#: kded/networkmanagement.notifyrc:118
+msgctxt "Name"
+msgid "Connection Activated"
+msgstr "Ulaniş faollaşdi"
+
+#: kded/networkmanagement.notifyrc:176
+msgctxt "Name"
+msgid "Connection Deactivated"
+msgstr "Ulaniş nofaol böldi"
+
+#: kded/networkmanagement.notifyrc:234
+msgctxt "Name"
+msgid "Connection Added"
+msgstr "Ulaniş qöşildi"
+
+#: kded/networkmanagement.notifyrc:291
+msgctxt "Name"
+msgid "Connection Removed"
+msgstr "Ulaniş öçirildi"
+
+#: kded/networkmanagement.notifyrc:348
+msgctxt "Name"
+msgid "Connection Updated"
+msgstr "Ulaniş yangilandi"
+
+#: kded/networkmanagement.notifyrc:405
+msgctxt "Name"
+msgid "Device Failed"
+msgstr "Qurilma xatosi"
+
+#: kded/networkmanagement.notifyrc:463
+msgctxt "Name"
+msgid "Failed to Activate Connection"
+msgstr "Ulanişni faollaştirib bölmadi"
+
+#: kded/networkmanagement.notifyrc:520
+msgctxt "Name"
+msgid "Failed to Add Connection"
+msgstr "Ulanişni qöşib bölmadi"
+
+#: kded/networkmanagement.notifyrc:577
+msgctxt "Name"
+msgid "Failed to Deactivate Connection"
+msgstr "Ulanişni öçirib bölmadi"
+
+#: kded/networkmanagement.notifyrc:634
+msgctxt "Name"
+msgid "Failed to Remove Connection"
+msgstr "Ulanişni olib taşlab bölmadi"
+
+#: kded/networkmanagement.notifyrc:691
+msgctxt "Name"
+msgid "Failed to Get Secrets"
+msgstr "Maxfiy maʼlumotlarni (parollarni) olib bölmadi"
+
+#: kded/networkmanagement.notifyrc:748
+msgctxt "Name"
+msgid "Failed to Update Connection"
+msgstr "Ulanişni yangilab bölmadi"
+
+#: kded/networkmanagement.notifyrc:805
+msgctxt "Name"
+msgid "Missing VPN Plugin"
+msgstr "VPN plagini yetişmayapti"
+
+#: kded/networkmanagement.notifyrc:862
+msgctxt "Name"
+msgid "No Longer Connected to a Network"
+msgstr "Tarmoqqa ulaniş uzildi"
+
+#: kded/networkmanagement.notifyrc:919
+msgctxt "Name"
+msgid "Captive Portal Detected"
+msgstr "Avtorizatsiya portali (Captive Portal) aniqlandi"
+
+#: kded/networkmanagement.notifyrc:977
+msgctxt "Name"
+msgid "Limited Connectivity"
+msgstr "Çeklangan ulaniş"
+
+#: kded/networkmanagement.notifyrc:1036
+msgctxt "Name"
+msgid "Failed to Create Hotspot"
+msgstr "Kiriş nuqtasi (Hotspot) yaratib bölmadi"
+
+#: org.kde.vpnimport.desktop:3
+msgctxt "Name"
+msgid "VPN Importer"
+msgstr "VPN importçisi"

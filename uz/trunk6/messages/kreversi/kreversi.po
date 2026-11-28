@@ -1,0 +1,729 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kreversi\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: commondefs.cpp:31
+#, kde-format
+msgid "Blue"
+msgstr "Kök"
+
+#: commondefs.cpp:31
+#, kde-format
+msgid "Red"
+msgstr "Qizil"
+
+#. i18n: ectx: property (text), widget (QLabel, blackLabel)
+#: commondefs.cpp:32 startgamedialog.ui:24
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#. i18n: ectx: property (text), widget (QLabel, whiteLabel)
+#: commondefs.cpp:32 startgamedialog.ui:146
+#, kde-format
+msgid "White"
+msgstr "Oq"
+
+#: kexthighscore.cpp:198
+#, kde-format
+msgid "Score"
+msgstr "Hisob"
+
+#: kexthighscore.cpp:201
+#, kde-format
+msgid "Mean Score"
+msgstr "Örtaça hisob"
+
+#: kexthighscore.cpp:206
+#, kde-format
+msgid "Best Score"
+msgstr "Eng yaxşi hisob"
+
+#: kexthighscore.cpp:210
+#, kde-format
+msgid "Elapsed Time"
+msgstr "Ötgan vaqt"
+
+#: kexthighscore_gui.cpp:147
+#, kde-format
+msgctxt "@title:tab"
+msgid "Best &Scores"
+msgstr "Eng yaxşi &hisoblar"
+
+#: kexthighscore_gui.cpp:152
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Players"
+msgstr "&Öyinçilar"
+
+#: kexthighscore_gui.cpp:157
+#, kde-format
+msgctxt "@title:tab"
+msgid "Statistics"
+msgstr "Statistika"
+
+#: kexthighscore_gui.cpp:163
+#, kde-format
+msgctxt "@title:tab"
+msgid "Histogram"
+msgstr "Gistogramma"
+
+#: kexthighscore_gui.cpp:170
+#, kde-format
+msgid "View world-wide highscores"
+msgstr "Umumjahon rekordlarini köriş"
+
+#: kexthighscore_gui.cpp:176
+#, kde-format
+msgid "View world-wide players"
+msgstr "Umumjahon öyinçilarini köriş"
+
+#: kexthighscore_gui.cpp:221
+#, kde-format
+msgctxt "@title:window"
+msgid "Highscores"
+msgstr "Rekordlar"
+
+#: kexthighscore_gui.cpp:327
+#, kde-format
+msgid "Winner"
+msgstr "Ğolib"
+
+#: kexthighscore_gui.cpp:365
+#, kde-format
+msgid "Won Games"
+msgstr "Yutilgan öyinlar"
+
+#: kexthighscore_gui.cpp:393
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Highscores"
+msgstr "Rekordlarni sozlaş"
+
+#: kexthighscore_gui.cpp:406
+#, kde-format
+msgctxt "@title:tan"
+msgid "Main"
+msgstr "Asosiy"
+
+#: kexthighscore_gui.cpp:421 kexthighscore_gui.cpp:460
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Nickname:"
+msgstr "Taxallus:"
+
+#: kexthighscore_gui.cpp:432
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Comment:"
+msgstr "Izoh:"
+
+#: kexthighscore_gui.cpp:442
+#, kde-format
+msgctxt "@option:check"
+msgid "World-wide highscores enabled"
+msgstr "Umumjahon rekordlari yoqilgan"
+
+#: kexthighscore_gui.cpp:449
+#, kde-format
+msgctxt "@title:tab"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: kexthighscore_gui.cpp:455
+#, kde-format
+msgctxt "@title:group"
+msgid "Registration Data"
+msgstr "Röyxatdan ötiş maʼlumotlari"
+
+#: kexthighscore_gui.cpp:466
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Key:"
+msgstr "Kalit:"
+
+#: kexthighscore_gui.cpp:473 kexthighscore_gui.cpp:516
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kexthighscore_gui.cpp:518
+#, kde-format
+msgid ""
+"This will permanently remove your registration key. You will not be able to us"
+"e the currently registered nickname anymore."
+msgstr ""
+"Bu röyxatdan ötiş kalitingizni butunlay olib taşlaydi. Endi hozirda röyxatdan "
+"ötgan taxallusdan foydalana olmaysiz."
+
+#: kexthighscore_gui.cpp:561
+#, kde-format
+msgid "Please choose a non empty nickname."
+msgstr "Iltimos, böş bölmağan taxallus tanlang."
+
+#: kexthighscore_gui.cpp:565
+#, kde-format
+msgid "Nickname already in use. Please choose another one"
+msgstr "Taxallus allaqaçon işlatilmoqda. Iltimos, boşqasini tanlang"
+
+#: kexthighscore_gui.cpp:586
+#, kde-format
+msgctxt "@title:window"
+msgid "Enter Your Nickname"
+msgstr "Taxallusingizni kiriting"
+
+#: kexthighscore_gui.cpp:595
+#, kde-format
+msgid "Congratulations, you have won!"
+msgstr "Tabriklaymiz, siz yutdingiz!"
+
+#: kexthighscore_gui.cpp:600
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Enter your nickname:"
+msgstr "Taxallusingizni kiriting:"
+
+#: kexthighscore_gui.cpp:608
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not ask again."
+msgstr "Boşqa söramaslik."
+
+#: kexthighscore_internal.cpp:33
+msgid "anonymous"
+msgstr "anonim"
+
+#: kexthighscore_internal.cpp:258
+#, kde-format
+msgid "Games Count"
+msgstr "Öyinlar soni"
+
+#: kexthighscore_internal.cpp:265
+#, kde-format
+msgid "Comment"
+msgstr "Izoh"
+
+#: kexthighscore_internal.cpp:587
+msgid "Undefined error."
+msgstr "Aniqlanmagan xato."
+
+#: kexthighscore_internal.cpp:588
+msgid "Missing argument(s)."
+msgstr "Argument(lar) yetişmayapti."
+
+#: kexthighscore_internal.cpp:589
+msgid "Invalid argument(s)."
+msgstr "Yaroqsiz argument(lar)."
+
+#: kexthighscore_internal.cpp:591
+msgid "Unable to connect to MySQL server."
+msgstr "MySQL serveriga ulanib bölmadi."
+
+#: kexthighscore_internal.cpp:592
+msgid "Unable to select database."
+msgstr "Maʼlumotlar bazasini tanlab bölmadi."
+
+#: kexthighscore_internal.cpp:593
+msgid "Error on database query."
+msgstr "Maʼlumotlar bazasi sörövida xatolik."
+
+#: kexthighscore_internal.cpp:594
+msgid "Error on database insert."
+msgstr "Maʼlumotlar bazasiga qöyişda xatolik."
+
+#: kexthighscore_internal.cpp:596
+msgid "Nickname already registered."
+msgstr "Taxallus allaqaçon röyxatdan ötgan."
+
+#: kexthighscore_internal.cpp:597
+msgid "Nickname not registered."
+msgstr "Taxallus röyxatdan ötmagan."
+
+#: kexthighscore_internal.cpp:598
+msgid "Invalid key."
+msgstr "Yaroqsiz kalit."
+
+#: kexthighscore_internal.cpp:599
+msgid "Invalid submit key."
+msgstr "Yaroqsiz yuboriş kaliti."
+
+#: kexthighscore_internal.cpp:601
+msgid "Invalid level."
+msgstr "Yaroqsiz daraja."
+
+#: kexthighscore_internal.cpp:602
+msgid "Invalid score."
+msgstr "Yaroqsiz hisob."
+
+#: kexthighscore_internal.cpp:606
+msgid "Unable to contact world-wide highscore server"
+msgstr "Umumjahon rekordlar serveri bilan boğlanib bölmadi"
+
+#: kexthighscore_internal.cpp:616
+#, kde-format
+msgid "Unable to open temporary file."
+msgstr "Vaqtinçalik faylni oçib bölmadi."
+
+#: kexthighscore_internal.cpp:625
+#, kde-format
+msgid "Server URL: %1"
+msgstr "Server URL manzili: %1"
+
+#: kexthighscore_internal.cpp:647
+#, kde-format
+msgctxt "@title:window"
+msgid "Message from World-Wide High Scores Server"
+msgstr "Umumjahon rekordlar serveridan xabar"
+
+#: kexthighscore_internal.cpp:653
+#, kde-format
+msgid "Invalid answer from world-wide highscores server."
+msgstr "Umumjahon rekordlar serveridan notöğri javob."
+
+#: kexthighscore_internal.cpp:654
+#, kde-format
+msgid "Raw message: %1"
+msgstr "Xom xabar: %1"
+
+#: kexthighscore_internal.cpp:666
+#, kde-format
+msgid "Invalid answer from world-wide highscores server (missing item: %1)."
+msgstr ""
+"Umumjahon rekordlar serveridan notöğri javob (yetişmayotgan element: %1)."
+
+#: kexthighscore_tab.cpp:32
+#, kde-format
+msgid "all"
+msgstr "barçasi"
+
+#: kexthighscore_tab.cpp:61
+#, kde-format
+msgid "Select player:"
+msgstr "Öyinçini tanlang:"
+
+#: kexthighscore_tab.cpp:97
+msgid "Total:"
+msgstr "Jami:"
+
+#: kexthighscore_tab.cpp:97
+msgid "Won:"
+msgstr "Yutilgan:"
+
+#: kexthighscore_tab.cpp:97
+msgid "Lost:"
+msgstr "Yutqazilgan:"
+
+#: kexthighscore_tab.cpp:98
+msgid "Draw:"
+msgstr "Durang:"
+
+#: kexthighscore_tab.cpp:101
+msgid "Current:"
+msgstr "Joriy:"
+
+#: kexthighscore_tab.cpp:101
+msgid "Max won:"
+msgstr "Maks. yutilgan:"
+
+#: kexthighscore_tab.cpp:101
+msgid "Max lost:"
+msgstr "Maks. yutqazilgan:"
+
+#: kexthighscore_tab.cpp:116
+#, kde-format
+msgctxt "@title:group"
+msgid "Game Counts"
+msgstr "Öyinlar soni"
+
+#: kexthighscore_tab.cpp:129
+#, kde-format
+msgctxt "@title:group"
+msgid "Trends"
+msgstr "Tendensiyalar"
+
+#: kexthighscore_tab.cpp:217
+#, kde-format
+msgctxt "@title:column"
+msgid "From"
+msgstr "Qayerdan"
+
+#: kexthighscore_tab.cpp:218
+#, kde-format
+msgctxt "@title:column"
+msgid "To"
+msgstr "Qayerga"
+
+#: kexthighscore_tab.cpp:219
+#, kde-format
+msgctxt "@title:column"
+msgid "Count"
+msgstr "Soni"
+
+#: kexthighscore_tab.cpp:220
+#, kde-format
+msgctxt "@title:column"
+msgid "Percent"
+msgstr "Foiz"
+
+#. i18n: ectx: label, entry (AnimationSpeed), group (Game)
+#: kreversi.kcfg:9
+#, kde-format
+msgid "The speed of the animations."
+msgstr "Animatsiyalar tezligi."
+
+#. i18n: ectx: label, entry (CompetitiveGameChoice), group (Game)
+#: kreversi.kcfg:18
+#, kde-format
+msgid "Whether to play competitively in contrast to casually."
+msgstr "Oddiy öyindan farqli ölaroq raqobatbardoş öynaş yoki öynamaslik."
+
+#. i18n: ectx: label, entry (UseColoredChips), group (Game)
+#: kreversi.kcfg:22
+#, kde-format
+msgid "Whether to use colored chips instead of black and white ones."
+msgstr ""
+"Qora va oq fişkalar örniga rangli fişkalardan foydalaniş yoki foydalanmaslik."
+
+#. i18n: ectx: Menu (view)
+#: kreversiui.rc:13
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (settings)
+#: kreversiui.rc:18
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kreversiui.rc:25
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: kreversiview.cpp:261
+#, kde-format
+msgid "Red can not perform any move. It is blue turn again."
+msgstr "Qizil heç qanday yuriş qila olmaydi. Yana kökning navbati."
+
+#: kreversiview.cpp:262
+#, kde-format
+msgid "White can not perform any move. It is black turn again."
+msgstr "Oq heç qanday yuriş qila olmaydi. Yana qoraning navbati."
+
+#: kreversiview.cpp:271
+#, kde-format
+msgid "Blue can not perform any move. It is red turn again."
+msgstr "Kök heç qanday yuriş qila olmaydi. Yana qizilning navbati."
+
+#: kreversiview.cpp:272
+#, kde-format
+msgid "Black can not perform any move. It is white turn again."
+msgstr "Qora heç qanday yuriş qila olmaydi. Yana oqning navbati."
+
+#: main.cpp:43
+#, kde-format
+msgid "KReversi"
+msgstr "KReversi"
+
+#: main.cpp:45
+#, kde-format
+msgid "KDE Reversi Board Game"
+msgstr "KDE Reversi stol öyini"
+
+#: main.cpp:47
+#, kde-format
+msgid ""
+"(c) 1997-2000, Mario Weilguni\n"
+"(c) 2004-2006, Inge Wallin\n"
+"(c) 2006, Dmitry Suzdalev"
+msgstr ""
+"(c) 1997-2000, Mario Weilguni\n"
+"(c) 2004-2006, Inge Wallin\n"
+"(c) 2006, Dmitry Suzdalev"
+
+#: main.cpp:50
+#, kde-format
+msgid "Mario Weilguni"
+msgstr "Mario Weilguni"
+
+#: main.cpp:50 main.cpp:51
+#, kde-format
+msgid "Original author"
+msgstr "Asl muallif"
+
+#: main.cpp:51
+#, kde-format
+msgid "Inge Wallin"
+msgstr "Inge Wallin"
+
+#: main.cpp:52
+#, kde-format
+msgid "Dmitry Suzdalev"
+msgstr "Dmitry Suzdalev"
+
+#: main.cpp:52
+#, kde-format
+msgid "Game rewrite for KDE4. Current maintainer."
+msgstr "Öyinni KDE4 uçun qayta yoziş. Joriy qöllab-quvvatlovçi."
+
+#: main.cpp:53
+#, kde-format
+msgid "Simon Hürlimann"
+msgstr "Simon Hürlimann"
+
+#: main.cpp:53
+#, kde-format
+msgid "Action refactoring"
+msgstr "Amallarni refaktoring qiliş"
+
+#: main.cpp:54
+#, kde-format
+msgid "Mats Luthman"
+msgstr "Mats Luthman"
+
+#: main.cpp:54
+#, kde-format
+msgid "Game engine, ported from his JAVA applet."
+msgstr "Öyin dvigateli, uning JAVA apletidan port qilingan."
+
+#: main.cpp:55
+#, kde-format
+msgid "Arne Klaassen"
+msgstr "Arne Klaassen"
+
+#: main.cpp:55
+#, kde-format
+msgid "Original raytraced chips."
+msgstr "Asl reytrasingli fişkalar."
+
+#: main.cpp:56
+#, kde-format
+msgid "Mauricio Piacentini"
+msgstr "Mauricio Piacentini"
+
+#: main.cpp:56
+#, kde-format
+msgid "Vector chips and background for KDE4."
+msgstr "KDE4 uçun vektorli fişkalar va orqa fon."
+
+#: main.cpp:57
+#, kde-format
+msgid "Brian Croom"
+msgstr "Brian Croom"
+
+#: main.cpp:57
+#, kde-format
+msgid "Port rendering code to KGameRenderer"
+msgstr "Renderlaş kodini KGameRenderer ga port qiliş"
+
+#: main.cpp:58
+#, kde-format
+msgid "Denis Kuplyakov"
+msgstr "Denis Kuplyakov"
+
+#: main.cpp:58
+#, kde-format
+msgid "Port rendering code to QML, redesign and a lot of improvements"
+msgstr "Renderlaş kodini QML ga port qiliş, qayta dizayn va köplab yaxşilaşlar"
+
+#: main.cpp:66
+#, kde-format
+msgid "Start with demo game playing"
+msgstr "Namoyiş öyinini öynaş bilan boşlaş"
+
+#: mainwindow.cpp:49
+#, kde-format
+msgid "Press start game!"
+msgstr "Öyinni boşlaşni bosing!"
+
+#: mainwindow.cpp:64
+#, kde-format
+msgctxt "@title:window"
+msgid "Move History"
+msgstr "Yurişlar tarixi"
+
+#: mainwindow.cpp:111
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Last Move"
+msgstr "Oxirgi yurişni körsatiş"
+
+#: mainwindow.cpp:116
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Legal Moves"
+msgstr "Ruxsat etilgan yurişlarni körsatiş"
+
+#: mainwindow.cpp:121
+#, kde-format
+msgctxt "@title:menu"
+msgid "Animation Speed"
+msgstr "Animatsiya tezligi"
+
+#: mainwindow.cpp:125
+#, kde-format
+msgctxt "@item:inmenu animation speed"
+msgid "Slow"
+msgstr "Sekin"
+
+#: mainwindow.cpp:126
+#, kde-format
+msgctxt "@item:inmenu animation speed"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: mainwindow.cpp:127
+#, kde-format
+msgctxt "@item:inmenu animation speed"
+msgid "Fast"
+msgstr "Tez"
+
+#: mainwindow.cpp:133
+#, kde-format
+msgctxt "@option:check"
+msgid "Use Colored Chips"
+msgstr "Rangli fişkalardan foydalaniş"
+
+#: mainwindow.cpp:141
+#, kde-format
+msgctxt "@action"
+msgid "Show Move History"
+msgstr "Yurişlar tarixini körsatiş"
+
+#: mainwindow.cpp:219 mainwindow.cpp:234 mainwindow.cpp:247 mainwindow.cpp:255
+#, kde-format
+msgid "Game is drawn!"
+msgstr "Öyin durang bilan tugadi!"
+
+#: mainwindow.cpp:222 mainwindow.cpp:237
+#, kde-format
+msgid "You win!"
+msgstr "Siz yutdingiz!"
+
+#: mainwindow.cpp:225 mainwindow.cpp:240
+#, kde-format
+msgid "You have lost!"
+msgstr "Siz yutqazdingiz!"
+
+#: mainwindow.cpp:249 mainwindow.cpp:251 mainwindow.cpp:257 mainwindow.cpp:259
+#, kde-format
+msgid "%1 has won!"
+msgstr "%1 yutdi!"
+
+#: mainwindow.cpp:265 mainwindow.cpp:266 mainwindow.cpp:268 mainwindow.cpp:269
+#, kde-format
+msgid ""
+"\n"
+"%1: %2"
+msgstr ""
+"\n"
+"%1: %2"
+
+#: mainwindow.cpp:272
+#, kde-format
+msgctxt "@title:window"
+msgid "Game Over"
+msgstr "Öyin tugadi"
+
+#: mainwindow.cpp:339
+#, kde-format
+msgid "GAME OVER"
+msgstr "ÖYIN TUGADI"
+
+#: mainwindow.cpp:344 mainwindow.cpp:345 mainwindow.cpp:351 mainwindow.cpp:352
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: mainwindow.cpp:348
+#, kde-format
+msgid "%1 turn"
+msgstr "%1-navbat"
+
+#: mainwindow.cpp:355
+#, kde-format
+msgid "%1's turn"
+msgstr "%1 ning navbati"
+
+#: mainwindow.cpp:365 startgamedialog.cpp:155 startgamedialog.cpp:169
+#, kde-format
+msgid "Computer"
+msgstr "Kompyuter"
+
+#: startgamedialog.cpp:26
+#, kde-format
+msgctxt "@title:window"
+msgid "New game"
+msgstr "Yangi öyin"
+
+#: startgamedialog.cpp:36
+#, kde-format
+msgctxt "@action:button"
+msgid "Start Game"
+msgstr "Öyinni boşlaş"
+
+#: startgamedialog.cpp:37
+#, kde-format
+msgid "Let's start playing!"
+msgstr "Qani, öynaşni boşlaymiz!"
+
+#: startgamedialog.cpp:38
+#, kde-format
+msgctxt "@action:button"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: startgamedialog.cpp:39
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Quit KReversi"
+msgstr "KReversi dan çiqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: startgamedialog.ui:79 startgamedialog.ui:201
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: startgamedialog.ui:96 startgamedialog.ui:218
+#, kde-format
+msgid "Skill level:"
+msgstr "Mahorat darajasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: startgamedialog.ui:124
+#, kde-format
+msgid "VS"
+msgstr "QARŞI"

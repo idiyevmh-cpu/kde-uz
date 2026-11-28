@@ -1,0 +1,107 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-setup._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-22 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: files/plasma-setup.desktop.in:9 src/auth/org.kde.plasmasetup.actions:8
+msgctxt "Name"
+msgid "Plasma Setup"
+msgstr "Plasma sozlamalari"
+
+#: files/plasma-setup.desktop.in:50
+msgctxt "Comment"
+msgid "Run the initial system setup for KDE"
+msgstr "KDE uçun dastlabki tizim sozlaşini işga tuşiriş"
+
+#: src/auth/org.kde.plasmasetup.actions:53
+msgctxt "Name"
+msgid "Create User"
+msgstr "Foydalanuvçi yaratiş"
+
+#: src/auth/org.kde.plasmasetup.actions:94
+msgctxt "Description"
+msgid "Create the initial user account"
+msgstr "Dastlabki foydalanuvçi hisobini yaratiş"
+
+#: src/auth/org.kde.plasmasetup.actions:137
+msgctxt "Name"
+msgid "Create Completion Flag File"
+msgstr "Sozlaş yakunlanganligi belgisi faylini yaratiş"
+
+#: src/auth/org.kde.plasmasetup.actions:176
+msgctxt "Description"
+msgid "Write the /etc/plasma-setup-done marker to prevent rerunning setup"
+msgstr "Sozlaş qayta işga tuşmasligi uçun /etc/plasma-setup-done belgisini yoziş"
+
+#: src/auth/org.kde.plasmasetup.actions:218
+msgctxt "Name"
+msgid "Create New User Autostart Hook"
+msgstr "Yangi foydalanuvçi avto-işga tuşiriş xizmatini yaratiş"
+
+#: src/auth/org.kde.plasmasetup.actions:258
+msgctxt "Description"
+msgid "Create an autostart hook for the newly created user"
+msgstr "Yangi yaratilgan foydalanuvçi uçun avtomatik işga tuşiriş qoidasini yaratiş"
+
+#: src/auth/org.kde.plasmasetup.actions:301
+msgctxt "Name"
+msgid "Remove Autologin"
+msgstr "Avtomatik kirişni olib taşlaş"
+
+#: src/auth/org.kde.plasmasetup.actions:341
+msgctxt "Description"
+msgid "Remove Display Manager autologin configuration"
+msgstr "Displey menejerining avtomatik kiriş sozlamalarini olib taşlaş"
+
+#: src/auth/org.kde.plasmasetup.actions:383
+msgctxt "Name"
+msgid "Set New User Global Theme"
+msgstr "Yangi foydalanuvçi global mavzusini örnatiş"
+
+#: src/auth/org.kde.plasmasetup.actions:423
+msgctxt "Description"
+msgid "Set the global theme for the new user"
+msgstr "Yangi foydalanuvçi uçun global mavzuni belgilaş"
+
+#: src/auth/org.kde.plasmasetup.actions:466
+msgctxt "Name"
+msgid "Set New User Display Scaling"
+msgstr "Yangi foydalanuvçi displey masştabini örnatiş"
+
+#: src/auth/org.kde.plasmasetup.actions:506
+msgctxt "Description"
+msgid "Set display scaling for the new user"
+msgstr "Yangi foydalanuvçi uçun displey masştabini belgilaş"
+
+#: src/auth/org.kde.plasmasetup.actions:548
+msgctxt "Name"
+msgid "Set New User Home Directory Ownership"
+msgstr "Yangi foydalanuvçi uy jildi egaligini belgilaş"
+
+#: src/auth/org.kde.plasmasetup.actions:588
+msgctxt "Description"
+msgid "Set ownership of the new users home directory to the newly created user"
+msgstr "Yangi yaratilgan foydalanuvçiga uning uy jildi egalik huquqini biriktiriş"
+
+#: src/auth/org.kde.plasmasetup.actions:630
+msgctxt "Name"
+msgid "Set New User Temporary Autologin"
+msgstr "Yangi foydalanuvçi vaqtinçalik avtomatik kirişini sozlaş"
+
+#: src/auth/org.kde.plasmasetup.actions:669
+msgctxt "Description"
+msgid "Set display manager temporary autologin configuration for the newly created user"
+msgstr "Yangi foydalanuvçi uçun displey menejerida vaqtinçalik avtomatik kirişni sozlaş"

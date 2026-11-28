@@ -1,0 +1,778 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kblackbox\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kbblevelconfigurationwidget.cpp:31
+#, kde-format
+msgctxt "@item:valuesuffix to a number between 1 and 99"
+msgid " ball"
+msgid_plural " balls"
+msgstr[0] " şar"
+msgstr[1] " şar"
+
+#: kbblevelconfigurationwidget.cpp:40
+#, kde-format
+msgctxt "@item:valuesuffix to a number between 2 and 30"
+msgid " column"
+msgid_plural " columns"
+msgstr[0] " ustun"
+msgstr[1] " ustun"
+
+#: kbblevelconfigurationwidget.cpp:49
+#, kde-format
+msgctxt "@item:valuesuffix to a number between 2 and 30"
+msgid " row"
+msgid_plural " rows"
+msgstr[0] " qator"
+msgstr[1] " qator"
+
+#: kbbmainwindow.cpp:67
+#, kde-format
+msgctxt "Difficulty level title"
+msgid "Configurable"
+msgstr "Sozlanadigan"
+
+#: kbbmainwindow.cpp:77
+#, kde-format
+msgctxt "@action"
+msgid "Start Tutorial"
+msgstr "Öquv qöllanmasini boşlaş"
+
+#: kbbmainwindow.cpp:79
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start tutorial"
+msgstr "Öquv qöllanmasini boşlaş"
+
+#: kbbmainwindow.cpp:80
+#, kde-format
+msgid ""
+"<qt>The <b>tutorial</b> is a fast, user friendly and interactive way to learn "
+"the rules of the game. Start it if you do not know them!</qt>"
+msgstr ""
+"<qt><b>Öquv qöllanmasi</b> öyin qoidalarini örganişning tez, qulay va interakt"
+"iv usulidir. Agar ularni bilmasangiz, uni boşlang!</qt>"
+
+#: kbbmainwindow.cpp:84
+#, kde-format
+msgctxt "@action"
+msgid "New Sandbox Game"
+msgstr "Yangi sinov öyini"
+
+#: kbbmainwindow.cpp:85
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start a new sandbox game"
+msgstr "Yangi sinov öyinini boşlaş"
+
+#: kbbmainwindow.cpp:86
+#, kde-format
+msgid ""
+"<qt><p>In a <b>sandbox game</b>, the solution is displayed at the beginning of"
+" the game. This is useful to understand the game principles.</p><p>However: af"
+"ter a while, it is not really fun and you should try to start a real game!</p>"
+"</qt>"
+msgstr ""
+"<qt><p><b>Sinov öyinida</b> yeçim öyin boşida körsatiladi. Bu öyin tamoyillari"
+"ni tuşuniş uçun foydalidir.</p><p>Biroq, bir muddat ötgaç bu unçalik qiziq böl"
+"maydi va haqiqiy öyin boşlaşga urinib körişingiz kerak!</p></qt>"
+
+#: kbbmainwindow.cpp:92
+#, kde-format
+msgctxt ""
+"@action the last action of a game to check the result, when the user is done"
+msgid "Done!"
+msgstr "Tayyor!"
+
+#: kbbmainwindow.cpp:93
+#, kde-format
+msgid ""
+"<qt><ul><li>First, you have to place all the balls on the black box. To guess "
+"the correct positions of the balls and see how they interact with laser beams,"
+" you should use the lasers that are positioned around the black box.</li><li><"
+"b>When you think you are done</b>, you should click here.</li></ul><p>Note tha"
+"t it is only possible to click here if you have placed the correct number of b"
+"alls.</p></qt>"
+msgstr ""
+"<qt><ul><li>Avval barça şarlarni qora qutiga joylaştirişingiz kerak. Şarlarnin"
+"g töğri joylaşuvini topiş va ular lazer nurlari bilan qanday özaro taʼsirlaşiş"
+"ini köriş uçun qora quti atrofida joylaşgan lazerlardan foydalanişingiz kerak."
+"</li><li><b>Tugatdim deb hisoblasangiz</b>, şu yerni bosing.</li></ul><p>Eʼtib"
+"or bering, bu yerni faqat töğri sondagi şarlarni joylaştirgan bölşangizgina bo"
+"siș mumkin.</p></qt>"
+
+#: kbbmainwindow.cpp:97
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Give up the game"
+msgstr "Öyindan voz keçiş"
+
+#: kbbmainwindow.cpp:98
+#, kde-format
+msgid ""
+"<qt><p>Choose \"<b>Solve</b>\" if you want to give up the current game. The so"
+"lution will be displayed.</p><p>If you placed all the balls and do not want to"
+" give up, choose \"Done!\".</p></qt>"
+msgstr ""
+"<qt><p>Agar joriy öyindan voz keçişni istasangiz, «<b>Yeçiş</b>»ni tanlang. Ye"
+"çim körsatiladi.</p><p>Agar barça şarlarni joylaştirgan bölsangiz va voz keçiş"
+"ni istamasangiz, «Tayyor!»ni tanlang.</p></qt>"
+
+#: kbbmainwindow.cpp:103
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Highlight under Mouse"
+msgstr "Siçqonça ostida ajratib körsatişni yoqiş"
+
+#: kbbmainwindow.cpp:143
+#, kde-format
+msgctxt "@action"
+msgid "Move Down"
+msgstr "Oynani joyidan köçiriş"
+
+#: kbbmainwindow.cpp:149
+#, kde-format
+msgctxt "@action"
+msgid "Move Up"
+msgstr "Yuqoriga köçiriş"
+
+#: kbbmainwindow.cpp:155
+#, kde-format
+msgctxt "@action"
+msgid "Move Left"
+msgstr "Çapga köçiriş"
+
+#: kbbmainwindow.cpp:161
+#, kde-format
+msgctxt "@action"
+msgid "Move Right"
+msgstr "Öngga köçiriş"
+
+#: kbbmainwindow.cpp:167
+#, kde-format
+msgctxt "@action"
+msgid "Switch Ball or Shoot Laser"
+msgstr "Şarni almaştiriş yoki lazer otiş"
+
+#: kbbmainwindow.cpp:173
+#, kde-format
+msgctxt "@action"
+msgid "Switch Marker"
+msgstr "Belgini almaştiriş"
+
+#: kbbmainwindow.cpp:247
+#, kde-format
+msgctxt ""
+"The text may not be too wide. So please use some HTML-BR-tags to have somethin"
+"g more or less as wide as in english. Thanks!"
+msgid ""
+"Note: You can change<br />the parameters of<br />custom games in the<br />Sett"
+"ings dialog."
+msgstr ""
+"Eslatma: Maxsus öyinlar<br />parametrlarini<br />Sozlamalar oynasida<br />özga"
+"rtirişingiz mumkin."
+
+#: kbbmainwindow.cpp:280
+#, kde-format
+msgid "First, you need to remove 1 ball from the black box."
+msgid_plural "First, you need to remove %1 balls from the black box."
+msgstr[0] "Avval qora qutidan 1 ta şarni olib taşlaşingiz kerak."
+msgstr[1] "Avval qora qutidan %1 ta şarni olib taşlaşingiz kerak."
+
+#: kbbmainwindow.cpp:282
+#, kde-format
+msgid "To check if you successfully guessed the ball positions, click here!"
+msgstr ""
+"Şarlar joylaşuvini muvaffaqiyatli topganingizni tekşiriş uçun şu yerni bosing!"
+
+#: kbbmainwindow.cpp:284
+#, kde-format
+msgid "You need to place 1 more ball on the black box."
+msgid_plural "You need to place %1 more balls on the black box."
+msgstr[0] "Qora qutiga yana 1 ta şar qöyişingiz kerak."
+msgstr[1] "Qora qutiga yana %1 ta şar qöyişingiz kerak."
+
+#: kbbmainwindow.cpp:288
+#, kde-format
+msgid "Game over."
+msgstr "Öyin tugadi."
+
+#: kbbmainwindow.cpp:290
+#, kde-format
+msgid "Game paused."
+msgstr "Öyin pauza qilindi."
+
+#: kbbmainwindow.cpp:329
+#, kde-format
+msgid ""
+"Clicking on \"Done!\" is the normal way to check the positions of the balls at"
+" the end of the game. However, it is not possible in the tutorial to end the g"
+"ame before you reached the last step.\n"
+"Please first finish the tutorial."
+msgstr ""
+"«Tayyor!» tugmasini bosiș öyin oxirida şarlar joylaşuvini tekşirişning odatiy "
+"usulidir. Biroq, öquv qöllanmasida oxirgi bosqiçga yetmasdan turib öyinni tuga"
+"tiş mumkin emas.\n"
+"Iltimos, avval öquv qöllanmasini tugating."
+
+#: kbbmainwindow.cpp:329
+#, kde-format
+msgctxt "@title:window"
+msgid "Check Positions"
+msgstr "Joylaşuvni tekşiriş"
+
+#: kbbmainwindow.cpp:336
+#, kde-format
+msgctxt ""
+"The text may not be too wide. So please use some HTML-BR-tags to have somethin"
+"g more or less as wide as in english. Thanks!"
+msgid "Your final score is: %1.<br />You did really well!"
+msgstr "Yakuniy hisobingiz: %1.<br />Juda yaxşi öynadingiz!"
+
+#: kbbmainwindow.cpp:338
+#, kde-format
+msgctxt ""
+"The text may not be too wide. So please use some HTML-BR-tags to have somethin"
+"g more or less as wide as in english. Thanks!"
+msgid "But it does not count<br />because <b>it is the sandbox!</b>"
+msgstr "Lekin bu hisobga olinmaydi,<br />çunki <b>bu sinov öyini!</b>"
+
+#: kbbmainwindow.cpp:340
+#, kde-format
+msgctxt ""
+"The text may not be too wide. So please use some HTML-BR-tags to have somethin"
+"g more or less as wide as in english. Thanks!"
+msgid "Your final score is: %1.<br />I guess you need more practice."
+msgstr "Yakuniy hisobingiz: %1.<br />Menimça, sizga köproq maşq kerak."
+
+#: kbbmainwindow.cpp:369
+#, kde-format
+msgid "Game paused.<br />Press \"%1\" to resume."
+msgstr "Öyin pauza qilindi.<br />Davom ettiriş uçun «%1» tugmasini bosing."
+
+#: kbbmainwindow.cpp:391
+#, kde-format
+msgid ""
+"Do you want to cancel the current custom game and start a new one with the new"
+" parameters?"
+msgstr ""
+"Joriy maxsus öyinni bekor qilib, yangi parametrlar bilan yangisini boşlaşni xo"
+"hlaysizmi?"
+
+#: kbbmainwindow.cpp:392 kbbmainwindow.cpp:481
+#, kde-format
+msgctxt "@action:button"
+msgid "Start New Game"
+msgstr "Yangi öyin boşlaş"
+
+#: kbbmainwindow.cpp:408
+#, kde-format
+msgctxt "@title:tab"
+msgid "Custom Game"
+msgstr "Maxsus öyin"
+
+#: kbbmainwindow.cpp:427
+#, kde-format
+msgid "Sorry, you may not give up during the tutorial."
+msgstr "Keçirasiz, öquv qöllanmasi vaqtida voz keça olmaysiz."
+
+#: kbbmainwindow.cpp:427
+#, kde-format
+msgctxt "@title:window"
+msgid "Solve"
+msgstr "Yeçiş"
+
+#: kbbmainwindow.cpp:430
+#, kde-format
+msgid ""
+"You placed all the balls. Great!\n"
+"You should now click on \"Done!\" to end the game and check if you guessed cor"
+"rectly.\n"
+"So, do you really want to give up this game?"
+msgstr ""
+"Barça şarlarni joylaștirdingiz. Ajoyib!\n"
+"Endi öyinni tugatiş va töğri topganingizni tekşiriş uçun «Tayyor!»ni bosișingi"
+"z kerak.\n"
+"Xoş, haqiqatan ham bu öyindan voz keçişni xohlaysizmi?"
+
+#: kbbmainwindow.cpp:430 kbbmainwindow.cpp:432
+#, kde-format
+msgctxt "@action:button"
+msgid "Give Up"
+msgstr "Taslim böliş"
+
+#: kbbmainwindow.cpp:432
+#, kde-format
+msgid "You should place %1 ball!\n"
+msgid_plural "You should place %1 balls!\n"
+msgstr[0] "%1 ta şar qöyişingiz kerak!\n"
+msgstr[1] "%1 ta şar qöyişingiz kerak!\n"
+
+#: kbbmainwindow.cpp:432
+#, kde-format
+msgid "You have placed %1.\n"
+msgid_plural "You have placed %1.\n"
+msgstr[0] "Siz %1 qöydingiz.\n"
+msgstr[1] "Siz %1 qöydingiz.\n"
+
+#: kbbmainwindow.cpp:432
+#, kde-format
+msgid "Do you really want to give up this game?"
+msgstr "Haqiqatan ham bu öyindan voz keçişni xohlaysizmi?"
+
+#: kbbmainwindow.cpp:442
+#, kde-format
+msgctxt ""
+"The text may not be too wide. So please use some HTML-BR-tags to have somethin"
+"g more or less as wide as in english. Thanks!"
+msgid ""
+"Note: In the sandbox mode,<br />the solution is already displayed.<br />Have f"
+"un!"
+msgstr ""
+"Eslatma: Sinov rejimida<br />yeçim allaqaçon körsatilgan.<br />Maroqli hordiq!"
+
+#: kbbmainwindow.cpp:481
+#, kde-format
+msgid "This will be the end of the current game!"
+msgstr "Bu joriy öyinning yakuni böladi!"
+
+#: kbbscalablegraphicwidget.cpp:100
+#, kde-format
+msgid "Score"
+msgstr "Hisob"
+
+#: kbbscalablegraphicwidget.cpp:101
+#, kde-format
+msgid ""
+"<qt><p>This is <b>your score</b>. You should try to get the lowest possible.</"
+"p><p>The score increases:<ul><li>with time: <b>1 point</b> per second.</li><li"
+">with the use of lasers:<ul><li><b>3 points</b> if the laser beam hits a ball "
+"or exits at the entry point,</li><li><b>9 points</b> if it exits at another en"
+"try point.</li></ul></li></ul></p><p>Your score is set to <b>999</b> at the en"
+"d of the game if you make a mistake.</p></qt>"
+msgstr ""
+"<qt><p>Bu <b>sizning hisobingiz</b>. Iloji boriça eng past ball toplaşga harak"
+"at qilişingiz kerak.</p><p>Hisob quyidagilar bilan ortadi:<ul><li>vaqt bilan: "
+"har soniyada <b>1 oçko</b>.</li><li>lazerlardan foydalanganda:<ul><li>agar laz"
+"er nuri şarga tegsa yoki kiriş nuqtasidan çiqsa <b>3 oçko</b>,</li><li>agar bo"
+"şqa kiriş nuqtasidan çiqsa <b>9 oçko</b>.</li></ul></li></ul></p><p>Agar xatog"
+"a yöl qöysangiz, öyin oxirida hisobingiz <b>999</b> ga örnatiladi.</p></qt>"
+
+#: kbbscalablegraphicwidget.cpp:104
+#, kde-format
+msgid ""
+"<qt><p>This is the <b>main game area</b>.</p><ul><li>The <b>black box</b> is i"
+"n the center.</li><li>On the left, there are the <b>balls</b> you have to plac"
+"e over the black box.</li><li>Around the black box, there are <b>lasers</b> th"
+"at are replaced with <b>interaction information</b> if you use them.</li></ul>"
+"</qt>"
+msgstr ""
+"<qt><p>Bu <b>asosiy öyin maydoni</b>.</p><ul><li>Markazda <b>qora quti</b> joy"
+"laşgan.</li><li>Çap tomonda qora quti ustiga joylaştirişingiz kerak bölgan <b>"
+"şarlar</b> bor.</li><li>Qora quti atrofida <b>lazerlar</b> mavjud bölib, ulard"
+"an foydalansangiz <b>özaro taʼsir maʼlumotlari</b> bilan almaştiriladi.</li></"
+"ul></qt>"
+
+#: kbbtutorial.cpp:36
+#, kde-format
+msgctxt "@title:group"
+msgid "Tutorial"
+msgstr "Öquv qöllanmasi"
+
+#: kbbtutorial.cpp:53
+#, kde-format
+msgid "Displays the progress of the tutorial."
+msgstr "Öquv qöllanmasi jarayonini körsatadi."
+
+#: kbbtutorial.cpp:75
+#, kde-format
+msgid "Describes what you should do to reach the next tutorial step."
+msgstr ""
+"Öquv qöllanmasining keyingi bosqiçiga ötiş uçun nima qilişingiz kerakligini ta"
+"svirlaydi."
+
+#: kbbtutorial.cpp:84
+#, kde-format
+msgctxt "@action:button Previous tutorial step"
+msgid "&Previous"
+msgstr "&Oldingi"
+
+#: kbbtutorial.cpp:85
+#, kde-format
+msgid "Go back to the previous tutorial step."
+msgstr "Öquv qöllanmasining oldingi bosqiçiga qaytiş."
+
+#: kbbtutorial.cpp:88
+#, kde-format
+msgctxt "@action:button Next tutorial step"
+msgid "&Next"
+msgstr "&Keyingi"
+
+#: kbbtutorial.cpp:89
+#, kde-format
+msgid "Go to the next tutorial step."
+msgstr "Öquv qöllanmasining keyingi bosqiçiga ötiş."
+
+#: kbbtutorial.cpp:151
+#, kde-format
+msgid "Welcome!"
+msgstr "Xuş kelibsiz!"
+
+#: kbbtutorial.cpp:151
+#, kde-format
+msgid ""
+"This tutorial will teach you how to play KBlackBox, using a simple example.<br"
+" /><br />We are playing with a square black box of 6 columns and 6 rows. It ha"
+"s 3 balls <b>hidden</b> inside it and 24 laser probes around it.<br /><br />Th"
+"e goal is to <b>find the positions of the balls.</b>"
+msgstr ""
+"Uşbu öquv qöllanmasi oddiy misol yordamida sizga KBlackBox öynaşni örgatadi.<b"
+"r /><br />Biz 6 ustun va 6 qatordan iborat kvadrat qora quti bilan öynayapmiz."
+" Uning içida 3 ta şar <b>yaşirilgan</b> va atrofida 24 ta lazer zondi mavjud.<"
+"br /><br />Maqsad — <b>şarlarning joylaşuvini topiş.</b>"
+
+#: kbbtutorial.cpp:151
+#, kde-format
+msgid "Click on \"Next\""
+msgstr "«Keyingi» tugmasini bosing"
+
+#: kbbtutorial.cpp:156
+#, kde-format
+msgid "Black box principles"
+msgstr "Qora quti tamoyillari"
+
+#: kbbtutorial.cpp:156
+#, kde-format
+msgid ""
+"The balls are not visible, but we can shoot laser beams into the box at differ"
+"ent entry points and observe if the laser beams leave the box, and if they do,"
+" where they come out.<br /><br />The laser beams interact with the balls in va"
+"rious ways."
+msgstr ""
+"Şarlar körinmaydi, lekin biz turli kiriş nuqtalaridan qutiga lazer nurlarini o"
+"tişimiz va lazer nurlari qutidan çiqiş-çiqmasligini, agar çiqsa, qayerdan çiqi"
+"şini kuzatişimiz mumkin.<br /><br />Lazer nurlari şarlar bilan turli usullarda"
+" özaro taʼsir qiladi."
+
+#: kbbtutorial.cpp:156
+#, kde-format
+msgid "Please click on the marked laser to shoot a beam into the black box."
+msgstr "Qora qutiga nur otiş uçun belgilangan lazerni bosing."
+
+#: kbbtutorial.cpp:161
+#, kde-format
+msgid "No interaction"
+msgstr "Özaro taʼsir yöq"
+
+#: kbbtutorial.cpp:161
+#, kde-format
+msgid ""
+"If a laser beam does not interact with any ball in the black box, it comes out"
+" at the point opposite the entry point.<br /><br />Example: Suppose we have 3 "
+"balls in the box as shown. They will not affect laser beam \"1\".<br /><br />A"
+"s the game progresses, each pair of entry/exit points is marked with a differe"
+"nt number."
+msgstr ""
+"Agar lazer nuri qora qutidagi birorta ham şar bilan taʼsirlaşmasa, u kiriş nuq"
+"tasining qarama-qarşi tomonidagi nuqtadan çiqadi.<br /><br />Misol: Tasavvur q"
+"iling, qutida körsatilganidek 3 ta şar bor. Ular «1» lazer nuriga taʼsir qilma"
+"ydi.<br /><br />Öyin davomida kiriş/çiqiş nuqtalarining har bir juftligi boşqa"
+" raqam bilan belgilanadi."
+
+#: kbbtutorial.cpp:161
+#, kde-format
+msgid "Now shoot the marked laser to discover the first kind of interaction."
+msgstr ""
+"Endi özaro taʼsirning birinçi turini kaşf etiş uçun belgilangan lazerni oting."
+
+#: kbbtutorial.cpp:169
+#, kde-format
+msgid "Hit"
+msgstr "Tegiş"
+
+#: kbbtutorial.cpp:169
+#, kde-format
+msgid ""
+"A direct impact on a ball is called a \"<b>hit</b>\". A beam that hits a ball "
+"does <b>not</b> emerge from the black box.<br /><br />Example: The beam might "
+"have hit a ball at the position shown, but the exact position of the hit is no"
+"t certain: There are many other possibilities."
+msgstr ""
+"Şarga töğridan-töğri tegiş «<b>tegiş</b>» deb ataladi. Şarga tekkan nur qora q"
+"utidan <b>çiqmaydi</b>.<br /><br />Misol: Nur körsatilgan joydagi şarga tekkan"
+" bölişi mumkin, lekin tegişning aniq joyi aniq emas: boşqa köplab ehtimollar m"
+"avjud."
+
+#: kbbtutorial.cpp:169
+#, kde-format
+msgid "Shoot the marked laser to discover the second kind of interaction."
+msgstr ""
+"Özaro taʼsirning ikkinçi turini kaşf etiş uçun belgilangan lazerni oting."
+
+#: kbbtutorial.cpp:175
+#, kde-format
+msgid "Simple deflection"
+msgstr "Oddiy oğiş"
+
+#: kbbtutorial.cpp:175
+#, kde-format
+msgid ""
+"The interaction of a beam that does not actually hit a ball, but aims to one s"
+"ide of it, is called a \"<b>deflection</b>\". The angle of deflection of the b"
+"eam is always <b>90 degrees</b>.<br /><br />Example: The ball shown would defl"
+"ect beam \"2\" upward, as shown, but this is <b>not</b> the only possibility."
+msgstr ""
+"Aslida şarga tegmaydigan, balki uning bir tomoniga yönaltirilgan nurning özaro"
+" taʼsiri «<b>oğiş</b>» deb ataladi. Nurning oğiş burçagi har doim <b>90 daraja"
+"</b> böladi.<br /><br />Misol: Körsatilgan şar «2» nurini körsatilganidek yuqo"
+"riga oğdiradi, lekin bu yagona ehtimol <b>emas</b>."
+
+#: kbbtutorial.cpp:175
+#, kde-format
+msgid ""
+"Click on \"Next\" to see another combination of ball positions that deflects t"
+"he laser beam as shown."
+msgstr ""
+"Lazer nurini körsatilganidek oğdiradigan şar joylaşuvlarining boşqa kombinatsi"
+"yasini köriş uçun «Keyingi» tugmasini bosing."
+
+#: kbbtutorial.cpp:182
+#, kde-format
+msgid "Several deflections"
+msgstr "Bir neçta oğişlar"
+
+#: kbbtutorial.cpp:182
+#, kde-format
+msgid ""
+"As you can see, interactions in the black box can be quite complicated!<br />A"
+" laser beam entering and exiting at the positions \"2\" might have been deflec"
+"ted by this configuration of 3 balls."
+msgstr ""
+"Köringaningizdek, qora qutidagi özaro taʼsirlar juda murakkab bölişi mumkin!<b"
+"r />«2» joylaridan kirib çiquvçi lazer nuri 3 ta şarning uşbu konfiguratsiyasi"
+" tomonidan oğdirilgan bölişi mumkin."
+
+#: kbbtutorial.cpp:182
+#, kde-format
+msgid "Shoot the marked laser to discover another kind of result."
+msgstr "Boşqa turdagi natijani kaşf etiş uçun belgilangan lazerni oting."
+
+#: kbbtutorial.cpp:190
+#, kde-format
+msgid "Reflection"
+msgstr "Aks etiş"
+
+#: kbbtutorial.cpp:190
+#, kde-format
+msgid ""
+"If the laser beam leaves the black box <b>at the entry point</b>, it has been "
+"reflected backward inside the black box.<br /><br />Example: We have placed 2 "
+"balls for you in a configuration that would lead to such a reflection."
+msgstr ""
+"Agar lazer nuri qora qutidan <b>kiriş nuqtasida</b> çiqsa, u qora quti içida o"
+"rqaga aks etgan böladi.<br /><br />Misol: Siz uçun bunday aks etişga olib kela"
+"digan konfiguratsiyada 2 ta şarni joylaştirdik."
+
+#: kbbtutorial.cpp:190
+#, kde-format
+msgid "Shoot the marked laser to see another backward reflection case."
+msgstr ""
+"Orqaga aks etişning boşqa holatini köriş uçun belgilangan lazerni oting."
+
+#: kbbtutorial.cpp:197
+#, kde-format
+msgid "Special reflection"
+msgstr "Maxsus aks etiş"
+
+#: kbbtutorial.cpp:197
+#, kde-format
+msgid ""
+"If a ball is <b>at the edge of the box</b> (with no other ball nearby), a beam"
+" which is aimed into the black box directly beside it causes a backward reflec"
+"tion.<br /><br />Example: The configuration shown can cause a backward reflect"
+"ion."
+msgstr ""
+"Agar şar <b>qutining çetida</b> bölsa (yaqinida boşqa şar yöq bölsa), qora qut"
+"iga töğridan-töğri uning yonidan yönaltirilgan nur orqaga aks etişni keltirib "
+"çiqaradi.<br /><br />Misol: Körsatilgan konfiguratsiya orqaga aks etişga sabab"
+" bölişi mumkin."
+
+#: kbbtutorial.cpp:197
+#, kde-format
+msgid "Nearly done. Click on \"Next\"."
+msgstr "Deyarli tugadi. «Keyingi» tugmasini bosing."
+
+#: kbbtutorial.cpp:204
+#, kde-format
+msgid "Marker for \"free position\""
+msgstr "«Böş joy» belgisi"
+
+#: kbbtutorial.cpp:204
+#, kde-format
+msgid ""
+"We are sure there are no balls in the first 2 columns. If there were any, the "
+"beam entering at position \"1\" would hit a ball or be deflected by a ball in "
+"column 2. You can mark a \"free position\" with a right mouse click (see also "
+"keyboard shortcuts).<br /><br />Example: There are 12 markers in the first 2 c"
+"olumns."
+msgstr ""
+"Birinçi 2 ustunda şarlar yöqligiga aminmiz. Agar bölganida, «1» joyidan kirayo"
+"tgan nur şarga tegar yoki 2-ustundagi şar tomonidan oğdirilar edi. Siçqonçanin"
+"g öng tugmasini bosiș orqali «böş joy»ni belgilaşingiz mumkin (klaviatura yorl"
+"iqlariga ham qarang).<br /><br />Misol: Birinçi 2 ustunda 12 ta belgi bor."
+
+#: kbbtutorial.cpp:204 kbbtutorial.cpp:213
+#, kde-format
+msgid "Click on \"Next\"."
+msgstr "«Keyingi» tugmasini bosing."
+
+#: kbbtutorial.cpp:213
+#, kde-format
+msgid "Marking balls"
+msgstr "Şarlarni belgilaş"
+
+#: kbbtutorial.cpp:213
+#, kde-format
+msgid ""
+"When you have worked out where a ball is, please use the left mouse button to "
+"mark it. To remove a ball mark, use the left mouse button again. Last tip: If "
+"you are not sure about a position, you can use a right click on a ball to mark"
+" it as \"unsure\". (See also keyboard shortcuts.)<br /><br />Example: We marke"
+"d one position as sure, the other one as unsure."
+msgstr ""
+"Şar qayerda ekanligini aniqlaganingizdan söng, uni belgilaş uçun siçqonçaning "
+"çap tugmasidan foydalaning. Şar belgisini olib taşlaş uçun siçqonçaning çap tu"
+"gmasini yana bosing. Oxirgi maslahat: Agar joylaşuvga işonçingiz komil bölmasa"
+", uni «işonçsiz» deb belgilaş uçun şar ustiga öng tugmani bosişingiz mumkin. ("
+"Klaviatura yorliqlariga ham qarang.)<br /><br />Misol: Biz bir joyni aniq, ikk"
+"inçisini esa işonçsiz deb belgiladik."
+
+#: kbbtutorial.cpp:220
+#, kde-format
+msgid "Let us play!"
+msgstr "Qani, öynaymiz!"
+
+#: kbbtutorial.cpp:220
+#, kde-format
+msgid ""
+"<b>Congratulations!</b> You now know <b>all the rules</b> for KBlackBox.<br />"
+"<br /><b>You can start to play.</b> Try to finish this tutorial game by yourse"
+"lf!<br /><br />Tip: We have sent in enough beams to deduce the positions of th"
+"e 3 balls with certainty. Of course, you can use some more shots if needed."
+msgstr ""
+"<b>Tabriklaymiz!</b> Endi siz KBlackBox ning <b>barça qoidalarini</b> bilasiz."
+"<br /><br /><b>Öynaşni boşlaşingiz mumkin.</b> Uşbu öquv öyinini öziningiz tug"
+"atişga harakat qiling!<br /><br />Maslahat: Biz 3 ta şarning joylaşuvini aniq "
+"çiqariş uçun yetarliça nurlarni yubordik. Albatta, kerak bölsa yana bir neçta "
+"otişlardan foydalanişingiz mumkin."
+
+#: kbbtutorial.cpp:220
+#, kde-format
+msgid "Finish placing the balls and click on \"Done!\" when you are done!"
+msgstr ""
+"Şarlarni joylaştirişni tugating va tayyor bölganingizda «Tayyor!» tugmasini bo"
+"sing!"
+
+#. i18n: ectx: label, entry (theme), group (KBlackBox Setup)
+#: kblackbox.kcfg:9
+#, kde-format
+msgid ""
+"File of the current theme of the graphic elements. (SVGZ file with path and fi"
+"le extension)"
+msgstr ""
+"Grafik elementlarning joriy mavzusi fayli. (Yöl va fayl kengaytmasi bilan SVGZ"
+" fayli)"
+
+#. i18n: ectx: label, entry (balls), group (KBlackBox Setup)
+#: kblackbox.kcfg:13
+#, kde-format
+msgid "Number of balls for custom difficulty level"
+msgstr "Maxsus qiyinlik darajasi uçun şarlar soni"
+
+#. i18n: ectx: label, entry (columns), group (KBlackBox Setup)
+#: kblackbox.kcfg:17
+#, kde-format
+msgid "Number of columns of the board for custom difficulty level"
+msgstr "Maxsus qiyinlik darajasi uçun taxta ustunlari soni"
+
+#. i18n: ectx: label, entry (rows), group (KBlackBox Setup)
+#: kblackbox.kcfg:21
+#, kde-format
+msgid "Number of rows of the board for custom difficuty level"
+msgstr "Maxsus qiyinlik darajasi uçun taxta qatorlari soni"
+
+#: main.cpp:45
+#, kde-format
+msgid "KBlackBox"
+msgstr "KBlackBox"
+
+#: main.cpp:47
+#, kde-format
+msgid "Find the balls hidden in the black box by shooting laser beams!"
+msgstr ""
+"Lazer nurlarini otiş orqali qora quti içida yaşirilgan şarlarni toping!"
+
+#: main.cpp:49
+#, kde-format
+msgid ""
+"(c) 2007, Nicolas Roffet\n"
+"(c) 1999-2000, Robert Cimrman"
+msgstr ""
+"(c) 2007, Nicolas Roffet\n"
+"(c) 1999-2000, Robert Cimrman"
+
+#: main.cpp:52
+#, kde-format
+msgid "Nicolas Roffet"
+msgstr "Nicolas Roffet"
+
+#: main.cpp:52
+#, kde-format
+msgid "Developer of version 0.4."
+msgstr "0.4 versiyasi işlab çiqaruvçisi."
+
+#: main.cpp:53
+#, kde-format
+msgid "Robert Cimrman"
+msgstr "Robert Cimrman"
+
+#: main.cpp:53
+#, kde-format
+msgid "Original developer"
+msgstr "Asl işlab çiqaruvçi"
+
+#: main.cpp:54
+#, kde-format
+msgid "Johann Ollivier Lapeyre"
+msgstr "Johann Ollivier Lapeyre"
+
+#: main.cpp:54
+#, kde-format
+msgid "Artist"
+msgstr "Ijroçi"

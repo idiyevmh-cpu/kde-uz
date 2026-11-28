@@ -1,0 +1,134 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+White %1 - Oq %1
+White passed - Oq yurişni ötkazib yubordi
+Black %1 - Qora %1
+Black passed - Qora yurişni ötkazib yubordi
+White resigned - Oq taslim böldi
+Black resigned - Qora taslim böldi
+White %1 - Oq %1
+Black %1 - Qora %1
+Backend - Tizim
+Executable: - Bajariladigan fayl:
+Select the executable file to start the Go engine - Go dvigatelini işga tuşiriş uçun bajariladigan faylni tanlang
+Parameters: - Parametrlar:
+Add here the necessary parameters to start the Engine in GTP mode - Dvigatelni GTP rejimida işga tuşiriş uçun zarur parametrlarni şu yerga qöşing
+This is the resulting engine command which will be used by Kigo - Bu Kigo tomonidan işlatiladigan yakuniy dvigatel buyruğidir
+Indicates whether the Go engine works correctly - Go dvigateli töğri işlayotganini körsatadi
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'Sans Serif'; font-size:10pt; font-weight:400; font-style:normal;">\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Please select a Go engine that supports the <span style=" font-style:italic;">GnuGo Text Protocol (GTP)</span>. The indicator light turns green when the selected backend is working.</p></body></html> - <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'Sans Serif'; font-size:10pt; font-weight:400; font-style:normal;">\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;">Iltimos, <span style=" font-style:italic;">GnuGo Text Protocol (GTP)</span> ni qöllab-quvvatlaydigan Go dvigatelini tanlang. Tanlangan tizim işlayotganida indikator çiroği yaşıl rangga kiradi.</p></body></html>
+Appearance - Köriniş
+Display Board Labels - Taxta yorliqlarini körsatiş
+Hint Visibility Time: - Ipuçi köriniş vaqti:
+ Seconds -  soniya
+&Game - &Öyin
+&Move - &Yuriş
+&Settings - &Sozlamalar
+&Dockers - &Panellar
+Main Toolbar - Asosiy asboblar paneli
+Move Toolbar - Yuriş asboblar paneli
+Set up a new game… - Yangi öyin sozlanmoqda…
+Kigo Game Files (*.sgf) - Kigo öyin fayllari (*.sgf)
+Set up a loaded game… - Yuklangan öyin sozlanmoqda…
+Unable to load game… - Öyinni yuklab bölmadi…
+Game saved… - Öyin saqlandi…
+Unable to save game. - Öyinni saqlab bölmadi.
+Game started… - Öyin boşlandi…
+%1 (White) - %1 (Oq)
+%1 (Black) - %1 (Qora)
+%1 won with a score of %2. - %1 %2 hisob bilan ğalaba qozondi.
+%1 won with a score of %2 (bounds: %3 and %4). - %1 %2 hisob bilan ğalaba qozondi (çegaralar: %3 va %4).
+Undone move. - Yuriş bekor qilindi.
+Redone move. - Yuriş qaytarildi.
+General - Umumiy
+Themes - Mavzular
+Backend was changed, restart necessary… - Tizim özgartirildi, qayta işga tuşiriş zarur…
+White passed. - Oq yurişni ötkazib yubordi.
+Black passed. - Qora yurişni ötkazib yubordi.
+Get More Games… - Köproq öyinlar oliş…
+Start Game - Öyinni boşlaş
+Finish Game - Öyinni tugatiş
+Pass Move - Yurişni ötkazib yuboriş
+Show Move &Numbers - Yuriş &raqamlarini körsatiş
+Game Setup - Öyinni sozlaş
+Information - Maʼlumot
+Moves - Yurişlar
+No move - Yuriş yöq
+Error - Xato
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;">\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Sans Serif'; font-size:10pt; color:#ff0000;">Kigo was unable to find a  Go engine backend.</span></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:10pt; color:#ff0000;"></p>\n<p style=\\" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;\\"><span style=" font-family:'Sans Serif'; font-size:10pt;">If you are sure that you already installed a suitable Go engine, you might want to configure Kigo to use that engine. Otherwise you should install a Go engine (like GnuGo).</span></p></body></html> - <!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0//EN" "http://www.w3.org/TR/REC-html40/strict.dtd">\n<html><head><meta name="qrichtext" content="1" /><style type="text/css">\np, li { white-space: pre-wrap; }\n</style></head><body style=" font-family:'DejaVu Sans'; font-size:8pt; font-weight:400; font-style:normal;">\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Sans Serif'; font-size:10pt; color:#ff0000;">Kigo Go dvigateli tizimini topa olmadi.</span></p>\n<p style="-qt-paragraph-type:empty; margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px; font-family:'Sans Serif'; font-size:10pt; color:#ff0000;"></p>\n<p style=" margin-top:0px; margin-bottom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0px;"><span style=" font-family:'Sans Serif'; font-size:10pt;">Agar mos Go dvigatelini allaqaçon örnatganingizga işonçingiz komil bölsa, Kigo ni uşbu dvigateldan foydalaniş uçun sozlaşingiz mumkin. Aks holda Go dvigatelini (masalan, GnuGo) örnatişingiz kerak.</span></p></body></html>
+Configure Kigo… - Kigo ni sozlaş…
+Computer (level %1) - Kompyuter (%1-daraja)
+%1 Stone - %1 ta toş
+%1 (white) - %1 (oq)
+%1 (black) - %1 (qora)
+White's turn - Oqning navbati
+Black's turn - Qoraning navbati
+%1 capture - %1 ta asir
+Handicap: - Fora:
+2 - 2
+Komi: - Komi:
+0.5 Points - 0.5 oçko
+Last move: - Oxirgi yuriş:
+Move: - Yuriş:
+White Player - Oq öyinçi
+Captures: - Asirlar:
+Black Player - Qora öyinçi
+Finish Game - Öyinni tugatiş
+ Stone -  ta toş
+%1 minute - %1 daqiqa
+%1 hour, %2 - %1 soat, %2
+ of %1 -  / %1
+White to play - Oq yuriş qiladi
+Black to play - Qora yuriş qiladi
+Board size: - Taxta ölçami:
+&Tiny (9x9) - &Jajji (9x9)
+Small (&13x13) - Kiçik (&13x13)
+No&rmal (19x19) - &Oddiy (19x19)
+&Custom: - &Maxsus:
+Handicap stones are an advantage for the black player.\nBlack gets a number of stones on the board before the game starts. - Fora toşlari qora öyinçi uçun ustunlikdir.\nQora öyin boşlanişidan oldin taxtada bir neçta toşga ega böladi.
+No handicap - Fora yöq
+Komi are points given to the white player at the end of the game.\nIt balances out the advantage black has by making the first move. - Komi — öyin oxirida oq öyinçiga beriladigan oçkolar.\nU qora öyinçining birinçi yuriş qiliş ustunligini muvozanatlaydi.
+ Points -  oçko
+Event: - Tadbir:
+Location: - Joylaşuv:
+Date: - Sana:
+Round: - Tur:
+Score: - Hisob:
+Continue: - Davom ettiriş:
+ of 999 -  / 999
+Move  - Yuriş 
+Time limit: - Vaqt çegarasi:
+&Computer - &Kompyuter
+&Name: - &Ismi:
+Weak - Zaif
+Strong - Kuçli
+C&omputer - &Kompyuter
+Na&me: - &Ismi:
+Start Game - Öyinni boşlaş
+The current game engine command with (optional) parameters - (Ixtiyoriy) parametrlar bilan joriy öyin dvigateli buyruği
+The graphical theme to be used - İşlatiladigan grafik mavzu
+Determines whether board labels are shown - Taxta yorliqlari körsatilişi yoki körsatilmasligini belgilaydi
+Move numbers are drawn onto stones if enabled - Agar yoqilgan bölsa, yuriş raqamlari toşlar ustiga çiziladi
+Number of seconds for which a hint is visible - Ipuçi körinadigan soniyalar soni
+Is black a human player? - Qora odam öyinçisimi?
+The name of the black player - Qora öyinçining ismi
+The strength of the black player - Qora öyinçining kuçi
+Is white a human player? - Oq odam öyinçisimi?
+The name of the white player - Oq öyinçining ismi
+The strength of the white player - Oq öyinçining kuçi
+Go board size - Go taxtasi ölçami
+Komi - Komi
+With komi you can give the black player some extra points - Komi yordamida qora öyinçiga qöşimça oçkolar berişingiz mumkin
+Extra stones for the black player - Qora öyinçi uçun qöşimça toşlar
+Kigo - Kigo
+KDE Go Board Game - KDE Go stol öyini
+Copyright (c) 2008-2010 Sascha Peilicke - Mualliflik huquqi (c) 2008-2010 Sascha Peilicke
+Sascha Peilicke (saschpe) - Sascha Peilicke (saschpe)
+Original author - Asl muallif
+Yuri Chornoivan - Yuri Chornoivan
+Documentation editor - Hujjat tahrirlovçisi
+Arturo Silva - Arturo Silva
+Default theme designer - Andoza mavzu dizayneri
+Game to load (SGF file) - Yuklanadigan öyin (SGF fayli)
+gamefile - öyin_fayli
+[gamefile] - [öyin_fayli]

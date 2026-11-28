@@ -1,0 +1,64 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Backup was successful. %1 incidence was saved. - Zaxiralaş muvaffaqiyatli yakunlandi. %1 ta hodisa saqlandi.
+File is empty. - Fayl böş.
+A backup is already in progress. - Zaxiralaş allaqaçon davom etmoqda.
+Backing up your calendar data... - Taqvim maʼlumotlaringiz zaxiralanmoqda...
+No data to backup. - Zaxiralaş uçun maʼlumot yöq.
+Processing collection %1 (id=%2)... - %1 töplami (id=%2) qayta işlanmoqda...
+An error occurred - Xatolik yuz berdi
+Bailing out. Fix your akonadi setup first. These kind of errors should not happen. - Çiqilmoqda. Avval akonadi sozlamangizni tuzating. Bunday turdagi xatolar yuz bermasliği kerak.
+Error while fetching collections - Töplamlarni olişda xatolik
+There are no collections to process. - Qayta işlaş uçun töplamlar yöq.
+Error while modifying incidence: %1 - Hodisani özgartirişda xatolik: %1
+Fixed item %1 - %1 elementi tuzatildi
+Error while deleting incidence: %1 - Hodisani öçirişda xatolik: %1
+Deleted item %1 - %1 elementi öçirildi
+Collection is read only, disabling fix mode. - Töplam faqat öqiş uçun, tuzatiş rejimi öçirilmoqda.
+Collection is read only, skipping it. - Töplam faqat öqiş uçun, ötkazib yuborilmoqda.
+Collection is empty, ignoring it. - Töplam böş, eʼtiborsiz qoldirilmoqda.
+Checking for incidences with empty summary and description... - Qisqaça mazmuni va tavsifi böş bölgan hodisalar tekşirilmoqda...
+Checking for incidences with empty UID... - UID si böş bölgan hodisalar tekşirilmoqda...
+Checking for events with invalid DTSTART... - DTSTART i yaroqsiz bölgan tadbirlar tekşirilmoqda...
+Checking for recurring to-dos with invalid DTSTART... - DTSTART i yaroqsiz bölgan takrorlanuvçi vazifalar tekşirilmoqda...
+Checking for journals with invalid DTSTART... - DTSTART i yaroqsiz bölgan jurnallar tekşirilmoqda...
+Checking for orphans... - Yetim yozuvlar tekşirilmoqda...
+The following incidences are children of nonexistent parents - Quyidagi hodisalar mavjud bölmağan ota elementlarning qaram elementlaridir
+In fix mode these children will be unparented. - Tuzatiş rejimida uşbu qaram elementlar ota elementdan ajratiladi.
+Children were successfully unparented. - Qaram elementlar muvaffaqiyatli ajratildi.
+Checking for duplicate UIDs... - Takroriy UID lar tekşirilmoqda...
+Gathering statistics... - Statistika yiğilmoqda...
+Events - Tadbirlar
+Todos - Vazifalar
+Journals - Jurnallar
+Passed events and to-dos (>365 days) - Ötib ketgan tadbirlar va vazifalar (>365 kun)
+Old incidences with alarms - Budilnikli eski hodisalar
+Inline attachments - Içki biriktirmalar
+Items with empty remote id [!!] - Masofaviy ID si böş elementlar [!!]
+Total size of inline attachments (bytes) - Içki biriktirmalarning umumiy hajmi (baytda)
+Total size of inline attachments (KB) - Içki biriktirmalarning umumiy hajmi (KB da)
+Checking for RECURRING-ID incidences with nonexistent master incidence... - Asosiy hodisasi mavjud bölmağan RECURRING-ID hodisalar tekşirilmoqda...
+In fix mode the RECURRING-ID property will be unset and UID changed. - Tuzatiş rejimida RECURRING-ID xususiyati olib taşlanadi va UID özgartiriladi.
+Recurrence cleared. - Takrorlaniş tozalandi.
+Deleting alarms older than 365 days... - 365 kundan eski budilniklar öçirilmoqda...
+invalid - yaroqsiz
+recurrent - takrorlanuvçi
+Found buggy incidence: - Nosoz hodisa topildi:
+id=%1; summary="%2" - id=%1; mazmun=«%2»
+Error while parsing %1 - %1 ni tahlil qilişda xatolik
+Example usage: %1 - Foydalaniş namunasi: %1
+CalendarJanitor - CalendarJanitor
+Sérgio Martins - Sérgio Martins
+Maintainer - Qöllab-quvvatlovçi
+A command line interface to report and fix errors in your calendar data - Taqvim maʼlumotlaringizdagi xatolar haqida xabar beriş va ularni tuzatiş uçun buyruq satri interfeysi
+Comma-separated list of collection ids to scan - Tekşiriladigan töplam ID larining vergul bilan ajratilgan röyxati
+Fix broken incidences - Buzilgan hodisalarni tuzatiş
+Backup your calendar - Taqviminğizni zaxiralaş
+Delete alarms older than 365 days - 365 kundan eski budilniklarni öçiriş
+--fix is incompatible with --backup - --fix --backup bilan mos kelmaydi
+--strip-old-alarms is incompatible with --backup - --strip-old-alarms --backup bilan mos kelmaydi
+--strip-old-alarms is incompatible with --fix - --strip-old-alarms --fix bilan mos kelmaydi
+Running in fix mode. - Tuzatiş rejimida işlamoqda.
+Please specify a output file. - Iltimos, çiqiş faylini körsating.
+Running in scan only mode. - Faqat tekşiriş rejimida işlamoqda.

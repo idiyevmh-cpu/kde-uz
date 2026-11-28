@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kapman.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kapman.appdata.xml:9
+msgid "Kapman"
+msgstr "Kapman"
+
+#. (itstool) path: component/summary
+#: org.kde.kapman.appdata.xml:10
+msgid "Pac-Man Clone"
+msgstr "Pac-Man kloni"
+
+#. (itstool) path: description/p
+#: org.kde.kapman.appdata.xml:12
+msgid "Kapman is a clone of the well known game Pac-Man."
+msgstr "Kapman — maşhur Pac-Man öyinining kloni."
+
+#. (itstool) path: description/p
+#: org.kde.kapman.appdata.xml:15
+msgid "You must run through the maze to eat all pills without being captured by a ghost. By eating an energizer, Kapman gets the ability to eat ghosts for a few seconds. When a stage is cleared of pills and energizer the player is taken to the next stage with slightly increased game speed."
+msgstr "Arvohlar qöliga tuşmasdan labirint böylab yugurib, barça donalarni yeb çiqişingiz kerak. Quvvatlantirgiçni yeganda Kapman bir neça soniya davomida arvohlarni yeyiş qobiliyatiga ega böladi. Bosqiç donalar va quvvatlantirgiçlardan tozalanganda öyinçi biroz tezlaşgan keyingi bosqiçga ötadi."

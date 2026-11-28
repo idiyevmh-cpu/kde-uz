@@ -1,0 +1,299 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libtextedittexttospeech\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-12 12:39+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kokoro/texttospeechkokoro.cpp:125
+#, kde-format
+msgid "Kokoro is not installed. Please install it first."
+msgstr "Kokoro örnatilmagan. Iltimos, avval uni örnating."
+
+#: kokoro/texttospeechkokoro.cpp:147
+#, kde-format
+msgid "The Kokoro backend stopped unexpectedly."
+msgstr "Kokoro backendi kutilmaganda töxtadi."
+
+#: kokoro/texttospeechkokoro.cpp:157
+#, kde-format
+msgid "Unable to start the Kokoro backend."
+msgstr "Kokoro backendini işga tuşirib bölmadi."
+
+#: kokoro/texttospeechkokoro.cpp:258
+#, kde-format
+msgid "Kokoro was unable to synthesize the text: %1"
+msgstr "Kokoro matnni sintez qila olmadi: %1"
+
+#: kokoro/texttospeechkokoro.cpp:273
+#, kde-format
+msgid "Kokoro reported an unusable audio format."
+msgstr "Kokoro yaroqsiz audio formati haqida xabar berdi."
+
+#: kokoro/texttospeechkokoro.cpp:330
+#, kde-format
+msgid "Unable to open the audio device."
+msgstr "Audio qurilmasini oçib bölmadi."
+
+#: kokoro/texttospeechkokoro.cpp:345
+#, kde-format
+msgid "The audio device stopped working."
+msgstr "Audio qurilmasi işlaşdan töxtadi."
+
+#: kokoroinstall/texttospeechkokorocheckjob.cpp:51
+#, kde-format
+msgid "Kokoro is not usable. Please reinstall it."
+msgstr "Kokoro yaroqli emas. Iltimos, uni qayta örnating."
+
+#: kokoroinstall/texttospeechkokorocheckjob.cpp:54
+#: texttospeechconfigwidget.cpp:319
+#, kde-format
+msgid "Kokoro is not installed. Missing: %1"
+msgstr "Kokoro örnatilmagan. Yetişmayapti: %1"
+
+#: kokoroinstall/texttospeechkokorodownloadvoicejob.cpp:96
+#, kde-format
+msgid "Downloading %1…"
+msgstr "%1 yuklab olinmoqda…"
+
+#: kokoroinstall/texttospeechkokorodownloadvoicejob.cpp:103
+#, kde-format
+msgid "Unable to download %1: %2"
+msgstr "%1 ni yuklab olib bölmadi: %2"
+
+#: kokoroinstall/texttospeechkokoroinstallmessagewidget.cpp:18
+#, kde-format
+msgctxt "@action"
+msgid "Install"
+msgstr "Örnatiş"
+
+#: kokoroinstall/texttospeechkokoroinstallpythondialog.cpp:27
+#, kde-format
+msgctxt "@title:window"
+msgid "Install Kokoro Package"
+msgstr "Kokoro paketini örnatiş"
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:48
+#, kde-format
+msgid "Select Voice(s):"
+msgstr "Ovoz(lar)ni tanlang:"
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:50
+#, kde-format
+msgid "Download Voice(s)"
+msgstr "Ovoz(lar)ni yuklab oliş"
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:58
+#, kde-format
+msgid "Download Voices done."
+msgstr "Ovozlarni yuklab oliş yakunlandi."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:64
+#, kde-format
+msgid "Unable to download voice."
+msgstr "Ovozni yuklab olib bölmadi."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:91
+#, kde-format
+msgid "espeak-ng is missing. Please install it with your package manager."
+msgstr "espeak-ng yetişmayapti. Iltimos, uni paket menejeringiz orqali örnating."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:95
+#, kde-format
+msgid "Nothing to install."
+msgstr "Örnatiş uçun heç narsa yöq."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:101
+#, kde-format
+msgid "Creating the python virtual environment…"
+msgstr "Python virtual muhiti yaratilmoqda…"
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:104
+#, kde-format
+msgid "Python virtual environment created."
+msgstr "Python virtual muhiti yaratildi."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:108
+#, kde-format
+msgid "Unable to create the python virtual environment."
+msgstr "Python virtual muhitini yaratib bölmadi."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:125
+#, kde-format
+msgid "Installing modules: %1"
+msgstr "Modullar örnatilmoqda: %1"
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:130
+#, kde-format
+msgid "Installation done."
+msgstr "Örnatiş yakunlandi."
+
+#: kokoroinstall/texttospeechkokoroinstallpythonwidget.cpp:134
+#, kde-format
+msgid "Installation failed."
+msgstr "Örnatiş amalga oşmadi."
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:25
+#, kde-format
+msgctxt "@item:intext gender of a voice"
+msgid "Female"
+msgstr "Ayol jinsi"
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:27
+#, kde-format
+msgctxt "@item:intext gender of a voice"
+msgid "Male"
+msgstr "Erkak jinsi"
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:31
+#, kde-format
+msgctxt "@item:intext gender of a voice"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:39
+#, kde-format
+msgctxt "@item:intext <language> (<country>)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:79
+#, kde-format
+msgctxt "@item:inlistbox <voice name> (<gender>)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:81
+#, kde-format
+msgctxt "@info:tooltip <voice name> (<language>, <gender>)"
+msgid "%1 (%2, %3)"
+msgstr "%1 (%2, %3)"
+
+#: kokoroinstall/texttospeechkokorovoicecombobox.cpp:130
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No voice selected"
+msgstr "Ovoz tanlanmagan"
+
+#: texttospeechactions.cpp:30
+#, kde-format
+msgctxt "@action"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: texttospeechactions.cpp:33
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: texttospeechactions.cpp:73
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: texttospeechactions.cpp:73
+#, kde-format
+msgid "Play"
+msgstr "Ijro"
+
+#: texttospeechconfigdialog.cpp:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Text-To-Speech"
+msgstr "Matnni nutqqa aylantirişni sozlaş"
+
+#: texttospeechconfiginterface.cpp:94
+#, kde-format
+msgid "Morning, this is the test for testing settings."
+msgstr "Xayrli tong, bu sozlamalarni sinaş uçun sinov matni."
+
+#: texttospeechconfigwidget.cpp:43
+#, kde-format
+msgid "Test"
+msgstr "Sinov"
+
+#: texttospeechconfigwidget.cpp:46
+#, kde-format
+msgid "Configure…"
+msgstr "Sozlaş…"
+
+#: texttospeechconfigwidget.cpp:63
+#, kde-format
+msgid "Volume:"
+msgstr "Tovuş balandligi:"
+
+#: texttospeechconfigwidget.cpp:67
+#, kde-format
+msgid "Rate:"
+msgstr "Tezlik:"
+
+#: texttospeechconfigwidget.cpp:73
+#, kde-format
+msgid "Pitch:"
+msgstr "Ovoz balandligi (ton):"
+
+#: texttospeechconfigwidget.cpp:91
+#, kde-format
+msgid "Engine:"
+msgstr "Dvigatel:"
+
+#: texttospeechconfigwidget.cpp:95
+#, kde-format
+msgid "Language:"
+msgstr "Til:"
+
+#: texttospeechconfigwidget.cpp:99
+#, kde-format
+msgid "Voice:"
+msgstr "Ovoz:"
+
+#: texttospeechconfigwidget.cpp:119
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: texttospeechconfigwidget.cpp:324
+#, kde-format
+msgid "Kokoro installation is broken. Please verify with your sysadmin."
+msgstr "Kokoro örnatilişi buzilgan. Iltimos, tizim maʼmuringiz bilan tekşiring."
+
+#: texttospeechwidget.cpp:56
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Close"
+msgstr "Yopiş"
+
+#: texttospeechwidget.cpp:61
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Volume:"
+msgstr "Tovuş balandligi:"
+
+#: texttospeechwidget.cpp:83
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Configure…"
+msgstr "Moslaş…"
+
+#: texttospeechwidget.cpp:155 texttospeechwidget.cpp:170
+#, kde-format
+msgid "Engine has a problem."
+msgstr "Dvigatelda muammo bor."
+
+#: texttospeechwidget.cpp:155 texttospeechwidget.cpp:170
+#, kde-format
+msgctxt "@title:window"
+msgid "Text To Speech"
+msgstr "Matndan nutqqa"

@@ -1,0 +1,2929 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kooka\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:55+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: ../plugins/destination/abstractdestination.cpp:87
+#, kde-format
+msgid "Remember this format"
+msgstr "Uşbu formatni eslab qoliş"
+
+#: ../plugins/destination/abstractdestination.cpp:121
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot save temporary image file<nl/><filename>%1</filename><nl/><message>%2</"
+"message>"
+msgstr "Vaqtinçalik rasm faylini saqlab bölmadi<nl/><filename>%1</filename><nl/><message>%2</message>"
+
+#: ../plugins/destination/abstractdestination.cpp:164
+#: ../plugins/destination/application/destinationapplication.cpp:163
+#: kookaview.cpp:1124
+#, kde-format
+msgid "Other..."
+msgstr "Boşqa..."
+
+#: ../plugins/destination/application/destinationapplication.cpp:85
+#, kde-format
+msgid "Sending to application"
+msgstr "Dasturga yuborilmoqda"
+
+#: ../plugins/destination/application/destinationapplication.cpp:87
+#, kde-kuit-format
+msgid "Sending to <application>%1</application>"
+msgstr "<application>%1</application> ga yuborilmoqda"
+
+#: ../plugins/destination/application/destinationapplication.cpp:165
+#, kde-format
+msgid "Application:"
+msgstr "Ilova:"
+
+#: ../plugins/destination/application/destinationapplication.cpp:171
+#: ../plugins/destination/share/destinationshare.cpp:99
+#, kde-format
+msgid "Image format:"
+msgstr "Rasm formati:"
+
+#: ../plugins/destination/clipboard/destinationclipboard.cpp:62
+#, kde-format
+msgid "Copying image to clipboard"
+msgstr "Rasm alişiş buferiga nusxalanmoqda"
+
+#: ../plugins/destination/gallery/destinationgallery.cpp:105
+#, kde-kuit-format
+msgid "<filename>%1</filename>"
+msgstr "<filename>%1</filename>"
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:97
+#, kde-format
+msgid "Save Multipage"
+msgstr "Köp sahifali qilib saqlaş"
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:115
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot save to file <filename>%1</filename><nl/><message>%2</message>"
+msgstr "<filename>%1</filename> fayliga saqlab bölmadi<nl/><message>%2</message>"
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:117
+#: ../plugins/destination/multipage/multipagetiffwriter.cpp:128
+#, kde-format
+msgid "Cannot Save File"
+msgstr "Faylni saqlab bölmadi"
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:221
+#, kde-format
+msgid "Output format:"
+msgstr "Çiqiş formati:"
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:223
+#, kde-format
+msgid "Page Setup..."
+msgstr "Sahifa sozlamalari..."
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:225
+#, kde-format
+msgctxt "@info:tootip"
+msgid "Set page size and layout"
+msgstr "Sahifa ölçami va joylaşuvini belgilaş"
+
+#: ../plugins/destination/multipage/destinationmultipage.cpp:242
+#, kde-kuit-format
+msgid "Saving page %1 to <filename>%2</filename>"
+msgstr "%1-sahifa <filename>%2</filename> ga saqlanmoqda"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:62
+#, kde-format
+msgid "PDF Page Setup"
+msgstr "PDF sahifa sozlamalari"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:97
+#, kde-format
+msgid "Custom..."
+msgstr "Maxsus..."
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:99
+#, kde-format
+msgid "Page size:"
+msgstr "Sahifa ölçami:"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:109
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:120
+#, kde-format
+msgctxt "unit suffix for millimetres"
+msgid " mm"
+msgstr " mm"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:113
+#, kde-format
+msgctxt "centered 'x' separator for height/width"
+msgid "×"
+msgstr "×"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:136
+#, kde-format
+msgctxt "@option:radio paper orientation"
+msgid "Portrait"
+msgstr "Tik (Portret)"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:140
+#, kde-format
+msgctxt "@option:radio paper orientation"
+msgid "Landscape"
+msgstr "Yotiq (Albom)"
+
+#: ../plugins/destination/multipage/multipageoptionsdialog.cpp:145
+#, kde-format
+msgid "Orientation:"
+msgstr "Yönaliş:"
+
+#: ../plugins/destination/multipage/multipagetiffwriter.cpp:91
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot locate the <command section=\"1\">tiffcp</command> command,<nl/>ensure "
+"that it is available on <envvar>PATH</envvar>.<nl/><nl/>The command is part of"
+" the <application>libtiff</application> package,<nl/>but it may need to be ins"
+"talled separately."
+msgstr "<command section=\"1\">tiffcp</command> buyruği topilmadi,<nl/>u <envvar>PATH</envvar> da mavjudligiga işonç hosil qiling.<nl/><nl/>Bu buyruq <application>libtiff</application> paketining bir qismi,<nl/>lekin uni alohida örnatiş kerak bölişi mumkin."
+
+#: ../plugins/destination/multipage/multipagetiffwriter.cpp:95
+#, kde-format
+msgid "Cannot find TIFF command"
+msgstr "TIFF buyruği topilmadi"
+
+#: ../plugins/destination/multipage/multipagetiffwriter.cpp:126
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot save page to file <filename>%1</filename><nl/><message>%2</message>"
+msgstr "Sahifani <filename>%1</filename> fayliga saqlab bölmadi<nl/><message>%2</message>"
+
+#: ../plugins/destination/multipage/multipagetiffwriter.cpp:146
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot append page to file <filename>%1</filename>, status %2<nl/>(see standar"
+"d error for any message)"
+msgstr "<filename>%1</filename> fayliga sahifa qöşib bölmadi, holat %2<nl/>(xabarlar uçun standart xatolik çiqişiga qarang)"
+
+#: ../plugins/destination/multipage/multipagetiffwriter.cpp:148
+#, kde-format
+msgid "Cannot Append Page"
+msgstr "Sahifa qöşib bölmadi"
+
+#: ../plugins/destination/null/destinationnull.cpp:65
+#, kde-format
+msgid "Discarding image"
+msgstr "Rasm bekor qilinmoqda"
+
+#: ../plugins/destination/print/destinationprint.cpp:110
+#, kde-format
+msgid "Print immediately with same settings"
+msgstr "Xuddi şu sozlamalar bilan darhol çop etiş"
+
+#: ../plugins/destination/print/destinationprint.cpp:120
+#, kde-format
+msgid "Printing image"
+msgstr "Rasm çop etilmoqda"
+
+#: ../plugins/destination/save/destinationsave.cpp:207
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<para>Automatically generating file names requires a template name.</para><par"
+"a>The file name <filename>%1</filename> should either contain a sequence<nl/>o"
+"f '<icode>#</icode>' characters as a placeholder, or end with a sequence<nl/>o"
+"f numeric digits before the file extension.</para>"
+msgstr "<para>Fayl nomlarini avtomatik yaratiş uçun şablon nomi talab qilinadi.</para><para><filename>%1</filename> fayl nomi örin egallovçi sifatida<nl/>'<icode>#</icode>' belgilari ketma-ketligini öz içiga olişi yoki fayl kengaytmasidan oldin<nl/>raqamlar ketma-ketligi bilan tugaşi kerak.</para>"
+
+#: ../plugins/destination/save/destinationsave.cpp:211
+#, kde-format
+msgid "Cannot Auto Generate"
+msgstr "Avtomatik yaratib bölmadi"
+
+#: ../plugins/destination/save/destinationsave.cpp:253
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot access remote location <filename>%1</filename>"
+msgstr "Masofaviy <filename>%1</filename> manziliga kirib bölmadi"
+
+#: ../plugins/destination/save/destinationsave.cpp:255
+#: ../plugins/destination/save/destinationsave.cpp:390
+#: ../plugins/destination/save/destinationsave.cpp:525
+#, kde-format
+msgid "Cannot Save Image"
+msgstr "Rasmni saqlab bölmadi"
+
+#: ../plugins/destination/save/destinationsave.cpp:388
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot save image to <filename>%1</filename><nl/><message>%2</message>"
+msgstr "Rasmni <filename>%1</filename> ga saqlab bölmadi<nl/><message>%2</message>"
+
+#: ../plugins/destination/save/destinationsave.cpp:424
+#, kde-format
+msgid "Saving image"
+msgstr "Rasm saqlanmoqda"
+
+#: ../plugins/destination/save/destinationsave.cpp:427
+#, kde-kuit-format
+msgid "Saving to <filename>%1</filename>"
+msgstr "<filename>%1</filename> ga saqlanmoqda"
+
+#: ../plugins/destination/save/destinationsave.cpp:444
+#: formatdialog.cpp:280
+#, kde-format
+msgid "Save Scan"
+msgstr "Skanerni saqlaş"
+
+#: ../plugins/destination/save/destinationsave.cpp:516
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot save to <filename>%2</filename><nl/>Could not find an image format for "
+"the file name <filename>%1</filename>."
+msgstr "<filename>%2</filename> ga saqlab bölmadi<nl/><filename>%1</filename> fayl nomi uçun rasm formati topilmadi."
+
+#: ../plugins/destination/save/destinationsave.cpp:521
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Cannot save to <filename>%2</filename><nl/>The image format <resource>%1</reso"
+"urce> is not supported."
+msgstr "<filename>%2</filename> ga saqlab bölmadi<nl/><resource>%1</resource> rasm formati qöllab-quvvatlanmaydi."
+
+#: ../plugins/destination/share/destinationshare.cpp:105
+#, kde-format
+msgid "Share to:"
+msgstr "Ulaşiş:"
+
+#: ../plugins/destination/share/destinationshare.cpp:113
+#, kde-kuit-format
+msgid "<application>%1</application>"
+msgstr "<application>%1</application>"
+
+#: ../plugins/destination/share/destinationshare.cpp:269
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The scan was shared to<nl/><link>%2</link>"
+msgid_plural "The scans were shared to<nl/><link>%2</link>"
+msgstr[0] "Skan <nl/><link>%2</link> ga ulaşildi"
+msgstr[1] "Skanlar <nl/><link>%2</link> ga ulaşildi"
+
+#: ../plugins/destination/share/destinationshare.cpp:272
+#, kde-format
+msgid "Scan Shared"
+msgstr "Skan ulaşildi"
+
+#: ../plugins/destination/share/destinationshare.cpp:282
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot share the scanned image<nl/><nl/><message>%2</message>"
+msgid_plural ""
+"Cannot share the %1 scanned images<nl/><nl/><message>%2</message>"
+msgstr[0] "Skanerlangan rasmni ulaşib bölmadi<nl/><nl/><message>%2</message>"
+msgstr[1] "%1 ta skanerlangan rasmni ulaşib bölmadi<nl/><nl/><message>%2</message>"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:101
+#: kookapref.cpp:61
+#, kde-format
+msgid "Optical Character Recognition"
+msgstr "Belgilarni optik aniqlaş (OCR)"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:103
+#, kde-format
+msgid "Start OCR"
+msgstr "OCR ni boşlaş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:103
+#, kde-format
+msgid "Start the Optical Character Recognition process"
+msgstr "Matnni optik taniş (OCR) jarayonini boşlaş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:104
+#, kde-format
+msgid "Stop OCR"
+msgstr "OCR ni töxtatiş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:104
+#, kde-format
+msgid "Stop the Optical Character Recognition process"
+msgstr "Matnni optik taniş (OCR) jarayonini töxtatiş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:146
+#, kde-format
+msgid "Setup"
+msgstr "Moslaş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:149
+#, kde-format
+msgid "Optical Character Recognition using %1"
+msgstr "%1 yordamida matnni optik taniş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:192
+#, kde-format
+msgid "Executable:"
+msgstr "Bajariluvçi fayl:"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:195
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<filename>%1</filename>"
+msgstr "<filename>%1</filename>"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:195
+#, kde-format
+msgid "Not found"
+msgstr "Topilmadi"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:198
+#, kde-format
+msgid "Version:"
+msgstr "Versiya:"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:201
+#: ../plugins/ocr/gocr/ocrgocrdialog.cpp:201
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:233
+#, kde-format
+msgid "No preview available"
+msgstr "Oldindan köriş mavjud emas"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:242
+#, kde-format
+msgid "No information available"
+msgstr "Ma’lumot mavjud emas"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:245
+#, kde-format
+msgid "Source"
+msgstr "Manba"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:246
+#, kde-format
+msgid "Source Image Information"
+msgstr "Manba rasmi haqida ma’lumot"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:265
+#, kde-format
+msgid "OCR Engine"
+msgstr "OCR dvigateli"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:266
+#, kde-format
+msgid "OCR Engine Information"
+msgstr "OCR dvigateli haqida ma’lumot"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:283
+#, kde-format
+msgid "Highlight misspelled words"
+msgstr "Imlo xatoli sözlarni ajratib körsatiş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:289
+#, kde-format
+msgid "Use the system spell configuration"
+msgstr "Tizim imlo sozlamalaridan foydalaniş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:291
+#, kde-format
+msgid "Use custom spell configuration"
+msgstr "Ixtiyoriy imlo sozlamalaridan foydalaniş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:293
+#, kde-format
+msgid "Custom Spell Configuration..."
+msgstr "Ixtiyoriy imlo sozlamalari..."
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:303
+#, kde-format
+msgid "Start interactive spell check"
+msgstr "Interaktiv imlo tekşiruvini boşlaş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:309
+#, kde-format
+msgid ""
+"Custom spell settings above do not affect this spelling check, use the languag"
+"e setting in the dialog to change the dictionary language."
+msgstr "Yuqoridagi ixtiyoriy imlo sozlamalari uşbu imlo tekşiruviga ta’sir qilmaydi, luğat tilini özgartiriş uçun oynadagi til sozlamasidan foydalaning."
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:332
+#, kde-format
+msgid "Spell Check"
+msgstr "Imloni tekşiriş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:333
+#, kde-format
+msgid "OCR Result Spell Checking"
+msgstr "OCR natijasini imlo tekşiruvi"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:343
+#, kde-format
+msgid "Retain temporary files"
+msgstr "Vaqtinçalik fayllarni saqlab qoliş"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:346
+#, kde-format
+msgid "Verbose message output"
+msgstr "Batafsil xabar çiqarişi"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:351
+#, kde-format
+msgid "Debugging"
+msgstr "Nosozliklarni tuzatiş (Debugging)"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:352
+#, kde-format
+msgid "OCR Debugging"
+msgstr "OCR sozlaş (debugging)"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:408
+#, kde-format
+msgid "No image"
+msgstr "Tasvir yöq"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:431
+#, kde-format
+msgid "Image: %1"
+msgstr "Rasm: %1"
+
+#: ../plugins/ocr/abstractocrdialogue.cpp:431
+#, kde-format
+msgid "Selection: %1"
+msgstr "Tanlov: %1"
+
+#: ../plugins/ocr/abstractocrengine.cpp:106
+#, kde-format
+msgid "OCR is already in progress"
+msgstr "OCR allaqaçon bajarilmoqda"
+
+#: ../plugins/ocr/abstractocrengine.cpp:118
+#, kde-format
+msgid "OCR could not be started."
+msgstr "OCR ni boşlab bölmadi."
+
+#: ../plugins/ocr/abstractocrengine.cpp:119
+#, kde-format
+msgid "Check the OCR engine selection and settings."
+msgstr "OCR dvigateli tanlovi va sozlamalarini tekşiring."
+
+#: ../plugins/ocr/abstractocrengine.cpp:121
+#, kde-format
+msgid "OCR Setup Error"
+msgstr "OCR moslaş xatosi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:122
+#: kookaview.cpp:762
+#, kde-format
+msgid "Configure OCR..."
+msgstr "OCR ni moslaş..."
+
+#: ../plugins/ocr/abstractocrengine.cpp:180
+#, kde-format
+msgid "The OCR process was stopped"
+msgstr "OCR jarayoni töxtatildi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:249
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The following OCR temporary files are retained for debugging:<nl/><nl/>"
+msgstr "Quyidagi OCR vaqtinçalik fayllari sozlaş uçun saqlab qolindi:<nl/><nl/>"
+
+#: ../plugins/ocr/abstractocrengine.cpp:255
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<filename><link url=\"%1\">%2</link></filename><nl/>"
+msgstr "<filename><link url=\"%1\">%2</link></filename><nl/>"
+
+#: ../plugins/ocr/abstractocrengine.cpp:259
+#, kde-format
+msgid "OCR Temporary Files"
+msgstr "OCR vaqtinçalik fayllari"
+
+#: ../plugins/ocr/abstractocrengine.cpp:426
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot create temporary file <filename>%1</filename>"
+msgstr "<filename>%1</filename> vaqtinçalik faylini yaratib bölmadi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:472
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot save image to temporary file <filename>%1</filename>"
+msgstr "Rasmni <filename>%1</filename> vaqtinçalik fayliga saqlab bölmadi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:500
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The executable <command>%1</command> could not be found on <envar>PATH</envar>"
+"."
+msgstr "<command>%1</command> bajariluvçi fayli <envar>PATH</envar> da topilmadi."
+
+#: ../plugins/ocr/abstractocrengine.cpp:510
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The executable <filename>%1</filename> does not exist or is not usable."
+msgstr "<filename>%1</filename> bajariluvçi fayli mavjud emas yoki işlatib bölmaydi."
+
+#: ../plugins/ocr/abstractocrengine.cpp:582
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Command <command>%1</command> crashed with exit status <numid>%2</numid>"
+msgstr "<command>%1</command> buyruği <numid>%2</numid> çiqiş holati bilan uzilib qoldi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:587
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Command <command>%1</command> exited with status <numid>%2</numid>"
+msgstr "<command>%1</command> buyruği <numid>%2</numid> holati bilan yakunlandi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:591
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Running the OCR process failed."
+msgstr "OCR jarayonini işga tüşiriş muvaffaqiyatsiz tugadi."
+
+#: ../plugins/ocr/abstractocrengine.cpp:592
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"More information may be available in its <link url=\"%1\">standard error</link"
+"> log file."
+msgstr "Batafsil ma’lumot uning <link url=\"%1\">standart xatolik</link> jurnal faylida bölişi mumkin."
+
+#: ../plugins/ocr/abstractocrengine.cpp:595
+#, kde-format
+msgid "OCR Command Failed"
+msgstr "OCR buyruği bajarilmadi"
+
+#: ../plugins/ocr/abstractocrengine.cpp:602
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Processing the OCR results failed."
+msgstr "OCR natijalarini qayta işlaş muvaffaqiyatsiz tugadi."
+
+#: ../plugins/ocr/abstractocrengine.cpp:603
+#, kde-format
+msgid "OCR Processing Failed"
+msgstr "OCR qayta işlaşi muvaffaqiyatsiz tugadi"
+
+#: ../plugins/ocr/executablepathdialogue.cpp:45
+#, kde-format
+msgid "Executable Path"
+msgstr "Bajariluvçi fayl yöli"
+
+#: ../plugins/ocr/executablepathdialogue.cpp:52
+#, kde-format
+msgid "Executable path:"
+msgstr "Bajariluvçi fayl yöli:"
+
+#: ../plugins/ocr/executablepathdialogue.cpp:56
+#, kde-format
+msgid "Enter or select the path..."
+msgstr "Yölni kiriting yoki tanlang..."
+
+#: ../plugins/ocr/gocr/ocrgocrdialog.cpp:75
+#: ../plugins/ocr/gocr/ocrgocrdialog.cpp:87
+#: ../plugins/ocr/gocr/ocrgocrdialog.cpp:99
+#, kde-format
+msgid "Automatic"
+msgstr "Avtomatik"
+
+#: ../plugins/ocr/gocr/ocrgocrdialog.cpp:120
+#, kde-format
+msgid "The GOCR executable is not configured or is not available."
+msgstr "GOCR bajariluvçi fayli moslanmagan yoki mavjud emas."
+
+#: ../plugins/ocr/gocr/ocrgocrdialog.cpp:203
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:287
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:263
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: ../plugins/ocr/gocr/ocrgocrengine.cpp:159
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot read GOCR result file <filename>%1</filename><nl/>%2"
+msgstr "<filename>%1</filename> GOCR natija faylini öqib bölmadi<nl/>%2"
+
+#: ../plugins/ocr/gocr/ocrgocrengine.cpp:299
+#, kde-format
+msgid "Name or path of the GOCR executable:"
+msgstr "GOCR bajariluvçi fayli nomi yoki yöli:"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:57
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:165
+#, kde-format
+msgid "Czech Republic, Slovakia"
+msgstr "Çexiya, Slovakiya"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:58
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:167
+#, kde-format
+msgid "Great Britain, USA"
+msgstr "Buyuk Britaniya, AQŞ"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:96
+#, kde-format
+msgid "European Countries"
+msgstr "Yevropa davlatlari"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:199
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:280
+#, kde-format
+msgid ""
+"The classifier files for KADMOS could not be found.\n"
+"OCR with KADMOS will not be possible.\n"
+"\n"
+"Change the OCR engine in the preferences dialog."
+msgstr ""
+"KADMOS uçun tasniflagiç fayllari topilmadi.\n"
+"KADMOS bilan OCR bajarib bölmaydi.\n"
+"\n"
+"Sozlamalar oynasida OCR dvigatelini özgartiring."
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:202
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:283
+#, kde-format
+msgid "Installation Error"
+msgstr "Örnatiş xatosi"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:227
+#, kde-format
+msgid "Please classify the font type and language of the text on the image:"
+msgstr "Iltimos, rasmdagi matn şrifti turini va tilini tasniflang:"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:232
+#, kde-format
+msgid "Font Type Selection"
+msgstr "Şrift turini tanlaş"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:235
+#, kde-format
+msgid "Machine print"
+msgstr "Maşina bosmasi"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:236
+#, kde-format
+msgid "Hand writing"
+msgstr "Qöl yozuvi"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:237
+#, kde-format
+msgid "Norm font"
+msgstr "Norm şrift"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:239
+#, kde-format
+msgid "Country"
+msgstr "Mamlakat"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:255
+#, kde-format
+msgid "OCR Modifier"
+msgstr "OCR modifikatori"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:259
+#, kde-format
+msgid "Enable automatic noise reduction"
+msgstr "Avtomatik şovqinni kamaytirişni yoqiş"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:260
+#, kde-format
+msgid "Enable automatic scaling"
+msgstr "Avtomatik ölçamlaşni yoqiş"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:360
+#, kde-format
+msgid "Classifier file %1 does not exist"
+msgstr "%1 tasniflagiç fayli mavjud emas"
+
+#: ../plugins/ocr/kadmos/ocrkadmosdialog.cpp:366
+#, kde-format
+msgid "Classifier file %1 is not readable"
+msgstr "%1 tasniflagiç faylini öqib bölmaydi"
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:71
+#, kde-kuit-format
+msgctxt "@info %1 is one of the two following messages"
+msgid ""
+"<para><emphasis>Kadmos</emphasis> is a commercial OCR/ICR library produced by "
+"reRecognition&nbsp;AG.</para><para>%1</para><para>See <link url=\"http://www.r"
+"erecognition.com\">www.rerecognition.com</link> for more information on Kadmos"
+".</para>"
+msgstr "<para><emphasis>Kadmos</emphasis> — reRecognition&nbsp;AG tomonidan işlab çiqilgan tijorat OCR/ICR kutubxonasi.</para><para>%1</para><para>Kadmos haqida batafsil ma’lumot uçun <link url=\"http://www.rerecognition.com\">www.rerecognition.com</link> saytiga qarang.</para>"
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:75
+#, kde-format
+msgid "This version of Kooka is configured to use the Kadmos engine."
+msgstr "Kooka ning uşbu versiyasi Kadmos dvigatelidan foydalanişga moslangan."
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:77
+#, kde-format
+msgid ""
+"This version of Kooka is not configured for Kadmos.  The Kadmos libraries need"
+" to be installed, and Kooka needs to be rebuilt with the '--with-kadmos' optio"
+"n."
+msgstr "Kooka ning uşbu versiyasi Kadmos uçun moslanmagan. Kadmos kutubxonalari örnatilişi va Kooka '--with-kadmos' parametri bilan qayta yiğilişi kerak."
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:93
+#, kde-format
+msgid ""
+"The classifier file necessary for OCR cannot be loaded: %1;\n"
+"OCR with the KADMOS engine is not possible."
+msgstr ""
+"OCR uçun zarur bölgan tasniflagiç faylini yuklab bölmadi: %1;\n"
+"KADMOS dvigateli bilan OCR imkonsiz."
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:95
+#, kde-format
+msgid "KADMOS Installation Problem"
+msgstr "KADMOS örnatiş muammosi"
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:106
+#, kde-format
+msgid ""
+"The KADMOS OCR system could not be started:\n"
+"%1\n"
+"Please check the configuration."
+msgstr ""
+"KADMOS OCR tizimini boşlab bölmadi:\n"
+"%1\n"
+"Iltimos, moslamani tekşiring."
+
+#: ../plugins/ocr/kadmos/ocrkadmosengine.cpp:110
+#, kde-format
+msgid "KADMOS Failure"
+msgstr "KADMOS xatosi"
+
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:79
+#, kde-format
+msgid "The OCRAD executable is not configured or is not available."
+msgstr "OCRAD bajariluvçi fayli moslanmagan yoki mavjud emas."
+
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:92
+#, kde-format
+msgid "No Layout Detection"
+msgstr "Maketni aniqlamaslik"
+
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:95
+#, kde-format
+msgid "Layout Detection"
+msgstr "Maketni aniqlaş"
+
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:98
+#, kde-format
+msgid "Column Detection"
+msgstr "Ustunlarni aniqlaş"
+
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:99
+#, kde-format
+msgid "Full Layout Detection"
+msgstr "Maketni töliq aniqlaş"
+
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:117
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:139
+#: ../plugins/ocr/ocrad/ocrocraddialog.cpp:161
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:93
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:155
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:183
+#, kde-format
+msgid "(default)"
+msgstr "(standart)"
+
+#: ../plugins/ocr/ocrad/ocrocradengine.cpp:244
+#: ../plugins/ocr/tesseract/ocrtesseractengine.cpp:157
+#, kde-kuit-format
+msgctxt "@info"
+msgid "File <filename>%1</filename> does not exist"
+msgstr "<filename>%1</filename> fayli mavjud emas"
+
+#: ../plugins/ocr/ocrad/ocrocradengine.cpp:248
+#: ../plugins/ocr/tesseract/ocrtesseractengine.cpp:158
+#, kde-kuit-format
+msgctxt "@info"
+msgid "File <filename>%1</filename> unreadable"
+msgstr "<filename>%1</filename> faylini öqib bölmaydi"
+
+#: ../plugins/ocr/ocrad/ocrocradengine.cpp:252
+#: ../plugins/ocr/tesseract/ocrtesseractengine.cpp:165
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot open file <filename>%1</filename>"
+msgstr "<filename>%1</filename> faylini oçib bölmadi"
+
+#: ../plugins/ocr/ocrad/ocrocradengine.cpp:448
+#, kde-format
+msgid "Name or path of the OCRAD executable:"
+msgstr "OCRAD bajariluvçi fayli nomi yoki yöli:"
+
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:78
+#, kde-format
+msgid "The Tesseract executable is not configured or is not available."
+msgstr "Tesseract bajariluvçi fayli moslanmagan yoki mavjud emas."
+
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:118
+#: ../plugins/ocr/tesseract/ocrtesseractdialog.cpp:135
+#, kde-format
+msgid "Select a file if required..."
+msgstr "Agar kerak bölsa, faylni tanlang..."
+
+#: ../plugins/ocr/tesseract/ocrtesseractengine.cpp:227
+#, kde-format
+msgid "HOCR parsing error, %1"
+msgstr "HOCR tahlil xatosi, %1"
+
+#: ../plugins/ocr/tesseract/ocrtesseractengine.cpp:252
+#, kde-format
+msgid "Name or path of the Tesseract executable:"
+msgstr "Tesseract bajariluvçi fayli nomi yoki yöli:"
+
+#: formatdialog.cpp:77
+#, kde-format
+msgid ""
+"<b>Bitmap Picture</b> is a widely used format for images under MS Windows. It "
+"is suitable for color, grayscale and line art images.<p>This format is widely "
+"supported but is not recommended, use an open format instead."
+msgstr "<b>Bitmap Picture</b> — MS Windows tizimida rasmlar uçun keng qöllaniladigan format. U rangli, kulrang tusli va çiziqli rasmlar uçun mos keladi.<p>Uşbu format keng qöllab-quvvatlanadi, biroq tavsiya etilmaydi, uning örniga oçiq formatdan foydalaning."
+
+#: formatdialog.cpp:88
+#, kde-format
+msgid ""
+"<b>Portable Bitmap</b>, as used by Netpbm, is an uncompressed format for line "
+"art (bitmap) images. Only 1 bit per pixel depth is supported."
+msgstr "<b>Portable Bitmap</b> (Netpbm da işlatiladi) — çiziqli (rastrli) rasmlar uçun siqilmagan format. Pikselga faqat 1 bit çuqurlik qöllab-quvvatlanadi."
+
+#: formatdialog.cpp:97
+#, kde-format
+msgid ""
+"<b>Portable Greymap</b>, as used by Netpbm, is an uncompressed format for gray"
+"scale images. Only 8 bit per pixel depth is supported."
+msgstr "<b>Portable Greymap</b> (Netpbm da işlatiladi) — kulrang tusli rasmlar uçun siqilmagan format. Pikselga faqat 8 bit çuqurlik qöllab-quvvatlanadi."
+
+#: formatdialog.cpp:106
+#, kde-format
+msgid ""
+"<b>Portable Pixmap</b>, as used by Netpbm, is an uncompressed format for full "
+"color images. Only 24 bit per pixel RGB is supported."
+msgstr "<b>Portable Pixmap</b> (Netpbm da işlatiladi) — töliq rangli rasmlar uçun siqilmagan format. Pikselga faqat 24 bit RGB qöllab-quvvatlanadi."
+
+#: formatdialog.cpp:115
+#, kde-format
+msgid ""
+"<b>PCX</b> is a lossless compressed format which is often supported by PC imag"
+"ing applications, although it is rather old and unsophisticated.  It is suitab"
+"le for color and grayscale images.<p>This format is not recommended, use an op"
+"en format instead."
+msgstr "<b>PCX</b> — kompyuter rasm dasturlari tomonidan tez-tez qöllab-quvvatlanadigan yöqotişsiz siqilgan format, garchi u ança eski va sodda bölsa ham. U rangli va kulrang tusli rasmlar uçun mos keladi.<p>Uşbu format tavsiya etilmaydi, uning örniga oçiq formatdan foydalaning."
+
+#: formatdialog.cpp:126
+#, kde-format
+msgid ""
+"<b>X Bitmap</b> is often used by the X Window System to store cursor and icon "
+"bitmaps.<p>Unless required for this purpose, use a general purpose format inst"
+"ead."
+msgstr "<b>X Bitmap</b> köpinça X Window System da kursor va nişonça rastrlarini saqlaş uçun işlatiladi.<p>Agar aynan şu maqsad uçun kerak bölmasa, umumiy maqsadli formatdan foydalaning."
+
+#: formatdialog.cpp:135
+#, kde-format
+msgid ""
+"<b>X Pixmap</b> is often used by the X Window System for color icons and other"
+" images.<p>Unless required for this purpose, use a general purpose format inst"
+"ead."
+msgstr "<b>X Pixmap</b> köpinça X Window System da rangli nişonçalar va boşqa rasmlar uçun işlatiladi.<p>Agar aynan şu maqsad uçun kerak bölmasa, umumiy maqsadli formatdan foydalaning."
+
+#: formatdialog.cpp:144
+#, kde-format
+msgid ""
+"<b>Portable Network Graphics</b> is a lossless compressed format designed to b"
+"e portable and extensible. It is suitable for any type of color or grayscale i"
+"mages, indexed or true color.<p>PNG is an open format which is widely supporte"
+"d."
+msgstr "<b>Portable Network Graphics</b> — köçma va kengaytiriladigan bölişi uçun yaratilgan yöqotişsiz siqilgan format. U har qanday turdagi rangli yoki kulrang tusli, indekslangan yoki töliq rangli rasmlar uçun mos keladi.<p>PNG keng qöllab-quvvatlanadigan oçiq formatdir."
+
+#: formatdialog.cpp:155
+#, kde-format
+msgid ""
+"<b>JPEG</b> is a compressed format suitable for true color or grayscale images"
+". It is a lossy format, so it is not recommended for archiving or for repeated"
+" loading and saving.<p>This is an open format which is widely supported."
+msgstr "<b>JPEG</b> — töliq rangli yoki kulrang tusli rasmlar uçun mos keladigan siqilgan format. Bu yöqotişli format bölgani uçun arxivlaş yoki qayta-qayta yuklab saqlaş uçun tavsiya etilmaydi.<p>Bu keng qöllab-quvvatlanadigan oçiq formatdir."
+
+#: formatdialog.cpp:166
+#, kde-format
+msgid ""
+"<b>JPEG 2000</b> was intended as an update to the JPEG format, with the option"
+" of lossless compression, but so far is not widely supported. It is suitable f"
+"or true color or grayscale images."
+msgstr "<b>JPEG 2000</b> yöqotişsiz siqiş imkoniyati bilan JPEG formatining yangilanişi sifatida möljallangan edi, biroq hozirça keng qöllab-quvvatlanmaydi. U töliq rangli yoki kulrang tusli rasmlar uçun mos keladi."
+
+#: formatdialog.cpp:176
+#, kde-format
+msgid ""
+"<b>Encapsulated PostScript</b> is derived from the PostScript&trade; page desc"
+"ription language.  Use this format for importing into other applications, or t"
+"o use with (e.g.) TeX."
+msgstr "<b>Encapsulated PostScript</b> PostScript&trade; sahifa tavsifi tilidan kelib çiqqan. Uşbu formatdan boşqa dasturlarga import qilişda yoki (masalan) TeX bilan işlaşda foydalaning."
+
+#: formatdialog.cpp:186
+#, kde-format
+msgid ""
+"<b>Truevision Targa</b> can store full color images with an alpha channel, and"
+" is used extensively by animation and video applications.<p>This format is not"
+" recommended, use an open format instead."
+msgstr "<b>Truevision Targa</b> alfa kanalli töliq rangli rasmlarni saqlay oladi va animatsiya hamda video dasturlarda keng qöllaniladi.<p>Uşbu format tavsiya etilmaydi, uning örniga oçiq formatdan foydalaning."
+
+#: formatdialog.cpp:196
+#, kde-format
+msgid ""
+"<b>Graphics Interchange Format</b> is a popular but patent-encumbered format o"
+"ften used for web graphics.  It uses lossless compression with up to 256 color"
+"s and optional transparency.<p>For legal reasons this format is not recommende"
+"d, use an open format instead."
+msgstr "<b>Graphics Interchange Format</b> — veb-grafikada tez-tez işlatiladigan ommabop, lekin patent bilan çeklangan format. U 256 tagaça rang va ixtiyoriy şaffoflik bilan yöqotişsiz siqişdan foydalanadi.<p>Huquqiy sabablarga köra bu format tavsiya etilmaydi, uning örniga oçiq formatdan foydalaning."
+
+#: formatdialog.cpp:207
+#, kde-format
+msgid ""
+"<b>Tagged Image File Format</b> is a versatile and extensible file format wide"
+"ly supported by imaging and publishing applications. It supports indexed and t"
+"rue color images with alpha transparency.<p>Because there are many variations,"
+" there may sometimes be compatibility problems. Unless required for use with o"
+"ther applications, use an open format instead."
+msgstr "<b>Tagged Image File Format</b> — tasvir va naşriyot dasturlari tomonidan keng qöllab-quvvatlanadigan köp qirrali va kengaytiriladigan fayl formati. U alfa şaffoflikli indekslangan va töliq rangli rasmlarni qöllab-quvvatlaydi.<p>Variantlari köp bölgani uçun ba’zida moslik muammolari bölişi mumkin. Boşqa dasturlar bilan işlaş uçun talab qilinmasa, oçiq formatdan foydalaning."
+
+#: formatdialog.cpp:219
+#, kde-format
+msgid ""
+"<b>Multiple-image Network Graphics</b> is derived from the PNG standard and is"
+" intended for animated images.  It is an open format suitable for all types of"
+" images.<p>Images produced by a scanner will not be animated, so unless specif"
+"ically required for use with other applications use PNG instead."
+msgstr "<b>Multiple-image Network Graphics</b> PNG standartidan olingan bölib, animatsiyali rasmlar uçun möljallangan. Bu barça turdagi rasmlar uçun mos keladigan oçiq formatdir.<p>Skaner orqali olingan rasmlar animatsiyali bölmaydi, şuning uçun boşqa dasturlar uçun maxsus talab qilinmasa, PNG dan foydalaning."
+
+#: formatdialog.cpp:231
+#, kde-format
+msgid ""
+"This is the <b>Silicon Graphics</b> native image file format, supporting 24 bi"
+"t true color images with optional lossless compression.<p>Unless specifically "
+"required, use an open format instead."
+msgstr "Bu <b>Silicon Graphics</b> ning asosiy rasm fayli formati bölib, ixtiyoriy yöqotişsiz siqiş bilan 24 bitli töliq rangli rasmlarni qöllab-quvvatlaydi.<p>Agar maxsus talab qilinmasa, oçiq formatdan foydalaning."
+
+#: formatdialog.cpp:241
+#, kde-format
+msgid ""
+"<b>Wireless Bitmap</b> is a monochrome bitmap format optimised for WAP mobile "
+"devices.  It supports black and white bitmaps only.<p>Unless specifically requ"
+"ired, use an general purpose format instead."
+msgstr "<b>Wireless Bitmap</b> — WAP mobil qurilmalar uçun moslaştirilgan monoxrom rastrli format. U faqat oq-qora rastrlarni qöllab-quvvatlaydi.<p>Agar maxsus talab qilinmasa, umumiy maqsadli formatdan foydalaning."
+
+#: formatdialog.cpp:251
+#, kde-format
+msgid ""
+"<b>WebP</b> is intended to be an open standard for true colour images with opt"
+"ional transparency.  It is widely supported by modern web browsers and graphic"
+"s software.<p>Various compression methods, both lossy and lossless, are suppor"
+"ted. Lossy compression is not recommended for archiving or for repeated loadin"
+"g and saving."
+msgstr "<b>WebP</b> ixtiyoriy şaffoflikka ega töliq rangli rasmlar uçun oçiq standart sifatida yaratilgan. U zamonaviy veb-brauzerlar va grafik dasturlar tomonidan keng qöllab-quvvatlanadi.<p>Yöqotişli hamda yöqotişsiz turli siqiş usullari qöllab-quvvatlanadi. Yöqotişli siqiş arxivlaş yoki qayta-qayta yuklab saqlaş uçun tavsiya etilmaydi."
+
+#: formatdialog.cpp:280
+#, kde-format
+msgid "Save Assistant"
+msgstr "Saqlaş yordamçisi"
+
+#: formatdialog.cpp:306
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Select a format to save the scanned image.<nl/>This is a <emphasis strong=\"1"
+"\">%1</emphasis>."
+msgstr "Skanerlangan rasmni saqlaş uçun formatni tanlang.<nl/>Bu <emphasis strong=\"1\">%1</emphasis>."
+
+#: formatdialog.cpp:316
+#, kde-format
+msgid "File format:"
+msgstr "Fayl formati:"
+
+#: formatdialog.cpp:338
+#, kde-format
+msgid "Image sub-format:"
+msgstr "Rasm qism-formati:"
+
+#: formatdialog.cpp:384
+#, kde-format
+msgid "File name:"
+msgstr "Fayl nomi:"
+
+#: formatdialog.cpp:398
+#, kde-format
+msgid "Select Format..."
+msgstr "Formatni tanlaş..."
+
+#: formatdialog.cpp:436
+#, kde-format
+msgid "No format selected."
+msgstr "Format tanlanmagan."
+
+#: formatdialog.cpp:470
+#, kde-format
+msgid "No information is available for this format."
+msgstr "Uşbu format uçun ma’lumot mavjud emas."
+
+#: galleryroot.cpp:100
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Unable to create the directory <filename>%1</filename><nl/>for the Kooka galle"
+"ry - %3..<nl/><nl/>Your document directory <filename>%2</filename><nl/>will be"
+" used.<nl/><nl/>Check the document directory setting and permissions."
+msgstr "Kooka galereyasi uçun <filename>%1</filename> jildini<nl/>yaratib bölmadi - %3..<nl/><nl/>Sizning hujjatlar jildingiz (<filename>%2</filename>)<nl/>işlatiladi.<nl/><nl/>Hujjatlar jildi sozlamasi va ruxsatlarini tekşiring."
+
+#: galleryroot.cpp:111
+#, kde-format
+msgid "Error creating gallery"
+msgstr "Galereya yaratişda xatolik"
+
+#: galleryroot.cpp:159
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"An old Kooka gallery was found at <filename>%1</filename>.<nl/>The preferred n"
+"ew location is now <filename>%2</filename>.<nl/><nl/>Do you want to create a n"
+"ew gallery at the new location?"
+msgstr "<filename>%1</filename> manzilida eski Kooka galereyasi topildi.<nl/>Hozirda tavsiya etiladigan yangi joylaşuv: <filename>%2</filename>.<nl/><nl/>Yangi joylaşuvda yangi galereya yaratişni istaysizmi?"
+
+#: galleryroot.cpp:163
+#, kde-format
+msgid "Create New Gallery"
+msgstr "Yangi galereya yaratiş"
+
+#: galleryroot.cpp:164
+#, kde-format
+msgctxt "@action:button"
+msgid "Create New"
+msgstr "Yangi yaratiş"
+
+#: galleryroot.cpp:165
+#, kde-format
+msgctxt "@action:button"
+msgid "Continue With Old"
+msgstr "Eskisi bilan davom etiş"
+
+#: galleryroot.cpp:174 galleryroot.cpp:188
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Kooka will use the new gallery, <link url=\"file:%1\"><filename>%1</filename><"
+"/link>.<nl/><nl/>If you wish to add the images from your old gallery <link url"
+"=\"file:%2\"><filename>%2</filename></link>,<nl/>then you may do so by simply "
+"copying or moving the files."
+msgstr "Kooka yangi galereyadan foydalanadi: <link url=\"file:%1\"><filename>%1</filename></link>.<nl/><nl/>Agar eski galereyangizdagi (<link url=\"file:%2\"><filename>%2</filename></link>) rasmlarni qöşmoqçi bölsangiz,<nl/>fayllarni şunçaki nusxalaş yoki köçiriş orqali buni qilişingiz mumkin."
+
+#: galleryroot.cpp:178
+#, kde-format
+msgid "New Gallery Created"
+msgstr "Yangi galereya yaratildi"
+
+#: galleryroot.cpp:192
+#, kde-format
+msgid "Old Gallery Exists"
+msgstr "Eski galereya mavjud"
+
+#: imagetransform.cpp:59
+#, kde-format
+msgid "Rotate image +90 degrees"
+msgstr "Rasmni +90 gradusga buriş"
+
+#: imagetransform.cpp:66
+#, kde-format
+msgid "Rotate image 180 degrees"
+msgstr "Rasmni 180 gradusga buriş"
+
+#: imagetransform.cpp:71
+#, kde-format
+msgid "Rotate image -90 degrees"
+msgstr "Rasmni -90 gradusga buriş"
+
+#: imagetransform.cpp:77
+#, kde-format
+msgid "Mirror image horizontally"
+msgstr "Rasmni gorizontal aks ettiriş"
+
+#: imagetransform.cpp:82
+#, kde-format
+msgid "Mirror image vertically"
+msgstr "Rasmni vertikal aks ettiriş"
+
+#: imagetransform.cpp:94
+#, kde-format
+msgid "Error updating image %1"
+msgstr "%1 rasmini yangilaşda xatolik"
+
+#: imgprintdialog.cpp:82
+#, kde-format
+msgctxt "@title:window"
+msgid "Print Image"
+msgstr "Tasvirni çop etiş"
+
+#: imgprintdialog.cpp:105
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Invalid print options were specified:\n"
+"\n"
+"%1"
+msgstr ""
+"Notöğri çop etiş parametrlari körsatildi:\n"
+"\n"
+"%1"
+
+#: imgprintdialog.cpp:106
+#, kde-format
+msgctxt "@title:window"
+msgid "Cannot Print"
+msgstr "Çop etib bölmadi"
+
+#: imgprintdialog.cpp:125
+#, kde-format
+msgctxt "@title:tab"
+msgid "Image"
+msgstr "Rasm"
+
+#: imgprintdialog.cpp:145
+#, kde-format
+msgctxt "@title:group"
+msgid "Scaling"
+msgstr "Massştablaş"
+
+#: imgprintdialog.cpp:153
+#, kde-format
+msgctxt "@option:radio"
+msgid "Size as on screen"
+msgstr "Ekrandagi kabi ölçam"
+
+#: imgprintdialog.cpp:154
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Print at the same size as seen on screen, determined by the screen resolu"
+"tion.</div>"
+msgstr "<div>Ekran ruxsati bilan belgilanadigan, ekranda köringani kabi ölçamda çop etiş.</div>"
+
+#: imgprintdialog.cpp:158
+#, kde-format
+msgid "Screen resolution:"
+msgstr "Ekran ruxsati:"
+
+#: imgprintdialog.cpp:163
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>This is the current screen resolution. It cannot be changed here.</div>"
+msgstr "<div>Bu joriy ekran ruxsati. Uni bu yerda özgartirib bölmaydi.</div>"
+
+#: imgprintdialog.cpp:167
+#, kde-format
+msgctxt "@option:radio"
+msgid "Size as scanned"
+msgstr "Skanerlangan ölçamda"
+
+#: imgprintdialog.cpp:168
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Print at a size determined by the scan resolution. The resolution is save"
+"d with the image and used if available; if it is not, it can be entered here.<"
+"/div>"
+msgstr "<div>Skanerlaş ruxsati bilan belgilanadigan ölçamda çop etiş. Ruxsat rasm bilan birga saqlanadi va mavjud bölsa işlatiladi; agar bölmasa, bu yerga kiritilişi mumkin.</div>"
+
+#: imgprintdialog.cpp:172
+#, kde-format
+msgid "Scan resolution:"
+msgstr "Skanerlaş ruxsati:"
+
+#: imgprintdialog.cpp:177
+#, kde-format
+msgctxt "@item:intext abbreviation for 'dots per inch'"
+msgid " dpi"
+msgstr " dpi"
+
+#: imgprintdialog.cpp:178
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>This is the scan resolution as saved with the image. It can be changed if"
+" necessary.</div>"
+msgstr "<div>Bu rasm bilan birga saqlangan skanerlaş ruxsati. Zarurat bölsa, uni özgartiriş mumkin.</div>"
+
+#: imgprintdialog.cpp:185
+#, kde-format
+msgctxt "@option:radio"
+msgid "Custom size"
+msgstr "Ixtiyoriy ölçam"
+
+#: imgprintdialog.cpp:186
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Print scaled to the specified size. The image is centered on the paper.</"
+"div>"
+msgstr "<div>Körsatilgan ölçamga moslab çop etiş. Rasm qoğoz markaziga joylaştiriladi.</div>"
+
+#: imgprintdialog.cpp:190
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Image width:"
+msgstr "Rasm kengligi:"
+
+#: imgprintdialog.cpp:195 imgprintdialog.cpp:209
+#, kde-format
+msgctxt "@item:intext abbreviation for 'millimetres'"
+msgid " mm"
+msgstr " mm"
+
+#: imgprintdialog.cpp:196
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<div>The width at which the image will be printed.</div>"
+msgstr "<div>Rasm çop etiladigan kenglik.</div>"
+
+#: imgprintdialog.cpp:204
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Image height:"
+msgstr "Rasm balandligi:"
+
+#: imgprintdialog.cpp:210
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "<div>The height at which the image will be printed.</div>"
+msgstr "<div>Rasm çop etiladigan balandlik.</div>"
+
+#: imgprintdialog.cpp:219
+#, kde-format
+msgctxt "@option:radio"
+msgid "Fit to page"
+msgstr "Sahifaga siğdiriş"
+
+#: imgprintdialog.cpp:220
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Print using as much of the available space on the paper as possible. The "
+"aspect ratio can be maintained.</div>"
+msgstr "<div>Qoğozdagi mavjud joydan iloji boriça köproq foydalanib çop etiş. Tomonlar nisbatini saqlaş mumkin.</div>"
+
+#: imgprintdialog.cpp:231
+#, kde-format
+msgctxt "@title:group"
+msgid "Other Options"
+msgstr "Boşqa parametrlar"
+
+#: imgprintdialog.cpp:235
+#, kde-format
+msgctxt "@option:check"
+msgid "Maintain aspect ratio"
+msgstr "Tomonlar nisbatini saqlaş"
+
+#: imgprintdialog.cpp:236
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Adjust the height or width to maintain the original aspect ratio of the p"
+"rinted image.</div>"
+msgstr "<div>Çop etiladigan rasmning asl tomonlar nisbatini saqlaş uçun balandlik yoki kenglikni moslaş.</div>"
+
+#: imgprintdialog.cpp:245
+#, kde-format
+msgctxt "@option:check"
+msgid "Low resolution (fast draft print)"
+msgstr "Past ruxsat (tezkor qoralama çop etiş)"
+
+#: imgprintdialog.cpp:246
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Print at as low a resolution as possible. This may not work as intended o"
+"n all printers.</div>"
+msgstr "<div>Iloji boriça past ruxsatda çop etiş. Bu barça printerlarda kutilganidek işlamasligi mumkin.</div>"
+
+#: imgprintdialog.cpp:252
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Cut marks:"
+msgstr "Qirqim belgilari:"
+
+#: imgprintdialog.cpp:256
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "None"
+msgstr "Yöq"
+
+#: imgprintdialog.cpp:257
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "For multiple pages"
+msgstr "Köp sahifalar uçun"
+
+#: imgprintdialog.cpp:258
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Always"
+msgstr "Har doim"
+
+#: imgprintdialog.cpp:259
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<div>Select whether cut/join marks are printed. The marks will reduce the avai"
+"lable printable area.</div>"
+msgstr "<div>Qirqim/birlaşuv belgilari çop etilişini tanlang. Belgilar çop etiş maydonini qisqartiradi.</div>"
+
+#: imgprintdialog.cpp:270
+#, kde-format
+msgctxt "@title:group"
+msgid "Print Layout"
+msgstr "Çop etiş maketi"
+
+#: imgprintdialog.cpp:275
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Image size:"
+msgstr "Tasvir ölçami:"
+
+#: imgprintdialog.cpp:278
+#, kde-format
+msgctxt "@info:status width,height pixels"
+msgid "%1 x %2 pix"
+msgstr "%1 x %2 piksel"
+
+#: imgprintdialog.cpp:283
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Available print area:"
+msgstr "Mavjud çop etiş maydoni:"
+
+#: imgprintdialog.cpp:290
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Image print area:"
+msgstr "Rasm çop etiş maydoni:"
+
+#: imgprintdialog.cpp:297
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Pages required:"
+msgstr "Kerakli sahifalar:"
+
+#: imgprintdialog.cpp:360
+#, kde-format
+msgctxt "@info:status"
+msgid "%1 dpi"
+msgstr "%1 dpi"
+
+#: imgprintdialog.cpp:377
+#, kde-format
+msgid "The scan resolution must be specified for scaling to it."
+msgstr "Ölçamlaş uçun skanerlaş ruxsati körsatilişi şart."
+
+#: imgprintdialog.cpp:382
+#, kde-format
+msgid ""
+"A valid size must be specified for custom scaling. One or both of the specifie"
+"d dimensions is zero."
+msgstr "Ixtiyoriy ölçamlaş uçun töğri ölçam körsatilişi şart. Körsatilgan ölçamlardan biri yoki ikkalasi nolga teng."
+
+#: imgprintdialog.cpp:460 imgprintdialog.cpp:464
+#, kde-format
+msgctxt "@info:status width,height millimetres"
+msgid "%1 x %2 mm"
+msgstr "%1 x %2 mm"
+
+#: imgprintdialog.cpp:468
+#, kde-format
+msgctxt "@info:status total"
+msgid "%1"
+msgstr "%1"
+
+#: imgprintdialog.cpp:470
+#, kde-format
+msgctxt "@info:status total(rows,cols)"
+msgid "%1 (%2 x %3)"
+msgstr "%1 (%2 x %3)"
+
+#: imgsaver.cpp:65
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The directory <filename>%2</filename><nl/>could not be accessed.<nl/>%1"
+msgstr "<filename>%2</filename> jildiga<nl/>kirib bölmadi.<nl/>%1"
+
+#: imgsaver.cpp:76
+#, kde-kuit-format
+msgctxt "@info"
+msgid "The directory <filename>%2</filename><nl/>could not be created.<nl/>%1"
+msgstr "<filename>%2</filename> jildini<nl/>yaratib bölmadi.<nl/>%1"
+
+#: imgsaver.cpp:330
+#, kde-format
+msgid "indexed color image (up to 8 bit depth)"
+msgstr "indekslangan rangli rasm (8 bitgaça çuqurlik)"
+
+#: imgsaver.cpp:334
+#, kde-format
+msgid "gray scale image (up to 8 bit depth)"
+msgstr "kulrang tusli rasm (8 bitgaça çuqurlik)"
+
+#: imgsaver.cpp:338
+#, kde-format
+msgid "lineart image (black and white, 1 bit depth)"
+msgstr "çiziqli rasm (oq-qora, 1 bit çuqurlik)"
+
+#: imgsaver.cpp:342
+#, kde-format
+msgid "high/true color image (more than 8 bit depth)"
+msgstr "töliq rangli rasm (8 bitdan ortiq çuqurlik)"
+
+#: imgsaver.cpp:346
+#, kde-format
+msgid "unknown image type %1"
+msgstr "noma’lum rasm turi %1"
+
+#: imgsaver.cpp:368
+#, kde-format
+msgid "Save OK"
+msgstr "Saqlandi"
+
+#: imgsaver.cpp:370
+#, kde-format
+msgid "Permission denied"
+msgstr "Ruxsat yöq."
+
+#: imgsaver.cpp:372
+#, kde-format
+msgid "Bad file name"
+msgstr "Notöğri fayl nomi"
+
+#: imgsaver.cpp:374
+#, kde-format
+msgid "No space left on device"
+msgstr "Qurilmada böş joy qolmadi"
+
+#: imgsaver.cpp:376
+#, kde-format
+msgid "Cannot write image format '%1'"
+msgstr "'%1' rasm formatini yozib bölmadi"
+
+#: imgsaver.cpp:378
+#, kde-format
+msgid "Cannot write using protocol '%1'"
+msgstr "'%1' protokoli orqali yozib bölmadi"
+
+#: imgsaver.cpp:380
+#, kde-format
+msgid "User cancelled saving"
+msgstr "Foydalanuvçi saqlaşni bekor qildi"
+
+#: imgsaver.cpp:382
+#, kde-format
+msgid "Cannot create directory"
+msgstr "Jildni yaratib bölmadi"
+
+#: imgsaver.cpp:384
+#, kde-format
+msgid "Save failed"
+msgstr "Saqlab bölmadi"
+
+#: imgsaver.cpp:386
+#, kde-format
+msgid "Bad parameter"
+msgstr "Notöğri parametr"
+
+#: imgsaver.cpp:388
+#, kde-format
+msgid "Unknown status %1"
+msgstr "Noma’lum holat %1"
+
+#: imgsaver.cpp:411
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"The file name you supplied has no file extension.<nl/>Should the original one "
+"be added?<nl/><nl/>This would result in the new file name <filename>%1</filena"
+"me>"
+msgstr "Siz kiritgan fayl nomida kengaytma yöq.<nl/>Asl kengaytma qöşilsinmi?<nl/><nl/>Natijada yangi fayl nomi <filename>%1</filename> böladi"
+
+#: imgsaver.cpp:414
+#, kde-format
+msgid "Extension Missing"
+msgstr "Kengaytma yetişmayapti"
+
+#: imgsaver.cpp:415
+#, kde-format
+msgid "Add Extension"
+msgstr "Kengaytma qöşiş"
+
+#: imgsaver.cpp:416
+#, kde-format
+msgid "Do Not Add"
+msgstr "Qöşmaslik"
+
+#: imgsaver.cpp:441
+#, kde-format
+msgid "Target already exists"
+msgstr "Maqsad allaqaçon mavjud"
+
+#: imgsaver.cpp:454
+#, kde-format
+msgid "Unable to copy the file"
+msgstr "Fayldan nusxa olib bölmadi"
+
+#: imgsaver.cpp:455
+#, kde-format
+msgid "Unable to rename the file"
+msgstr "Fayl nomini özgartirib bölmadi"
+
+#: imgsaver.cpp:456
+#, kde-format
+msgid "Error copying file"
+msgstr "Fayldan nusxa olişda xatolik"
+
+#: imgsaver.cpp:457
+#, kde-format
+msgid "Error renaming file"
+msgstr "Fayl nomini özgartirişda xatolik"
+
+#: imgsaver.cpp:458
+#, kde-kuit-format
+msgctxt "@info"
+msgid "%1 <filename>%3</filename><nl/>%2"
+msgstr "%1 <filename>%3</filename><nl/>%2"
+
+#: kooka.cpp:106
+#, kde-format
+msgid "KDE Scanning"
+msgstr "KDE Skanerlaş"
+
+#: kooka.cpp:142
+#, kde-format
+msgid "Scale to Width"
+msgstr "Kenglik böyiça ölçamlaş"
+
+#: kooka.cpp:153
+#, kde-format
+msgid "Scale to Height"
+msgstr "Balandlik böyiça ölçamlaş"
+
+#: kooka.cpp:162
+#, kde-format
+msgid "Original Size"
+msgstr "Asl hajmi"
+
+#: kooka.cpp:168
+#, kde-format
+msgid "Set Zoom..."
+msgstr "Maştabni belgilaş..."
+
+#: kooka.cpp:174
+#, kde-format
+msgid "Keep Zoom Setting"
+msgstr "Maştab sozlamasini saqlaş"
+
+#: kooka.cpp:182
+#, kde-format
+msgid "New Image From Selection"
+msgstr "Tanlovdan yangi rasm"
+
+#: kooka.cpp:187
+#, kde-format
+msgid "Mirror Vertically"
+msgstr "Vertikal aks ettiriş"
+
+#: kooka.cpp:194
+#, kde-format
+msgid "Mirror Horizontally"
+msgstr "Gorizontal aks ettiriş"
+
+#: kooka.cpp:204
+#, kde-format
+msgid "Rotate Counter-Clockwise"
+msgstr "Soat miliga qarşi buriş"
+
+#: kooka.cpp:211
+#, kde-format
+msgid "Rotate Clockwise"
+msgstr "Soat mili böylab buriş"
+
+#: kooka.cpp:218
+#, kde-format
+msgid "Rotate 180 Degrees"
+msgstr "180 darajaga buriş"
+
+#: kooka.cpp:227
+#, kde-format
+msgid "New Folder..."
+msgstr "Yangi jild..."
+
+#: kooka.cpp:232
+#, kde-format
+msgid "Open With"
+msgstr "Bilan oçiş"
+
+#: kooka.cpp:238
+#, kde-format
+msgid "Save Image..."
+msgstr "Rasmni saqlaş..."
+
+#: kooka.cpp:245
+#, kde-format
+msgid "Import Image..."
+msgstr "Rasmni import qiliş..."
+
+#: kooka.cpp:250 kooka.cpp:539
+#, kde-format
+msgid "Delete Image"
+msgstr "Rasmni öçiriş"
+
+#: kooka.cpp:257 kooka.cpp:540
+#, kde-format
+msgid "Rename Image"
+msgstr "Rasm nomini özgartiriş"
+
+#: kooka.cpp:263 kooka.cpp:538
+#, kde-format
+msgid "Unload Image"
+msgstr "Rasmni yopiş"
+
+#: kooka.cpp:270
+#, kde-format
+msgid "Properties..."
+msgstr "Xususiyatlar..."
+
+#: kooka.cpp:279
+#, kde-format
+msgid "Select Scan Device..."
+msgstr "Skaner qurilmasini tanlaş..."
+
+#: kooka.cpp:283 kookaview.cpp:540
+#, kde-format
+msgid "Add Scan Device..."
+msgstr "Skaner qurilmasini qöşiş..."
+
+#: kooka.cpp:289
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#: kooka.cpp:294
+#, kde-format
+msgid "Start Scan"
+msgstr "Skanerlaşni boşlaş"
+
+#: kooka.cpp:299
+#, kde-format
+msgid "Scan Presets..."
+msgstr "Skanerlaş andozalari..."
+
+#: kooka.cpp:304
+#, kde-format
+msgid "Auto Select"
+msgstr "Avtomatik tanlaş"
+
+#: kooka.cpp:312
+#, kde-format
+msgid "OCR Image..."
+msgstr "Rasmni OCR qiliş..."
+
+#: kooka.cpp:316
+#, kde-format
+msgid "OCR Selection..."
+msgstr "Tanlovni OCR qiliş..."
+
+#: kooka.cpp:320
+#, kde-format
+msgid "OCR File..."
+msgstr "Faylni OCR qiliş..."
+
+#: kooka.cpp:324
+#, kde-format
+msgid "Save OCR Result Text..."
+msgstr "OCR natija matnini saqlaş..."
+
+#: kooka.cpp:329
+#, kde-format
+msgid "Spell Check OCR Result..."
+msgstr "OCR natijasini imlo tekşiriş..."
+
+#: kooka.cpp:526
+#, kde-format
+msgid "Unload Folder"
+msgstr "Jildni yopiş"
+
+#: kooka.cpp:527
+#, kde-format
+msgid "Delete Folder"
+msgstr "Jildni öçiriş"
+
+#: kooka.cpp:528
+#, kde-format
+msgid "Rename Folder"
+msgstr "Jild nomini özgartiriş"
+
+#: kookagallery.cpp:56
+#, kde-format
+msgid "Folder:"
+msgstr "Jild:"
+
+#: kookapref.cpp:55
+#, kde-format
+msgid "Preferences"
+msgstr "Afzalliklar"
+
+#: kookapref.cpp:57
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: kookapref.cpp:57
+#, kde-format
+msgid "General Options"
+msgstr "Umumiy parametrlar"
+
+#: kookapref.cpp:58
+#, kde-format
+msgid "Startup"
+msgstr "Işga tuşiş"
+
+#: kookapref.cpp:58
+#, kde-format
+msgid "Startup Options"
+msgstr "Işga tüşiş parametrlari"
+
+#: kookapref.cpp:59
+#, kde-format
+msgid "Image Saving"
+msgstr "Tasvirni saqlaş"
+
+#: kookapref.cpp:59
+#, kde-format
+msgid "Image Saving Options"
+msgstr "Rasmni saqlaş parametrlari"
+
+#: kookapref.cpp:60
+#, kde-format
+msgid "Gallery & Thumbnails"
+msgstr "Galereya va eskizlar"
+
+#: kookapref.cpp:60
+#, kde-format
+msgid "Image Gallery and Thumbnail View"
+msgstr "Rasm galereyasi va eskizlar körinişi"
+
+#: kookapref.cpp:61 kookaview.cpp:271
+#, kde-format
+msgid "OCR"
+msgstr "OCR"
+
+#: kookascanparams.cpp:122
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<title>Gallery Mode - No scanner selected</title><nl/><nl/>In this mode you ca"
+"n browse, manipulate and OCR images already in the gallery.<nl/><nl/><link url"
+"=\"a:1\">Select a scanner device</link> to perform scanning, or <link url=\"a:"
+"2\">add a device</link> if a scanner is not automatically detected."
+msgstr "<title>Galereya rejimi - Skaner tanlanmagan</title><nl/><nl/>Uşbu rejimda galereyada mavjud rasmlarni köriş, tahrirlaş va OCR qilişingiz mumkin.<nl/><nl/>Skanerlaşni bajariş uçun <link url=\"a:1\">skaner qurilmasini tanlang</link> yoki agar skaner avtomatik aniqlanmagan bölsa <link url=\"a:2\">qurilma qöşing</link>."
+
+#: kookascanparams.cpp:168
+#, kde-format
+msgid "Scan &destination:"
+msgstr "Skanerlaş &manzili:"
+
+#: kookascanparams.cpp:204
+#, kde-kuit-format
+msgctxt "@info"
+msgid "No destination selected"
+msgstr "Manzil tanlanmagan"
+
+#: kookascanparams.cpp:214
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Unable to load plugin '%1'"
+msgstr "'%1' plaginini yuklab bölmadi"
+
+#. i18n: ectx: label, entry (StartupReadImage), group (Startup)
+#: kookasettings.kcfg:50
+#, kde-format
+msgid "Load the last selected image into the viewer"
+msgstr "Oxirgi tanlangan rasmni köruvçiga yuklaş"
+
+#. i18n: ectx: tooltip, entry (StartupReadImage), group (Startup)
+#: kookasettings.kcfg:51
+#, kde-format
+msgid ""
+"<div>Check this if you want Kooka to load the last selected image into the vie"
+"wer on startup.<br/><br/>If your images are large, that might slow down Kooka'"
+"s startup.</div>"
+msgstr "<div>Kooka işga tüşganda oxirgi tanlangan rasmni köruvçiga yuklaşini istasangiz, buni belgilang.<br/><br/>Agar rasmlaringiz katta bölsa, bu Kooka ning işga tüşişini sekinlaştirişi mumkin.</div>"
+
+#. i18n: ectx: label, entry (SaverAskForFormat), group (Files)
+#: kookasettings.kcfg:65
+#, kde-format
+msgid "Always use the Save Assistant"
+msgstr "Doimo Saqlaş yordamçisidan foydalaniş"
+
+#. i18n: ectx: tooltip, entry (SaverAskForFormat), group (Files)
+#: kookasettings.kcfg:66
+#, kde-format
+msgid ""
+"<div>Check this if you want to always use the image save assistant, even if th"
+"ere is a default format for the image type.</div>"
+msgstr "<div>Rasm turi uçun standart format mavjud bölsa ham, doimo rasmni saqlaş yordamçisidan foydalanişni istasangiz, buni belgilang.</div>"
+
+#. i18n: ectx: label, entry (SaverAskForFilename), group (Files)
+#: kookasettings.kcfg:71
+#, kde-format
+msgid "Ask for file name when saving"
+msgstr "Saqlaşda fayl nomini söraş"
+
+#. i18n: ectx: tooltip, entry (SaverAskForFilename), group (Files)
+#: kookasettings.kcfg:72
+#, kde-format
+msgid ""
+"<div>Check this if you want to always enter a file name when scanning an image"
+".</div>"
+msgstr "<div>Rasmni skanerlaşda doimo fayl nomini kiritişni istasangiz, buni belgilang.</div>"
+
+#. i18n: ectx: label, entry (SaverOnlyRecommendedTypes), group (Files)
+#: kookasettings.kcfg:77
+#, kde-format
+msgid "Only show recommended formats for this image type"
+msgstr "Uşbu rasm turi uçun faqat tavsiya etilgan formatlarni körsatiş"
+
+#. i18n: ectx: tooltip, entry (SaverOnlyRecommendedTypes), group (Files)
+#: kookasettings.kcfg:78
+#, kde-format
+msgid ""
+"<div>Check this to only show recommended file formats for the scan type. Unche"
+"ck it to show all compatible formats.</div>"
+msgstr "<div>Skanerlaş turi uçun faqat tavsiya etilgan fayl formatlarini körsatiş uçun belgilang. Barça mos formatlarni körsatiş uçun belgini olib taşlang.</div>"
+
+#. i18n: ectx: label, entry (SaverAlwaysUseFormat), group (Files2)
+#: kookasettings.kcfg:91
+#, kde-format
+msgid "Always use this save format for this image type"
+msgstr "Uşbu rasm turi uçun doimo şu saqlaş formatidan foydalaniş"
+
+#. i18n: ectx: tooltip, entry (SaverAlwaysUseFormat), group (Files2)
+#: kookasettings.kcfg:92
+#, kde-format
+msgid ""
+"<div>Check this to remember the selected file format for the scanned image typ"
+"e and not ask for it again.</div>"
+msgstr "<div>Skanerlangan rasm turi uçun tanlangan fayl formatini eslab qoliş va qayta söramaslik uçun buni belgilang.</div>"
+
+#. i18n: ectx: label, entry (GalleryAllowRename), group (Gallery)
+#: kookasettings.kcfg:125
+#, kde-format
+msgid "Allow click-to-rename"
+msgstr "Bosiş orqali nomini özgartirişga ruxsat beriş"
+
+#. i18n: ectx: tooltip, entry (GalleryAllowRename), group (Gallery)
+#: kookasettings.kcfg:126
+#, kde-format
+msgid ""
+"<div>Check this if you want to be able to rename gallery items by clicking on "
+"them (otherwise, use the \"Rename\" menu option).</div>"
+msgstr "<div>Galereya elementlarining nomini ustiga bosiş orqali özgartira olişni istasangiz, buni belgilang (aks holda \"Nomini özgartiriş\" menyu bandidan foydalaning).</div>"
+
+#. i18n: ectx: label, entry (GalleryLayout), group (Gallery)
+#: kookasettings.kcfg:131
+#, kde-format
+msgid "Show recent folders:"
+msgstr "Oxirgi jildlarni körsatiş:"
+
+#. i18n: ectx: tooltip, entry (GalleryLayout), group (Gallery)
+#: kookasettings.kcfg:132
+#, kde-format
+msgid ""
+"<div>Select whether and where a list of recently accessed gallery folders will"
+" be shown.</div>"
+msgstr "<div>Yaqinda oçilgan galereya jildlari röyxati körsatilişi va qayerda körsatilişini tanlang.</div>"
+
+#. i18n: ectx: label, entry (ThumbnailCustomBackground), group (thumbnailView)
+#: kookasettings.kcfg:152
+#, kde-format
+msgid "Use a custom background image"
+msgstr "Ixtiyoriy orqa fon rasmidan foydalaniş"
+
+#. i18n: ectx: tooltip, entry (ThumbnailCustomBackground), group (thumbnailView)
+#: kookasettings.kcfg:153
+#, kde-format
+msgid "<div>Set a custom background image for the thumbnail view.</div>"
+msgstr "<div>Eskizlar körinişi uçun ixtiyoriy orqa fon rasmini belgilaş.</div>"
+
+#. i18n: ectx: label, entry (ThumbnailBackgroundPath), group (thumbnailView)
+#: kookasettings.kcfg:158
+#, kde-format
+msgid "Image:"
+msgstr "Rasm:"
+
+#. i18n: ectx: tooltip, entry (ThumbnailBackgroundPath), group (thumbnailView)
+#: kookasettings.kcfg:159
+#, kde-format
+msgid "<div>The background image to use for the thumbnail view.</div>"
+msgstr "<div>Eskizlar körinişi uçun işlatiladigan orqa fon rasmi.</div>"
+
+#. i18n: ectx: label, entry (ThumbnailPreviewSize), group (thumbnailView)
+#: kookasettings.kcfg:165
+#, kde-format
+msgid "Preview size:"
+msgstr "Oldindan köriş ölçami:"
+
+#. i18n: ectx: tooltip, entry (ThumbnailPreviewSize), group (thumbnailView)
+#: kookasettings.kcfg:166
+#, kde-format
+msgid "<div>Select the default preview size for the thumbnail view.</div>"
+msgstr "<div>Eskizlar körinişi uçun standart oldindan köriş ölçamini tanlang.</div>"
+
+#. i18n: ectx: label, entry (OcrGocrDustSize), group (gocr)
+#: kookasettings.kcfg:205
+#, kde-format
+msgid "Dust size:"
+msgstr "Çang ölçami:"
+
+#. i18n: ectx: tooltip, entry (OcrGocrDustSize), group (gocr)
+#: kookasettings.kcfg:206
+#, kde-format
+msgid ""
+"<div>Clusters smaller than this size will be considered to be noise, and ignor"
+"ed.  0 means to not detect dust clusters, -1 means to automatically detect the"
+"m. The default is 10.</div>"
+msgstr "<div>Uşbu ölçamdan kiçik bölgan töplamlar şovqin deb hisoblanadi va e’tiborsiz qoldiriladi. 0 çang töplamlarini aniqlamaslikni, -1 esa ularni avtomatik aniqlaşni bildiradi. Standart qiymat — 10.</div>"
+
+#. i18n: ectx: label, entry (OcrGocrGrayLevel), group (gocr)
+#: kookasettings.kcfg:211
+#, kde-format
+msgid "Gray level:"
+msgstr "Kulrang darajasi:"
+
+#. i18n: ectx: tooltip, entry (OcrGocrGrayLevel), group (gocr)
+#: kookasettings.kcfg:212
+#, kde-format
+msgid ""
+"<div>The threshold value below which gray pixels are considered to be black. 0"
+" means to automatically detect the gray level.  The default is 160.</div>"
+msgstr "<div>Undan pastdagi kulrang piksellar qora deb hisoblanadigan çegara qiymati. 0 kulrang darajasini avtomatik aniqlaşni bildiradi. Standart qiymat — 160.</div>"
+
+#. i18n: ectx: label, entry (OcrGocrSpaceWidth), group (gocr)
+#: kookasettings.kcfg:217
+#, kde-format
+msgid "Space width:"
+msgstr "Böşliq kengligi:"
+
+#. i18n: ectx: tooltip, entry (OcrGocrSpaceWidth), group (gocr)
+#: kookasettings.kcfg:218
+#, kde-format
+msgid ""
+"<div>The minimum gap in pixels considered to be word spacing. The default is 0"
+" which means to automatically detect spacing.</div>"
+msgstr "<div>Sözlar orasidagi masofa deb hisoblanadigan piksellardagi minimal oraliq. Standart qiymat — 0, bu oraliqni avtomatik aniqlaşni bildiradi.</div>"
+
+#. i18n: ectx: label, entry (OcrGocrCertainty), group (gocr)
+#: kookasettings.kcfg:223
+#, kde-format
+msgid "Certainty:"
+msgstr "Işonçlilik:"
+
+#. i18n: ectx: tooltip, entry (OcrGocrCertainty), group (gocr)
+#: kookasettings.kcfg:224
+#, kde-format
+msgid ""
+"<div>The acceptance certainty threshold for recognition, characters with a low"
+"er certainty are considered to be unknown. The default is 95.</div>"
+msgstr "<div>Taniş uçun qabul qiliş işonçliligi çegarasi, bundan past işonçlilikdagi belgilar noma’lum deb hisoblanadi. Standart qiymat — 95.</div>"
+
+#. i18n: ectx: label, entry (ocrOcradLayoutDetection), group (ocrad)
+#: kookasettings.kcfg:238
+#, kde-format
+msgid "Layout analysis mode:"
+msgstr "Maket tahlili rejimi:"
+
+#. i18n: ectx: label, entry (ocrOcradCharset), group (ocrad)
+#: kookasettings.kcfg:251
+#, kde-format
+msgid "Character set:"
+msgstr "Belgilar töplami:"
+
+#. i18n: ectx: label, entry (ocrOcradFilter), group (ocrad)
+#: kookasettings.kcfg:255
+#, kde-format
+msgid "Filter:"
+msgstr "Filtr:"
+
+#. i18n: ectx: label, entry (ocrOcradTransform), group (ocrad)
+#: kookasettings.kcfg:259
+#, kde-format
+msgid "Transform:"
+msgstr "Almaştiriş:"
+
+#. i18n: ectx: label, entry (ocrOcradInvert), group (ocrad)
+#: kookasettings.kcfg:263
+#, kde-format
+msgid "Invert input"
+msgstr "Kirişni teskari qiliş"
+
+#. i18n: ectx: label, entry (ocrOcradThresholdEnable), group (ocrad)
+#: kookasettings.kcfg:268
+#, kde-format
+msgid "Set threshold"
+msgstr "Çegarani belgilaş"
+
+#. i18n: ectx: label, entry (ocrOcradThresholdValue), group (ocrad)
+#: kookasettings.kcfg:274
+#, kde-format
+msgid "Threshold"
+msgstr "Çegara qiymati"
+
+#. i18n: ectx: label, entry (ocrTesseractLanguage), group (tesseract)
+#: kookasettings.kcfg:296
+#, kde-format
+msgid "Language:"
+msgstr "Til:"
+
+#. i18n: ectx: label, entry (ocrTesseractUserWords), group (tesseract)
+#: kookasettings.kcfg:300
+#, kde-format
+msgid "User word list:"
+msgstr "Foydalanuvçi sözlar röyxati:"
+
+#. i18n: ectx: label, entry (ocrTesseractUserPatterns), group (tesseract)
+#: kookasettings.kcfg:304
+#, kde-format
+msgid "User patterns:"
+msgstr "Foydalanuvçi andozalari:"
+
+#. i18n: ectx: label, entry (ocrTesseractEngineMode), group (tesseract)
+#: kookasettings.kcfg:308
+#, kde-format
+msgid "Engine mode:"
+msgstr "Dvigatel rejimi:"
+
+#. i18n: ectx: label, entry (ocrTesseractSegmentationMode), group (tesseract)
+#: kookasettings.kcfg:312
+#, kde-format
+msgid "Segmentation mode:"
+msgstr "Segmentatsiya rejimi:"
+
+#. i18n: ectx: Menu (file)
+#: kookaui.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (scan)
+#: kookaui.rc:22
+#, kde-format
+msgid "S&can"
+msgstr "&Skanerlaş"
+
+#. i18n: ectx: Menu (imgCanvas)
+#: kookaui.rc:40
+#, kde-format
+msgid "&Image"
+msgstr "&Tasvir"
+
+#. i18n: ectx: Menu (settings)
+#: kookaui.rc:56
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (imageToolBar)
+#: kookaui.rc:67
+#, kde-format
+msgid "Image Viewer Toolbar"
+msgstr "Rasm köruvçi asboblar paneli"
+
+#. i18n: ectx: ToolBar (scanToolBar)
+#: kookaui.rc:84
+#, kde-format
+msgid "Scanning Toolbar"
+msgstr "Skanerlaş asboblar paneli"
+
+#: kookaview.cpp:195
+#, kde-format
+msgid "Image View"
+msgstr "Tasvirni köriş"
+
+#: kookaview.cpp:244
+#, kde-format
+msgid "Scan Preview"
+msgstr "Skanerni oldindan köriş"
+
+#: kookaview.cpp:254
+#, kde-format
+msgid "OCR results will appear here"
+msgstr "OCR natijalari şu yerda körinadi"
+
+#: kookaview.cpp:265
+#, kde-format
+msgid "Scan"
+msgstr "Skanerlaş"
+
+#: kookaview.cpp:268 kookaview.cpp:554 kookaview.cpp:573 scangallery.cpp:122
+#, kde-format
+msgid "Gallery"
+msgstr "Galereya"
+
+#: kookaview.cpp:320
+#, kde-format
+msgid "User specified"
+msgstr "Foydalanuvçi körsatgan"
+
+#: kookaview.cpp:321
+#, kde-format
+msgid "on command line"
+msgstr "buyruq satrida"
+
+#: kookaview.cpp:455
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"There was a problem opening the scanner device.<nl/><nl/>Check that the scanne"
+"r is connected and switched on, and that SANE support for it is correctly conf"
+"igured.<nl/><nl/>Trying to use scanner device: <icode>%3</icode><nl/>libkookas"
+"can reported error: <message>%2</message><nl/>SANE reported error: <message>%1"
+"</message>"
+msgstr "Skaner qurilmasini oçişda muammo yuz berdi.<nl/><nl/>Skaner ulangani va yoqilgani hamda uning uçun SANE qöllab-quvvatlaşi töğri moslanganini tekşiring.<nl/><nl/>Skaner qurilmasidan foydalanişga urinilmoqda: <icode>%3</icode><nl/>libkookascan xabar bergan xato: <message>%2</message><nl/>SANE xabar bergan xato: <message>%1</message>"
+
+#: kookaview.cpp:510
+#, kde-format
+msgid "Add Scan Device"
+msgstr "Skaner qurilmasini qöşiş"
+
+#: kookaview.cpp:530
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"No scanner devices are available.<nl/><nl/>If your scanner is a type that can "
+"be auto-detected by SANE, check that it is connected, switched on and configur"
+"ed correctly.<nl/><nl/>If the scanner cannot be auto-detected by SANE (this in"
+"cludes some network scanners), you need to specify the device to use. Use the "
+"<interface>Add Scan Device</interface> option to enter the backend name and pa"
+"rameters, or see that dialog for more information."
+msgstr "Heç qanday skaner qurilmasi mavjud emas.<nl/><nl/>Agar skaneringiz SANE tomonidan avtomatik aniqlanadigan turda bölsa, u ulangani, yoqilgani va töğri moslanganini tekşiring.<nl/><nl/>Agar skaner SANE tomonidan avtomatik aniqlana olmasa (bunga ba’zi tarmoq skanerlari kiradi), işlatiladigan qurilmani körsatişingiz kerak. Dvigatel nomi va parametrlarini kiritiş uçun <interface>Skaner qurilmasini qöşiş</interface> parametridan foydalaning yoki batafsil ma’lumot uçun öşa oynaga qarang."
+
+#: kookaview.cpp:576
+#, kde-format
+msgid "No scanner connected"
+msgstr "Skaner ulanmagan"
+
+#: kookaview.cpp:635
+#, kde-format
+msgid "No selection"
+msgstr "Tanlov yöq"
+
+#: kookaview.cpp:639
+#, kde-format
+msgid "Gallery folder %1"
+msgstr "Galereya jildi %1"
+
+#: kookaview.cpp:639
+#, kde-format
+msgid "Gallery image %1"
+msgstr "Galereya rasmi %1"
+
+#: kookaview.cpp:685
+#, kde-format
+msgid "Starting OCR on selection"
+msgstr "Tanlovda OCR boşlanmoqda"
+
+#: kookaview.cpp:691
+#, kde-format
+msgid "Starting OCR on the image"
+msgstr "Rasmda OCR boşlanmoqda"
+
+#: kookaview.cpp:698
+#, kde-format
+msgid "OCR File"
+msgstr "OCR fayli"
+
+#: kookaview.cpp:708
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot load <filename>%1</filename> for OCR:<nl/>%2"
+msgstr "OCR uçun <filename>%1</filename> ni yuklab bölmadi:<nl/>%2"
+
+#: kookaview.cpp:710
+#, kde-format
+msgid "Cannot Read OCR File"
+msgstr "OCR faylini öqib bölmadi"
+
+#: kookaview.cpp:714
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Starting OCR on file <filename>%1</filename>"
+msgstr "<filename>%1</filename> faylida OCR boşlanmoqda"
+
+#: kookaview.cpp:730
+#, kde-format
+msgid "OCR finished"
+msgstr "OCR yakunlandi"
+
+#: kookaview.cpp:737
+#, kde-format
+msgid "There is no OCR result text to spell check."
+msgstr "Imlosini tekşiriş uçun OCR natija matni yöq."
+
+#: kookaview.cpp:738
+#, kde-format
+msgid "OCR Spell Check not possible"
+msgstr "OCR imlo tekşiruvi imkonsiz"
+
+#: kookaview.cpp:743
+#, kde-format
+msgid "OCR Spell Check"
+msgstr "OCR imlo tekşiruvi"
+
+#: kookaview.cpp:759
+#, kde-format
+msgid ""
+"No OCR engine is configured.\n"
+"Please select and configure one in order to perform OCR."
+msgstr ""
+"OCR dvigateli moslanmagan.\n"
+"OCR ni bajariş uçun bittasini tanlang va moslang."
+
+#: kookaview.cpp:761
+#, kde-format
+msgid "OCR Not Configured"
+msgstr "OCR moslanmagan"
+
+#: kookaview.cpp:770
+#, kde-format
+msgid "Cannot load OCR plugin '%1'"
+msgstr "'%1' OCR plaginini yuklab bölmadi"
+
+#: kookaview.cpp:859
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"There was a problem during preview or scanning.<nl/>Check that the scanner is "
+"still connected and switched on, <nl/>and that media is loaded if required.<nl"
+"/><nl/>Trying to use scanner device: <icode>%3</icode><nl/>libkookascan report"
+"ed error: <message>%2</message><nl/>SANE reported error: <message>%1</message>"
+msgstr "Oldindan köriş yoki skanerlaş vaqtida muammo yuz berdi.<nl/>Skaner hali ham ulangani va yoqilganini,<nl/>hamda agar kerak bölsa qoğoz joylanganini tekşiring.<nl/><nl/>Skaner qurilmasidan foydalanişga urinilmoqda: <icode>%3</icode><nl/>libkookascan xabar bergan xato: <message>%2</message><nl/>SANE xabar bergan xato: <message>%1</message>"
+
+#: kookaview.cpp:900
+#, kde-format
+msgid "Create new image from selection"
+msgstr "Tanlovdan yangi rasm yaratiş"
+
+#: kookaview.cpp:909
+#, kde-format
+msgid "Cannot transform, image is read-only"
+msgstr "Özgartirib bölmaydi, rasm faqat öqiş uçun"
+
+#: kookaview.cpp:962
+#, kde-format
+msgid "Loaded image %1"
+msgstr "%1 rasmi yuklandi"
+
+#: kookaview.cpp:963
+#, kde-format
+msgid "Unloaded image"
+msgstr "Rasm yopildi"
+
+#: kookaview.cpp:980
+#, kde-format
+msgid "Loading %1..."
+msgstr "%1 yuklanmoqda..."
+
+#: main.cpp:45
+#, kde-format
+msgid "Scanning, image gallery and OCR"
+msgstr "Skanerlaş, rasm galereyasi va OCR"
+
+#: main.cpp:48
+#, kde-format
+msgid ""
+"Kooka provides access to scanner hardware using the <a href=\"http://www.sane-"
+"project.org/\">SANE</a> library.\n"
+"\n"
+"Kooka allows you to scan, save and view in any image format that KDE supports,"
+" and can perform Optical Character Recognition using the open source <a href="
+"\"http://jocr.sourceforge.net/\">GOCR</a> or <a href=\"http://www.gnu.org/soft"
+"ware/ocrad/ocrad.html\">OCRAD</a> programs, or the commercial <a href=\"http:/"
+"/www.rerecognition.com/\">KADMOS</a> library."
+msgstr ""
+"Kooka <a href=\"http://www.sane-project.org/\">SANE</a> kutubxonasi yordamida skaner qurilmasiga kirişni ta’minlaydi.\n"
+"\n"
+"Kooka KDE qöllab-quvvatlaydigan har qanday rasm formatida skanerlaş, saqlaş va köriş imkonini beradi hamda oçiq kodli <a href=\"http://jocr.sourceforge.net/\">GOCR</a> yoki <a href=\"http://www.gnu.org/software/ocrad/ocrad.html\">OCRAD</a> dasturlari yoxud tijorat <a href=\"http://www.rerecognition.com/\">KADMOS</a> kutubxonasi yordamida matnni optik tanişni (OCR) bajara oladi."
+
+#: main.cpp:58
+#, kde-format
+msgid ""
+"This program is distributed under the terms of the GPL v2 as published\n"
+"by the Free Software Foundation.\n"
+"\n"
+"As a special exception, permission is given to link this program\n"
+"with any version of the KADMOS OCR/ICR engine of reRecognition GmbH\n"
+"(http://www.rerecognition.com), and distribute the resulting executable\n"
+"without including the source code for KADMOS in the source distribution.\n"
+"\n"
+"Note that linking against KADMOS is not permitted under the terms of\n"
+"the Qt GPL licence, so if you wish to do this then you must have a\n"
+"commercial Qt development licence.\n"
+msgstr ""
+"Uşbu dastur Free Software Foundation tomonidan naşr etilgan GPL v2\n"
+"şartlari asosida tarqatiladi.\n"
+"\n"
+"Maxsus istisno sifatida, uşbu dasturni reRecognition GmbH ning\n"
+"KADMOS OCR/ICR dvigatelining istalgan versiyasi (http://www.rerecognition.com)\n"
+"bilan boğlaş va hosil bölgan bajariluvçi faylni manba tarqatmasiga KADMOS\n"
+"manba kodini qöşmasdan tarqatişga ruxsat beriladi.\n"
+"\n"
+"E’tibor bering, Qt GPL litsenziyasi şartlariga köra KADMOS bilan boğlaşga\n"
+"ruxsat berilmaydi, şuning uçun agar buni xohlasangiz, tijorat Qt işlab\n"
+"çiqiş litsenziyasiga ega bölişingiz kerak.\n"
+""
+
+#: main.cpp:71
+#, kde-format
+msgid "(C) 2000-2024, the Kooka developers and contributors"
+msgstr "© 2000-2024, Kooka işlab çiquvçilari va hissa qöşuvçilar"
+
+#: main.cpp:82
+#, kde-format
+msgid "Kooka"
+msgstr "Kooka"
+
+#: main.cpp:94
+#, kde-format
+msgid "Jonathan Marten"
+msgstr "Jonathan Marten"
+
+#: main.cpp:94
+#, kde-format
+msgid "Current maintainer, KDE4/KF6 port"
+msgstr "Joriy ta’minotçi, KDE4/KF6 porti"
+
+#: main.cpp:95
+#, kde-format
+msgid "Montel Laurent"
+msgstr "Montel Laurent"
+
+#: main.cpp:95
+#, kde-format
+msgid "Initial KF5 port"
+msgstr "Boşlanğiç KF5 porti"
+
+#: main.cpp:96
+#, kde-format
+msgid "Klaas Freitag"
+msgstr "Klaas Freitag"
+
+#: main.cpp:96
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: main.cpp:97
+#, kde-format
+msgid "Mat Colton"
+msgstr "Mat Colton"
+
+#: main.cpp:97
+#, kde-format
+msgid "Graphics, web"
+msgstr "Grafika, veb"
+
+#: main.cpp:98
+#, kde-format
+msgid "Ivan Shvedunov"
+msgstr "Ivan Shvedunov"
+
+#: main.cpp:98
+#, kde-format
+msgid "Original kscan application"
+msgstr "Asl kscan dasturi"
+
+#: main.cpp:99
+#, kde-format
+msgid "Alex Kempshall"
+msgstr "Alex Kempshall"
+
+#: main.cpp:99
+#, kde-format
+msgid "Photocopy facility"
+msgstr "Nusxa köçiriş imkoniyati"
+
+#: main.cpp:115
+#, kde-format
+msgid "Gallery mode - do not connect to scanner"
+msgstr "Galereya rejimi - skanerga ulanmaslik"
+
+#: main.cpp:118
+#, kde-format
+msgid "The SANE device specification (e.g. 'umax:/dev/sg0')"
+msgstr "SANE qurilmasi spetsifikatsiyasi (masalan, 'umax:/dev/sg0')"
+
+#: main.cpp:118
+#, kde-format
+msgid "device"
+msgstr "qurilma"
+
+#: newscanpresetdialog.cpp:53
+#, kde-format
+msgid "Edit Scan Preset"
+msgstr "Skanerlaş andozasini tahrirlaş"
+
+#: newscanpresetdialog.cpp:54
+#, kde-format
+msgid "Change the name and/or description of the scan preset."
+msgstr "Skanerlaş andozasining nomi va/yoki tavsifini özgartiriş."
+
+#: newscanpresetdialog.cpp:58
+#, kde-format
+msgid "Save Scan Preset"
+msgstr "Skanerlaş andozasini saqlaş"
+
+#: newscanpresetdialog.cpp:59
+#, kde-format
+msgid "Enter a name and description for the new scan preset."
+msgstr "Yangi skanerlaş andozasi uçun nom va tavsif kiriting."
+
+#: newscanpresetdialog.cpp:66
+#, kde-format
+msgid "Preset name:"
+msgstr "Andoza nomi:"
+
+#: newscanpresetdialog.cpp:73
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: ocrresedit.cpp:159
+#, kde-format
+msgid "Save OCR Result Text"
+msgstr "OCR natija matnini saqlaş"
+
+#: ocrresedit.cpp:160
+#, kde-format
+msgid "Text File (*.txt)"
+msgstr "Matn fayli (*.txt)"
+
+#: ocrresedit.cpp:166
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Unable to save the OCR results file<nl/><filename>%1</filename>"
+msgstr "OCR natijalari faylini saqlab bölmadi<nl/><filename>%1</filename>"
+
+#: ocrresedit.cpp:168
+#, kde-kuit-format
+msgctxt "@info"
+msgid "<nl/>%1"
+msgstr "<nl/>%1"
+
+#: ocrresedit.cpp:170
+#, kde-format
+msgid "Error saving OCR results"
+msgstr "OCR natijalarini saqlaşda xatolik"
+
+#: prefspages.cpp:78
+#, kde-format
+msgid "Hidden Messages"
+msgstr "Yaşirilgan xabarlar"
+
+#: prefspages.cpp:82
+#, kde-format
+msgid ""
+"Use this button to reenable all messages and questions which\n"
+"have been hidden by using \"Don't ask me again\"."
+msgstr ""
+"\"Boşqa söramang\" yordamida yaşirilgan barça xabarlar va savollarni\n"
+"qayta yoqiş uçun uşbu tugmadan foydalaning."
+
+#: prefspages.cpp:85
+#, kde-format
+msgid "Enable Messages/Questions"
+msgstr "Xabarlar/Savollarni yoqiş"
+
+#: prefspages.cpp:153
+#, kde-format
+msgid "%1 must be restarted for these settings to take effect."
+msgstr "Uşbu sozlamalar kuçga kirişi uçun %1 qayta işga tüşirilişi kerak."
+
+#: prefspages.cpp:236
+#, kde-format
+msgid "Image Gallery"
+msgstr "Rasm galereyasi"
+
+#: prefspages.cpp:250
+#, kde-format
+msgid "Not shown"
+msgstr "Körsatilmaydi"
+
+#: prefspages.cpp:251
+#, kde-format
+msgid "At top"
+msgstr "Yuqorida"
+
+#: prefspages.cpp:252
+#, kde-format
+msgid "At bottom"
+msgstr "Pastda"
+
+#: prefspages.cpp:267
+#, kde-format
+msgid "Thumbnail View"
+msgstr "Eskizlar körinişi"
+
+#: prefspages.cpp:381
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: prefspages.cpp:393
+#, kde-format
+msgid "OCR Engine:"
+msgstr "OCR dvigateli:"
+
+#: prefspages.cpp:399
+#, kde-format
+msgid "OCR Engine Settings..."
+msgstr "OCR dvigateli sozlamalari..."
+
+#: prefspages.cpp:445
+#, kde-format
+msgid ""
+"No OCR engine is selected. Select and configure one to be able to perform OCR."
+msgstr "OCR dvigateli tanlanmagan. OCR ni bajariş uçun bittasini tanlang va moslang."
+
+#: prefspages.cpp:453
+#, kde-format
+msgid "Unknown engine '%1'."
+msgstr "Noma’lum dvigatel '%1'."
+
+#: scangallery.cpp:97
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: scangallery.cpp:98
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: scangallery.cpp:99
+#, kde-format
+msgid "Format"
+msgstr "Format qiliş"
+
+#: scangallery.cpp:170
+#, kde-format
+msgid "Kooka Gallery"
+msgstr "Kooka galereyasi"
+
+#: scangallery.cpp:374
+#, kde-format
+msgid "empty"
+msgstr "böş"
+
+#: scangallery.cpp:377
+#, kde-format
+msgid "one image"
+msgid_plural "%1 images"
+msgstr[0] "bitta rasm"
+msgstr[1] "%1 ta rasm"
+
+#: scangallery.cpp:379
+#, kde-format
+msgid "one file"
+msgid_plural "%1 files"
+msgstr[0] "bitta fayl"
+msgstr[1] "%1 ta fayl"
+
+#: scangallery.cpp:385
+#, kde-format
+msgid "one file, "
+msgid_plural "%1 files, "
+msgstr[0] "bitta fayl, "
+msgstr[1] "%1 ta fayl, "
+
+#: scangallery.cpp:387
+#, kde-format
+msgid "one image, "
+msgid_plural "%1 images, "
+msgstr[0] "bitta rasm, "
+msgstr[1] "%1 ta rasm, "
+
+#: scangallery.cpp:390
+#, kde-format
+msgid "1 folder"
+msgid_plural "%1 folders"
+msgstr[0] "1 ta jild"
+msgstr[1] "%1 ta jild"
+
+#: scangallery.cpp:445
+#, kde-format
+msgid " %1 x %2"
+msgstr " %1 x %2"
+
+#: scangallery.cpp:600
+#, kde-format
+msgid ""
+"You entered a file extension that differs from the existing one. That is not y"
+"et possible. Converting 'on the fly' is planned for a future release.\n"
+"Kooka corrects the extension."
+msgstr ""
+"Siz mavjudidan farq qiladigan fayl kengaytmasini kiritdingiz. Bu hali imkonsiz. «Yöl-yölakay» ögiriş kelajakdagi çiqarişda rejalaştirilgan.\n"
+"Kooka kengaytmani töğrilaydi."
+
+#: scangallery.cpp:602
+#, kde-format
+msgid "On the Fly Conversion"
+msgstr "Yöl-yölakay ögiriş"
+
+#: scangallery.cpp:698
+#, kde-format
+msgid "Not a supported image format"
+msgstr "Qöllab-quvvatlanadigan rasm formati emas"
+
+#: scangallery.cpp:750
+#, kde-format
+msgid "Sub-image %1"
+msgstr "Qism-rasm %1"
+
+#: scangallery.cpp:776
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Unable to load the image <filename>%2</filename><nl/>%1"
+msgstr "<filename>%2</filename> rasmini yuklab bölmadi<nl/>%1"
+
+#: scangallery.cpp:778
+#, kde-format
+msgid "Image Load Error"
+msgstr "Rasmni yuklaşda xatolik"
+
+#: scangallery.cpp:840
+#, kde-format
+msgid "Incoming/"
+msgstr "Kiruvçi/"
+
+#: scangallery.cpp:891
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not save the image<nl/><filename>%2</filename><nl/>%1"
+msgstr "Rasmni saqlab bölmadi<nl/><filename>%2</filename><nl/>%1"
+
+#: scangallery.cpp:894
+#, kde-format
+msgid "Image Save Error"
+msgstr "Rasmni saqlaşda xatolik"
+
+#: scangallery.cpp:972
+#, kde-format
+msgid "All Files (*)"
+msgstr "Barça fayllar (*)"
+
+#: scangallery.cpp:975
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Image"
+msgstr "Tasvirni eksport qiliş"
+
+#: scangallery.cpp:1000
+#, kde-format
+msgid "Import Image File to Gallery"
+msgstr "Rasm faylini galereyaga import qiliş"
+
+#: scangallery.cpp:1115
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Do you really want to permanently delete the folder<nl/><filename>%1</filename"
+"><nl/>and all of its contents? It cannot be restored."
+msgstr "Haqiqatan ham <nl/><filename>%1</filename> jildini<nl/>va uning barça tarkibini butunlay öçirmoqçimisiz? Uni tiklab bölmaydi."
+
+#: scangallery.cpp:1120
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Do you really want to permanently delete the image<nl/><filename>%1</filename>"
+"?<nl/>It cannot be restored."
+msgstr "Haqiqatan ham <nl/><filename>%1</filename> rasmini<nl/>butunlay öçirmoqçimisiz? Uni tiklab bölmaydi."
+
+#: scangallery.cpp:1127
+#, kde-format
+msgid "Delete Gallery Item"
+msgstr "Galereya elementini öçiriş"
+
+#: scangallery.cpp:1140
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not delete the image or folder<nl/><filename>%2</filename><nl/>%1"
+msgstr "Rasm yoki jildni öçirib bölmadi<nl/><filename>%2</filename><nl/>%1"
+
+#: scangallery.cpp:1143
+#, kde-format
+msgid "File Delete Error"
+msgstr "Faylni öçirişda xatolik"
+
+#: scangallery.cpp:1175
+#, kde-format
+msgid "New Folder"
+msgstr "Yangi jild"
+
+#: scangallery.cpp:1176
+#, kde-format
+msgid "Name for the new folder:"
+msgstr "Yangi jild nomi:"
+
+#: scangallery.cpp:1199
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Could not create the folder<nl/><filename>%2</filename><nl/>%1"
+msgstr "Jildni yaratib bölmadi<nl/><filename>%2</filename><nl/>%1"
+
+#: scangallery.cpp:1201
+#, kde-format
+msgid "Folder Create Error"
+msgstr "Jild yaratişda xatolik"
+
+#: scanpresetsdialog.cpp:63
+#, kde-format
+msgid "Scan Presets"
+msgstr "Skanerlaş andozalari"
+
+#: scanpresetsdialog.cpp:76
+#, kde-format
+msgid "Saved scan preset sets:"
+msgstr "Saqlangan skanerlaş andozalari töplamlari:"
+
+#: scanpresetsdialog.cpp:80
+#, kde-format
+msgid "Select"
+msgstr "Tanlang"
+
+#: scanpresetsdialog.cpp:82
+#, kde-format
+msgid "Load the selected scan preset set to use as scanner settings"
+msgstr "Skaner sozlamalari sifatida işlatiş uçun tanlangan skanerlaş andozalari töplamini yuklaş"
+
+#: scanpresetsdialog.cpp:86
+#, kde-format
+msgid "Save..."
+msgstr "Saqlaş..."
+
+#: scanpresetsdialog.cpp:88
+#, kde-format
+msgid "Save the current scanner settings as a new scan preset set"
+msgstr "Joriy skaner sozlamalarini yangi skanerlaş andozalari töplami sifatida saqlaş"
+
+#: scanpresetsdialog.cpp:94
+#, kde-format
+msgid "Delete the selected scan preset set"
+msgstr "Tanlangan skanerlaş andozalari töplamini öçiriş"
+
+#: scanpresetsdialog.cpp:98
+#, kde-format
+msgid "Edit..."
+msgstr "Tahrirlaş..."
+
+#: scanpresetsdialog.cpp:100
+#, kde-format
+msgid "Change the name or description of the selected scan preset set"
+msgstr "Tanlangan skanerlaş andozalari töplami nomini yoki tavsifini özgartiriş"
+
+#: scanpresetsdialog.cpp:146
+#, kde-format
+msgid "No preset set selected."
+msgstr "Andozalar töplami tanlanmagan."
+
+#: scanpresetsdialog.cpp:211
+#, kde-format
+msgctxt "New set name, %1=scan mode, %2=resolution"
+msgid "%1, %2 dpi"
+msgstr "%1, %2 dpi"
+
+#: scanpresetsdialog.cpp:288
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Do you really want to delete the set <resource>%1</resource>?"
+msgstr "Haqiqatan ham <resource>%1</resource> töplamini öçirmoqçimisiz?"
+
+#: scanpresetsdialog.cpp:289
+#, kde-format
+msgid "Delete Scan Preset Set"
+msgstr "Skanerlaş andozalari töplamini öçiriş"
+
+#: statusbarmanager.cpp:52
+#, kde-format
+msgctxt "@info:status"
+msgid "Ready"
+msgstr "Tayyor"
+
+#: statusbarmanager.cpp:59
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The size of the image being viewed in the gallery"
+msgstr "Galereyada körilayotgan rasmning ölçami"
+
+#: statusbarmanager.cpp:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The size of the selected area that will be scanned"
+msgstr "Skanerlanadigan tanlangan soha ölçami"
+
+#: statusbarmanager.cpp:75
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<qt>This is the uncompressed size of the scanned image. It tries to warn you i"
+"f you try to produce too big an image by changing its background color."
+msgstr "<qt>Bu skanerlangan rasmning siqilmagan ölçami. Agar orqa fon rangini özgartiriş orqali juda katta rasm yaratmoqçi bölsangiz, u sizni ogohlantirişga harakat qiladi."
+
+#: statusbarmanager.cpp:108
+#, kde-format
+msgctxt "@info:status"
+msgid "Image: %1"
+msgstr "Rasm: %1"
+
+#: statusbarmanager.cpp:112
+#, kde-format
+msgctxt "@info:status"
+msgid "Scan: %1"
+msgstr "Skan: %1"
+
+#: thumbview.cpp:96
+#, kde-format
+msgid "Thumbnails"
+msgstr "Eskizlar"
+
+#: thumbview.cpp:107
+#, kde-format
+msgid "Preview Size"
+msgstr "Oldindan köriş ölçami"
+
+#: thumbview.cpp:331
+#, kde-format
+msgid "Very Large"
+msgstr "Juda katta"
+
+#: thumbview.cpp:332
+#, kde-format
+msgid "Large"
+msgstr "Katta"
+
+#: thumbview.cpp:333
+#, kde-format
+msgid "Medium"
+msgstr "Örtaça (Medium)"
+
+#: thumbview.cpp:334
+#, kde-format
+msgid "Small"
+msgstr "Kiçik"
+
+#: thumbview.cpp:335
+#, kde-format
+msgid "Very Small"
+msgstr "Juda kiçik"
+
+#: thumbview.cpp:336
+#, kde-format
+msgid "Tiny"
+msgstr "Juda kiçik"

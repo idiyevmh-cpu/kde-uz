@@ -1,0 +1,2375 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: calligraplan\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#. i18n: ectx: Menu (file)
+#: calligraplan.rc:4 calligraplan_shell.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (edit)
+#: calligraplan.rc:28
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: calligraplan.rc:37 calligraplan_readonly.rc:4
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (project)
+#: calligraplan.rc:44
+#, kde-format
+msgid "&Project"
+msgstr "&Loyiha"
+
+#. i18n: ectx: Menu (tools)
+#: calligraplan.rc:52
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: Menu (settings)
+#: calligraplan.rc:58 calligraplan_shell.rc:12
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: Menu (help)
+#: calligraplan.rc:62 calligraplan_shell.rc:24
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: calligraplan.rc:66
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#. i18n: ectx: ToolBar (edit_toolbar)
+#: calligraplan.rc:72
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#. i18n: ectx: label, entry (HoursPrYear), group (EstimateConversion)
+#: calligraplansettings.kcfg:9
+#, kde-format
+msgid "Hours per year"
+msgstr "Yillik soatlar"
+
+#. i18n: ectx: label, entry (HoursPrMonth), group (EstimateConversion)
+#: calligraplansettings.kcfg:13
+#, kde-format
+msgid "Hours per month"
+msgstr "Oylik soatlar"
+
+#. i18n: ectx: label, entry (HoursPrWeek), group (EstimateConversion)
+#: calligraplansettings.kcfg:17
+#, kde-format
+msgid "Hours per week"
+msgstr "Haftalik soatlar"
+
+#. i18n: ectx: label, entry (HoursPrDay), group (EstimateConversion)
+#: calligraplansettings.kcfg:21
+#, kde-format
+msgid "Hours per day"
+msgstr "Kunlik soatlar"
+
+#. i18n: ectx: label, entry (GenerateWeek), group (CalendarGeneration)
+#: calligraplansettings.kcfg:27
+#, kde-format
+msgid "Generate working week"
+msgstr "Iş haftasini yaratiş"
+
+#. i18n: ectx: label, entry (GenerateWeekChoice), group (CalendarGeneration)
+#: calligraplansettings.kcfg:31
+#, kde-format
+msgid "Generate working week options"
+msgstr "Iş haftasini yaratiş parametrlari"
+
+#. i18n: ectx: label, entry (GenerateWeekChoice), group (CalendarGeneration)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_GenerateWeekChoice)
+#: calligraplansettings.kcfg:34 config/ConfigWorkVacationPanel.ui:45
+#, kde-format
+msgid "If none exists"
+msgstr "Agar mavjud bölmasa"
+
+#. i18n: ectx: label, entry (GenerateWeekChoice), group (CalendarGeneration)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_GenerateWeekChoice)
+#: calligraplansettings.kcfg:37 config/ConfigWorkVacationPanel.ui:50
+#, kde-format
+msgid "Always"
+msgstr "Har doim"
+
+#. i18n: ectx: label, entry (GenerateHolidays), group (CalendarGeneration)
+#: calligraplansettings.kcfg:43
+#, kde-format
+msgid "Generate holidays"
+msgstr "Bayramlarni yaratiş"
+
+#. i18n: ectx: label, entry (GenerateHolidaysChoice), group (CalendarGeneration)
+#: calligraplansettings.kcfg:47
+#, kde-format
+msgid "Generate holidays options"
+msgstr "Bayramlarni yaratiş parametrlari"
+
+#. i18n: ectx: label, entry (GenerateHolidaysChoice), group (CalendarGeneration)
+#: calligraplansettings.kcfg:50
+#, kde-format
+msgid "In base calendar"
+msgstr "Asosiy taqvimda"
+
+#. i18n: ectx: label, entry (GenerateHolidaysChoice), group (CalendarGeneration)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_GenerateHolidaysChoice)
+#: calligraplansettings.kcfg:53 config/ConfigWorkVacationPanel.ui:86
+#, kde-format
+msgid "As sub-calendar"
+msgstr "Quyi taqvim sifatida"
+
+#. i18n: ectx: label, entry (GenerateHolidaysChoice), group (CalendarGeneration)
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_GenerateHolidaysChoice)
+#: calligraplansettings.kcfg:56 config/ConfigWorkVacationPanel.ui:91
+#, kde-format
+msgid "As separate calendar"
+msgstr "Alohida taqvim sifatida"
+
+#. i18n: ectx: label, entry (Region), group (CalendarGeneration)
+#: calligraplansettings.kcfg:62
+#, kde-format
+msgid "Holiday region"
+msgstr "Bayram hududi"
+
+#. i18n: ectx: label, entry (Monday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Monday)
+#: calligraplansettings.kcfg:68 config/ConfigWorkVacationPanel.ui:255
+#, kde-format
+msgid "Monday:"
+msgstr "Duşanba:"
+
+#. i18n: ectx: label, entry (MondayStart), group (WorkingWeek)
+#. i18n: ectx: label, entry (TuesdayStart), group (WorkingWeek)
+#. i18n: ectx: label, entry (WednesdayStart), group (WorkingWeek)
+#. i18n: ectx: label, entry (ThursdayStart), group (WorkingWeek)
+#. i18n: ectx: label, entry (FridayStart), group (WorkingWeek)
+#. i18n: ectx: label, entry (SaturdayStart), group (WorkingWeek)
+#. i18n: ectx: label, entry (SundayStart), group (WorkingWeek)
+#: calligraplansettings.kcfg:72 calligraplansettings.kcfg:85
+#: calligraplansettings.kcfg:98 calligraplansettings.kcfg:111
+#: calligraplansettings.kcfg:124 calligraplansettings.kcfg:137
+#: calligraplansettings.kcfg:150
+#, kde-format
+msgid "Start of working day"
+msgstr "Iş kunining boşlanişi"
+
+#. i18n: ectx: label, entry (MondayEnd), group (WorkingWeek)
+#. i18n: ectx: label, entry (TuesdayEnd), group (WorkingWeek)
+#. i18n: ectx: label, entry (WednesdayEnd), group (WorkingWeek)
+#. i18n: ectx: label, entry (ThursdayEnd), group (WorkingWeek)
+#. i18n: ectx: label, entry (FridayEnd), group (WorkingWeek)
+#. i18n: ectx: label, entry (SaturdayEnd), group (WorkingWeek)
+#. i18n: ectx: label, entry (SundayEnd), group (WorkingWeek)
+#: calligraplansettings.kcfg:76 calligraplansettings.kcfg:89
+#: calligraplansettings.kcfg:102 calligraplansettings.kcfg:115
+#: calligraplansettings.kcfg:128 calligraplansettings.kcfg:141
+#: calligraplansettings.kcfg:154
+#, kde-format
+msgid "End of working day"
+msgstr "Iş kunining tugaşi"
+
+#. i18n: ectx: label, entry (Tuesday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Tuesday)
+#: calligraplansettings.kcfg:81 config/ConfigWorkVacationPanel.ui:195
+#, kde-format
+msgid "Tuesday:"
+msgstr "Seşanba:"
+
+#. i18n: ectx: label, entry (Wednesday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Wednesday)
+#: calligraplansettings.kcfg:94 config/ConfigWorkVacationPanel.ui:205
+#, kde-format
+msgid "Wednesday:"
+msgstr "Çorşanba:"
+
+#. i18n: ectx: label, entry (Thursday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Thursday)
+#: calligraplansettings.kcfg:107 config/ConfigWorkVacationPanel.ui:215
+#, kde-format
+msgid "Thursday:"
+msgstr "Payşanba:"
+
+#. i18n: ectx: label, entry (Friday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Friday)
+#: calligraplansettings.kcfg:120 config/ConfigWorkVacationPanel.ui:225
+#, kde-format
+msgid "Friday:"
+msgstr "Juma:"
+
+#. i18n: ectx: label, entry (Saturday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Saturday)
+#: calligraplansettings.kcfg:133 config/ConfigWorkVacationPanel.ui:235
+#, kde-format
+msgid "Saturday:"
+msgstr "Şanba:"
+
+#. i18n: ectx: label, entry (Sunday), group (WorkingWeek)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_Sunday)
+#: calligraplansettings.kcfg:146 config/ConfigWorkVacationPanel.ui:245
+#, kde-format
+msgid "Sunday:"
+msgstr "Yakşanba:"
+
+#. i18n: ectx: label, entry (Manager), group (Project settings)
+#: calligraplansettings.kcfg:161
+#, kde-format
+msgid "Name of project manager"
+msgstr "Loyiha boşqaruvçisining ismi"
+
+#. i18n: ectx: label, entry (UseSharedResources), group (Project settings)
+#: calligraplansettings.kcfg:164
+#, kde-format
+msgid "Use shared resources"
+msgstr "Umumiy resurslardan foydalaniş"
+
+#. i18n: ectx: label, entry (SharedResourcesFile), group (Project settings)
+#: calligraplansettings.kcfg:168
+#, kde-format
+msgid "File to contain shared resources"
+msgstr "Umumiy resurslarni saqlovçi fayl"
+
+#. i18n: ectx: label, entry (ProjectDescription), group (Project settings)
+#: calligraplansettings.kcfg:171
+#, kde-format
+msgid "Project description"
+msgstr "Loyiha tavsifi"
+
+#. i18n: ectx: label, entry (Leader), group (Task defaults)
+#: calligraplansettings.kcfg:176
+#, kde-format
+msgid "Name of task responsible"
+msgstr "Vazifa uşun masʼul şaxsning ismi"
+
+#. i18n: ectx: label, entry (ConstraintType), group (Task defaults)
+#: calligraplansettings.kcfg:179
+#, kde-format
+msgid "Scheduling constraint type"
+msgstr "Rejalaştiriş çeklovi turi"
+
+#. i18n: ectx: label, entry (StartTimeUsage), group (Task defaults)
+#: calligraplansettings.kcfg:192
+#, kde-format
+msgid "Defines how start constraint time is used"
+msgstr "Boşlaniş çeklovi vaqti qanday işlatilişini belgilaydi"
+
+#. i18n: ectx: label, entry (ConstraintStartTime), group (Task defaults)
+#: calligraplansettings.kcfg:201
+#, kde-format
+msgid "Constraint start date and time"
+msgstr "Çeklov boşlaniş sanasi va vaqti"
+
+#. i18n: ectx: label, entry (EndTimeUsage), group (Task defaults)
+#: calligraplansettings.kcfg:204
+#, kde-format
+msgid "Defines how end constraint time is used"
+msgstr "Tugaş çeklovi vaqti qanday işlatilişini belgilaydi"
+
+#. i18n: ectx: label, entry (ConstraintEndTime), group (Task defaults)
+#: calligraplansettings.kcfg:213
+#, kde-format
+msgid "Constraint end date and time"
+msgstr "Çeklov tugaş sanasi va vaqti"
+
+#. i18n: ectx: label, entry (EstimateType), group (Task defaults)
+#: calligraplansettings.kcfg:217
+#, kde-format
+msgid "Type of estimate"
+msgstr "Baholaş turi"
+
+#. i18n: ectx: label, entry (Unit), group (Task defaults)
+#: calligraplansettings.kcfg:225
+#, kde-format
+msgid "Estimate time unit"
+msgstr "Baholaş vaqt birligi"
+
+#. i18n: ectx: label, entry (ExpectedEstimate), group (Task defaults)
+#: calligraplansettings.kcfg:239
+#, kde-format
+msgid "Estimate"
+msgstr "Baholaş"
+
+#. i18n: ectx: label, entry (Risk), group (Task defaults)
+#: calligraplansettings.kcfg:243
+#, kde-format
+msgid "Risk"
+msgstr "Xavf"
+
+#. i18n: ectx: label, entry (OptimisticRatio), group (Task defaults)
+#: calligraplansettings.kcfg:252
+#, kde-format
+msgid "Optimistic estimate"
+msgstr "Optimistik baho"
+
+#. i18n: ectx: label, entry (PessimisticRatio), group (Task defaults)
+#: calligraplansettings.kcfg:256
+#, kde-format
+msgid "Pessimistic estimate"
+msgstr "Pessimistik baho"
+
+#. i18n: ectx: label, entry (Description), group (Task defaults)
+#: calligraplansettings.kcfg:261
+#, kde-format
+msgid "Task description"
+msgstr "Vazifa tavsifi"
+
+#. i18n: ectx: label, entry (ColorGradientType), group (TaskColors)
+#: calligraplansettings.kcfg:267
+#, kde-format
+msgid "Gradient"
+msgstr "Gradient"
+
+#. i18n: ectx: label, entry (ColorGradientType), group (TaskColors)
+#: calligraplansettings.kcfg:269 config/kptcolorsconfigpanel.cpp:20
+#, kde-format
+msgid "Linear"
+msgstr "Çiziqli"
+
+#. i18n: ectx: label, entry (ColorGradientType), group (TaskColors)
+#: calligraplansettings.kcfg:270 config/kptcolorsconfigpanel.cpp:21
+#, kde-format
+msgid "Flat"
+msgstr "Yassi"
+
+#. i18n: ectx: label, entry (SummaryTaskLevelColorsEnabled), group (TaskColors)
+#: calligraplansettings.kcfg:275
+#, kde-format
+msgid "Enable summary task level colors"
+msgstr "Yiğma vazifa daraja ranglarini yoqiş"
+
+#. i18n: ectx: label, entry (SummaryTaskDefaultColor), group (TaskColors)
+#: calligraplansettings.kcfg:279
+#, kde-format
+msgid "Summary task default color"
+msgstr "Yiğma vazifaning standart rangi"
+
+#. i18n: ectx: label, entry (SummaryTaskLevelColor_1), group (TaskColors)
+#: calligraplansettings.kcfg:283
+#, kde-format
+msgid "Summary task color, level 1"
+msgstr "Yiğma vazifa rangi, 1-daraja"
+
+#. i18n: ectx: label, entry (SummaryTaskLevelColor_2), group (TaskColors)
+#: calligraplansettings.kcfg:287
+#, kde-format
+msgid "Summary task color, level 2"
+msgstr "Yiğma vazifa rangi, 2-daraja"
+
+#. i18n: ectx: label, entry (SummaryTaskLevelColor_3), group (TaskColors)
+#: calligraplansettings.kcfg:291
+#, kde-format
+msgid "Summary task color, level 3"
+msgstr "Yiğma vazifa rangi, 3-daraja"
+
+#. i18n: ectx: label, entry (SummaryTaskLevelColor_4), group (TaskColors)
+#: calligraplansettings.kcfg:295
+#, kde-format
+msgid "Summary task color, level 4"
+msgstr "Yiğma vazifa rangi, 4-daraja"
+
+#. i18n: ectx: label, entry (TaskNormalColor), group (TaskColors)
+#: calligraplansettings.kcfg:299
+#, kde-format
+msgid "Task color in normal state"
+msgstr "Oddiy holatdagi vazifa rangi"
+
+#. i18n: ectx: label, entry (TaskCriticalColor), group (TaskColors)
+#: calligraplansettings.kcfg:303
+#, kde-format
+msgid "Task color in critical state"
+msgstr "Muhim holatdagi vazifa rangi"
+
+#. i18n: ectx: label, entry (TaskFinishedColor), group (TaskColors)
+#: calligraplansettings.kcfg:307
+#, kde-format
+msgid "Task color in finished state"
+msgstr "Yakunlangan holatdagi vazifa rangi"
+
+#. i18n: ectx: label, entry (TaskErrorColor), group (TaskColors)
+#: calligraplansettings.kcfg:311
+#, kde-format
+msgid "Task color in error state"
+msgstr "Xato holatidagi vazifa rangi"
+
+#. i18n: ectx: label, entry (MilestoneNormalColor), group (TaskColors)
+#: calligraplansettings.kcfg:315
+#, kde-format
+msgid "Milestone color in normal state"
+msgstr "Oddiy holatdagi boşqiç rangi"
+
+#. i18n: ectx: label, entry (MilestoneCriticalColor), group (TaskColors)
+#: calligraplansettings.kcfg:319
+#, kde-format
+msgid "Milestone color in critical state"
+msgstr "Muhim holatdagi boşqiç rangi"
+
+#. i18n: ectx: label, entry (MilestoneFinishedColor), group (TaskColors)
+#: calligraplansettings.kcfg:323
+#, kde-format
+msgid "Milestone color in finished state"
+msgstr "Yakunlangan holatdagi boşqiç rangi"
+
+#. i18n: ectx: label, entry (MilestoneErrorColor), group (TaskColors)
+#: calligraplansettings.kcfg:327
+#, kde-format
+msgid "Milestone color in error state"
+msgstr "Xato holatidagi boşqiç rangi"
+
+#. i18n: ectx: label, entry (CheckForWorkPackages), group (Work Package)
+#: calligraplansettings.kcfg:334
+#, kde-format
+msgid "Automatically check for new work packages"
+msgstr "Yangi iş paketlarini avtomatik tekşiriş"
+
+#. i18n: ectx: label, entry (RetrieveUrl), group (Work Package)
+#: calligraplansettings.kcfg:337
+#, kde-format
+msgid "Directory where Plan retrieves work packages from project members"
+msgstr "Plan loyiha aʼzolaridan iş paketlarini oladigan jild"
+
+#. i18n: ectx: label, entry (DeleteFile), group (Work Package)
+#: calligraplansettings.kcfg:340
+#, kde-format
+msgid "If set, Plan will delete the file after it has been read"
+msgstr "Agar belgilangan bölsa, Plan faylni öqigandan söng öçirib taşlaydi"
+
+#. i18n: ectx: label, entry (SaveFile), group (Work Package)
+#: calligraplansettings.kcfg:343
+#, kde-format
+msgid "If set, Plan will save the file after it has been read"
+msgstr "Agar belgilangan bölsa, Plan faylni öqigandan söng saqlab qöyadi"
+
+#. i18n: ectx: label, entry (SaveUrl), group (Work Package)
+#: calligraplansettings.kcfg:346
+#, kde-format
+msgid "Directory where Plan saves work packages when the package has been read"
+msgstr "Paket öqilgandan söng Plan iş paketlarini saqlaydigan jild"
+
+#. i18n: ectx: label, entry (PublishUrl), group (Work Package)
+#: calligraplansettings.kcfg:349
+#, kde-format
+msgid "Directory where Plan publishes work packages"
+msgstr "Plan iş paketlarini naşr qiladigan jild"
+
+#. i18n: ectx: label, entry (MinimumDurationUnit), group (Miscellaneous)
+#: calligraplansettings.kcfg:355
+#, kde-format
+msgid "The smallest duration unit allowed"
+msgstr "Ruxsat etilgan eng kiçik davomiylik birligi"
+
+#. i18n: ectx: label, entry (MaximumDurationUnit), group (Miscellaneous)
+#: calligraplansettings.kcfg:359
+#, kde-format
+msgid "The largest duration unit allowed"
+msgstr "Ruxsat etilgan eng katta davomiylik birligi"
+
+#. i18n: ectx: label, entry (DocumentationPath), group (Documentation)
+#: calligraplansettings.kcfg:366
+#, kde-format
+msgid "Path to the documentation"
+msgstr "Hujjatlarga yöl"
+
+#. i18n: ectx: label, entry (ContextPath), group (Documentation)
+#: calligraplansettings.kcfg:370
+#, kde-format
+msgid "Path to the context help documentation"
+msgstr "Kontekst yordam hujjatlariga yöl"
+
+#. i18n: ectx: label, entry (ContextLanguage), group (Documentation)
+#: calligraplansettings.kcfg:374
+#, kde-format
+msgid ""
+"The context help documentation must have been translated to the language"
+msgstr "Kontekst yordam hujjatlari tilga tarjima qilingan bölişi kerak"
+
+#. i18n: ectx: label, entry (UseLocalTaskModules), group (Task Modules)
+#: calligraplansettings.kcfg:380
+#, kde-format
+msgid "Use the task modules from your private store"
+msgstr "Şaxsiy omboringizdagi vazifa modullaridan foydalaniş"
+
+#. i18n: ectx: label, entry (TaskModulePaths), group (Task Modules)
+#: calligraplansettings.kcfg:384
+#, kde-format
+msgid "List of paths to task modules"
+msgstr "Vazifa modullariga yöllar röyxati"
+
+#. i18n: ectx: label, entry (ReportTemplatePaths), group (Report Templates)
+#: calligraplansettings.kcfg:390
+#, kde-format
+msgid "List of paths to report templates"
+msgstr "Hisobot andozalariga yöllar röyxati"
+
+#. i18n: ectx: label, entry (ProjectTemplatePaths), group (Project Templates)
+#: calligraplansettings.kcfg:396
+#, kde-format
+msgid "List of paths to project templates"
+msgstr "Loyiha andozalariga yöllar röyxati"
+
+#. i18n: ectx: label, entry (AutoSave), group (Interface)
+#: calligraplansettings.kcfg:402
+#, kde-format
+msgid "Autosave interval"
+msgstr "Avtosaqlaş oraliği"
+
+#. i18n: ectx: label, entry (CreateBackupFile), group (Interface)
+#: calligraplansettings.kcfg:406
+#, kde-format
+msgid "Create a backup file"
+msgstr "Zaxira faylini yaratiş"
+
+#: config/ConfigDialog.cpp:36
+#, kde-format
+msgid "Project Defaults"
+msgstr "Loyiha standartlari"
+
+#: config/ConfigDialog.cpp:37 kptview.cpp:638
+#, kde-format
+msgid "Work & Vacation"
+msgstr "Iş va taʼtil"
+
+#: config/ConfigDialog.cpp:38
+#, kde-format
+msgid "Task Defaults"
+msgstr "Vazifa standartlari"
+
+#: config/ConfigDialog.cpp:39
+#, kde-format
+msgid "Task Colors"
+msgstr "Vazifa ranglari"
+
+#: config/ConfigDialog.cpp:41
+#, kde-format
+msgid "Task Modules"
+msgstr "Vazifa modullari"
+
+#: config/ConfigDialog.cpp:45
+#, kde-format
+msgid "Work Package"
+msgstr "Iş paketi"
+
+#: config/ConfigDialog.cpp:48
+#, kde-format
+msgid "Project Templates"
+msgstr "Loyiha andozalari"
+
+#: config/ConfigDialog.cpp:54
+#, kde-format
+msgid "Report Templates"
+msgstr "Hisobot andozalari"
+
+#: config/ConfigDialog.cpp:60
+#, kde-format
+msgctxt "@title:tab Document settings page"
+msgid "Document"
+msgstr "Hujjat"
+
+#: config/ConfigProjectPanel.cpp:36
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "The project manager of this project."
+msgstr "Uşbu loyihaning loyiha boşqaruvçisi."
+
+#: config/ConfigProjectPanel.cpp:39
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Check to enable shared resources"
+msgstr "Umumiy resurslarni yoqiş uşun belgilang"
+
+#: config/ConfigProjectPanel.cpp:42
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "The file where shared resources are defined"
+msgstr "Umumiy resurslar belgilangan fayl"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: config/ConfigProjectPanel.ui:33 config/kptconfigtaskpanelbase.ui:34
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#. i18n: ectx: property (text), widget (QPushButton, resourceFileBrowseBtn)
+#: config/ConfigProjectPanel.ui:44
+#, kde-format
+msgid "Browse..."
+msgstr "Tanlaş..."
+
+#. i18n: ectx: property (text), widget (QLabel, srflabel)
+#: config/ConfigProjectPanel.ui:57
+#, kde-format
+msgid "Shared resource file:"
+msgstr "Umumiy resurs fayli:"
+
+#. i18n: ectx: property (text), widget (QLabel, leaderlabel)
+#: config/ConfigProjectPanel.ui:67
+#, kde-format
+msgid "&Manager:"
+msgstr "&Boşqaruvçi:"
+
+#. i18n: ectx: property (text), widget (QLabel, usrlabel)
+#: config/ConfigProjectPanel.ui:90
+#, kde-format
+msgid "Use shared resources:"
+msgstr "Umumiy resurslardan foydalaniş:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#. i18n: ectx: attribute (title), widget (QWidget, widget)
+#: config/ConfigProjectPanel.ui:124 config/kptconfigtaskpanelbase.ui:528
+#, kde-format
+msgid "Description"
+msgstr "Tavsif"
+
+#: config/ConfigProjectTemplatesPanel.cpp:48
+#, kde-format
+msgid "Project Templates Path"
+msgstr "Loyiha andozalari yöli"
+
+#. i18n: ectx: property (text), widget (QToolButton, insertModule)
+#. i18n: ectx: property (text), widget (QToolButton, insertTemplatePath)
+#: config/ConfigProjectTemplatesPanel.ui:17
+#: config/ConfigReportTemplatesPanel.ui:17
+#: config/ConfigTaskModulesPanel.ui:37
+#, kde-format
+msgid "Insert"
+msgstr "Insert"
+
+#. i18n: ectx: property (text), widget (QToolButton, removeModule)
+#. i18n: ectx: property (text), widget (QToolButton, removeTemplatePath)
+#: config/ConfigProjectTemplatesPanel.ui:41
+#: config/ConfigReportTemplatesPanel.ui:41
+#: config/ConfigTaskModulesPanel.ui:48 SharedResourcesDialog.cpp:248
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: config/ConfigReportTemplatesPanel.cpp:48
+#: config/ConfigTaskModulesPanel.cpp:48
+#, kde-format
+msgid "Task Modules Path"
+msgstr "Vazifa modullari yöli"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_UseLocalTaskModules)
+#: config/ConfigTaskModulesPanel.ui:17
+#, kde-format
+msgid "Use local task modules"
+msgstr "Mahalliy vazifa modullaridan foydalaniş"
+
+#: config/ConfigWorkVacationPanel.cpp:38
+#, kde-format
+msgid "Default"
+msgstr "Standart"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: config/ConfigWorkVacationPanel.ui:22
+#, kde-format
+msgid "Working Hours"
+msgstr "Iş soatlari"
+
+#. i18n: info@whatsthis
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, groupBox_3)
+#: config/ConfigWorkVacationPanel.ui:28
+#, kde-format
+msgid ""
+"<html><head/><body><p>Values used for generating default calendars for working"
+" weeks and holidays.</p><p>The <span style=\" font-style:italic;\">Week</span>"
+" calendar uses the values defined in <span style=\" font-style:italic;\">Worki"
+"ng week</span>.</p><p>The <span style=\" font-style:italic;\">Week</span> cale"
+"ndar can be <span style=\" font-style:italic;\">Always</span> generated or onl"
+"y generated <span style=\" font-style:italic;\">If none exists</span>. The lat"
+"ter choice is the most common as you often have calendars defined as part of t"
+"emplates or shared resources.</p><p><span style=\" font-style:italic;\">Holida"
+"ys</span> can be generated for your region (default) or any region you choose."
+" The holidays can be added into the week calendar, as sub-calendar to the week"
+" calendar or as a separate calendar.</p><p>If a week calendar is not generated"
+", the holidays are put into a separate calendar.</p></body></html>"
+msgstr "<html><head/><body><p>Iş haftalari va bayramlar uşun standart taqvimlarni yaratişda işlatiladigan qiymatlar.</p><p><span style=\" font-style:italic;\">Hafta</span> taqvimi <span style=\" font-style:italic;\">Iş haftasi</span>da belgilangan qiymatlardan foydalanadi.</p><p><span style=\" font-style:italic;\">Hafta</span> taqvimi <span style=\" font-style:italic;\">Har doim</span> yoki faqat <span style=\" font-style:italic;\">Agar mavjud bölmasa</span> yaratilişi mumkin. Oxirgi tanlov eng keng tarqalgan, çunki köpinça andozalar yoki umumiy resurslar tarkibida taqvimlar belgilangan böladi.</p><p><span style=\" font-style:italic;\">Bayramlar</span> hududingiz uşun (standart) yoki siz tanlagan har qanday hudud uşun yaratilişi mumkin. Bayramlarni hafta taqvimiga, hafta taqvimining quyi taqvimi sifatida yoki alohida taqvim sifatida qöşiş mumkin.</p><p>Agar hafta taqvimi yaratilmasa, bayramlar alohida taqvimga joylaştiriladi.</p></body></html>"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: config/ConfigWorkVacationPanel.ui:31
+#, kde-format
+msgid "Calendar generation"
+msgstr "Taqvim yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_GenerateWeek)
+#: config/ConfigWorkVacationPanel.ui:37
+#, kde-format
+msgid "Week"
+msgstr "Hafta"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_GenerateHolidays)
+#: config/ConfigWorkVacationPanel.ui:73 kptmaindocument.cpp:1758
+#: kptmaindocument.cpp:1762
+#, kde-format
+msgid "Holidays"
+msgstr "Bayramlar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_GenerateHolidaysChoice)
+#: config/ConfigWorkVacationPanel.ui:81
+#, kde-format
+msgid "In week calendar"
+msgstr "Hafta taqvimida"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/ConfigWorkVacationPanel.ui:99
+#, kde-format
+msgid "Holida&y region:"
+msgstr "Ba&yram hududi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/ConfigWorkVacationPanel.ui:131
+#, kde-format
+msgid "Working week"
+msgstr "Iş haftasi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Tuesday)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Monday)
+#: config/ConfigWorkVacationPanel.ui:192 config/ConfigWorkVacationPanel.ui:252
+#, kde-format
+msgid "Tick  if working day"
+msgstr "Agar iş kuni bölsa, belgilang"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Wednesday)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Thursday)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Friday)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Saturday)
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_Sunday)
+#: config/ConfigWorkVacationPanel.ui:202 config/ConfigWorkVacationPanel.ui:212
+#: config/ConfigWorkVacationPanel.ui:222 config/ConfigWorkVacationPanel.ui:232
+#: config/ConfigWorkVacationPanel.ui:242
+#, kde-format
+msgid "Tick if working day"
+msgstr "Agar iş kuni bölsa, belgilang"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: config/ConfigWorkVacationPanel.ui:266
+#, kde-format
+msgid "Estimate Conversions"
+msgstr "Baholaş ötkazmalari"
+
+#. i18n: ectx: property (whatsThis), widget (QGroupBox, groupBox)
+#: config/ConfigWorkVacationPanel.ui:273
+#, kde-format
+msgid ""
+"These values are used if your estimate is not in hours.\n"
+"Let us say Hours per day is 8. If you estimate that a task needs 3 days effort"
+" to complete, this is converted to 24 hours when the task is scheduled. The ac"
+"tual time it will take to complete is of course dependent on the availability "
+"of the person (or persons) that is assigned to the task."
+msgstr ""
+"Agar baholaşingiz soatlarda bölmasa, uşbu qiymatlar işlatiladi.\n"
+"Aytaylik, Kunlik soatlar 8 ga teng. Agar biror vazifani bajariş uşun 3 kunlik mehnat talab qilinişini baholasangiz, vazifa rejalaştirilganda bu 24 soatga aylantiriladi. Uni bajarişga ketadigan haqiqiy vaqt, albatta, vazifaga tayinlangan şaxsning (yoki şaxslarning) bandligiga boğliq böladi."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: config/ConfigWorkVacationPanel.ui:282
+#, kde-format
+msgid "Hours &per year:"
+msgstr "&Yillik soatlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: config/ConfigWorkVacationPanel.ui:311
+#, kde-format
+msgid "Hours per &month:"
+msgstr "&Oylik soatlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabe3)
+#: config/ConfigWorkVacationPanel.ui:356
+#, kde-format
+msgid "Hours per wee&k:"
+msgstr "&Haftalik soatlar:"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel4)
+#: config/ConfigWorkVacationPanel.ui:385
+#, kde-format
+msgid ""
+"These values are used when you estimate the effort needed to complete a task."
+msgstr "Uşbu qiymatlar vazifani bajariş uşun zarur bölgan mehnatni baholaşda işlatiladi."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: config/ConfigWorkVacationPanel.ui:388
+#, kde-format
+msgid "Hours per &day:"
+msgstr "&Kunlik soatlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: config/kptcolorsconfigpanel.ui:28
+#, kde-format
+msgid "Gradient:"
+msgstr "Gradient:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: config/kptcolorsconfigpanel.ui:57
+#, kde-format
+msgctxt "@title:tab"
+msgid "Summary task"
+msgstr "Yiğma vazifa"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/kptcolorsconfigpanel.ui:69
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Default:"
+msgstr "Standart:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, kcfg_SummaryTaskLevelColorsEnabled)
+#: config/kptcolorsconfigpanel.ui:92
+#, kde-format
+msgctxt "@title:group"
+msgid "Use level colors"
+msgstr "Daraja ranglaridan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: config/kptcolorsconfigpanel.ui:110
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Level 1"
+msgstr "1-bosqiç"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: config/kptcolorsconfigpanel.ui:139
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Level 2"
+msgstr "2-bosqiç"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: config/kptcolorsconfigpanel.ui:168
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Level 3"
+msgstr "3-daraja"
+
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#: config/kptcolorsconfigpanel.ui:197
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Level 4"
+msgstr "4-daraja"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: config/kptcolorsconfigpanel.ui:231
+#, kde-format
+msgctxt "@title:tab"
+msgid "Task"
+msgstr "Vazifa"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: config/kptcolorsconfigpanel.ui:243 config/kptcolorsconfigpanel.ui:385
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Normal:"
+msgstr "Oddiy:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#: config/kptcolorsconfigpanel.ui:275 config/kptcolorsconfigpanel.ui:417
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Critical:"
+msgstr "Muhim:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#: config/kptcolorsconfigpanel.ui:307 config/kptcolorsconfigpanel.ui:449
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Finished:"
+msgstr "Yakunlangan:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: config/kptcolorsconfigpanel.ui:339 config/kptcolorsconfigpanel.ui:481
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Error:"
+msgstr "Xato:"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_3)
+#: config/kptcolorsconfigpanel.ui:373
+#, kde-format
+msgctxt "@title:tab"
+msgid "Milestone"
+msgstr "Boşqiç"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, leaderlabel)
+#. i18n: ectx: property (whatsThis), widget (KLineEdit, kcfg_Leader)
+#: config/kptconfigtaskpanelbase.ui:42 config/kptconfigtaskpanelbase.ui:451
+#, kde-format
+msgid ""
+"The person responsible for this task.\n"
+"\n"
+"This is not limited to persons available in a resource group but can be anyone"
+". You can even directly access your address book with the Choose button."
+msgstr ""
+"Uşbu vazifa uşun masʼul şaxs.\n"
+"\n"
+"Bu faqat resurs guruhida mavjud bölgan şaxslar bilan çeklanmaydi, istalgan kişi bölişi mumkin. Tanlaş tugmasi orqali hatto manzillar kitobingizga ham töğridan-töğri kirişingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QLabel, leaderlabel)
+#: config/kptconfigtaskpanelbase.ui:45
+#, kde-format
+msgid "Responsible:"
+msgstr "Masʼul:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EstimateType)
+#: config/kptconfigtaskpanelbase.ui:78
+#, kde-format
+msgid "Effort"
+msgstr "Mehnat"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EstimateType)
+#: config/kptconfigtaskpanelbase.ui:83
+#, kde-format
+msgid "Duration"
+msgstr "Davomiyligi"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
+#: config/kptconfigtaskpanelbase.ui:110
+#, kde-format
+msgid "Pessimistic estimate:"
+msgstr "Pessimistik baho:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
+#: config/kptconfigtaskpanelbase.ui:132
+#, kde-format
+msgid "Optimistic estimate:"
+msgstr "Optimistik baho:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_StartTimeUsage)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EndTimeUsage)
+#: config/kptconfigtaskpanelbase.ui:155 config/kptconfigtaskpanelbase.ui:331
+#, kde-format
+msgid "Current date and time"
+msgstr "Joriy sana va vaqt"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_StartTimeUsage)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EndTimeUsage)
+#: config/kptconfigtaskpanelbase.ui:160 config/kptconfigtaskpanelbase.ui:336
+#, kde-format
+msgid "Current date, specified time"
+msgstr "Joriy sana, belgilangan vaqt"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_StartTimeUsage)
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_EndTimeUsage)
+#: config/kptconfigtaskpanelbase.ui:165 config/kptconfigtaskpanelbase.ui:341
+#, kde-format
+msgid "Specified date and time"
+msgstr "Belgilangan sana va vaqt"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_7)
+#: config/kptconfigtaskpanelbase.ui:186
+#, kde-format
+msgid "Estimate type:"
+msgstr "Baholaş turi:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_5)
+#: config/kptconfigtaskpanelbase.ui:208
+#, kde-format
+msgid "Constraint Start time usage:"
+msgstr "Çeklov boşlaniş vaqtidan foydalaniş:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_PessimisticRatio)
+#. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_OptimisticRatio)
+#: config/kptconfigtaskpanelbase.ui:234 config/kptconfigtaskpanelbase.ui:416
+#, no-c-format, kde-format
+msgid "%"
+msgstr "%"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_6)
+#: config/kptconfigtaskpanelbase.ui:257
+#, kde-format
+msgid "Constraint End time usage:"
+msgstr "Çeklov tugaş vaqtidan foydalaniş:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_8)
+#: config/kptconfigtaskpanelbase.ui:279
+#, kde-format
+msgid "Expected estimate:"
+msgstr "Kutilayotgan baho:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_3)
+#: config/kptconfigtaskpanelbase.ui:301
+#, kde-format
+msgid "Constraint start time:"
+msgstr "Çeklov boşlaniş vaqti:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:356
+#, kde-format
+msgid "As Soon as Possible"
+msgstr "Imkon qadar tezroq"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:361
+#, kde-format
+msgid "As Late as Possible"
+msgstr "Imkon qadar keçroq"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:366
+#, kde-format
+msgid "Must Start On"
+msgstr "Körsatilgan sanada boşlanişi kerak"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:371
+#, kde-format
+msgid "Must Finish On"
+msgstr "Körsatilgan sanada tugaşi kerak"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:376
+#, kde-format
+msgid "Start Not Earlier Than"
+msgstr "Belgilangan sanadan oldin boşlanmasin"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:381
+#, kde-format
+msgid "Finish Not Later Than"
+msgstr "Belgilangan sanadan keç tugamasin"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_ConstraintType)
+#: config/kptconfigtaskpanelbase.ui:386
+#, kde-format
+msgid "Fixed Interval"
+msgstr "Qatʼiy oraliq"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3_4)
+#: config/kptconfigtaskpanelbase.ui:400
+#, kde-format
+msgid "Constraint end time:"
+msgstr "Çeklov tugaş vaqti:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, chooseLeader)
+#: config/kptconfigtaskpanelbase.ui:458
+#, kde-format
+msgid "Insert a person from your address book"
+msgstr "Manzillar kitobidan şaxsni kiritiş"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, chooseLeader)
+#: config/kptconfigtaskpanelbase.ui:461
+#, kde-format
+msgid "Insert a person from your address book."
+msgstr "Manzillar kitobidan şaxsni kiritiş."
+
+#. i18n: ectx: property (text), widget (QPushButton, chooseLeader)
+#: config/kptconfigtaskpanelbase.ui:464
+#, kde-format
+msgid "Choose..."
+msgstr "Tanlaş..."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: config/kptconfigtaskpanelbase.ui:482
+#, kde-format
+msgid "Scheduling constraint:"
+msgstr "Rejalaştiriş çeklovi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/kptconfigtaskpanelbase.ui:498
+#, kde-format
+msgid "Risk:"
+msgstr "Xavf:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Risk)
+#: config/kptconfigtaskpanelbase.ui:509
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Risk)
+#: config/kptconfigtaskpanelbase.ui:514
+#, kde-format
+msgid "Low"
+msgstr "Past"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, kcfg_Risk)
+#: config/kptconfigtaskpanelbase.ui:519
+#, kde-format
+msgid "High"
+msgstr "Yuqori"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: config/kptworkpackageconfigpanel.ui:17
+#, kde-format
+msgid "Retrieve"
+msgstr "Oliş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_CheckForWorkPackages)
+#: config/kptworkpackageconfigpanel.ui:23
+#, kde-format
+msgid "Check for work packages"
+msgstr "Iş paketlarini tekşiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/kptworkpackageconfigpanel.ui:32
+#, kde-format
+msgid "Retrieve:"
+msgstr "Oliş:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/kptworkpackageconfigpanel.ui:47
+#, kde-format
+msgid "Archive"
+msgstr "Arxiv"
+
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_DeleteFile)
+#: config/kptworkpackageconfigpanel.ui:53
+#, kde-format
+msgid "Delete file after it has been retrieved"
+msgstr "Olingandan söng faylni öçiriş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, kcfg_SaveFile)
+#: config/kptworkpackageconfigpanel.ui:60
+#, kde-format
+msgid "Archive file after it has been retrieved"
+msgstr "Olingandan söng faylni arxivlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: config/kptworkpackageconfigpanel.ui:69
+#, kde-format
+msgid "Archive:"
+msgstr "Arxiv:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, ui_publishGroup)
+#: config/kptworkpackageconfigpanel.ui:84
+#, kde-format
+msgid "Publish"
+msgstr "Naşr qiliş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: config/kptworkpackageconfigpanel.ui:92
+#, kde-format
+msgid "Publish:"
+msgstr "Naşr qiliş:"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CreateReportTemplateDialog)
+#: CreateReportTemplateDialog.ui:14
+#, kde-format
+msgid "Dialog"
+msgstr "Muloqot oynasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: CreateReportTemplateDialog.ui:36
+#, kde-format
+msgid "Base template:"
+msgstr "Asosiy andoza:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: CreateReportTemplateDialog.ui:49
+#, kde-format
+msgid "File name:"
+msgstr "Fayl nomi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, openAssistant)
+#: CreateReportTemplateDialog.ui:66
+#, kde-format
+msgid "Open assistant"
+msgstr "Yordamçini oçiş"
+
+#: KPlatoXmlLoader.cpp:56
+#, kde-format
+msgid ""
+"This document has no syntax version.\n"
+"Opening it in Plan may lose information."
+msgstr ""
+"Uşbu hujjatda sintaksis versiyasi yöq.\n"
+"Uni Plan'da oçiş maʼlumotlar yöqolişiga olib kelişi mumkin."
+
+#: KPlatoXmlLoader.cpp:58 KPlatoXmlLoader.cpp:70 KPlatoXmlLoader.cpp:112
+#: kptmaindocument.cpp:375 kptmaindocument.cpp:699
+#, kde-format
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: KPlatoXmlLoader.cpp:58
+#, kde-format
+msgid "File-Format Error"
+msgstr "Fayl formati xatosi"
+
+#: KPlatoXmlLoader.cpp:67
+#, kde-format
+msgid ""
+"This document was created with a newer version of KPlato than Plan can load.\n"
+"Syntax version: %1\n"
+"Opening it in this version of Plan may lose some information."
+msgstr ""
+"Uşbu hujjat Plan yuklay oladiganidan yangiroq KPlato versiyasi bilan yaratilgan.\n"
+"Sintaksis versiyasi: %1\n"
+"Uni Plan'ning uşbu versiyasida oçiş baʼzi maʼlumotlarning yöqolişiga olib kelişi mumkin."
+
+#: KPlatoXmlLoader.cpp:70 KPlatoXmlLoader.cpp:112 kptmaindocument.cpp:375
+#: kptmaindocument.cpp:699
+#, kde-format
+msgid "File-Format Mismatch"
+msgstr "Fayl formati mos kelmasligi"
+
+#: KPlatoXmlLoader.cpp:110
+#, kde-format
+msgid ""
+"This document was created with a newer version of KPlatoWork (syntax version: "
+"%1)\n"
+"Opening it in this version of PlanWork will lose some information."
+msgstr ""
+"Uşbu hujjat KPlatoWork'ning yangiroq versiyasi bilan yaratilgan (sintaksis versiyasi: %1)\n"
+"Uni PlanWork'ning uşbu versiyasida oçiş baʼzi maʼlumotlarning yöqolişiga olib kelişi mumkin."
+
+#: kptaboutdata.h:24
+#, kde-format
+msgctxt "application name"
+msgid "Plan"
+msgstr "Plan"
+
+#: kptaboutdata.h:26
+#, kde-format
+msgid "Project Planning and Management Tool"
+msgstr "Loyihani rejalaştiriş va boşqariş vositasi"
+
+#: kptaboutdata.h:28
+#, kde-format
+msgid "Copyright 1998-%1, The Plan Team"
+msgstr "Mualliflik huquqi 1998-%1, Plan jamoasi"
+
+#: kptaboutdata.h:32
+#, kde-format
+msgid "Dag Andersen"
+msgstr "Dag Andersen"
+
+#: kptaboutdata.h:33
+#, kde-format
+msgid "Thomas Zander"
+msgstr "Thomas Zander"
+
+#: kptaboutdata.h:34
+#, kde-format
+msgid "Bo Thorsen"
+msgstr "Bo Thorsen"
+
+#: kptaboutdata.h:35
+#, kde-format
+msgid "Raphael Langerhorst"
+msgstr "Raphael Langerhorst"
+
+#. i18n translator strings
+#: kptaboutdata.h:38
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: kptaboutdata.h:39
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: kptbuiltinschedulerplugin.cpp:29
+#, kde-format
+msgctxt "Network = task dependency network"
+msgid "Network Scheduler"
+msgstr "Tarmoq rejalovçisi"
+
+#: kptbuiltinschedulerplugin.cpp:30
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Built-in network (PERT) based scheduler"
+msgstr "Örnatilgan tarmoqqa (PERT) asoslangan rejalovçi"
+
+#: kptbuiltinschedulerplugin.cpp:46
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<title>Network (PERT) Scheduler</title><para>The network scheduler generally s"
+"chedules tasks according to their dependencies. When a task is scheduled it is"
+" scheduled in full, booking the allocated resources if available. If overbooki"
+"ng is not allowed, subsequent tasks that requests the same resource will be sc"
+"heduled later in time.</para><para>Tasks with time constraints will be schedul"
+"ed first to minimize the problem with resource conflicts</para><para><note>Thi"
+"s scheduler does not handle resource conflicts well.<nl/>You can try a differe"
+"nt scheduler if available. You may also change resource allocations or add dum"
+"my dependencies to avoid the conflicts.</note></para>"
+msgstr "<title>Tarmoq (PERT) rejalovçisi</title><para>Tarmoq rejalovçisi odatda vazifalarni ularning boğliqliklariga köra rejalaştiradi. Vazifa rejalaştirilganda u töliq rejalaştiriladi va agar mavjud bölsa, ajratilgan resurslarni band qiladi. Agar ortiqça band qilişga ruxsat berilmagan bölsa, öşa resursni söraydigan keyingi vazifalar vaqt böyiça keyinroqqa rejalaştiriladi.</para><para>Resurs ziddiyatlari muammosini kamaytiriş uşun vaqt çekloviga ega vazifalar birinçi bölib rejalaştiriladi</para><para><note>Uşbu rejalovçi resurs ziddiyatlarini yaxşi hal qila olmaydi.<nl/>Agar mavjud bölsa, boşqa rejalovçini sinab körişingiz mumkin. Şuningdek, ziddiyatlarni bartaraf etiş uşun resurs taqsimotini özgartiişingiz yoki soxta boğliqliklarni qöşişingiz mumkin.</note></para>"
+
+#: kptbuiltinschedulerplugin.cpp:251
+#, kde-format
+msgid "Scheduling started: %1"
+msgstr "Rejalaştiriş boşlandi: %1"
+
+#: kptbuiltinschedulerplugin.cpp:253
+#, kde-format
+msgid "Recalculating from: %1"
+msgstr "Qayta hisoblaş boşlandi: %1"
+
+#: kptbuiltinschedulerplugin.cpp:265
+#, kde-format
+msgid "Scheduling canceled"
+msgstr "Rejalaştiriş bekor qilindi"
+
+#: kptbuiltinschedulerplugin.cpp:271
+#, kde-format
+msgid "Scheduling finished at %1, elapsed time: %2 seconds"
+msgstr "Rejalaştiriş %1 da yakunlandi, sarflangan vaqt: %2 soniya"
+
+#: kptbuiltinschedulerplugin.cpp:285
+#, kde-format
+msgid "Inserting resource bookings from project: %1"
+msgstr "Loyihadan resurs bandlari kiritilmoqda: %1"
+
+#: kptinsertfiledlg.cpp:21
+#, kde-format
+msgid "Insert File"
+msgstr "Faylni kiritiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: kptinsertfilepanel.ui:40
+#, kde-format
+msgid "Current node:"
+msgstr "Joriy tugun:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ui_useProject)
+#: kptinsertfilepanel.ui:68
+#, kde-format
+msgid "Insert on top level"
+msgstr "Yuqori darajaga kiritiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ui_isParent)
+#: kptinsertfilepanel.ui:75
+#, kde-format
+msgid "Insert as children to current node"
+msgstr "Joriy tugunga quyi element sifatida kiritiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, ui_isAfter)
+#: kptinsertfilepanel.ui:82
+#, kde-format
+msgid "Insert after current node"
+msgstr "Joriy tugundan keyin kiritiş"
+
+#: kptmaindocument.cpp:322 kptmaindocument.cpp:669
+#, kde-format
+msgid "Invalid document. No mimetype specified."
+msgstr "Notoğri hujjat. MIME turi körsatilmagan."
+
+#: kptmaindocument.cpp:364
+#, kde-format
+msgid "Invalid document. Expected mimetype application/x-vnd.kde.plan, got %1"
+msgstr "Notoğri hujjat. Kutilgan MIME turi application/x-vnd.kde.plan, olindi: %1"
+
+#: kptmaindocument.cpp:373
+#, kde-format
+msgid ""
+"This document was created with a newer version of Plan (syntax version: %1)\n"
+"Opening it in this version of Plan will lose some information."
+msgstr ""
+"Uşbu hujjat Plan'ning yangiroq versiyasi bilan yaratilgan (sintaksis versiyasi: %1)\n"
+"Uni Plan'ning uşbu versiyasida oçiş baʼzi maʼlumotlarning yöqolişiga olib keladi."
+
+#: kptmaindocument.cpp:459
+#, kde-format
+msgid "Failed to save to temporary file. No resource has been specified"
+msgstr "Vaqtinçalik faylga saqlaş amalga oşmadi. Heç qanday resurs körsatilmagan"
+
+#: kptmaindocument.cpp:474
+#, kde-format
+msgid "Failed to open work package file"
+msgstr "Iş paketi faylini oçiş amalga oşmadi"
+
+#: kptmaindocument.cpp:481
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Failed to save to temporary file:<br/><filename>%1</filename>"
+msgstr "Vaqtinçalik faylga saqlaş amalga oşmadi:<br/><filename>%1</filename>"
+
+#: kptmaindocument.cpp:557
+#, kde-format
+msgid "Could not create the workpackage file for saving: %1"
+msgstr "Saqlaş uşun iş paketi faylini yaratib bölmadi: %1"
+
+#: kptmaindocument.cpp:565
+#, kde-format
+msgid "Not able to write '%1'. Partition full?"
+msgstr "'%1' ga yozib bölmadi. Disk bölinişi tölganmi?"
+
+#: kptmaindocument.cpp:592
+#, kde-format
+msgid "Saving..."
+msgstr "Saqlanmoqda..."
+
+#: kptmaindocument.cpp:686
+#, kde-format
+msgid "Invalid document. Expected mimetype %2, got %1"
+msgstr "Notoğri hujjat. Kutilgan MIME turi %2, olindi: %1"
+
+#: kptmaindocument.cpp:697
+#, kde-format
+msgid ""
+"This document was created with a newer version of PlanWork (syntax version: %1"
+")\n"
+"Opening it in this version of PlanWork will lose some information."
+msgstr ""
+"Uşbu hujjat PlanWork'ning yangiroq versiyasi bilan yaratilgan (sintaksis versiyasi: %1)\n"
+"Uni PlanWork'ning uşbu versiyasida oçiş baʼzi maʼlumotlarning yöqolişiga olib keladi."
+
+#: kptmaindocument.cpp:1113 kptmaindocument.cpp:1334
+#, kde-format
+msgid "Internal error, failed to insert file."
+msgstr "Içki xato, faylni kiritiş amalga oşmadi."
+
+#: kptmaindocument.cpp:1185
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Failed to load shared resources into project %1:<nl/>Internal error, failed to"
+" insert file."
+msgstr "Umumiy resurslarni %1 loyihasiga yuklaş amalga oşmadi:<nl/>Içki xato, faylni kiritiş amalga oşmadi."
+
+#: kptmaindocument.cpp:1195
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Failed to load shared resources into project %1:<nl/>%2"
+msgstr "Umumiy resurslarni %1 loyihasiga yuklaş amalga oşmadi:<nl/>%2"
+
+#: kptmaindocument.cpp:1365
+msgctxt "(qtundo-format)"
+msgid "Insert project"
+msgstr "Loyihani kiritiş"
+
+#: kptmaindocument.cpp:1450
+#, kde-format
+msgid "Group: %1"
+msgstr "Guruh: %1"
+
+#: kptmaindocument.cpp:1457
+#, kde-format
+msgid "Resource: %1"
+msgstr "Resurs: %1"
+
+#: kptmaindocument.cpp:1462
+#, kde-format
+msgid "Calendar: %1"
+msgstr "Taqvim: %1"
+
+#: kptmaindocument.cpp:1464
+msgctxt "(qtundo-format)"
+msgid "Update Shared Resources"
+msgstr "Umumiy resurslarni yangilaş"
+
+#: kptmaindocument.cpp:1481
+#, kde-format
+msgctxt "@title:window"
+msgid "Project: %1"
+msgstr "Loyiha: %1"
+
+#: kptmaindocument.cpp:1728
+#, kde-format
+msgctxt "Base calendar name"
+msgid "Base"
+msgstr "Asosiy"
+
+#: kptpart.cpp:95
+#, kde-format
+msgid "Configure Plan..."
+msgstr "Plan'ni moslaş..."
+
+#: kptschedulesdocker.cpp:26
+#, kde-format
+msgid "Schedule Selector"
+msgstr "Reja tanlagiş"
+
+#: kptview.cpp:186
+#, kde-format
+msgid "Create Project Template..."
+msgstr "Loyiha andozasini yaratiş..."
+
+#: kptview.cpp:190
+#, kde-format
+msgid "Create New Project..."
+msgstr "Yangi loyiha yaratiş..."
+
+#: kptview.cpp:202
+#, kde-format
+msgid "Show Selector"
+msgstr "Tanlagişni körsatiş"
+
+#: kptview.cpp:209 kptview.cpp:250
+#, kde-format
+msgid "Edit..."
+msgstr "Tahrirlaş..."
+
+#: kptview.cpp:213
+#, kde-format
+msgid "Define Estimate Conversions..."
+msgstr "Baholaş ötkazmalarini belgilaş..."
+
+#: kptview.cpp:217
+#, kde-format
+msgid "Define WBS Pattern..."
+msgstr "WBS şablonini belgilaş..."
+
+#: kptview.cpp:221
+#, kde-format
+msgid "Define Currency..."
+msgstr "Valyutani belgilaş..."
+
+#: kptview.cpp:225
+#, kde-format
+msgid "Edit Description..."
+msgstr "Tavsifni tahrirlaş..."
+
+#: kptview.cpp:230
+#, kde-format
+msgid "Insert Project File..."
+msgstr "Loyiha faylini kiritiş..."
+
+#: kptview.cpp:234
+#, kde-format
+msgid "Update Shared Resources"
+msgstr "Umumiy resurslarni yangilaş"
+
+#: kptview.cpp:239
+#, kde-format
+msgid "Open Report Definition File..."
+msgstr "Hisobot taʼrifi faylini oçiş..."
+
+#: kptview.cpp:244
+#, kde-format
+msgid "Create Report Template..."
+msgstr "Hisobot andozasini yaratiş..."
+
+#: kptview.cpp:260
+#, kde-format
+msgid "Work Packages..."
+msgstr "Iş paketlari..."
+
+#: kptview.cpp:261
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Work packages available"
+msgstr "Iş paketlari mavjud"
+
+#: kptview.cpp:352
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"<note>This action cannot be undone.</note><nl/><nl/>Create a new Project from "
+"the current project with new project- and task identities.<nl/>Resource- and c"
+"alendar identities are not changed.<nl/>All scheduling information is removed."
+"<nl/><nl/>Do you want to continue?"
+msgstr "<note>Uşbu amalni bekor qilib bölmaydi.</note><nl/><nl/>Joriy loyihadan yangi loyiha va vazifa identifikatorlari bilan yangi Loyiha yaratilsinmi?<nl/>Resurs va taqvim identifikatorlari özgarmaydi.<nl/>Barça rejalaştiriş maʼlumotlari olib taşlanadi.<nl/><nl/>Davom etişni istaysizmi?"
+
+#: kptview.cpp:492
+#, kde-format
+msgid "Edit task scheduling constraints"
+msgstr "Vazifani rejalaştiriş çeklovlarini tahrirlaş"
+
+#: kptview.cpp:492
+#, kde-format
+msgid "Task Constraints"
+msgstr "Vazifa çeklovlari"
+
+#: kptview.cpp:502
+#, kde-format
+msgid "Edit task cost"
+msgstr "Vazifa xarajatini tahrirlaş"
+
+#: kptview.cpp:502
+#, kde-format
+msgid "Task Cost"
+msgstr "Vazifa xarajati"
+
+#: kptview.cpp:551
+#, kde-format
+msgid "Generate reports"
+msgstr "Hisobotlarni yaratiş"
+
+#: kptview.cpp:557 kptview.cpp:2461
+#, kde-format
+msgid "Task Status Report"
+msgstr "Vazifa holati hisoboti"
+
+#: kptview.cpp:639
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit working- and vacation days for resources"
+msgstr "Resurslar uşun iş va taʼtil kunlarini tahrirlaş"
+
+#: kptview.cpp:641
+#, kde-format
+msgid "Cost Breakdown Structure"
+msgstr "Xarajatlar taqsimoti tuzilmasi"
+
+#: kptview.cpp:642
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit cost breakdown structure."
+msgstr "Xarajatlar taqsimoti tuzilmasini tahrirlaş."
+
+#: kptview.cpp:644
+#, kde-format
+msgid "Resource Breakdown Structure"
+msgstr "Resurslar taqsimoti tuzilmasi"
+
+#: kptview.cpp:645
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit resource breakdown structure"
+msgstr "Resurslar taqsimoti tuzilmasini tahrirlaş"
+
+#: kptview.cpp:647 SharedResourcesDialog.cpp:58
+#, kde-format
+msgid "Resources"
+msgstr "Resurslar"
+
+#: kptview.cpp:648
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit resources"
+msgstr "Resurslarni tahrirlaş"
+
+#: kptview.cpp:650
+#, kde-format
+msgid "Tasks"
+msgstr "Vazifalar"
+
+#: kptview.cpp:651
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit work breakdown structure"
+msgstr "Işlar taqsimoti tuzilmasini tahrirlaş"
+
+#: kptview.cpp:653
+#, kde-format
+msgid "Dependencies (Graphic)"
+msgstr "Boğliqliklar (Grafik)"
+
+#: kptview.cpp:654 kptview.cpp:657
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Edit task dependencies"
+msgstr "Vazifa boğliqliklarini tahrirlaş"
+
+#: kptview.cpp:656
+#, kde-format
+msgid "Dependencies (List)"
+msgstr "Boğliqliklar (Röyxat)"
+
+#: kptview.cpp:660 kptview.cpp:662
+#, kde-format
+msgid "Schedules"
+msgstr "Rejalar"
+
+#: kptview.cpp:663
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Calculate and analyze project schedules"
+msgstr "Loyiha rejalarini hisoblaş va tahlil qiliş"
+
+#: kptview.cpp:665 kptviewlistdialog.cpp:110
+#, kde-format
+msgid "Project Performance Chart"
+msgstr "Loyiha samaradorligi diagrammasi"
+
+#: kptview.cpp:666
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View project status information"
+msgstr "Loyiha holati maʼlumotlarini köriş"
+
+#: kptview.cpp:668 kptviewlistdialog.cpp:101
+#, kde-format
+msgid "Task Status"
+msgstr "Vazifa holati"
+
+#: kptview.cpp:669
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View task progress information"
+msgstr "Vazifa bajarilişi maʼlumotlarini köriş"
+
+#: kptview.cpp:671
+#, kde-format
+msgid "Task Execution"
+msgstr "Vazifa ijrosi"
+
+#: kptview.cpp:672
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View task execution information"
+msgstr "Vazifa ijrosi maʼlumotlarini köriş"
+
+#: kptview.cpp:674 kptviewlistdialog.cpp:103
+#, kde-format
+msgid "Work Package View"
+msgstr "Iş paketi körinişi"
+
+#: kptview.cpp:675
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View task work package information"
+msgstr "Vazifa iş paketi maʼlumotlarini köriş"
+
+#: kptview.cpp:677
+#, kde-format
+msgid "Gantt"
+msgstr "Gantt"
+
+#: kptview.cpp:678
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View Gantt chart"
+msgstr "Gantt diagrammasini köriş"
+
+#: kptview.cpp:680
+#, kde-format
+msgid "Milestone Gantt"
+msgstr "Boşqiçlar Gantt diagrammasi"
+
+#: kptview.cpp:681
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View milestone Gantt chart"
+msgstr "Boşqiçlar Gantt diagrammasini köriş"
+
+#: kptview.cpp:683 kptviewlistdialog.cpp:106
+#, kde-format
+msgid "Resource Assignments"
+msgstr "Resurs tayinlovlari"
+
+#: kptview.cpp:684
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View resource assignments in a table"
+msgstr "Resurs tayinlovlarini jadvalda köriş"
+
+#: kptview.cpp:686 kptviewlistdialog.cpp:107
+#, kde-format
+msgid "Resource Assignments (Gantt)"
+msgstr "Resurs tayinlovlari (Gantt)"
+
+#: kptview.cpp:687
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View resource assignments in Gantt chart"
+msgstr "Resurs tayinlovlarini Gantt diagrammasida köriş"
+
+#: kptview.cpp:689 kptviewlistdialog.cpp:108
+#, kde-format
+msgid "Resource Coverage"
+msgstr "Resurs qamrovi"
+
+#: kptview.cpp:690
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Inspect resource coverage"
+msgstr "Resurs qamrovini tekşiriş"
+
+#: kptview.cpp:692 kptviewlistdialog.cpp:109
+#, kde-format
+msgid "Cost Breakdown"
+msgstr "Xarajatlar taqsimoti"
+
+#: kptview.cpp:693
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View planned and actual cost"
+msgstr "Rejalaştirilgan va haqiqiy xarajatlarni köriş"
+
+#: kptview.cpp:695 kptviewlistdialog.cpp:111
+#, kde-format
+msgid "Tasks Performance Chart"
+msgstr "Vazifalar samaradorligi diagrammasi"
+
+#: kptview.cpp:696
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View tasks performance status information"
+msgstr "Vazifalar samaradorligi holati maʼlumotlarini köriş"
+
+#: kptview.cpp:698
+#, kde-format
+msgid "Reports Generator"
+msgstr "Hisobotlar generatori"
+
+#: kptview.cpp:699
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Generate reports"
+msgstr "Hisobotlarni yaratiş"
+
+#: kptview.cpp:701 kptview.cpp:2458 kptviewlistdialog.cpp:114
+#: kptviewlistdialog.cpp:564
+#, kde-format, kde-kuit-format
+msgid "Report"
+msgstr "Hisobot"
+
+#: kptview.cpp:702
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "View report"
+msgstr "Hisobotni köriş"
+
+#: kptview.cpp:713
+#, kde-format
+msgid "Editors"
+msgstr "Tahrirçilar"
+
+#: kptview.cpp:715
+#, kde-format
+msgid "Views"
+msgstr "Körinişlar"
+
+#: kptview.cpp:717
+#, kde-format
+msgctxt "Project execution views"
+msgid "Execution"
+msgstr "Ijro"
+
+#: kptview.cpp:719
+#, kde-format
+msgid "Reports"
+msgstr "Hisobotlar"
+
+#: kptview.cpp:1481
+#, kde-format
+msgid "The file '%1' already exists, do you want to overwrite it?"
+msgstr "'%1' fayli allaqaçon mavjud, uni almaştirişni istaysizmi?"
+
+#: kptview.cpp:1482
+#, kde-format
+msgctxt "@window:title"
+msgid "Report Template"
+msgstr "Hisobot andozasi"
+
+#: kptview.cpp:1824
+#, kde-format
+msgctxt "ªtitle:window"
+msgid "Shared Resources"
+msgstr "Umumiy resurslar"
+
+#: kptview.cpp:1824
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Use shared resources has been activated.<nl/>Shall resources be updated?"
+msgstr "Umumiy resurslardan foydalaniş faollaştirildi.<nl/>Resurslar yangilansinmi?"
+
+#: kptview.cpp:2037
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Cannot open file:<br/><filename>%1</filename>"
+msgstr "Faylni oçib bölmadi:<br/><filename>%1</filename>"
+
+#: kptview.cpp:2152
+msgctxt "(qtundo-format)"
+msgid "Modify name"
+msgstr "Nomni özgartiiş"
+
+#: kptview.cpp:2154
+msgctxt "(qtundo-format)"
+msgid "Modify task name"
+msgstr "Vazifa nomini özgartiiş"
+
+#: kptview.cpp:2155
+msgctxt "(qtundo-format)"
+msgid "Modify milestone name"
+msgstr "Boşqiç nomini özgartiiş"
+
+#: kptview.cpp:2156
+msgctxt "(qtundo-format)"
+msgid "Modify summarytask name"
+msgstr "Yiğma vazifa nomini özgartiiş"
+
+#: kptview.cpp:2157
+msgctxt "(qtundo-format)"
+msgid "Modify project name"
+msgstr "Loyiha nomini özgartiiş"
+
+#: kptview.cpp:2249
+#, kde-kuit-format
+msgctxt "@info:status"
+msgid "Not scheduled"
+msgstr "Rejalaştirilmagan"
+
+#: kptview.cpp:2303
+#, kde-format
+msgid "Work Package for project: %1"
+msgstr "Loyiha uşun iş paketi: %1"
+
+#: kptview.cpp:2459
+#, kde-format
+msgctxt "Project manager"
+msgid "Manager:"
+msgstr "Boşqaruvçi:"
+
+#: kptview.cpp:2460
+#, kde-format
+msgid "Project:"
+msgstr "Loyiha:"
+
+#: kptview.cpp:2462
+#, kde-format
+msgctxt "As in: Page 1 of 2"
+msgid "of"
+msgstr "/"
+
+#: kptview.cpp:2463
+#, kde-format
+msgid "Page"
+msgstr "Sahifa"
+
+#: kptview.cpp:2464
+#, kde-format
+msgctxt "Task name"
+msgid "Name"
+msgstr "Nomi"
+
+#: kptview.cpp:2465
+#, kde-format
+msgctxt "Task completion"
+msgid "Completion (%)"
+msgstr "Bajariliş (%)"
+
+#: kptviewlist.cpp:335
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<title>View Selector</title><para>This is the list of views and editors.</para"
+"><para>You can configure the list by using the context menu:<list><item>Rename"
+" categories or views</item><item>Configure. Move, remove, rename or edit tool "
+"tip for categories or views</item><item>Insert categories and views</item></li"
+"st><nl/><link url='%1'>More...</link></para>"
+msgstr "<title>Köriniş tanlagiş</title><para>Bu körinişlar va tahrirlovçilar röyxati.</para><para>Kontekst menyusi yordamida röyxatni moslaşingiz mumkin:<list><item>Turkumlar yoki körinişlar nomini özgartiiş</item><item>Moslaş. Turkumlar yoki körinişlar uşun köçiriş, olib taşlaş, nomini özgartiiş yoki maslahat matnini tahrirlaş</item><item>Turkumlar va körinişlarni kiritiş</item></list><nl/><link url='%1'>Batafsil...</link></para>"
+
+#: kptviewlist.cpp:357
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<title>Schedule selector</title><para>Selects the schedule to be used when dis"
+"playing schedule dependent data.<nl/><note>Unscheduled tasks are only shown in"
+" editors.</note><nl/><link url='%1'>More...</link></para>"
+msgstr "<title>Reja tanlagiş</title><para>Rejaga boğliq maʼlumotlarni körsatişda işlatiladigan rejani tanlaydi.<nl/><note>Rejalaştirilmagan vazifalar faqat tahrirlovçilarda körsatiladi.</note><nl/><link url='%1'>Batafsil...</link></para>"
+
+#: kptviewlist.cpp:606
+#, kde-format
+msgid "Removing this category will also remove all its views."
+msgstr "Uşbu turkumni olib taşlaş uning barşa körinişlarini ham olib taşlaydi."
+
+#: kptviewlist.cpp:739
+#, kde-kuit-format
+msgctxt "@action:inmenu rename view"
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: kptviewlist.cpp:743
+#, kde-kuit-format
+msgctxt "@action:inmenu configure view"
+msgid "Configure..."
+msgstr "Sozlaş..."
+
+#: kptviewlist.cpp:747
+#, kde-kuit-format
+msgctxt "@action:inmenu remove view"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kptviewlist.cpp:756
+#, kde-kuit-format
+msgctxt "@action:inmenu rename view category"
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: kptviewlist.cpp:760
+#, kde-kuit-format
+msgctxt "@action:inmenu configure view category"
+msgid "Configure..."
+msgstr "Sozlaş..."
+
+#: kptviewlist.cpp:764
+#, kde-kuit-format
+msgctxt "@action:inmenu Remove view category"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kptviewlist.cpp:773
+#, kde-kuit-format
+msgctxt "@action:inmenu Insert View"
+msgid "Insert..."
+msgstr "Kiritiş..."
+
+#. i18n: ectx: property (toolTip), widget (QLabel, categoryLabel)
+#: kptviewlistaddview.ui:17 kptviewlisteditview.ui:20
+#, kde-format
+msgid "The category of the view"
+msgstr "Köriniş turkumi"
+
+#. i18n: ectx: property (text), widget (QLabel, categoryLabel)
+#: kptviewlistaddview.ui:20 kptviewlisteditview.ui:23
+#, kde-format
+msgid "Category:"
+msgstr "Toifa:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, afterLabel)
+#: kptviewlistaddview.ui:49 kptviewlisteditview.ui:55
+#, kde-format
+msgid "The view is placed after this view"
+msgstr "Köriniş uşbu körinişdan keyin joylaştiriladi"
+
+#. i18n: ectx: property (text), widget (QLabel, afterLabel)
+#: kptviewlistaddview.ui:52 kptviewlisteditcategory.ui:23
+#: kptviewlisteditview.ui:58
+#, kde-format
+msgid "After"
+msgstr "Keyin"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, viewtypeLabel)
+#: kptviewlistaddview.ui:72
+#, kde-format
+msgid "The type of view"
+msgstr "Köriniş turi"
+
+#. i18n: ectx: property (text), widget (QLabel, viewtypeLabel)
+#: kptviewlistaddview.ui:75
+#, kde-format
+msgid "View type:"
+msgstr "Köriniş turi:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, viewnameLabel)
+#: kptviewlistaddview.ui:92 kptviewlisteditview.ui:78
+#, kde-format
+msgid "The name of the view"
+msgstr "Köriniş nomi"
+
+#. i18n: ectx: property (text), widget (QLabel, categoryLabel)
+#. i18n: ectx: property (text), widget (QLabel, viewnameLabel)
+#: kptviewlistaddview.ui:95 kptviewlisteditcategory.ui:46
+#: kptviewlisteditview.ui:81
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, tooltipLabel)
+#: kptviewlistaddview.ui:108 kptviewlisteditview.ui:94
+#, kde-format
+msgid "The views description"
+msgstr "Köriniş tavsifi"
+
+#. i18n: ectx: property (text), widget (QLabel, tooltipLabel)
+#: kptviewlistaddview.ui:111 kptviewlisteditcategory.ui:62
+#: kptviewlisteditview.ui:97
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: kptviewlistdialog.cpp:29
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Add View"
+msgstr "Köriniş qöşiş"
+
+#: kptviewlistdialog.cpp:93
+#, kde-format
+msgid "Resource Group Editor"
+msgstr "Resurs guruhi tahrirlovçisi"
+
+#: kptviewlistdialog.cpp:94
+#, kde-format
+msgid "Resource Editor"
+msgstr "Resurs tahrirlovçisi"
+
+#: kptviewlistdialog.cpp:95
+#, kde-format
+msgid "Task Editor"
+msgstr "Vazifa tahrirlovçisi"
+
+#: kptviewlistdialog.cpp:96
+#, kde-format
+msgid "Work & Vacation Editor"
+msgstr "Iş va taʼtil tahrirlovçisi"
+
+#: kptviewlistdialog.cpp:97
+#, kde-format
+msgid "Accounts Editor"
+msgstr "Hisoblar tahrirlovçisi"
+
+#: kptviewlistdialog.cpp:98
+#, kde-format
+msgid "Dependency Editor (Graphic)"
+msgstr "Boğliqlik tahrirlovçisi (Grafik)"
+
+#: kptviewlistdialog.cpp:99
+#, kde-format
+msgid "Dependency Editor (List)"
+msgstr "Boğliqlik tahrirlovçisi (Röyxat)"
+
+#: kptviewlistdialog.cpp:100
+#, kde-format
+msgid "Schedule Handler"
+msgstr "Reja boşqaruvçisi"
+
+#: kptviewlistdialog.cpp:102
+#, kde-format
+msgid "Task View"
+msgstr "Vazifa körinişi"
+
+#: kptviewlistdialog.cpp:104
+#, kde-format
+msgid "Gantt View"
+msgstr "Gantt körinişi"
+
+#: kptviewlistdialog.cpp:105
+#, kde-format
+msgid "Milestone Gantt View"
+msgstr "Boşqiçlar Gantt körinişi"
+
+#: kptviewlistdialog.cpp:112
+#, kde-format
+msgid "Reports generator"
+msgstr "Hisobotlar generatori"
+
+#: kptviewlistdialog.cpp:141
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<title>The category of the view</title><nl/>The view is placed under this cate"
+"gory in the view selector.<nl/>You can edit the category name to create a new "
+"category."
+msgstr "<title>Köriniş turkumi</title><nl/>Köriniş köriniş tanlagişda uşbu turkum ostiga joylaştiriladi.<nl/>Yangi turkum yaratiş uşun turkum nomini tahrirlaşingiz mumkin."
+
+#: kptviewlistdialog.cpp:193 kptviewlistdialog.cpp:412
+#: kptviewlistdialog.cpp:503 kptviewlistdialog.cpp:632
+#, kde-format
+msgid "Top"
+msgstr "Yuqori"
+
+#: kptviewlistdialog.cpp:305
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Configure View"
+msgstr "Körinişni moslaş"
+
+#: kptviewlistdialog.cpp:362
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<title>The category of the view</title><nl/>The view is placed under this cate"
+"gory in the view selector.<nl/>Selecting a different category will move the vi"
+"ew to the new category.<nl/>You can edit the category name to create a new cat"
+"egory."
+msgstr "<title>Köriniş turkumi</title><nl/>Köriniş köriniş tanlagişda uşbu turkum ostiga joylaştiriladi.<nl/>Boşqa turkumni tanlaş körinişni yangi turkumga köçiradi.<nl/>Yangi turkum yaratiş uşun turkum nomini tahrirlaşingiz mumkin."
+
+#: kptviewlistdialog.cpp:431
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Configure Category"
+msgstr "Turkumni moslaş"
+
+#: kptviewlistdialog.cpp:522
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Add Report"
+msgstr "Hisobot qöşiş"
+
+#: kptviewlistdocker.cpp:54 kptviewlistdocker.cpp:60
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "View Selector [modified]"
+msgstr "Köriniş tanlagiş [özgartirilgan]"
+
+#: kptviewlistdocker.cpp:62
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "View Selector"
+msgstr "Köriniş tanlagiş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:22
+#, kde-format
+msgid "Words"
+msgstr "Sözlar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:27
+#, kde-format
+msgid "Sentences"
+msgstr "Gaplar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:32
+#, kde-format
+msgid "Syllables"
+msgstr "Böğinlar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:37
+#, kde-format
+msgid "Lines"
+msgstr "Çiziqlar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:42
+#, kde-format
+msgid "Characters incl. spaces"
+msgstr "Boşliqlarni hisobga olgan holda belgilar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:47
+#, kde-format
+msgid "Characters without spaces"
+msgstr "Boşliqlarsiz belgilar"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, statistics)
+#: kptviewlistdocker.ui:52
+#, kde-format
+msgid "Flesch reading ease"
+msgstr "Flesch öqiliş qulayligi"
+
+#. i18n: ectx: property (text), widget (QLineEdit, count)
+#: kptviewlistdocker.ui:63
+#, kde-format
+msgid "0"
+msgstr "0"
+
+#. i18n: ectx: property (text), widget (QToolButton, refresh)
+#: kptviewlistdocker.ui:73
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, footEndNotes)
+#: kptviewlistdocker.ui:84
+#, kde-format
+msgid "Include text from foot- and endnotes"
+msgstr "Sahifa osti va yakuniy izohlardagi matnni kiritiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, autoRefresh)
+#: kptviewlistdocker.ui:91
+#, kde-format
+msgid "Automatically refresh data"
+msgstr "Maʼlumotlarni avtomatik yangilaş"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, afterLabel)
+#: kptviewlisteditcategory.ui:20
+#, kde-format
+msgid "The category is placed after this category"
+msgstr "Turkum uşbu turkumdan keyin joylaştiriladi"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, categoryLabel)
+#: kptviewlisteditcategory.ui:43
+#, kde-format
+msgid "The name of the category"
+msgstr "Turkum nomi"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, tooltipLabel)
+#: kptviewlisteditcategory.ui:59
+#, kde-format
+msgid "The description of the category"
+msgstr "Turkum tavsifi"
+
+#: SharedResourcesDialog.cpp:30
+#, kde-format
+msgctxt "@title:column"
+msgid "Action"
+msgstr "Amal"
+
+#: SharedResourcesDialog.cpp:30
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#: SharedResourcesDialog.cpp:33
+#, kde-format
+msgid "Calendars"
+msgstr "Taqvimlar"
+
+#: SharedResourcesDialog.cpp:84
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"<title>Shared Resource Dialog</title><para>Enables you to decide how to treat "
+"shared resources, shared resource groups and shared calendars when they have b"
+"een deleted from the shared resources file.</para><para>You can select if an i"
+"tem shall be:<list><item><emphasis>Removed:</emphasis> Removes the item from y"
+"our project too.</item><item><emphasis>Converted:</emphasis> Converts the item"
+" to local item.</item><item><emphasis>Kept:</emphasis> Keeps the item as a sha"
+"red item.</item></list><nl/><link url='%1'>More...</link></para>"
+msgstr "<title>Umumiy resurslar oynasi</title><para>Umumiy resurslar faylidan öçirilganda umumiy resurslar, umumiy resurs guruhlari va umumiy taqvimalarga qanday munosabatda bölişni hal qilişga imkon beradi.</para><para>Elementni quyidagilardan biri sifatida tanlaşingiz mumkin:<list><item><emphasis>Olib taşlangan:</emphasis> Elementni loyihangizdan ham olib taşlaydi.</item><item><emphasis>Aylantirilgan:</emphasis> Elementni mahalliy elementga aylantiradi.</item><item><emphasis>Saqlangan:</emphasis> Elementni umumiy element sifatida saqlab qoladi.</item></list><nl/><link url='%1'>Batafsil...</link></para>"
+
+#: SharedResourcesDialog.cpp:248
+#, kde-format
+msgid "Convert"
+msgstr "Ötkaziş"
+
+#: SharedResourcesDialog.cpp:248
+#, kde-format
+msgid "Keep"
+msgstr "Qoldiriş"
+
+#. i18n: @info:tooltip
+#. i18n: ectx: property (toolTip), widget (QPushButton, markAsRemove)
+#: SharedResourcesDialog.ui:40
+#, kde-format
+msgid "Mark all selected items to be removed from your project"
+msgstr "Tanlangan barşa elementlarni loyihangizdan olib taşlaş uşun belgilang"
+
+#. i18n: @action:button
+#. i18n: ectx: property (text), widget (QPushButton, markAsRemove)
+#: SharedResourcesDialog.ui:43
+#, kde-format
+msgid "Mark as: Remove"
+msgstr "Belgilaş: Olib taşlaş"
+
+#. i18n: @info:tooltip
+#. i18n: ectx: property (toolTip), widget (QPushButton, markAsConvert)
+#: SharedResourcesDialog.ui:50
+#, kde-format
+msgid "Mark all selected items to be converted to local resources"
+msgstr "Tanlangan barşa elementlarni mahalliy resurslarga aylantiriş uşun belgilang"
+
+#. i18n: @action:button
+#. i18n: ectx: property (text), widget (QPushButton, markAsConvert)
+#: SharedResourcesDialog.ui:53
+#, kde-format
+msgid "Mark as: Convert"
+msgstr "Belgilaş: Aylantiriş"
+
+#. i18n: info:tooltip
+#. i18n: ectx: property (toolTip), widget (QPushButton, markAsKeep)
+#: SharedResourcesDialog.ui:60
+#, kde-format
+msgid "Mark all selected items to be kept as shared resources"
+msgstr "Tanlangan barşa elementlarni umumiy resurslar sifatida saqlaş uşun belgilang"
+
+#. i18n: @action:button
+#. i18n: ectx: property (text), widget (QPushButton, markAsKeep)
+#: SharedResourcesDialog.ui:63
+#, kde-format
+msgid "Mark as: Keep"
+msgstr "Belgilaş: Saqlaş"

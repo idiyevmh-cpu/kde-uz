@@ -1,0 +1,590 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libktnef6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-04 00:46+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: formatter.cpp:292
+#, kde-format
+msgid "Reminder"
+msgstr "Eslatma"
+
+#: mapi.cpp:26
+msgid "Alternate Recipient Allowed"
+msgstr "Muqobil qabul qiluvçiga ruxsat berilgan"
+
+#: mapi.cpp:27 mapi.cpp:132
+msgid "Message Class"
+msgstr "Xabar sinfi"
+
+#: mapi.cpp:28
+msgid "Originator Delivery Report Requested"
+msgstr "Yuboruvçi yetkazib beriş hisobotini söragan"
+
+#: mapi.cpp:29
+msgid "Originator Return Address"
+msgstr "Yuboruvçining qaytiş manzili"
+
+#: mapi.cpp:30 mapi.cpp:137
+msgid "Priority"
+msgstr "Ustuvorlik"
+
+#: mapi.cpp:31
+msgid "Read Receipt Requested"
+msgstr "Öqilganlik tasdiği söragan"
+
+#: mapi.cpp:32
+msgid "Recipient Reassignment Prohibited"
+msgstr "Qabul qiluvçini qayta tayinlaş taqiqlangan"
+
+#: mapi.cpp:33
+msgid "Original Sensitivity"
+msgstr "Asl maxfiylik"
+
+#: mapi.cpp:34
+msgid "Report Tag"
+msgstr "Hisobot tegi"
+
+#: mapi.cpp:35
+msgid "Sensitivity"
+msgstr "Sezgirlik"
+
+#: mapi.cpp:36 mapi.cpp:128
+msgid "Subject"
+msgstr "Subyekt"
+
+#: mapi.cpp:37
+msgid "Client Submit Time"
+msgstr "Mijoz yuborgan vaqt"
+
+#: mapi.cpp:38
+msgid "Sent Representing Search Key"
+msgstr "Vakil nomidan yuboriş qidiruv kaliti"
+
+#: mapi.cpp:39
+msgid "Subject Prefix"
+msgstr "Mavzu prefiksi"
+
+#: mapi.cpp:40
+msgid "Sent Representing Entry ID"
+msgstr "Vakil nomidan yuboriş yozuvi ID si"
+
+#: mapi.cpp:41
+msgid "Sent Representing Name"
+msgstr "Vakil nomidan yuboriş nomi"
+
+#: mapi.cpp:42
+msgid "Message Submission ID"
+msgstr "Xabar yuboriş ID si"
+
+#: mapi.cpp:43
+msgid "Original Author Name"
+msgstr "Asl muallif ismi"
+
+#: mapi.cpp:44 mapi.cpp:125
+msgid "Owner Appointment ID"
+msgstr "Egasi uçraşuvi ID si"
+
+#: mapi.cpp:45 mapi.cpp:126
+msgid "Response Requested"
+msgstr "Javob söragan"
+
+#: mapi.cpp:46
+msgid "Sent Representing Address Type"
+msgstr "Vakil nomidan yuboriş manzil turi"
+
+#: mapi.cpp:47
+msgid "Sent Representing E-mail Address"
+msgstr "Vakil nomidan yuboriş e-poçta manzili"
+
+#: mapi.cpp:48
+msgid "Conversation Topic"
+msgstr "Suhbat mavzusi"
+
+#: mapi.cpp:49
+msgid "Conversation Index"
+msgstr "Suhbat indeksi"
+
+#: mapi.cpp:50
+msgid "TNEF Correlation Key"
+msgstr "TNEF korrelyatsiya kaliti"
+
+#: mapi.cpp:51
+msgid "Reply Requested"
+msgstr "Javob söragan"
+
+#: mapi.cpp:52
+msgid "Sender Name"
+msgstr "Yuboruvçi ismi"
+
+#: mapi.cpp:53
+msgid "Sender Search Key"
+msgstr "Yuboruvçi qidiruv kaliti"
+
+#: mapi.cpp:54
+msgid "Sender Address Type"
+msgstr "Yuboruvçi manzil turi"
+
+#: mapi.cpp:55
+msgid "Sender E-mail Address"
+msgstr "Yuboruvçi e-poçta manzili"
+
+#: mapi.cpp:56
+msgid "Delete After Submit"
+msgstr "Yuborilgandan keyin öçiriş"
+
+#: mapi.cpp:57
+msgid "Display Bcc"
+msgstr "Yaşirin nusxani körsatiş"
+
+#: mapi.cpp:58
+msgid "Display Cc"
+msgstr "Nusxani körsatiş"
+
+#: mapi.cpp:59
+msgid "Display To"
+msgstr "Kimga maydonini körsatiş"
+
+#: mapi.cpp:60
+msgid "Message Delivery Time"
+msgstr "Xabar yetkazilgan vaqt"
+
+#: mapi.cpp:61
+msgid "Message Flags"
+msgstr "Xabar bayroqlari"
+
+#: mapi.cpp:62
+msgid "Message Size"
+msgstr "Xabar hajmi"
+
+#: mapi.cpp:63
+msgid "Parent Entry ID"
+msgstr "Ota yozuv ID si"
+
+#: mapi.cpp:64
+msgid "Sent-Mail Entry ID"
+msgstr "Yuborilgan xat yozuvi ID si"
+
+#: mapi.cpp:65
+msgid "Message Recipients"
+msgstr "Xabar qabul qiluvçilari"
+
+#: mapi.cpp:66
+msgid "Submit Flags"
+msgstr "Yuboriş bayroqlari"
+
+#: mapi.cpp:67
+msgid "Has Attachment"
+msgstr "Biriktirmaga ega"
+
+#: mapi.cpp:68
+msgid "Normalized Subject"
+msgstr "Normallaştirilgan mavzu"
+
+#: mapi.cpp:69
+msgid "RTF In Sync"
+msgstr "RTF sinxronlangan"
+
+#: mapi.cpp:70
+msgid "Attachment Size"
+msgstr "Biriktirma hajmi"
+
+#: mapi.cpp:71
+msgid "Attachment Number"
+msgstr "Biriktirma raqami"
+
+#: mapi.cpp:72
+msgid "Access"
+msgstr "Kiriş"
+
+#: mapi.cpp:73
+msgid "Access Level"
+msgstr "Kiriş darajasi"
+
+#: mapi.cpp:74
+msgid "Mapping Signature"
+msgstr "Xaritalaş imzosi"
+
+#: mapi.cpp:75
+msgid "Record Key"
+msgstr "Yozuv kaliti"
+
+#: mapi.cpp:76
+msgid "Store Record Key"
+msgstr "Saqlagiç yozuv kaliti"
+
+#: mapi.cpp:77
+msgid "Store Entry ID"
+msgstr "Saqlagiç yozuv ID si"
+
+#: mapi.cpp:78
+msgid "Object Type"
+msgstr "Obyekt turi"
+
+#: mapi.cpp:79
+msgid "Entry ID"
+msgstr "Yozuv ID si"
+
+#: mapi.cpp:80
+msgid "Message Body"
+msgstr "Xabar matni"
+
+#: mapi.cpp:81
+msgid "RTF Sync Body CRC"
+msgstr "RTF sinxronlaş matni CRC"
+
+#: mapi.cpp:82
+msgid "RTF Sync Body Count"
+msgstr "RTF sinxronlaş matni soni"
+
+#: mapi.cpp:83
+msgid "RTF Sync Body Tag"
+msgstr "RTF sinxronlaş matni tegi"
+
+#: mapi.cpp:84
+msgid "RTF Compressed"
+msgstr "Siqilgan RTF"
+
+#: mapi.cpp:85
+msgid "RTF Sync Prefix Count"
+msgstr "RTF sinxronlaş prefiksi soni"
+
+#: mapi.cpp:86
+msgid "RTF Sync Trailing Count"
+msgstr "RTF sinxronlaş oxirgi soni"
+
+#: mapi.cpp:87
+msgid "HTML Message Body"
+msgstr "HTML xabar matni"
+
+#: mapi.cpp:88 mapi.cpp:133
+msgid "Message ID"
+msgstr "Xabar ID si"
+
+#: mapi.cpp:89
+msgid "Parent's Message ID"
+msgstr "Ota xabar ID si"
+
+#: mapi.cpp:90
+msgid "Action"
+msgstr "Amal"
+
+#: mapi.cpp:91
+msgid "Action Flag"
+msgstr "Amal bayroği"
+
+#: mapi.cpp:92
+msgid "Action Date"
+msgstr "Amal sanasi"
+
+#: mapi.cpp:93
+msgid "Display Name"
+msgstr "Körsatiladigan nom"
+
+#: mapi.cpp:94
+msgid "Creation Time"
+msgstr "Yaratilgan vaqt"
+
+#: mapi.cpp:95
+msgid "Last Modification Time"
+msgstr "Oxirgi özgartirilgan vaqt"
+
+#: mapi.cpp:96
+msgid "Search Key"
+msgstr "Qidiruv kaliti"
+
+#: mapi.cpp:97
+msgid "Store Support Mask"
+msgstr "Saqlagiç qöllab-quvvatlaş niqobi"
+
+#: mapi.cpp:98
+msgid "MDB Provider"
+msgstr "MDB provayderi"
+
+#: mapi.cpp:99 mapi.cpp:138
+msgid "Attachment Data"
+msgstr "Biriktirma maʼlumotlari"
+
+#: mapi.cpp:100
+msgid "Attachment Encoding"
+msgstr "Biriktirma kodlaşi"
+
+#: mapi.cpp:101
+msgid "Attachment Extension"
+msgstr "Biriktirma kengaytmasi"
+
+#: mapi.cpp:102
+msgid "Attachment Method"
+msgstr "Biriktirma usuli"
+
+#: mapi.cpp:103
+msgid "Attachment Long File Name"
+msgstr "Biriktirma uzun fayl nomi"
+
+#: mapi.cpp:104
+msgid "Attachment Rendering Position"
+msgstr "Biriktirma renderlaş joyi"
+
+#: mapi.cpp:105
+msgid "Attachment Mime Tag"
+msgstr "Biriktirma Mime tegi"
+
+#: mapi.cpp:106
+msgid "Attachment Flags"
+msgstr "Biriktirma bayroqlari"
+
+#: mapi.cpp:107
+msgid "Account"
+msgstr "Hisob"
+
+#: mapi.cpp:108
+msgid "Generation"
+msgstr "Avlod"
+
+#: mapi.cpp:109
+msgid "Given Name"
+msgstr "Ism"
+
+#: mapi.cpp:110
+msgid "Initials"
+msgstr "Boş harflar (Initsiallar)"
+
+#: mapi.cpp:111
+msgid "Keyword"
+msgstr "Kalit söz"
+
+#: mapi.cpp:112
+msgid "Language"
+msgstr "Til"
+
+#: mapi.cpp:113
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: mapi.cpp:114
+msgid "Surname"
+msgstr "Familiya"
+
+#: mapi.cpp:115
+msgid "Company Name"
+msgstr "Kompaniya nomi"
+
+#: mapi.cpp:116
+msgid "Title"
+msgstr "Sarlavha"
+
+#: mapi.cpp:117
+msgid "Department Name"
+msgstr "Bölim nomi"
+
+#: mapi.cpp:118
+msgid "Country"
+msgstr "Mamlakat"
+
+#: mapi.cpp:119
+msgid "Locality"
+msgstr "Joy"
+
+#: mapi.cpp:120
+msgid "State/Province"
+msgstr "Ştat/Viloyat"
+
+#: mapi.cpp:121
+msgid "Middle Name"
+msgstr "Otasining ismi"
+
+#: mapi.cpp:122
+msgid "Display Name Prefix"
+msgstr "Körsatiladigan nom prefiksi"
+
+#: mapi.cpp:127
+msgid "From"
+msgstr "Qayerdan"
+
+#: mapi.cpp:129
+msgid "Date Sent"
+msgstr "Yuborilgan sana"
+
+#: mapi.cpp:130
+msgid "Date Received"
+msgstr "Qabul qilingan sana"
+
+#: mapi.cpp:131
+msgid "Message Status"
+msgstr "Xabar holati"
+
+#: mapi.cpp:134
+msgid "Parent ID"
+msgstr "Ota ID"
+
+#: mapi.cpp:135
+msgid "Conversation ID"
+msgstr "Suhbat ID si"
+
+#: mapi.cpp:136
+msgid "Body"
+msgstr "Asosiy qism"
+
+#: mapi.cpp:139
+msgid "Attachment Title"
+msgstr "Biriktirma sarlavhasi"
+
+#: mapi.cpp:140
+msgid "Attachment Meta File"
+msgstr "Biriktirma meta-fayli"
+
+#: mapi.cpp:141
+msgid "Attachment Create Date"
+msgstr "Biriktirma yaratilgan sana"
+
+#: mapi.cpp:142
+msgid "Attachment Modify Date"
+msgstr "Biriktirma özgartirilgan sana"
+
+#: mapi.cpp:143
+msgid "Date Modified"
+msgstr "Özgartirilgan sana"
+
+#: mapi.cpp:144
+msgid "Attachment Transport File Name"
+msgstr "Biriktirma transport fayl nomi"
+
+#: mapi.cpp:145
+msgid "Attachment Rendering Data"
+msgstr "Biriktirma renderlaş maʼlumotlari"
+
+#: mapi.cpp:146
+msgid "MAPI Properties"
+msgstr "MAPI xususiyatlari"
+
+#: mapi.cpp:147
+msgid "Recipients Table"
+msgstr "Qabul qiluvçilar jadvali"
+
+#: mapi.cpp:148
+msgid "Attachment MAPI Properties"
+msgstr "Biriktirma MAPI xususiyatlari"
+
+#: mapi.cpp:149
+msgid "TNEF Version"
+msgstr "TNEF versiyasi"
+
+#: mapi.cpp:150
+msgid "OEM Code Page"
+msgstr "OEM kod sahifasi"
+
+#: mapi.cpp:152
+msgid "Contact File Under"
+msgstr "Kontakt saqlanadigan nom"
+
+#: mapi.cpp:153
+msgid "Contact Last Name And First Name"
+msgstr "Kontakt familiyasi va ismi"
+
+#: mapi.cpp:154
+msgid "Contact Company And Full Name"
+msgstr "Kontakt kompaniyasi va töliq ismi"
+
+#: mapi.cpp:156
+msgid "Contact EMail-1 Full"
+msgstr "Kontakt E-poçta-1 töliq"
+
+#: mapi.cpp:157
+msgid "Contact EMail-1 Address Type"
+msgstr "Kontakt E-poçta-1 manzil turi"
+
+#: mapi.cpp:158
+msgid "Contact EMail-1 Address"
+msgstr "Kontakt E-poçta-1 manzili"
+
+#: mapi.cpp:159
+msgid "Contact EMail-1 Display Name"
+msgstr "Kontakt E-poçta-1 körsatiladigan nomi"
+
+#: mapi.cpp:160
+msgid "Contact EMail-1 Entry ID"
+msgstr "Kontakt E-poçta-1 yozuv ID si"
+
+#: mapi.cpp:162
+msgid "Contact EMail-2 Full"
+msgstr "Kontakt E-poçta-2 töliq"
+
+#: mapi.cpp:163
+msgid "Contact EMail-2 Address Type"
+msgstr "Kontakt E-poçta-2 manzil turi"
+
+#: mapi.cpp:164
+msgid "Contact EMail-2 Address"
+msgstr "Kontakt E-poçta-2 manzili"
+
+#: mapi.cpp:165
+msgid "Contact EMail-2 Display Name"
+msgstr "Kontakt E-poçta-2 körsatiladigan nomi"
+
+#: mapi.cpp:166
+msgid "Contact EMail-2 Entry ID"
+msgstr "Kontakt E-poçta-2 yozuv ID si"
+
+#: mapi.cpp:168 mapi.cpp:169
+msgid "Appointment Location"
+msgstr "Uçraşuv joyi"
+
+#: mapi.cpp:170
+msgid "Appointment Start Date"
+msgstr "Uçraşuv boşlaniş sanasi"
+
+#: mapi.cpp:171
+msgid "Appointment End Date"
+msgstr "Uçraşuv tugaş sanasi"
+
+#: mapi.cpp:172
+msgid "Appointment Duration"
+msgstr "Uçraşuv davomiyligi"
+
+#: mapi.cpp:173
+msgid "Appointment Response Status"
+msgstr "Uçraşuvga javob holati"
+
+#: mapi.cpp:174
+msgid "Appointment Is Recurring"
+msgstr "Uçraşuv takrorlanuvçi"
+
+#: mapi.cpp:175
+msgid "Appointment Recurrence Type"
+msgstr "Uçraşuv takrorlaniş turi"
+
+#: mapi.cpp:176
+msgid "Appointment Recurrence Pattern"
+msgstr "Uçraşuv takrorlaniş şabloni"
+
+#: mapi.cpp:177
+msgid "Reminder Time"
+msgstr "Eslatma vaqti"
+
+#: mapi.cpp:178
+msgid "Reminder Set"
+msgstr "Eslatma örnatilgan"
+
+#: mapi.cpp:179
+msgid "Start Date"
+msgstr "Boşlaniş sanasi"
+
+#: mapi.cpp:180
+msgid "End Date"
+msgstr "Tugaş sanasi"
+
+#: mapi.cpp:181
+msgid "Reminder Next Time"
+msgstr "Keyingi eslatma vaqti"

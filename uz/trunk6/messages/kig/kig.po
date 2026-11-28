@@ -1,0 +1,6174 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kig\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#, kde-format
+msgid "Circle by Center && Line"
+msgstr "Markaz va töğri çiziq böyiça aylana"
+
+#, kde-format
+msgid "A circle constructed by its center and tangent to a given line"
+msgstr "Markazi va berilgan töğri çiziqqa urinuvçi aylana"
+
+#, kde-format
+msgid "Construct a circle tangent to this line"
+msgstr "Uşbu töğri çiziqqa urinuvçi aylana yasaş"
+
+#, kde-format
+msgid "Select the line that the new circle should be tangent to..."
+msgstr "Yangi aylana urinuvçi bölişi kerak bölgan töğri çiziqni tanlang..."
+
+#, kde-format
+msgid "Circle by Point && Segment (as the Diameter)"
+msgstr "Nuqta va kesma (diametr sifatida) böyiça aylana"
+
+#, kde-format
+msgid ""
+"A circle defined by its center and the length of a segment as the diameter"
+msgstr "Markazi va diametr sifatida kesma uzunligi bilan aniqlangan aylana"
+
+#, kde-format
+msgid ""
+"Construct a circle with the diameter given by the length of this segment"
+msgstr "Diametri uşbu kesma uzunligiga teng bölgan aylana yasaş"
+
+#, kde-format
+msgid "Select the segment whose length gives the diameter of the new circle..."
+msgstr "Uzunligi yangi aylananing diametrini beradigan kesmani tanlang..."
+
+#, kde-format
+msgid "Equilateral Triangle"
+msgstr "Teng tomonli uçburçak"
+
+#, kde-format
+msgid "Equilateral triangle with given two vertices"
+msgstr "Ikkita uçi berilgan teng tomonli uçburçak"
+
+#, kde-format
+msgid "Evolute"
+msgstr "Evolyuta"
+
+#, kde-format
+msgid "Evolute of a curve"
+msgstr "Egri çiziqning evolyutasi"
+
+#, kde-format
+msgid "Evolute of this curve"
+msgstr "Uşbu egri çiziqning evolyutasi"
+
+#, kde-format
+msgid "Osculating Circle"
+msgstr "Tutaşuvçi aylana"
+
+#, kde-format
+msgid "Osculating circle of a curve at a point"
+msgstr "Nuqtadagi egri çiziqning tutaşuvçi aylanasi"
+
+#, kde-format
+msgid "Osculating circle of this curve"
+msgstr "Uşbu egri çiziqning tutaşuvçi aylanasi"
+
+#, kde-format
+msgid "Osculating circle at this point"
+msgstr "Uşbu nuqtadagi tutaşuvçi aylana"
+
+#, kde-format
+msgid "Select the point..."
+msgstr "Nuqtani tanlang..."
+
+#, kde-format
+msgid "Square"
+msgstr "Kvadrat"
+
+#, kde-format
+msgid "Square with two given adjacent vertices"
+msgstr "Ikkita qöşni uçi berilgan kvadrat"
+
+#, kde-format
+msgid "Vector Difference"
+msgstr "Vektorlar ayirmasi"
+
+#, kde-format
+msgid "Construct the vector difference of two vectors."
+msgstr "Ikki vektorning ayirmasini yasaş."
+
+#, kde-format
+msgid "Construct the vector difference of this vector and another one."
+msgstr "Uşbu vektor va boşqasining ayirmasini yasaş."
+
+#, kde-format
+msgid "Construct the vector difference of the other vector and this one."
+msgstr "Boşqa vektor va uşbu vektorning ayirmasini yasaş."
+
+#, kde-format
+msgid "Construct the vector difference starting at this point."
+msgstr "Uşbu nuqtadan boşlanadigan vektorlar ayirmasini yasaş."
+
+#, kde-format
+msgid ""
+"Select the first of the two vectors of which you want to construct the differe"
+"nce..."
+msgstr "Ayirmasini yasamoqçi bölgan ikki vektordan birinçisini tanlang..."
+
+#, kde-format
+msgid ""
+"Select the other of the two vectors of which you want to construct the differe"
+"nce..."
+msgstr "Ayirmasini yasamoqçi bölgan ikki vektordan ikkinçisini tanlang..."
+
+#, kde-format
+msgid "Select the point to construct the difference vector in..."
+msgstr "Ayirma vektorini yasaş uçun nuqtani tanlang..."
+
+#: filters/asyexporter.cc:29
+#, kde-format
+msgid "Export to &Asymptote..."
+msgstr "&Asymptote ga eksport qiliş..."
+
+#: filters/asyexporter.cc:34
+#, kde-format
+msgid "&Asymptote..."
+msgstr "&Asymptote..."
+
+#: filters/asyexporter.cc:45
+#, kde-format
+msgid "Asymptote Documents (*.asy)"
+msgstr "Asymptote hujjatlari (*.asy)"
+
+#: filters/asyexporter.cc:46
+#, kde-format
+msgid "Export as Asymptote script"
+msgstr "Asymptote skripti sifatida eksport qiliş"
+
+#: filters/asyexporter.cc:48
+#, kde-format
+msgid "Asymptote Options"
+msgstr "Asymptote parametrlari"
+
+#: filters/asyexporter.cc:70 filters/exporter.cc:109 filters/latexexporter.cc:547
+#: filters/svgexporter.cc:67 filters/xfigexporter.cc:568
+#, kde-format
+msgid ""
+"The file \"%1\" could not be opened. Please check if the file permissions are "
+"set correctly."
+msgstr "«%1» faylini oçib bölmadi. Iltimos, fayl huquqlari töğri örnatilganligini tekşiring."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: filters/asyexporteroptionswidget.ui:22
+#: filters/imageexporteroptionswidget.ui:120
+#: filters/latexexporteroptionswidget.ui:82
+#: filters/svgexporteroptionswidget.ui:22
+#: misc/kigfiledialog.cc:21
+#, kde-format
+msgid "Options"
+msgstr "Parametrlar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showFrameCheckBox)
+#: filters/asyexporteroptionswidget.ui:42
+#: filters/latexexporteroptionswidget.ui:95
+#, kde-format
+msgid "Show Extra Frame"
+msgstr "Qöşimça ramkani körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showAxesCheckBox)
+#: filters/asyexporteroptionswidget.ui:49
+#: filters/imageexporteroptionswidget.ui:140
+#: filters/latexexporteroptionswidget.ui:102
+#: filters/svgexporteroptionswidget.ui:42
+#, kde-format
+msgid "Show Axes"
+msgstr "Öqlarni körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, showGridCheckBox)
+#: filters/asyexporteroptionswidget.ui:56
+#: filters/imageexporteroptionswidget.ui:147
+#: filters/latexexporteroptionswidget.ui:88
+#: filters/svgexporteroptionswidget.ui:49
+#, kde-format
+msgid "Show Grid"
+msgstr "Törni körsatiş"
+
+#: filters/cabri-filter.cc:143
+#, kde-format
+msgid "This is an XFig file, not a Cabri figure."
+msgstr "Bu Cabri şakli emas, balki XFig fayli."
+
+#: filters/cabri-filter.cc:181
+#, kde-format
+msgid ""
+"This Cabri version (%1) is not supported yet.\n"
+"Please contact the Kig authors to help supporting this Cabri version."
+msgstr ""
+"Uşbu Cabri versiyasi (%1) hali qöllab-quvvatlanmaydi.\n"
+"Uşbu Cabri versiyasini qöllab-quvvatlaşga yordam beriş uçun Kig mualliflariga murojaat qiling."
+
+#: filters/cabri-filter.cc:568
+#, kde-format
+msgid ""
+"This Cabri file contains a \"%1\" object, which Kig does not currently support"
+"."
+msgstr "Uşbu Cabri faylida «%1» obyekti mavjud bölib, Kig uni hozirda qöllab-quvvatlamaydi."
+
+#: filters/cabri-utils.cc:19 filters/cabri-utils.cc:26
+#: filters/filter.h:42 misc/object_hierarchy.cc:481
+#: objects/object_imp_factory.cc:224
+#, kde-format
+msgid "An error was encountered at line %1 in file %2."
+msgstr "%2 faylining %1-satrida xato yuz berdi."
+
+#: filters/drgeo-filter.cc:92
+#, kde-format
+msgid "The Dr. Geo file \"%1\" is a macro file so it contains no figures."
+msgstr "«%1» Dr. Geo fayli makro fayl bölgani uçun unda heç qanday şakllar yöq."
+
+#: filters/drgeo-filter.cc:96
+#, kde-format
+msgid "There are no figures in Dr. Geo file \"%1\"."
+msgstr "«%1» Dr. Geo faylida heç qanday şakllar yöq."
+
+#: filters/drgeo-filter.cc:111
+#, kde-format
+msgid "Dr. Geo Filter"
+msgstr "Dr. Geo filtri"
+
+#: filters/drgeo-filter.cc:112
+#, kde-format
+msgid ""
+"The current Dr. Geo file contains more than one figure.\n"
+"Please select which to import:"
+msgstr ""
+"Joriy Dr. Geo faylida bittadan ortiq şakl mavjud.\n"
+"Iltimos, qaysi birini import qilişni tanlang:"
+
+#: filters/drgeo-filter.cc:306 filters/drgeo-filter.cc:359
+#: filters/drgeo-filter.cc:386 filters/drgeo-filter.cc:398
+#: filters/drgeo-filter.cc:417 filters/drgeo-filter.cc:431
+#: filters/drgeo-filter.cc:454 filters/drgeo-filter.cc:565
+#: filters/drgeo-filter.cc:581 filters/drgeo-filter.cc:621
+#: filters/drgeo-filter.cc:632 filters/drgeo-filter.cc:649
+#, kde-format
+msgid ""
+"This Dr. Geo file contains a \"%1 %2\" object, which Kig does not currently su"
+"pport."
+msgstr "Uşbu Dr. Geo faylida «%1 %2» obyekti mavjud bölib, Kig uni hozirda qöllab-quvvatlamaydi."
+
+#: filters/drgeo-filter.cc:339
+#, kde-format
+msgid ""
+"This Dr. Geo file contains an intersection type, which Kig does not currently "
+"support."
+msgstr "Uşbu Dr. Geo faylida kesişuv turi mavjud bölib, Kig uni hozirda qöllab-quvvatlamaydi."
+
+#: filters/exporter.cc:59
+#, kde-format
+msgid "&Export to image"
+msgstr "Tasvirga &eksport qiliş"
+
+#: filters/exporter.cc:64
+#, kde-format
+msgid "&Image..."
+msgstr "&Tasvir..."
+
+#: filters/exporter.cc:74
+#, kde-format
+msgid "Export as Image"
+msgstr "Rasm sifatida eksport qiliş"
+
+#: filters/exporter.cc:82
+#, kde-format
+msgid "Image Options"
+msgstr "Tasvir parametrlari"
+
+#: filters/exporter.cc:103
+#, kde-format
+msgid "Sorry, this file format is not supported."
+msgstr "Keçirasiz, uşbu fayl formati qöllab-quvvatlanmaydi."
+
+#: filters/exporter.cc:124
+#, kde-format
+msgid "Sorry, something went wrong while saving to image \"%1\""
+msgstr "Keçirasiz, «%1» tasviriga saqlaşda xatolik yuz berdi"
+
+#: filters/exporter.cc:145
+#, kde-format
+msgid "&Export To"
+msgstr "Şunga &eksport qiliş"
+
+#: filters/filter.cc:66
+#, kde-format
+msgid ""
+"The file \"%1\" could not be opened.  This probably means that it does not exi"
+"st, or that it cannot be opened due to its permissions"
+msgstr "«%1» faylini oçib bölmadi. Bu ehtimol u mavjud emasligini yoki huquqlar tufayli oçib bölmasligini anglatadi"
+
+#: filters/filter.cc:76
+#, kde-format
+msgid "An error was encountered while parsing this file.  It cannot be opened."
+msgstr "Uşbu faylni tahlil qilişda xato yuz berdi. Uni oçib bölmaydi."
+
+#: filters/filter.cc:78
+#, kde-format
+msgid "Parse Error"
+msgstr "Tahlil xatosi"
+
+#: filters/filter.cc:88 misc/lists.cc:296
+#, kde-format
+msgid "Not Supported"
+msgstr "Qöllab-quvvatlanmaydi"
+
+#: filters/filter.cc:88
+#, kde-format
+msgid "Kig cannot open this file."
+msgstr "Kig uşbu faylni oça olmaydi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: filters/imageexporteroptionswidget.ui:22
+#, kde-format
+msgid "Resolution"
+msgstr "Ruxsat"
+
+#. i18n: ectx: property (text), widget (QCheckBox, keepAspectRatio)
+#: filters/imageexporteroptionswidget.ui:37
+#, kde-format
+msgid "&Keep Aspect Ratio"
+msgstr "Tomonlar nisbatini &saqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: filters/imageexporteroptionswidget.ui:54
+#, kde-format
+msgid "Height:"
+msgstr "Uzunasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: filters/imageexporteroptionswidget.ui:110
+#, kde-format
+msgid "Width:"
+msgstr "Kengligi:"
+
+#: filters/kseg-filter.cc:157
+#, kde-format
+msgid ""
+"This KSeg document uses a scaling transformation, which Kig currently cannot i"
+"mport."
+msgstr "Uşbu KSeg hujjati masştablaş almaştirişidan foydalanadi, Kig uni hozirda import qila olmaydi."
+
+#: filters/kseg-filter.cc:505
+#, kde-format
+msgid ""
+"This KSeg file contains a filled circle, which Kig does not currently support."
+msgstr "Uşbu KSeg faylida böyalgan aylana mavjud bölib, Kig uni hozirda qöllab-quvvatlamaydi."
+
+#: filters/kseg-filter.cc:511
+#, kde-format
+msgid ""
+"This KSeg file contains an arc sector, which Kig does not currently support."
+msgstr "Uşbu KSeg faylida yoy sektori mavjud bölib, Kig uni hozirda qöllab-quvvatlamaydi."
+
+#: filters/kseg-filter.cc:517
+#, kde-format
+msgid ""
+"This KSeg file contains an arc segment, which Kig does not currently support."
+msgstr "Uşbu KSeg faylida yoy segmenti mavjud bölib, Kig uni hozirda qöllab-quvvatlamaydi."
+
+#: filters/latexexporter.cc:63
+#, kde-format
+msgid "Export to &Latex..."
+msgstr "&Latex ga eksport qiliş..."
+
+#: filters/latexexporter.cc:68
+#, kde-format
+msgid "&Latex..."
+msgstr "&Latex..."
+
+#: filters/latexexporter.cc:511
+#, kde-format
+msgid "Latex Documents (*.tex)"
+msgstr "Latex hujjatlari (*.tex)"
+
+#: filters/latexexporter.cc:511
+#, kde-format
+msgid "Export as Latex"
+msgstr "Latex sifatida eksport qiliş"
+
+#: filters/latexexporter.cc:512
+#, kde-format
+msgid "Latex Options"
+msgstr "Latex parametrlari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: filters/latexexporteroptionswidget.ui:23
+#, kde-format
+msgid "Output format"
+msgstr "Çiqiş formati"
+
+#. i18n: ectx: property (text), widget (QRadioButton, psTricksRadioButton)
+#: filters/latexexporteroptionswidget.ui:29
+#, kde-format
+msgid "PSTricks"
+msgstr "PSTricks"
+
+#. i18n: ectx: property (text), widget (QRadioButton, tikzRadioButton)
+#: filters/latexexporteroptionswidget.ui:36
+#, kde-format
+msgid "Tikz/PGF"
+msgstr "Tikz/PGF"
+
+#. i18n: ectx: property (text), widget (QRadioButton, asyRadioButton)
+#: filters/latexexporteroptionswidget.ui:46
+#, kde-format
+msgid "Asymptote"
+msgstr "Asymptote"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
+#: filters/latexexporteroptionswidget.ui:56
+#, kde-format
+msgid "Document options"
+msgstr "Hujjat parametrlari"
+
+#. i18n: ectx: property (text), widget (QRadioButton, pictureRadioButton)
+#: filters/latexexporteroptionswidget.ui:62
+#, kde-format
+msgid "Picture only"
+msgstr "Faqat rasm"
+
+#. i18n: ectx: property (text), widget (QRadioButton, documentRadioButton)
+#: filters/latexexporteroptionswidget.ui:72
+#, kde-format
+msgid "Standalone document"
+msgstr "Mustaqil hujjat"
+
+#: filters/native-filter.cc:176
+#, kde-format
+msgid ""
+"This file was created by Kig version \"%1\", which this version cannot open."
+msgstr "Uşbu fayl Kig ning «%1» versiyasi bilan yaratilgan bölib, bu versiya uni oça olmaydi."
+
+#: filters/native-filter.cc:182
+#, kde-format
+msgid ""
+"This file was created by Kig version \"%1\".\n"
+"Support for older Kig formats (pre-0.4) has been removed from Kig.\n"
+"You can try to open this file with an older Kig version (0.4 to 0.6),\n"
+"and then save it again, which will save it in the new format."
+msgstr ""
+"Uşbu fayl Kig ning «%1» versiyasi bilan yaratilgan.\n"
+"Eski Kig formatlarini (0.4 dan oldingi) qöllab-quvvatlaş Kig dan olib taşlangan.\n"
+"Uşbu faylni eskiroq Kig versiyasi (0.4 dan 0.6 gaça) bilan oçib,\n"
+"söngra uni qayta saqlab körişingiz mumkin, bu uni yangi formatda saqlaydi."
+
+#: filters/native-filter.cc:212 filters/native-filter.cc:391
+#, kde-format
+msgid ""
+"This Kig file has a coordinate system that this Kig version does not support."
+"\n"
+"A standard coordinate system will be used instead."
+msgstr ""
+"Uşbu Kig fayli bu Kig versiyasi qöllab-quvvatlamaydigan koordinata tizimiga ega.\n"
+"Buning örniga standart koordinata tizimi işlatiladi."
+
+#: filters/native-filter.cc:305 filters/native-filter.cc:487
+#: objects/object_imp_factory.cc:435
+#, kde-format
+msgid ""
+"This Kig file uses an object of type \"%1\", which this Kig version does not s"
+"upport.Perhaps you have compiled Kig without support for this object type,or p"
+"erhaps you are using an older Kig version."
+msgstr "Uşbu Kig fayli «%1» turidagi obyektdan foydalanadi, bu Kig versiyasi uni qöllab-quvvatlamaydi. Ehtimol siz Kig ni uşbu obyekt turini qöllab-quvvatlamasdan kompilyatsiya qilgansiz yoki eskiroq Kig versiyasidan foydalanayapsiz."
+
+#: filters/native-filter.cc:358
+#, kde-format
+msgid ""
+"This Kig file uses an object of type \"%1\", which is obsolete, you should sav"
+"e the construction with a different name and check that it works as expected."
+msgstr "Uşbu Kig fayli eskirgan «%1» turidagi obyektdan foydalanadi, yasamani boşqa nom bilan saqlaşingiz va kutilganidek işlaşini tekşirişingiz kerak."
+
+#: filters/svgexporter.cc:30
+#, kde-format
+msgid "&Export to SVG..."
+msgstr "&SVG ga eksport qiliş..."
+
+#: filters/svgexporter.cc:35
+#, kde-format
+msgid "&SVG..."
+msgstr "&SVG..."
+
+#: filters/svgexporter.cc:46
+#, kde-format
+msgid "Scalable Vector Graphics (*.svg)"
+msgstr "Masştablanuvçi vektor grafikasi (*.svg)"
+
+#: filters/svgexporter.cc:47
+#, kde-format
+msgid "Export as SVG"
+msgstr "SVG sifatida eksport qiliş"
+
+#: filters/svgexporter.cc:49
+#, kde-format
+msgid "SVG Options"
+msgstr "SVG parametrlari"
+
+#: filters/svgexporter.cc:94
+#, kde-format
+msgid "Sorry, something went wrong while saving to SVG file \"%1\""
+msgstr "Keçirasiz, «%1» SVG fayliga saqlaşda xatolik yuz berdi"
+
+#: filters/xfigexporter.cc:46
+#, kde-format
+msgid "Export to &XFig file"
+msgstr "&XFig fayliga eksport qiliş"
+
+#: filters/xfigexporter.cc:51
+#, kde-format
+msgid "&XFig File..."
+msgstr "&XFig fayli..."
+
+#: filters/xfigexporter.cc:557
+#, kde-format
+msgid "XFig Documents (*.fig)"
+msgstr "XFig hujjatlari (*.fig)"
+
+#: filters/xfigexporter.cc:557
+#, kde-format
+msgid "Export as XFig File"
+msgstr "XFig fayli sifatida eksport qiliş"
+
+#: kig/aboutdata.h:15
+#, kde-format
+msgid "Kig"
+msgstr "Kig"
+
+#: kig/aboutdata.h:17
+#, kde-format
+msgid "KDE Interactive Geometry"
+msgstr "KDE interaktiv geometriya"
+
+#: kig/aboutdata.h:19
+#, kde-format
+msgid "(C) 2002-2005, The Kig developers"
+msgstr "(C) 2002-2005, Kig dasturçilari"
+
+#: kig/aboutdata.h:23
+#, kde-format
+msgid "David E. Narvaez"
+msgstr "David E. Narvaez"
+
+#: kig/aboutdata.h:23
+#, kde-format
+msgid "Current maintainer."
+msgstr "Joriy qöllab-quvvatlovçi."
+
+#: kig/aboutdata.h:25
+#, kde-format
+msgid "Dominique Devriese"
+msgstr "Dominique Devriese"
+
+#: kig/aboutdata.h:25
+#, kde-format
+msgid "Original author, former maintainer, design and lots of code."
+msgstr "Asl muallif, sobiq qöllab-quvvatlovçi, dizayn va köplab kodlar."
+
+#: kig/aboutdata.h:27
+#, kde-format
+msgid "Maurizio Paolini"
+msgstr "Maurizio Paolini"
+
+#: kig/aboutdata.h:28
+#, kde-format
+msgid ""
+"Did a lot of important work all around Kig, including, but not limited to coni"
+"cs, cubics, transformations and property tests support."
+msgstr "Kig böylab köplab muhim işlarni bajargan, jumladan konuslar, kubiklar, almaştirişlar va xususiyatlarni tekşirişni qöllab-quvvatlaş bilan çeklanmagan."
+
+#: kig/aboutdata.h:33
+#, kde-format
+msgid "Pino Toscano"
+msgstr "Pino Toscano"
+
+#: kig/aboutdata.h:34
+#, kde-format
+msgid ""
+"Former maintainer, Dr. Geo import filter, point and line styles, Italian trans"
+"lation, miscellaneous stuff here and there."
+msgstr "Sobiq qöllab-quvvatlovçi, Dr. Geo import filtri, nuqta va çiziq uslublari, italyança tarjima, u yer-bu yerda turli narsalar."
+
+#: kig/aboutdata.h:39
+#, kde-format
+msgid "Franco Pasquarelli"
+msgstr "Franco Pasquarelli"
+
+#: kig/aboutdata.h:40
+#, kde-format
+msgid ""
+"Helped a lot with the implementation of the Locus object, there's quite some m"
+"ath involved in doing it right, and Franco wrote the most difficult parts."
+msgstr "Geometrik örin (Locus) obyektini amalga oşirişda katta yordam bergan, uni töğri bajarişda ança matematika bor va Franko eng qiyin qismlarini yozgan."
+
+#: kig/aboutdata.h:45
+#, kde-format
+msgid "Francesca Gatti"
+msgstr "Francesca Gatti"
+
+#: kig/aboutdata.h:46
+#, kde-format
+msgid "Responsible for the computation of the algebraic equation of a locus."
+msgstr "Geometrik örinning algebraik tenglamasini hisoblaşga mas‘ul."
+
+#: kig/aboutdata.h:50
+#, kde-format
+msgid "Petr Gajdos"
+msgstr "Petr Gajdos"
+
+#: kig/aboutdata.h:50
+#, kde-format
+msgid "Contributed the Bézier curves and related icons."
+msgstr "Bezye egri çiziqlari va tegişli belgilarni qöşgan."
+
+#: kig/aboutdata.h:52
+#, kde-format
+msgid "Raoul Bourquin"
+msgstr "Raoul Bourquin"
+
+#: kig/aboutdata.h:52
+#, kde-format
+msgid "Contributed the 'asymptote' export filter."
+msgstr "«asymptote» eksport filtrini qöşgan."
+
+#: kig/aboutdata.h:54
+#, kde-format
+msgid "Eric Depagne"
+msgstr "Eric Depagne"
+
+#: kig/aboutdata.h:55
+#, kde-format
+msgid ""
+"The French translator, who also contributed some useful feedback, like feature"
+" requests and bug reports."
+msgstr "Fransuzça tarjimon, şuningdek funksiya sörovlari va xato hisobotlari kabi foydali fikr-mulohazalarni bildirgan."
+
+#: kig/aboutdata.h:59
+#, kde-format
+msgid "Marc Bartsch"
+msgstr "Marc Bartsch"
+
+#: kig/aboutdata.h:60
+#, kde-format
+msgid ""
+"Author of KGeo, where I got inspiration, some source, and most of the artwork "
+"from."
+msgstr "KGeo muallifi, undan men ilhom, ba‘zi manba kodlari va aksariyat tasvirlarni olganman."
+
+#: kig/aboutdata.h:64
+#, kde-format
+msgid "Christophe Devriese"
+msgstr "Christophe Devriese"
+
+#: kig/aboutdata.h:65
+#, kde-format
+msgid ""
+"Domi's brother, who he got to write the algorithm for calculating the center o"
+"f the circle with three points given."
+msgstr "Domining akasi, u berilgan uçta nuqta böyiça aylana markazini hisoblaş algoritmini yozgan."
+
+#: kig/aboutdata.h:70
+#, kde-format
+msgid "Christophe Prud'homme"
+msgstr "Christophe Prud'homme"
+
+#: kig/aboutdata.h:70
+#, kde-format
+msgid "Contributed a patch for some bugs."
+msgstr "Ba‘zi xatolar uçun patç qöşgan."
+
+#: kig/aboutdata.h:72
+#, kde-format
+msgid "Robert Gogolok"
+msgstr "Robert Gogolok"
+
+#: kig/aboutdata.h:73
+#, kde-format
+msgid ""
+"Contributed some good feedback on Kig, some feature requests, cleanups and sty"
+"le fixes, and someone to chat with on irc :)"
+msgstr "Kig böyiça yaxşi fikr-mulohazalar, ba‘zi funksiya sörovlari, tozalaşlar va uslub tuzatişlari hamda irc da suhbatlaşiş uçun ajoyib suhbatdoş :)"
+
+#: kig/aboutdata.h:78
+#, kde-format
+msgid "David Vignoni"
+msgstr "David Vignoni"
+
+#: kig/aboutdata.h:78
+#, kde-format
+msgid "Responsible for the nice application SVG Icon."
+msgstr "Çiroyli ilova SVG belgisi uçun mas‘ul."
+
+#: kig/aboutdata.h:80
+#, kde-format
+msgid "Danny Allen"
+msgstr "Danny Allen"
+
+#: kig/aboutdata.h:80
+#, kde-format
+msgid "Responsible for the new object action icons."
+msgstr "Yangi obyekt amal belgilari uçun mas‘ul."
+
+#: kig/kig.cpp:59
+#, kde-format
+msgid "Could not find the necessary Kig library, check your installation."
+msgstr "Zarur Kig kutubxonasi topilmadi, örnatişingizni tekşiring."
+
+#: kig/kig.cpp:195
+#, kde-format
+msgctxt "@title:window"
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: kig/kig_commands.cpp:91
+#, kde-format
+msgid "Remove %1 Object"
+msgid_plural "Remove %1 Objects"
+msgstr[0] "%1 ta obyektni olib taşlaş"
+msgstr[1] "%1 ta obyektni olib taşlaş"
+
+#: kig/kig_commands.cpp:103
+#, kde-format
+msgid "Add %1 Object"
+msgid_plural "Add %1 Objects"
+msgstr[0] "%1 ta obyekt qöşiş"
+msgstr[1] "%1 ta obyekt qöşiş"
+
+#: kig/kig_part.cpp:85
+#, kde-format
+msgid "&Set Coordinate System"
+msgstr "Koordinata tizimini &örnatiş"
+
+#: kig/kig_part.cpp:125
+#, kde-format
+msgctxt "@title:window"
+msgid "Kig Options"
+msgstr "Kig parametrlari"
+
+#: kig/kig_part.cpp:129
+#, kde-format
+msgid "Show grid"
+msgstr "Törni körsatiş"
+
+#: kig/kig_part.cpp:132
+#, kde-format
+msgid "Show axes"
+msgstr "Öqlarni körsatiş"
+
+#: kig/kig_part.cpp:217
+#, kde-format
+msgid "Invert Selection"
+msgstr "Tanlovni teskari qiliş"
+
+#: kig/kig_part.cpp:221
+#, kde-format
+msgid "&Delete Objects"
+msgstr "Obyektlarni &öçiriş"
+
+#: kig/kig_part.cpp:225
+#, kde-format
+msgid "Delete the selected objects"
+msgstr "Tanlangan obyektlarni öçiriş"
+
+#: kig/kig_part.cpp:227
+#, kde-format
+msgid "Cancel Construction"
+msgstr "Yasaşni bekor qiliş"
+
+#: kig/kig_part.cpp:231
+#, kde-format
+msgid "Cancel the construction of the object being constructed"
+msgstr "Yasayotgan obyektning yasalişini bekor qiliş"
+
+#: kig/kig_part.cpp:234
+#, kde-format
+msgid "Repeat Construction"
+msgstr "Yasaşni takrorlaş"
+
+#: kig/kig_part.cpp:238
+#, kde-format
+msgid "Repeat the last construction (with new data)"
+msgstr "Oxirgi yasaşni (yangi ma‘lumotlar bilan) takrorlaş"
+
+#: kig/kig_part.cpp:241 modes/popup/builtindocumentactionsprovider.cc:22
+#, kde-format
+msgid "U&nhide All"
+msgstr "Barçasini &körsatiş"
+
+#: kig/kig_part.cpp:244
+#, kde-format
+msgid "Show all hidden objects"
+msgstr "Barça yaşirin obyektlarni körsatiş"
+
+#: kig/kig_part.cpp:247
+#, kde-format
+msgid "&New Macro..."
+msgstr "&Yangi makro..."
+
+#: kig/kig_part.cpp:250
+#, kde-format
+msgid "Define a new macro"
+msgstr "Yangi makro belgilaş"
+
+#: kig/kig_part.cpp:252
+#, kde-format
+msgid "Manage &Types..."
+msgstr "&Turlarni boşqariş..."
+
+#: kig/kig_part.cpp:255
+#, kde-format
+msgid "Manage macro types."
+msgstr "Makro turlarini boşqariş."
+
+#: kig/kig_part.cpp:257
+#, kde-format
+msgid "&Browse History..."
+msgstr "Tarixni &körib çiqiş..."
+
+#: kig/kig_part.cpp:260
+#, kde-format
+msgid "Browse the history of the current construction."
+msgstr "Joriy yasama tarixini körib çiqiş."
+
+#: kig/kig_part.cpp:265 kig/kig_part.cpp:266
+#, kde-format
+msgid "Zoom in on the document"
+msgstr "Hujjatni yaqinlaştiriş"
+
+#: kig/kig_part.cpp:269 kig/kig_part.cpp:270
+#, kde-format
+msgid "Zoom out of the document"
+msgstr "Hujjatni uzoqlaştiriş"
+
+#: kig/kig_part.cpp:275 kig/kig_part.cpp:276
+#, kde-format
+msgid "Recenter the screen on the document"
+msgstr "Ekranni hujjat markaziga keltiriş"
+
+#: kig/kig_part.cpp:279 kig/kig_part.cpp:280
+#, kde-format
+msgid "View this document full-screen."
+msgstr "Uşbu hujjatni töliq ekranda köriş."
+
+#: kig/kig_part.cpp:283
+#, kde-format
+msgid "&Select Shown Area"
+msgstr "Körsatiladigan maydonni &tanlaş"
+
+#: kig/kig_part.cpp:286 kig/kig_part.cpp:287
+#, kde-format
+msgid "Select the area that you want to be shown in the window."
+msgstr "Oynada körsatilişini xohlagan maydonni tanlang."
+
+#: kig/kig_part.cpp:289
+#, kde-format
+msgid "S&elect Zoom Area"
+msgstr "Yaqinlaştiriş maydonini &tanlaş"
+
+#. i18n( "Select the area that you want to be shown in the window." ) );
+#. a->setWhatsThis( i18n( "Select the area that you want to be shown in the window." ) );
+#: kig/kig_part.cpp:295
+#, kde-format
+msgid "Set Coordinate &Precision..."
+msgstr "Koordinata &aniqligini örnatiş..."
+
+#: kig/kig_part.cpp:297
+#, kde-format
+msgid "Set the floating point precision of coordinates in the document. "
+msgstr "Hujjatdagi koordinatalarning suzuvçi nuqtali aniqligini örnatiş. "
+
+#: kig/kig_part.cpp:300
+#, kde-format
+msgid "Show &Grid"
+msgstr "&Törni körsatiş"
+
+#: kig/kig_part.cpp:302
+#, kde-format
+msgid "Show or hide the grid."
+msgstr "Törni körsatadi yoki yaşiradi."
+
+#: kig/kig_part.cpp:306
+#, kde-format
+msgid "Show &Axes"
+msgstr "&Öqlarni körsatiş"
+
+#: kig/kig_part.cpp:308
+#, kde-format
+msgid "Show or hide the axes."
+msgstr "Öqlarni körsatadi yoki yaşiradi."
+
+#: kig/kig_part.cpp:312
+#, kde-format
+msgid "Wear Infrared Glasses"
+msgstr "Infraqizil közoynak taqiş"
+
+#: kig/kig_part.cpp:314
+#, kde-format
+msgid "Enable/disable hidden objects' visibility."
+msgstr "Yaşirin obyektlar körinuvçanligini yoqiş/öçiriş."
+
+#: kig/kig_part.cpp:344
+#, kde-format
+msgid "Repeat Construction (%1)"
+msgstr "Yasaşni takrorlaş (%1)"
+
+#: kig/kig_part.cpp:345
+#, kde-format
+msgid "Repeat %1 (with new data)"
+msgstr "%1 ni (yangi ma‘lumotlar bilan) takrorlaş"
+
+#: kig/kig_part.cpp:373
+#, kde-format
+msgid ""
+"The file \"%1\" you tried to open does not exist. Please verify that you enter"
+"ed the correct path."
+msgstr "Siz oçişga uringan «%1» fayli mavjud emas. Iltimos, töğri yöl kiritganingizni tekşiring."
+
+#: kig/kig_part.cpp:376
+#, kde-format
+msgid "File Not Found"
+msgstr "Fayl topilmadi"
+
+#: kig/kig_part.cpp:391
+#, kde-format
+msgid ""
+"You tried to open a document of type \"%1\"; unfortunately, Kig does not suppo"
+"rt this format. If you think the format in question would be worth implementin"
+"g support for, you can open a feature request in <a href=\"https://bugs.kde.or"
+"g/enter_bug.cgi?product=kig&bug_severity=wishlist\">KDE's bug tracking system<"
+"/a>"
+msgstr "Siz «%1» turidagi hujjatni oçişga urindingiz; afsuski, Kig uşbu formatni qöllab-quvvatlamaydi. Agar uşbu formatni qöllab-quvvatlaşni amalga oşirişga arziydi deb hisoblasangiz, <a href=\"https://bugs.kde.org/enter_bug.cgi?product=kig&bug_severity=wişlist\">KDE xatolarni kuzatiş tizimida</a> funksiya sörovini oçişingiz mumkin"
+
+#: kig/kig_part.cpp:395 kig/kig_part.cpp:438
+#, kde-format
+msgid "Format Not Supported"
+msgstr "Format qöllab-quvvatlanmaydi"
+
+#: kig/kig_part.cpp:436
+#, kde-format
+msgid ""
+"Kig does not support saving to any other file format than its own. Save to Kig"
+"'s format instead?"
+msgstr "Kig öz formatidan taşqari boşqa heç qanday fayl formatiga saqlaşni qöllab-quvvatlamaydi. Buning örniga Kig formatida saqlansinmi?"
+
+#: kig/kig_part.cpp:439
+#, kde-format
+msgid "Save Kig Format"
+msgstr "Kig formatida saqlaş"
+
+#: kig/kig_part.cpp:692
+#, kde-format
+msgid "Kig Documents (*.kig);;Compressed Kig Documents (*.kigz)"
+msgstr "Kig hujjatlari (*.kig);;Siqilgan Kig hujjatlari (*.kigz)"
+
+#: kig/kig_part.cpp:704 misc/kigfiledialog.cc:41 modes/typesdialog.cpp:461
+#, kde-format
+msgid "The file \"%1\" already exists. Do you wish to overwrite it?"
+msgstr "\"%1\" fayli allaqaçon mavjud. Uni ustiga yozişni istaysizmi?"
+
+#: kig/kig_part.cpp:705 misc/kigfiledialog.cc:42 modes/typesdialog.cpp:464
+#, kde-format
+msgid "Overwrite File?"
+msgstr "Fayl ustiga yozilsinmi?"
+
+#: kig/kig_part.cpp:854
+#, kde-format
+msgctxt "@title:window"
+msgid "Print Geometry"
+msgstr "Geometriyani çop etiş"
+
+#: kig/kig_part.cpp:918
+#, kde-format
+msgid "Hide %1 Object"
+msgid_plural "Hide %1 Objects"
+msgstr[0] "%1 ta obyektni yaşiriş"
+msgstr[1] "%1 ta obyektni yaşiriş"
+
+#: kig/kig_part.cpp:937
+#, kde-format
+msgid "Show %1 Object"
+msgid_plural "Show %1 Objects"
+msgstr[0] "%1 ta obyektni körsatiş"
+msgstr[1] "%1 ta obyektni körsatiş"
+
+#: kig/kig_view.cpp:189
+#, kde-format
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: kig/kig_view.cpp:207
+#, kde-format
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: kig/kig_view.cpp:474
+#, kde-format
+msgid "Recenter View"
+msgstr "Körinişni markazlaştiriş"
+
+#: kig/kig_view.cpp:496
+#, kde-format
+msgid "Select the rectangle that should be shown."
+msgstr "Körsatilişi kerak bölgan törtburçakni tanlang."
+
+#: kig/kig_view.cpp:501 kig/kig_view.cpp:551
+#, kde-format
+msgid "Change Shown Part of Screen"
+msgstr "Ekranning körsatiladigan qismini özgartiriş"
+
+#: kig/kig_view.cpp:538
+#, kde-format
+msgid "Select Zoom Area"
+msgstr "Yaqinlaştiriş maydonini tanlaş"
+
+#: kig/kig_view.cpp:539
+#, kde-format
+msgid ""
+"Select the zoom area by entering the coordinates<br />of the upper left corner"
+" and the lower right corner."
+msgstr "Yuqori çap burçak va pastki öng burçak koordinatalarini kiritiş orqali<br />yaqinlaştiriş maydonini tanlang."
+
+#. i18n: ectx: Menu (file)
+#: kig/kigpartui.rc:6 kig/kigui.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (edit)
+#: kig/kigpartui.rc:17
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: kig/kigpartui.rc:28
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (objects)
+#: kig/kigpartui.rc:36
+#, kde-format
+msgid "&Objects"
+msgstr "&Obyektlar"
+
+#. i18n: ectx: Menu (new_point)
+#: kig/kigpartui.rc:38
+#, kde-format
+msgid "&Points"
+msgstr "&Nuqtalar"
+
+#. i18n: ectx: Menu (new_line)
+#: kig/kigpartui.rc:52
+#, kde-format
+msgid "&Lines"
+msgstr "&Çiziqlar"
+
+#. i18n: ectx: Menu (new_circle)
+#: kig/kigpartui.rc:62
+#, kde-format
+msgid "&Circles && Arcs"
+msgstr "&Aylanalar && Yoylar"
+
+#. i18n: ectx: Menu (new_poligon)
+#: kig/kigpartui.rc:73
+#, kde-format
+msgid "Poly&gons"
+msgstr "&Köpburçaklar"
+
+#. i18n: ectx: Menu (new_vector)
+#: kig/kigpartui.rc:85
+#, kde-format
+msgid "&Vectors && Segments"
+msgstr "&Vektorlar && Kesmalar"
+
+#. i18n: ectx: Menu (new_conic)
+#: kig/kigpartui.rc:94
+#, kde-format
+msgid "Co&nics && Cubics"
+msgstr "&Konuslar && Kubiklar"
+
+#. i18n: ectx: Menu (new_moreconics)
+#: kig/kigpartui.rc:101
+#, kde-format
+msgid "More Conics"
+msgstr "Boşqa konuslar"
+
+#. i18n: ectx: Menu (new_cubic)
+#: kig/kigpartui.rc:116
+#, kde-format
+msgid "Cu&bics"
+msgstr "Ku&biklar"
+
+#. i18n: ectx: Menu (new_bezier)
+#: kig/kigpartui.rc:124
+#, kde-format
+msgid "&Bézier curves"
+msgstr "&Bezye egri çiziqlari"
+
+#. i18n: ectx: Menu (new_angle)
+#: kig/kigpartui.rc:134
+#, kde-format
+msgid "&Angles"
+msgstr "&Burçaklar"
+
+#. i18n: ectx: Menu (new_transformation)
+#: kig/kigpartui.rc:139
+#, kde-format
+msgid "&Transformations"
+msgstr "&Almaştirişlar"
+
+#. i18n: ectx: Menu (new_differentialgeometry)
+#: kig/kigpartui.rc:157
+#, kde-format
+msgid "&Differential geometry"
+msgstr "&Differensial geometriya"
+
+#. i18n: ectx: Menu (new_test)
+#: kig/kigpartui.rc:164
+#, kde-format
+msgid "T&ests"
+msgstr "&Tekşiruvlar"
+
+#. i18n: ectx: Menu (new_other)
+#: kig/kigpartui.rc:175
+#, kde-format
+msgid "&Other"
+msgstr "&Boşqalar"
+
+#. i18n: ectx: Menu (types)
+#: kig/kigpartui.rc:189
+#, kde-format
+msgid "&Types"
+msgstr "&Turlar"
+
+#. i18n: ectx: Menu (tools)
+#: kig/kigpartui.rc:194
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kig/kigpartui.rc:207 kig/kigui.rc:24
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: ToolBar (points_toolbar)
+#: kig/kigpartui.rc:221
+#, kde-format
+msgid "Points"
+msgstr "Oçkolar"
+
+#. i18n: ectx: ToolBar (line_toolbar)
+#: kig/kigpartui.rc:232
+#, kde-format
+msgid "Lines"
+msgstr "Çiziqlar"
+
+#. i18n: ectx: ToolBar (vectseg_toolbar)
+#: kig/kigpartui.rc:242
+#, kde-format
+msgid "Vectors && Segments"
+msgstr "Vektorlar && Kesmalar"
+
+#. i18n: ectx: ToolBar (circle_toolbar)
+#: kig/kigpartui.rc:250
+#, kde-format
+msgid "Circles && Arcs"
+msgstr "Aylanalar && Yoylar"
+
+#. i18n: ectx: ToolBar (conic_toolbar)
+#: kig/kigpartui.rc:258
+#, kde-format
+msgid "Conics"
+msgstr "Konuslar"
+
+#. i18n: ectx: ToolBar (bezier_toolbar)
+#: kig/kigpartui.rc:267
+#, kde-format
+msgid "Bézier Curves"
+msgstr "Bezye egrilari"
+
+#. i18n: ectx: ToolBar (angles_toolbar)
+#: kig/kigpartui.rc:277
+#, kde-format
+msgid "Angles"
+msgstr "Burçaklar"
+
+#. i18n: ectx: ToolBar (transformation_toolbar)
+#: kig/kigpartui.rc:282
+#, kde-format
+msgid "Transformations"
+msgstr "Almaştirişlar"
+
+#. i18n: ectx: ToolBar (tests_toolbar)
+#: kig/kigpartui.rc:296
+#, kde-format
+msgid "Tests"
+msgstr "Tekşiruvlar"
+
+#. i18n: ectx: ToolBar (rest_toolbar)
+#: kig/kigpartui.rc:308
+#, kde-format
+msgid "Other Objects"
+msgstr "Boşqa obyektlar"
+
+#. i18n: ectx: ToolBar (view_toolbar)
+#: kig/kigpartui.rc:316
+#, kde-format
+msgid "View"
+msgstr "Köriniş"
+
+#. i18n: ectx: Menu (settings)
+#: kig/kigui.rc:14
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#: kig/main.cpp:46
+#, kde-format
+msgid ""
+"Do not show a GUI. Convert the specified file to the native Kig format. Output"
+" goes to stdout unless --outfile is specified."
+msgstr "GUI ni körsatmaslik. Körsatilgan faylni asl Kig formatiga ögiriş. Agar --outfile körsatilmagan bölsa, çiqiş stdout ga yuboriladi."
+
+#: kig/main.cpp:48
+#, kde-format
+msgid ""
+"File to output the created native file to. '-' means output to stdout. Default"
+" is stdout as well."
+msgstr "Yaratilgan asl faylni çiqariş uçun fayl. '-' stdout ga çiqarişni anglatadi. Standart ham stdout."
+
+#: kig/main.cpp:53
+#, kde-format
+msgid "kde.org"
+msgstr "kde.org"
+
+#: kig/main.cpp:60
+#, kde-format
+msgid "Document to open"
+msgstr "Oçiladigan hujjat"
+
+#: misc/builtin_stuff.cc:43
+#, kde-format
+msgid "Point by Numeric Labels"
+msgstr "Raqamli yorliqlar böyiça nuqta"
+
+#: misc/builtin_stuff.cc:44
+#, kde-format
+msgid "A point whose coordinates are given by two numeric labels"
+msgstr "Koordinatalari ikkita raqamli yorliq bilan berilgan nuqta"
+
+#: misc/builtin_stuff.cc:50
+#, kde-format
+msgid "Segment"
+msgstr "Kesma"
+
+#: misc/builtin_stuff.cc:50
+#, kde-format
+msgid "A segment constructed from its start and end point"
+msgstr "Boşlanğiç va oxirgi nuqtalaridan yasalgan kesma"
+
+#: misc/builtin_stuff.cc:56
+#, kde-format
+msgid "Segment Axis"
+msgstr "Kesma öqi"
+
+#: misc/builtin_stuff.cc:57
+#, kde-format
+msgid "The perpendicular line through a given segment's mid point."
+msgstr "Berilgan kesmaning örta nuqtasidan ötuvçi perpendikulyar töğri çiziq."
+
+#: misc/builtin_stuff.cc:63
+#, kde-format
+msgid "Line by Two Points"
+msgstr "Ikki nuqta böyiça töğri çiziq"
+
+#: misc/builtin_stuff.cc:63
+#, kde-format
+msgid "A line constructed through two points"
+msgstr "Ikki nuqta orqali yasalgan töğri çiziq"
+
+#: misc/builtin_stuff.cc:69
+#, kde-format
+msgid "Half-Line"
+msgstr "Nur (yarim töğri çiziq)"
+
+#: misc/builtin_stuff.cc:70
+#, kde-format
+msgid "A half-line by its start point, and another point somewhere on it."
+msgstr "Boşlanğiç nuqtasi va undagi biror boşqa nuqta böyiça nur."
+
+#: misc/builtin_stuff.cc:77
+#, kde-format
+msgid "Perpendicular"
+msgstr "Perpendikulyar"
+
+#: misc/builtin_stuff.cc:78
+#, kde-format
+msgid ""
+"A line constructed through a point, perpendicular to another line or segment."
+msgstr "Nuqta orqali boşqa töğri çiziq yoki kesmaga perpendikulyar qilib yasalgan töğri çiziq."
+
+#: misc/builtin_stuff.cc:85
+#, kde-format
+msgid "Parallel"
+msgstr "Parallel"
+
+#: misc/builtin_stuff.cc:86
+#, kde-format
+msgid ""
+"A line constructed through a point, and parallel to another line or segment"
+msgstr "Nuqta orqali boşqa töğri çiziq yoki kesmaga parallel qilib yasalgan töğri çiziq"
+
+#: misc/builtin_stuff.cc:93
+#, kde-format
+msgid "Circle by Center && Point"
+msgstr "Markaz && Nuqta böyiça aylana"
+
+#: misc/builtin_stuff.cc:94
+#, kde-format
+msgid "A circle constructed by its center and a point that pertains to it"
+msgstr "Markazi va unga tegişli nuqta böyiça yasalgan aylana"
+
+#: misc/builtin_stuff.cc:100
+#, kde-format
+msgid "Circle by Three Points"
+msgstr "Uç nuqta böyiça aylana"
+
+#: misc/builtin_stuff.cc:101
+#, kde-format
+msgid "A circle constructed through three points"
+msgstr "Uç nuqta orqali yasalgan aylana"
+
+#: misc/builtin_stuff.cc:107
+#, kde-format
+msgid "Circle by Point && Radius"
+msgstr "Nuqta && Radius böyiça aylana"
+
+#: misc/builtin_stuff.cc:108
+#, kde-format
+msgid "A circle defined by its center and the length of the radius"
+msgstr "Markazi va radius uzunligi bilan aniqlangan aylana"
+
+#: misc/builtin_stuff.cc:122
+#, kde-format
+msgid "Construct Bisector of This Angle"
+msgstr "Uşbu burçakning bissektrisasini yasaş"
+
+#: misc/builtin_stuff.cc:123
+#, kde-format
+msgid "Select the angle you want to construct the bisector of..."
+msgstr "Bissektrisasini yasamoqçi bölgan burçakni tanlang..."
+
+#: misc/builtin_stuff.cc:124 objects/other_imp.cc:113
+#, kde-format
+msgid "Angle Bisector"
+msgstr "Burçak bissektrisasi"
+
+#: misc/builtin_stuff.cc:125
+#, kde-format
+msgid "The bisector of an angle"
+msgstr "Burçakning bissektrisasi"
+
+#: misc/builtin_stuff.cc:132
+#, kde-format
+msgid "Conic by Five Points"
+msgstr "Beş nuqta böyiça konus"
+
+#: misc/builtin_stuff.cc:133
+#, kde-format
+msgid "A conic constructed through five points"
+msgstr "Beş nuqta orqali yasalgan konus"
+
+#: misc/builtin_stuff.cc:139
+#, kde-format
+msgid "Hyperbola by Asymptotes && Point"
+msgstr "Asimptotalar && Nuqta böyiça giperbola"
+
+#: misc/builtin_stuff.cc:140
+#, kde-format
+msgid "A hyperbola with given asymptotes through a point"
+msgstr "Berilgan asimptotalari bilan nuqta orqali ötuvçi giperbola"
+
+#: misc/builtin_stuff.cc:146
+#, kde-format
+msgid "Ellipse by Focuses && Point"
+msgstr "Fokuslar && Nuqta böyiça ellips"
+
+#: misc/builtin_stuff.cc:147
+#, kde-format
+msgid "An ellipse constructed by its focuses and a point that pertains to it"
+msgstr "Fokuslari va unga tegişli nuqta böyiça yasalgan ellips"
+
+#: misc/builtin_stuff.cc:153
+#, kde-format
+msgid "Hyperbola by Focuses && Point"
+msgstr "Fokuslar && Nuqta böyiça giperbola"
+
+#: misc/builtin_stuff.cc:154
+#, kde-format
+msgid "A hyperbola constructed by its focuses and a point that pertains to it"
+msgstr "Fokuslari va unga tegişli nuqta böyiça yasalgan giperbola"
+
+#: misc/builtin_stuff.cc:160
+#, kde-format
+msgid "Conic by Directrix, Focus && Point"
+msgstr "Direktrisa, Fokus && Nuqta böyiça konus"
+
+#: misc/builtin_stuff.cc:161
+#, kde-format
+msgid "A conic with given directrix and focus, through a point"
+msgstr "Berilgan direktrisa va fokus bilan nuqta orqali ötuvçi konus"
+
+#: misc/builtin_stuff.cc:167
+#, kde-format
+msgid "Vertical Parabola by Three Points"
+msgstr "Uç nuqta böyiça vertikal parabola"
+
+#: misc/builtin_stuff.cc:168
+#, kde-format
+msgid "A vertical parabola constructed through three points"
+msgstr "Uç nuqta orqali yasalgan vertikal parabola"
+
+#: misc/builtin_stuff.cc:174
+#, kde-format
+msgid "Cubic Curve by Nine Points"
+msgstr "Töqqiz nuqta böyiça kubik egri çiziq"
+
+#: misc/builtin_stuff.cc:175
+#, kde-format
+msgid "A cubic curve constructed through nine points"
+msgstr "Töqqiz nuqta orqali yasalgan kubik egri çiziq"
+
+#: misc/builtin_stuff.cc:181
+#, kde-format
+msgid "Polar Point of a Line"
+msgstr "Töğri çiziqning qutb nuqtasi"
+
+#: misc/builtin_stuff.cc:182
+#, kde-format
+msgid "The polar point of a line with respect to a conic."
+msgstr "Töğri çiziqning konusga nisbatan qutb nuqtasi."
+
+#: misc/builtin_stuff.cc:188
+#, kde-format
+msgid "Polar Line of a Point"
+msgstr "Nuqtaning qutb çiziği"
+
+#: misc/builtin_stuff.cc:189
+#, kde-format
+msgid "The polar line of a point with respect to a conic."
+msgstr "Nuqtaning konusga nisbatan qutb çiziği."
+
+#: misc/builtin_stuff.cc:195
+#, kde-format
+msgid "Cubic Curve with Node by Six Points"
+msgstr "Olti nuqta böyiça tugunli kubik egri çiziq"
+
+#: misc/builtin_stuff.cc:196
+#, kde-format
+msgid "A cubic curve with a nodal point at the origin through six points"
+msgstr "Koordinata boşida tugun nuqtasiga ega bölgan olti nuqta orqali ötuvçi kubik egri çiziq"
+
+#: misc/builtin_stuff.cc:202
+#, kde-format
+msgid "Cubic Curve with Cusp by Four Points"
+msgstr "Tört nuqta böyiça qaytiş nuqtali kubik egri çiziq"
+
+#: misc/builtin_stuff.cc:203
+#, kde-format
+msgid "A cubic curve with a horizontal cusp at the origin through four points"
+msgstr "Koordinata boşida gorizontal qaytiş nuqtasiga ega bölgan tört nuqta orqali ötuvçi kubik egri çiziq"
+
+#: misc/builtin_stuff.cc:209
+#, kde-format
+msgid "Cubic Function by Four Points"
+msgstr "Tört nuqta böyiça kubik funksiya"
+
+#: misc/builtin_stuff.cc:210
+#, kde-format
+msgid "A cubic function through four points"
+msgstr "Tört nuqta orqali ötuvçi kubik funksiya"
+
+#: misc/builtin_stuff.cc:215
+#, kde-format
+msgid "Directrix of a Conic"
+msgstr "Konus direktrisasi"
+
+#: misc/builtin_stuff.cc:215
+#, kde-format
+msgid "The directrix line of a conic."
+msgstr "Konusning direktrisa çiziği."
+
+#: misc/builtin_stuff.cc:219
+#, kde-format
+msgid "Angle by Three Points"
+msgstr "Uç nuqta böyiça burçak"
+
+#: misc/builtin_stuff.cc:219
+#, kde-format
+msgid "An angle defined by three points"
+msgstr "Uç nuqta bilan aniqlangan burçak"
+
+#: misc/builtin_stuff.cc:224
+#, kde-format
+msgid "Equilateral Hyperbola by Four Points"
+msgstr "Tört nuqta böyiça teng tomonli giperbola"
+
+#: misc/builtin_stuff.cc:225
+#, kde-format
+msgid "An equilateral hyperbola constructed through four points"
+msgstr "Tört nuqta orqali yasalgan teng tomonli giperbola"
+
+#: misc/builtin_stuff.cc:242
+#, kde-format
+msgid "Construct the midpoint of this segment"
+msgstr "Uşbu kesmaning örta nuqtasini yasaş"
+
+#: misc/builtin_stuff.cc:246 objects/line_imp.cc:114
+#, kde-format
+msgid "Mid Point"
+msgstr "Örta nuqta"
+
+#: misc/builtin_stuff.cc:246
+#, kde-format
+msgid "The midpoint of a segment or two other points"
+msgstr "Kesma yoki ikkita boşqa nuqtaning örta nuqtasi"
+
+#: misc/builtin_stuff.cc:264
+#, kde-format
+msgid "Construct the golden ratio point of this segment"
+msgstr "Uşbu kesmaning oltin nisbat nuqtasini yasaş"
+
+#: misc/builtin_stuff.cc:273 objects/line_imp.cc:115
+#, kde-format
+msgid "Golden Ratio Point"
+msgstr "Oltin nisbat nuqtasi"
+
+#: misc/builtin_stuff.cc:274
+#, kde-format
+msgid "The golden ratio point of a segment or two other points"
+msgstr "Kesma yoki ikkita boşqa nuqtaning oltin nisbat nuqtasi"
+
+#: misc/builtin_stuff.cc:281
+#, kde-format
+msgid "Vector"
+msgstr "Vektor"
+
+#: misc/builtin_stuff.cc:281
+#, kde-format
+msgid "Construct a vector from two given points."
+msgstr "Berilgan ikki nuqtadan vektor yasaş."
+
+#: misc/builtin_stuff.cc:285
+#, kde-format
+msgid "Vector Sum"
+msgstr "Vektorlar yiğindisi"
+
+#: misc/builtin_stuff.cc:285
+#, kde-format
+msgid "Construct the vector sum of two vectors."
+msgstr "Ikki vektorning yiğindisini yasaş."
+
+#: misc/builtin_stuff.cc:290
+#, kde-format
+msgid "Line by Vector"
+msgstr "Vektor böyiça töğri çiziq"
+
+#: misc/builtin_stuff.cc:291
+#, kde-format
+msgid "Construct the line by a given vector though a given point."
+msgstr "Berilgan nuqta orqali berilgan vektor böyiça töğri çiziq yasaş."
+
+#: misc/builtin_stuff.cc:297
+#, kde-format
+msgid "Half-Line by Vector"
+msgstr "Vektor böyiça nur"
+
+#: misc/builtin_stuff.cc:298
+#, kde-format
+msgid "Construct the half-line by a given vector starting at given point."
+msgstr "Berilgan nuqtadan boşlanadigan berilgan vektor böyiça nur yasaş."
+
+#: misc/builtin_stuff.cc:303
+#, kde-format
+msgid "Arc by Three Points"
+msgstr "Uç nuqta böyiça yoy"
+
+#: misc/builtin_stuff.cc:303
+#, kde-format
+msgid "Construct an arc through three points."
+msgstr "Uç nuqta orqali yoy yasaş."
+
+#: misc/builtin_stuff.cc:308
+#, kde-format
+msgid "Conic Arc by Center and Three Points"
+msgstr "Markaz va uç nuqta böyiça konus yoyi"
+
+#: misc/builtin_stuff.cc:309
+#, kde-format
+msgid "Construct a conic arc with given center through three points."
+msgstr "Berilgan markaz bilan uç nuqta orqali konus yoyini yasaş."
+
+#: misc/builtin_stuff.cc:315
+#, kde-format
+msgid "Conic Arc by Five Points"
+msgstr "Beş nuqta böyiça konus yoyi"
+
+#: misc/builtin_stuff.cc:316
+#, kde-format
+msgid "Construct a conic arc through five points."
+msgstr "Beş nuqta orqali konus yoyini yasaş."
+
+#: misc/builtin_stuff.cc:322
+#, kde-format
+msgid "Arc by Center, Angle && Point"
+msgstr "Markaz, Burçak && Nuqta böyiça yoy"
+
+#: misc/builtin_stuff.cc:323
+#, kde-format
+msgid ""
+"Construct an arc by its center and a given angle, starting at a given point"
+msgstr "Berilgan nuqtadan boşlab, markazi va berilgan burçagi böyiça yoy yasaş"
+
+#: misc/builtin_stuff.cc:330
+#, kde-format
+msgid "Parabola by Directrix && Focus"
+msgstr "Direktrisa && Fokus böyiça parabola"
+
+#: misc/builtin_stuff.cc:331
+#, kde-format
+msgid "A parabola defined by its directrix and focus"
+msgstr "Direktrisasi va fokusi bilan aniqlangan parabola"
+
+#: misc/builtin_stuff.cc:349
+#, kde-format
+msgid "Translate"
+msgstr "Tarjima qiliş"
+
+#: misc/builtin_stuff.cc:349
+#, kde-format
+msgid "The translation of an object by a vector"
+msgstr "Obyektni vektor böyiça parallel köçiriş"
+
+#: misc/builtin_stuff.cc:354
+#, kde-format
+msgid "Reflect in Point"
+msgstr "Nuqtaga nisbatan aks ettiriş"
+
+#: misc/builtin_stuff.cc:355
+#, kde-format
+msgid "An object reflected in a point"
+msgstr "Nuqtaga nisbatan aks ettirilgan obyekt"
+
+#: misc/builtin_stuff.cc:360
+#, kde-format
+msgid "Reflect in Line"
+msgstr "Töğri çiziqqa nisbatan aks ettiriş"
+
+#: misc/builtin_stuff.cc:360
+#, kde-format
+msgid "An object reflected in a line"
+msgstr "Töğri çiziqqa nisbatan aks ettirilgan obyekt"
+
+#: misc/builtin_stuff.cc:364
+#, kde-format
+msgid "Rotate"
+msgstr "Aylantiriş"
+
+#: misc/builtin_stuff.cc:364
+#, kde-format
+msgid "An object rotated by an angle around a point"
+msgstr "Nuqta atrofida burçakka burilgan obyekt"
+
+#: misc/builtin_stuff.cc:369
+#, kde-format
+msgid "Scale"
+msgstr "Masştablaş"
+
+#: misc/builtin_stuff.cc:370
+#, kde-format
+msgid ""
+"Scale an object over a point, by the ratio given by the length of a segment"
+msgstr "Obyektni nuqtaga nisbatan kesma uzunligi beradigan nisbatda masştablaş"
+
+#: misc/builtin_stuff.cc:376
+#, kde-format
+msgid "Scale over Line"
+msgstr "Töğri çiziq böyiça masştablaş"
+
+#: misc/builtin_stuff.cc:377
+#, kde-format
+msgid ""
+"An object scaled over a line, by the ratio given by the length of a segment"
+msgstr "Kesma uzunligi beradigan nisbatda töğri çiziq böyiça masştablangan obyekt"
+
+#: misc/builtin_stuff.cc:383
+#, kde-format
+msgid "Scale (ratio given by two segments)"
+msgstr "Masştablaş (ikkita kesma nisbati)"
+
+#: misc/builtin_stuff.cc:384
+#, kde-format
+msgid ""
+"Scale an object over a point, by the ratio given by the length of two segments"
+msgstr "Obyektni nuqtaga nisbatan ikki kesma uzunligi nisbatida masştablaş"
+
+#: misc/builtin_stuff.cc:390
+#, kde-format
+msgid "Scale over Line (ratio given by two segments)"
+msgstr "Töğri çiziq böyiça masştablaş (ikkita kesma nisbati)"
+
+#: misc/builtin_stuff.cc:391
+#, kde-format
+msgid ""
+"An object scaled over a line, by the ratio given by the length of two segments"
+msgstr "Ikki kesma uzunligi nisbatida töğri çiziq böyiça masştablangan obyekt"
+
+#: misc/builtin_stuff.cc:397
+#, kde-format
+msgid "Apply Similitude"
+msgstr "Öxşaşlikni qöllaş"
+
+#: misc/builtin_stuff.cc:398
+#, kde-format
+msgid ""
+"Apply a similitude to an object (the sequence of a scaling and rotation around"
+" a center)"
+msgstr "Obyektga öxşaşlikni qöllaş (markaz atrofida masştablaş va buriş ketma-ketligi)"
+
+#: misc/builtin_stuff.cc:404
+#, kde-format
+msgid "Harmonic Homology"
+msgstr "Garmonik gomologiya"
+
+#: misc/builtin_stuff.cc:405
+#, kde-format
+msgid ""
+"The harmonic homology with a given center and a given axis (this is a projecti"
+"ve transformation)"
+msgstr "Berilgan markaz va berilgan öqqa ega garmonik gomologiya (bu proyektiv almaştirişdir)"
+
+#: misc/builtin_stuff.cc:419
+#, kde-format
+msgid "Draw Projective Shadow"
+msgstr "Proyektiv soyani çiziş"
+
+#: misc/builtin_stuff.cc:420
+#, kde-format
+msgid ""
+"The shadow of an object with a given light source and projection plane (indica"
+"ted by a line)"
+msgstr "Berilgan yoruğlik manbai va proyeksiya tekisligiga (töğri çiziq bilan körsatilgan) ega obyektning soyasi"
+
+#: misc/builtin_stuff.cc:434
+#, kde-format
+msgid "Asymptotes of a Hyperbola"
+msgstr "Giperbola asimptotalari"
+
+#: misc/builtin_stuff.cc:435
+#, kde-format
+msgid "The two asymptotes of a hyperbola."
+msgstr "Giperbolaning ikkita asimptotasi."
+
+#: misc/builtin_stuff.cc:449
+#, kde-format
+msgid "Triangle by Its Vertices"
+msgstr "Uçlari böyiça uçburçak"
+
+#: misc/builtin_stuff.cc:450
+#, kde-format
+msgid "Construct a triangle given its three vertices."
+msgstr "Uçta uçi berilgan uçburçakni yasaş."
+
+#: misc/builtin_stuff.cc:476
+#, kde-format
+msgid "Convex Hull"
+msgstr "Qabariq qobiq"
+
+#: misc/builtin_stuff.cc:477
+#, kde-format
+msgid "A polygon that corresponds to the convex hull of another polygon"
+msgstr "Boşqa köpburçakning qabariq qobiqiga mos keladigan köpburçak"
+
+#: misc/builtin_stuff.cc:487
+#, kde-format
+msgid "Bézier Quadratic by its Control Points"
+msgstr "Tayanç nuqtalari böyiça kvadratik Bezye"
+
+#: misc/builtin_stuff.cc:488
+#, kde-format
+msgid "Construct a Bézier quadratic given its three control points."
+msgstr "Uçta tayanç nuqtasi berilgan kvadratik Bezye egri çiziğini yasaş."
+
+#: misc/builtin_stuff.cc:494
+#, kde-format
+msgid "Bézier Cubic by its Control Points"
+msgstr "Tayanç nuqtalari böyiça kubik Bezye"
+
+#: misc/builtin_stuff.cc:495
+#, kde-format
+msgid "Construct a Bézier cubic given its four control points."
+msgstr "Törtta tayanç nuqtasi berilgan kubik Bezye egri çiziğini yasaş."
+
+#: misc/builtin_stuff.cc:505
+#, kde-format
+msgid "Rational Bézier Quadratic by its Control Points"
+msgstr "Tayanç nuqtalari böyiça ratsional kvadratik Bezye"
+
+#: misc/builtin_stuff.cc:506
+#, kde-format
+msgid "Construct a Rational Bézier quadratic given its three control points."
+msgstr "Uçta tayanç nuqtasi berilgan ratsional kvadratik Bezye egri çiziğini yasaş."
+
+#: misc/builtin_stuff.cc:512
+#, kde-format
+msgid "Rational Bézier Cubic by its Control Points"
+msgstr "Tayanç nuqtalari böyiça ratsional kubik Bezye"
+
+#: misc/builtin_stuff.cc:513
+#, kde-format
+msgid "Construct a Rational Bézier cubic given its four control points."
+msgstr "Törtta tayanç nuqtasi berilgan ratsional kubik Bezye egri çiziğini yasaş."
+
+#: misc/builtin_stuff.cc:529
+#, kde-format
+msgid "Parallel Test"
+msgstr "Parallellik tekşiruvi"
+
+#: misc/builtin_stuff.cc:529
+#, kde-format
+msgid "Test whether two given lines are parallel"
+msgstr "Berilgan ikki töğri çiziqning parallelligini tekşiriş"
+
+#: misc/builtin_stuff.cc:533
+#, kde-format
+msgid "Orthogonal Test"
+msgstr "Ortogonallik tekşiruvi"
+
+#: misc/builtin_stuff.cc:533
+#, kde-format
+msgid "Test whether two given lines are orthogonal"
+msgstr "Berilgan ikki töğri çiziqning ortogonalligini tekşiriş"
+
+#: misc/builtin_stuff.cc:537
+#, kde-format
+msgid "Collinear Test"
+msgstr "Kollinearlik tekşiruvi"
+
+#: misc/builtin_stuff.cc:537
+#, kde-format
+msgid "Test whether three given points are collinear"
+msgstr "Berilgan uçta nuqtaning bir töğri çiziqda yotişini tekşiriş"
+
+#: misc/builtin_stuff.cc:541
+#, kde-format
+msgid "Contains Test"
+msgstr "Tegişlilik tekşiruvi"
+
+#: misc/builtin_stuff.cc:541
+#, kde-format
+msgid "Test whether a given curve contains a given point"
+msgstr "Berilgan egri çiziq berilgan nuqtani öz içiga olişini tekşiriş"
+
+#: misc/builtin_stuff.cc:545
+#, kde-format
+msgid "In Polygon Test"
+msgstr "Köpburçak içidalik tekşiruvi"
+
+#: misc/builtin_stuff.cc:545
+#, kde-format
+msgid "Test whether a given polygon contains a given point"
+msgstr "Berilgan köpburçak berilgan nuqtani öz içiga olişini tekşiriş"
+
+#: misc/builtin_stuff.cc:549
+#, kde-format
+msgid "Convex Polygon Test"
+msgstr "Qabariq köpburçak tekşiruvi"
+
+#: misc/builtin_stuff.cc:549
+#, kde-format
+msgid "Test whether a given polygon is convex"
+msgstr "Berilgan köpburçakning qabariqligini tekşiriş"
+
+#: misc/builtin_stuff.cc:553
+#, kde-format
+msgid "Existence Test"
+msgstr "Mavjudlik tekşiruvi"
+
+#: misc/builtin_stuff.cc:553
+#, kde-format
+msgid "Test whether a given object is constructible"
+msgstr "Berilgan obyektning yasalişi mumkinligini tekşiriş"
+
+#: misc/builtin_stuff.cc:558
+#, kde-format
+msgid "Distance Test"
+msgstr "Masofa tekşiruvi"
+
+#: misc/builtin_stuff.cc:559
+#, kde-format
+msgid ""
+"Test whether a given point have the same distance from a given point and from "
+"another given point"
+msgstr "Berilgan nuqtadan berilgan bir nuqtaga va boşqa bir berilgan nuqtagaça bölgan masofa bir xil ekanligini tekşiriş"
+
+#: misc/builtin_stuff.cc:565
+#, kde-format
+msgid "Vector Equality Test"
+msgstr "Vektorlar tengligi tekşiruvi"
+
+#: misc/builtin_stuff.cc:565
+#, kde-format
+msgid "Test whether two vectors are equal"
+msgstr "Ikki vektorning tengligini tekşiriş"
+
+#: misc/builtin_stuff.cc:583
+#, kde-format
+msgid "Point Projection"
+msgstr "Nuqta proyeksiyasi"
+
+#: misc/builtin_stuff.cc:584
+#, kde-format
+msgid "Project a point on a line"
+msgstr "Nuqtani töğri çiziqqa proyeksiyalaş"
+
+#: misc/builtin_stuff.cc:612 modes/popup/scriptactionsprovider.cc:54
+#, kde-format
+msgid "Python Script"
+msgstr "Python skripti"
+
+#: misc/builtin_stuff.cc:612
+#, kde-format
+msgid "Construct a new Python script."
+msgstr "Yangi Python skriptini yasaş."
+
+#: misc/coordinate_system.cpp:323
+#, kde-format
+msgid ""
+"Enter coordinates in the following format: \"x;y\",\n"
+"where x is the x coordinate, and y is the y coordinate."
+msgstr ""
+"Koordinatalarni quyidagi formatda kiriting: \"x;y\",\n"
+"bu yerda x — x koordinatasi, y esa y koordinatasi."
+
+#: misc/coordinate_system.cpp:330
+#, kde-format
+msgid ""
+"Enter coordinates in the following format: <b>\"x;y\"</b>,<br />where x is the"
+" x coordinate, and y is the y coordinate."
+msgstr "Koordinatalarni quyidagi formatda kiriting: <b>\"x;y\"</b>,<br />bu yerda x — x koordinatasi, y esa y koordinatasi."
+
+#: misc/coordinate_system.cpp:372
+#, kde-format
+msgid ""
+"Enter coordinates in the following format: \"r; θ°\",\n"
+"where r and θ are the polar coordinates."
+msgstr ""
+"Koordinatalarni quyidagi formatda kiriting: \"r; θ°\",\n"
+"bu yerda r va θ — qutb koordinatalari."
+
+#: misc/coordinate_system.cpp:380
+#, kde-format
+msgid ""
+"Enter coordinates in the following format: <b>\"r; θ°\"</b>,<br />where r and "
+"θ are the polar coordinates."
+msgstr "Koordinatalarni quyidagi formatda kiriting: <b>\"r; θ°\"</b>,<br />bu yerda r va θ — qutb koordinatalari."
+
+#: misc/coordinate_system.cpp:532
+#, kde-format
+msgid "&Euclidean"
+msgstr "&Evklid"
+
+#: misc/coordinate_system.cpp:532
+#, kde-format
+msgid "&Polar"
+msgstr "&Qutb"
+
+#: misc/coordinate_system.cpp:583
+#, kde-format
+msgid "Set Euclidean Coordinate System"
+msgstr "Evklid koordinata tizimini örnatiş"
+
+#: misc/coordinate_system.cpp:585
+#, kde-format
+msgid "Set Polar Coordinate System"
+msgstr "Qutb koordinata tizimini örnatiş"
+
+#: misc/goniometry.cc:95
+#, kde-format
+msgctxt "Translators: Degrees"
+msgid "Deg"
+msgstr "Dar"
+
+#: misc/goniometry.cc:96
+#, kde-format
+msgctxt "Translators: Radians"
+msgid "Rad"
+msgstr "Rad"
+
+#: misc/goniometry.cc:97
+#, kde-format
+msgctxt "Translators: Gradians"
+msgid "Grad"
+msgstr "Grad"
+
+#: misc/guiaction.cc:105
+#, kde-format
+msgid ""
+"A normal point, i.e. one that is either independent or attached to a line, cir"
+"cle, segment."
+msgstr "Oddiy nuqta, ya‘ni mustaqil yoki töğri çiziq, aylana, kesmaga biriktirilgan nuqta."
+
+#: misc/guiaction.cc:116
+#, kde-format
+msgid "Point"
+msgstr "Nuqta"
+
+#: misc/guiaction.cc:157
+#, kde-format
+msgid "Construct a text label."
+msgstr "Matn yorliğini yasaş."
+
+#: misc/guiaction.cc:167
+#, kde-format
+msgid "Text Label"
+msgstr "Matn yorliği"
+
+#: misc/guiaction.cc:188
+#, kde-format
+msgid "Construct a Point by its Coordinates"
+msgstr "Koordinatalari böyiça nuqta yasaş"
+
+#: misc/guiaction.cc:198
+#, kde-format
+msgid "Point by Coordinates"
+msgstr "Koordinatalari böyiça nuqta"
+
+#: misc/guiaction.cc:210
+#, kde-format
+msgid "Fixed Point"
+msgstr "Qayd etilgan nuqta"
+
+#: misc/guiaction.cc:211
+#, kde-format
+msgid "Enter the coordinates for the new point."
+msgstr "Yangi nuqta uçun koordinatalarni kiriting."
+
+#: misc/guiaction.cc:235
+#, kde-format
+msgid "Construct a Numeric Value"
+msgstr "Sonli qiymat yasaş"
+
+#: misc/guiaction.cc:245
+#, kde-format
+msgid "Numeric Value"
+msgstr "Sonli qiymat"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_defaultCheckBox)
+#: misc/kigcoordinateprecisiondialog.ui:9
+#, kde-format
+msgid "&Use default coordinate precision"
+msgstr "&Standart koordinata aniqligidan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_precisionLabel)
+#: misc/kigcoordinateprecisiondialog.ui:16
+#, kde-format
+msgid "&Specify coordinate precision:"
+msgstr "Koordinata aniqligini &körsatiş:"
+
+#: misc/kiginputdialog.cc:125
+#, kde-format
+msgctxt "@title:window"
+msgid "Set Angle Size"
+msgstr "Burçak ölçamini belgilaş"
+
+#: misc/kiginputdialog.cc:140
+#, kde-format
+msgid "Insert the new size of this angle:"
+msgstr "Uşbu burçakning yangi ölçamini kiriting:"
+
+#: misc/kiginputdialog.cc:148
+#, kde-format
+msgid "Use this edit field to modify the size of this angle."
+msgstr "Uşbu burçakning ölçamini özgartiriş uçun şu tahrirlaş maydonidan foydalaning."
+
+#: misc/kiginputdialog.cc:155
+#, kde-format
+msgid ""
+"Choose from this list the goniometric unit you want to use to modify the size "
+"of this angle.<br />\n"
+"If you switch to another unit, the value in the edit field on the left will be"
+" converted to the new selected unit."
+msgstr ""
+"Uşbu burçakning ölçamini özgartiriş uçun foydalanmoqçi bölgan goniometrik birlikni şu röyxatdan tanlang.<br />\n"
+"Agar boşqa birlikka ötsangiz, çapdagi tahrirlaş maydonidagi qiymat yangi tanlangan birlikka ögiriladi."
+
+#: misc/lists.cc:276 misc/lists.cc:281
+#, kde-format
+msgid "Could not open macro file '%1'"
+msgstr "«%1» makro faylini oçib bölmadi"
+
+#: misc/lists.cc:291
+#, kde-format
+msgid "Kig cannot open the macro file \"%1\"."
+msgstr "Kig «%1» makro faylini oça olmaydi."
+
+#: misc/lists.cc:292
+#, kde-format
+msgid ""
+"This file was created by a very old Kig version (pre-0.4). Support for this fo"
+"rmat has been removed from recent Kig versions. You can try to import this mac"
+"ro using a previous Kig version (0.4 to 0.6) and then export it again in the n"
+"ew format."
+msgstr "Uşbu fayl Kig ning juda eski versiyasi (0.4 dan oldingi) tomonidan yaratilgan. Uşbu formatni qöllab-quvvatlaş sönggi Kig versiyalaridan olib taşlangan. Uşbu makroni oldingi Kig versiyasi (0.4 dan 0.6 gaça) yordamida import qilib, söngra uni yangi formatda qayta eksport qilib körişingiz mumkin."
+
+#: misc/lists.cc:338
+#, kde-format
+msgid "Unnamed Macro #%1"
+msgstr "Nomsiz makro #%1"
+
+#: misc/object_hierarchy.cc:541
+#, kde-format
+msgid ""
+"This Kig file uses an object of type \"%1\", which this Kig version does not s"
+"upport. Perhaps you have compiled Kig without support for this object type, or"
+" perhaps you are using an older Kig version."
+msgstr "Uşbu Kig fayli «%1» turidagi obyektdan foydalanadi, bu Kig versiyasi uni qöllab-quvvatlamaydi. Ehtimol siz Kig ni uşbu obyekt turini qöllab-quvvatlamasdan kompilyatsiya qilgansiz yoki eskiroq Kig versiyasidan foydalanayapsiz."
+
+#: misc/special_constructors.cc:274
+#, kde-format
+msgid "Radical Lines for Conics"
+msgstr "Konuslar uçun radikal çiziqlar"
+
+#: misc/special_constructors.cc:275
+#, kde-format
+msgid ""
+"The lines constructed through the intersections of two conics.  This is also d"
+"efined for non-intersecting conics."
+msgstr "Ikki konusning kesişuv nuqtalari orqali yasalgan töğri çiziqlar. Bu kesişmaydigan konuslar uçun ham aniqlangan."
+
+#: misc/special_constructors.cc:327 misc/special_constructors.cc:411
+#, kde-format
+msgid "Moving Point"
+msgstr "Harakatlanuvçi nuqta"
+
+#: misc/special_constructors.cc:327
+msgid ""
+"Select the moving point, which will be moved around while drawing the locus..."
+msgstr "Geometrik örinni çiziş paytida aylantirib harakatlantiriladigan harakatlanuvçi nuqtani tanlang..."
+
+#: misc/special_constructors.cc:328
+msgid "Following Point"
+msgstr "Ergaşuvçi nuqta"
+
+#: misc/special_constructors.cc:328
+msgid ""
+"Select the following point, whose locations the locus will be drawn through..."
+msgstr "Joylaşuvlari orqali geometrik örin çiziladigan ergaşuvçi nuqtani tanlang..."
+
+#: misc/special_constructors.cc:331
+#, kde-format
+msgid "Locus"
+msgstr "Geometrik örin (Locus)"
+
+#: misc/special_constructors.cc:331
+#, kde-format
+msgid "A locus"
+msgstr "Geometrik örin"
+
+#: misc/special_constructors.cc:413
+#, kde-format
+msgid "Dependent Point"
+msgstr "Boğliq nuqta"
+
+#: misc/special_constructors.cc:520
+#, kde-format
+msgid "Polygon by Its Vertices"
+msgstr "Uçlari böyiça köpburçak"
+
+#: misc/special_constructors.cc:520
+#, kde-format
+msgid "Construct a polygon by giving its vertices"
+msgstr "Uçlarini beriş orqali köpburçak yasaş"
+
+#: misc/special_constructors.cc:553
+#, kde-format
+msgid ""
+"... with this vertex (click on the first vertex to terminate construction)"
+msgstr "... uşbu uç bilan (yasaşni yakunlaş uçun birinçi uçga bosing)"
+
+#: misc/special_constructors.cc:555
+#, kde-format
+msgid "Construct a polygon with this vertex"
+msgstr "Uşbu uç bilan köpburçak yasaş"
+
+#: misc/special_constructors.cc:560
+#, kde-format
+msgid "Select a point to be a vertex of the new polygon..."
+msgstr "Yangi köpburçakning uçi böladigan nuqtani tanlang..."
+
+#: misc/special_constructors.cc:589
+#, kde-format
+msgid "Open Polygon (Polygonal Line)"
+msgstr "Oçiq köpburçak (siniq çiziq)"
+
+#: misc/special_constructors.cc:589
+#, kde-format
+msgid "Construct an open polygon"
+msgstr "Oçiq köpburçak yasaş"
+
+#: misc/special_constructors.cc:622
+#, kde-format
+msgid ""
+"... with this vertex (click again on the last vertex to terminate construction"
+")"
+msgstr "... uşbu uç bilan (yasaşni yakunlaş uçun oxirgi uçga yana bosing)"
+
+#: misc/special_constructors.cc:624
+#, kde-format
+msgid "Construct a polygonal line with this vertex"
+msgstr "Uşbu uç bilan siniq çiziq yasaş"
+
+#: misc/special_constructors.cc:629
+#, kde-format
+msgid "Select a point to be a vertex of the new polygonal line..."
+msgstr "Yangi siniq çiziqning uçi böladigan nuqtani tanlang..."
+
+#: misc/special_constructors.cc:658 misc/special_constructors.cc:718
+msgid "Polygon"
+msgstr "Köpburçak"
+
+#: misc/special_constructors.cc:658
+msgid "Construct the vertices of this polygon..."
+msgstr "Uşbu köpburçakning uçlarini yasaş..."
+
+#: misc/special_constructors.cc:661
+#, kde-format
+msgid "Vertices of a Polygon"
+msgstr "Köpburçak uçlari"
+
+#: misc/special_constructors.cc:661
+#, kde-format
+msgid "The vertices of a polygon."
+msgstr "Köpburçakning uçlari."
+
+#: misc/special_constructors.cc:718
+msgid "Construct the sides of this polygon..."
+msgstr "Uşbu köpburçakning tomonlarini yasaş..."
+
+#: misc/special_constructors.cc:721
+#, kde-format
+msgid "Sides of a Polygon"
+msgstr "Köpburçak tomonlari"
+
+#: misc/special_constructors.cc:721
+#, kde-format
+msgid "The sides of a polygon."
+msgstr "Köpburçakning tomonlari."
+
+#: misc/special_constructors.cc:789
+#, kde-format
+msgid "Regular Polygon with Given Center"
+msgstr "Markazi berilgan muntazam köpburçak"
+
+#: misc/special_constructors.cc:794
+#, kde-format
+msgid "Construct a regular polygon with a given center and vertex"
+msgstr "Markazi va uçi berilgan muntazam köpburçak yasaş"
+
+#: misc/special_constructors.cc:939
+#, kde-format
+msgid "Construct a regular polygon with this center"
+msgstr "Uşbu markaz bilan muntazam köpburçak yasaş"
+
+#: misc/special_constructors.cc:943
+#, kde-format
+msgid "Construct a regular polygon with this vertex"
+msgstr "Uşbu uç bilan muntazam köpburçak yasaş"
+
+#: misc/special_constructors.cc:954
+#, kde-format
+msgid "Adjust the number of sides (%1/%2)"
+msgstr "Tomonlar sonini moslaştiriş (%1/%2)"
+
+#: misc/special_constructors.cc:957
+#, kde-format
+msgid "Adjust the number of sides (%1)"
+msgstr "Tomonlar sonini moslaştiriş (%1)"
+
+#: misc/special_constructors.cc:970
+#, kde-format
+msgid "Select the center of the new polygon..."
+msgstr "Yangi köpburçakning markazini tanlang..."
+
+#: misc/special_constructors.cc:974
+#, kde-format
+msgid "Select a vertex for the new polygon..."
+msgstr "Yangi köpburçak uçun uçni tanlang..."
+
+#: misc/special_constructors.cc:978
+#, kde-format
+msgid "Move the cursor to get the desired number of sides..."
+msgstr "Kerakli tomonlar sonini oliş uçun kursorni siljiting..."
+
+#: misc/special_constructors.cc:1062
+#, kde-format
+msgid "Bézier Curve by its Control Points"
+msgstr "Tayanç nuqtalari böyiça Bezye egri çiziği"
+
+#: misc/special_constructors.cc:1063
+#, kde-format
+msgid "Construct a Bézier curve by giving its control points"
+msgstr "Tayanç nuqtalarini beriş orqali Bezye egri çiziğini yasaş"
+
+#: misc/special_constructors.cc:1098
+#, kde-format
+msgid ""
+"... with this control point (click again on the last control point to terminat"
+"e construction)"
+msgstr "... uşbu tayanç nuqtasi bilan (yasaşni yakunlaş uçun oxirgi tayanç nuqtasiga yana bosing)"
+
+#: misc/special_constructors.cc:1100
+#, kde-format
+msgid "Construct a Bézier curve with this control point"
+msgstr "Uşbu tayanç nuqtasi bilan Bezye egri çiziğini yasaş"
+
+#: misc/special_constructors.cc:1105
+#, kde-format
+msgid "Select a point to be a control point of the new Bézier curve..."
+msgstr "Yangi Bezye egri çiziğining tayanç nuqtasi böladigan nuqtani tanlang..."
+
+#: misc/special_constructors.cc:1138
+#, kde-format
+msgid "Rational Bézier Curve by its Control Points"
+msgstr "Tayanç nuqtalari böyiça ratsional Bezye egri çiziği"
+
+#: misc/special_constructors.cc:1143
+#, kde-format
+msgid ""
+"Construct a Bézier curve by giving its control points and positive weights"
+msgstr "Tayanç nuqtalari va musbat vaznlarni beriş orqali Bezye egri çiziğini yasaş"
+
+#: misc/special_constructors.cc:1202
+#, kde-format
+msgid "... assign this weight to last selected control point"
+msgstr "... uşbu vaznni oxirgi tanlangan tayanç nuqtasiga tayinlaş"
+
+#: misc/special_constructors.cc:1205
+#, kde-format
+msgid ""
+"... with this control point (click again on the last control point or weight t"
+"o terminate construction)"
+msgstr "... uşbu tayanç nuqtasi bilan (yasaşni yakunlaş uçun oxirgi tayanç nuqtasiga yoki vaznga yana bosing)"
+
+#: misc/special_constructors.cc:1207
+#, kde-format
+msgid "Construct a rational Bézier curve with this control point"
+msgstr "Uşbu tayanç nuqtasi bilan ratsional Bezye egri çiziğini yasaş"
+
+#: misc/special_constructors.cc:1213
+#, kde-format
+msgid ""
+"Select a point to be a control point of the new rational Bézier curve..."
+msgstr "Yangi ratsional Bezye egri çiziğining tayanç nuqtasi böladigan nuqtani tanlang..."
+
+#: misc/special_constructors.cc:1215
+#, kde-format
+msgid "Select a numeric label to be a weight of last selected point..."
+msgstr "Oxirgi tanlangan nuqtaning vazni böladigan sonli yorliqni tanlang..."
+
+#: misc/special_constructors.cc:1380
+#, kde-format
+msgid "Construct the Radical Lines of This Circle"
+msgstr "Uşbu aylananing radikal çiziqlarini yasaş"
+
+#: misc/special_constructors.cc:1382
+#, kde-format
+msgid "Construct the Radical Lines of This Conic"
+msgstr "Uşbu konusning radikal çiziqlarini yasaş"
+
+#: misc/special_constructors.cc:1396
+#, kde-format
+msgid "Generic Affinity"
+msgstr "Umumiy affinlik"
+
+#: misc/special_constructors.cc:1397
+#, kde-format
+msgid ""
+"The unique affinity that maps three points (or a triangle) onto three other po"
+"ints (or a triangle)"
+msgstr "Uçta nuqtani (yoki uçburçakni) boşqa uçta nuqtaga (yoki uçburçakka) akslantiruvçi yagona affinlik"
+
+#: misc/special_constructors.cc:1419
+#, kde-format
+msgid "Generic Projective Transformation"
+msgstr "Umumiy proyektiv almaştiriş"
+
+#: misc/special_constructors.cc:1420
+#, kde-format
+msgid ""
+"The unique projective transformation that maps four points (or a quadrilateral"
+") onto four other points (or a quadrilateral)"
+msgstr "Törtta nuqtani (yoki törtburçakni) boşqa törtta nuqtaga (yoki törtburçakka) akslantiruvçi yagona proyektiv almaştiriş"
+
+#: misc/special_constructors.cc:1447
+#, kde-format
+msgid "Inversion of Point, Line or Circle"
+msgstr "Nuqta, töğri çiziq yoki aylananing inversiyasi"
+
+#: misc/special_constructors.cc:1447
+#, kde-format
+msgid "The inversion of a point, line or circle with respect to a circle"
+msgstr "Nuqta, töğri çiziq yoki aylananing aylanaga nisbatan inversiyasi"
+
+#: misc/special_constructors.cc:1505
+#, kde-format
+msgid "Measure Transport"
+msgstr "Ölçovni köçiriş"
+
+#: misc/special_constructors.cc:1510
+#, kde-format
+msgid "Transport the measure of a segment or arc over a line or circle."
+msgstr "Kesma yoki yoy ölçovini töğri çiziq yoki aylana böylab köçiriş."
+
+#: misc/special_constructors.cc:1612 objects/special_calcers.cc:9
+#, kde-format
+msgid "Segment to transport"
+msgstr "Köçiriladigan kesma"
+
+#: misc/special_constructors.cc:1614
+#, kde-format
+msgid "Arc to transport"
+msgstr "Köçiriladigan yoy"
+
+#: misc/special_constructors.cc:1616
+#, kde-format
+msgid "Value to transport"
+msgstr "Köçiriladigan qiymat"
+
+#: misc/special_constructors.cc:1618
+#, kde-format
+msgid "Transport a measure on this line"
+msgstr "Ölçovni uşbu töğri çiziqqa köçiriş"
+
+#: misc/special_constructors.cc:1620 objects/special_calcers.cc:7
+#, kde-format
+msgid "Transport a measure on this circle"
+msgstr "Ölçovni uşbu aylanaga köçiriş"
+
+#: misc/special_constructors.cc:1623
+#, kde-format
+msgid "Start transport from this point of the circle"
+msgstr "Köçirişni aylananing uşbu nuqtasidan boşlaş"
+
+#: misc/special_constructors.cc:1625
+#, kde-format
+msgid "Start transport from this point of the line"
+msgstr "Köçirişni töğri çiziqning uşbu nuqtasidan boşlaş"
+
+#: misc/special_constructors.cc:1627
+#, kde-format
+msgid "Start transport from this point of the curve"
+msgstr "Köçirişni egri çiziqning uşbu nuqtasidan boşlaş"
+
+#: misc/special_constructors.cc:1637
+#, kde-format
+msgid "Select a segment, arc or numeric label to be transported..."
+msgstr "Köçiriladigan kesma, yoy yoki sonli yorliqni tanlang..."
+
+#: misc/special_constructors.cc:1641
+#, kde-format
+msgid "Select a destination line or circle..."
+msgstr "Maqsad töğri çiziq yoki aylanani tanlang..."
+
+#: misc/special_constructors.cc:1645
+#, kde-format
+msgid "Choose a starting point on the line/circle..."
+msgstr "Töğri çiziq/aylanada boşlanğiç nuqtani tanlang..."
+
+#: misc/special_constructors.cc:1682 objects/intersection_types.cc:19
+msgid "Intersect with this conic"
+msgstr "Uşbu konus bilan kesiştiriş"
+
+#: misc/special_constructors.cc:1683 misc/special_constructors.cc:1686
+#: objects/intersection_types.cc:17
+msgid "Intersect with this line"
+msgstr "Uşbu töğri çiziq bilan kesiştiriş"
+
+#: misc/special_constructors.cc:1685 objects/intersection_types.cc:150
+#: objects/intersection_types.cc:215
+msgid "Intersect with this cubic"
+msgstr "Uşbu kubik bilan kesiştiriş"
+
+#: misc/special_constructors.cc:1688 misc/special_constructors.cc:1689
+#: objects/intersection_types.cc:443 objects/intersection_types.cc:444
+msgid "Intersect with this circle"
+msgstr "Uşbu aylana bilan kesiştiriş"
+
+#: misc/special_constructors.cc:1692
+#, kde-format
+msgid "Intersect"
+msgstr "Kesiştiriş"
+
+#: misc/special_constructors.cc:1692
+#, kde-format
+msgid "The intersection of two objects"
+msgstr "Ikki obyektning kesişuvi"
+
+#: misc/special_constructors.cc:1766
+#, kde-format
+msgid "Intersect this Circle"
+msgstr "Uşbu aylanani kesiştiriş"
+
+#: misc/special_constructors.cc:1768
+#, kde-format
+msgid "Intersect this Conic"
+msgstr "Uşbu konusni kesiştiriş"
+
+#: misc/special_constructors.cc:1770
+#, kde-format
+msgid "Intersect this Segment"
+msgstr "Uşbu kesmani kesiştiriş"
+
+#: misc/special_constructors.cc:1772
+#, kde-format
+msgid "Intersect this Half-line"
+msgstr "Uşbu nurni kesiştiriş"
+
+#: misc/special_constructors.cc:1774
+#, kde-format
+msgid "Intersect this Line"
+msgstr "Uşbu töğri çiziqni kesiştiriş"
+
+#: misc/special_constructors.cc:1776
+#, kde-format
+msgid "Intersect this Cubic Curve"
+msgstr "Uşbu kubik egri çiziqni kesiştiriş"
+
+#: misc/special_constructors.cc:1778
+#, kde-format
+msgid "Intersect this Arc"
+msgstr "Uşbu yoyni kesiştiriş"
+
+#: misc/special_constructors.cc:1780
+#, kde-format
+msgid "Intersect this Polygon"
+msgstr "Uşbu köpburçakni kesiştiriş"
+
+#: misc/special_constructors.cc:1782
+#, kde-format
+msgid "Intersect this Polygonal"
+msgstr "Uşbu siniq çiziqni kesiştiriş"
+
+#: misc/special_constructors.cc:1788
+#, kde-format
+msgid "with this Circle"
+msgstr "uşbu aylana bilan"
+
+#: misc/special_constructors.cc:1790
+#, kde-format
+msgid "with this Conic"
+msgstr "uşbu konus bilan"
+
+#: misc/special_constructors.cc:1792
+#, kde-format
+msgid "with this Segment"
+msgstr "uşbu kesma bilan"
+
+#: misc/special_constructors.cc:1794
+#, kde-format
+msgid "with this Half-line"
+msgstr "uşbu nur bilan"
+
+#: misc/special_constructors.cc:1796
+#, kde-format
+msgid "with this Line"
+msgstr "uşbu töğri çiziq bilan"
+
+#: misc/special_constructors.cc:1798
+#, kde-format
+msgid "with this Cubic Curve"
+msgstr "uşbu kubik egri çiziq bilan"
+
+#: misc/special_constructors.cc:1800
+#, kde-format
+msgid "with this Arc"
+msgstr "uşbu yoy bilan"
+
+#: misc/special_constructors.cc:1802
+#, kde-format
+msgid "with this Polygon"
+msgstr "uşbu köpburçak bilan"
+
+#: misc/special_constructors.cc:1804
+#, kde-format
+msgid "with this Polygonal"
+msgstr "uşbu siniq çiziq bilan"
+
+#: misc/special_constructors.cc:1814
+msgid "Construct midpoint of this point and another one"
+msgstr "Uşbu nuqta va boşqasining örta nuqtasini yasaş"
+
+#: misc/special_constructors.cc:1815
+msgid ""
+"Select the first of the points of which you want to construct the midpoint..."
+msgstr "Örta nuqtasini yasamoqçi bölgan nuqtalardan birinçisini tanlang..."
+
+#: misc/special_constructors.cc:1818
+msgid "Construct the midpoint of this point and another one"
+msgstr "Uşbu nuqta va boşqasining örta nuqtasini yasaş"
+
+#: misc/special_constructors.cc:1819
+msgid "Select the other of the points of which to construct the midpoint..."
+msgstr "Örta nuqtasini yasamoqçi bölgan boşqa nuqtani tanlang..."
+
+#: misc/special_constructors.cc:1869
+msgid "Construct golden ratio point of this point and another one"
+msgstr "Uşbu nuqta va boşqasining oltin nisbat nuqtasini yasaş"
+
+#: misc/special_constructors.cc:1870
+msgid ""
+"Select the first of the points of which you want to construct the golden ratio"
+" point..."
+msgstr "Oltin nisbat nuqtasini yasamoqçi bölgan nuqtalardan birinçisini tanlang..."
+
+#: misc/special_constructors.cc:1873
+msgid "Construct the golden ratio point of this point and another one"
+msgstr "Uşbu nuqta va boşqasining oltin nisbat nuqtasini yasaş"
+
+#: misc/special_constructors.cc:1874
+msgid ""
+"Select the other of the points of which to construct the golden ratio point..."
+msgstr "Oltin nisbat nuqtasini yasamoqçi bölgan boşqa nuqtani tanlang..."
+
+#: misc/special_constructors.cc:1979
+#, kde-format
+msgid "Select the first object to intersect..."
+msgstr "Kesiştiriş uçun birinçi obyektni tanlang..."
+
+#: misc/special_constructors.cc:1981
+#, kde-format
+msgid "Select the second object to intersect..."
+msgstr "Kesiştiriş uçun ikkinçi obyektni tanlang..."
+
+#: misc/special_constructors.cc:1985
+#, kde-format
+msgid "Tangent"
+msgstr "Tangens"
+
+#: misc/special_constructors.cc:1985
+#, kde-format
+msgid "The line tangent to a curve"
+msgstr "Egri çiziqqa urinma töğri çiziq"
+
+#: misc/special_constructors.cc:2008
+#, kde-format
+msgid "Tangent to This Circle"
+msgstr "Uşbu aylanaga urinma"
+
+#: misc/special_constructors.cc:2010
+#, kde-format
+msgid "Tangent to This Conic"
+msgstr "Uşbu konusga urinma"
+
+#: misc/special_constructors.cc:2012
+#, kde-format
+msgid "Tangent to This Arc"
+msgstr "Uşbu yoyga urinma"
+
+#: misc/special_constructors.cc:2014
+#, kde-format
+msgid "Tangent to This Cubic Curve"
+msgstr "Uşbu kubik egri çiziqqa urinma"
+
+#: misc/special_constructors.cc:2016
+#, kde-format
+msgid "Tangent to This Curve"
+msgstr "Uşbu egri çiziqqa urinma"
+
+#: misc/special_constructors.cc:2018
+#, kde-format
+msgid "Tangent at This Point"
+msgstr "Uşbu nuqtadagi urinma"
+
+#: misc/special_constructors.cc:2038
+#, kde-format
+msgid "Center Of Curvature"
+msgstr "Egrilik markazi"
+
+#: misc/special_constructors.cc:2038
+#, kde-format
+msgid "The center of the osculating circle to a curve"
+msgstr "Egri çiziqqa tutaşuvçi aylananing markazi"
+
+#: misc/special_constructors.cc:2058
+#, kde-format
+msgid "Center of Curvature of This Conic"
+msgstr "Uşbu konusning egrilik markazi"
+
+#: misc/special_constructors.cc:2060
+#, kde-format
+msgid "Center of Curvature of This Cubic Curve"
+msgstr "Uşbu kubik egri çiziqning egrilik markazi"
+
+#: misc/special_constructors.cc:2062
+#, kde-format
+msgid "Center of Curvature of This Curve"
+msgstr "Uşbu egri çiziqning egrilik markazi"
+
+#: misc/special_constructors.cc:2064
+#, kde-format
+msgid "Center of Curvature at This Point"
+msgstr "Uşbu nuqtadagi egrilik markazi"
+
+#: misc/unit.cc:105
+#, kde-format
+msgctxt "Translators: Pixel"
+msgid "pixel"
+msgstr "piksel"
+
+#: misc/unit.cc:106
+#, kde-format
+msgctxt "Translators: Centimeter"
+msgid "cm"
+msgstr "sm"
+
+#: misc/unit.cc:107
+#, kde-format
+msgctxt "Translators: Inch"
+msgid "in"
+msgstr "nafas oliş"
+
+#: modes/construct_mode.cc:223 modes/normal.cc:238
+#, kde-format
+msgid "Which object?"
+msgstr "Qaysi obyekt?"
+
+#: modes/construct_mode.cc:258
+#, kde-format
+msgid ""
+"Click the location where you want to place the new point, or the curve that yo"
+"u want to attach it to..."
+msgstr "Yangi nuqtani joylaştirmoqçi bölgan joyni yoki uni biriktirmoqçi bölgan egri çiziqni bosing..."
+
+#: modes/construct_mode.cc:429
+#, kde-format
+msgid "Now select the location for the result label."
+msgstr "Endi natija yorliği uçun joyni tanlang."
+
+#: modes/edittype.cc:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Type"
+msgstr "Turni tahrirlaş"
+
+#: modes/edittype.cc:42
+#, kde-format
+msgid "Here you can edit the name of the current macro type."
+msgstr "Bu yerda joriy makro turining nomini tahrirlaşingiz mumkin."
+
+#: modes/edittype.cc:45
+#, kde-format
+msgid ""
+"Here you can edit the description of the current macro type. This field is opt"
+"ional, so you can also leave this empty: if you do so, then your macro type wi"
+"ll have no description."
+msgstr "Bu yerda joriy makro turining tavsifini tahrirlaşingiz mumkin. Bu maydon ixtiyoriy, şuning uçun uni böş qoldirişingiz ham mumkin: agar şunday qilsangiz, makro turingizda tavsif bölmaydi."
+
+#: modes/edittype.cc:49
+#, kde-format
+msgid "Use this button to change the icon of the current macro type."
+msgstr "Joriy makro turining belgisini özgartiriş uçun uşbu tugmadan foydalaning."
+
+#: modes/edittype.cc:70
+#, kde-format
+msgid "The name of the macro can not be empty."
+msgstr "Makroning nomi böş böla olmaydi."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: modes/edittypewidget.ui:36
+#, kde-format
+msgid ""
+"Here you can modify the name, the description and the icon of this macro type."
+msgstr "Bu yerda uşbu makro turining nomini, tavsifini va belgisini özgartirişingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QLabel, label_2_3)
+#: modes/edittypewidget.ui:73
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2_2_2)
+#: modes/edittypewidget.ui:93
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: modes/historydialog.cc:24
+#, kde-format
+msgctxt "@title:window"
+msgid "History Browser"
+msgstr "Tarix köruvçisi"
+
+#: modes/historydialog.cc:108
+#, kde-format
+msgid "Start of the construction"
+msgstr "Yasaşning boşlanişi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: modes/historywidget.ui:22
+#, kde-format
+msgid "Description of the current step:"
+msgstr "Joriy qadam tavsifi:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, buttonFirst)
+#: modes/historywidget.ui:53
+#, kde-format
+msgid "First step"
+msgstr "Birinçi qadam"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, buttonBack)
+#: modes/historywidget.ui:66
+#, kde-format
+msgid "One step back"
+msgstr "Bir qadam orqaga"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: modes/historywidget.ui:82
+#, kde-format
+msgid "/"
+msgstr "/"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, buttonNext)
+#: modes/historywidget.ui:96
+#, kde-format
+msgid "One step forward"
+msgstr "Bir qadam oldinga"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, buttonLast)
+#: modes/historywidget.ui:109
+#, kde-format
+msgid "Last step"
+msgstr "Oxirgi qadam"
+
+#: modes/label.cc:154 modes/macrowizard.cc:109 modes/typesdialog.cpp:304
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: modes/label.cc:179 modes/popup/nameobjectactionsprovider.cc:69
+#: modes/popup/nameobjectactionsprovider.cc:98
+#, kde-format
+msgid "<unnamed object>"
+msgstr "<nomsiz obyekt>"
+
+#: modes/label.cc:302
+#, kde-format
+msgid ""
+"There are '%n' parts in the text that you have not selected a value for. Pleas"
+"e remove them or select enough arguments."
+msgstr "Matnda siz qiymat tanlamagan '%n' ta qism mavjud. Iltimos, ularni olib taşlang yoki yetarliça argumentlarni tanlang."
+
+#: modes/label.cc:373
+#, kde-format
+msgid "argument %1"
+msgstr "%1-argument"
+
+#: modes/label.cc:403
+#, kde-format
+msgid "Selecting argument %1"
+msgstr "%1-argument tanlanmoqda"
+
+#: modes/label.cc:506
+#, kde-format
+msgid "Change Label"
+msgstr "Yorliqni özgartiriş"
+
+#: modes/label.cc:601 objects/text_type.cc:290
+#, kde-format
+msgid "Set Value"
+msgstr "Qiymatni belgilaş"
+
+#: modes/label.cc:601
+#, kde-format
+msgid "Enter value:"
+msgstr "Qiymatni kiriting:"
+
+#: modes/label.cc:630
+#, kde-format
+msgid "Select the position for the new numeric value..."
+msgstr "Yangi sonli qiymat uçun joyni tanlang..."
+
+#: modes/macro.cc:70
+#, kde-format
+msgid ""
+"One of the result objects you selected cannot be calculated from the given obj"
+"ects. Kig cannot calculate this macro because of this. Please press Back, and "
+"construct the objects in the correct order..."
+msgstr "Siz tanlagan natija obyektlaridan birini berilgan obyektlardan hisoblab bölmaydi. Şu sababli Kig uşbu makroni hisoblay olmaydi. Iltimos, «Orqaga» tugmasini bosing va obyektlarni töğri tartibda yasang..."
+
+#: modes/macro.cc:78
+#, kde-format
+msgid ""
+"One of the given objects is not used in the calculation of the resultant objec"
+"ts.  This probably means you are expecting Kig to do something impossible.  Pl"
+"ease check the macro and try again."
+msgstr "Berilgan obyektlardan biri natijaviy obyektlarni hisoblaşda işlatilmagan. Bu ehtimol siz Kig dan imkonsiz narsani kutayotganingizni anglatadi. Iltimos, makroni tekşiring va qayta urinib köring."
+
+#: modes/macrowizard.cc:35
+#, kde-format
+msgid "Given Objects"
+msgstr "Berilgan obyektlar"
+
+#: modes/macrowizard.cc:42
+#, kde-format
+msgid "Select the \"given\" objects for your new macro and press \"Next\"."
+msgstr "Yangi makrongiz uçun «berilgan» obyektlarni tanlang va «Keyingi» tugmasini bosing."
+
+#: modes/macrowizard.cc:74
+#, kde-format
+msgid "Final Object"
+msgstr "Yakuniy obyekt"
+
+#: modes/macrowizard.cc:81
+#, kde-format
+msgid "Select the final object(s) for your new macro."
+msgstr "Yangi makrongiz uçun yakuniy obyekt(lar)ni tanlang."
+
+#: modes/macrowizard.cc:110
+#, kde-format
+msgid "Enter a name and description for your new type."
+msgstr "Yangi turingiz uçun nom va tavsif kiriting."
+
+#: modes/macrowizard.cc:119
+#, kde-format
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#: modes/macrowizard.cc:126
+#, kde-format
+msgid "&Description:"
+msgstr "&Tavsif:"
+
+#: modes/macrowizard.cc:132
+#, kde-format
+msgid "&Icon:"
+msgstr "&Belgi:"
+
+#: modes/macrowizard.cc:154
+#, kde-format
+msgctxt "@title:window"
+msgid "Define New Macro"
+msgstr "Yangi makro belgilaş"
+
+#: modes/moving.cc:136
+#, kde-format
+msgid "Move %1 Object"
+msgid_plural "Move %1 Objects"
+msgstr[0] "%1 ta obyektni köçiriş"
+msgstr[1] "%1 ta obyektni köçiriş"
+
+#: modes/moving.cc:218
+#, kde-format
+msgid "Redefine Point"
+msgstr "Nuqtani qayta belgilaş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:35
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: modes/popup/builtinobjectactionsprovider.cc:36
+#, kde-format
+msgid "Gray"
+msgstr "Kulrang"
+
+#: modes/popup/builtinobjectactionsprovider.cc:37
+#, kde-format
+msgid "Red"
+msgstr "Qizil"
+
+#: modes/popup/builtinobjectactionsprovider.cc:38
+#, kde-format
+msgid "Green"
+msgstr "Yaşil"
+
+#: modes/popup/builtinobjectactionsprovider.cc:39
+#, kde-format
+msgid "Cyan"
+msgstr "Moviy (Cyan)"
+
+#: modes/popup/builtinobjectactionsprovider.cc:40
+#, kde-format
+msgid "Yellow"
+msgstr "Sariq"
+
+#: modes/popup/builtinobjectactionsprovider.cc:41
+#, kde-format
+msgid "Dark Red"
+msgstr "Töq qizil"
+
+#: modes/popup/builtinobjectactionsprovider.cc:62
+#, kde-format
+msgid "&Hide"
+msgstr "&Yaşiriş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:65
+#, kde-format
+msgid "&Show"
+msgstr "&Körsatiş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:68
+#, kde-format
+msgid "&Move"
+msgstr "&Köçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonRemove)
+#: modes/popup/builtinobjectactionsprovider.cc:69
+#: modes/typesdialog.cpp:369 modes/typeswidget.ui:112
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:76
+#, kde-format
+msgid "&Custom Color"
+msgstr "&Maxsus rang"
+
+#: modes/popup/builtinobjectactionsprovider.cc:209
+#, kde-format
+msgid "Change Object Color"
+msgstr "Obyekt rangini özgartiriş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:221
+#, kde-format
+msgid "Change Object Width"
+msgstr "Obyekt qalinligini özgartiriş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:241
+#, kde-format
+msgid "Change Point Style"
+msgstr "Nuqta uslubini özgartiriş"
+
+#: modes/popup/builtinobjectactionsprovider.cc:251
+#, kde-format
+msgid "Change Object Style"
+msgstr "Obyekt uslubini özgartiriş"
+
+#: modes/popup/nameobjectactionsprovider.cc:41
+#, kde-format
+msgid "Set &Name..."
+msgstr "&Nom beriş..."
+
+#: modes/popup/nameobjectactionsprovider.cc:43
+#, kde-format
+msgid "&Name"
+msgstr "&Nom"
+
+#: modes/popup/nameobjectactionsprovider.cc:63
+#: modes/popup/nameobjectactionsprovider.cc:77
+#, kde-format
+msgid "Set Object Name"
+msgstr "Obyektga nom beriş"
+
+#: modes/popup/nameobjectactionsprovider.cc:63
+#, kde-format
+msgid "Set Name of this Object:"
+msgstr "Uşbu obyekt nomini belgilaş:"
+
+#: modes/popup/objectchooserpopup.cc:70 modes/popup/popup.cc:78
+#, kde-format
+msgid "%1 Object"
+msgid_plural "%1 Objects"
+msgstr[0] "%1 ta obyekt"
+msgstr[1] "%1 ta obyekt"
+
+#: modes/popup/popup.cc:71
+#, kde-format
+msgid "Kig Document"
+msgstr "Kig hujjati"
+
+#: modes/popup/popup.cc:114
+#, kde-format
+msgid "&Transform"
+msgstr "&Almaştiriş"
+
+#: modes/popup/popup.cc:115
+#, kde-format
+msgid "T&est"
+msgstr "&Sinov"
+
+#: modes/popup/popup.cc:116
+#, kde-format
+msgid "Const&ruct"
+msgstr "&Yasaş"
+
+#: modes/popup/popup.cc:117
+#, kde-format
+msgid "&Start"
+msgstr "&Boşlaş"
+
+#: modes/popup/popup.cc:118
+#, kde-format
+msgid "Add Te&xt Label"
+msgstr "&Matn yorliğini qöşiş"
+
+#: modes/popup/popup.cc:119
+#, kde-format
+msgid "Set Co&lor"
+msgstr "&Rangni belgilaş"
+
+#: modes/popup/popup.cc:120
+#, kde-format
+msgid "Set &Pen Width"
+msgstr "&Qalam qalinligini belgilaş"
+
+#: modes/popup/popup.cc:121
+#, kde-format
+msgid "Set St&yle"
+msgstr "&Uslubni belgilaş"
+
+#: modes/popup/popup.cc:123
+#, kde-format
+msgid "Set Coordinate S&ystem"
+msgstr "Koordinata &tizimini belgilaş"
+
+#: modes/popup/popup.cc:209 modes/popup/popup.cc:218 modes/popup/popup.cc:227
+#, kde-format
+msgctxt "More menu items"
+msgid "More..."
+msgstr "Batafsil..."
+
+#: modes/popup/scriptactionsprovider.cc:58
+#, kde-format
+msgid "Edit Script..."
+msgstr "Skriptni tahrirlaş..."
+
+#: modes/textlabelwizard.cc:31
+#, kde-format
+msgid "Enter Label Text"
+msgstr "Yorliq matnini kiriting"
+
+#: modes/textlabelwizard.cc:40
+#, kde-format
+msgid ""
+"Enter the text for your label here and press \"Next\".\n"
+"If you want to show variable parts, then put %1, %2, ... at the appropriate pl"
+"aces (e.g. \"This segment is %1 units long.\")."
+msgstr ""
+"Bu yerga yorliğingiz uçun matn kiriting va «Keyingi» tugmasini bosing.\n"
+"Agar özgaruvçan qismlarni körsatmoqçi bölsangiz, tegişli joylarga %1, %2, ... ni qöying (masalan, «Uşbu kesma %1 birlik uzunlikda.»)."
+
+#: modes/textlabelwizard.cc:52
+#, kde-format
+msgid "Show text in a frame"
+msgstr "Matnni ramkada körsatiş"
+
+#: modes/textlabelwizard.cc:76 scripting/newscriptwizard.cc:49
+#, kde-format
+msgid "Select Arguments"
+msgstr "Argumentlarni tanlang"
+
+#: modes/textlabelwizard.cc:85
+#, kde-format
+msgid ""
+"Now select the argument(s) you need.  For every argument, click on it, select "
+"an object and a property in the Kig window, and click finish when you are done"
+"..."
+msgstr "Endi kerakli argument(lar)ni tanlang. Har bir argument uçun uning ustiga bosing, Kig oynasida obyekt va xususiyatni tanlang va tugatganingizda «Yakunlaş» ni bosing..."
+
+#: modes/textlabelwizard.cc:106
+#, kde-format
+msgctxt "@title:window"
+msgid "Construct Label"
+msgstr "Yorliq yasaş"
+
+#: modes/typesdialog.cpp:133
+#, kde-format
+msgid "Macro"
+msgstr "Makro"
+
+#: modes/typesdialog.cpp:301
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#: modes/typesdialog.cpp:307
+#, kde-format
+msgid "Description"
+msgstr "Tavsif"
+
+#: modes/typesdialog.cpp:331
+#, kde-format
+msgctxt "@title:window"
+msgid "Manage Types"
+msgstr "Turlarni boşqariş"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonEdit)
+#: modes/typesdialog.cpp:368 modes/typeswidget.ui:102
+#, kde-format
+msgid "&Edit..."
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonExport)
+#: modes/typesdialog.cpp:371 modes/typeswidget.ui:154
+#, kde-format
+msgid "E&xport..."
+msgstr "&Eksport qiliş..."
+
+#: modes/typesdialog.cpp:425
+#, kde-format
+msgid "Are you sure you want to delete this type?"
+msgid_plural "Are you sure you want to delete these %1 types?"
+msgstr[0] "Uşbu turni haqiqatan ham öçirmoqçimisiz?"
+msgstr[1] "Uşbu %1 ta turni haqiqatan ham öçirmoqçimisiz?"
+
+#: modes/typesdialog.cpp:427
+#, kde-format
+msgid "Are You Sure?"
+msgstr "Işonçingiz komilmi?"
+
+#: modes/typesdialog.cpp:453
+#, kde-format
+msgid "Export Types"
+msgstr "Turlarni eksport qiliş"
+
+#: modes/typesdialog.cpp:455
+#, kde-format
+msgid "Kig Types Files (*.kigt);;All Files (*)"
+msgstr "Kig turlari fayllari (*.kigt);;Barça fayllar (*)"
+
+#: modes/typesdialog.cpp:475
+#, kde-format
+msgid "Kig Types Files (*.kigt)"
+msgstr "Kig turlari fayllari (*.kigt)"
+
+#: modes/typesdialog.cpp:477
+#, kde-format
+msgid "Geogebra Tool Files (*.ggt)"
+msgstr "Geogebra vosita fayllari (*.ggt)"
+
+#: modes/typesdialog.cpp:479
+#, kde-format
+msgid "All Files (*)"
+msgstr "Barça fayllar (*)"
+
+#: modes/typesdialog.cpp:481
+#, kde-format
+msgid "Import Types"
+msgstr "Turlarni import qiliş"
+
+#: modes/typesdialog.cpp:514
+#, kde-format
+msgid ""
+"There is more than one type selected. You can only edit one type at a time. Pl"
+"ease select only the type you want to edit and try again."
+msgstr "Bittadan ortiq tur tanlangan. Bir vaqtning özida faqat bitta turni tahrirlaşingiz mumkin. Iltimos, faqat tahrirlamoqçi bölgan turni tanlang va qayta urinib köring."
+
+#: modes/typesdialog.cpp:517
+#, kde-format
+msgid "More Than One Type Selected"
+msgstr "Bittadan ortiq tur tanlangan"
+
+#. i18n: ectx: property (toolTip), widget (QTreeView, typeList)
+#: modes/typeswidget.ui:37
+#, kde-format
+msgid "Select types here..."
+msgstr "Turlarni şu yerda tanlang..."
+
+#. i18n: ectx: property (whatsThis), widget (QTreeView, typeList)
+#: modes/typeswidget.ui:40
+#, kde-format
+msgid ""
+"This is a list of the current macro types... You can select, edit, delete, exp"
+"ort and import them..."
+msgstr "Bu joriy makro turlarining röyxati... Ularni tanlaşingiz, tahrirlaşingiz, öçirişingiz, eksport va import qilişingiz mumkin..."
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, buttonEdit)
+#: modes/typeswidget.ui:99
+#, kde-format
+msgid "Edit the selected type."
+msgstr "Tanlangan turni tahrirlaş."
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, buttonRemove)
+#: modes/typeswidget.ui:109
+#, kde-format
+msgid "Delete all the selected types in the list."
+msgstr "Röyxatdagi barça tanlangan turlarni öçiriş."
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, buttonExport)
+#: modes/typeswidget.ui:151
+#, kde-format
+msgid "Export all the selected types to a file."
+msgstr "Barça tanlangan turlarni faylga eksport qiliş."
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, buttonImport)
+#: modes/typeswidget.ui:161
+#, kde-format
+msgid "Import macros that are contained in one or more files."
+msgstr "Bir yoki bir neçta faylda saqlangan makrolarni import qiliş."
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonImport)
+#: modes/typeswidget.ui:164
+#, kde-format
+msgid "&Import..."
+msgstr "&Import qiliş..."
+
+#: objects/angle_type.cc:25
+msgid "Construct an angle through this point"
+msgstr "Uşbu nuqta orqali burçak yasaş"
+
+#: objects/angle_type.cc:28
+msgid ""
+"Select a point that the first half-line of the angle should go through..."
+msgstr "Burçakning birinçi nuri ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/angle_type.cc:29
+msgid "Construct an angle at this point"
+msgstr "Uşbu nuqtada burçak yasaş"
+
+#: objects/angle_type.cc:29
+msgid "Select the point to construct the angle in..."
+msgstr "Burçakni yasaş uçun nuqtani tanlang..."
+
+#: objects/angle_type.cc:30
+msgid ""
+"Select a point that the second half-line of the angle should go through..."
+msgstr "Burçakning ikkinçi nuri ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/angle_type.cc:89
+#, kde-format
+msgid "Set Si&ze"
+msgstr "&Ölçamini belgilaş"
+
+#: objects/angle_type.cc:90
+#, kde-format
+msgid "Toggle &Right Angle Mark"
+msgstr "&Töğri burçak belgisini almaştiriş"
+
+#: objects/angle_type.cc:132
+#, kde-format
+msgid "Resize Angle"
+msgstr "Burçak ölçamini özgartiriş"
+
+#: objects/arc_type.cc:32
+msgid "Construct an arc starting at this point"
+msgstr "Uşbu nuqtadan boşlanadigan yoy yasaş"
+
+#: objects/arc_type.cc:35 objects/arc_type.cc:148
+msgid "Select the start point of the new arc..."
+msgstr "Yangi yoyning boşlanğiç nuqtasini tanlang..."
+
+#: objects/arc_type.cc:36
+msgid "Construct an arc through this point"
+msgstr "Uşbu nuqta orqali yoy yasaş"
+
+#: objects/arc_type.cc:36
+msgid "Select a point for the new arc to go through..."
+msgstr "Yangi yoy ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/arc_type.cc:37
+msgid "Construct an arc ending at this point"
+msgstr "Uşbu nuqtada tugaydigan yoy yasaş"
+
+#: objects/arc_type.cc:37
+msgid "Select the end point of the new arc..."
+msgstr "Yangi yoyning oxirgi nuqtasini tanlang..."
+
+#: objects/arc_type.cc:147
+msgid "Construct an arc with this center"
+msgstr "Uşbu markazli yoy yasaş"
+
+#: objects/arc_type.cc:147
+msgid "Select the center of the new arc..."
+msgstr "Yangi yoyning markazini tanlang..."
+
+#: objects/arc_type.cc:149
+msgid "Construct an arc with this angle"
+msgstr "Uşbu burçakli yoy yasaş"
+
+#: objects/arc_type.cc:149
+msgid "Select the angle of the new arc..."
+msgstr "Yangi yoyning burçagini tanlang..."
+
+#: objects/arc_type.cc:203
+msgid "Construct a conic arc starting at this point"
+msgstr "Uşbu nuqtadan boşlanadigan konus yoyini yasaş"
+
+#: objects/arc_type.cc:204
+msgid "Select the start point of the new conic arc..."
+msgstr "Yangi konus yoyining boşlanğiç nuqtasini tanlang..."
+
+#: objects/arc_type.cc:205
+msgid "Construct a conic arc through this point"
+msgstr "Uşbu nuqta orqali konus yoyini yasaş"
+
+#: objects/arc_type.cc:206
+msgid "Select a point for the new conic arc to go through..."
+msgstr "Yangi konus yoyi ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/arc_type.cc:207
+msgid "Construct a conic arc ending at this point"
+msgstr "Uşbu nuqtada tugaydigan konus yoyini yasaş"
+
+#: objects/arc_type.cc:208
+msgid "Select the end point of the new conic arc..."
+msgstr "Yangi konus yoyining oxirgi nuqtasini tanlang..."
+
+#: objects/arc_type.cc:211
+msgid "Construct an conic arc with this center"
+msgstr "Uşbu markazli konus yoyini yasaş"
+
+#: objects/arc_type.cc:211
+msgid "Select the center of the new conic arc..."
+msgstr "Yangi konus yoyining markazini tanlang..."
+
+#: objects/bezier_imp.cc:119 objects/bezier_imp.cc:408
+msgid "Number of control points"
+msgstr "Tayanç nuqtalari soni"
+
+#: objects/bezier_imp.cc:120 objects/bezier_imp.cc:409
+msgid "Control polygon"
+msgstr "Tayanç köpburçagi"
+
+#: objects/bezier_imp.cc:121 objects/bezier_imp.cc:410
+#: objects/circle_imp.cc:138 objects/conic_imp.cc:77 objects/cubic_imp.cc:284
+#: objects/locus_imp.cc:93
+msgid "Cartesian Equation"
+msgstr "Dekart tenglamasi"
+
+#: objects/bezier_imp.cc:201 objects/polygon_imp.cc:318
+msgid "Bézier Curve"
+msgstr "Bezye egri çiziği"
+
+#: objects/bezier_imp.cc:202
+msgid "Select this Bézier Curve"
+msgstr "Uşbu Bezye egri çiziğini tanlaş"
+
+#: objects/bezier_imp.cc:203
+#, kde-format
+msgid "Select Bézier Curve %1"
+msgstr "%1 Bezye egri çiziğini tanlaş"
+
+#: objects/bezier_imp.cc:204
+msgid "Remove a Bézier Curve"
+msgstr "Bezye egri çiziğini olib taşlaş"
+
+#: objects/bezier_imp.cc:205
+msgid "Add a Bézier Curve"
+msgstr "Bezye egri çiziği qöşiş"
+
+#: objects/bezier_imp.cc:206
+msgid "Move a Bézier Curve"
+msgstr "Bezye egri çiziğini köçiriş"
+
+#: objects/bezier_imp.cc:207
+msgid "Attach to this Bézier Curve"
+msgstr "Uşbu Bezye egri çiziğiga biriktiriş"
+
+#: objects/bezier_imp.cc:208
+msgid "Show a Bézier Curve"
+msgstr "Bezye egri çiziğini körsatiş"
+
+#: objects/bezier_imp.cc:209
+msgid "Hide a Bézier Curve"
+msgstr "Bezye egri çiziğini yaşiriş"
+
+#: objects/bezier_imp.cc:218
+msgid "Bézier Quadratic"
+msgstr "Kvadratik Bezye"
+
+#: objects/bezier_imp.cc:219
+msgid "Select this Bézier Quadratic"
+msgstr "Uşbu kvadratik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:220
+#, kde-format
+msgid "Select Bézier Quadratic %1"
+msgstr "%1 kvadratik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:221
+msgid "Remove a Bézier Quadratic"
+msgstr "Kvadratik Bezyeni olib taşlaş"
+
+#: objects/bezier_imp.cc:222
+msgid "Add a Bézier Quadratic"
+msgstr "Kvadratik Bezye qöşiş"
+
+#: objects/bezier_imp.cc:223
+msgid "Move a Bézier Quadratic"
+msgstr "Kvadratik Bezyeni köçiriş"
+
+#: objects/bezier_imp.cc:224
+msgid "Attach to this Bézier Quadratic"
+msgstr "Uşbu kvadratik Bezyega biriktiriş"
+
+#: objects/bezier_imp.cc:225
+msgid "Show a Bézier Quadratic"
+msgstr "Kvadratik Bezyeni körsatiş"
+
+#: objects/bezier_imp.cc:226
+msgid "Hide a Bézier Quadratic"
+msgstr "Kvadratik Bezyeni yaşiriş"
+
+#: objects/bezier_imp.cc:235
+msgid "Bézier Cubic"
+msgstr "Kubik Bezye"
+
+#: objects/bezier_imp.cc:236
+msgid "Select this Bézier Cubic"
+msgstr "Uşbu kubik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:237
+#, kde-format
+msgid "Select Bézier Cubic %1"
+msgstr "%1 kubik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:238
+msgid "Remove a Bézier Cubic"
+msgstr "Kubik Bezyeni olib taşlaş"
+
+#: objects/bezier_imp.cc:239
+msgid "Add a Bézier Cubic"
+msgstr "Kubik Bezye qöşiş"
+
+#: objects/bezier_imp.cc:240
+msgid "Move a Bézier Cubic"
+msgstr "Kubik Bezyeni köçiriş"
+
+#: objects/bezier_imp.cc:241
+msgid "Attach to this Bézier Cubic"
+msgstr "Uşbu kubik Bezyega biriktiriş"
+
+#: objects/bezier_imp.cc:242
+msgid "Show a Bézier Cubic"
+msgstr "Kubik Bezyeni körsatiş"
+
+#: objects/bezier_imp.cc:243
+msgid "Hide a Bézier Cubic"
+msgstr "Kubik Bezyeni yaşiriş"
+
+#: objects/bezier_imp.cc:490
+msgid "Rational Bézier Curve"
+msgstr "Ratsional Bezye egri çiziği"
+
+#: objects/bezier_imp.cc:491
+msgid "Select this Rational Bézier Curve"
+msgstr "Uşbu ratsional Bezye egri çiziğini tanlaş"
+
+#: objects/bezier_imp.cc:492
+#, kde-format
+msgid "Select Rational Bézier Curve %1"
+msgstr "%1 ratsional Bezye egri çiziğini tanlaş"
+
+#: objects/bezier_imp.cc:493
+msgid "Remove a Rational Bézier Curve"
+msgstr "Ratsional Bezye egri çiziğini olib taşlaş"
+
+#: objects/bezier_imp.cc:494
+msgid "Add a Rational Bézier Curve"
+msgstr "Ratsional Bezye egri çiziği qöşiş"
+
+#: objects/bezier_imp.cc:495
+msgid "Move a Rational Bézier Curve"
+msgstr "Ratsional Bezye egri çiziğini köçiriş"
+
+#: objects/bezier_imp.cc:496
+msgid "Attach to this Rational Bézier Curve"
+msgstr "Uşbu ratsional Bezye egri çiziğiga biriktiriş"
+
+#: objects/bezier_imp.cc:497
+msgid "Show a Rational Bézier Curve"
+msgstr "Ratsional Bezye egri çiziğini körsatiş"
+
+#: objects/bezier_imp.cc:498
+msgid "Hide a Rational Bézier Curve"
+msgstr "Ratsional Bezye egri çiziğini yaşiriş"
+
+#: objects/bezier_imp.cc:507
+msgid "Rational Bézier Quadratic"
+msgstr "Ratsional kvadratik Bezye"
+
+#: objects/bezier_imp.cc:508
+msgid "Select this Rational Bézier Quadratic"
+msgstr "Uşbu ratsional kvadratik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:509
+#, kde-format
+msgid "Select Rational Bézier Quadratic %1"
+msgstr "%1 ratsional kvadratik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:510
+msgid "Remove a Rational Bézier Quadratic"
+msgstr "Ratsional kvadratik Bezyeni olib taşlaş"
+
+#: objects/bezier_imp.cc:511
+msgid "Add a Rational Bézier Quadratic"
+msgstr "Ratsional kvadratik Bezye qöşiş"
+
+#: objects/bezier_imp.cc:512
+msgid "Move a Rational Bézier Quadratic"
+msgstr "Ratsional kvadratik Bezyeni köçiriş"
+
+#: objects/bezier_imp.cc:513
+msgid "Attach to this Rational Bézier Quadratic"
+msgstr "Uşbu ratsional kvadratik Bezyega biriktiriş"
+
+#: objects/bezier_imp.cc:514
+msgid "Show a Rational Bézier Quadratic"
+msgstr "Ratsional kvadratik Bezyeni körsatiş"
+
+#: objects/bezier_imp.cc:515
+msgid "Hide a Rational Bézier Quadratic"
+msgstr "Ratsional kvadratik Bezyeni yaşiriş"
+
+#: objects/bezier_imp.cc:524
+msgid "Rational Bézier Cubic"
+msgstr "Ratsional kubik Bezye"
+
+#: objects/bezier_imp.cc:525
+msgid "Select this Rational Bézier Cubic"
+msgstr "Uşbu ratsional kubik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:526
+#, kde-format
+msgid "Select Rational Bézier Cubic %1"
+msgstr "%1 ratsional kubik Bezyeni tanlaş"
+
+#: objects/bezier_imp.cc:527
+msgid "Remove a Rational Bézier Cubic"
+msgstr "Ratsional kubik Bezyeni olib taşlaş"
+
+#: objects/bezier_imp.cc:528
+msgid "Add a Rational Bézier Cubic"
+msgstr "Ratsional kubik Bezye qöşiş"
+
+#: objects/bezier_imp.cc:529
+msgid "Move a Rational Bézier Cubic"
+msgstr "Ratsional kubik Bezyeni köçiriş"
+
+#: objects/bezier_imp.cc:530
+msgid "Attach to this Rational Bézier Cubic"
+msgstr "Uşbu ratsional kubik Bezyega biriktiriş"
+
+#: objects/bezier_imp.cc:531
+msgid "Show a Rational Bézier Cubic"
+msgstr "Ratsional kubik Bezyeni körsatiş"
+
+#: objects/bezier_imp.cc:532
+msgid "Hide a Rational Bézier Cubic"
+msgstr "Ratsional kubik Bezyeni yaşiriş"
+
+#: objects/bezier_type.cc:26
+msgid "Construct a quadratic Bézier curve with this control point"
+msgstr "Uşbu tayanç nuqtasi bilan kvadratik Bezye egri çiziğini yasaş"
+
+#: objects/bezier_type.cc:27
+msgid ""
+"Select a point to be a control point of the new quadratic Bézier curve..."
+msgstr "Yangi kvadratik Bezye egri çiziğining tayanç nuqtasi böladigan nuqtani tanlang..."
+
+#: objects/bezier_type.cc:121
+msgid "Construct a cubic Bézier curve with this control point"
+msgstr "Uşbu tayanç nuqtasi bilan kubik Bezye egri çiziğini yasaş"
+
+#: objects/bezier_type.cc:122
+msgid "Select a point to be a control point of the new cubic Bézier curve..."
+msgstr "Yangi kubik Bezye egri çiziğining tayanç nuqtasi böladigan nuqtani tanlang..."
+
+#: objects/bezier_type.cc:328
+msgid "Construct a quadratic rational Bézier curve with this control point"
+msgstr "Uşbu tayanç nuqtasi bilan kvadratik ratsional Bezye egri çiziğini yasaş"
+
+#: objects/bezier_type.cc:329 objects/bezier_type.cc:434
+msgid ""
+"Select three points and three numeric values as weights to construct rational "
+"Bézier curve..."
+msgstr "Ratsional Bezye egri çiziğini yasaş uçun vaznlar sifatida uçta nuqta va uçta sonli qiymatni tanlang..."
+
+#: objects/bezier_type.cc:330 objects/bezier_type.cc:435
+msgid "Select this value as weight"
+msgstr "Uşbu qiymatni vazn sifatida tanlaş"
+
+#: objects/bezier_type.cc:433
+msgid "Construct a cubic rational Bézier curve with this control point"
+msgstr "Uşbu tayanç nuqtasi bilan kubik ratsional Bezye egri çiziğini yasaş"
+
+#: objects/bogus_imp.cc:215
+msgid "string"
+msgstr "satr"
+
+#: objects/bogus_imp.cc:291
+msgid "double"
+msgstr "double"
+
+#: objects/bogus_imp.cc:307
+msgid "int"
+msgstr "int"
+
+#: objects/bogus_imp.cc:387
+msgid "Test Result"
+msgstr "Tekşiruv natijasi"
+
+#: objects/centerofcurvature_type.cc:22 objects/tangent_type.cc:22
+#, kde-format
+msgid "Select the curve..."
+msgstr "Egri çiziqni tanlang..."
+
+#: objects/centerofcurvature_type.cc:23
+msgid "Select a point on the curve..."
+msgstr "Egri çiziqdagi nuqtani tanlang..."
+
+#: objects/circle_imp.cc:133 objects/polygon_imp.cc:290
+#: objects/polygon_imp.cc:304
+msgid "Surface"
+msgstr "Yuzasi"
+
+#: objects/circle_imp.cc:134
+msgid "Circumference"
+msgstr "Aylana uzunligi"
+
+#: objects/circle_imp.cc:135 objects/other_imp.cc:392
+msgid "Radius"
+msgstr "Radius"
+
+#: objects/circle_imp.cc:136 objects/conic_imp.cc:74 objects/other_imp.cc:391
+msgid "Center"
+msgstr "Markazda"
+
+#: objects/circle_imp.cc:137
+msgid "Expanded Cartesian Equation"
+msgstr "Yoyilgan Dekart tenglamasi"
+
+#: objects/circle_imp.cc:139 objects/conic_imp.cc:78
+msgid "Polar Equation"
+msgstr "Qutb tenglamasi"
+
+#: objects/circle_imp.cc:233
+#, kde-format
+msgid "rho = %1   [centered at %2]"
+msgstr "rho = %1   [markazi %2 da]"
+
+#: objects/circle_imp.cc:337
+msgid "circle"
+msgstr "aylana"
+
+#: objects/circle_imp.cc:338
+msgid "Select this circle"
+msgstr "Uşbu aylanani tanlaş"
+
+#: objects/circle_imp.cc:339
+#, kde-format
+msgid "Select circle %1"
+msgstr "%1 aylanani tanlaş"
+
+#: objects/circle_imp.cc:340
+msgid "Remove a Circle"
+msgstr "Aylanani olib taşlaş"
+
+#: objects/circle_imp.cc:341
+msgid "Add a Circle"
+msgstr "Aylana qöşiş"
+
+#: objects/circle_imp.cc:342
+msgid "Move a Circle"
+msgstr "Aylanani köçiriş"
+
+#: objects/circle_imp.cc:343
+msgid "Attach to this circle"
+msgstr "Uşbu aylanaga biriktiriş"
+
+#: objects/circle_imp.cc:344
+msgid "Show a Circle"
+msgstr "Aylanani körsatiş"
+
+#: objects/circle_imp.cc:345
+msgid "Hide a Circle"
+msgstr "Aylanani yaşiriş"
+
+#: objects/circle_type.cc:18
+msgid "Construct a circle through this point"
+msgstr "Uşbu nuqta orqali aylana yasaş"
+
+#: objects/circle_type.cc:20
+#, kde-format
+msgid "Construct a circle with this center"
+msgstr "Uşbu markazli aylana yasaş"
+
+#: objects/circle_type.cc:23 objects/circle_type.cc:177
+#, kde-format
+msgid "Select the center of the new circle..."
+msgstr "Yangi aylananing markazini tanlang..."
+
+#: objects/circle_type.cc:24 objects/circle_type.cc:49
+#: objects/circle_type.cc:50 objects/circle_type.cc:51
+msgid "Select a point for the new circle to go through..."
+msgstr "Yangi aylana ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/circle_type.cc:178
+msgid "With this radius"
+msgstr "Uşbu radius bilan"
+
+#: objects/circle_type.cc:178
+msgid "Select the length of the radius..."
+msgstr "Radius uzunligini tanlang..."
+
+#: objects/conic_imp.cc:73
+msgid "Conic Type"
+msgstr "Konus turi"
+
+#: objects/conic_imp.cc:75
+msgid "First Focus"
+msgstr "Birinçi fokus"
+
+#: objects/conic_imp.cc:76
+msgid "Second Focus"
+msgstr "Ikkinçi fokus"
+
+#: objects/conic_imp.cc:202
+#, kde-format
+msgid "Ellipse"
+msgstr "Ellips"
+
+#: objects/conic_imp.cc:204
+#, kde-format
+msgid "Hyperbola"
+msgstr "Giperbola"
+
+#: objects/conic_imp.cc:206
+#, kde-format
+msgid "Parabola"
+msgstr "Parabola"
+
+#: objects/conic_imp.cc:255
+#, kde-format
+msgid "rho"
+msgstr "rho"
+
+#: objects/conic_imp.cc:263
+#, kde-format
+msgid "cos theta"
+msgstr "cos theta"
+
+#: objects/conic_imp.cc:264
+#, kde-format
+msgid "sin theta"
+msgstr "sin theta"
+
+#: objects/conic_imp.cc:266
+#, kde-format
+msgid "[centered at %1]"
+msgstr "[markazi %1 da]"
+
+#: objects/conic_imp.cc:378
+msgid "conic"
+msgstr "konus"
+
+#: objects/conic_imp.cc:379
+msgid "Select this conic"
+msgstr "Uşbu konusni tanlaş"
+
+#: objects/conic_imp.cc:380
+#, kde-format
+msgid "Select conic %1"
+msgstr "%1 konusni tanlaş"
+
+#: objects/conic_imp.cc:381
+msgid "Remove a Conic"
+msgstr "Konusni olib taşlaş"
+
+#: objects/conic_imp.cc:382
+msgid "Add a Conic"
+msgstr "Konus qöşiş"
+
+#: objects/conic_imp.cc:383
+msgid "Move a Conic"
+msgstr "Konusni köçiriş"
+
+#: objects/conic_imp.cc:384
+msgid "Attach to this conic"
+msgstr "Uşbu konusga biriktiriş"
+
+#: objects/conic_imp.cc:385
+msgid "Show a Conic"
+msgstr "Konusni körsatiş"
+
+#: objects/conic_imp.cc:386
+msgid "Hide a Conic"
+msgstr "Konusni yaşiriş"
+
+#: objects/conic_imp.cc:524
+msgid "Supporting Conic"
+msgstr "Tayanç konus"
+
+#: objects/conic_imp.cc:525 objects/line_imp.cc:117 objects/other_imp.cc:399
+msgid "First End Point"
+msgstr "Birinçi oxirgi nuqta"
+
+#: objects/conic_imp.cc:526 objects/line_imp.cc:118 objects/other_imp.cc:400
+msgid "Second End Point"
+msgstr "Ikkinçi oxirgi nuqta"
+
+#: objects/conic_imp.cc:603
+msgid "conic arc"
+msgstr "konus yoyi"
+
+#: objects/conic_imp.cc:604
+msgid "Select this conic arc"
+msgstr "Uşbu konus yoyini tanlaş"
+
+#: objects/conic_imp.cc:605
+#, kde-format
+msgid "Select conic arc %1"
+msgstr "%1 konus yoyini tanlaş"
+
+#: objects/conic_imp.cc:606
+msgid "Remove a Conic Arc"
+msgstr "Konus yoyini olib taşlaş"
+
+#: objects/conic_imp.cc:607
+msgid "Add a Conic Arc"
+msgstr "Konus yoyi qöşiş"
+
+#: objects/conic_imp.cc:608
+msgid "Move a Conic Arc"
+msgstr "Konus yoyini köçiriş"
+
+#: objects/conic_imp.cc:609
+msgid "Attach to this conic arc"
+msgstr "Uşbu konus yoyiga biriktiriş"
+
+#: objects/conic_imp.cc:610
+msgid "Show a Conic Arc"
+msgstr "Konus yoyini körsatiş"
+
+#: objects/conic_imp.cc:611
+msgid "Hide a Conic Arc"
+msgstr "Konus yoyini yaşiriş"
+
+#: objects/conic_types.cc:18 objects/conic_types.cc:63
+#: objects/conic_types.cc:181
+msgid "Construct a conic through this point"
+msgstr "Uşbu nuqta orqali konus yasaş"
+
+#: objects/conic_types.cc:21 objects/conic_types.cc:22
+#: objects/conic_types.cc:23 objects/conic_types.cc:24
+#: objects/conic_types.cc:25 objects/conic_types.cc:63
+#: objects/conic_types.cc:181
+msgid "Select a point for the new conic to go through..."
+msgstr "Yangi konus ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/conic_types.cc:61 objects/conic_types.cc:62
+msgid "Construct a conic with this asymptote"
+msgstr "Uşbu asimptotali konus yasaş"
+
+#: objects/conic_types.cc:61
+msgid "Select the first asymptote of the new conic..."
+msgstr "Yangi konusning birinçi asimptotasini tanlang..."
+
+#: objects/conic_types.cc:62
+msgid "Select the second asymptote of the new conic..."
+msgstr "Yangi konusning ikkinçi asimptotasini tanlang..."
+
+#: objects/conic_types.cc:114
+msgid "Construct an ellipse with this focus"
+msgstr "Uşbu fokusli ellips yasaş"
+
+#: objects/conic_types.cc:117
+msgid "Select the first focus of the new ellipse..."
+msgstr "Yangi ellipsning birinçi fokusini tanlang..."
+
+#: objects/conic_types.cc:118
+msgid "Select the second focus of the new ellipse..."
+msgstr "Yangi ellipsning ikkinçi fokusini tanlang..."
+
+#: objects/conic_types.cc:119
+msgid "Construct an ellipse through this point"
+msgstr "Uşbu nuqta orqali ellips yasaş"
+
+#: objects/conic_types.cc:119
+msgid "Select a point for the new ellipse to go through..."
+msgstr "Yangi ellips ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/conic_types.cc:143
+msgid "Construct a hyperbola with this focus"
+msgstr "Uşbu fokusli giperbola yasaş"
+
+#: objects/conic_types.cc:146
+msgid "Select the first focus of the new hyperbola..."
+msgstr "Yangi giperbolaning birinçi fokusini tanlang..."
+
+#: objects/conic_types.cc:147
+msgid "Select the second focus of the new hyperbola..."
+msgstr "Yangi giperbolaning ikkinçi fokusini tanlang..."
+
+#: objects/conic_types.cc:148 objects/conic_types.cc:375
+msgid "Construct a hyperbola through this point"
+msgstr "Uşbu nuqta orqali giperbola yasaş"
+
+#: objects/conic_types.cc:148 objects/conic_types.cc:378
+#: objects/conic_types.cc:379 objects/conic_types.cc:380
+#: objects/conic_types.cc:381
+msgid "Select a point for the new hyperbola to go through..."
+msgstr "Yangi giperbola ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/conic_types.cc:179
+msgid "Construct a conic with this line as directrix"
+msgstr "Uşbu töğri çiziq direktrisali konus yasaş"
+
+#: objects/conic_types.cc:179
+msgid "Select the directrix of the new conic..."
+msgstr "Yangi konusning direktrisasini tanlang..."
+
+#: objects/conic_types.cc:180
+msgid "Construct a conic with this point as focus"
+msgstr "Uşbu nuqta fokusli konus yasaş"
+
+#: objects/conic_types.cc:180
+msgid "Select the focus of the new conic..."
+msgstr "Yangi konusning fokusini tanlang..."
+
+#: objects/conic_types.cc:216
+msgid "Construct a parabola through this point"
+msgstr "Uşbu nuqta orqali parabola yasaş"
+
+#: objects/conic_types.cc:219 objects/conic_types.cc:220
+#: objects/conic_types.cc:221
+msgid "Select a point for the new parabola to go through..."
+msgstr "Yangi parabola ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/conic_types.cc:257
+msgid "Construct a polar point wrt. this conic"
+msgstr "Uşbu konusga nisbatan qutb nuqtasini yasaş"
+
+#: objects/conic_types.cc:258 objects/conic_types.cc:298
+msgid "Select the conic wrt. which you want to construct a polar point..."
+msgstr "Qutb nuqtasini yasamoqçi bölgan konusingizni tanlang..."
+
+#: objects/conic_types.cc:261
+msgid "Construct the polar point of this line"
+msgstr "Uşbu töğri çiziqning qutb nuqtasini yasaş"
+
+#: objects/conic_types.cc:262 objects/conic_types.cc:302
+msgid "Select the line of which you want to construct the polar point..."
+msgstr "Qutb nuqtasini yasamoqçi bölgan töğri çiziqni tanlang..."
+
+#: objects/conic_types.cc:297
+msgid "Construct a polar line wrt. this conic"
+msgstr "Uşbu konusga nisbatan qutb çiziğini yasaş"
+
+#: objects/conic_types.cc:301
+msgid "Construct the polar line of this point"
+msgstr "Uşbu nuqtaning qutb çiziğini yasaş"
+
+#: objects/conic_types.cc:338
+msgid "Construct the directrix of this conic"
+msgstr "Uşbu konusning direktrisasini yasaş"
+
+#: objects/conic_types.cc:339
+msgid "Select the conic of which you want to construct the directrix..."
+msgstr "Direktrisasini yasamoqçi bölgan konusni tanlang..."
+
+#: objects/conic_types.cc:417
+msgid "Construct a parabola with this directrix"
+msgstr "Uşbu direktrisali parabola yasaş"
+
+#: objects/conic_types.cc:417
+msgid "Select the directrix of the new parabola..."
+msgstr "Yangi parabolaning direktrisasini tanlang..."
+
+#: objects/conic_types.cc:418
+msgid "Construct a parabola with this focus"
+msgstr "Uşbu fokusli parabola yasaş"
+
+#: objects/conic_types.cc:418
+msgid "Select the focus of the new parabola..."
+msgstr "Yangi parabolaning fokusini tanlang..."
+
+#: objects/conic_types.cc:453
+msgid "Construct the asymptotes of this conic"
+msgstr "Uşbu konusning asimptotalarini yasaş"
+
+#: objects/conic_types.cc:454
+msgid "Select the conic of which you want to construct the asymptotes..."
+msgstr "Asimptotalarini yasamoqçi bölgan konusni tanlang..."
+
+#: objects/conic_types.cc:489
+msgid "Construct the radical lines of this conic"
+msgstr "Uşbu konusning radikal çiziqlarini yasaş"
+
+#: objects/conic_types.cc:492
+msgid ""
+"Select the first of the two conics of which you want to construct the radical "
+"line..."
+msgstr "Radikal çiziğini yasamoqçi bölgan ikki konusdan birinçisini tanlang..."
+
+#: objects/conic_types.cc:493
+msgid ""
+"Select the other of the two conic of which you want to construct the radical l"
+"ine..."
+msgstr "Radikal çiziğini yasamoqçi bölgan ikki konusdan boşqasini tanlang..."
+
+#: objects/conic_types.cc:604
+#, kde-format
+msgid "Switch Radical Lines"
+msgstr "Radikal çiziqlarni almaştiriş"
+
+#: objects/conic_types.cc:619
+#, kde-format
+msgid "Switch Conic Radical Lines"
+msgstr "Konus radikal çiziqlarini almaştiriş"
+
+#: objects/cubic_imp.cc:346
+msgid "cubic curve"
+msgstr "kubik egri çiziq"
+
+#: objects/cubic_imp.cc:347
+msgid "Select this cubic curve"
+msgstr "Uşbu kubik egri çiziqni tanlaş"
+
+#: objects/cubic_imp.cc:348
+#, kde-format
+msgid "Select cubic curve %1"
+msgstr "%1 kubik egri çiziqni tanlaş"
+
+#: objects/cubic_imp.cc:349
+msgid "Remove a Cubic Curve"
+msgstr "Kubik egri çiziqni olib taşlaş"
+
+#: objects/cubic_imp.cc:350
+msgid "Add a Cubic Curve"
+msgstr "Kubik egri çiziq qöşiş"
+
+#: objects/cubic_imp.cc:351
+msgid "Move a Cubic Curve"
+msgstr "Kubik egri çiziqni köçiriş"
+
+#: objects/cubic_imp.cc:352
+msgid "Attach to this cubic curve"
+msgstr "Uşbu kubik egri çiziqqa biriktiriş"
+
+#: objects/cubic_imp.cc:353
+msgid "Show a Cubic Curve"
+msgstr "Kubik egri çiziqni körsatiş"
+
+#: objects/cubic_imp.cc:354
+msgid "Hide a Cubic Curve"
+msgstr "Kubik egri çiziqni yaşiriş"
+
+#: objects/cubic_type.cc:11
+msgid "Construct a cubic curve through this point"
+msgstr "Uşbu nuqta orqali kubik egri çiziq yasaş"
+
+#: objects/cubic_type.cc:12
+msgid "Select a point for the new cubic to go through..."
+msgstr "Yangi kubik ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/curve_imp.cc:18
+msgid "curve"
+msgstr "egri çiziq"
+
+#: objects/curve_imp.cc:19
+msgid "Select this curve"
+msgstr "Uşbu egri çiziqni tanlaş"
+
+#: objects/curve_imp.cc:20
+#, kde-format
+msgid "Select curve %1"
+msgstr "%1 egri çiziqni tanlaş"
+
+#: objects/curve_imp.cc:21
+msgid "Remove a Curve"
+msgstr "Egri çiziqni olib taşlaş"
+
+#: objects/curve_imp.cc:22
+msgid "Add a Curve"
+msgstr "Egri çiziq qöşiş"
+
+#: objects/curve_imp.cc:23
+msgid "Move a Curve"
+msgstr "Egri çiziqni köçiriş"
+
+#: objects/curve_imp.cc:24
+msgid "Attach to this curve"
+msgstr "Uşbu egri çiziqqa biriktiriş"
+
+#: objects/curve_imp.cc:25
+msgid "Show a Curve"
+msgstr "Egri çiziqni körsatiş"
+
+#: objects/curve_imp.cc:26
+msgid "Hide a Curve"
+msgstr "Egri çiziqni yaşiriş"
+
+#: objects/curve_imp.cc:344
+#, kde-format
+msgid "Possibly transcendental curve"
+msgstr "Ehtimol transsendent egri çiziq"
+
+#: objects/intersection_types.cc:152 objects/intersection_types.cc:153
+#: objects/intersection_types.cc:217
+msgid "Already computed intersection point"
+msgstr "Allaqaçon hisoblangan kesişuv nuqtasi"
+
+#: objects/intersection_types.cc:372
+msgid "Intersect with this cubic curve"
+msgstr "Uşbu kubik egri çiziq bilan kesiştiriş"
+
+#: objects/intersection_types.cc:526
+msgid "Intersect with this arc"
+msgstr "Uşbu yoy bilan kesiştiriş"
+
+#: objects/inversion_type.cc:19
+msgid "Invert with respect to this circle"
+msgstr "Uşbu aylanaga nisbatan inversiya qiliş"
+
+#: objects/inversion_type.cc:20
+msgid "Select the circle we want to invert against..."
+msgstr "Inversiya qilmoqçi bölgan aylanani tanlang..."
+
+#: objects/inversion_type.cc:23
+msgid "Compute the inversion of this object"
+msgstr "Uşbu obyektning inversiyasini hisoblaş"
+
+#: objects/inversion_type.cc:23
+msgid "Select the object to invert..."
+msgstr "Inversiya qilinadigan obyektni tanlang..."
+
+#: objects/inversion_type.cc:270
+msgid "Compute the inversion of this point"
+msgstr "Uşbu nuqtaning inversiyasini hisoblaş"
+
+#: objects/inversion_type.cc:270
+msgid "Select the point to invert..."
+msgstr "Inversiya qilinadigan nuqtani tanlang..."
+
+#: objects/inversion_type.cc:329
+msgid "Compute the inversion of this line"
+msgstr "Uşbu töğri çiziqning inversiyasini hisoblaş"
+
+#: objects/inversion_type.cc:329
+msgid "Select the line to invert..."
+msgstr "Inversiya qilinadigan töğri çiziqni tanlang..."
+
+#: objects/inversion_type.cc:381
+msgid "Compute the inversion of this segment"
+msgstr "Uşbu kesmaning inversiyasini hisoblaş"
+
+#: objects/inversion_type.cc:381
+msgid "Select the segment to invert..."
+msgstr "Inversiya qilinadigan kesmani tanlang..."
+
+#: objects/inversion_type.cc:469
+msgid "Compute the inversion of this circle"
+msgstr "Uşbu aylananing inversiyasini hisoblaş"
+
+#: objects/inversion_type.cc:469
+msgid "Select the circle to invert..."
+msgstr "Inversiya qilinadigan aylanani tanlang..."
+
+#: objects/inversion_type.cc:533
+msgid "Compute the inversion of this arc"
+msgstr "Uşbu yoyning inversiyasini hisoblaş"
+
+#: objects/inversion_type.cc:533
+msgid "Select the arc to invert..."
+msgstr "Inversiya qilinadigan yoyni tanlang..."
+
+#: objects/line_imp.cc:86
+msgid "Slope"
+msgstr "Qiyalik"
+
+#: objects/line_imp.cc:87
+msgid "Equation"
+msgstr "Tenglama"
+
+#: objects/line_imp.cc:113 objects/other_imp.cc:224 objects/polygon_imp.cc:317
+msgid "Length"
+msgstr "Uzunlik"
+
+#: objects/line_imp.cc:116 objects/line_imp.cc:193
+msgid "Support Line"
+msgstr "Tayanç töğri çiziq"
+
+#: objects/line_imp.cc:194
+msgid "End Point"
+msgstr "Oxirgi nuqta"
+
+#: objects/line_imp.cc:544 objects/line_imp.cc:560
+msgid "line"
+msgstr "satr"
+
+#: objects/line_imp.cc:545
+msgid "Select a Line"
+msgstr "Töğri çiziqni tanlang"
+
+#: objects/line_imp.cc:561
+msgid "Select this line"
+msgstr "Uşbu töğri çiziqni tanlaş"
+
+#: objects/line_imp.cc:562
+#, kde-format
+msgid "Select line %1"
+msgstr "%1 töğri çiziqni tanlaş"
+
+#: objects/line_imp.cc:563
+msgid "Remove a Line"
+msgstr "Töğri çiziqni olib taşlaş"
+
+#: objects/line_imp.cc:564
+msgid "Add a Line"
+msgstr "Töğri çiziq qöşiş"
+
+#: objects/line_imp.cc:565
+msgid "Move a Line"
+msgstr "Töğri çiziqni köçiriş"
+
+#: objects/line_imp.cc:566
+msgid "Attach to this line"
+msgstr "Uşbu töğri çiziqqa biriktiriş"
+
+#: objects/line_imp.cc:567
+msgid "Show a Line"
+msgstr "Töğri çiziqni körsatiş"
+
+#: objects/line_imp.cc:568
+msgid "Hide a Line"
+msgstr "Töğri çiziqni yaşiriş"
+
+#: objects/line_imp.cc:576
+msgid "segment"
+msgstr "kesma"
+
+#: objects/line_imp.cc:577
+msgid "Select this segment"
+msgstr "Uşbu kesmani tanlaş"
+
+#: objects/line_imp.cc:578
+#, kde-format
+msgid "Select segment %1"
+msgstr "%1 kesmani tanlaş"
+
+#: objects/line_imp.cc:579
+msgid "Remove a Segment"
+msgstr "Kesmani olib taşlaş"
+
+#: objects/line_imp.cc:580
+msgid "Add a Segment"
+msgstr "Kesma qöşiş"
+
+#: objects/line_imp.cc:581
+msgid "Move a Segment"
+msgstr "Kesmani köçiriş"
+
+#: objects/line_imp.cc:582
+msgid "Attach to this segment"
+msgstr "Uşbu kesmaga biriktiriş"
+
+#: objects/line_imp.cc:583
+msgid "Show a Segment"
+msgstr "Kesmani körsatiş"
+
+#: objects/line_imp.cc:584
+msgid "Hide a Segment"
+msgstr "Kesmani yaşiriş"
+
+#: objects/line_imp.cc:592
+msgid "half-line"
+msgstr "nur"
+
+#: objects/line_imp.cc:593
+msgid "Select this half-line"
+msgstr "Uşbu nurni tanlaş"
+
+#: objects/line_imp.cc:594
+#, kde-format
+msgid "Select half-line %1"
+msgstr "%1 nurni tanlaş"
+
+#: objects/line_imp.cc:595
+msgid "Remove a Half-Line"
+msgstr "Nurni olib taşlaş"
+
+#: objects/line_imp.cc:596
+msgid "Add a Half-Line"
+msgstr "Nur qöşiş"
+
+#: objects/line_imp.cc:597
+msgid "Move a Half-Line"
+msgstr "Nurni köçiriş"
+
+#: objects/line_imp.cc:598
+msgid "Attach to this half-line"
+msgstr "Uşbu nurga biriktiriş"
+
+#: objects/line_imp.cc:599
+msgid "Show a Half-Line"
+msgstr "Nurni körsatiş"
+
+#: objects/line_imp.cc:600
+msgid "Hide a Half-Line"
+msgstr "Nurni yaşiriş"
+
+#: objects/line_type.cc:22
+msgid "Construct a segment starting at this point"
+msgstr "Uşbu nuqtadan boşlanadigan kesma yasaş"
+
+#: objects/line_type.cc:22
+msgid "Select the start point of the new segment..."
+msgstr "Yangi kesmaning boşlanğiç nuqtasini tanlang..."
+
+#: objects/line_type.cc:23
+msgid "Construct a segment ending at this point"
+msgstr "Uşbu nuqtada tugaydigan kesma yasaş"
+
+#: objects/line_type.cc:23
+msgid "Select the end point of the new segment..."
+msgstr "Yangi kesmaning oxirgi nuqtasini tanlang..."
+
+#: objects/line_type.cc:47
+msgid "Construct a line through this point"
+msgstr "Uşbu nuqta orqali töğri çiziq yasaş"
+
+#: objects/line_type.cc:50
+msgid "Select a point for the line to go through..."
+msgstr "Töğri çiziq ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/line_type.cc:51
+msgid "Select another point for the line to go through..."
+msgstr "Töğri çiziq ötişi kerak bölgan boşqa nuqtani tanlang..."
+
+#: objects/line_type.cc:75
+msgid "Construct a half-line starting at this point"
+msgstr "Uşbu nuqtadan boşlanadigan nur yasaş"
+
+#: objects/line_type.cc:78 objects/line_type.cc:293
+msgid "Select the start point of the new half-line..."
+msgstr "Yangi nurning boşlanğiç nuqtasini tanlang..."
+
+#: objects/line_type.cc:79
+msgid "Construct a half-line through this point"
+msgstr "Uşbu nuqta orqali nur yasaş"
+
+#: objects/line_type.cc:79
+msgid "Select a point for the half-line to go through..."
+msgstr "Nur ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/line_type.cc:104
+msgid "Construct the axis of this segment"
+msgstr "Uşbu kesmaning öqini yasaş"
+
+#: objects/line_type.cc:104
+msgid "Select the segment of which you want to draw the axis..."
+msgstr "Öqini çizmoqçi bölgan kesmani tanlang..."
+
+#: objects/line_type.cc:155
+msgid "Construct a line parallel to this line"
+msgstr "Uşbu töğri çiziqqa parallel töğri çiziq yasaş"
+
+#: objects/line_type.cc:155
+msgid "Select a line parallel to the new line..."
+msgstr "Yangi töğri çiziqqa parallel töğri çiziqni tanlang..."
+
+#: objects/line_type.cc:156
+msgid "Construct the parallel line through this point"
+msgstr "Uşbu nuqta orqali parallel töğri çiziq yasaş"
+
+#: objects/line_type.cc:156 objects/line_type.cc:183 objects/line_type.cc:256
+msgid "Select a point for the new line to go through..."
+msgstr "Yangi töğri çiziq ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/line_type.cc:182
+msgid "Construct a line perpendicular to this line"
+msgstr "Uşbu töğri çiziqqa perpendikulyar töğri çiziq yasaş"
+
+#: objects/line_type.cc:182
+msgid "Select a line perpendicular to the new line..."
+msgstr "Yangi töğri çiziqqa perpendikulyar töğri çiziqni tanlang..."
+
+#: objects/line_type.cc:183
+msgid "Construct a perpendicular line through this point"
+msgstr "Uşbu nuqta orqali perpendikulyar töğri çiziq yasaş"
+
+#: objects/line_type.cc:224
+#, kde-format
+msgid "Set &Length..."
+msgstr "&Uzunlikni belgilaş..."
+
+#: objects/line_type.cc:241
+#, kde-format
+msgid "Set Segment Length"
+msgstr "Kesma uzunligini belgilaş"
+
+#: objects/line_type.cc:241
+#, kde-format
+msgid "Choose the new length: "
+msgstr "Yangi uzunlikni tanlang: "
+
+#: objects/line_type.cc:249
+#, kde-format
+msgid "Resize Segment"
+msgstr "Kesma ölçamini özgartiriş"
+
+#: objects/line_type.cc:255
+msgid "Construct a line by this vector"
+msgstr "Uşbu vektor böyiça töğri çiziq yasaş"
+
+#: objects/line_type.cc:255
+msgid "Select a vector in the direction of the new line..."
+msgstr "Yangi töğri çiziq yönalişidagi vektorni tanlang..."
+
+#: objects/line_type.cc:292
+msgid "Construct a half-line by this vector"
+msgstr "Uşbu vektor böyiça nur yasaş"
+
+#: objects/line_type.cc:292
+msgid "Select a vector in the direction of the new half-line..."
+msgstr "Yangi nur yönalişidagi vektorni tanlang..."
+
+#: objects/locus_imp.cc:186
+msgid "locus"
+msgstr "geometrik örin"
+
+#: objects/locus_imp.cc:187
+msgid "Select this locus"
+msgstr "Uşbu geometrik örinni tanlaş"
+
+#: objects/locus_imp.cc:188
+#, kde-format
+msgid "Select locus %1"
+msgstr "%1 geometrik örinni tanlaş"
+
+#: objects/locus_imp.cc:189
+msgid "Remove a Locus"
+msgstr "Geometrik örinni olib taşlaş"
+
+#: objects/locus_imp.cc:190
+msgid "Add a Locus"
+msgstr "Geometrik örin qöşiş"
+
+#: objects/locus_imp.cc:191
+msgid "Move a Locus"
+msgstr "Geometrik örinni köçiriş"
+
+#: objects/locus_imp.cc:192
+msgid "Attach to this locus"
+msgstr "Uşbu geometrik öringa biriktiriş"
+
+#: objects/locus_imp.cc:193
+msgid "Show a Locus"
+msgstr "Geometrik örinni körsatiş"
+
+#: objects/locus_imp.cc:194
+msgid "Hide a Locus"
+msgstr "Geometrik örinni yaşiriş"
+
+#: objects/object_imp.cc:41
+msgid "Object Type"
+msgstr "Obyekt turi"
+
+#: objects/object_imp.cc:279
+msgid "Object"
+msgstr "Obyekt"
+
+#: objects/object_imp.cc:280 objects/special_imptypes.cc:119
+msgid "Select this object"
+msgstr "Uşbu obyektni tanlaş"
+
+#: objects/object_imp.cc:281
+#, kde-format
+msgid "Select object %1"
+msgstr "%1 obyektni tanlaş"
+
+#: objects/object_imp.cc:282
+msgid "Remove an object"
+msgstr "Obyektni olib taşlaş"
+
+#: objects/object_imp.cc:283
+msgid "Add an object"
+msgstr "Obyekt qöşiş"
+
+#: objects/object_imp.cc:284
+msgid "Move an object"
+msgstr "Obyektni köçiriş"
+
+#: objects/object_imp.cc:285
+msgid "Attach to this object"
+msgstr "Uşbu obyektga biriktiriş"
+
+#: objects/object_imp.cc:286
+msgid "Show an object"
+msgstr "Obyektni körsatiş"
+
+#: objects/object_imp.cc:287
+msgid "Hide an object"
+msgstr "Obyektni yaşiriş"
+
+#: objects/other_imp.cc:111 objects/other_imp.cc:395
+msgid "Angle in Radians"
+msgstr "Radianlardagi burçak"
+
+#: objects/other_imp.cc:112 objects/other_imp.cc:394
+msgid "Angle in Degrees"
+msgstr "Graduslardagi burçak"
+
+#: objects/other_imp.cc:225
+msgid "Midpoint"
+msgstr "Örta nuqta"
+
+#: objects/other_imp.cc:226
+msgid "X length"
+msgstr "X uzunligi"
+
+#: objects/other_imp.cc:227
+msgid "Y length"
+msgstr "Y uzunligi"
+
+#: objects/other_imp.cc:228
+msgid "Opposite Vector"
+msgstr "Qarama-qarşi vektor"
+
+#: objects/other_imp.cc:393
+msgid "Angle"
+msgstr "Burçak"
+
+#: objects/other_imp.cc:396
+msgid "Sector Surface"
+msgstr "Sektor yuzasi"
+
+#: objects/other_imp.cc:397
+msgid "Arc Length"
+msgstr "Yoy uzunligi"
+
+#: objects/other_imp.cc:398
+msgid "Support Circle"
+msgstr "Tayanç aylana"
+
+#: objects/other_imp.cc:598
+msgid "angle"
+msgstr "burçak"
+
+#: objects/other_imp.cc:599
+msgid "Select this angle"
+msgstr "Uşbu burçakni tanlaş"
+
+#: objects/other_imp.cc:600
+#, kde-format
+msgid "Select angle %1"
+msgstr "%1 burçakni tanlaş"
+
+#: objects/other_imp.cc:601
+msgid "Remove an Angle"
+msgstr "Burçakni olib taşlaş"
+
+#: objects/other_imp.cc:602
+msgid "Add an Angle"
+msgstr "Burçak qöşiş"
+
+#: objects/other_imp.cc:603
+msgid "Move an Angle"
+msgstr "Burçakni köçiriş"
+
+#: objects/other_imp.cc:604
+msgid "Attach to this angle"
+msgstr "Uşbu burçakka biriktiriş"
+
+#: objects/other_imp.cc:605
+msgid "Show an Angle"
+msgstr "Burçakni körsatiş"
+
+#: objects/other_imp.cc:606
+msgid "Hide an Angle"
+msgstr "Burçakni yaşiriş"
+
+#: objects/other_imp.cc:613
+msgid "vector"
+msgstr "vektor"
+
+#: objects/other_imp.cc:614
+msgid "Select this vector"
+msgstr "Uşbu vektorni tanlaş"
+
+#: objects/other_imp.cc:615
+#, kde-format
+msgid "Select vector %1"
+msgstr "%1 vektorni tanlaş"
+
+#: objects/other_imp.cc:616
+msgid "Remove a Vector"
+msgstr "Vektorni olib taşlaş"
+
+#: objects/other_imp.cc:617
+msgid "Add a Vector"
+msgstr "Vektor qöşiş"
+
+#: objects/other_imp.cc:618
+msgid "Move a Vector"
+msgstr "Vektorni köçiriş"
+
+#: objects/other_imp.cc:619
+msgid "Attach to this vector"
+msgstr "Uşbu vektorga biriktiriş"
+
+#: objects/other_imp.cc:620
+msgid "Show a Vector"
+msgstr "Vektorni körsatiş"
+
+#: objects/other_imp.cc:621
+msgid "Hide a Vector"
+msgstr "Vektorni yaşiriş"
+
+#: objects/other_imp.cc:628
+msgid "arc"
+msgstr "yoy"
+
+#: objects/other_imp.cc:629
+msgid "Select this arc"
+msgstr "Uşbu yoyni tanlaş"
+
+#: objects/other_imp.cc:630
+#, kde-format
+msgid "Select arc %1"
+msgstr "%1 yoyni tanlaş"
+
+#: objects/other_imp.cc:631
+msgid "Remove an Arc"
+msgstr "Yoyni olib taşlaş"
+
+#: objects/other_imp.cc:632
+msgid "Add an Arc"
+msgstr "Yoy qöşiş"
+
+#: objects/other_imp.cc:633
+msgid "Move an Arc"
+msgstr "Yoyni köçiriş"
+
+#: objects/other_imp.cc:634
+msgid "Attach to this arc"
+msgstr "Uşbu yoyga biriktiriş"
+
+#: objects/other_imp.cc:635
+msgid "Show an Arc"
+msgstr "Yoyni körsatiş"
+
+#: objects/other_imp.cc:636
+msgid "Hide an Arc"
+msgstr "Yoyni yaşiriş"
+
+#: objects/point_imp.cc:62
+msgid "Coordinate"
+msgstr "Koordinata"
+
+#: objects/point_imp.cc:63
+msgid "X coordinate"
+msgstr "X koordinatasi"
+
+#: objects/point_imp.cc:64
+msgid "Y coordinate"
+msgstr "Y koordinatasi"
+
+#: objects/point_imp.cc:153
+msgid "point"
+msgstr "nuqta"
+
+#: objects/point_imp.cc:154
+msgid "Select this point"
+msgstr "Uşbu nuqtani tanlaş"
+
+#: objects/point_imp.cc:155
+#, kde-format
+msgid "Select point %1"
+msgstr "%1 nuqtani tanlaş"
+
+#: objects/point_imp.cc:156
+msgid "Remove a Point"
+msgstr "Nuqtani olib taşlaş"
+
+#: objects/point_imp.cc:157
+msgid "Add a Point"
+msgstr "Nuqta qöşiş"
+
+#: objects/point_imp.cc:158
+msgid "Move a Point"
+msgstr "Nuqtani köçiriş"
+
+#: objects/point_imp.cc:159
+msgid "Attach to this point"
+msgstr "Uşbu nuqtaga biriktiriş"
+
+#: objects/point_imp.cc:160
+msgid "Show a Point"
+msgstr "Nuqtani körsatiş"
+
+#: objects/point_imp.cc:161
+msgid "Hide a Point"
+msgstr "Nuqtani yaşiriş"
+
+#: objects/point_type.cc:242 objects/point_type.cc:246
+msgid "Construct the midpoint of this point and another point"
+msgstr "Uşbu nuqta va boşqa nuqtaning örta nuqtasini yasaş"
+
+#: objects/point_type.cc:243
+msgid ""
+"Select the first of the two points of which you want to construct the midpoint"
+"..."
+msgstr "Örta nuqtasini yasamoqçi bölgan ikki nuqtadan birinçisini tanlang..."
+
+#: objects/point_type.cc:247
+msgid ""
+"Select the other of the two points of which you want to construct the midpoint"
+"..."
+msgstr "Örta nuqtasini yasamoqçi bölgan ikki nuqtadan boşqasini tanlang..."
+
+#: objects/point_type.cc:274 objects/point_type.cc:278
+msgid "Construct the golden ratio point of this point and another point"
+msgstr "Uşbu nuqta va boşqa nuqtaning oltin nisbat nuqtasini yasaş"
+
+#: objects/point_type.cc:275
+msgid ""
+"Select the first of the two points of which you want to construct the golden r"
+"atio point..."
+msgstr "Oltin nisbat nuqtasini yasamoqçi bölgan ikki nuqtadan birinçisini tanlang..."
+
+#: objects/point_type.cc:279
+msgid ""
+"Select the other of the two points of which you want to construct the golden r"
+"atio point..."
+msgstr "Oltin nisbat nuqtasini yasamoqçi bölgan ikki nuqtadan boşqasini tanlang..."
+
+#: objects/point_type.cc:386
+#, kde-format
+msgid "Set &Coordinate..."
+msgstr "&Koordinatani belgilaş..."
+
+#: objects/point_type.cc:387 objects/point_type.cc:395
+#, kde-format
+msgid "Redefine"
+msgstr "Qayta belgilaş"
+
+#: objects/point_type.cc:394
+#, kde-format
+msgid "Set &Parameter..."
+msgstr "&Parametrni belgilaş..."
+
+#: objects/point_type.cc:412
+#, kde-format
+msgid "Set Coordinate"
+msgstr "Koordinatani belgilaş"
+
+#: objects/point_type.cc:413
+#, kde-format
+msgid "Enter the new coordinate."
+msgstr "Yangi koordinatani kiriting."
+
+#: objects/point_type.cc:452
+#, kde-format
+msgid "Set Point Parameter"
+msgstr "Nuqta parametrini belgilaş"
+
+#: objects/point_type.cc:452
+#, kde-format
+msgid "Choose the new parameter: "
+msgstr "Yangi parametrni tanlang: "
+
+#: objects/point_type.cc:458
+#, kde-format
+msgid "Change Parameter of Constrained Point"
+msgstr "Çeklangan nuqta parametrini özgartiriş"
+
+#: objects/point_type.cc:743
+msgid "Select the circle on which to transport a measure..."
+msgstr "Ölçovni köçiriş uçun aylanani tanlang..."
+
+#: objects/point_type.cc:744
+msgid "Select a point on the circle..."
+msgstr "Aylanadagi nuqtani tanlang..."
+
+#: objects/point_type.cc:745
+msgid "Select the segment to transport on the circle..."
+msgstr "Aylanaga köçiriladigan kesmani tanlang..."
+
+#: objects/point_type.cc:794
+msgid "Select a number/length as x coordinate of the point..."
+msgstr "Nuqtaning x koordinatasi sifatida son/uzunlikni tanlang..."
+
+#: objects/point_type.cc:795
+msgid "Select a number/length as y coordinate of the point..."
+msgstr "Nuqtaning y koordinatasi sifatida son/uzunlikni tanlang..."
+
+#: objects/point_type.cc:820
+msgid "Select a point to project onto a line..."
+msgstr "Töğri çiziqqa proyeksiyalanadigan nuqtani tanlang..."
+
+#: objects/point_type.cc:821
+msgid "Line where the projected point will lie..."
+msgstr "Proyeksiyalangan nuqta yotadigan töğri çiziq..."
+
+#: objects/polygon_imp.cc:288 objects/polygon_imp.cc:302
+#: objects/polygon_imp.cc:316
+msgid "Number of sides"
+msgstr "Tomonlar soni"
+
+#: objects/polygon_imp.cc:289 objects/polygon_imp.cc:303
+msgid "Perimeter"
+msgstr "Perimetr"
+
+#: objects/polygon_imp.cc:291
+msgid "Boundary Polygonal"
+msgstr "Çegara siniq çiziği"
+
+#: objects/polygon_imp.cc:292
+msgid "Open Boundary Polygonal"
+msgstr "Oçiq çegara siniq çiziği"
+
+#: objects/polygon_imp.cc:293 objects/polygon_imp.cc:307
+msgid "Center of Mass of the Vertices"
+msgstr "Uçlarning massa markazi"
+
+#: objects/polygon_imp.cc:294 objects/polygon_imp.cc:308
+msgid "Winding Number"
+msgstr "Aylaniş soni"
+
+#: objects/polygon_imp.cc:305
+msgid "Inside Polygon"
+msgstr "Köpburçak içida"
+
+#: objects/polygon_imp.cc:306
+msgid "Open Polygonal Curve"
+msgstr "Oçiq siniq çiziq"
+
+#: objects/polygon_imp.cc:319
+msgid "Associated Polygon"
+msgstr "Boğliq köpburçak"
+
+#: objects/polygon_imp.cc:320
+msgid "Closed Polygonal Curve"
+msgstr "Yopiq siniq çiziq"
+
+#: objects/polygon_imp.cc:612 objects/polygon_imp.cc:628
+msgid "polygon"
+msgstr "köpburçak"
+
+#: objects/polygon_imp.cc:613 objects/polygon_imp.cc:629
+msgid "Select this polygon"
+msgstr "Uşbu köpburçakni tanlaş"
+
+#: objects/polygon_imp.cc:630
+#, kde-format
+msgid "Select polygon %1"
+msgstr "%1 köpburçakni tanlaş"
+
+#: objects/polygon_imp.cc:631
+msgid "Remove a Polygon"
+msgstr "Köpburçakni olib taşlaş"
+
+#: objects/polygon_imp.cc:632
+msgid "Add a Polygon"
+msgstr "Köpburçak qöşiş"
+
+#: objects/polygon_imp.cc:633
+msgid "Move a Polygon"
+msgstr "Köpburçakni köçiriş"
+
+#: objects/polygon_imp.cc:634
+msgid "Attach to this polygon"
+msgstr "Uşbu köpburçakka biriktiriş"
+
+#: objects/polygon_imp.cc:635
+msgid "Show a Polygon"
+msgstr "Köpburçakni körsatiş"
+
+#: objects/polygon_imp.cc:636
+msgid "Hide a Polygon"
+msgstr "Köpburçakni yaşiriş"
+
+#: objects/polygon_imp.cc:645
+msgid "closed polygonal curve"
+msgstr "yopiq siniq çiziq"
+
+#: objects/polygon_imp.cc:646
+msgid "Select this closed polygonal curve"
+msgstr "Uşbu yopiq siniq çiziqni tanlaş"
+
+#: objects/polygon_imp.cc:647
+#, kde-format
+msgid "Select closed polygonal curve %1"
+msgstr "%1 yopiq siniq çiziqni tanlaş"
+
+#: objects/polygon_imp.cc:648
+msgid "Remove a closed polygonal curve"
+msgstr "Yopiq siniq çiziqni olib taşlaş"
+
+#: objects/polygon_imp.cc:649
+msgid "Add a closed polygonal curve"
+msgstr "Yopiq siniq çiziq qöşiş"
+
+#: objects/polygon_imp.cc:650
+msgid "Move a closed polygonal curve"
+msgstr "Yopiq siniq çiziqni köçiriş"
+
+#: objects/polygon_imp.cc:651
+msgid "Attach to this closed polygonal curve"
+msgstr "Uşbu yopiq siniq çiziqqa biriktiriş"
+
+#: objects/polygon_imp.cc:652
+msgid "Show a closed polygonal curve"
+msgstr "Yopiq siniq çiziqni körsatiş"
+
+#: objects/polygon_imp.cc:653
+msgid "Hide a closed polygonal curve"
+msgstr "Yopiq siniq çiziqni yaşiriş"
+
+#: objects/polygon_imp.cc:662
+msgid "polygonal curve"
+msgstr "siniq çiziq"
+
+#: objects/polygon_imp.cc:663
+msgid "Select this polygonal curve"
+msgstr "Uşbu siniq çiziqni tanlaş"
+
+#: objects/polygon_imp.cc:664
+#, kde-format
+msgid "Select polygonal curve %1"
+msgstr "%1 siniq çiziqni tanlaş"
+
+#: objects/polygon_imp.cc:665
+msgid "Remove a polygonal curve"
+msgstr "Siniq çiziqni olib taşlaş"
+
+#: objects/polygon_imp.cc:666
+msgid "Add a polygonal curve"
+msgstr "Siniq çiziq qöşiş"
+
+#: objects/polygon_imp.cc:667
+msgid "Move a polygonal curve"
+msgstr "Siniq çiziqni köçiriş"
+
+#: objects/polygon_imp.cc:668
+msgid "Attach to this polygonal curve"
+msgstr "Uşbu siniq çiziqqa biriktiriş"
+
+#: objects/polygon_imp.cc:669
+msgid "Show a polygonal curve"
+msgstr "Siniq çiziqni körsatiş"
+
+#: objects/polygon_imp.cc:670
+msgid "Hide a polygonal curve"
+msgstr "Siniq çiziqni yaşiriş"
+
+#: objects/polygon_imp.cc:679
+msgid "triangle"
+msgstr "uçburçak"
+
+#: objects/polygon_imp.cc:680
+msgid "Select this triangle"
+msgstr "Uşbu uçburçakni tanlaş"
+
+#: objects/polygon_imp.cc:681
+#, kde-format
+msgid "Select triangle %1"
+msgstr "%1 uçburçakni tanlaş"
+
+#: objects/polygon_imp.cc:682
+msgid "Remove a Triangle"
+msgstr "Uçburçakni olib taşlaş"
+
+#: objects/polygon_imp.cc:683
+msgid "Add a Triangle"
+msgstr "Uçburçak qöşiş"
+
+#: objects/polygon_imp.cc:684
+msgid "Move a Triangle"
+msgstr "Uçburçakni köçiriş"
+
+#: objects/polygon_imp.cc:685
+msgid "Attach to this triangle"
+msgstr "Uşbu uçburçakka biriktiriş"
+
+#: objects/polygon_imp.cc:686
+msgid "Show a Triangle"
+msgstr "Uçburçakni körsatiş"
+
+#: objects/polygon_imp.cc:687
+msgid "Hide a Triangle"
+msgstr "Uçburçakni yaşiriş"
+
+#: objects/polygon_imp.cc:696
+msgid "quadrilateral"
+msgstr "törtburçak"
+
+#: objects/polygon_imp.cc:697
+msgid "Select this quadrilateral"
+msgstr "Uşbu törtburçakni tanlaş"
+
+#: objects/polygon_imp.cc:698
+#, kde-format
+msgid "Select quadrilateral %1"
+msgstr "%1 törtburçakni tanlaş"
+
+#: objects/polygon_imp.cc:699
+msgid "Remove a Quadrilateral"
+msgstr "Törtburçakni olib taşlaş"
+
+#: objects/polygon_imp.cc:700
+msgid "Add a Quadrilateral"
+msgstr "Törtburçak qöşiş"
+
+#: objects/polygon_imp.cc:701
+msgid "Move a Quadrilateral"
+msgstr "Törtburçakni köçiriş"
+
+#: objects/polygon_imp.cc:702
+msgid "Attach to this quadrilateral"
+msgstr "Uşbu törtburçakka biriktiriş"
+
+#: objects/polygon_imp.cc:703
+msgid "Show a Quadrilateral"
+msgstr "Törtburçakni körsatiş"
+
+#: objects/polygon_imp.cc:704
+msgid "Hide a Quadrilateral"
+msgstr "Törtburçakni yaşiriş"
+
+#: objects/polygon_type.cc:24
+msgid "Construct a triangle with this vertex"
+msgstr "Uşbu uç bilan uçburçak yasaş"
+
+#: objects/polygon_type.cc:25
+msgid "Select a point to be a vertex of the new triangle..."
+msgstr "Yangi uçburçakning uçi böladigan nuqtani tanlang..."
+
+#: objects/polygon_type.cc:470
+msgid "Intersect this polygon with a line"
+msgstr "Uşbu köpburçakni töğri çiziq bilan kesiştiriş"
+
+#: objects/polygon_type.cc:471
+msgid "Select the polygon of which you want the intersection with a line..."
+msgstr "Töğri çiziq bilan kesişuvini topmoqçi bölgan köpburçakni tanlang..."
+
+#: objects/polygon_type.cc:474
+msgid "Intersect this line with a polygon"
+msgstr "Uşbu töğri çiziqni köpburçak bilan kesiştiriş"
+
+#: objects/polygon_type.cc:475
+msgid "Select the line of which you want the intersection with a polygon..."
+msgstr "Köpburçak bilan kesişuvini topmoqçi bölgan töğri çiziqni tanlang..."
+
+#: objects/polygon_type.cc:590 objects/polygon_type.cc:623
+msgid "Intersect this polygonal curve with a line"
+msgstr "Uşbu siniq çiziqni töğri çiziq bilan kesiştiriş"
+
+#: objects/polygon_type.cc:591 objects/polygon_type.cc:624
+msgid ""
+"Select the polygonal curve of which you want the intersection with a line..."
+msgstr "Töğri çiziq bilan kesişuvini topmoqçi bölgan siniq çiziqni tanlang..."
+
+#: objects/polygon_type.cc:594 objects/polygon_type.cc:627
+msgid "Intersect this line with a polygonal curve"
+msgstr "Uşbu töğri çiziqni siniq çiziq bilan kesiştiriş"
+
+#: objects/polygon_type.cc:595 objects/polygon_type.cc:628
+msgid ""
+"Select the line of which you want the intersection with a polygonal curve..."
+msgstr "Siniq çiziq bilan kesişuvini topmoqçi bölgan töğri çiziqni tanlang..."
+
+#: objects/polygon_type.cc:788
+msgid "Intersect this polygon with another polygon"
+msgstr "Uşbu köpburçakni boşqa köpburçak bilan kesiştiriş"
+
+#: objects/polygon_type.cc:789
+msgid ""
+"Select the polygon of which you want the intersection with another polygon..."
+msgstr "Boşqa köpburçak bilan kesişuvini topmoqçi bölgan köpburçakni tanlang..."
+
+#: objects/polygon_type.cc:791
+msgid "Intersect with this polygon"
+msgstr "Uşbu köpburçak bilan kesiştiriş"
+
+#: objects/polygon_type.cc:791
+msgid "Select the second polygon for the intersection..."
+msgstr "Kesişuv uçun ikkinçi köpburçakni tanlang..."
+
+#: objects/polygon_type.cc:930
+msgid "Construct the vertices of this polygon"
+msgstr "Uşbu köpburçakning uçlarini yasaş"
+
+#: objects/polygon_type.cc:931
+msgid "Select the polygon of which you want to construct the vertices..."
+msgstr "Uçlarini yasamoqçi bölgan köpburçakni tanlang..."
+
+#: objects/polygon_type.cc:974
+msgid "Construct the sides of this polygon"
+msgstr "Uşbu köpburçakning tomonlarini yasaş"
+
+#: objects/polygon_type.cc:975
+msgid "Select the polygon of which you want to construct the sides..."
+msgstr "Tomonlarini yasamoqçi bölgan köpburçakni tanlang..."
+
+#: objects/polygon_type.cc:1022
+msgid "Construct the convex hull of this polygon"
+msgstr "Uşbu köpburçakning qabariq qobiğini yasaş"
+
+#: objects/polygon_type.cc:1023
+msgid "Select the polygon of which you want to construct the convex hull..."
+msgstr "Qabariq qobiğini yasamoqçi bölgan köpburçakni tanlang..."
+
+#: objects/special_calcers.cc:8
+#, kde-format
+msgid "Project this point onto the circle"
+msgstr "Uşbu nuqtani aylanaga proyeksiyalaş"
+
+#: objects/tangent_type.cc:23
+msgid "Select the point for the tangent to go through..."
+msgstr "Urinma ötişi kerak bölgan nuqtani tanlang..."
+
+#: objects/tests_type.cc:18
+msgid "Is this line parallel?"
+msgstr "Uşbu töğri çiziq parallelmi?"
+
+#: objects/tests_type.cc:18
+msgid "Select the first of the two possibly parallel lines..."
+msgstr "Ehtimoliy parallel ikki töğri çiziqdan birinçisini tanlang..."
+
+#: objects/tests_type.cc:19
+msgid "Parallel to this line?"
+msgstr "Uşbu töğri çiziqqa parallelmi?"
+
+#: objects/tests_type.cc:19
+msgid "Select the other of the two possibly parallel lines..."
+msgstr "Ehtimoliy parallel ikki töğri çiziqdan boşqasini tanlang..."
+
+#: objects/tests_type.cc:46
+#, kde-format
+msgid "These lines are parallel."
+msgstr "Uşbu töğri çiziqlar parallel."
+
+#: objects/tests_type.cc:48
+#, kde-format
+msgid "These lines are not parallel."
+msgstr "Uşbu töğri çiziqlar parallel emas."
+
+#: objects/tests_type.cc:57
+msgid "Is this line orthogonal?"
+msgstr "Uşbu töğri çiziq ortogonalmi?"
+
+#: objects/tests_type.cc:57
+msgid "Select the first of the two possibly orthogonal lines..."
+msgstr "Ehtimoliy ortogonal ikki töğri çiziqdan birinçisini tanlang..."
+
+#: objects/tests_type.cc:58
+msgid "Orthogonal to this line?"
+msgstr "Uşbu töğri çiziqqa ortogonalmi?"
+
+#: objects/tests_type.cc:58
+msgid "Select the other of the two possibly orthogonal lines..."
+msgstr "Ehtimoliy ortogonal ikki töğri çiziqdan boşqasini tanlang..."
+
+#: objects/tests_type.cc:85
+#, kde-format
+msgid "These lines are orthogonal."
+msgstr "Uşbu töğri çiziqlar ortogonal."
+
+#: objects/tests_type.cc:87
+#, kde-format
+msgid "These lines are not orthogonal."
+msgstr "Uşbu töğri çiziqlar ortogonal emas."
+
+#: objects/tests_type.cc:96
+msgid "Check collinearity of this point"
+msgstr "Uşbu nuqtaning kollinearligini tekşiriş"
+
+#: objects/tests_type.cc:96
+msgid "Select the first of the three possibly collinear points..."
+msgstr "Ehtimoliy kollinear uçta nuqtadan birinçisini tanlang..."
+
+#: objects/tests_type.cc:97
+msgid "and this second point"
+msgstr "va uşbu ikkinçi nuqta"
+
+#: objects/tests_type.cc:97
+msgid "Select the second of the three possibly collinear points..."
+msgstr "Ehtimoliy kollinear uçta nuqtadan ikkinçisini tanlang..."
+
+#: objects/tests_type.cc:98
+msgid "with this third point"
+msgstr "uşbu uçinçi nuqta bilan"
+
+#: objects/tests_type.cc:98
+msgid "Select the last of the three possibly collinear points..."
+msgstr "Ehtimoliy kollinear uçta nuqtadan oxirgisini tanlang..."
+
+#: objects/tests_type.cc:126
+#, kde-format
+msgid "These points are collinear."
+msgstr "Uşbu nuqtalar kollinear."
+
+#: objects/tests_type.cc:128
+#, kde-format
+msgid "These points are not collinear."
+msgstr "Uşbu nuqtalar kollinear emas."
+
+#: objects/tests_type.cc:137
+msgid "Check whether this point is on a curve"
+msgstr "Uşbu nuqta egri çiziqda yotadimi-yöqmi tekşiriş"
+
+#: objects/tests_type.cc:137 objects/tests_type.cc:180
+msgid "Select the point you want to test..."
+msgstr "Tekşirmoqçi bölgan nuqtangizni tanlang..."
+
+#: objects/tests_type.cc:138
+msgid "Check whether the point is on this curve"
+msgstr "Nuqta uşbu egri çiziqda yotadimi-yöqmi tekşiriş"
+
+#: objects/tests_type.cc:138
+msgid "Select the curve that the point might be on..."
+msgstr "Nuqta yotişi mumkin bölgan egri çiziqni tanlang..."
+
+#: objects/tests_type.cc:165
+#, kde-format
+msgid "This curve contains the point."
+msgstr "Uşbu egri çiziq nuqtani öz içiga oladi."
+
+#: objects/tests_type.cc:167
+#, kde-format
+msgid "This curve does not contain the point."
+msgstr "Uşbu egri çiziq nuqtani öz içiga olmaydi."
+
+#: objects/tests_type.cc:180
+msgid "Check whether this point is in a polygon"
+msgstr "Uşbu nuqta köpburçak içidami-yöqmi tekşiriş"
+
+#: objects/tests_type.cc:181
+msgid "Check whether the point is in this polygon"
+msgstr "Nuqta uşbu köpburçak içidami-yöqmi tekşiriş"
+
+#: objects/tests_type.cc:181
+msgid "Select the polygon that the point might be in..."
+msgstr "Nuqta içida bölişi mumkin bölgan köpburçakni tanlang..."
+
+#: objects/tests_type.cc:208
+#, kde-format
+msgid "This polygon contains the point."
+msgstr "Uşbu köpburçak nuqtani öz içiga oladi."
+
+#: objects/tests_type.cc:210
+#, kde-format
+msgid "This polygon does not contain the point."
+msgstr "Uşbu köpburçak nuqtani öz içiga olmaydi."
+
+#: objects/tests_type.cc:223
+msgid "Check whether this polygon is convex"
+msgstr "Uşbu köpburçak qabariqmi-yöqmi tekşiriş"
+
+#: objects/tests_type.cc:223
+msgid "Select the polygon you want to test for convexity..."
+msgstr "Qabariqligini tekşirmoqçi bölgan köpburçakni tanlang..."
+
+#: objects/tests_type.cc:249
+#, kde-format
+msgid "This polygon is convex."
+msgstr "Uşbu köpburçak qabariqdir."
+
+#: objects/tests_type.cc:251
+#, kde-format
+msgid "This polygon is not convex."
+msgstr "Bu köpburçak qavariq emas."
+
+#: objects/tests_type.cc:265
+msgid "Check if this point has the same distance"
+msgstr "Bu nuqtaning masofasi bir xil ekanligini tekşiriş"
+
+#: objects/tests_type.cc:266
+msgid ""
+"Select the point which might have the same distance from two other points..."
+msgstr "Boşqa ikki nuqtadan bir xil masofada bölişi mumkin bölgan nuqtani tanlang..."
+
+#: objects/tests_type.cc:268
+msgid "from this point"
+msgstr "bu nuqtadan"
+
+#: objects/tests_type.cc:268
+msgid "Select the first of the two other points..."
+msgstr "Boşqa ikki nuqtaning birinçisini tanlang..."
+
+#: objects/tests_type.cc:269
+msgid "and from this second point"
+msgstr "va bu ikkinçi nuqtadan"
+
+#: objects/tests_type.cc:269
+msgid "Select the other of the two other points..."
+msgstr "Boşqa ikki nuqtaning keyingisini tanlang..."
+
+#: objects/tests_type.cc:297
+#, kde-format
+msgid "The two distances are the same."
+msgstr "Ikki masofa bir xil."
+
+#: objects/tests_type.cc:299
+#, kde-format
+msgid "The two distances are not the same."
+msgstr "Ikki masofa bir xil emas."
+
+#: objects/tests_type.cc:308
+msgid "Check whether this vector is equal to another vector"
+msgstr "Bu vektor boşqa vektorga teng ekanligini tekşiriş"
+
+#: objects/tests_type.cc:309
+msgid "Select the first of the two possibly equal vectors..."
+msgstr "Teng bölişi mumkin bölgan ikki vektorning birinçisini tanlang..."
+
+#: objects/tests_type.cc:312
+msgid "Check whether this vector is equal to the other vector"
+msgstr "Bu vektor boşqa vektorga teng ekanligini tekşiriş"
+
+#: objects/tests_type.cc:313
+msgid "Select the other of the two possibly equal vectors..."
+msgstr "Teng bölişi mumkin bölgan ikki vektorning boşqasini tanlang..."
+
+#: objects/tests_type.cc:341
+#, kde-format
+msgid "The two vectors are the same."
+msgstr "Ikki vektor bir xil."
+
+#: objects/tests_type.cc:343
+#, kde-format
+msgid "The two vectors are not the same."
+msgstr "Ikki vektor bir xil emas."
+
+#: objects/tests_type.cc:352
+msgid "Check whether this object exists"
+msgstr "Bu obyekt mavjudligini tekşiriş"
+
+#: objects/tests_type.cc:352
+msgid "Select the object for the existence check..."
+msgstr "Mavjudligini tekşiriş uçun obyektni tanlang..."
+
+#: objects/tests_type.cc:375
+#, kde-format
+msgid "The object exists."
+msgstr "Obyekt mavjud."
+
+#: objects/tests_type.cc:377
+#, kde-format
+msgid "The object does not exist."
+msgstr "Obyekt mavjud emas."
+
+#: objects/text_imp.cc:74
+msgid "Text"
+msgstr "Matn"
+
+#: objects/text_imp.cc:137
+msgid "label"
+msgstr "yorliq"
+
+#: objects/text_imp.cc:138
+msgid "Select this label"
+msgstr "Bu yorliqni tanlaş"
+
+#: objects/text_imp.cc:139
+#, kde-format
+msgid "Select label %1"
+msgstr "%1 yorliqni tanlaş"
+
+#: objects/text_imp.cc:140
+msgid "Remove a Label"
+msgstr "Yorliqni olib taşlaş"
+
+#: objects/text_imp.cc:141
+msgid "Add a Label"
+msgstr "Yorliq qöşiş"
+
+#: objects/text_imp.cc:142
+msgid "Move a Label"
+msgstr "Yorliqni köçiriş"
+
+#: objects/text_imp.cc:143
+msgid "Attach to this label"
+msgstr "Bu yorliqqa biriktiriş"
+
+#: objects/text_imp.cc:144
+msgid "Show a Label"
+msgstr "Yorliqni körsatiş"
+
+#: objects/text_imp.cc:145
+msgid "Hide a Label"
+msgstr "Yorliqni yaşiriş"
+
+#: objects/text_imp.cc:183
+msgid "numeric label"
+msgstr "sonli yorliq"
+
+#: objects/text_imp.cc:184
+msgid "Select this numeric label"
+msgstr "Bu sonli yorliqni tanlaş"
+
+#: objects/text_imp.cc:185
+#, kde-format
+msgid "Select numeric label %1"
+msgstr "%1 sonli yorliqni tanlaş"
+
+#: objects/text_imp.cc:186
+msgid "Remove a Numeric Label"
+msgstr "Sonli yorliqni olib taşlaş"
+
+#: objects/text_imp.cc:187
+msgid "Add a Numeric Label"
+msgstr "Sonli yorliq qöşiş"
+
+#: objects/text_imp.cc:188
+msgid "Move a Numeric Label"
+msgstr "Sonli yorliqni köçiriş"
+
+#: objects/text_imp.cc:189
+msgid "Attach to this numeric label"
+msgstr "Bu sonli yorliqqa biriktiriş"
+
+#: objects/text_imp.cc:190
+msgid "Show a Numeric Label"
+msgstr "Sonli yorliqni körsatiş"
+
+#: objects/text_imp.cc:191
+msgid "Hide a Numeric Label"
+msgstr "Sonli yorliqni yaşiriş"
+
+#: objects/text_imp.cc:220 objects/text_imp.cc:314
+msgid "Numeric value"
+msgstr "Sonli qiymat"
+
+#: objects/text_imp.cc:277
+msgid "boolean label"
+msgstr "mantiqiy yorliq"
+
+#: objects/text_imp.cc:278
+msgid "Select this boolean label"
+msgstr "Bu mantiqiy yorliqni tanlaş"
+
+#: objects/text_imp.cc:279
+#, kde-format
+msgid "Select boolean label %1"
+msgstr "%1 mantiqiy yorliqni tanlaş"
+
+#: objects/text_imp.cc:280
+msgid "Remove a Boolean Label"
+msgstr "Mantiqiy yorliqni olib taşlaş"
+
+#: objects/text_imp.cc:281
+msgid "Add a Boolean Label"
+msgstr "Mantiqiy yorliq qöşiş"
+
+#: objects/text_imp.cc:282
+msgid "Move a Boolean Label"
+msgstr "Mantiqiy yorliqni köçiriş"
+
+#: objects/text_imp.cc:283
+msgid "Attach to this boolean label"
+msgstr "Bu mantiqiy yorliqqa biriktiriş"
+
+#: objects/text_imp.cc:284
+msgid "Show a Boolean Label"
+msgstr "Mantiqiy yorliqni körsatiş"
+
+#: objects/text_imp.cc:285
+msgid "Hide a Boolean Label"
+msgstr "Mantiqiy yorliqni yaşiriş"
+
+#: objects/text_type.cc:156
+#, kde-format
+msgid "&Copy Text"
+msgstr "&Matnni nusxalaş"
+
+#: objects/text_type.cc:157
+#, kde-format
+msgid "&Toggle Frame"
+msgstr "Ramkani al&maştiriş"
+
+#: objects/text_type.cc:158
+#, kde-format
+msgid "Set &Font..."
+msgstr "Şri&ftni örnatiş..."
+
+#: objects/text_type.cc:182
+#, kde-format
+msgid "Toggle Label Frame"
+msgstr "Yorliq ramkasini almaştiriş"
+
+#: objects/text_type.cc:192
+#, kde-format
+msgid "Change Label Font"
+msgstr "Yorliq şriftini özgertiriş"
+
+#: objects/text_type.cc:219
+#, kde-format
+msgid "&Redefine..."
+msgstr "&Qayta aniqlaş..."
+
+#: objects/text_type.cc:266
+#, kde-format
+msgid "Change &Value..."
+msgstr "&Qiymatni özgertiriş..."
+
+#: objects/text_type.cc:290
+#, kde-format
+msgid "Enter the new value:"
+msgstr "Yangi qiymatni kiriting:"
+
+#: objects/text_type.cc:295
+#, kde-format
+msgid "Change Displayed Value"
+msgstr "Körsatilgan qiymatni özgertiriş"
+
+#: objects/transform_types.cc:21
+msgid "Translate this object"
+msgstr "Bu obyektni köçiriş"
+
+#: objects/transform_types.cc:21
+msgid "Select the object to translate..."
+msgstr "Köçiriş uçun obyektni tanlang..."
+
+#: objects/transform_types.cc:22
+msgid "Translate by this vector"
+msgstr "Bu vektor böyiça köçiriş"
+
+#: objects/transform_types.cc:22
+msgid "Select the vector to translate by..."
+msgstr "Köçiriş uçun vektorni tanlang..."
+
+#: objects/transform_types.cc:53 objects/transform_types.cc:85
+msgid "Reflect this object"
+msgstr "Bu obyektni aks ettiriş"
+
+#: objects/transform_types.cc:53 objects/transform_types.cc:85
+msgid "Select the object to reflect..."
+msgstr "Aks ettiriş uçun obyektni tanlang..."
+
+#: objects/transform_types.cc:54
+msgid "Reflect in this point"
+msgstr "Bu nuqtada aks ettiriş"
+
+#: objects/transform_types.cc:54
+msgid "Select the point to reflect in..."
+msgstr "Aks ettiriş nuqtasini tanlang..."
+
+#: objects/transform_types.cc:86
+msgid "Reflect in this line"
+msgstr "Bu çiziqda aks ettiriş"
+
+#: objects/transform_types.cc:86
+msgid "Select the line to reflect in..."
+msgstr "Aks ettiriş çiziğini tanlang..."
+
+#: objects/transform_types.cc:117
+msgid "Rotate this object"
+msgstr "Bu obyektni aylantiriş"
+
+#: objects/transform_types.cc:117
+msgid "Select the object to rotate..."
+msgstr "Aylantiriş uçun obyektni tanlang..."
+
+#: objects/transform_types.cc:118
+msgid "Rotate around this point"
+msgstr "Bu nuqta atrofida aylantiriş"
+
+#: objects/transform_types.cc:118
+msgid "Select the center point of the rotation..."
+msgstr "Aylantiriş markazi nuqtasini tanlang..."
+
+#. i18n( "Rotate by this angle" ),
+#. kli18n( "Select the angle of the rotation..." ), false }
+#: objects/transform_types.cc:121
+msgid "Rotate by this angle"
+msgstr "Bu burçakka aylantiriş"
+
+#: objects/transform_types.cc:121
+msgid "Select the angle of the rotation..."
+msgstr "Aylantiriş burçagini tanlang..."
+
+#: objects/transform_types.cc:156 objects/transform_types.cc:194
+#: objects/transform_types.cc:246 objects/transform_types.cc:284
+msgid "Scale this object"
+msgstr "Bu obyektni masştablaş"
+
+#: objects/transform_types.cc:156 objects/transform_types.cc:194
+msgid "Select the object to scale..."
+msgstr "Masştablaş uçun obyektni tanlang..."
+
+#: objects/transform_types.cc:157 objects/transform_types.cc:195
+msgid "Scale with this center"
+msgstr "Bu markaz bilan masştablaş"
+
+#: objects/transform_types.cc:157 objects/transform_types.cc:195
+msgid "Select the center point of the scaling..."
+msgstr "Masştablaş markazi nuqtasini tanlang..."
+
+#. i18n( "Scale by the length of this segment" ),
+#. kli18n( "Select a segment whose length is the factor of the scaling..." ), false }
+#. i18n( "Scale by the length of this segment" ), kli18n( "Select a segment whose length is the factor for the scaling" ),
+#. false }
+#: objects/transform_types.cc:160 objects/transform_types.cc:250
+msgid "Scale by this length"
+msgstr "Bu uzunlik böyiça masştablaş"
+
+#: objects/transform_types.cc:160 objects/transform_types.cc:250
+msgid ""
+"Select a length or a segment whose length is the factor of the scaling..."
+msgstr "Uzunligi masştablaş koeffitsiyenti bölgan uzunlik yoki kesmani tanlang..."
+
+#: objects/transform_types.cc:201 objects/transform_types.cc:290
+msgid "Scale this length..."
+msgstr "Bu uzunlikni masştablaş..."
+
+#: objects/transform_types.cc:202 objects/transform_types.cc:291
+msgid ""
+"Select the first of two lengths whose ratio is the factor of the scaling..."
+msgstr "Nisbati masştablaş koeffitsiyenti bölgan ikki uzunlikning birinçisini tanlang..."
+
+#: objects/transform_types.cc:205 objects/transform_types.cc:294
+msgid "...to this other length"
+msgstr "...bu boşqa uzunlikka"
+
+#: objects/transform_types.cc:206 objects/transform_types.cc:295
+msgid ""
+"Select the second of two lengths whose ratio is the factor of the scaling..."
+msgstr "Nisbati masştablaş koeffitsiyenti bölgan ikki uzunlikning ikkinçisini tanlang..."
+
+#: objects/transform_types.cc:246 objects/transform_types.cc:284
+msgid "Select the object to scale"
+msgstr "Masştablaş uçun obyektni tanlang"
+
+#: objects/transform_types.cc:247 objects/transform_types.cc:285
+msgid "Scale over this line"
+msgstr "Bu çiziq böylab masştablaş"
+
+#: objects/transform_types.cc:247 objects/transform_types.cc:285
+msgid "Select the line to scale over"
+msgstr "Masştablaş çiziğini tanlang"
+
+#: objects/transform_types.cc:335
+msgid "Projectively rotate this object"
+msgstr "Bu obyektni proyektiv aylantiriş"
+
+#: objects/transform_types.cc:335
+msgid "Select the object to rotate projectively"
+msgstr "Proyektiv aylantiriş uçun obyektni tanlang"
+
+#: objects/transform_types.cc:337
+msgid "Projectively rotate with this half-line"
+msgstr "Bu nur bilan proyektiv aylantiriş"
+
+#: objects/transform_types.cc:338
+msgid ""
+"Select the half line of the projective rotation that you want to apply to the "
+"object"
+msgstr "Obyektga qöllamoqçi bölgan proyektiv aylantiriş nurini tanlang"
+
+#: objects/transform_types.cc:341
+msgid "Projectively rotate by this angle"
+msgstr "Bu burçakka proyektiv aylantiriş"
+
+#: objects/transform_types.cc:342
+msgid ""
+"Select the angle of the projective rotation that you want to apply to the obje"
+"ct"
+msgstr "Obyektga qöllamoqçi bölgan proyektiv aylantiriş burçagini tanlang"
+
+#: objects/transform_types.cc:376
+msgid "Harmonic Homology of this object"
+msgstr "Bu obyektning garmonik gomologiyasi"
+
+#: objects/transform_types.cc:376 objects/transform_types.cc:408
+#: objects/transform_types.cc:449 objects/transform_types.cc:508
+#: objects/transform_types.cc:552 objects/transform_types.cc:883
+msgid "Select the object to transform..."
+msgstr "Almaştiriş uçun obyektni tanlang..."
+
+#: objects/transform_types.cc:377
+msgid "Harmonic Homology with this center"
+msgstr "Bu markazli garmonik gomologiya"
+
+#: objects/transform_types.cc:377
+msgid "Select the center point of the harmonic homology..."
+msgstr "Garmonik gomologiyaning markaz nuqtasini tanlang..."
+
+#: objects/transform_types.cc:378
+msgid "Harmonic Homology with this axis"
+msgstr "Bu öqli garmonik gomologiya"
+
+#: objects/transform_types.cc:378
+msgid "Select the axis of the harmonic homology..."
+msgstr "Garmonik gomologiyaning öqini tanlang..."
+
+#: objects/transform_types.cc:408 objects/transform_types.cc:449
+msgid "Generic affinity of this object"
+msgstr "Bu obyektning umumiy affin almaştirişi"
+
+#: objects/transform_types.cc:409
+msgid "Map this triangle"
+msgstr "Bu uçburçakni aks ettiriş"
+
+#: objects/transform_types.cc:409
+msgid "Select the triangle that has to be transformed onto a given triangle..."
+msgstr "Berilgan uçburçakka almaştirilişi kerak bölgan uçburçakni tanlang..."
+
+#: objects/transform_types.cc:411
+msgid "onto this other triangle"
+msgstr "bu boşqa uçburçakka"
+
+#: objects/transform_types.cc:412
+msgid ""
+"Select the triangle that is the image by the affinity of the first triangle..."
+msgstr "Birinçi uçburçakning affin almaştirişdagi tasviri bölgan uçburçakni tanlang..."
+
+#: objects/transform_types.cc:450
+msgid "First of 3 starting points"
+msgstr "3 ta boşlanğiç nuqtaning birinçisi"
+
+#: objects/transform_types.cc:450
+msgid ""
+"Select the first of the three starting points of the generic affinity..."
+msgstr "Umumiy affin almaştirişning uçta boşlanğiç nuqtasidan birinçisini tanlang..."
+
+#: objects/transform_types.cc:452
+msgid "Second of 3 starting points"
+msgstr "3 ta boşlanğiç nuqtaning ikkinçisi"
+
+#: objects/transform_types.cc:453
+msgid ""
+"Select the second of the three starting points of the generic affinity..."
+msgstr "Umumiy affin almaştirişning uçta boşlanğiç nuqtasidan ikkinçisini tanlang..."
+
+#: objects/transform_types.cc:455
+msgid "Third of 3 starting points"
+msgstr "3 ta boşlanğiç nuqtaning uçinçisi"
+
+#: objects/transform_types.cc:455
+msgid ""
+"Select the third of the three starting points of the generic affinity..."
+msgstr "Umumiy affin almaştirişning uçta boşlanğiç nuqtasidan uçinçisini tanlang..."
+
+#: objects/transform_types.cc:457 objects/transform_types.cc:570
+msgid "Transformed position of first point"
+msgstr "Birinçi nuqtaning almaştirilgan joylaşuvi"
+
+#: objects/transform_types.cc:458
+msgid "Select the first of the three end points of the generic affinity..."
+msgstr "Umumiy affin almaştirişning uçta oxirgi nuqtasidan birinçisini tanlang..."
+
+#: objects/transform_types.cc:461 objects/transform_types.cc:574
+msgid "Transformed position of second point"
+msgstr "Ikkinçi nuqtaning almaştirilgan joylaşuvi"
+
+#: objects/transform_types.cc:462
+msgid "Select the second of the three end points of the generic affinity..."
+msgstr "Umumiy affin almaştirişning uçta oxirgi nuqtasidan ikkinçisini tanlang..."
+
+#: objects/transform_types.cc:465 objects/transform_types.cc:578
+msgid "Transformed position of third point"
+msgstr "Uçinçi nuqtaning almaştirilgan joylaşuvi"
+
+#: objects/transform_types.cc:466
+msgid "Select the third of the three end points of the generic affinity..."
+msgstr "Umumiy affin almaştirişning uçta oxirgi nuqtasidan uçinçisini tanlang..."
+
+#: objects/transform_types.cc:508 objects/transform_types.cc:552
+msgid "Generic projective transformation of this object"
+msgstr "Bu obyektning umumiy proyektiv almaştirişi"
+
+#: objects/transform_types.cc:510
+msgid "Map this quadrilateral"
+msgstr "Bu törtburçakni aks ettiriş"
+
+#: objects/transform_types.cc:511
+msgid ""
+"Select the quadrilateral that has to be transformed onto a given quadrilateral"
+"..."
+msgstr "Berilgan törtburçakka almaştirilişi kerak bölgan törtburçakni tanlang..."
+
+#: objects/transform_types.cc:514
+msgid "onto this other quadrilateral"
+msgstr "bu boşqa törtburçakka"
+
+#: objects/transform_types.cc:515
+msgid ""
+"Select the quadrilateral that is the image by the projective transformation of"
+" the first quadrilateral..."
+msgstr "Birinçi törtburçakning proyektiv almaştirişdagi tasviri bölgan törtburçakni tanlang..."
+
+#: objects/transform_types.cc:554
+msgid "First of 4 starting points"
+msgstr "4 ta boşlanğiç nuqtaning birinçisi"
+
+#: objects/transform_types.cc:555
+msgid ""
+"Select the first of the four starting points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta boşlanğiç nuqtasidan birinçisini tanlang..."
+
+#: objects/transform_types.cc:558
+msgid "Second of 4 starting points"
+msgstr "4 ta boşlanğiç nuqtaning ikkinçisi"
+
+#: objects/transform_types.cc:559
+msgid ""
+"Select the second of the four starting points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta boşlanğiç nuqtasidan ikkinçisini tanlang..."
+
+#: objects/transform_types.cc:562
+msgid "Third of 4 starting points"
+msgstr "4 ta boşlanğiç nuqtaning uçinçisi"
+
+#: objects/transform_types.cc:563
+msgid ""
+"Select the third of the four starting points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta boşlanğiç nuqtasidan uçinçisini tanlang..."
+
+#: objects/transform_types.cc:566
+msgid "Fourth of 4 starting points"
+msgstr "4 ta boşlanğiç nuqtaning törtinçisi"
+
+#: objects/transform_types.cc:567
+msgid ""
+"Select the fourth of the four starting points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta boşlanğiç nuqtasidan törtinçisini tanlang..."
+
+#: objects/transform_types.cc:571
+msgid "Select the first of the four end points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta oxirgi nuqtasidan birinçisini tanlang..."
+
+#: objects/transform_types.cc:575
+msgid "Select the second of the four end points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta oxirgi nuqtasidan ikkinçisini tanlang..."
+
+#: objects/transform_types.cc:579
+msgid "Select the third of the four end points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta oxirgi nuqtasidan uçinçisini tanlang..."
+
+#: objects/transform_types.cc:582
+msgid "Transformed position of fourth point"
+msgstr "Törtinçi nuqtaning almaştirilgan joylaşuvi"
+
+#: objects/transform_types.cc:583
+msgid "Select the fourth of the four end points of the generic projectivity..."
+msgstr "Umumiy proyektiv almaştirişning törtta oxirgi nuqtasidan törtinçisini tanlang..."
+
+#: objects/transform_types.cc:624
+msgid "Cast the shadow of this object"
+msgstr "Bu obyektning soyasini tuşiriş"
+
+#: objects/transform_types.cc:624
+msgid "Select the object of which you want to construct the shadow..."
+msgstr "Soyasini yasamoqçi bölgan obyektni tanlang..."
+
+#: objects/transform_types.cc:626
+msgid "Cast a shadow from this light source"
+msgstr "Bu yoruqlik manbaidan soya tuşiriş"
+
+#: objects/transform_types.cc:627
+msgid "Select the light source from which the shadow should originate..."
+msgstr "Soya çiqişi kerak bölgan yoruqlik manbaini tanlang..."
+
+#: objects/transform_types.cc:629
+msgid "Cast a shadow on the horizon represented by this line"
+msgstr "Bu çiziq bilan ifodalangan ufqqa soya tuşiriş"
+
+#: objects/transform_types.cc:629
+msgid "Select the horizon for the shadow..."
+msgstr "Soya uçun ufqni tanlang..."
+
+#: objects/transform_types.cc:809
+msgid "Transform this object"
+msgstr "Bu obyektni almaştiriş"
+
+#: objects/transform_types.cc:810
+msgid "Transform using this transformation"
+msgstr "Bu almaştiriş yordamida almaştiriş"
+
+#: objects/transform_types.cc:883
+msgid "Apply a similitude to this object"
+msgstr "Bu obyektga öxşaşlikni qöllaş"
+
+#: objects/transform_types.cc:884
+msgid "Apply a similitude with this center"
+msgstr "Bu markazli öxşaşlikni qöllaş"
+
+#: objects/transform_types.cc:884
+msgid "Select the center for the similitude..."
+msgstr "Öxşaşlik uçun markazni tanlang..."
+
+#: objects/transform_types.cc:886
+msgid "Apply a similitude mapping this point onto another point"
+msgstr "Bu nuqtani boşqa nuqtaga aks ettiruvçi öxşaşlikni qöllaş"
+
+#: objects/transform_types.cc:887
+msgid "Select the point which the similitude should map onto another point..."
+msgstr "Öxşaşlik boşqa nuqtaga aks ettirişi kerak bölgan nuqtani tanlang..."
+
+#: objects/transform_types.cc:890
+msgid "Apply a similitude mapping a point onto this point"
+msgstr "Nuqtani bu nuqtaga aks ettiruvçi öxşaşlikni qöllaş"
+
+#: objects/transform_types.cc:891
+msgid ""
+"Select the point onto which the similitude should map the first point..."
+msgstr "Öxşaşlik birinçi nuqtani aks ettirişi kerak bölgan nuqtani tanlang..."
+
+#: objects/vector_type.cc:12
+msgid "Construct a vector from this point"
+msgstr "Bu nuqtadan vektor yasaş"
+
+#: objects/vector_type.cc:12
+msgid "Select the start point of the new vector..."
+msgstr "Yangi vektorning boşlanğiç nuqtasini tanlang..."
+
+#: objects/vector_type.cc:13
+msgid "Construct a vector to this point"
+msgstr "Bu nuqtaga vektor yasaş"
+
+#: objects/vector_type.cc:13
+msgid "Select the end point of the new vector..."
+msgstr "Yangi vektorning oxirgi nuqtasini tanlang..."
+
+#: objects/vector_type.cc:44
+msgid "Construct the vector sum of this vector and another one."
+msgstr "Bu vektor va boşqa vektorning yiğindisini yasaş."
+
+#: objects/vector_type.cc:45
+msgid ""
+"Select the first of the two vectors of which you want to construct the sum..."
+msgstr "Yiğindisini yasamoqçi bölgan ikki vektorning birinçisini tanlang..."
+
+#: objects/vector_type.cc:48
+msgid "Construct the vector sum of this vector and the other one."
+msgstr "Bu vektor va boşqasining yiğindisini yasaş."
+
+#: objects/vector_type.cc:49
+msgid ""
+"Select the other of the two vectors of which you want to construct the sum..."
+msgstr "Yiğindisini yasamoqçi bölgan ikki vektorning boşqasini tanlang..."
+
+#: objects/vector_type.cc:51
+msgid "Construct the vector sum starting at this point."
+msgstr "Bu nuqtadan boşlanadigan vektor yiğindisini yasaş."
+
+#: objects/vector_type.cc:51
+msgid "Select the point to construct the sum vector in..."
+msgstr "Yiğindi vektorni yasaş uçun nuqtani tanlang..."
+
+#: scripting/newscriptwizard.cc:45
+#, kde-format
+msgctxt "@title:window"
+msgid "New Script"
+msgstr "Yangi skript"
+
+#: scripting/newscriptwizard.cc:56
+#, kde-format
+msgid ""
+"Select the argument objects (if any)\n"
+"in the Kig window and press \"Next\"."
+msgstr ""
+"Kig oynasida argument obyektlarini (agar bölşa)\n"
+"tanlang va «Keyingi» tugmasini bosing."
+
+#: scripting/newscriptwizard.cc:62
+#, kde-format
+msgid "Enter Code"
+msgstr "Kodni kiriting"
+
+#: scripting/script-common.cc:18
+#, kde-format
+msgid "Now fill in the code:"
+msgstr "Endi kodni kiriting:"
+
+#: scripting/script-common.cc:19
+#, kde-format
+msgid "Now fill in the Python code:"
+msgstr "Endi Python kodini kiriting:"
+
+#: scripting/script-common.cc:80
+#, kde-format
+msgctxt ""
+"Note to translators: this should be a default name for an argument in a Python"
+" function. The default is \"arg%1\" which would become arg1, arg2, etc. Give s"
+"omething which seems appropriate for your language."
+msgid "arg%1"
+msgstr "arg%1"
+
+#: scripting/script_mode.cc:182
+#, kde-format
+msgid ""
+"The Python interpreter caught an error during the execution of your script. Pl"
+"ease fix the script and click the Finish button again."
+msgstr "Skriptingizni bajariş vaqtida Python interpretatori xatolikka duç keldi. Iltimos, skriptni tuzating va «Tugatiş» tugmasini yana bosing."
+
+#: scripting/script_mode.cc:184 scripting/script_mode.cc:318
+#, kde-format
+msgid ""
+"The Python Interpreter generated the following error output:\n"
+"%1"
+msgstr ""
+"Python interpretatori quyidagi xato xabarini berdi:\n"
+"%1"
+
+#: scripting/script_mode.cc:187
+#, kde-format
+msgid ""
+"There seems to be an error in your script. The Python interpreter reported no "
+"errors, but the script does not generate a valid object. Please fix the script"
+", and click the Finish button again."
+msgstr "Skriptingizda xatolik borga öxşaydi. Python interpretatori xatolar haqida xabar bermadi, lekin skript yaroqli obyekt yaratmayapti. Iltimos, skriptni tuzating va «Tugatiş» tugmasini yana bosing."
+
+#: scripting/script_mode.cc:286
+#, kde-format
+msgctxt "@title:window 'Edit' is a verb"
+msgid "Edit Script"
+msgstr "Skriptni tahrirlaş"
+
+#: scripting/script_mode.cc:308
+#, kde-format
+msgid "Edit Python Script"
+msgstr "Python skriptini tahrirlaş"
+
+#: scripting/script_mode.cc:316
+#, kde-format
+msgid ""
+"The Python interpreter caught an error during the execution of your script. Pl"
+"ease fix the script."
+msgstr "Skriptingizni bajariş vaqtida Python interpretatori xatolikka duç keldi. Iltimos, skriptni tuzating."
+
+#: scripting/script_mode.cc:321
+#, kde-format
+msgid ""
+"There seems to be an error in your script. The Python interpreter reported no "
+"errors, but the script does not generate a valid object. Please fix the script"
+"."
+msgstr "Skriptingizda xatolik borga öxşaydi. Python interpretatori xatolar haqida xabar bermadi, lekin skript yaroqli obyekt yaratmayapti. Iltimos, skriptni tuzating."

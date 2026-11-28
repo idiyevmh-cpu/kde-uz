@@ -1,0 +1,426 @@
+# translation of kmenuedit.po to Uzbek
+# Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kmenuedit\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-14 00:49+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
+
+#: basictab.cpp:51
+#, kde-format
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#: basictab.cpp:60
+#, kde-format
+msgid "&Generic name:"
+msgstr "&Umumiy nomi:"
+
+#: basictab.cpp:68
+#, kde-format
+msgid "&Comment:"
+msgstr "I&zoh:"
+
+#: basictab.cpp:76
+#, kde-format
+msgctxt "@label:textfield"
+msgid "Environment variables:"
+msgstr "Muhit özgaruvçilari:"
+
+#: basictab.cpp:83
+#, kde-format
+msgctxt "@label:textbox the name or path to a command-line program"
+msgid "Program:"
+msgstr "Dastur:"
+
+#: basictab.cpp:90
+#, kde-format
+msgctxt "@label:textfield"
+msgid "Command-line arguments:"
+msgstr "Buyruqlar satri argumentlari:"
+
+#: basictab.cpp:94
+#, kde-format
+msgid ""
+"Following the command, you can have several place holders which will be replac"
+"ed with the actual values when the actual program is run:\n"
+"%f - a single file name\n"
+"%F - a list of files; use for applications that can open several local files a"
+"t once\n"
+"%u - a single URL\n"
+"%U - a list of URLs\n"
+"%d - the folder of the file to open\n"
+"%D - a list of folders\n"
+"%i - the icon\n"
+"%m - the mini-icon\n"
+"%c - the caption"
+msgstr ""
+"Buyruqdan söng dastur işga tuşirilganda haqiqiy qiymatlar bilan almaştiriladig"
+"an bir neçta örinbosarlar bölişi mumkin:\n%f - bitta fayl nomi\n%F - fayllar r"
+"öyxati; bir vaqtning özida bir neçta mahalliy fayllarni oça oladigan ilovalar "
+"uçun işlating\n%u - bitta URL\n%U - URL-lar röyxati\n%d - oçiladigan fayl jild"
+"i\n%D - jildlar röyxati\n%i - nişonça\n%m - mini-nişonça\n%c - sarlavha"
+
+#: basictab.cpp:109
+#, kde-format
+msgid "Enable &launch feedback"
+msgstr "&Işga tuşiriş aks-sadosini yoqiş"
+
+#: basictab.cpp:113
+#, kde-format
+msgid "Only show when logged into a Plasma session"
+msgstr "Faqat Plasma seansiga kirganda körsatiş"
+
+#: basictab.cpp:117
+#, kde-format
+msgid "Hidden entry"
+msgstr "Yaşirin band"
+
+#: basictab.cpp:129 preferencesdlg.cpp:63
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: basictab.cpp:142
+#, kde-format
+msgid "&Work path:"
+msgstr "&Işçi yöl:"
+
+#: basictab.cpp:155
+#, kde-format
+msgid "Run in term&inal"
+msgstr "&Terminalda bajariş"
+
+#: basictab.cpp:160
+#, kde-format
+msgid "Terminal &options:"
+msgstr "Terminalning &parametrlari:"
+
+#: basictab.cpp:175
+#, kde-format
+msgid "&Run as a different user"
+msgstr "Boşqa &foydalanuvçi sifatida bajariş"
+
+#: basictab.cpp:180
+#, kde-format
+msgid "&Username:"
+msgstr "F&oydalanuvçi:"
+
+#: basictab.cpp:195
+#, kde-format
+msgid "Run using dedicated &graphics card"
+msgstr "Alohida &videokarta yordamida işga tuşiriş"
+
+#: basictab.cpp:203
+#, kde-format
+msgid "Current shortcut &key:"
+msgstr "&Joriy tugmalar birikmasi:"
+
+#: basictab.cpp:214
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: globalaccel.cpp:33
+#, kde-format
+msgid "Launch %1"
+msgstr "%1 ni işga tuşiriş"
+
+#: kmenuedit.cpp:67
+#, kde-format
+msgid ""
+"This will hide the menu bar completely. You can show it again by typing %1."
+msgstr ""
+"Bu menyu panelini butunlay yaşiradi. Uni %1 tugmasini bosib qayta körsatişingi"
+"z mumkin."
+
+#: kmenuedit.cpp:70
+#, kde-format
+msgid "Hide menu bar"
+msgstr "Menyu panelini yaşiriş"
+
+#: kmenuedit.cpp:119
+#, kde-format
+msgid "&New Submenu..."
+msgstr "Yangi quyi &menyu"
+
+#: kmenuedit.cpp:123
+#, kde-format
+msgid "New &Item..."
+msgstr "Yangi &band"
+
+#: kmenuedit.cpp:127
+#, kde-format
+msgid "New S&eparator"
+msgstr "&Yangi ajratuvçi"
+
+#: kmenuedit.cpp:133
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Location"
+msgstr "Manzilni nusxalaş"
+
+#: kmenuedit.cpp:136
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Open Containing Folder"
+msgstr "&Joylaşgan jildini oçiş"
+
+#: kmenuedit.cpp:139
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: kmenuedit.cpp:143
+#, kde-format
+msgid "&New"
+msgstr "&Yangi"
+
+#: kmenuedit.cpp:151
+#, kde-format
+msgid "&Sort"
+msgstr "&Saralaş"
+
+#: kmenuedit.cpp:155
+#, kde-format
+msgid "&Sort Selection by Name"
+msgstr "Tanlanganlarni nomi böyiça &saralaş"
+
+#: kmenuedit.cpp:158
+#, kde-format
+msgid "&Sort Selection by Description"
+msgstr "Tanlanganlarni taʼrifi böyiça &saralaş"
+
+#: kmenuedit.cpp:162
+#, kde-format
+msgid "&Sort All by Name"
+msgstr "Barçasini nomi böyiça &saralaş"
+
+#: kmenuedit.cpp:165
+#, kde-format
+msgid "&Sort All by Description"
+msgstr "Barçasini taʼrifi böyiça &saralaş"
+
+#: kmenuedit.cpp:171
+#, kde-format
+msgid "Move &Up"
+msgstr "&Yuqoriga"
+
+#: kmenuedit.cpp:174
+#, kde-format
+msgid "Move &Down"
+msgstr "&Pastga"
+
+#: kmenuedit.cpp:182
+#, kde-format
+msgid "Restore to System Menu"
+msgstr "Tizim menyusiga qaytariş"
+
+#: kmenuedit.cpp:219
+#, kde-format
+msgid "Search..."
+msgstr "Qidiriş..."
+
+#: kmenuedit.cpp:220
+#, kde-format
+msgid "Search through the list of applications below"
+msgstr "Quyidagi ilovalar röyxatidan qidiriş"
+
+#: kmenuedit.cpp:288
+#, kde-format
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: kmenuedit.cpp:313
+#, kde-format
+msgid ""
+"You have made changes to the menu.\n"
+"Do you want to save the changes or discard them?"
+msgstr ""
+"Siz menyuga özgarişlar kiritdingiz.\nÖzgarişlarni saqlaşni xohlaysizmi yoki"
+" bekor qilişnimi?"
+
+#: kmenuedit.cpp:315
+#, kde-format
+msgid "Save Menu Changes?"
+msgstr "Menyuga kiritilgan özgarişlarni saqlaymi?"
+
+#. i18n: ectx: Menu (file)
+#: kmenueditui.rc:7
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (file_file_actions)
+#: kmenueditui.rc:15
+#, kde-format
+msgid "File Act&ions"
+msgstr "Fayl &amallari"
+
+#. i18n: ectx: Menu (edit)
+#: kmenueditui.rc:25
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: kmenueditui.rc:42
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: ToolBar (hamburgerBar)
+#: kmenueditui.rc:52
+#, kde-format
+msgid "Hamburger Menu Toolbar"
+msgstr "Gamburger menyusi asboblar paneli"
+
+#: main.cpp:29 main.cpp:39 main.cpp:53
+#, kde-format
+msgid "KDE Menu Editor"
+msgstr "KDE menyu tahrirçi"
+
+#: main.cpp:41
+#, kde-format
+msgid "KDE menu editor"
+msgstr "KDE menyu tahrirçi"
+
+#: main.cpp:43
+#, kde-format
+msgid "(C) 2000-2003, Waldo Bastian, Raffaele Sandrini, Matthias Elter"
+msgstr "(C) 2000-2003, Waldo Bastian, Raffaele Sandrini, Matthias Elter"
+
+#: main.cpp:44
+#, kde-format
+msgid "Waldo Bastian"
+msgstr "Waldo Bastian"
+
+#: main.cpp:44
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: main.cpp:45
+#, kde-format
+msgid "Raffaele Sandrini"
+msgstr "Raffaele Sandrini"
+
+#: main.cpp:45
+#, kde-format
+msgid "Previous Maintainer"
+msgstr "Oldingi taʼminotçi"
+
+#: main.cpp:46
+#, kde-format
+msgid "Matthias Elter"
+msgstr "Matthias Elter"
+
+#: main.cpp:46
+#, kde-format
+msgid "Original Author"
+msgstr "Birinçi muallif"
+
+#: main.cpp:47
+#, kde-format
+msgid "Montel Laurent"
+msgstr "Montel Laurent"
+
+#: main.cpp:56
+#, kde-format
+msgid ""
+"Entry and/or menu to select, e.g. \"org.kde.dolphin.desktop\", \"Utilties/org."
+"kde.kwrite.desktop\", \"Education/Mathematics\""
+msgstr "Tanlaş uçun band yoki menyu"
+
+#: menufile.cpp:94 menufile.cpp:105
+#, kde-format
+msgid "Could not write to %1"
+msgstr "%1'ga yozib bölmadi"
+
+#: preferencesdlg.cpp:26
+#, kde-format
+msgid "General options"
+msgstr "Umumiy parametrlar"
+
+#: preferencesdlg.cpp:31
+#, kde-format
+msgid "Spell Checking"
+msgstr "Imloni tekşiriş"
+
+#: preferencesdlg.cpp:32
+#, kde-format
+msgid "Spell checking Options"
+msgstr "Imloni tekşiriş variantlari"
+
+#: preferencesdlg.cpp:66
+#, kde-format
+msgid "Show hidden entries"
+msgstr "Yaşirin bandlarni körsatiş"
+
+#: treeview.cpp:180
+#, kde-format
+msgid " [Hidden]"
+msgstr " [Yaşirilgan]"
+
+#: treeview.cpp:1040
+#, kde-format
+msgid "New Submenu"
+msgstr "Yangi quyi menyu"
+
+#: treeview.cpp:1040
+#, kde-format
+msgid "Submenu name:"
+msgstr "Quyi menyuning nomi:"
+
+#: treeview.cpp:1107
+#, kde-format
+msgid "New Item"
+msgstr "Yangi band"
+
+#: treeview.cpp:1107
+#, kde-format
+msgid "Item name:"
+msgstr "Bandning nomi:"
+
+#: treeview.cpp:1810
+#, kde-format
+msgid "Menu changes could not be saved because of the following problem:"
+msgstr "Menyuga kiritilgan özgarişlar quyidagi muammoga köra saqlanmadi:"
+
+#: treeview.cpp:1857
+#, kde-format
+msgid ""
+"Do you want to restore the system menu? Warning: This will remove all custom m"
+"enus."
+msgstr ""
+"Tizim menyusini tiklaşni xohlaysizmi? Ogohlantiriş: Bu barça maxsus menyularni"
+" olib taşlaydi."
+
+#: treeview.cpp:1858
+#, kde-format
+msgctxt "@title:window"
+msgid "Restore Menu System"
+msgstr "Menyu tizimini tiklaş"

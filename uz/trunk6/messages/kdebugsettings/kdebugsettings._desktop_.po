@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdebugsettings._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-24 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/data/org.kde.kdebugsettings.desktop:5
+msgctxt "GenericName"
+msgid "Debug settings"
+msgstr "Sozlaş parametrlari"
+
+#: src/data/org.kde.kdebugsettings.desktop:49
+msgctxt "Name"
+msgid "KDebugSettings"
+msgstr "KDebugSettings"
+
+#: src/data/org.kde.kdebugsettings.desktop:94
+msgctxt "Comment"
+msgid "Configure debug output from Qt applications"
+msgstr "Qt ilovalaridan sozlaş çiqişini sozlaş"
+
+#: src/data/org.kde.kdebugsettings.desktop:138
+msgctxt "Keywords"
+msgid "log;logging;category;categories;journal;logging levels;debug;"
+msgstr "jurnal;jurnallaş;toifa;toifalar;jurnal darajalari;sozlaş;"

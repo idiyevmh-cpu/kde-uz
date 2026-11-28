@@ -1,0 +1,980 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: rkward__data\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 02:53+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#. i18n: ectx: <about name="...">
+#: rkward/plugins/data.pluginmap:10
+#, kde-format
+msgid "Data transformation and conversion"
+msgstr "Maʼlumotlarni almaştiriş va aylantiriş"
+
+#. i18n: ectx: <about shortinfo="...">
+#: rkward/plugins/data.pluginmap:10
+#, kde-format
+msgid ""
+"Plugins for transforming, subsetting, recoding, etc. of data. Part of the offi"
+"cial RKWard distribution"
+msgstr ""
+"Maʼlumotlarni almaştiriş, qism ajratiş, qayta kodlaş va boşqalar uçun plagin"
+"lar. Rasmiy RKWard distributivining bir qismi"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/data.pluginmap:24
+#, kde-format
+msgid "Generate random data"
+msgstr "Tasodifiy maʼlumotlarni yaratiş"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Sort data) <dialog label="...">
+#: rkward/plugins/data.pluginmap:25 rkward/plugins/data/sort.xml:42
+#, kde-format
+msgid "Sort data"
+msgstr "Maʼlumotlarni saralaş"
+
+#. i18n: ectx: <components> <component label="...">
+#: rkward/plugins/data.pluginmap:26
+#, kde-format
+msgid "Subset data.frame"
+msgstr "data.frame qism töplamini oliş"
+
+#. i18n: ectx: <components> <component label="...">
+#. i18n: ectx: (Loaded from Recode categorical data)
+#. i18n: ectx: (Recode categorical data) <title>
+#. i18n: ectx: (Recode categorical data) <dialog label="...">
+#: rkward/plugins/data.pluginmap:27 rkward/plugins/data/recode_categorical.js:93
+#: rkward/plugins/data/recode_categorical.rkh:8
+#: rkward/plugins/data/recode_categorical.xml:27
+#, kde-format
+msgid "Recode categorical data"
+msgstr "Kategoriyali maʼlumotlarni qayta kodlaş"
+
+#. i18n: ectx: <hierarchy> <menu label="...">
+#: rkward/plugins/data.pluginmap:31
+#, kde-format
+msgid "Data"
+msgstr "Maʼlumotlar"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="...">
+#: rkward/plugins/data/generate_random.xml:19
+#, kde-format
+msgid "Generate random data (normal distribution)"
+msgstr "Tasodifiy maʼlumotlarni yaratiş (normal taqsimot)"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
+#: rkward/plugins/data/generate_random.xml:21
+#, kde-format
+msgid "mu (mean)"
+msgstr "mu (örtaça)"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
+#: rkward/plugins/data/generate_random.xml:22
+#, kde-format
+msgid "sigma (standard deviation)"
+msgstr "sigma (standart çetlaşiş)"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <spinbox label="...">
+#: rkward/plugins/data/generate_random.xml:24
+#, kde-format
+msgid "Length of generated sequence"
+msgstr "Yaratilgan ketma-ketlik uzunligi"
+
+#. i18n: ectx: (Generate random data (normal distribution)) <dialog label="Generate random data (normal distribution)"> <saveobject label="...">
+#: rkward/plugins/data/generate_random.xml:25
+#, kde-format
+msgid "Save as"
+msgstr "Boşqa nom bilan saqlaş"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:25
+#, kde-format
+msgctxt "R code comment"
+msgid ""
+"Use as.character() as intermediate data format, to support adding and dropping"
+" levels"
+msgstr ""
+"Darajalarni qöşiş va olib taşlaşni qöllab-quvvatlaş uçun oraliq maʼlumot forma"
+"ti sifatida as.character() dan foydalaning"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:78
+#, kde-format
+msgid "Some input values were specified more than once: "
+msgstr "Baʼzi kiriş qiymatlari bir martadan köp körsatilgan: "
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:94
+#, kde-format
+msgid "Input variable"
+msgstr "Kiriş özgaruvçisi"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:95
+#, kde-format
+msgid "Output variable"
+msgstr "Çiqiş özgaruvçisi"
+
+#. i18n: ectx: (Loaded from Recode categorical data)
+#: rkward/plugins/data/recode_categorical.js:96
+#, kde-format
+msgid "Number of differences after recoding"
+msgstr "Qayta kodlaşdan keyingi farqlar soni"
+
+#. i18n: ectx: (Recode categorical data) <summary>
+#: rkward/plugins/data/recode_categorical.rkh:11
+#, kde-format
+msgid ""
+"Allows you to recode a vector with categorical data. This plugin also allows t"
+"o recode vectors that are coded numerically, but this only makes sense for num"
+"eric vectors with only a limited number of unique values."
+msgstr ""
+"Kategoriyali maʼlumotlarga ega vektorni qayta kodlaş imkonini beradi. Uşbu pla"
+"gin raqamli kodlangan vektorlarni ham qayta kodlaşga imkon beradi, ammo bu faq"
+"at çeklangan miqdordagi yagona qiymatlarga ega raqamli vektorlar uçun mantiqiy"
+"."
+
+#. i18n: ectx: (Recode categorical data) <usage>
+#: rkward/plugins/data/recode_categorical.rkh:15
+#, kde-format
+msgid ""
+"Select the vector to recode, and where to store the recoded data. Select the s"
+"torage mode of the resulting data. Then, on the second tab, specify the recodi"
+"ngs to make."
+msgstr ""
+"Qayta kodlanadigan vektorni va qayta kodlangan maʼlumotlarni qayerda saqlaşni "
+"tanlang. Natijaviy maʼlumotlarni saqlaş rejimini tanlang. Söngra, ikkinçi vara"
+"qda bajariladigan qayta kodlaşlarni körsating."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Select variable to recode")
+#: rkward/plugins/data/recode_categorical.rkh:21
+#, kde-format
+msgid "Select the vector to recode"
+msgstr "Qayta kodlanadigan vektorni tanlang"
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Save to")
+#: rkward/plugins/data/recode_categorical.rkh:24
+#, kde-format
+msgid ""
+"Select whether to overwrite/replace the input vector with the recoded data, or"
+" save to a different vector."
+msgstr ""
+"Kiriş vektorini qayta kodlangan maʼlumotlar bilan almaştiriş yoki boşqa vekt"
+"orga saqlaşni tanlang."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Object to save to")
+#: rkward/plugins/data/recode_categorical.rkh:27
+#, kde-format
+msgid "Pick a name (and optionally a container) for the recoded data."
+msgstr ""
+"Qayta kodlangan maʼlumotlar uçun nom (va ixtiyoriy ravişda konteyner) tanlang"
+"."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Data type after recoding")
+#: rkward/plugins/data/recode_categorical.rkh:30
+#, kde-format
+msgid "Storage mode of the recoded data."
+msgstr "Qayta kodlangan maʼlumotlarni saqlaş rejimi."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Preview")
+#: rkward/plugins/data/recode_categorical.rkh:33
+#, kde-format
+msgid ""
+"Show a preview of the recoding, as a table with two columns for old and new va"
+"lues. The preview is limited to the first 500 rows of data, for performance re"
+"asons."
+msgstr ""
+"Eski va yangi qiymatlar uçun ikkita ustunli jadval sifatida qayta kodlaşni old"
+"indan körişni körsatadi. Unumdorlik sababli oldindan köriş maʼlumotlarning das"
+"tlabki 500 satri bilan çeklangan."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Recodings")
+#: rkward/plugins/data/recode_categorical.rkh:37
+#, kde-format
+msgid ""
+"The upper half of this tab allows you to specify recodings for individual inpu"
+"t values. To add more recodings, click the \"add/+\"-button. To remove recodin"
+"gs, click the \"remove/x\"-button. For each recoding, select the following:"
+msgstr ""
+"Uşbu varaqning yuqori yarmi alohida kiriş qiymatlari uçun qayta kodlaşlarni kö"
+"rsatiş imkonini beradi. Köproq qayta kodlaş qöşiş uçun \"qöşiş/+\" tugmasini b"
+"osing. Qayta kodlaşni olib taşlaş uçun \"olib taşlaş/x\" tugmasini bosing. Har"
+" bir qayta kodlaş uçun quyidagilarni tanlang:"
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Old values")
+#: rkward/plugins/data/recode_categorical.rkh:41
+#, kde-format
+msgid ""
+"For each recoding to perform, first select the old value(s) to recode. This ca"
+"n be either NA/missing, or select non-NA value(s) on the left hand side, and a"
+"dd them to the values to be recoded by clicking the arrow-button. If several i"
+"nput values are to be replaced with one output value, you can select them all "
+"at once."
+msgstr ""
+"Bajariladigan har bir qayta kodlaş uçun avval qayta kodlanadigan eski qiymat(l"
+"ar)ni tanlang. Bu NA/yetişmayotgan qiymat bölişi mumkin yoki çap tomonda NA bö"
+"lmagan qiymat(lar)ni tanlab, strelka tugmasini bosiš orqali ularni qayta kodla"
+"nadigan qiymatlarga qöşing. Agar bir neçta kiriş qiymatlari bitta çiqiş qiymat"
+"i bilan almaştirilişi kerak bölsa, ularning barçasini birdaniga tanlaşingiz m"
+"umkin."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "New value")
+#: rkward/plugins/data/recode_categorical.rkh:46
+#, kde-format
+msgid ""
+"Enter the new value (or set it to be NA). For factors and character vectors, v"
+"alues will be quoted, automatically."
+msgstr ""
+"Yangi qiymatni kiriting (yoki uni NA qilib belgilang). Faktorlar va belgili ve"
+"ktorlar uçun qiymatlar avtomatik ravişda qöştirnoqqa olinadi."
+
+#. i18n: ectx: (Recode categorical data) <settings> <setting> (refers to element labelled "Any other values")
+#: rkward/plugins/data/recode_categorical.rkh:49
+#, kde-format
+msgid ""
+"Any input values (including NAs) for which no recoding was specified, above, c"
+"an either be left unchanged (\"Copy\"), or can be replaced with a specific val"
+"ue or NA."
+msgstr ""
+"Yuqorida qayta kodlaş körsatilmagan har qanday kiriş qiymatlari (jumladan NA) "
+"özgarişsiz qoldirilişi (\"Nusxa oliş\") yoki maʼlum bir qiymat yoxud NA bilan"
+" almaştirilişi mumkin."
+
+#. i18n: ectx: (Recode categorical data) <related>
+#: rkward/plugins/data/recode_categorical.rkh:54
+#, kde-format
+msgid "<link href=\"rkward://rhelp/recode\"/>"
+msgstr "<link href=\"rkward://rhelp/recode\"/>"
+
+#. i18n: ectx: (Recode categorical data) <technical>
+#: rkward/plugins/data/recode_categorical.rkh:61
+#, kde-format
+msgid ""
+"This plugin utilizes the <link href=\"rkward://component/rkward/level_select\""
+"/> and <link href=\"rkward://component/rkward/multi_input\"/> embeddable plugi"
+"ns."
+msgstr ""
+"Uşbu plagin <link href=\"rkward://component/rkward/level_select\"/> va <link h"
+"ref=\"rkward://component/rkward/multi_input\"/> örnatiladigan plaginlaridan fo"
+"ydalanadi."
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="...">
+#: rkward/plugins/data/recode_categorical.xml:28
+#, kde-format
+msgid "Input and output variables"
+msgstr "Kiriş va çiqiş özgaruvçilari"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <varslot label="...">
+#: rkward/plugins/data/recode_categorical.xml:30
+#, kde-format
+msgid "Select variable to recode"
+msgstr "Qayta kodlanadigan özgaruvçini tanlang"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <radio label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:32
+#: rkward/plugins/data/sort.xml:55
+#, kde-format
+msgid "Save to"
+msgstr "Saqlaş joyi"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <radio label="Save to"> <option label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <radio label="Save to"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:33
+#: rkward/plugins/data/sort.xml:56
+#, kde-format
+msgid "Same object"
+msgstr "Xuddi şu obyekt"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <radio label="Save to"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:34
+#, kde-format
+msgid "Other:"
+msgstr "Boşqa:"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <saveobject label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <saveobject label="...">
+#: rkward/plugins/data/recode_categorical.xml:36
+#: rkward/plugins/data/sort.xml:59
+#, kde-format
+msgid "Object to save to"
+msgstr "Saqlanadigan obyekt"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="...">
+#: rkward/plugins/data/recode_categorical.xml:38
+#, kde-format
+msgid "Data type after recoding"
+msgstr "Qayta kodlaşdan keyingi maʼlumot turi"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:39
+#, kde-format
+msgid "Character"
+msgstr "Belgili"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:40
+#, kde-format
+msgid "Factor"
+msgstr "Omil"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:41
+#, kde-format
+msgid "Numeric"
+msgstr "Raqamli"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <dropdown label="Data type after recoding"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:42
+#, kde-format
+msgid "Logical"
+msgstr "Mantiqiy"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <preview label="...">
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <preview label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Input and output variables"> <preview label="...">
+#: rkward/plugins/data/recode_categorical.xml:45
+#: rkward/plugins/data/sort.xml:62 rkward/plugins/data/subset_dataframe.xml:134
+#, kde-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="...">
+#: rkward/plugins/data/recode_categorical.xml:47
+#, kde-format
+msgid "Values"
+msgstr "Qiymatlar"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="...">
+#: rkward/plugins/data/recode_categorical.xml:49
+#, kde-format
+msgid "Recodings"
+msgstr "Qayta kodlaşlar"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <optioncolumn label="...">
+#: rkward/plugins/data/recode_categorical.xml:68
+#, kde-format
+msgid "Old value(s)"
+msgstr "Eski qiymat(lar)"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <optioncolumn label="...">
+#: rkward/plugins/data/recode_categorical.xml:72
+#, kde-format
+msgid "New value(s)"
+msgstr "Yangi qiymat(lar)"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:80
+#, kde-format
+msgid "Old values"
+msgstr "Eski qiymatlar"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="Old values"> <option label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="New value"> <option label="...">
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="Any other values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:81
+#: rkward/plugins/data/recode_categorical.xml:91
+#: rkward/plugins/data/recode_categorical.xml:104
+#, kde-format
+msgid "NA"
+msgstr "NA"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="Old values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:82
+#, kde-format
+msgid "Select value(s):"
+msgstr "Qiymat(lar)ni tanlang:"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:90
+#, kde-format
+msgid "New value"
+msgstr "Yangi qiymat"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> [...] <radio label="New value"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:92
+#, kde-format
+msgid "Value:"
+msgstr "Qiymati:"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <optionset label="Recodings"> <text>
+#: rkward/plugins/data/recode_categorical.xml:95
+#, kde-format
+msgid "(Value will be quoted, automatically)"
+msgstr "(Qiymat avtomatik ravişda qöştirnoqqa olinadi)"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="...">
+#: rkward/plugins/data/recode_categorical.xml:102
+#, kde-format
+msgid "Any other values"
+msgstr "Har qanday başqa qiymatlar"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="Any other values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:103
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#. i18n: ectx: (Recode categorical data) <dialog label="Recode categorical data"> <tab label="Values"> <radio label="Any other values"> <option label="...">
+#: rkward/plugins/data/recode_categorical.xml:105
+#, kde-format
+msgid "Custom value:"
+msgstr "Maxsus qiymat:"
+
+#. i18n: ectx: (Loaded from Sort data) <summary>
+#: rkward/plugins/data/sort.rkh:8
+#, kde-format
+msgid "Sort data. Currently data.frames, or individual vectors can be sorted."
+msgstr ""
+"Maʼlumotlarni saralaş. Hozirda data.frame'lar yoki alohida vektorlar saralaniş"
+"i mumkin."
+
+#. i18n: ectx: (Loaded from Sort data) <usage>
+#: rkward/plugins/data/sort.rkh:11
+#, kde-format
+msgid ""
+"Select the object to be sorted. For data.frames, also specify the column to so"
+"rt by. By default the object to be sorted is replaced with the sorted variant,"
+" but you can also specify to save to a separate object."
+msgstr ""
+"Saralanadigan obyektni tanlang. data.frame'lar uçun saralaş ustunini ham körsa"
+"ting. Sukut böyça saralanadigan obyekt saralangan variant bilan almaştiriladi"
+", ammo alohida obyektga saqlaşni ham körsatişingiz mumkin."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Object to be sorted")
+#: rkward/plugins/data/sort.rkh:17
+#, kde-format
+msgid ""
+"The object to sort. If a data.frame editor window is currently active, the cor"
+"responding object name will be filled in as a default."
+msgstr ""
+"Saralanadigan obyekt. Agar hozirda data.frame muharriri oynasi faol bölsa, teg"
+"işli obyekt nomi sukut böyça töldiriladi."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Sort by")
+#: rkward/plugins/data/sort.rkh:18
+#, kde-format
+msgid "Only for data.frame objects. Select the column(s) to sort by."
+msgstr "Faqat data.frame obyektlari uçun. Saralaş ustun(lar)ini tanlang."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Save to")
+#: rkward/plugins/data/sort.rkh:19
+#, kde-format
+msgid ""
+"Choose \"Same object\" (the default) to replace the object to be sorted with t"
+"he sorted variant. If, instead, you want to keep the unsorted object, choose "
+"\"Another object\" to save the sorted object, separately."
+msgstr ""
+"Saralanadigan obyektni saralangan variant bilan almaştiriş uçun \"Xuddi şu ob"
+"yekt\"ni (standart) tanlang. Agar buning örniga saralanmagan obyektni saqlab q"
+"olmoqçi bölsangiz, saralangan obyektni alohida saqlaş uçun \"Boşqa obyekt\"ni"
+" tanlang."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Object to save to")
+#: rkward/plugins/data/sort.rkh:20
+#, kde-format
+msgid ""
+"Only, if you selected \"Another object\", above: Specify the object to save to"
+"."
+msgstr ""
+"Faqat yuqorida \"Boşqa obyekt\"ni tanlagan bölsangiz: saqlanadigan obyektni k"
+"örsating."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Preview")
+#: rkward/plugins/data/sort.rkh:21
+#, kde-format
+msgid ""
+"Show a preview of the sorted data. The preview is limited to 200 rows and 50 c"
+"olumns of data, for performance reasons."
+msgstr ""
+"Saralangan maʼlumotlarni oldindan körişni körsatadi. Unumdorlik sababli oldind"
+"an köriş 200 satr va 50 ustun maʼlumot bilan çeklangan."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Sort order")
+#: rkward/plugins/data/sort.rkh:24
+#, kde-format
+msgid "Sort in ascending or descending order."
+msgstr "Ösiş yoki kamayiş tartibida saralaş."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Sort mode")
+#: rkward/plugins/data/sort.rkh:25
+#, kde-format
+msgid ""
+"Allows to apply conversions, which may affect sort order (when sorting data.fr"
+"ames, this option is available for each column to sort by)."
+msgstr ""
+"Saralaş tartibiga taʼsir qilişi mumkin bölgan aylantirişlarni qöllaş imkonini "
+"beradi (data.frame'larni saralaşda uşbu parametr har bir saralaş ustuni uçun m"
+"avjud)."
+
+#. i18n: ectx: (Loaded from Sort data) <settings> <setting> (refers to element labelled "Order")
+#: rkward/plugins/data/sort.rkh:26
+#, kde-format
+msgid ""
+"When sorting data.frames, this option allows to reverse the global sort order "
+"for individual columns."
+msgstr ""
+"data.frame'larni saralaşda uşbu parametr alohida ustunlar uçun global saralaş "
+"tartibini teskari qiliş imkonini beradi."
+
+#. i18n: ectx: (Loaded from Sort data) <related>
+#: rkward/plugins/data/sort.rkh:28
+#, kde-format
+msgid "<link href=\"rkward://rhelp/order\"/>"
+msgstr "<link href=\"rkward://rhelp/order\"/>"
+
+#. i18n: ectx: (Sort data)
+#: rkward/plugins/data/sort.xml:36
+#, kde-format
+msgid "Sorting this type of object is not supported in this plugin"
+msgstr "Uşbu plaginda bunday turdagi obyektni saralaş qöllab-quvvatlanmaydi"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="...">
+#: rkward/plugins/data/sort.xml:44
+#, kde-format
+msgid "Basic settings"
+msgstr "Asosiy sozlamalar"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <varslot label="...">
+#: rkward/plugins/data/sort.xml:48
+#, kde-format
+msgid "Object to be sorted"
+msgstr "Saralanadigan obyekt"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <varslot label="...">
+#: rkward/plugins/data/sort.xml:51
+#, kde-format
+msgid "Sort by"
+msgstr "Saralaş tartibi"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Basic settings"> <radio label="Save to"> <option label="...">
+#: rkward/plugins/data/sort.xml:57
+#, kde-format
+msgid "Another object"
+msgstr "Boşqa obyekt"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="...">
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <radio label="...">
+#: rkward/plugins/data/sort.xml:64 rkward/plugins/data/sort.xml:65
+#, kde-format
+msgid "Sort order"
+msgstr "Saralaş tartibi"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <radio label="Sort order"> <option label="...">
+#: rkward/plugins/data/sort.xml:66
+#, kde-format
+msgid "Ascending"
+msgstr "Ösiş tartibida"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <radio label="Sort order"> <option label="...">
+#: rkward/plugins/data/sort.xml:67
+#, kde-format
+msgid "Descending"
+msgstr "Kamayiş tartibida"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="...">
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <optioncolumn label="...">
+#: rkward/plugins/data/sort.xml:70 rkward/plugins/data/sort.xml:97
+#, kde-format
+msgid "Sort mode"
+msgstr "Saralaş rejimi"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:71
+#, kde-format
+msgid "Sort as is"
+msgstr "Boriça saralaş"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:72
+#, kde-format
+msgid "Sort as character"
+msgstr "Belgi sifatida saralaş"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:73
+#, kde-format
+msgid "Sort as number"
+msgstr "Raqam sifatida saralaş"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <dropdown label="Sort mode"> <option label="...">
+#: rkward/plugins/data/sort.xml:74
+#, kde-format
+msgid "Sort by custom function:"
+msgstr "Maxsus funksiya böyça saralaş:"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <input label="...">
+#: rkward/plugins/data/sort.xml:76
+#, kde-format
+msgid "Function(_X_) to use for sorting"
+msgstr "Saralaş uçun işlatiladigan funksiya (_X_)"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <checkbox label="...">
+#: rkward/plugins/data/sort.xml:90
+#, kde-format
+msgid "Reverse sort order"
+msgstr "Saralaş tartibini teskari qiliş"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <optioncolumn label="...">
+#: rkward/plugins/data/sort.xml:94
+#, kde-format
+msgid "Object"
+msgstr "Obyekt"
+
+#. i18n: ectx: (Sort data) <dialog label="Sort data"> <tab label="Sort order"> <optionset> <optioncolumn label="...">
+#: rkward/plugins/data/sort.xml:95
+#, kde-format
+msgid "Order"
+msgstr "Tartib"
+
+#. i18n: ectx: (subset_dataframe) <title>
+#: rkward/plugins/data/subset_dataframe.rkh:10
+#, kde-format
+msgid "subset_dataframe"
+msgstr "subset_dataframe"
+
+#. i18n: ectx: (subset_dataframe) <summary>
+#: rkward/plugins/data/subset_dataframe.rkh:13
+#, kde-format
+msgid "Select a subset of rows and / or columns of a data.frame"
+msgstr "data.frame ning satrlar va/yoki ustunlar qism töplamini tanlaş"
+
+#. i18n: ectx: (subset_dataframe) <usage>
+#: rkward/plugins/data/subset_dataframe.rkh:16
+#, kde-format
+msgid ""
+"Select the data.frame to subset. Then specify rules to filter by rows / cases,"
+" and / or columns. A data.frame containing only the specified subset is saved "
+"to your workspace."
+msgstr ""
+"Qism töplam olinadigan data.frame'ni tanlang. Söngra satrlar / holatlar va / y"
+"oki ustunlar böyça filtrlaş qoidalarini körsating. Faqat körsatilgan qism töp"
+"lamni öz içiga olgan data.frame işçi maydoningizga saqlanadi."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Data (data.frame)")
+#: rkward/plugins/data/subset_dataframe.rkh:23
+#, kde-format
+msgid "Select the data.frame to subset."
+msgstr "Qism töplam olinadigan data.frame'ni tanlang."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Preview")
+#: rkward/plugins/data/subset_dataframe.rkh:26
+#, kde-format
+msgid ""
+"Preview the resulting subset. Note that the preview is limited to the first 50"
+"0 rows and 100 columns, for performance reasons."
+msgstr ""
+"Hosil bölgan qism töplamni oldindan köriş. Eʼtibor bering, unumdorlik sababli "
+"oldindan köriş dastlabki 500 satr va 100 ustun bilan çeklangan."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Filter by variable")
+#: rkward/plugins/data/subset_dataframe.rkh:30
+#, kde-format
+msgid ""
+"Select a column of the data.frame specifying the condition to filter cases on."
+" Leave empty, if you do not want to filter on a column."
+msgstr ""
+"Holatlarni filtrlaş şartini belgilovçi data.frame ustunini tanlang. Agar ustu"
+"n böyça filtrlaşni xohlamasangiz, böş qoldiring."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Keep cases matching rule")
+#: rkward/plugins/data/subset_dataframe.rkh:33
+#, kde-format
+msgid ""
+"Select the type of condition. Note that depending on the type of the filter va"
+"riable, different options are available"
+msgstr ""
+"Şart turini tanlang. Eʼtibor bering, filtr özgaruvçisi turiga qarab turli para"
+"metrlar mavjud"
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Value (pasted as-is, use proper quoting!)")
+#: rkward/plugins/data/subset_dataframe.rkh:36
+#, kde-format
+msgid ""
+"The value to compare against (for condition types equal / not equal, and one o"
+"f / not one of). Note that this will be pasted as R code, verbatim. This means"
+", you can specify any valid R expression, including the name of another column"
+" of the data.frame. However, if you want to compare to fixed strings, you will"
+" have to make sure to quote these. E.g. 'c (\"City A\", \"City B\")'."
+msgstr ""
+"Taqqoslanadigan qiymat (teng / teng emas va biriga tegişli / biriga tegişli em"
+"as şart turlari uçun). Eʼtibor bering, bu R kodi sifatida aynan joylanadi. Bu "
+"şuni anglatadiki, siz istalgan töğri R ifodasini, jumladan data.frame ning baş"
+"qa ustuni nomini körsatişingiz mumkin. Biroq, agar qatʼiy satrlar bilan taqqos"
+"lamoqçi bölsangiz, ularni qöştirnoqqa olişingiz kerak böladi. Masalan: 'c (\"C"
+"ity A\", \"City B\")'."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Minimum (or empty)")
+#: rkward/plugins/data/subset_dataframe.rkh:39
+#, kde-format
+msgid ""
+"For comparing against ranges (condition types in between / not in between), mi"
+"nimum and / or maximum values can be specified. If either is omitted, only the"
+" other is checked (i.e. greater / smaller than). Note that this will be pasted"
+" as R code, verbatim. This means, you can specify any valid R expression, incl"
+"uding the name of another column of the data.frame."
+msgstr ""
+"Oraliqlar bilan taqqoslaş uçun (orasida / orasida emas şart turlari) minimal v"
+"a / yoki maksimal qiymatlar körsatilişi mumkin. Agar ulardan biri tuşirib qold"
+"irilsa, faqat ikkinçisi tekşiriladi (yaʼni katta / kiçik). Eʼtibor bering, bu "
+"R kodi sifatida aynan joylanadi. Bu şuni anglatadiki, siz istalgan töğri R ifo"
+"dasini, jumladan data.frame ning başqa ustuni nomini körsatişingiz mumkin."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Included (>=)")
+#: rkward/plugins/data/subset_dataframe.rkh:42
+#, kde-format
+msgid ""
+"Whether the minimum value is contained in the range to check against (i.e. com"
+"pare 'larger or equal (&gt;=)')."
+msgstr ""
+"Minimal qiymat tekşiriladigan oraliqqa kiritilganmi (yaʼni 'katta yoki teng (&"
+"gt;=)' taqqoslaşi)."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Maximum (or empty)")
+#: rkward/plugins/data/subset_dataframe.rkh:45
+#, kde-format
+msgid "See above. Maximum value."
+msgstr "Yuqoriga qarang. Maksimal qiymat."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Included (<=)")
+#: rkward/plugins/data/subset_dataframe.rkh:48
+#, kde-format
+msgid ""
+"Whether the maximum value is contained in the range to check against (i.e. com"
+"pare 'smaller or equal (&lt;=)')."
+msgstr ""
+"Maksimal qiymat tekşiriladigan oraliqqa kiritilganmi (yaʼni 'kiçik yoki teng ("
+"&lt;=)' taqqoslaşi)."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Expression (or empty)")
+#: rkward/plugins/data/subset_dataframe.rkh:52
+#, kde-format
+msgid ""
+"You can also filter rows / cases by a custom R expression. If using this in co"
+"mbination with filtering by a column (see above), both conditions are combined"
+" by logical 'and' (&amp;). Leave empty, if you do not want to filter on a cust"
+"om expression."
+msgstr ""
+"Satrlar / holatlarni maxsus R ifodasi böyça ham filtrlaşingiz mumkin. Agar bu"
+"ni ustun böyça filtrlaş (yuqoriga qarang) bilan birgalikda işlatsangiz, ikkal"
+"a şart mantiqiy 'va' (&amp;) bilan birlaştiriladi. Agar maxsus ifoda böyça fi"
+"ltrlaşni xohlamasangiz, böş qoldiring."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Only use a subset of variables")
+#: rkward/plugins/data/subset_dataframe.rkh:56
+#, kde-format
+msgid ""
+"Check this, if you want to remove some columns from the resulting data.frame. "
+"Otherwise, all columns will be included."
+msgstr ""
+"Agar natijaviy data.frame dan baʼzi ustunlarni olib taşlamoqçi bölsangiz, buni"
+" belgilang. Aks holda barça ustunlar kiritiladi."
+
+#. i18n: ectx: (subset_dataframe) <settings> <setting> (refers to element labelled "Selected variables")
+#: rkward/plugins/data/subset_dataframe.rkh:59
+#, kde-format
+msgid "Variables to include in the resulting data.frame"
+msgstr "Natijaviy data.frame ga kiritiladigan özgaruvçilar"
+
+#. i18n: ectx: (subset_dataframe) <related>
+#: rkward/plugins/data/subset_dataframe.rkh:63
+#, kde-format
+msgid "<link href=\"rkward://rhelp/subset\"/>"
+msgstr "<link href=\"rkward://rhelp/subset\"/>"
+
+#. i18n: ectx: (Subset of data) <dialog label="...">
+#: rkward/plugins/data/subset_dataframe.xml:73
+#, kde-format
+msgid "Subset of data"
+msgstr "Maʼlumotlar qism töplami"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <varselector label="...">
+#: rkward/plugins/data/subset_dataframe.xml:75
+#, kde-format
+msgid "Select data"
+msgstr "Maʼlumotlarni tanlang"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <varslot label="...">
+#: rkward/plugins/data/subset_dataframe.xml:77
+#, kde-format
+msgid "Data (data.frame)"
+msgstr "Maʼlumotlar (data.frame)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="...">
+#: rkward/plugins/data/subset_dataframe.xml:79
+#, kde-format
+msgid "Filter cases"
+msgstr "Holatlarni filtrlaş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="...">
+#: rkward/plugins/data/subset_dataframe.xml:81
+#, kde-format
+msgid "Filter rows by variable"
+msgstr "Satrlarni özgaruvçi böyça filtrlaş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <varslot label="...">
+#: rkward/plugins/data/subset_dataframe.xml:82
+#, kde-format
+msgid "Filter by variable"
+msgstr "Özgaruvçi böyça filtrlaş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <dropdown label="...">
+#: rkward/plugins/data/subset_dataframe.xml:83
+#: rkward/plugins/data/subset_dataframe.xml:91
+#: rkward/plugins/data/subset_dataframe.xml:96
+#: rkward/plugins/data/subset_dataframe.xml:100
+#, kde-format
+msgid "Keep cases matching rule"
+msgstr "Qoidaga mos keladigan holatlarni saqlaş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:84
+#: rkward/plugins/data/subset_dataframe.xml:92
+#, no-c-format, kde-format
+msgid "is one of (%in%)"
+msgstr "biriga tegişli (%in%)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:85
+#: rkward/plugins/data/subset_dataframe.xml:93
+#, no-c-format, kde-format
+msgid "is not one of (!%in%)"
+msgstr "biriga tegişli emas (!%in%)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:86
+#: rkward/plugins/data/subset_dataframe.xml:94
+#: rkward/plugins/data/subset_dataframe.xml:101
+#, kde-format
+msgid "is equal (==)"
+msgstr "teng (==)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:87
+#: rkward/plugins/data/subset_dataframe.xml:102
+#, kde-format
+msgid "is not equal (!=)"
+msgstr "teng emas (!=)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:88
+#: rkward/plugins/data/subset_dataframe.xml:103
+#, kde-format
+msgid "is in between"
+msgstr "orasida"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:89
+#: rkward/plugins/data/subset_dataframe.xml:104
+#, kde-format
+msgid "is not between"
+msgstr "orasida emas"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:97
+#, kde-format
+msgid "is TRUE"
+msgstr "TRUE (ROST)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> [...] <dropdown label="Keep cases matching rule"> <option label="...">
+#: rkward/plugins/data/subset_dataframe.xml:98
+#, kde-format
+msgid "is FALSE"
+msgstr "FALSE (YOLĞON)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:106
+#, kde-format
+msgid "Value (pasted as-is, use proper quoting!)"
+msgstr "Qiymat (aynan joylanadi, töğri qöştirnoq işlating!)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:109
+#, kde-format
+msgid "Minimum (or empty)"
+msgstr "Minimum (yoki böş)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <checkbox label="...">
+#: rkward/plugins/data/subset_dataframe.xml:110
+#, kde-format
+msgid "Included (>=)"
+msgstr "Kiritilgan (>=)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:113
+#, kde-format
+msgid "Maximum (or empty)"
+msgstr "Maksimum (yoki böş)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by variable"> <checkbox label="...">
+#: rkward/plugins/data/subset_dataframe.xml:114
+#, kde-format
+msgid "Included (<=)"
+msgstr "Kiritilgan (<=)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="...">
+#: rkward/plugins/data/subset_dataframe.xml:118
+#, kde-format
+msgid "Filter rows by expression"
+msgstr "Satrlarni ifoda böyça filtrlaş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter cases"> <frame label="Filter rows by expression"> <input label="...">
+#: rkward/plugins/data/subset_dataframe.xml:119
+#, kde-format
+msgid "Expression (or empty)"
+msgstr "Ifoda (yoki böş)"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="...">
+#: rkward/plugins/data/subset_dataframe.xml:124
+#, kde-format
+msgid "Filter columns"
+msgstr "Ustunlarni filtrlaş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter columns"> <frame label="...">
+#: rkward/plugins/data/subset_dataframe.xml:126
+#, kde-format
+msgid "Only use a subset of variables"
+msgstr "Faqat özgaruvçilarning qism töplamidan foydalaniş"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <tab label="Filter columns"> <frame label="Only use a subset of variables"> <varslot label="...">
+#: rkward/plugins/data/subset_dataframe.xml:127
+#, kde-format
+msgid "Selected variables"
+msgstr "Tanlangan özgaruvçilar"
+
+#. i18n: ectx: (Subset of data) <dialog label="Subset of data"> <saveobject label="...">
+#: rkward/plugins/data/subset_dataframe.xml:133
+#, kde-format
+msgid "Save results to workspace"
+msgstr "Natijalarni işçi maydoniga saqlaş"
+
+#. i18n: ectx: <snippets> <snippet> <author name="...">
+#: rkward/plugins/pluginmap_meta.inc:9
+#, kde-format
+msgctxt "Author name"
+msgid "RKWard Team"
+msgstr "RKWard jamoasi"

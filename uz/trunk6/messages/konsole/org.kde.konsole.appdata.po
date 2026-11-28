@@ -1,0 +1,72 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.konsole.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-06-20 00:47+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.konsole.appdata.xml:6
+msgid "Konsole"
+msgstr "Konsole"
+
+#. (itstool) path: component/summary
+#: org.kde.konsole.appdata.xml:7
+msgid "Use the command line interface"
+msgstr "Buyruqlar qatori interfeysidan foydalaniş"
+
+#. (itstool) path: description/p
+#: org.kde.konsole.appdata.xml:12
+msgid "Konsole is a terminal to run a command shell. It provides a command line interface for directly controlling your computer."
+msgstr "Konsole — buyruqlar qobiğini işga tuşiriş uçun möljallangan terminal. U kompyuterni töğridan-töğri boşqariş uçun buyruqlar qatori interfeysini taqdim etadi."
+
+#. (itstool) path: description/p
+#: org.kde.konsole.appdata.xml:13
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.konsole.appdata.xml:15
+msgid "Tabs"
+msgstr "Tablar"
+
+#. (itstool) path: ul/li
+#: org.kde.konsole.appdata.xml:16
+msgid "Multiple profiles"
+msgstr "Bir neçta profillar"
+
+#. (itstool) path: ul/li
+#: org.kde.konsole.appdata.xml:17
+msgid "Silence and Activity monitoring"
+msgstr "Sukunat va faollikni kuzatib boriş"
+
+#. (itstool) path: ul/li
+#: org.kde.konsole.appdata.xml:18
+msgid "Bookmark support"
+msgstr "Xatçöplarni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.konsole.appdata.xml:19
+msgid "Searching"
+msgstr "Qidiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.konsole.appdata.xml:20
+msgid "Saving output"
+msgstr "Çiqiş maʼlumotlarini saqlaş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.konsole.appdata.xml:46
+msgid "Konsole being used as a terminal emulator"
+msgstr "Konsole terminal emulyatori sifatida işlatilmoqda"

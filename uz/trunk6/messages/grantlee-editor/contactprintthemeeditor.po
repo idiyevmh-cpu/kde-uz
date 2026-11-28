@@ -1,0 +1,229 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: contactprintthemeeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:47+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: contactprintthemeconfiguredialog.cpp:35
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: contactprintthemeconfiguredialog.cpp:46
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Default contact:"
+msgstr "Andoza kontakt:"
+
+#: contactprintthemeconfiguredialog.cpp:52
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: contactprintthemeconfiguredialog.cpp:55
+#, kde-format
+msgid "Default Template"
+msgstr "Andoza şablon"
+
+#. i18n: ectx: Menu (edit)
+#: contactprintthemeeditorui.rc:16
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (Display)
+#: contactprintthemeeditorui.rc:22
+#, kde-format
+msgid "&Display"
+msgstr "&Köriniş"
+
+#: editorpage.cpp:58
+#, kde-format
+msgid "Theme Templates:"
+msgstr "Mavzu şablonlari:"
+
+#: main.cpp:24 main.cpp:26
+#, kde-format
+msgid "Contact Print Theme Editor"
+msgstr "Kontaktni çop etiş mavzusi tahrirlovçisi"
+
+#: main.cpp:28
+#, kde-format
+msgid "Copyright © 2015-%1 contactprintthemeeditor authors"
+msgstr "Mualliflik huquqi © 2015-%1 contactprintthemeeditor mualliflari"
+
+#: main.cpp:29
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:29
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: themeeditormainwindow.cpp:79
+#, kde-format
+msgid "Load Recent Theme..."
+msgstr "Yaqindagi mavzuni yuklaş..."
+
+#: themeeditormainwindow.cpp:86
+#, kde-format
+msgctxt "@action"
+msgid "Add Extra Page..."
+msgstr "Qöşimça sahifa qöşiş..."
+
+#: themeeditormainwindow.cpp:90
+#, kde-format
+msgid "Upload theme..."
+msgstr "Mavzuni yuklaş..."
+
+#: themeeditormainwindow.cpp:96
+#, kde-format
+msgid "New theme..."
+msgstr "Yangi mavzu..."
+
+#: themeeditormainwindow.cpp:99
+#, kde-format
+msgid "Open theme..."
+msgstr "Mavzuni oçiş..."
+
+#: themeeditormainwindow.cpp:101
+#, kde-format
+msgid "Save theme"
+msgstr "Mavzuni saqlaş"
+
+#: themeeditormainwindow.cpp:104
+#, kde-format
+msgid "Save theme as..."
+msgstr "Mavzuni boşqa nom bilan saqlaş..."
+
+#: themeeditormainwindow.cpp:110
+#, kde-format
+msgctxt "@action"
+msgid "Install theme"
+msgstr "Mavzuni örnatiş"
+
+#: themeeditormainwindow.cpp:114
+#, kde-format
+msgctxt "@action"
+msgid "Insert File..."
+msgstr "Fayl qöyiş..."
+
+#: themeeditormainwindow.cpp:118
+#, kde-format
+msgctxt "@action"
+msgid "Manage themes..."
+msgstr "Mavzularni boşqariş..."
+
+#: themeeditormainwindow.cpp:122
+#, kde-format
+msgid "Update view"
+msgstr "Körinişni yangilaş"
+
+#: themeeditormainwindow.cpp:193 themeeditormainwindow.cpp:326
+#, kde-format
+msgid "Select theme directory"
+msgstr "Mavzu katalogini tanlang"
+
+#: themeeditormainwindow.cpp:209
+#, kde-format
+msgid "Directory does not contain a theme file. We cannot load theme."
+msgstr "Katalogda mavzu fayli yöq. Mavzuni yuklab bölmaydi."
+
+#: themeeditorpage.cpp:42
+#, kde-format
+msgid "Editor (%1)"
+msgstr "Tahrirlovçi (%1)"
+
+#: themeeditorpage.cpp:48
+#, kde-format
+msgid "Desktop File"
+msgstr "Desktop fayli"
+
+#: themeeditorpage.cpp:136
+#, kde-format
+msgid "Theme already exists. Do you want to overwrite it?"
+msgstr "Mavzu allaqaçon mavjud. Uning ustidan yozişni xohlaysizmi?"
+
+#: themeeditorpage.cpp:137
+#, kde-format
+msgid "Theme already exists"
+msgstr "Mavzu allaqaçon mavjud"
+
+#: themeeditorpage.cpp:145
+#, kde-format
+msgid "Cannot create theme folder."
+msgstr "Mavzu jildini yaratib bölmadi."
+
+#: themeeditorpage.cpp:155
+#, kde-format
+msgid "Theme installed in \"%1\""
+msgstr "Mavzu «%1» ga örnatildi"
+
+#: themeeditorpage.cpp:176
+#, kde-format
+msgid "We cannot add preview file in zip file"
+msgstr "Zip fayliga oldindan köriş faylini qöşib bölmaydi"
+
+#: themeeditorpage.cpp:176
+#, kde-format
+msgid "Failed to add file."
+msgstr "Fayl qöşib bölmadi."
+
+#: themeeditorpage.cpp:190
+#, kde-format
+msgid "My favorite KMail header"
+msgstr "Mening sevimli KMail sarlavham"
+
+#: themeeditorpage.cpp:213
+#, kde-format
+msgid "Filename of extra page"
+msgstr "Qöşimça sahifa fayl nomi"
+
+#: themeeditorpage.cpp:213
+#, kde-format
+msgid "Filename:"
+msgstr "Fayl nomi:"
+
+#: themeeditorpage.cpp:259
+#, kde-format
+msgid "Do you want to save current project?"
+msgstr "Joriy loyihani saqlaşni xohlaysizmi?"
+
+#: themeeditorpage.cpp:260
+#, kde-format
+msgid "Save current project"
+msgstr "Joriy loyihani saqlaş"
+
+#: themetemplatewidget.cpp:37
+#, kde-format
+msgid "You can drag and drop element on editor to import template"
+msgstr ""
+"Şablonni import qiliş uçun elementni tahrirlovçiga sudrab taşlaşingiz mumkin"

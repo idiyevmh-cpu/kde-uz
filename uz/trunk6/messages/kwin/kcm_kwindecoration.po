@@ -1,0 +1,253 @@
+# translation of kcmkwindecoration.po to Uzbek
+# Copyright (C) 2003, 2004, 2005 Free Software Foundation, Inc.
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kcm_kwindecoration\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 19:34+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: declarative-plugin/buttonsmodel.cpp:56
+#, kde-format
+msgid "Window menu"
+msgstr "Oyna menyusi"
+
+#: declarative-plugin/buttonsmodel.cpp:58
+#, kde-format
+msgid "Application menu"
+msgstr "Ilova menyusi"
+
+#: declarative-plugin/buttonsmodel.cpp:60
+#, kde-format
+msgid "On all desktops"
+msgstr "Barça iş stollarida"
+
+#: declarative-plugin/buttonsmodel.cpp:62
+#, kde-format
+msgid "Minimize"
+msgstr "Qayiriş"
+
+#: declarative-plugin/buttonsmodel.cpp:64
+#, kde-format
+msgid "Maximize"
+msgstr "Yoyiş"
+
+#: declarative-plugin/buttonsmodel.cpp:66
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: declarative-plugin/buttonsmodel.cpp:68
+#, kde-format
+msgid "Context help"
+msgstr "Matnli yordam"
+
+#: declarative-plugin/buttonsmodel.cpp:70
+#, kde-format
+msgid "Keep below other windows"
+msgstr "Boşqa oynalar ostida uşlab turiş"
+
+#: declarative-plugin/buttonsmodel.cpp:72
+#, kde-format
+msgid "Keep above other windows"
+msgstr "Boşqa oynalar ustida uşlab turiş"
+
+#: declarative-plugin/buttonsmodel.cpp:74
+#, kde-format
+msgid "Hide from screenshots and screen recordings"
+msgstr "Skrinşotlar va ekran yozuvlaridan yaşiriş"
+
+#: declarative-plugin/buttonsmodel.cpp:76
+#, kde-format
+msgid "Spacer"
+msgstr "Böşliq"
+
+#: kcm.cpp:188
+#, kde-format
+msgctxt "%1 is the name of a border size"
+msgid "Theme default (%1)"
+msgstr "Birlamçi mavzu (%1)"
+
+#: kwin-applywindowdecoration.cpp:34
+#, kde-format
+msgid "This tool allows you to set the window decoration theme for the currently active session, without accidentally setting it to one that is either not available, or which is already set."
+msgstr "Uşbu vosita mavjud bölmagan yoki allaqaçon örnatilgan mavzuni adaşib örnatib qöymasdan, joriy faol seans uçun oyna bezaklari mavzusini sozlaş imkonini beradi."
+
+#: kwin-applywindowdecoration.cpp:35
+#, kde-format
+msgid "The name of the window decoration theme you wish to set for KWin. Passing a full path will attempt to find a theme in that directory, and then apply that if one can be deduced."
+msgstr "KWin uçun örnatmoqçi bölgan oyna bezaklari mavzusi nomi. Töliq yölni körsatiş öşa jilddan mavzuni topişga va uni qöllaşga harakat qiladi."
+
+#: kwin-applywindowdecoration.cpp:36
+#, kde-format
+msgid "Show all the themes available on the system (and which is the current theme)"
+msgstr "Tizimda mavjud bölgan barça mavzularni körsatiş (va ulardan qaysi biri joriy mavzu ekanligini)"
+
+#: kwin-applywindowdecoration.cpp:67
+#, kde-format
+msgid "Resolved %1 to the KWin Aurorae theme \"%2\", and will attempt to set that as your current theme."
+msgstr "%1 KWin Aurorae \"%2\" mavzusiga aniqlandi va uni joriy mavzu sifatida örnatişga harakat qilinadi."
+
+#: kwin-applywindowdecoration.cpp:73
+#, kde-format
+msgid "You attempted to pass a file path, but this could not be resolved to a theme, and we will have to abort, due to having no theme to set"
+msgstr "Siz fayl yölini körsatişga urindingiz, lekin uni mavzuga aniqlab bölmadi va örnatiş uçun mavzu bölmaganligi sababli jarayon töxtatiladi"
+
+#: kwin-applywindowdecoration.cpp:79
+#, kde-format
+msgid "The requested theme \"%1\" is already set as the window decoration theme."
+msgstr "Söralgan \"%1\" mavzusi allaqaçon oyna bezaklari mavzusi sifatida örnatilgan."
+
+#: kwin-applywindowdecoration.cpp:101
+#, kde-format
+msgid "Successfully applied the pointer theme %1 to your current Plasma session"
+msgstr "Joriy Plasma seansingizga %1 kursor mavzusi muvaffaqiyatli qöllandi"
+
+#: kwin-applywindowdecoration.cpp:105
+#, kde-format
+msgid "Failed to save your theme settings - the reason is unknown, but this is an unrecoverable error. You may find that simply trying again will work."
+msgstr "Mavzu sozlamalari saqlanmadi - sababi nomaʼlum, lekin bu tiklab bölmaydigan xatolik. Şunçaki qayta urinib köriş yordam berişi mumkin."
+
+#: kwin-applywindowdecoration.cpp:109
+#, kde-format
+msgid "Could not find theme \"%1\". The theme should be one of the following options: %2"
+msgstr "\"%1\" mavzusi topilmadi. Mavzu quyidagi variantlardan biri bölişi kerak: %2"
+
+#: kwin-applywindowdecoration.cpp:114
+#, kde-format
+msgid "You have the following KWin window decoration themes on your system:"
+msgstr "Tizimingizda quyidagi KWin oyna bezaklari mavzulari mavjud:"
+
+#: ui/Buttons.qml:91
+#, kde-format
+msgid "Titlebar"
+msgstr "Sarlavha paneli"
+
+#: ui/Buttons.qml:269
+#, kde-format
+msgid "Drop button here to remove it"
+msgstr "Tugmani olib taşlaş uçun bu yerga taşlang"
+
+#: ui/Buttons.qml:285
+#, kde-format
+msgid "Drag buttons between here and the titlebar"
+msgstr "Tugmalarni bu yer va sarlavha paneli orasida sudrab ötkazing"
+
+#: ui/ConfigureTitlebar.qml:16
+#, kde-format
+msgid "Titlebar Buttons"
+msgstr "Sarlavha paneli tugmalari"
+
+#: ui/ConfigureTitlebar.qml:26
+#, kde-format
+msgctxt "checkbox label"
+msgid "Close windows by double clicking the window menu button"
+msgstr "Oyna menyusi tugmasini ikki marta bosiş orqali oynalarni yopiş"
+
+#: ui/ConfigureTitlebar.qml:43
+#, kde-format
+msgctxt "popup tip"
+msgid "Click and hold on the window menu button to show the menu."
+msgstr "Menyuni körsatiş uçun oyna menyusi tugmasini bosib turing."
+
+#: ui/ConfigureTitlebar.qml:50
+#, kde-format
+msgctxt "checkbox label"
+msgid "Show titlebar button tooltips"
+msgstr "Sarlavha paneli tugmasi maslahatlarini körsatiş"
+
+#: ui/ConfigureTitlebar.qml:64
+#, kde-format
+msgctxt "@option:check"
+msgid "Always show \"Hide from Screenshots and Screen Recordings\" button"
+msgstr "\"Skrinşotlar va ekran yozuvlaridan yaşiriş\" tugmasini doimo körsatiş"
+
+#: ui/ConfigureTitlebar.qml:76
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "When unchecked the button only appears if the window is hidden from screenshots and screen recordings"
+msgstr "Belgilanmaganda tugma faqat oyna skrinşotlar va ekran yozuvlaridan yaşirilgan bölsagina körinadi"
+
+#: ui/ConfigureTitlebar.qml:77
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "To enable this option, add the \"Hide from Screenshots and Screen Recordings\" button to the titlebar first"
+msgstr "Uşbu parametrni yoqiş uçun avval sarlavha paneliga \"Skrinşotlar va ekran yozuvlaridan yaşiriş\" tugmasini qöşing"
+
+#: ui/main.qml:29
+#, kde-format
+msgctxt "Selector label"
+msgid "Window border size:"
+msgstr "Oyna çegarasi hajmi:"
+
+#: ui/main.qml:48
+#, kde-format
+msgctxt "button text"
+msgid "Configure Titlebar Buttons…"
+msgstr "Sarlavha paneli tugmalarini sozlaş…"
+
+#: ui/main.qml:54
+#, kde-format
+msgctxt "@action:button as in, \"Get New Window Decorations\""
+msgid "Get New…"
+msgstr "Yangilarini oliş…"
+
+#: ui/Themes.qml:93
+#, kde-format
+msgid "Edit %1 Theme…"
+msgstr "%1 mavzusini tahrirlaş…"
+
+#: utils.cpp:26
+#, kde-format
+msgid "No window borders"
+msgstr "Oyna çegaralarisiz"
+
+#: utils.cpp:27
+#, kde-format
+msgid "No side window borders"
+msgstr "Yon oyna çegaralarisiz"
+
+#: utils.cpp:28
+#, kde-format
+msgid "Tiny window borders"
+msgstr "Juda kiçik oyna çegaralari"
+
+#: utils.cpp:29
+#, kde-format
+msgid "Normal window borders"
+msgstr "Oddiy oyna çegaralari"
+
+#: utils.cpp:30
+#, kde-format
+msgid "Large window borders"
+msgstr "Katta oyna çegaralari"
+
+#: utils.cpp:31
+#, kde-format
+msgid "Very large window borders"
+msgstr "Juda katta oyna çegaralari"
+
+#: utils.cpp:32
+#, kde-format
+msgid "Huge window borders"
+msgstr "Ulkan oyna çegaralari"
+
+#: utils.cpp:33
+#, kde-format
+msgid "Very huge window borders"
+msgstr "Juda ulkan oyna çegaralari"
+
+#: utils.cpp:34
+#, kde-format
+msgid "Oversized window borders"
+msgstr "Haddan taşqari katta oyna çegaralari"

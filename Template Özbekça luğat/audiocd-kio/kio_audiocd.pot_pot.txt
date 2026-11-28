@@ -1,0 +1,13 @@
+Source text - Tarjima text
+Information - Maʼlumot
+Full CD - Töliq CD
+CDDB Information - CDDB maʼlumotlari
+You cannot specify a host with this protocol. Please use the audiocd:/ format instead. - Uşbu protokol bilan xostni körsata olmaysiz. Buning örniga audiocd:/ formatidan foydalaning.
+Missing device specification - Qurilma tavsifi yetişmayapti
+Device does not have read permissions for this account.  Check the read permissions on the device. - Qurilmada uşbu hisob uçun öqiş ruxsatlari yöq. Qurilmadagi öqiş ruxsatlarini tekşiring.
+Device does not have write permissions for this account.  Check the write permissions on the device. - Qurilmada uşbu hisob uçun yoziş ruxsatlari yöq. Qurilmadagi yoziş ruxsatlarini tekşiring.
+Unknown error.  If you have a cd in the drive try running cdparanoia -vsQ as yourself (not root). Do you see a track list? If not, make sure you have permission to access the CD device. If you are using SCSI emulation (possible if you have an IDE CD writer) then make sure you check that you have read and write permissions on the generic SCSI device, which is probably /dev/sg0, /dev/sg1, etc.. If it still does not work, try typing audiocd:/?device=/dev/sg0 (or similar) to tell kio_audiocd which device your CD-ROM is. - Nomaʼlum xato. Agar diskovodda CD bölsa, öz nomingizdan (root emas) cdparanoia -vsQ buyruğini işga tuşirib köring. Treklar röyxatini köryapsizmi? Agar yöq bölsa, CD qurilmasiga kiriş ruxsatingiz borligiga işonç hosil qiling. Agar SCSI emulyatsiyasidan foydalanayotgan bölsangiz (IDE CD yozuvçingiz bölsa mumkin), umumiy SCSI qurilmasida (ehtimol /dev/sg0, /dev/sg1 va hokazo) öqiş va yoziş ruxsatlaringiz borligini tekşiring. Agar hali ham işlamasa, kio_audiocd ga CD-ROM qaysi qurilma ekanligini aytiş uçun audiocd:/?device=/dev/sg0 (yoki şunga öxşaş) deb yozib köring.
+AudioCD: Disk damage detected on this track, risk of data corruption. - AudioCD: Uşbu trekda disk şikastlanişi aniqlandi, maʼlumotlar buzilişi xavfi bor.
+Error reading audio data for %1 from the CD - CD dan %1 uçun audio maʼlumotlarni öqişda xato
+Could not read %1: encoding failed - %1 ni öqib bölmadi: kodlaş amalga oşmadi
+Track %1 - Trek %1

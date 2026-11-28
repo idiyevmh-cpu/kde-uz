@@ -1,0 +1,83 @@
+# translation of desktop_kdebase.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: libksysguard._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: faces/systemmonitor-faces.knsrc:2
+msgctxt "Name"
+msgid "System monitor Sensor Display Styles"
+msgstr "Tizim monitori sensorlarini körsatiş uslublari"
+
+#: faces/systemmonitor-presets.knsrc:2
+msgctxt "Name"
+msgid "System monitor Sensor Presets"
+msgstr "Tizim monitori sensorlari andozalari"
+
+#: processcore/actions.actions:2
+msgctxt "Name"
+msgid "KSysGuard"
+msgstr "KSysGuard"
+
+#: processcore/actions.actions:81
+msgctxt "Name"
+msgid "Kill or stop etc a process"
+msgstr "Jarayonni majburiy töxtatiş yoki töxtatib turiş"
+
+#: processcore/actions.actions:147
+msgctxt "Description"
+msgid "Sends a given signal to a given process"
+msgstr "Körsatilgan jarayonga belgilangan signalni yuboradi"
+
+#: processcore/actions.actions:217
+msgctxt "Name"
+msgid "Change the priority of a process"
+msgstr "Jarayonning ustuvorlik darajasini özgartiriş"
+
+#: processcore/actions.actions:285
+msgctxt "Description"
+msgid "Change the niceness of a given process"
+msgstr "Jarayonning muloyimlik (nice) darajasini özgartiriş"
+
+#: processcore/actions.actions:354
+msgctxt "Name"
+msgid "Change IO Scheduler and priority"
+msgstr "Kiritiş-çiqariş (IO) rejalaştiruvçisi va ustuvorligini özgartiriş"
+
+#: processcore/actions.actions:419
+msgctxt "Description"
+msgid "Change how the read and writes of a given process are prioritized"
+msgstr "Jarayonning öqiş va yoziş amallari ustuvorligini özgartiriş"
+
+#: processcore/actions.actions:486
+msgctxt "Name"
+msgid "Change CPU Scheduler and priority"
+msgstr "Protsessor (CPU) rejalaştiruvçisi va ustuvorligini özgartiriş"
+
+#: processcore/actions.actions:551
+msgctxt "Description"
+msgid "Change which CPU scheduler is to schedule the running of a given process"
+msgstr "Jarayonning bajarilişini qaysi protsessor rejalaştiruvçisi belgilaşini özgartiriş"
+
+#: processcore/actions.actions:620
+msgctxt "Name"
+msgid "Change process scheduling"
+msgstr "Jarayonni rejalaştirişni özgartiriş"
+
+#: processcore/actions.actions:650
+msgctxt "Description"
+msgid "Change the niceness, CPU scheduler and IO scheduler of a given process in one operation"
+msgstr "Bitta amal bilan jarayonning niceness, CPU va IO rejalaştiruvçilarini özgartiriş"

@@ -1,0 +1,1677 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.itinerary.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-04 01:03+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.itinerary.appdata.xml:14
+msgid "KDE Itinerary"
+msgstr "KDE Itinerary"
+
+#. (itstool) path: component/summary
+#: org.kde.itinerary.appdata.xml:15
+msgid "Digital travel assistant"
+msgstr "Raqamli sayohat yordamçisi"
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:17
+msgid "KDE Itinerary is a digital travel assistant with a priority on protecting your privacy."
+msgstr "KDE Itinerary — maxfiyligingizni himoya qilişga ustuvor ahamiyat qaratadigan raqamli sayohat yordamçisi."
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:18
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:20
+msgid "Timeline view of a unified travel itinerary with automatic trip grouping."
+msgstr "Safarlarni avtomatik guruhlaş bilan yagona sayohat rejasining vaqt şkalasi körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:21
+msgid "Supports train, bus and flight bookings as well as hotel, restaurant, event and rental car reservations."
+msgstr "Poyezd, avtobus va parvoz bandlovlarini, şuningdek mehmonxona, restoran, tadbir va ijaraga olingan avtomobil bandlovlarini qöllab-quvvatlaydi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:22
+msgid "Boarding pass management."
+msgstr "Bortga çiqiş talonlarini boşqariş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:23
+msgid "Supports ticket management for multi-traveler and multi-ticket bookings."
+msgstr "Köp sayohatçili va köp çiptali bandlovlar uçun çiptalarni boşqarişni qöllab-quvvatlaydi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:24
+msgid "Automatic booking data extraction from various input formats, performed locally on your device."
+msgstr "Qurilmangizda mahalliy tarzda bajariladigan turli kiriş formatlaridan bandlov maʼlumotlarini avtomatik ajratib oliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:25
+msgid "Real-time delay and platform change information for trains."
+msgstr "Poyezdlar uçun real vaqtda keçikiş va platforma özgarişi maʼlumotlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:26
+msgid "Weather forecast for destination along your trip."
+msgstr "Safaringiz davomidagi manzil uçun ob-havo maʼlumoti."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:27
+msgid "Full control over all online access."
+msgstr "Barça onlayn kirişlar ustidan töliq nazorat."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:28
+msgid "Selection of alternative train connections on unbound tickets or on missed connections."
+msgstr "Boğlanmagan çiptalarda yoki ötkazib yuborilgan ulanişlarda muqobil poyezd ulanişlarini tanlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:29
+msgid "Local ground transportation navigation between elements of your itinerary."
+msgstr "Sayohat rejangiz elementlari orasida mahalliy yer usti transporti navigatsiyasi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:30
+msgid "Train coach layout view (for some operators only)."
+msgstr "Poyezd vagoni tuzilişi körinişi (faqat ayrim operatorlar uçun)."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:31
+msgid "Train station and airport per-floor maps based on OpenStreetMap data."
+msgstr "OpenStreetMap maʼlumotlariga asoslangan temir yöl bekatlari va aeroportlarning qavatma-qavat xaritalari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:32
+msgid "Available dock-based or free-floating rental bikes can be displayed on the train station map."
+msgstr "Temir yöl bekati xaritasida mavjud stansiyali yoki erkin joylaşuvçi ijaraga beriladigan velosipedlar körsatilişi mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:33
+msgid "Personal travel statistics to monitor environmental impact."
+msgstr "Atrof-muhitga taʼsirni kuzatiş uçun şaxsiy sayohat statistikasi."
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:35
+msgid "KDE Itinerary works best alongside KMail's itinerary extraction plug-in and KDE Connect, or Nextcloud Hub and DavDroid."
+msgstr "KDE Itinerary KMail ning sayohat rejasini ajratib oliş plagini va KDE Connect yoki Nextcloud Hub hamda DavDroid bilan birgalikda eng yaxşi işlaydi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:39
+msgid "Timeline view"
+msgstr "Vaqt şkalasi körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:43
+msgid "Boarding pass view"
+msgstr "Bortga çiqiş taloni körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:47
+msgid "Train layout view highlighting the coach with a seat reservation"
+msgstr "Örindiq band qilingan vagonni ajratib körsatuvçi poyezd tuzilişi körinişi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:51
+msgid "Train station platform map, highlighting arrival and departure platforms"
+msgstr "Yetib keliş va jönab ketiş platformalarini ajratib körsatuvçi temir yöl bekati platforma xaritasi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:55
+msgid "Train station map showing real-time availability of rental bikes"
+msgstr "Ijaraga beriladigan velosipedlarning real vaqtdagi mavjudligini körsatuvçi temir yöl bekati xaritasi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:59
+msgid "Detailed information for the select entity on the train station map"
+msgstr "Temir yöl bekati xaritasida tanlangan obyekt haqida batafsil maʼlumot"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.itinerary.appdata.xml:63
+msgid "Travel statistics view"
+msgstr "Sayohat statistikasi körinişi"
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:84
+msgid "New or improved travel document extractors for Deutsche Bahn, easyTable, Finnair, LTG Link and Lufthansa."
+msgstr "Deutsche Bahn, easyTable, Finnair, LTG Link va Lufthansa uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:85
+msgid "Fix public transport data access for MVV."
+msgstr "MVV uçun jamoat transporti maʼlumotlariga kiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:86
+msgid "Fix opening external maps while the indoor map is still loading."
+msgstr "Içki xarita hali yuklanayotganda taşqi xaritalarni oçiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:93
+msgid "New or improved travel document extractors for Accor, ALSA, Delta Air Lines, Entur, Frontier Airlines, Ouigo and Snållåget."
+msgstr "Accor, ALSA, Delta Air Lines, Entur, Frontier Airlines, Ouigo va Snållåget uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:94
+msgid "Fix unreachable transfer warning indicator not being shown."
+msgstr "Yetib bölmaydigan ötiş ogohlantirişi indikatori körsatilmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:95
+msgid "Fix booking card visibility on reservation details pages."
+msgstr "Bandlov tafsilotlari sahifalarida bandlov kartasi körinuvi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:96
+msgid "Fix some cases of importing via sharing on Android."
+msgstr "Android da ulaşiş orqali import qilişning baʼzi holatlari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:103
+msgid "New or improved travel document extractors for Air Canada, booking.com, Lufthansa and generic RCT2 tickets."
+msgstr "Air Canada, booking.com, Lufthansa va umumiy RCT2 çiptalari uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:104
+msgid "Fixed service alerts for public transport stop cancellations propagating to leg cancellations."
+msgstr "Jamoat transporti bekati bekor qilinişi haqidagi xizmat bildirişnomalari safar bosqiçi bekor qilinişiga tarqalişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:105
+msgid "Fixed miscolored labels in car rental timeline entries."
+msgstr "Avtomobil ijarasi vaqt şkalasi yozuvlaridagi ranglari notoğri bölgan yorliqlar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:112
+msgid "New combined journey view."
+msgstr "Yangi birlaştirilgan safar körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:113
+msgid "Support for booking links."
+msgstr "Bandlov havolalarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:114
+msgid "Support for new Apple Wallet pass variants."
+msgstr "Yangi Apple Wallet ruxsatnomasi variantlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:115
+msgid "Support for GBFSv3 shared vehicle data."
+msgstr "GBFSv3 umumiy transport vositalari maʼlumotlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:122
+msgid "New or improved travel document extractors for 12go, Accor, BDŽ, Flixbus, IRCTC, Polferries, SRT and VR."
+msgstr "12go, Accor, BDŽ, Flixbus, IRCTC, Polferries, SRT va VR uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:123
+msgid "Fixed interaction with Android notifications."
+msgstr "Android bildirişnomalari bilan özaro taʼsir tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:124
+msgid "Fixed left drawer being too narrow."
+msgstr "Çap tortma paneli juda tor bölib qolişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:131
+msgid "New travel document extractors for BDŽ."
+msgstr "BDŽ uçun yangi sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:132
+msgid "Improved route names for OpenTripPlanner journey searches."
+msgstr "OpenTripPlanner safar qidiruvlari uçun yönaliş nomlari yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:139
+msgid "New or improved travel document extractors for Condor and Monbus."
+msgstr "Condor va Monbus uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:140
+msgid "Adapted to Deutsche Bahn API changes."
+msgstr "Deutsche Bahn API özgarişlariga moslaştirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:141
+msgid "Fixed flag display in country combo box."
+msgstr "Mamlakat oçiluvçi röyxatida bayroq körsatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:148
+msgid "New vector-graphics based map view."
+msgstr "Vektor grafikasiga asoslangan yangi xarita körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:149
+msgid "Automatic lookup of location information."
+msgstr "Joylaşuv maʼlumotlarini avtomatik qidiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:150
+msgid "More fine-grained control over deleting entries on reservations with multiple tickets or multiple travelers."
+msgstr "Köp çiptali yoki köp sayohatçili bandlovlarda yozuvlarni öçiriş ustidan aniqroq nazorat."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:151
+msgid "Improved handling of canceled reservations."
+msgstr "Bekor qilingan bandlovlarni qayta işlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:158
+msgid "Added or improved travel document extractors for booking.com FCM, FRS, Get Your Guide and Hotelworld."
+msgstr "booking.com FCM, FRS, Get Your Guide va Hotelworld uçun sayohat hujjatlari ajratgiçlari qöşildi yoki takomillaştirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:159
+msgid "Better default selection when importing entire trips."
+msgstr "Butun safarlarni import qilişda yaxşiroq standart tanlov."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:160
+msgid "Fixed computing end times for trips with nested events."
+msgstr "Içma-iç tadbirlarga ega safarlar uçun tugaş vaqtlarini hisoblaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:161
+msgid "Improved routing results with Deutsche Bahn when starting from a favorite location."
+msgstr "Sevimli joylaşuvdan boşlanganda Deutsche Bahn bilan yönaliş natijalari yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:168
+msgid "Restore global menu drawer in mobile mode."
+msgstr "Mobil rejimda global menyu tortmasini tiklaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:169
+msgid "Fix manual entrance of certain flight numbers."
+msgstr "Ayrim reys raqamlarini qölda kiritiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:170
+msgid "Support SNCF TER passes."
+msgstr "SNCF TER ruxsatnomalarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:177
+msgid "New or improved travel document extractors for booking.com, České dráhy, DB, gomus, KLM and MÁV."
+msgstr "booking.com, České dráhy, DB, gomus, KLM va MÁV uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:178
+msgid "Fix crash on referenced but non-existent PDF masks (bug 513945)."
+msgstr "Havola qilingan, ammo mavjud bölmagan PDF niqoblarida ilova işdan çiqişi tuzatildi (xatolik 513945)."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:179
+msgid "Fixes for online post-processing reservations without geographic coordinates."
+msgstr "Geografik koordinatalarsiz bandlovlarni onlayn keyingi qayta işlaş uçun tuzatişlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:180
+msgid "Fixes for sort order corner cases in the timeline view."
+msgstr "Vaqt şkalasi körinişidagi saralaş tartibining çekka holatlari uçun tuzatişlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:187
+msgid "Built-in currency converter."
+msgstr "Örnatilgan valyuta konvertori."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:188
+msgid "Journey searches starting from the current location."
+msgstr "Joriy joylaşuvdan boşlanadigan safar qidiruvlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:189
+msgid "Simplified journey search UI."
+msgstr "Soddalaştirilgan safar qidiruvi interfeysi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:190
+msgid "Displaying altitude information in live status view."
+msgstr "Jonli holat körinişida balandlik maʼlumotlarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:198
+msgid "New or improved travel document extractors for Căile Ferate Române, citycity.se, Comboios de Portugal, Flixbus, Müpa Budapest, NH Hotels, Ryanair, United and ZSSK."
+msgstr "Căile Ferate Române, citycity.se, Comboios de Portugal, Flixbus, Müpa Budapest, NH Hotels, Ryanair, United va ZSSK uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:199
+msgid "Fix performance issues and hangs with the journey search result view."
+msgstr "Safar qidiruv natijalari körinişidagi unumdorlik muammolari va qotib qolişlar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:200
+msgid "Fix parsing of ÖBB onboard speed data."
+msgstr "ÖBB bortdagi tezlik maʼlumotlarini tahlil qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:207
+msgid "New or improved travel document extractors for AirAsia, B&amp;B Hotels, Booking.com, Ethiad, Ryanair, SNCF and tixly."
+msgstr "AirAsia, B&amp;B Hotels, Booking.com, Ethiad, Ryanair, SNCF va tixly uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:208
+msgid "Position journey result view at the end when searching by arrival time."
+msgstr "Yetib keliş vaqti böyiça qidirganda safar natijalari körinişini oxirida joylaştiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:209
+msgid "Fixed parsing of certain Apple Wallet pass variants."
+msgstr "Ayrim Apple Wallet ruxsatnomasi variantlarini tahlil qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:210
+msgid "Fixed scaling artifacts in public transport line icons."
+msgstr "Jamoat transporti liniyasi belgiçalaridagi massştablaş nuqsonlari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:211
+msgid "Fixed parsing intermediate stops from Railteam."
+msgstr "Railteam dan oraliq bekatlarni tahlil qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:218
+msgid "New or improved travel document extractors for booking.com, Center Parcs, Coloseum, eDreams, Finnair, LTG Link, MÁV, Pretix, RegioJet, Thalys and United Airlines."
+msgstr "booking.com, Center Parcs, Coloseum, eDreams, Finnair, LTG Link, MÁV, Pretix, RegioJet, Thalys va United Airlines uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:219
+msgid "Correctly update currency exchange rates."
+msgstr "Valyuta ayirboşlaş kurslarini töğri yangilaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:220
+msgid "Add support for result paging for LTG Link and Srbija Voz."
+msgstr "LTG Link va Srbija Voz uçun natijalarni sahifalaşni qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:221
+msgid "Support hotel reservations with ticket tokens."
+msgstr "Çipta tokenlari bilan mehmonxona bandlovlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:228
+msgid "Train and bus trips can now also be added entirely manually."
+msgstr "Poyezd va avtobus safarlarini endi butunlay qölda ham qöşiş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:229
+msgid "More flexible alternative connection search."
+msgstr "Yanada moslaşuvçan muqobil ulaniş qidiruvi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:230
+msgid "New and much more detailed public transport departures view."
+msgstr "Yangi va ança batafsil jamoat transporti jönab ketişlari körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:231
+msgid "Improved location search."
+msgstr "Yaxşilangan joylaşuv qidiruvi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:232
+msgid "OpenRailwayMap integration in the live status view."
+msgstr "Jonli holat körinişida OpenRailwayMap integratsiyasi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:239
+msgid "New or improved travel document extractors for Amadeus, booking.com, Deutsche Bahn, Deutscher Alpenverein, DJH, Easyjet, Eurostar, Eurowings, Hostelling Scotland, Leo Express, LeShuttle, MÁV, Ouigo ES, Reenio, SNCB, SNCF, Tickets.ua and Tito."
+msgstr "Amadeus, booking.com, Deutsche Bahn, Deutscher Alpenverein, DJH, Easyjet, Eurostar, Eurowings, Hostelling Scotland, Leo Express, LeShuttle, MÁV, Ouigo ES, Reenio, SNCB, SNCF, Tickets.ua va Tito uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:240
+msgid "Expanded public transport coverage via Transitous in India, Israel, Korea, Kosovo, Monaco, Macedonia, Moldova and Romania."
+msgstr "Transitous orqali Hindiston, Isroil, Koreya, Kosovo, Monako, Makedoniya, Moldova va Ruminiyada kengaytirilgan jamoat transporti qamrovi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:241
+msgid "Fixed importing and displaying certain types of Apple Wallet passes."
+msgstr "Ayrim turdagi Apple Wallet ruxsatnomalarini import qiliş va körsatiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:248
+msgid "New or improved travel document extractors for booking.com, Eurostar, Flixbus, IHG, Stena Line, Tallink and Viking Line."
+msgstr "booking.com, Eurostar, Flixbus, IHG, Stena Line, Tallink va Viking Line uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:249
+msgid "Improved automatic public transport backend selection when crossing coverage borders."
+msgstr "Qamrov çegaralarini kesib ötganda avtomatik jamoat transporti provayderini tanlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:250
+msgid "Added onboard API support for Ouigo ES."
+msgstr "Ouigo ES uçun bortdagi API qöllab-quvvatlaşi qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:251
+msgid "Fixed arrival platform parsing from OpenTripPlanner backends."
+msgstr "OpenTripPlanner serverlaridan yetib keliş platformasini tahlil qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:252
+msgid "Fixed train direction display on vehicle layout page."
+msgstr "Transport tuzilişi sahifasida poyezd yönalişi körsatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:259
+msgid "New or improved travel document extractors for a&amp;o hostels, Gastronovi and ÖBB."
+msgstr "a&amp;o hostels, Gastronovi va ÖBB uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:260
+msgid "Improved geocoding in the address editor."
+msgstr "Manzil muharririda geokodlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:261
+msgid "Fix trip groups getting split up when updating multi-ticket reservations."
+msgstr "Köp çiptali bandlovlarni yangilaganda safar guruhlari ajralib ketişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:262
+msgid "Fix displaying city names in Transitous stop search results."
+msgstr "Transitous bekat qidiruv natijalarida şahar nomlari körsatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:263
+msgid "Fix ÖBB onboard API support."
+msgstr "ÖBB bortdagi API qöllab-quvvatlaşi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:270
+msgid "New timeline layout and new public transport search result view."
+msgstr "Yangi vaqt şkalasi joylaşuvi va yangi jamoat transporti qidiruv natijalari körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:271
+msgid "New \"My Data\" page."
+msgstr "Yangi \"Mening maʼlumotlarim\" sahifasi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:272
+msgid "Support imperial distance and temperature units."
+msgstr "Ingliz (imperial) masofa va harorat birliklarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:273
+msgid "New or improved travel document extractor for Amtrak, Booking.com, Color Line, Eventbrite, Eventlook, Kolumbus ferries, Preemly, SNCF, Tootoot, UIC FCB v3, UK rail, Universe and VDV eTickets."
+msgstr "Amtrak, Booking.com, Color Line, Eventbrite, Eventlook, Kolumbus ferries, Preemly, SNCF, Tootoot, UIC FCB v3, UK rail, Universe va VDV eTickets uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:280
+msgid "New or improved travel document extractors for Eventyay, Flixbus, Ghotel, SBB, SNCF and VR."
+msgstr "Eventyay, Flixbus, Ghotel, SBB, SNCF va VR uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:281
+msgid "Don't hide essential trip group map elements on low zoom levels."
+msgstr "Kiçik yaqinlaştiriş darajalarida muhim safar guruhi xarita elementlarini yaşirmaslik."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:282
+msgid "Fix data corruption when live data updates would change the type of a reservation."
+msgstr "Jonli maʼlumot yangilanişlari bandlov turini özgartirganda maʼlumotlar buzilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:283
+msgid "Disable no longer available DB online import."
+msgstr "Endi mavjud bölmagan DB onlayn importini öçiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:290
+msgid "New and improved travel document extractors for American Airlines, Bilkom, Booking.com, CitizenM, Deutsche Bahn, Eurostar, Flixbus, KD, Koleo, Lufthansa, PKP, Polregio, SBB, Southwest, Universe."
+msgstr "American Airlines, Bilkom, Booking.com, CitizenM, Deutsche Bahn, Eurostar, Flixbus, KD, Koleo, Lufthansa, PKP, Polregio, SBB, Southwest, Universe uçun yangi va takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:291
+msgid "Fix public transport access for Deutsche Bahn (Germany), Digitransit (Finnland), Entur (Norway) and Rolph (Germany)."
+msgstr "Deutsche Bahn (Germaniya), Digitransit (Finlandiya), Entur (Norvegiya) va Rolph (Germaniya) uçun jamoat transportiga kiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:292
+msgid "Allow transfers to favorite location independent of the next reservation."
+msgstr "Keyingi bandlovdan qatʼi nazar sevimli joylaşuvga ötişlarga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:293
+msgid "Fix importing passes or other things without an attached trip group."
+msgstr "Biriktirilgan safar guruhisiz ruxsatnomalar yoki boşqa narsalarni import qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:294
+msgid "Fix deleting generic pkpass passes."
+msgstr "Umumiy pkpass ruxsatnomalarini öçiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:301
+msgid "Allow to add transfers in more cases."
+msgstr "Köproq hollarda ötişlarni qöşişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:302
+msgid "Fix adding daylight saving time info elements in single trip group mode."
+msgstr "Yagona safar guruhi rejimida yozgi vaqt maʼlumot elementlarini qöşiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:303
+msgid "Ignore cancelled elements when determining weather forecast length."
+msgstr "Ob-havo maʼlumoti davomiyligini aniqlaşda bekor qilingan elementlarni eʼtiborsiz qoldiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:304
+msgid "Override instead of merge destination names when applying new journeys."
+msgstr "Yangi safarlarni qöllaşda manzil nomlarini birlaştiriş örniga ustidan yoziş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:305
+msgid "Fix crash on importing health certificates."
+msgstr "Salomatlik sertifikatlarini import qilişda ilova işdan çiqişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:312
+msgid "New per-trip timeline view."
+msgstr "Har bir safar uçun yangi vaqt şkalasi körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:313
+msgid "New trip map view."
+msgstr "Yangi safar xaritasi körinişi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:314
+msgid "New per-trip statistics."
+msgstr "Har bir safar uçun yangi statistika."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:315
+msgid "New or improved travel document extractor for Coloseum, Dimedis Fairmate, Droplabs, European Sleeper, Flixbus, Leo Express, SNCF."
+msgstr "Coloseum, Dimedis Fairmate, Droplabs, European Sleeper, Flixbus, Leo Express, SNCF uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:316
+msgid "Improved location search for public transport searches."
+msgstr "Jamoat transporti qidiruvlari uçun joylaşuv qidiruvi yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:323
+msgid "New or improved travel document extractor for Agoda, Booking.com, NS, planway.com, Renfe, VietJet Air and Thai state railways."
+msgstr "Agoda, Booking.com, NS, planway.com, Renfe, VietJet Air va Thai state railways uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:324
+msgid "Added support for NS onboard API."
+msgstr "NS bortdagi API uçun qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:325
+msgid "Fixed display of disrupted/canceled journeys."
+msgstr "Uzilgan/bekor qilingan safarlar körsatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:332
+msgid "Fixed mixed up translations on Android with a multi-language configuration."
+msgstr "Köp tilli konfiguratsiyaga ega Android da aralaşib ketgan tarjimalar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:333
+msgid "New or improved travel document extractors for Eurostar, Eventim, Koleo, NH Hotels, Trenitalia and SBB."
+msgstr "Eurostar, Eventim, Koleo, NH Hotels, Trenitalia va SBB uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:334
+msgid "Extended public transport coverage via Transitous."
+msgstr "Transitous orqali kengaytirilgan jamoat transporti qamrovi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:335
+msgid "Fix importing from overly long URLs."
+msgstr "Haddan taşqari uzun URL manzillardan import qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:342
+msgid "New or improved travel document extractors for BlablaBus, Deutsche Bahn, Eurostar, Italo, MAV, Reisnordland ferries, Reservix, Sunnycars, United Airlines and VDV e-tickets."
+msgstr "BlablaBus, Deutsche Bahn, Eurostar, Italo, MAV, Reisnordland ferries, Reservix, Sunnycars, United Airlines va VDV e-tickets uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:343
+msgid "Fix access to public transport data in Zurich, Switzerland."
+msgstr "Syurix, Şveysariyada jamoat transporti maʼlumotlariga kiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:344
+msgid "Fix country combo box not opening correctly on phones."
+msgstr "Telefonlarda mamlakat oçiluvçi röyxati töğri oçilmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:345
+msgid "Dark mode support on Android."
+msgstr "Android da qoronği rejimni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:352
+msgid "New or improved travel document extractors for Booking.com, direct-book.com, Entur, Flixbus, MAV, Scandlines, SNCB and SNCF."
+msgstr "Booking.com, direct-book.com, Entur, Flixbus, MAV, Scandlines, SNCB va SNCF uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:353
+msgid "New display for seat reservation information in the timeline."
+msgstr "Vaqt şkalasida örindiq bandlovi maʼlumotlari uçun yangi köriniş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:354
+msgid "Support for the Träwelling check-in service."
+msgstr "Träwelling qayd xizmati uçun qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:355
+msgid "Allow to create events or hotel reservations from OSM element URLs."
+msgstr "OSM element URL manzillaridan tadbirlar yoki mehmonxona bandlovlarini yaratişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:356
+msgid "Allow to show additional Wikimedia online content in the indoor map."
+msgstr "Içki xaritada qöşimça Wikimedia onlayn kontentini körsatişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:357
+msgid "Trips can now be renamed."
+msgstr "Safarlar nomini endi özgartiriş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:364
+msgid "New or improved travel document extractors for 12go, Eurowings, hotels.com, Iberia, Georgian Railway, RegioJet, Snälltåget, TCDD and tobilet.pl."
+msgstr "12go, Eurowings, hotels.com, Iberia, Gruziya temir yöllari, RegioJet, Snälltåget, TCDD va tobilet.pl uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:365
+msgid "Fix reading/writing of all-day events to/from the Android system calendar."
+msgstr "Android tizim taqvimiga butun kunlik tadbirlarni öqiş/yoziş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:366
+msgid "Fix permission issues when exporting to the Android calendar."
+msgstr "Android taqvimiga eksport qilişda ruxsat muammolari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:367
+msgid "Fix rendering of Apples Wallet passes without a barcode."
+msgstr "Ştrix-kodsiz Apple Wallet ruxsatnomalarini tasvirlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:374
+msgid "New or improved travel document extractors for Air Asia, Amadeus, Deutsche Bahn, Eurostar, Flixbus, Trenitalia."
+msgstr "Air Asia, Amadeus, Deutsche Bahn, Eurostar, Flixbus, Trenitalia uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:375
+msgid "Fixed storing the arrival time when editing a ferry reservation."
+msgstr "Parom bandlovini tahrirlaşda yetib keliş vaqtini saqlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:376
+msgid "Fixed notifications on Android."
+msgstr "Android da bildirişnomalar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:377
+msgid "Improved automatic trip grouping."
+msgstr "Avtomatik safar guruhlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:378
+msgid "Fixed emojis not showing up in Flatpaks."
+msgstr "Flatpak larda emodzilar körinmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:385
+msgid "New or improved travel document extractors for CFR, Eurostar, Indico, IRCTC, Lufthansa, Motel One, SNCB, SNCF, Ticketportal, Trenitalia and VDV eTickets. Added support for public transport data from Serbijavoz and Transitous."
+msgstr "CFR, Eurostar, Indico, IRCTC, Lufthansa, Motel One, SNCB, SNCF, Ticketportal, Trenitalia va VDV eTickets uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari. Serbijavoz va Transitous dan jamoat transporti maʼlumotlarini qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:386
+msgid "Show more detailed train coach or vehicle feature information."
+msgstr "Batafsilroq poyezd vagoni yoki transport vositasi xususiyatlari maʼlumotlarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:387
+msgid "Show per-coach occupancy information when available."
+msgstr "Mavjud bölganida har bir vagon uçun bandlik maʼlumotlarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:388
+msgid "Allow to manually add ticket barcodes to existing reservations."
+msgstr "Mavjud bandlovlarga çipta ştrix-kodlarini qölda qöşişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:389
+msgid "Show DST transition information in the timeline."
+msgstr "Vaqt şkalasida yozgi vaqtga ötiş maʼlumotlarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:396
+msgid "New or improved travel document extractors for Amsbus.cz, Eurostar, Finnair, Moongate, UK national railway and VR."
+msgstr "Amsbus.cz, Eurostar, Finnair, Moongate, Buyuk Britaniya milliy temir yöli va VR uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:397
+msgid "Fix displaying public transport departure disruptions."
+msgstr "Jamoat transporti jönab ketiş uzilişlarini körsatiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:398
+msgid "Fix Apple Wallet pass rendering issues."
+msgstr "Apple Wallet ruxsatnomalarini tasvirlaş muammolari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:405
+msgid "New or improved travel document extractors for Deutsche Bahn, Eckerö Line, European Sleeper, Eventim, Flibco, Leo Express, National Express, ÖBB, osmcal.org, Salzbergwerk, SNCF and ti.to."
+msgstr "Deutsche Bahn, Eckerö Line, European Sleeper, Eventim, Flibco, Leo Express, National Express, ÖBB, osmcal.org, Salzbergwerk, SNCF va ti.to uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:406
+msgid "Filter implausible geo coder results on address editing."
+msgstr "Manzilni tahrirlaşda aqlga siğmaydigan geokoder natijalarini filtrlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:407
+msgid "Fix overlap between floating map button and arrival details on the journey details page."
+msgstr "Safar tafsilotlari sahifasida suzuvçi xarita tugmasi va yetib keliş tafsilotlari ustma-ust tuşib qolişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:408
+msgid "Improve Deutsche Bahn realtime information when facing cancelled or replacement trains."
+msgstr "Bekor qilingan yoki örinbosar poyezdlarga duç kelganda Deutsche Bahn jonli maʼlumotlarini yaxşilaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:409
+msgid "Improve train coach type detection in the coach layout view."
+msgstr "Vagon tuzilişi körinişida poyezd vagoni turini aniqlaşni yaxşilaş."
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:416
+msgid "We improved the usability of Itinerary on phones by making common actions available on a bottom navigation bar which makes it easy to switch to your passes and your current trip."
+msgstr "Biz umumiy amallarni pastki navigatsiya panelida qulay qilib qöyiş orqali telefonlarda Itinerary dan foydalaniş qulayligini yaxşiladik, bu esa ruxsatnomalaringiz va joriy safaringizga ötişni osonlaştiradi."
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:417
+msgid "The main timeline was redesigned and now entries can be expanded inline to show the intermediate stops and ongoing delays and disruptions. Speaking of events, it is now possible to manually add and edit entries and to share entire trips or single reservations to your phone via KDE Connect."
+msgstr "Asosiy vaqt şkalasi qayta dizayn qilindi va endi oraliq bekatlar hamda davom etayotgan keçikişlar va uzilişlarni körsatiş uçun yozuvlarni joyida kengaytiriş mumkin. Tadbirlarga kelsak, endi yozuvlarni qölda qöşiş va tahrirlaş hamda KDE Connect orqali butun safarlarni yoki alohida bandlovlarni telefoningizga ulaşiş mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:418
+msgid "The indoor map in Itinerary now lists all amenities in the building or area you are currently looking at. This helps with things like finding a place to grab a coffee in a big train station, or searching for a place to get food in the vicinity of your hotel. This feature is powered by OpenStreetMap, works without the need to connect to the internet and no search terms ever leave your device."
+msgstr "Itinerary dagi içki xarita endi siz hozirda qarayotgan bino yoki hududdagi barça qulayliklarni röyxatga oladi. Bu katta temir yöl bekatida qahva içadigan joy topiş yoki mehmonxonangiz atrofida ovqatlanadigan joy qidiriş kabi işlarda yordam beradi. Uşbu funksiya OpenStreetMap asosida işlaydi, internetga ulanişni talab qilmaydi va heç qanday qidiruv sözlari qurilmangizdan taşqariga çiqmaydi."
+
+#. (itstool) path: description/p
+#: org.kde.itinerary.appdata.xml:419
+msgid "When viewing a trip details, in addition to being able to consult the list of stops, it can look at a map of the trip."
+msgstr "Safar tafsilotlarini körişda bekatlar röyxatini körişdan taşqari, safar xaritasiga ham qaraş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:426
+msgid "New or improved travel document extractors for 12go, Eurostar, Flixbus, Motel One, SAS and Thalys."
+msgstr "12go, Eurostar, Flixbus, Motel One, SAS va Thalys uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:427
+msgid "Improved support for European FCB railway ticket barcodes."
+msgstr "Yevropa FCB temir yöl çiptasi ştrix-kodlari uçun yaxşilangan qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:428
+msgid "Support for Eurostar onboard API."
+msgstr "Eurostar bortdagi API uçun qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:435
+msgid "Fix handling of canceled intermediate stops on board of DB ICEs."
+msgstr "DB ICE bortida bekor qilingan oraliq bekatlarni qayta işlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:436
+msgid "New or improved travel document extractors for booking.com, DB, European Sleeper, Iberia, PKP, Pretix, Qatar Airways."
+msgstr "booking.com, DB, European Sleeper, Iberia, PKP, Pretix, Qatar Airways uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:437
+msgid "Fix parsing certain invalid Apple Wallet message catalogs."
+msgstr "Ayrim notoğri Apple Wallet xabar kataloglarini tahlil qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:438
+msgid "Remove unnecessary PDF fonts to reduce the APK size."
+msgstr "APK hajmini kamaytiriş uçun keraksiz PDF şriftlarini olib taşlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:445
+msgid "Allow to enable notifications on Android 13."
+msgstr "Android 13 da bildirişnomalarni yoqişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:446
+msgid "New or improved travel document extractors for Aegean, Amadeus, bookingkit, GWR, Pretix, Renfe, ÖBB and UK railway tickets."
+msgstr "Aegean, Amadeus, bookingkit, GWR, Pretix, Renfe, ÖBB va Buyuk Britaniya temir yöl çiptalari uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:447
+msgid "Render more amenity details on the train station map."
+msgstr "Temir yöl bekati xaritasida qulayliklar haqida köproq tafsilotlarni tasvirlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:454
+msgid "New or improved travel document extractors for Aer Lingus, Amtrak, British Airways, Deutsche Bahn, GVH, premiumkino, Slovak Lines and ZSSK."
+msgstr "Aer Lingus, Amtrak, British Airways, Deutsche Bahn, GVH, premiumkino, Slovak Lines va ZSSK uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:455
+msgid "Fix editing bus and train elements without an associated ticket."
+msgstr "Boğlangan çiptasi bölmagan avtobus va poyezd elementlarini tahrirlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:456
+msgid "Fix unnecessarily broad permissions on Android."
+msgstr "Android da keraksiz keng ruxsatlar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:457
+msgid "Fix rendering of Apple Wallet generic pass thumbnail images."
+msgstr "Apple Wallet umumiy ruxsatnoma miniatyura rasmlarini tasvirlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:458
+msgid "Fix progress display on the initial journey stopover in the live status view."
+msgstr "Jonli holat körinişida dastlabki safar töxtaşidagi jarayon körsatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:459
+msgid "Display luggage lockers, lost &amp; found offices and ariport baggage claim belts on the indoor map."
+msgstr "Içki xaritada bagaj saqlaş şkaflarini, topilgan buyumlar byurolarini &amp; aeroport bagaj oliş tasmalarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:466
+msgid "Preferred transport modes can now selected for all public transport searches."
+msgstr "Afzal körilgan transport turlarini endi barça jamoat transporti qidiruvlari uçun tanlaş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:467
+msgid "Public transport line logos are now also available for some regional and long distance rail services."
+msgstr "Jamoat transporti liniyasi logotiplari endi ayrim mintaqaviy va uzoq masofali temir yöl xizmatlari uçun ham mavjud."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:468
+msgid "Added support for railway coach layouts for more types of trains."
+msgstr "Köproq turdagi poyezdlar uçun temir yöl vagoni tuzilişlarini qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:469
+msgid "Added support for importing Deutsche Bahn and SNCF online tickets."
+msgstr "Deutsche Bahn va SNCF onlayn çiptalarini import qilişni qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:470
+msgid "Added location sharing via Matrix."
+msgstr "Matrix orqali joylaşuvni ulaşiş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:471
+msgid "Consider coach layout and seat reservation data to highlight the departure/arrival spot on a platform."
+msgstr "Platformada jönab ketiş/yetib keliş joyini ajratib körsatiş uçun vagon tuzilişi va örindiq bandlovi maʼlumotlarini hisobga oliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:472
+msgid "New look for the timeline entries and the editing pages."
+msgstr "Vaqt şkalasi yozuvlari va tahrirlaş sahifalari uçun yangi köriniş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:473
+msgid "New or improved onboard API support for Aegean Air, Deutsche Bahn and ÖBB."
+msgstr "Aegean Air, Deutsche Bahn va ÖBB uçun yangi yoki takomillaştirilgan bortdagi API qöllab-quvvatlaşi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:474
+msgid "New or improved travel document extractors for Aegean Air, Aer Lingus, Air Asia, Air France, Atlatos, Bäder Suite, BlaBlaCar, bookingkit, CD, Cinemaxx, Cooltix, DSB, Eventbrite, FerriesInGreece, Grimaldi Lines, Iberia, KLM, Koleje Malopolskie, KTEL Thesprotias, Lufthansa, Ouigo Spain, PKP, UK railways, SAS, SBB, Slovak Lines, SNCB, spiritec, Spring Airlines, Sunny Cars, Thalys, Trenitalia, York Kino and ZSSK."
+msgstr "Aegean Air, Aer Lingus, Air Asia, Air France, Atlatos, Bäder Suite, BlaBlaCar, bookingkit, CD, Cinemaxx, Cooltix, DSB, Eventbrite, FerriesInGreece, Grimaldi Lines, Iberia, KLM, Koleje Malopolskie, KTEL Thesprotias, Lufthansa, Ouigo Spain, PKP, Buyuk Britaniya temir yöllari, SAS, SBB, Slovak Lines, SNCB, spiritec, Spring Airlines, Sunny Cars, Thalys, Trenitalia, York Kino va ZSSK uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:475
+msgid "Added support for importing ActivityPub events."
+msgstr "ActivityPub tadbirlarini import qilişni qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:476
+msgid "Added support for editing many more reservation and ticket details."
+msgstr "Köproq bandlov va çipta tafsilotlarini tahrirlaşni qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:477
+msgid "Documents can now be attached to all tickets and reservations, and are automatically attached in more cases."
+msgstr "Hujjatlarni endi barça çipta va bandlovlarga biriktiriş mumkin hamda ular köproq hollarda avtomatik biriktiriladi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:478
+msgid "New hotel, event and restaurant reservation can be created by adding a URL to their schema.org annotated website."
+msgstr "Schema.org belgilari qöyilgan veb-saytiga URL manzilini qöşiş orqali yangi mehmonxona, tadbir va restoran bandlovini yaratiş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:479
+msgid "Added support for extracting travel data in Apple iCal events."
+msgstr "Apple iCal tadbirlaridan sayohat maʼlumotlarini ajratib olişni qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:480
+msgid "Improved notifications in case of Apple Wallet pass updates."
+msgstr "Apple Wallet ruxsatnomalari yangilanganida bildirişnomalar yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:481
+msgid "Improved display of ticket validity times in the passes and programs view."
+msgstr "Ruxsatnomalar va dasturlar körinişida çiptaning amal qiliş vaqtlarini körsatiş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:482
+msgid "Improved display of public transport cancellations and long disruption notes."
+msgstr "Jamoat transporti bekor qilinişlari va uzun uziliş qaydlarini körsatiş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:483
+msgid "Fixed searching for international railway connections sometimes not finding any result."
+msgstr "Xalqaro temir yöl ulanişlarini qidirişda baʼzida heç qanday natija topilmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:484
+msgid "Fixed weather icons sometimes wrongly using the night variants during the day."
+msgstr "Ob-havo belgiçalarida baʼzida kunduzi ham notoğri tarzda tungi variantlardan foydalanilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:485
+msgid "Fixed too rapid realtime data update queries in case of network errors."
+msgstr "Tarmoq xatoliklarida real vaqtdagi maʼlumotlarni yangilaş sörovlari juda tez-tez yuborilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:486
+msgid "Fixed exported events not being editable by other calendaring apps on Android."
+msgstr "Eksport qilingan tadbirlarni Android dagi boşqa taqvim ilovalari orqali tahrirlab bölmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:493
+msgid "New or improved travel document extractors for Color Line, DJH, Fjord Line, Flixbus, Grimladi Lines, onepagebooking, SNCB, Thalys and Trenitalia."
+msgstr "Color Line, DJH, Fjord Line, Flixbus, Grimladi Lines, onepagebooking, SNCB, Thalys va Trenitalia uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:494
+msgid "Fixed a crash on Android when importing a file with a space in its path."
+msgstr "Android da yölida boşliq bölgan faylni import qilişda ilova işdan çiqişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:495
+msgid "Fixed public transport queries for VRS."
+msgstr "VRS uçun jamoat transporti sörovlari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:496
+msgid "Fixed missing transport mode information for some OpenTripPlanner results."
+msgstr "Baʼzi OpenTripPlanner natijalari uçun transport turi maʼlumotlari yetişmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:497
+msgid "Filter implausible walking paths from public transport routers."
+msgstr "Jamoat transporti marşrutizatorlaridan aqlga siğmaydigan piyoda yöllarni filtrlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:498
+msgid "Fixed importing boat or ferry reservations from the calendar."
+msgstr "Taqvimdan kema yoki parom bandlovlarini import qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:499
+msgid "Fixed an infinite loop when computing indoor map arguments."
+msgstr "Içki xarita argumentlarini hisoblaşda çeksiz sikl tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:506
+msgid "Fixed automatic transfer selection producing nonsense when geo coordinates are missing."
+msgstr "Geo koordinatalar yetişmaganida avtomatik ötiş tanlovi maʼnosiz natija berişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:507
+msgid "Fixed showing of attached Appled Wallet passes for trains, hotels, busses and car rental reservations."
+msgstr "Poyezd, mehmonxona, avtobus va avtomobil ijarasi bandlovlari uçun biriktirilgan Apple Wallet ruxsatnomalarini körsatiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:508
+msgid "Fixed a potential deadlock on updating currency conversion rates."
+msgstr "Valyuta konvertatsiyasi kurslarini yangilaşda ehtimoliy töxtab qoliş (deadlock) tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:509
+msgid "Fixed attaching documents to multi-traveler reservations."
+msgstr "Köp sayohatçili bandlovlarga hujjatlarni biriktiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:510
+msgid "Improved scrolling speed of the timeline view."
+msgstr "Vaqt şkalasi körinişining aylantiriş tezligi yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:511
+msgid "New or improved travel document extractors for European Sleeper, IndiGo, PKP, Qatar Airways, SBB, SNCB, Thalys as well as for Latvian and Lithuanian railway tickets."
+msgstr "European Sleeper, IndiGo, PKP, Qatar Airways, SBB, SNCB, Thalys, şuningdek Latviya va Litva temir yöl çiptalari uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:512
+msgid "New generic ERA FCB ticket barcode extractor."
+msgstr "Yangi umumiy ERA FCB çipta ştrix-kodi ajratgiçi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:513
+msgid "Improved extractor for restaurant data in websites."
+msgstr "Veb-saytlardagi restoran maʼlumotlari uçun takomillaştirilgan ajratgiç."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:514
+msgid "Fixed merging of public transport disruption notes from different sources."
+msgstr "Turli manbalardan olingan jamoat transporti uzilişi qaydlarini birlaştiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:521
+msgid "Improved travel document extractors for Air Asia, ATPI, B&amp;B Hotels, Best Western, CD, FlixBus, Gepard Express, Grimaldi Lines, MAV, SNCB and Vueling."
+msgstr "Air Asia, ATPI, B&amp;B Hotels, Best Western, CD, FlixBus, Gepard Express, Grimaldi Lines, MAV, SNCB va Vueling uçun takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:522
+msgid "Support importing various variants of the Deutschlandticket."
+msgstr "Deutschlandticket ning turli variantlarini import qilişni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:523
+msgid "Fixed rendering of MAV ticket barcodes."
+msgstr "MAV çipta ştrix-kodlarini tasvirlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:524
+msgid "Fixed public transport queries in the Czech Republic and the UK."
+msgstr "Çexiya va Buyuk Britaniyadagi jamoat transporti sörovlari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:525
+msgid "Fixed imported PDFs losing their file name on Android."
+msgstr "Android da import qilingan PDF fayllar öz fayl nomini yöqotişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:526
+msgid "Improved Apple Wallet boarding pass layout for overflowing labels."
+msgstr "Toşib ketgan yorliqlar uçun Apple Wallet bortga çiqiş taloni joylaşuvi yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:527
+msgid "Improved handling of canceled elements in the timeline."
+msgstr "Vaqt şkalasida bekor qilingan elementlarni qayta işlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:528
+msgid "Improved rendering of barrier elements in the train station map."
+msgstr "Temir yöl bekati xaritasida tösiq elementlarini tasvirlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:535
+msgid "New or improved travel document extractors for Aegean Air, Amadeus, availpro, BlaBlaCar, Deutsche Bahn, Kinoheld, Meetup, National Express, ÖBB, Octorate, Ouigo, Premier Inn, SNCF, Taiwan Highspeed Rail and whyline."
+msgstr "Aegean Air, Amadeus, availpro, BlaBlaCar, Deutsche Bahn, Kinoheld, Meetup, National Express, ÖBB, Octorate, Ouigo, Premier Inn, SNCF, Taiwan Highspeed Rail va whyline uçun yangi yoki takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:536
+msgid "Support for Eurostar, SBB and UK railway ticket barcodes."
+msgstr "Eurostar, SBB va Buyuk Britaniya temir yöl çiptasi ştrix-kodlari uçun qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:537
+msgid "New live status page using onboard vehicle API."
+msgstr "Transport vositasining bortdagi API sidan foydalanuvçi yangi jonli holat sahifasi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:538
+msgid "New UI for reservation details pages."
+msgstr "Bandlov tafsilotlari sahifalari uçun yangi interfeys."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:539
+msgid "Faster loading of train station and airport maps."
+msgstr "Temir yöl bekati va aeroport xaritalarini tezroq yuklaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:540
+msgid "Improved display of doors, trees, barrier blocks, platform section markers and accessibility information on train station maps."
+msgstr "Temir yöl bekati xaritalarida eşiklar, daraxtlar, tösiq bloklari, platforma bölimi belgilari va qulay muhit maʼlumotlari körsatilişi yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:541
+msgid "Allow to enable LED light for barcode scanning."
+msgstr "Ştrix-kodni skanerlaş uçun LED çiroqni yoqişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:542
+msgid "Fix wrong public transport service being used in France."
+msgstr "Fransiyada notoğri jamoat transporti xizmati işlatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:543
+msgid "Fix public transport data access in Switzerland."
+msgstr "Şveysariyada jamoat transporti maʼlumotlariga kiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:544
+msgid "Fix handling of pasted URLs."
+msgstr "Qöyilgan URL manzillarini qayta işlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:551
+msgid "Improved data extraction for Flixbus and UK railway tickets."
+msgstr "Flixbus va Buyuk Britaniya temir yöl çiptalari uçun maʼlumotlarni ajratib oliş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:552
+msgid "Fixed eliding of stop names in the journey view."
+msgstr "Safar körinişida bekat nomlarining qisqarib ketişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:553
+msgid "Fixed missing timezone display for times in UTC."
+msgstr "UTC dagi vaqtlar uçun vaqt mintaqasi körsatilmayotgani tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:554
+msgid "Fixed train station map stacking order for layered building parts."
+msgstr "Qatlamli bino qismlari uçun temir yöl bekati xaritasi ustma-ust joylaşuv tartibi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:561
+msgid "Improved data extraction for booking.com, Deutsche Bahn, Indico, MÁV, onepagebooking and Pretix."
+msgstr "booking.com, Deutsche Bahn, Indico, MÁV, onepagebooking va Pretix uçun maʼlumotlarni ajratib oliş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:562
+msgid "Improved merging of separate train ticket and seat reservation data."
+msgstr "Alohida poyezd çiptasi va örindiq bandlovi maʼlumotlarini birlaştiriş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:563
+msgid "Fixed rendering of certain Apple Wallet event tickets."
+msgstr "Ayrim Apple Wallet tadbir çiptalarini tasvirlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:564
+msgid "Fixed importing multiple generic Apple Wallet passes."
+msgstr "Bir neçta umumiy Apple Wallet ruxsatnomalarini import qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:571
+msgid "Support importing of Mobilizon events."
+msgstr "Mobilizon tadbirlarini import qilişni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:572
+msgid "Improved travel data extraction for Eventim, MÁV, NH Hotels, Trenitalia."
+msgstr "Eventim, MÁV, NH Hotels, Trenitalia uçun sayohat maʼlumotlarini ajratib oliş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:573
+msgid "Fix display of floating rental vehicles."
+msgstr "Erkin joylaşuvçi ijaraga beriladigan transport vositalarini körsatiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:574
+msgid "Fix rendering of Apple Wallet event passes with background images."
+msgstr "Fon rasmlariga ega Apple Wallet tadbir ruxsatnomalarini tasvirlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:575
+msgid "Improve map gesture interaction on favorite location picker."
+msgstr "Sevimli joylaşuv tanlagiçida xarita imo-işoralari bilan özaro taʼsirni yaxşilaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:576
+msgid "Fix interaction with near-horizontal or near-vertical stairs on the train station map."
+msgstr "Temir yöl bekati xaritasida deyarli gorizontal yoki deyarli vertikal zinapoyalar bilan özaro taʼsir tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:577
+msgid "Fix handling of always closed opening hours."
+msgstr "Doimo yopiq iş vaqtlarini qayta işlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:584
+msgid "Support for boat/ferry reservations."
+msgstr "Kema/parom bandlovlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:585
+msgid "Support for ICAO VDS vaccination certificates."
+msgstr "ICAO VDS emlaş sertifikatlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:586
+msgid "Improved floor level switching for staircases in station/airport maps."
+msgstr "Bekat/aeroport xaritalarida zinapoyalar uçun qavat darajasini almaştiriş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:587
+msgid "Stacking order and hit detection fixes for the station/airport maps."
+msgstr "Bekat/aeroport xaritalari uçun ustma-ust joylaşuv tartibi va bosişni aniqlaş tuzatişlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:588
+msgid "Fix driving side informations for people living in left-driving countries."
+msgstr "Çap tomonlama harakatlanadigan mamlakatlarda yaşovçi odamlar uçun harakat tomoni maʼlumotlarini tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:589
+msgid "Fix date/time input for manual train/bus journey searches."
+msgstr "Qölda poyezd/avtobus safari qidiruvlari uçun sana/vaqt kiritişini tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:590
+msgid "Fix Railjet trains having no coach layout inside Germany."
+msgstr "Germaniya içida Railjet poyezdlarida vagon tuzilişi yöqligi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:591
+msgid "Support for ERA FCB ticket barcodes."
+msgstr "ERA FCB çipta ştrix-kodlari uçun qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:592
+msgid "Various travel document extractor additions and improvements."
+msgstr "Sayohat hujjatlari ajratgiçlariga turli qöşimçalar va takomillaştirişlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:599
+msgid "New travel data extractor for Italo train tickets."
+msgstr "Italo poyezd çiptalari uçun yangi sayohat maʼlumotlari ajratgiçi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:606
+msgid "Improved travel data extraction for Airbnb, Amadeus, BlaBlaCar, Eventim, Ryanair, SNCF, Thalys, Vueling."
+msgstr "Airbnb, Amadeus, BlaBlaCar, Eventim, Ryanair, SNCF, Thalys, Vueling uçun sayohat maʼlumotlarini ajratib oliş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:607
+msgid "Handle transliteration when comparing traveler names."
+msgstr "Sayohatçi ismlarini taqqoslaşda transliteratsiyani qayta işlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:608
+msgid "Fix trip grouping when connecting journey is part of a different reservation."
+msgstr "Ulaniş safari boşqa bandlovning bir qismi bölganida safar guruhlaşni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:609
+msgid "Fix selecting the right Apple Wallet event ticket for multi-attendee events."
+msgstr "Köp iştirokçili tadbirlar uçun töğri Apple Wallet tadbir çiptasini tanlaşni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:610
+msgid "Fix rendering of Apple Wallet event tickets."
+msgstr "Apple Wallet tadbir çiptalarini tasvirlaşni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:617
+msgid "Improve size and positioning of map overlays."
+msgstr "Xarita qoplamalarining ölçami va joylaşuvini yaxşilaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:618
+msgid "Improved travel data extractors for Amtrak, Flixbus and Vistara."
+msgstr "Amtrak, Flixbus va Vistara uçun takomillaştirilgan sayohat maʼlumotlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:619
+msgid "Improved airport terminal and gate detection."
+msgstr "Aeroport terminali va darvozasini aniqlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:626
+msgid "Improved calendar import, allowing more fine-grained selection and supporting Linux too."
+msgstr "Taqvimdan import qiliş yaxşilandi, bu aniqroq tanlaş imkonini beradi va Linux ni ham qöllab-quvvatlaydi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:627
+msgid "Support for exporting reservations to the calendar."
+msgstr "Bandlovlarni taqvimga eksport qilişni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:628
+msgid "Support for passes and program cards that aren't tied to a specific trip, such as flat-rate or time interval tickets or discount program memberships."
+msgstr "Yagona tarifli yoki vaqt oraliğidagi çiptalar yoxud çegirma dasturi aʼzoliklari kabi muayyan safarga boğlanmagan ruxsatnomalar va dastur kartalarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:629
+msgid "Support for adding train and bus trips from online journey searches."
+msgstr "Onlayn safar qidiruvlaridan poyezd va avtobus safarlarini qöşişni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:630
+msgid "Integrated barcode scanner."
+msgstr "Örnatilgan ştrix-kod skaneri."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:637
+msgid "Fix monorail platforms being misdetected as regular railway."
+msgstr "Monorels platformalari oddiy temir yöl sifatida notoğri aniqlanişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:644
+msgid "Improved travel data extraction for Thalys, UK national rail, Eurowings and Eventbrite."
+msgstr "Thalys, Buyuk Britaniya milliy temir yöli, Eurowings va Eventbrite uçun sayohat maʼlumotlarini ajratib oliş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:645
+msgid "Fixed train load information parsing for German public transport operators."
+msgstr "Germaniya jamoat transporti operatorlari uçun poyezd bandligi maʼlumotlarini tahlil qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:652
+msgid "Fix the wrong country being displayed in formatted addresses."
+msgstr "Formatlangan manzillarda notoğri mamlakat körsatilişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:653
+msgid "Display all supported barcode types in Apple Wallet passes."
+msgstr "Apple Wallet ruxsatnomalarida barça qöllab-quvvatlanadigan ştrix-kod turlarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:654
+msgid "Improved travel document extractors for booking.com, Eurowings, onepagebooking.com and SNCF."
+msgstr "booking.com, Eurowings, onepagebooking.com va SNCF uçun takomillaştirilgan sayohat hujjatlari ajratgiçlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:661
+msgid "Support for overnight train coaches in the train coach layout view."
+msgstr "Poyezd vagoni tuzilişi körinişida tungi poyezd vagonlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:662
+msgid "Show currencies and optionally current conversion rates when entering a different country."
+msgstr "Boşqa mamlakatga kirayotganda valyutalar va ixtiyoriy ravişda joriy ayirboşlaş kurslarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:663
+msgid "Allow to add train trips from an online journey query to the timeline."
+msgstr "Onlayn safar sörovidan poyezd safarlarini vaqt şkalasiga qöşişga ruxsat beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:664
+msgid "New or improved extractors for Renfe, SNCF, ÖBB, Spring Airlines, Peach Aviation."
+msgstr "Renfe, SNCF, ÖBB, Spring Airlines, Peach Aviation uçun yangi yoki takomillaştirilgan ajratgiçlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:665
+msgid "Highlight severe weather conditions in the weather forecast."
+msgstr "Ob-havo maʼlumotida noqulay ob-havo şaroitlarini ajratib körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:666
+msgid "Show public holidays in the timeline."
+msgstr "Vaqt şkalasida davlat bayramlarini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:667
+msgid "Fixed high DPI scaling issues in the train coach view."
+msgstr "Poyezd vagoni körinişida yuqori DPI massştablaş muammolari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:668
+msgid "Support for Amtrak and IATA train station identifiers."
+msgstr "Amtrak va IATA temir yöl bekati identifikatorlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:669
+msgid "Support for importing Danish COVID certificates."
+msgstr "Daniya COVID sertifikatlarini import qilişni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:670
+msgid "Follow system settings on Linux for which external map application to use."
+msgstr "Qaysi taşqi xarita ilovasidan foydalaniş uçun Linux da tizim sozlamalariga amal qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:671
+msgid "Add jump list action to directly open the current ticket."
+msgstr "Joriy çiptani töğridan-töğri oçiş uçun tezkor ötiş röyxati amalini qöşiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:672
+msgid "Fixed geometry reassembly issues in the train station map."
+msgstr "Temir yöl bekati xaritasida geometriyani qayta yiğiş muammolari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:679
+msgid "Add travel data extraction from Air France ticket PDF documents."
+msgstr "Air France çipta PDF hujjatlaridan sayohat maʼlumotlarini ajratib olişni qöşiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:680
+msgid "Fix locale-aware formatting of numbers."
+msgstr "Sonlarni lokalga mos formatlaşni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:687
+msgid "Fix trip grouping producing wrong results in densely populated areas."
+msgstr "Aholi ziç joylaşgan hududlarda safar guruhlaş notoğri natija berişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:688
+msgid "Improve vector barcode detection in PDF documents."
+msgstr "PDF hujjatlarda vektor ştrix-kodlarini aniqlaşni yaxşilaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:695
+msgid "Fix station map positioning for elements without live data."
+msgstr "Jonli maʼlumotsiz elementlar uçun bekat xaritasi joylaşuvini tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:696
+msgid "Improved travel document extraction for Amtrak and VIA Rail."
+msgstr "Amtrak va VIA Rail uçun takomillaştirilgan sayohat hujjatlarini ajratib oliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:697
+msgid "Support for alternative Hafas platform formats."
+msgstr "Muqobil Hafas platforma formatlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:698
+msgid "Improved opening hours evaluation in the station maps."
+msgstr "Bekat xaritalarida iş vaqtlarini baholaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:705
+msgid "New health certificate user interface."
+msgstr "Yangi salomatlik sertifikati foydalanuvçi interfeysi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:706
+msgid "New navigation maneuver details page for individual transport or walking journey sections."
+msgstr "Alohida transport yoki piyoda safar qismlari uçun yangi navigatsiya manyovri tafsilotlari sahifasi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:707
+msgid "Smarter transfer auto-selection."
+msgstr "Aqlliroq ötişni avtomatik tanlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:708
+msgid "Live disruption information and journey details for bus trips."
+msgstr "Avtobus safarlari uçun jonli uziliş maʼlumotlari va safar tafsilotlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:709
+msgid "Ability to shorten train and bus trips."
+msgstr "Poyezd va avtobus safarlarini qisqartiriş imkoniyati."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:710
+msgid "Additional individual transport modes for transfers."
+msgstr "Ötişlar uçun qöşimça individual transport turlari."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:711
+msgid "Improved platform identification for trams and subways."
+msgstr "Tramvay va metrolar uçun platformani aniqlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:712
+msgid "Easier accessible barcode scan mode, and support for PDF417 ticket barcodes."
+msgstr "Osonroq foydalaniladigan ştrix-kodni skanerlaş rejimi va PDF417 çipta ştrix-kodlarini qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:713
+msgid "Improved data import feedback."
+msgstr "Maʼlumotlarni import qilişdagi qayta aloqa yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:714
+msgid "Fixed pinch zoom on station maps."
+msgstr "Bekat xaritalarida barmoqlar bilan yaqinlaştiriş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:715
+msgid "Improved Apple Wallet pass rendering."
+msgstr "Apple Wallet ruxsatnomasini tasvirlaş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:716
+msgid "Warn about rental vehicles with limited remaining range."
+msgstr "Qolgan yuriş masofasi çeklangan ijaraga beriladigan transport vositalari haqida ogohlantiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:717
+msgid "Numerous improvements to travel document data extraction."
+msgstr "Sayohat hujjati maʼlumotlarini ajratib olişda köplab yaxşilanişlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:724
+msgid "Fix icon size issues on high DPI screens."
+msgstr "Yuqori DPI ekranlarda belgiça ölçami muammolarini tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:725
+msgid "Fix map panning leaving the favorite location selector page."
+msgstr "Xaritani suriş sevimli joylaşuv tanlagiç sahifasidan çiqib ketişiga sabab bölişini tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:726
+msgid "Fix determining departure country for location changes."
+msgstr "Joylaşuv özgarişlari uçun jönab ketiş mamlakatini aniqlaşni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:727
+msgid "Fix erroneous merging of train trips with the same line on the same day."
+msgstr "Bir kunda bir xil liniyadagi poyezd safarlarining xato birlaştirilişini tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:728
+msgid "Fix parsing of OTP rental vehicle information."
+msgstr "OTP ijaraga beriladigan transport vositasi maʼlumotlarini tahlil qilişni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:729
+msgid "Apply timezone information correctly to flight reservations with incomplete time information."
+msgstr "Töliq bölmagan vaqt maʼlumotlariga ega parvoz bandlovlariga vaqt mintaqasi maʼlumotlarini töğri qöllaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:730
+msgid "Improved data extraction for various providers."
+msgstr "Turli provayderlar uçun yaxşilangan maʼlumotlarni ajratib oliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:737
+msgid "Add support for SMART Health Card (SHC) vaccination certificates."
+msgstr "SMART Health Card (SHC) emlaş sertifikatlarini qöllab-quvvatlaşni qöşiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:738
+msgid "Don't trigger the connection warning when there is no previous arrival time."
+msgstr "Oldingi yetib keliş vaqti bölmaganda ulaniş ogohlantirişini işga tuşirmaslik."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:739
+msgid "Show correct number of attached documents for multi-traveller trips."
+msgstr "Köp sayohatçili safarlar uçun biriktirilgan hujjatlarning töğri sonini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:740
+msgid "Show escalators to/from intermediate floor levels correctly in the indoor map."
+msgstr "Içki xaritada oraliq qavat darajalariga/dan eskalatorlarni töğri körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:741
+msgid "Fix rendering of Apple Wallet pass rich-text back fields."
+msgstr "Apple Wallet ruxsatnomasi formatlangan matnli orqa maydonlarini tasvirlaşni tuzatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:742
+msgid "Improved data extraction for SNCF, Accor, Feratel and onepagebooking."
+msgstr "SNCF, Accor, Feratel va onepagebooking uçun yaxşilangan maʼlumotlarni ajratib oliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:749
+msgid "Properly import mail attachments shared from FairEmail."
+msgstr "FairEmail dan ulaşilgan poçta ilovalarini töğri import qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:750
+msgid "Improvements for importing data from Airdo, MÁV, Regionado, Ryanair and SNCF."
+msgstr "Airdo, MÁV, Regionado, Ryanair va SNCF dan maʼlumotlarni import qiliş uçun yaxşilanişlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:757
+msgid "Health certificate manager for DIVOC and EU DGC vaccination, test and recovery certificates."
+msgstr "DIVOC va EU DGC emlaş, test va soğayiş sertifikatlari uçun salomatlik sertifikati menejeri."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:758
+msgid "GPX import and export of favorite locations and GPX export of trips for Nextcloud Maps interoperability."
+msgstr "Nextcloud Maps bilan moslik uçun sevimli joylaşuvlarni GPX import/eksport qiliş va safarlarni GPX eksport qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:759
+msgid "Support for local German public transport operators INVG, RSAG, VRT and VSN."
+msgstr "Mahalliy Germaniya jamoat transporti operatorlari INVG, RSAG, VRT va VSN uçun qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:760
+msgid "Improved travel document extractor."
+msgstr "Takomillaştirilgan sayohat hujjatlari ajratgiçi."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:761
+msgid "Various fixes to the page flow."
+msgstr "Sahifalar oqimidagi turli tuzatişlar."
+
+#. (itstool) path: ul/li
+#: org.kde.itinerary.appdata.xml:762
+msgid "Entire trip groups can now be deleted."
+msgstr "Butun safar guruhlarini endi öçiriş mumkin."

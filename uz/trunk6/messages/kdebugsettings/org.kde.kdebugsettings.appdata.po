@@ -1,0 +1,57 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kdebugsettings.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-24 00:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kdebugsettings.appdata.xml:13
+msgid "KDebugSettings"
+msgstr "KDebugSettings"
+
+#. (itstool) path: component/summary
+#: org.kde.kdebugsettings.appdata.xml:14
+msgid "Set which debug messages are shown"
+msgstr "Qaysi sozlaş xabarlari körsatilişini belgilang"
+
+#. (itstool) path: description/p
+#: org.kde.kdebugsettings.appdata.xml:16
+msgid "KDebugSettings edits which QLoggingCategory are displayed. QLoggingCategory prints messages on the console for applications and you can define which applications display messages for information, warning or critical errors to help debugging Qt applications."
+msgstr "KDebugSettings qaysi QLoggingCategory körsatilişini tahrirlaydi. QLoggingCategory ilovalar uçun konsolga xabarlarni çop etadi va siz Qt ilovalarini sozlaşga yordam beriş uçun qaysi ilovalar maʼlumot, ogohlantiriş yoki kritik xatolar haqidagi xabarlarni körsatişini belgilaşingiz mumkin."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kdebugsettings.appdata.xml:30
+msgid "The main window of KDebugSettings."
+msgstr "KDebugSettings ning asosiy oynasi."
+
+#. (itstool) path: description/p
+#: org.kde.kdebugsettings.appdata.xml:41
+msgid "New features:"
+msgstr "Yangi imkoniyatlar:"
+
+#. (itstool) path: ul/li
+#: org.kde.kdebugsettings.appdata.xml:43
+msgid "Add a Preview button showing the qtlogging.ini file that will be generated, before saving it."
+msgstr "Saqlaşdan oldin yaratiladigan qtlogging.ini faylini körsatuvçi «Oldindan köriş» tugmasini qöşiş."
+
+#. (itstool) path: ul/li
+#: org.kde.kdebugsettings.appdata.xml:44
+msgid "Add a --list command line option showing the list of known logging categories."
+msgstr "Maʼlum jurnallaş toifalari röyxatini körsatuvçi --list buyruq satri parametrini qöşiş."
+
+#. (itstool) path: ul/li
+#: org.kde.kdebugsettings.appdata.xml:45
+msgid "Add a warning when qtlogging.ini is modified outside the application, with an action for reloading it."
+msgstr "qtlogging.ini ilovadan taşqarida özgartirilganda uni qayta yuklaş amali bilan ogohlantiriş qöşiş."

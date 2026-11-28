@@ -1,0 +1,273 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.marknote.metainfo\n"
+"POT-Creation-Date: 2026-05-30 00:45+0000\n"
+"PO-Revision-Date: 2026-05-30 00:45+0000\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: none\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"Language: uz\n"
+
+#. (itstool) path: component/name
+#: org.kde.marknote.metainfo.xml:8
+msgid "Marknote"
+msgstr "Marknote"
+
+#. (itstool) path: component/summary
+#: org.kde.marknote.metainfo.xml:9
+msgid "Write down your thoughts"
+msgstr "Fikrlaringizni yozib oling"
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:11
+msgid ""
+"Marknote lets you create rich text notes and easily organise them into "
+"notebooks. You can personalise your notebooks by choosing an icon and accent "
+"color for each one, making it easy to distinguish between them and keep your "
+"notes at your fingertips. Your notes are saved as Markdown files in your "
+"Documents folder, making it easy to use your notes outside of Marknote as "
+"well as inside the app."
+msgstr "Marknote sizga boyitilgan matnli qaydlarni yaratiş va ularni qayd daftarlariga osonlik bilan tartiblaş imkonini beradi. Har biri uçun belgi va urğu rangini tanlaş orqali qayd daftarlaringizni şaxsiylaştirişingiz mumkin, bu esa ularni farqlaşni va qaydlaringizni doimo qöl ostida saqlaşni osonlaştiradi. Qaydlaringiz Hujjatlar jildida Markdown fayllari sifatida saqlanadi, bu esa qaydlaringizdan Marknote içida ham, taşqarisida ham foydalanişni osonlaştiradi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:36
+msgid ""
+"This release is packed with new features, including support for subfolders, "
+"an optional background blur effect, note search in the command bar, and "
+"emoji auto-completion."
+msgstr "Uşbu reliz yangi imkoniyatlarga töla, jumladan quyi jildlarni qöllab-quvvatlaş, ixtiyoriy fon xiralaştiriş effekti, buyruq satrida qaydlarni qidiriş va emodzi avto-töldiriş."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:42
+msgid ""
+"Small bug fix release, mainly to fix deleting notebooks and some other minor "
+"changes."
+msgstr "Asosan qayd daftarlarini öçirişni tuzatiş va boşqa baʼzi kiçik özgarişlar uçun kiçik xato tuzatiş relizi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:48
+msgid ""
+"Marknote 1.5.1 contains various bug fixes, including the ones for specific "
+"issues while coping and pasting. This release also adds some tiny "
+"improvements like syntax highlighting in the source mode and faster image "
+"loading."
+msgstr "Marknote 1.5.1 turli xatolarni tuzatişlarni, jumladan nusxalaş va qöyişdagi aniq muammolar uçun tuzatişlarni öz içiga oladi. Uşbu reliz şuningdek manba rejimida sintaksisni ajratib körsatiş va rasmlarni tezroq yuklaş kabi baʼzi kiçik yaxşilaşlarni qöşadi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:54
+msgid ""
+"Marknote 1.5 introduces major new features like Source Mode for raw Markdown "
+"editing, cross-notebook wiki-style links, and a KRunner plugin for quickly "
+"opening notes from the Plasma desktop. The release also improves note "
+"organization, editor auto-formatting, media handling, UI animations, and "
+"overall stability with many quality-of-life updates and bug fixes."
+msgstr "Marknote 1.5 xom Markdown tahrirlaş uçun Manba rejimi, qayd daftarlariaro viki uslubidagi havolalar va Plasma iş stolidan qaydlarni tezda oçiş uçun KRunner plagini kabi yirik yangi imkoniyatlarni taqdim etadi. Reliz şuningdek qaydlarni tartiblaşni, muharrir avto-formatlaşini, media bilan işlaşni, UI animatsiyalarini va köplab qulaylik yangilanişlari hamda xato tuzatişlari bilan umumiy barqarorlikni yaxşilaydi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:61
+msgid ""
+"This release contains a large number of bug fixes and small improvements."
+msgstr "Uşbu reliz köp sonli xato tuzatişlari va kiçik yaxşilaşlarni öz içiga oladi."
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:65
+msgid "You can now undo and redo changes in the quick sketch dialog"
+msgstr "Endi tezkor eskiz muloqot oynasida özgarişlarni bekor qilişingiz va qaytarişingiz mumkin"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:66
+msgid "You can now drag and drop images"
+msgstr "Endi rasmlarni sudrab taşlaşingiz mumkin"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:67
+msgid "The main view no longer disappears when resizing sidebars"
+msgstr "Yon panellar ölçamini özgartirganda asosiy köriniş endi yöqolib qolmaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:68
+msgid "Issues with delete dialogs have been fixed"
+msgstr "Öçiriş muloqot oynalari bilan boğliq muammolar tuzatildi"
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:75
+msgid ""
+"On small phone screens, you want as much space as possible to write and read "
+"your notes. Marknote now lets you hide the editor toolbar on mobile, so you "
+"can focus on the important stuff while having the formatting options just a "
+"tap away."
+msgstr "Kiçik telefon ekranlarida qaydlaringizni yoziş va öqiş uçun iloji boriça köproq joy bölişini xohlaysiz. Marknote endi mobil qurilmalarda muharrir asboblar panelini yaşiriş imkonini beradi, şuning uçun formatlaş parametrlarini birgina bosiş masofasida saqlagan holda muhim narsalarga eʼtibor qarata olasiz."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:81
+msgid ""
+"On desktop, you can now adjust the width of the note list and editor by "
+"dragging the separator, just like in other desktop applications."
+msgstr "Iş stolida endi boşqa iş stoli ilovalaridagi kabi ajratuvçini sudrab qaydlar röyxati va muharrir kengligini sozlaşingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:85
+msgid ""
+"You can now undo and redo changes using buttons in the UI, rather than "
+"relying on keyboard shortcuts, which is especially helpful if you're using a "
+"virtual keyboard that may not have a control key. The application menu has "
+"been reorganized and simplified to make it less cluttered."
+msgstr "Endi klaviatura tezkor tugmalariga tayanmasdan UI dagi tugmalar yordamida özgarişlarni bekor qilişingiz va qaytarişingiz mumkin, bu ayniqsa Ctrl tugmasi bölmasligi mumkin bölgan virtual klaviaturadan foydalanayotganingizda juda foydali. Ilova menyusi kamroq tartibsiz bölişi uçun qayta tartiblandi va soddalaştirildi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:93
+msgid ""
+"We added implemented clickable links! You can now ctrl-click links to open "
+"them."
+msgstr "Biz bosiladigan havolalarni amalga oşirdik! Endi ularni oçiş uçun Ctrl bilan bosişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:96
+msgid ""
+"To make it easier to switch from your current notes application to Marknote, "
+"Marknote now offers several import options. For now you can import your "
+"notes from KNotes and maildir."
+msgstr "Joriy qaydlar ilovangizdan Marknote ga ötişni osonlaştiriş uçun Marknote endi bir neçta import parametrlarini taklif qiladi. Hozirça qaydlaringizni KNotes va maildir dan import qilişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:105
+msgid "Bug fixes release containing the following fixes:"
+msgstr "Quyidagi tuzatişlarni öz içiga olgan xato tuzatişlari relizi:"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:107
+msgid "Fix saving font"
+msgstr "Şriftni saqlaşni tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:108
+msgid "Remember last window state"
+msgstr "Oxirgi oyna holatini eslab qoliş"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:109
+msgid "Close dialog after deleting note"
+msgstr "Qaydni öçirgandan keyin muloqot oynasini yopiş"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:110
+msgid "Fix double copy paste"
+msgstr "Ikki marta nusxalaş/qöyişni tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.marknote.metainfo.xml:111
+msgid "Fix sidebar not scrollable when there is a note books overflow"
+msgstr "Qayd daftarlari toşib ketganda yon panelning aylantirilmasligini tuzatiş"
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:117
+msgid ""
+"We improved the notes management with the ability to choose a custom folder "
+"where to store your notes and made it possible to change the sorting of "
+"notes from alphabetically to by date. The sidebar is now collapsible and we "
+"added a focus mode where everything but the text editor is displayed."
+msgstr "Biz qaydlaringizni saqlaş uçun maxsus jildni tanlaş imkoniyati bilan qaydlarni boşqarişni yaxşiladik va qaydlarni alifbo tartibidan sana böyiça saralaşga özgartirişni mumkin qildik. Yon panel endi yiğiluvçan böldi va matn muharriridan taşqari hamma narsa yopiq bölgan fokus rejimini qöşdik."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:124
+msgid ""
+"If you prefer to just use Marknote as a Markdown editor, we made it possible "
+"to just open any markdown files directly from the file browser or the "
+"console. Additionally Marknote supports markdown files with a so called "
+"front matter, which is a common way to inject metadata to markdown in static "
+"website generators like Hugo and Jekyll."
+msgstr "Agar Marknote dan şunçaki Markdown muharriri sifatida foydalanişni afzal körsangiz, har qanday markdown fayllarini töğridan-töğri fayl köruvçisidan yoki konsoldan oçişni mumkin qildik. Bundan taşqari, Marknote Hugo va Jekyll kabi statik veb-sayt generatorlarida markdown ga metamaʼlumotlarni kiritişning keng tarqalgan usuli bölgan front matter ga ega markdown fayllarini qöllab-quvvatlaydi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:132
+msgid ""
+"In term of edition support, the subset of markdown supported increased "
+"again. Now it is possible to add and edit tables. Additionally we started "
+"transforming inline markdown directly to rich text as you type. Support is "
+"limited to a few markdown constructs but is likely to grow over time. You "
+"can now customize the font used by editor."
+msgstr "Tahrirlaşni qöllab-quvvatlaş nuqtai nazaridan qöllab-quvvatlanadigan markdown qismi yana kengaydi. Endi jadvallarni qöşiş va tahrirlaş mumkin. Bundan taşqari, yozayotganingizda satr içi markdown ni töğridan-töğri boyitilgan matnga aylantirişni boşladik. Qöllab-quvvatlaş bir neçta markdown konstruksiyalari bilan çeklangan, lekin vaqt ötişi bilan ösişi ehtimoli bor. Endi muharrir tomonidan işlatiladigan şriftni moslaşingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:140
+msgid ""
+"Aside from being able to edit text, it's now possible to also create "
+"sketches directly from Marknote."
+msgstr "Matnni tahrirlaşdan taşqari, endi töğridan-töğri Marknote dan eskizlarni yaratiş ham mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:144
+msgid ""
+"Finally we took care of ensuring Marknote was fully usable when used with "
+"Plasma Mobile."
+msgstr "Nihoyat, biz Marknote Plasma Mobile bilan işlatilganda töliq foydalanişga yaroqli bölişini taʼminladik."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:152
+msgid "Fix an important bug"
+msgstr "Muhim xatoni tuzatiş"
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:158
+msgid ""
+"Marknote 1.1.0 is out! Marknote is the new WYSIWYG note-taking application "
+"from KDE. Despite the latest release being just a few days ago, we have been "
+"hard at work and added a few new features and, more importantly, fixed some "
+"bugs."
+msgstr "Marknote 1.1.0 çiqdi! Marknote — KDE dan yangi WYSIWYG qaydlar oliş ilovasi. Oxirgi reliz atigi bir neça kun oldin çiqqaniga qaramay, biz qattiq işladik va bir neçta yangi imkoniyatlarni qöşdik hamda, eng muhimi, baʼzi xatolarni tuzatdik."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:164
+msgid ""
+"Marknote now boasts broader Markdown support, and can now display images and "
+"task lists in the editor. And once you are done editing your notes, you can "
+"export them to various formats, including PDF, HTML and ODT."
+msgstr "Marknote endi kengroq Markdown qöllab-quvvatlaşiga ega va endi muharrirda rasmlar va vazifalar röyxatlarini körsatişi mumkin. Qaydlaringizni tahrirlaşni tugatganingizdan söng, ularni turli formatlarga, jumladan PDF, HTML va ODT ga eksport qilişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:170
+msgid ""
+"Marknote's interface now seamlessly integrates the colors assigned to your "
+"notebooks, enhancing its visual coherence and making it easier to "
+"distinguish one notebook from another. Additionally, your notebooks remember "
+"the last opened note, automatically reopening it upon selection."
+msgstr "Marknote interfeysi endi qayd daftarlaringizga tayinlangan ranglarni uzluksiz integratsiya qiladi, bu uning vizual yaxlitligini oşiradi va bir qayd daftarini boşqa biridan farqlaşni osonlaştiradi. Bundan taşqari, qayd daftarlaringiz oxirgi oçilgan qaydni eslab qoladi va tanlanganda uni avtomatik qayta oçadi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:176
+msgid ""
+"We've also introduced a convenient command bar similar to the one in "
+"Merkuro. This provides quick access to essential actions within Marknote. "
+"Currently it only creates a new notebook and note, but we plan to make more "
+"actions available in the future. Finally we have reworked all the dialogs in "
+"Markdown to use the newly introduced FormCardDialog from KirigamiAddons."
+msgstr "Şuningdek, biz Merkuro dagiga öxşaş qulay buyruq satrini joriy qildik. Bu Marknote içidagi asosiy amallarga tezkor kirişni taʼminlaydi. Hozirda u faqat yangi qayd daftari va qayd yaratadi, lekin kelajakda köproq amallarni mavjud qilişni rejalaştirmoqdamiz. Nihoyat, biz Markdown dagi barça muloqot oynalarini KirigamiAddons dan yangi kiritilgan FormCardDialog dan foydalaniş uçun qayta işladik."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:189
+msgid ""
+"Marknote, KDE's WYSIWYG note-taking application, is finally ready for it's "
+"first release. Marknote lets you create rich text notes and easily organise "
+"them into notebooks. You can personalise your notebooks by choosing an icon "
+"and accent color for each one, making it easy to distinguish between them "
+"and keep your notes at your fingertips. Your notes are saved as Markdown "
+"files in your Documents folder, making it easy to use your notes outside of "
+"Marknote as well as inside the app."
+msgstr "KDE ning WYSIWYG qaydlar oliş ilovasi Marknote nihoyat özining birinçi reliziga tayyor. Marknote sizga boyitilgan matnli qaydlarni yaratiş va ularni qayd daftarlariga osonlik bilan tartiblaş imkonini beradi. Har biri uçun belgi va urğu rangini tanlaş orqali qayd daftarlaringizni şaxsiylaştirişingiz mumkin, bu esa ularni farqlaşni va qaydlaringizni doimo qöl ostida saqlaşni osonlaştiradi. Qaydlaringiz Hujjatlar jildida Markdown fayllari sifatida saqlanadi, bu esa qaydlaringizdan Marknote içida ham, taşqarisida ham foydalanişni osonlaştiradi."
+
+#. (itstool) path: description/p
+#: org.kde.marknote.metainfo.xml:199
+msgid ""
+"Thanks to Carl, Marknote now not only supports bold and italic fonts, but "
+"also lets you underline important parts, strike out wrong parts, organise "
+"your thoughts in various list types and organise your notes with titles, "
+"sections and more."
+msgstr "Carl tufayli Marknote endi nafaqat qalin va kursiv şriftlarni qöllab-quvvatlaydi, balki muhim qismlarning tagiga çiziş, notoğri qismlarning ustidan çiziş, fikrlaringizni turli röyxat turlarida tartiblaş va qaydlaringizni sarlavhalar, bölimlar va boşqalar bilan tartiblaş imkonini beradi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.marknote.metainfo.xml:219
+msgid "Markdown document opened in Marknote"
+msgstr "Marknote da oçilgan Markdown hujjati"

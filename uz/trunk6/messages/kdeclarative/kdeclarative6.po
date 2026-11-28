@@ -1,0 +1,158 @@
+# translation of kdelibs4.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# translation of kdelibs4.po to
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdeclarative6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-05-07 00:40+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: qmlcontrols/kquickcontrols/ColorButton.qml:67
+#, kde-format
+msgctxt "@info:whatsthis for a button"
+msgid "Color button"
+msgstr "Rang tugmasi"
+
+#: qmlcontrols/kquickcontrols/ColorButton.qml:69
+#, kde-format
+msgctxt "@info:whatsthis for a button of current color code %1"
+msgid "Current color is %1. This button will open a color chooser dialog."
+msgstr "Joriy rang: %1. Bu tugma rang tanlaş muloqot oynasini oçadi."
+
+#: qmlcontrols/kquickcontrols/ColorButton.qml:70
+#, kde-format
+msgctxt "@info:whatsthis for a button of current color code %1"
+msgid "Current color is %1."
+msgstr "Joriy rang: %1."
+
+#: qmlcontrols/kquickcontrols/KeySequenceItem.qml:184
+#, kde-format
+msgctxt "What the user inputs now will be taken as the new shortcut"
+msgid "Input"
+msgstr "Kiritiş"
+
+#: qmlcontrols/kquickcontrols/KeySequenceItem.qml:185
+#, kde-format
+msgctxt "No shortcut defined"
+msgid "None"
+msgstr "Yöq"
+
+#: qmlcontrols/kquickcontrols/KeySequenceItem.qml:196
+#, kde-format
+msgid ""
+"Click on the button, then enter the shortcut like you would in the program.\n"
+"Example for Ctrl+A: hold the Ctrl key and press A."
+msgstr ""
+"Tugmani bosing, söngra dasturdagidek tugmalar birikmasini kiriting.\n"
+"Ctrl+A uçun misol: Ctrl tugmasini bosib turing va A ni bosing."
+
+#: qmlcontrols/kquickcontrols/KeySequenceItem.qml:239
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clear Key Sequence"
+msgstr "Tugmalar ketma-ketligini tozalaş"
+
+#: qmlcontrols/kquickcontrols/KeySequenceItem.qml:256
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Cancel Key Sequence Recording"
+msgstr "Tugmalar ketma-ketligini yozib olişni bekor qiliş"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:121
+#, kde-format
+msgid "Reserved Shortcut"
+msgstr "Zaxiralangan tugmalar birikmasi"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:123
+#, kde-format
+msgid ""
+"The F12 key is reserved on Windows, so cannot be used for a global shortcut.\n"
+"Please choose another one."
+msgstr ""
+"F12 tugmasi Windows da zaxiralangan, şuning uçun uni global tugmalar birikmasi sifatida işlatib bölmaydi.\n"
+"Iltimos, boşqasini tanlang."
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:145
+#, kde-format
+msgid "Global Shortcut Shadowing"
+msgstr "Global tugmalar birikmasi ustma-ust tuşişi"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:148
+#, kde-format
+msgid ""
+"The '%1' key combination is shadowed by following global actions:\n"
+msgstr ""
+"'%1' tugmalar birikmasi quyidagi global amallar bilan töqnaş kelmoqda:\n"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:150
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:156
+#, kde-format
+msgid ""
+"Action '%1' in context '%2'\n"
+msgstr ""
+"'%2' kontekstidagi '%1' amali\n"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:154
+#, kde-format
+msgid ""
+"The '%1' key combination shadows following global actions:\n"
+msgstr ""
+"'%1' tugmalar birikmasi quyidagi global amallarni tösib qöymoqda:\n"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:165
+#, kde-format
+msgctxt "@dialog:title"
+msgid "Found Conflict"
+msgstr "Ziddiyat topildi"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:170
+#, kde-format
+msgid ""
+"Shortcut '%1' is already assigned to action '%2' of %3.\n"
+"Do you want to reassign it?"
+msgstr ""
+"'%1' tugmalar birikmasi allaqaçon %3 dagi '%2' amaliga biriktirilgan.\n"
+"Uni qayta biriktirişni istaysizmi?"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:175
+#, kde-format
+msgid ""
+"Shortcut '%1' is already assigned to the following actions:\n"
+msgstr ""
+"'%1' tugmalar birikmasi allaqaçon quyidagi amallarga biriktirilgan:\n"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:177
+#, kde-format
+msgid ""
+"Action '%1' of %2\n"
+msgstr ""
+"%2 dagi '%1' amali\n"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:179
+#, kde-format
+msgid "Do you want to reassign it?"
+msgstr "Uni qayta biriktirişni istaysizmi?"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:195
+#, kde-format
+msgid "Conflict with Standard Application Shortcut"
+msgstr "Standart ilova tugmalar birikmasi bilan ziddiyat"
+
+#: qmlcontrols/kquickcontrols/private/keysequencevalidator.cpp:197
+#, kde-format
+msgid ""
+"The '%1' key combination is also used for the standard action \"%2\" that some applications use.\n"
+"Do you really want to use it as a global shortcut as well?"
+msgstr ""
+"«%1» tugmalar birikmasi bazi ilovalar işlatadigan standart \"%2\" amali uçun ham işlatiladi.\n"
+"Haqiqatan ham uni global tugmalar birikmasi sifatida ham işlatişni istaysizmi?"

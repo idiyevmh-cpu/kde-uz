@@ -1,0 +1,10 @@
+Source text - Tarjima text
+SymbolEditor - SymbolEditor
+A cross stitch symbol editor - Xoçsimon tikiş belgilari tahrirlovçisi
+SymbolEditor is a program that can create libraries of QPainterPath objects with hints on how to render them. It was originally designed to create symbol libraries for the KXStitch application, but other applications using similar functionality could also make use of them. There are a number of tools to aid the designing of symbols, including lines, bezier curves, rectangle and ellipse. Text characters can be selected from any font and the symbols can be mirrored or rotated. Symbols can be filled or unfilled, the line end type and joining style can be changed and the line thickness can be varied. - SymbolEditor — ularni qanday renderlaş böyiça maslahatlar bilan QPainterPath obyektlari kutubxonalarini yarata oladigan dastur. U dastlab KXStitch ilovasi uçun belgilar kutubxonalarini yaratış uçun möljallangan edi, biroq şunga öxşaş funksionallikdan foydalanadigan boşqa ilovalar ham ulardan foydalanişi mumkin. Belgilarni loyihalaşga yordam beradigan bir qator vositalar mavjud, jumladan çiziqlar, Bezye egrilari, törtburçak va ellips. Matn belgilarini har qanday şriftdan tanlaş mumkin, belgilarni esa aks ettiriş yoki buriş mumkin. Belgilar töldirilgan yoki töldirilmagan bölişi, çiziq uçi turi va biriktiriş uslubi özgartirilişi hamda çiziq qalinligi özgaruvçan bölişi mumkin.
+Features: - Imkoniyatlar:
+Creation of multiple libraries - Bir neçta kutubxonalar yaratış
+Filled and unfilled symbols - Töldirilgan va töldirilmagan belgilar
+Variable line widths, end types and join types - Özgaruvçan çiziq qalinliklari, uç turlari va biriktiriş turlari
+Drag and drop from one library to another - Bir kutubxonadan boşqasiga sudrab taşlaş
+Symbol creation from characters - Belgilardan simvol yaratış

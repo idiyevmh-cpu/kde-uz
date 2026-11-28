@@ -1,0 +1,613 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: atelier\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-29 00:47+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/dialogs/choosefiledialog.cpp:45
+#, kde-format
+msgid "Choose a file to print:"
+msgstr "Çop etiş uçun faylni tanlang:"
+
+#: src/dialogs/profilesdialog.cpp:30
+#, kde-format
+msgid "Profiles"
+msgstr "Profillar"
+
+#: src/main.cpp:42
+#, kde-format
+msgid "Atelier"
+msgstr "Atelier"
+
+#: src/main.cpp:46
+#, kde-format
+msgid "Printer Host for 3DPrinters"
+msgstr "3D printerlar uçun printer xosti"
+
+#: src/main.cpp:50
+#, kde-format
+msgid "© 2016"
+msgstr "© 2016"
+
+#: src/main.cpp:58
+#, kde-format
+msgid "Lays Rodrigues"
+msgstr "Lays Rodrigues"
+
+#: src/main.cpp:59 src/main.cpp:62 src/main.cpp:63
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: src/main.cpp:62
+#, kde-format
+msgid "Chris Rizzitello"
+msgstr "Chris Rizzitello"
+
+#: src/main.cpp:63
+#, kde-format
+msgid "Patrick Pereira"
+msgstr "Patrick Pereira"
+
+#: src/main.cpp:64
+#, kde-format
+msgid "Tomaz Canabrava"
+msgstr "Tomaz Canabrava"
+
+#: src/main.cpp:64
+#, kde-format
+msgid "Contributor"
+msgstr "Hissa qöşuvçi"
+
+#: src/main.cpp:65
+#, kde-format
+msgid "Using AtCore: %1"
+msgstr "AtCore dan foydalanilmoqda: %1"
+
+#: src/mainwindow.cpp:127
+#, kde-format
+msgid "Create new instance"
+msgstr "Yangi nusxa yaratiş"
+
+#: src/mainwindow.cpp:144
+#, kde-format
+msgid "Connect a printer"
+msgstr "Printerni ulaş"
+
+#: src/mainwindow.cpp:158 src/widgets/atcoreinstancewidget.cpp:227
+#: src/widgets/atcoreinstancewidget.cpp:465
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: src/mainwindow.cpp:158
+#, kde-format
+msgid ""
+"There's no GCode file open.\n"
+"Please select a file and try again."
+msgstr ""
+"Oçiq GCode fayli yöq.\n"
+"Iltimos, faylni tanlang va qayta urinib köring."
+
+#: src/mainwindow.cpp:174
+#, kde-format
+msgid "Document Modified"
+msgstr "Hujjat özgartirildi"
+
+#: src/mainwindow.cpp:175
+#, kde-format
+msgid ""
+"%1 \n"
+"Contains unsaved changes that will not be in the print.\n"
+"Would you like to save them before printing?"
+msgstr ""
+"%1 \n"
+"çop etişga kiritilmaydigan saqlanmagan özgartirişlarni öz içiga oladi.\n"
+"Çop etişdan oldin ularni saqlaşni xohlaysizmi?"
+
+#: src/mainwindow.cpp:267
+#, kde-format
+msgid "Welcome"
+msgstr "Xuş kelibsiz"
+
+#: src/mainwindow.cpp:268
+#, kde-format
+msgid "3D"
+msgstr "3D"
+
+#: src/mainwindow.cpp:269
+#, kde-format
+msgid "GCode"
+msgstr "GCode"
+
+#: src/mainwindow.cpp:270
+#, kde-format
+msgid "Video"
+msgstr "Video"
+
+#: src/mainwindow.cpp:282
+#, kde-format
+msgid "&Open"
+msgstr "&Oçiş"
+
+#: src/mainwindow.cpp:289
+#, kde-format
+msgid "&New Connection"
+msgstr "&Yangi ulaniş"
+
+#: src/mainwindow.cpp:296
+#, kde-format
+msgid "&Profiles"
+msgstr "&Profillar"
+
+#: src/mainwindow.cpp:306
+#, kde-format
+msgid "&Quit"
+msgstr "&Çiqiş"
+
+#: src/mainwindow.cpp:316
+#, kde-format
+msgid "Open GCode"
+msgstr "GCode ni oçiş"
+
+#: src/mainwindow.cpp:316
+#, kde-format
+msgid "GCode(*.gco *.gcode);;All Files(*.*)"
+msgstr "GCode(*.gco *.gcode);;Barça fayllar(*.*)"
+
+#: src/mainwindow.cpp:354 src/widgets/atcoreinstancewidget.cpp:450
+#, kde-format
+msgid "Printing"
+msgstr "Çop etilmoqda"
+
+#: src/mainwindow.cpp:354
+#, kde-format
+msgid ""
+"Currently printing! \n"
+"Are you sure you want to close?"
+msgstr ""
+"Hozir çop etilmoqda! \n"
+"Haqiqatan ham yopişni xohlaysizmi?"
+
+#: src/mainwindow.cpp:405
+#, kde-format
+msgid "Save Selected"
+msgstr "Tanlanganini saqlaş"
+
+#: src/mainwindow.cpp:415 src/mainwindow.cpp:433
+#, kde-format
+msgid "Save Failed"
+msgstr "Saqlaş amalga oşmadi"
+
+#: src/mainwindow.cpp:415 src/mainwindow.cpp:433
+#, kde-format
+msgid "Failed to save file: %1"
+msgstr "Faylni saqlab bölmadi: %1"
+
+#: src/mainwindow.cpp:428
+#, kde-format
+msgid "Save All"
+msgstr "Barçasini saqlaş"
+
+#: src/mainwindow.cpp:443
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/mainwindow.cpp:451
+#, kde-format
+msgid "Discard Changes"
+msgstr "Özgartirişlarni rad etiş"
+
+#: src/mainwindow.cpp:459
+#, kde-format
+msgid "Files with Unsaved Changes."
+msgstr "Saqlanmagan özgartirişlari bölgan fayllar."
+
+#: src/widgets/atcoreinstancewidget.cpp:93
+#, kde-format
+msgid "Controls"
+msgstr "Boşqaruv elementlari"
+
+#: src/widgets/atcoreinstancewidget.cpp:94
+#, kde-format
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: src/widgets/atcoreinstancewidget.cpp:95
+#, kde-format
+msgid "Sd Card"
+msgstr "SD karta"
+
+#: src/widgets/atcoreinstancewidget.cpp:122
+#, kde-format
+msgid "Home:"
+msgstr "Uy:"
+
+#: src/widgets/atcoreinstancewidget.cpp:125
+#, kde-format
+msgid "All"
+msgstr "Hammasi"
+
+#: src/widgets/atcoreinstancewidget.cpp:141
+#: src/widgets/atcoreinstancewidget.cpp:160
+#: src/widgets/atcoreinstancewidget.cpp:445
+#, kde-format
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: src/widgets/atcoreinstancewidget.cpp:144
+#, kde-format
+msgid "Pause Print"
+msgstr "Çop etişni pauza qiliş"
+
+#: src/widgets/atcoreinstancewidget.cpp:151
+#, kde-format
+msgid "Resume Print"
+msgstr "Çop etişni davom ettiriş"
+
+#: src/widgets/atcoreinstancewidget.cpp:157
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: src/widgets/atcoreinstancewidget.cpp:165
+#, kde-format
+msgid "Disable Motors"
+msgstr "Dvigatellarni öçiriş"
+
+#: src/widgets/atcoreinstancewidget.cpp:177
+#, kde-format
+msgid "Device"
+msgstr "Qurilma"
+
+#: src/widgets/atcoreinstancewidget.cpp:185
+#, kde-format
+msgid "Profile"
+msgstr "Profil"
+
+#: src/widgets/atcoreinstancewidget.cpp:197
+#: src/widgets/atcoreinstancewidget.cpp:428
+#, kde-format
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: src/widgets/atcoreinstancewidget.cpp:209
+#, kde-format
+msgid "Connection Error"
+msgstr "Ulaniş xatosi"
+
+#: src/widgets/atcoreinstancewidget.cpp:210
+#, kde-format
+msgid ""
+"Your machine did not respond after 20 seconds.\n"
+"\n"
+"Before connecting again check that your printer is on and your are connecting "
+"using the correct BAUD Rate for your device."
+msgstr ""
+"Qurilmangiz 20 soniyadan söng javob bermadi.\n"
+"\n"
+"Qayta ulanişdan oldin printeringiz yoqilganligini va qurilmangiz uçun töğri BA"
+"UD tezligidan foydalanib ulanayotganingizni tekşiring."
+
+#: src/widgets/atcoreinstancewidget.cpp:220
+#, kde-format
+msgid "No Profiles!"
+msgstr "Profillar yöq!"
+
+#: src/widgets/atcoreinstancewidget.cpp:221
+#, kde-format
+msgid ""
+"Connecting requires creating a profile for your printer. Create a profile in t"
+"he next dialog then try again."
+msgstr ""
+"Ulaniş uçun printeringizga profil yaratiş talab qilinadi. Keyingi muloqot oyna"
+"sida profil yarating, söng qayta urinib köring."
+
+#: src/widgets/atcoreinstancewidget.cpp:227
+#, kde-format
+msgid "Please, connect a serial device to continue!"
+msgstr "Davom etiş uçun ketma-ket (serial) qurilmani ulang!"
+
+#: src/widgets/atcoreinstancewidget.cpp:263
+#, kde-format
+msgid "Connect a Printer"
+msgstr "Printerni ulaş"
+
+#: src/widgets/atcoreinstancewidget.cpp:290
+#, kde-format
+msgid "Push: %1"
+msgstr "Yuboriş: %1"
+
+#: src/widgets/atcoreinstancewidget.cpp:295
+#, kde-format
+msgid "Display: %1"
+msgstr "Displey: %1"
+
+#: src/widgets/atcoreinstancewidget.cpp:315
+#, kde-format
+msgid "Relative Move: %1, %2"
+msgstr "Nisbiy siljiş: %1, %2"
+
+#: src/widgets/atcoreinstancewidget.cpp:328
+#, kde-format
+msgid "Print Error"
+msgstr "Çap etişda xatolik"
+
+#: src/widgets/atcoreinstancewidget.cpp:328
+#: src/widgets/atcoreinstancewidget.cpp:337
+#, kde-format
+msgid "You must select a file from the list"
+msgstr "Röyxatdan fayl tanlaşingiz kerak"
+
+#: src/widgets/atcoreinstancewidget.cpp:337
+#, kde-format
+msgid "Delete Error"
+msgstr "Öçiriş xatosi"
+
+#: src/widgets/atcoreinstancewidget.cpp:347
+#, kde-format
+msgid "Filename Empty"
+msgstr "Fayl nomi böş"
+
+#: src/widgets/atcoreinstancewidget.cpp:347
+#, kde-format
+msgid "No filename sent from calling method, please check and try again."
+msgstr ""
+"Çağiruvçi usuldan fayl nomi yuborilmadi, iltimos tekşiring va qayta urinib kör"
+"ing."
+
+#: src/widgets/atcoreinstancewidget.cpp:351
+#, kde-format
+msgid "File not found"
+msgstr "Fayl topilmadi"
+
+#: src/widgets/atcoreinstancewidget.cpp:351
+#, kde-format
+msgid ""
+"%1 \n"
+"Is not readable, please check and try again."
+msgstr ""
+"%1 \n"
+"öqib bölmaydi, iltimos tekşiring va qayta urinib köring."
+
+#: src/widgets/atcoreinstancewidget.cpp:355
+#, kde-format
+msgid "Printing: %1"
+msgstr "Çop etilmoqda: %1"
+
+#: src/widgets/atcoreinstancewidget.cpp:391
+#, kde-format
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: src/widgets/atcoreinstancewidget.cpp:395
+#, kde-format
+msgid "Connecting…"
+msgstr "Ulanmoqda…"
+
+#: src/widgets/atcoreinstancewidget.cpp:396
+#, kde-format
+msgid "Attempting to Connect"
+msgstr "Ulanişga urinilmoqda"
+
+#: src/widgets/atcoreinstancewidget.cpp:405
+#, kde-format
+msgid "Connected to %1"
+msgstr "%1 ga ulandi"
+
+#: src/widgets/atcoreinstancewidget.cpp:423
+#, kde-format
+msgid "Not Connected"
+msgstr "Ulanmagan"
+
+#: src/widgets/atcoreinstancewidget.cpp:426
+#, kde-format
+msgid "Serial disconnected"
+msgstr "Ketma-ket port uzildi"
+
+#: src/widgets/atcoreinstancewidget.cpp:437
+#, kde-format
+msgid "Starting Print"
+msgstr "Çop etiş boşlanmoqda"
+
+#: src/widgets/atcoreinstancewidget.cpp:442
+#, kde-format
+msgid "Finished Print"
+msgstr "Çop etiş tugadi"
+
+#: src/widgets/atcoreinstancewidget.cpp:447
+#, kde-format
+msgid "Finished Print Job"
+msgstr "Çop etiş vazifasi tugadi"
+
+#: src/widgets/atcoreinstancewidget.cpp:452
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: src/widgets/atcoreinstancewidget.cpp:456
+#, kde-format
+msgid "Paused"
+msgstr "Pauzada"
+
+#: src/widgets/atcoreinstancewidget.cpp:457
+#, kde-format
+msgid "Resume"
+msgstr "Davom ettiriş"
+
+#: src/widgets/atcoreinstancewidget.cpp:461
+#, kde-format
+msgid "Stopping Print"
+msgstr "Çop etiş töxtatilmoqda"
+
+#: src/widgets/atcoreinstancewidget.cpp:468
+#, kde-format
+msgid "Unknown AtCore State, %1"
+msgstr "Nomaʼlum AtCore holati, %1"
+
+#: src/widgets/atcoreinstancewidget.cpp:542
+#, kde-format
+msgid "Found %1 Ports"
+msgstr "%1 ta port topildi"
+
+#: src/widgets/atcoreinstancewidget.cpp:544
+#, kde-format
+msgid "No available ports! Please connect a serial device to continue!"
+msgstr "Mavjud portlar yöq! Davom etiş uçun ketma-ket qurilmani ulang!"
+
+#: src/widgets/atcoreinstancewidget.cpp:587
+#: src/widgets/atcoreinstancewidget.cpp:590
+#: src/widgets/atcoreinstancewidget.cpp:594
+#: src/widgets/atcoreinstancewidget.cpp:605
+#: src/widgets/atcoreinstancewidget.cpp:606
+#, kde-format
+msgid "Actual Bed"
+msgstr "Haqiqiy stol"
+
+#: src/widgets/atcoreinstancewidget.cpp:597
+#: src/widgets/atcoreinstancewidget.cpp:601
+#: src/widgets/atcoreinstancewidget.cpp:608
+#, kde-format
+msgid "Target Bed"
+msgstr "Maqsadli stol"
+
+#: src/widgets/atcoreinstancewidget.cpp:617
+#: src/widgets/atcoreinstancewidget.cpp:621
+#: src/widgets/atcoreinstancewidget.cpp:625
+#: src/widgets/atcoreinstancewidget.cpp:636
+#: src/widgets/atcoreinstancewidget.cpp:637
+#, kde-format
+msgid "Actual Ext.1"
+msgstr "Haqiqiy Ext.1"
+
+#: src/widgets/atcoreinstancewidget.cpp:628
+#: src/widgets/atcoreinstancewidget.cpp:632
+#: src/widgets/atcoreinstancewidget.cpp:639
+#, kde-format
+msgid "Target Ext.1"
+msgstr "Maqsadli Ext.1"
+
+#: src/widgets/bedextruderwidget.cpp:29
+#, kde-format
+msgid "Bed"
+msgstr "Stol"
+
+#: src/widgets/bedextruderwidget.cpp:30
+#, kde-format
+msgid "HotEnd"
+msgstr "HotEnd"
+
+#: src/widgets/bedextruderwidget.cpp:38
+#, kde-format
+msgid "Active Extruder:"
+msgstr "Faol ekstruder:"
+
+#: src/widgets/videomonitorwidget.cpp:34
+#, kde-format
+msgid "Source url:"
+msgstr "Manba URL manzili:"
+
+#: src/widgets/videomonitorwidget.cpp:40
+#, kde-format
+msgid ""
+"Valid Urls:\n"
+"        http://www.example.com/stream.avi\n"
+"        rtp://@:1234\n"
+"        mms://mms.examples.com/stream.asx\n"
+"        rtsp://server.example.org:8080/test.sdp"
+msgstr ""
+"Yaroqli URL manzillar:\n"
+"        http://www.example.com/stream.avi\n"
+"        rtp://@:1234\n"
+"        mms://mms.examples.com/stream.asx\n"
+"        rtsp://server.example.org:8080/test.sdp"
+
+#: src/widgets/videomonitorwidget.cpp:87
+#, kde-format
+msgid "Error: "
+msgstr "Xato: "
+
+#: src/widgets/welcomewidget.cpp:52
+#, kde-format
+msgid "Welcome to Atelier!"
+msgstr "Atelier ga xuş kelibsiz!"
+
+#: src/widgets/welcomewidget.cpp:68
+#, kde-format
+msgid "Quick Connect Guide"
+msgstr "Tezkor ulaniş qöllanmasi"
+
+#: src/widgets/welcomewidget.cpp:72
+#, kde-format
+msgid "1 - Create a Profile."
+msgstr "1 - Profil yarating."
+
+#: src/widgets/welcomewidget.cpp:72
+#, kde-format
+msgid "2 - Select the device."
+msgstr "2 - Qurilmani tanlang."
+
+#: src/widgets/welcomewidget.cpp:72
+#, kde-format
+msgid "3 - Select the profile and connect."
+msgstr "3 - Profilni tanlang va ulaning."
+
+#: src/widgets/welcomewidget.cpp:77
+#, kde-format
+msgid "Having a connection problem?"
+msgstr "Ulanişda muammo bormi?"
+
+#: src/widgets/welcomewidget.cpp:81
+#, kde-format
+msgid "See the info section of the Log for common problems."
+msgstr "Umumiy muammolar uçun jurnalning maʼlumot bölimiga qarang."
+
+#: src/widgets/welcomewidget.cpp:84
+#, kde-format
+msgid "Atelier news!"
+msgstr "Atelier yangiliklari!"
+
+#: src/widgets/welcomewidget.cpp:90
+#, kde-format
+msgid "Get Involved"
+msgstr "Iştirok etiş"
+
+#: src/widgets/welcomewidget.cpp:94
+#, kde-format
+msgid "Join our %1Matrix Room%2!"
+msgstr "Bizning %1Matrix xonamizga%2 qöşiling!"
+
+#: src/widgets/welcomewidget.cpp:98
+#, kde-format
+msgid "You can also find us on Libera Chat IRC #kde-atelier"
+msgstr "Bizni Libera Chat IRC #kde-atelier da ham topişingiz mumkin"
+
+#: src/widgets/welcomewidget.cpp:185
+#, kde-format
+msgid "Failed to fetch the News."
+msgstr "Yangiliklarni olib bölmadi."

@@ -1,0 +1,32 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.accountwizard.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.accountwizard.appdata.xml:9
+msgid "Account Wizard"
+msgstr "Hisob ustasi"
+
+#. (itstool) path: component/summary
+#: org.kde.accountwizard.appdata.xml:10
+msgid "Configure accounts"
+msgstr "Hisoblarni sozlaş"
+
+#. (itstool) path: description/p
+#: org.kde.accountwizard.appdata.xml:12
+msgid "Accountwizard allows to edit, create, delete accounts. Accountwizard supports IMAP/POP3/Kolab account type. Account information can be found by using ispd service."
+msgstr "Accountwizard hisoblarni tahrirlaş, yaratiş va öçiriş imkonini beradi. Accountwizard IMAP/POP3/Kolab hisob turlarini qöllab-quvvatlaydi. Hisob maʼlumotlarini ispd xizmati yordamida topiş mumkin."

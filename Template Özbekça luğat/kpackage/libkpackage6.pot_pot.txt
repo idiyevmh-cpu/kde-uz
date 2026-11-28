@@ -1,0 +1,59 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+Could not create package root directory: %1 - Paket ildiz katalogini yaratib bölmadi: %1
+No such file: %1 - Bunday fayl yöq: %1
+Could not open package file, unsupported archive format: %1 %2 - Paket faylini oçib bölmadi, qöllab-quvvatlanmaydigan arxiv formati: %1 %2
+Could not open package file: %1 - Paket faylini oçib bölmadi: %1
+Package is not considered valid - Paket yaroqli deb hisoblanmaydi
+Package plugin id not specified: %1 - Paket plagin ID si körsatilmagan: %1
+Package plugin id %1 contains invalid characters - %1 paket plagin ID sida notöğri belgilar mavjud
+The new package has a different type from the old version already installed. - Yangi paket allaqaçon örnatilgan eski versiyadan boşqa turga ega.
+Impossible to remove the old installation of %1 located at %2. error: %3 - %2 manzilida joylaşgan %1 ning eski örnatilişini öçirib bölmadi. Xatolik: %3
+Not installing version %1 of %2. Version %3 already installed. - %2 ning %1 versiyasi örnatilmayapti. %3 versiyasi allaqaçon örnatilgan.
+%1 already exists - %1 allaqaçon mavjud
+Could not install dependency: '%1' - Boğliqlikni örnatib bölmadi: '%1'
+Could not move package to destination: %1 - Paketni manzilga köçirib bölmadi: %1
+Could not copy package to destination: %1 - Paketni manzilga nusxalab bölmadi: %1
+package path was deleted manually - paket yöli qölda öçirilgan
+%1 does not exist - %1 mavjud emas
+Could not delete package from: %1 - %1 dan paketni öçirib bölmadi
+Failed to generate a Package hash for %1 - %1 uçun paket xeşini yaratib bölmadi
+SHA1 hash for Package at %1: '%2' - %1 manzilidagi paket uçun SHA1 xeşi: '%2'
+Listing KPackageType: %1 in %2 - KPackageType röyxati: %2 içidagi %1
+Error: Plugin %1 is not installed. - Xatolik: %1 plagini örnatilmagan.
+One of install, remove, upgrade or list is required. - install, remove, upgrade yoki list dan biri talab qilinadi.
+Error: Can't find plugin metadata: %1\n - Xatolik: Plagin metamaʼlumotlari topilmadi: %1\n
+Showing info for package: %1 - Paket haqida maʼlumot körsatilmoqda: %1
+  Name       : %1 -   Nomi       : %1
+  Description: %1 -   Tavsif     : %1
+  Plugin     : %1 -   Plagin     : %1
+  Author     : %1 -   Muallif    : %1
+  Path       : %1 -   Yöl        : %1
+The packageroot and global options conflict with each other, please select only one. - packageroot va global parametrlari bir-biriga zid keladi, iltimos, faqat bittasini tanlang.
+KPackage Structure Name - KPackage tuzilmasi nomi
+Path - Yöl
+Package types that are installable with this tool: - Uşbu vosita yordamida örnatilişi mumkin bölgan paket turlari:
+Built in: - Içki örnatilgan:
+KPackage/Generic - KPackage/Generic
+KPackage/GenericQML - KPackage/GenericQML
+Provided by plugins: - Plaginlar tomonidan taqdim etilgan:
+Successfully upgraded %1 - %1 muvaffaqiyatli yangilandi
+Successfully installed %1 - %1 muvaffaqiyatli örnatildi
+Error: Installation of %1 failed: %2 - Xatolik: %1 ni örnatiş amalga oşmadi: %2
+Upgrading package from file: %1 - Fayldan paket yangilanmoqda: %1
+Successfully uninstalled %1 - %1 muvaffaqiyatli öçirildi
+Error: Uninstallation of %1 failed: %2 - Xatolik: %1 ni öçiriş amalga oşmadi: %2
+KPackage Manager - KPackage boşqaruvçisi
+Generate a SHA1 hash for the package at <path> - <path> manzilidagi paket uçun SHA1 xeşini yaratiş
+For install or remove, operates on packages installed for all users. - Örnatiş yoki öçiriş uçun barça foydalanuvçilar uçun örnatilgan paketlarda işlaydi.
+The type of package, corresponding to the service type of the package plugin, e.g. KPackage/Generic, Plasma/Theme, Plasma/Wallpaper, Plasma/Applet, etc. - Paket plaginining xizmat turiga mos keladigan paket turi, masalan: KPackage/Generic, Plasma/Theme, Plasma/Wallpaper, Plasma/Applet va hokazo.
+Install the package at <path> - <path> manzilidagi paketni örnatiş
+Show information of package <name> - <name> paketi haqida maʼlumotni körsatiş
+Upgrade the package at <path> - <path> manzilidagi paketni yangilaş
+List installed packages - Örnatilgan paketlarni röyxatlaş
+List all known package types that can be installed - Örnatilişi mumkin bölgan barça maʼlum paket turlarini röyxatlaş
+Remove the package named <name> - <name> nomli paketni öçiriş
+Absolute path to the package root. If not supplied, then the standard data directories for this KDE session will be searched instead. - Paket ildiz katalogiga mutlaq yöl. Agar körsatilmasa, buning örniga uşbu KDE seansi uçun standart maʼlumotlar kataloglari qidiriladi.
+Outputs the metadata for the package <path> - <path> paketi uçun metamaʼlumotlarni çiqaradi
+Outputs the metadata for the package into <path> - Paket metamaʼlumotlarini <path> ga çiqaradi

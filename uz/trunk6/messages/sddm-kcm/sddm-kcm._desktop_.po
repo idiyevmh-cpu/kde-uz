@@ -1,0 +1,77 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: sddm-kcm._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:59+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kcm_sddm.actions:2
+msgctxt "Name"
+msgid "SDDM"
+msgstr "SDDM"
+
+#: kcm_sddm.actions:59
+msgctxt "Name"
+msgid "Save Settings"
+msgstr "Sozlamalarni saqlaş"
+
+#: kcm_sddm.actions:112
+msgctxt "Description"
+msgid "Save Settings in SDDM"
+msgstr "Sozlamalarni SDDM tizimida saqlaş"
+
+#: kcm_sddm.actions:167
+msgctxt "Name"
+msgid "Install an SDDM theme"
+msgstr "SDDM mavzusini örnatiş"
+
+#: kcm_sddm.actions:218
+msgctxt "Description"
+msgid "Extract a zip file containing an SDDM theme to the SDDM theme location"
+msgstr "SDDM mavzusiga ega zip faylini mavzular jildiga ajratiş"
+
+#: kcm_sddm.actions:265
+msgctxt "Name"
+msgid "Uninstall an SDDM theme"
+msgstr "SDDM mavzusini öçiriş"
+
+#: kcm_sddm.actions:316
+msgctxt "Description"
+msgid "Remove a previously installed SDDM theme"
+msgstr "Avval örnatilgan SDDM mavzusini olib taşlaş"
+
+#: kcm_sddm.actions:363
+msgctxt "Name"
+msgid "Synchronize Settings"
+msgstr "Sozlamalarni sinxronlaş"
+
+#: kcm_sddm.actions:415
+msgctxt "Description"
+msgid "Synchronize user settings with SDDM settings"
+msgstr "Foydalanuvçi parametrlarini SDDM parametrlari bilan sinxronlaş"
+
+#: kcm_sddm.actions:462
+msgctxt "Name"
+msgid "Reset Settings"
+msgstr "Sozlamalarni qayta tiklaş"
+
+#: kcm_sddm.actions:514
+msgctxt "Description"
+msgid "Reset SDDM settings to factory default state"
+msgstr "SDDM sozlamalarini standart (boşlanğiç) holatiga qaytariş"
+
+#: sddmtheme.knsrc:4
+msgctxt "Name"
+msgid "Login Screen"
+msgstr "Tizimga kiriş ekrani"

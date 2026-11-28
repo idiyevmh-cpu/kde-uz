@@ -1,0 +1,2778 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: libeventviews6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:04+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: agenda/agenda.cpp:957
+#, kde-format
+msgctxt "@info"
+msgid "Unable to lock item for modification. You cannot make any changes."
+msgstr "Özgartiriş uşun elementni qulflab bölmadi. Siz heç qanday özgartiriş kirita olmaysiz."
+
+#: agenda/agenda.cpp:959
+#, kde-format
+msgctxt "@title:window"
+msgid "Locking Failed"
+msgstr "Qulflaş amalga oşmadi"
+
+#: agenda/agenda.cpp:1174
+#, kde-format
+msgctxt "@info/plain"
+msgid "Dissociate event from recurrence"
+msgstr "Tadbirni takrorlanişdan ajratiş"
+
+#: agenda/agenda.cpp:1197 month/monthitem.cpp:448
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Unable to add the exception item to the calendar. No change will be done."
+msgstr ""
+"Istisno elementini taqvimga qöşib bölmadi. Heç qanday özgariş kiritilmaydi."
+
+#: agenda/agenda.cpp:1199 month/monthitem.cpp:450
+#, kde-format
+msgctxt "@title:window"
+msgid "Error Occurred"
+msgstr "Xato yuz berdi"
+
+#: agenda/agendaitem.cpp:80 list/listview.cpp:463
+#, kde-format
+msgid "%2 (1 year)"
+msgid_plural "%2 (%1 years)"
+msgstr[0] "%2 (1 yil)"
+msgstr[1] "%2 (%1 yil)"
+
+#: agenda/agendaitem.cpp:630
+#, kde-format
+msgid "Attendee \"%1\" added to the calendar item \"%2\""
+msgstr "\"%1\" qatnaşçisi \"%2\" taqvim elementiga qöşildi"
+
+#: agenda/agendaitem.cpp:631
+#, kde-format
+msgctxt "@title:window"
+msgid "Attendee added"
+msgstr "Qatnaşçi qöşildi"
+
+#: agenda/agendaitem.cpp:855 agenda/agendaitem.cpp:955
+#, kde-format
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: agenda/agendaitem.cpp:864
+#, kde-format
+msgid "- %1"
+msgstr "- %1"
+
+#: agenda/agendaitem.cpp:908 agenda/agendaitem.cpp:931
+#, kde-format
+msgid "%1: %2 - %3"
+msgstr "%1: %2 - %3"
+
+#: agenda/agendaitem.cpp:1042
+#, kde-format
+msgid "Google Calendar Settings"
+msgstr "Google Calendar sozlamalari"
+
+#: agenda/agendaitem.cpp:1042
+#, kde-format
+msgid "Public Holiday"
+msgstr "Davlat bayrami"
+
+#: agenda/agendaitem.cpp:1055
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: agenda/agendaitem.cpp:1064
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: agenda/agendaview.cpp:430
+#, kde-format
+msgctxt "short_weekday short_monthname date (e.g. Mon Aug 13)"
+msgid "%1 %2 %3"
+msgstr "%1 %2 %3"
+
+#: agenda/agendaview.cpp:2352
+#, kde-format
+msgid "Unable to modify this to-do, because it cannot be locked."
+msgstr "Uşbu vazifani özgartirib bölmaydi, çunki uni qulflab bölmaydi."
+
+#: agenda/agendaview.cpp:2360
+#, kde-format
+msgid "Unable to save %1 \"%2\"."
+msgstr "%1 \"%2\" ni saqlab bölmadi."
+
+#: agenda/timelabels.cpp:330
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Add Timezones…"
+msgstr "&Vaqt mintaqalarini qöşiş…"
+
+#: agenda/timelabels.cpp:331
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add a timelabel display column for a new timezone"
+msgstr "Yangi vaqt mintaqasi uşun vaqt yorliği körsatiş ustunini qöşiş"
+
+#: agenda/timelabels.cpp:334
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This menu will show a timezone selection dialog allowing you to select a timez"
+"one for showing hour labels alongside your system timezone hour labels. This f"
+"eature is very useful when showing calendar events for people in timezones oth"
+"er than your own."
+msgstr "Uşbu menyu tizim vaqt mintaqangiz soat yorliqlari yonida soat yorliqlarini körsatiş uşun vaqt mintaqasini tanlaş imkonini beruvçi vaqt mintaqasini tanlaş oynasini körsatadi. Bu funksiya özingiznikidan boşqa vaqt mintaqalaridagi odamlar uşun taqvim tadbirlarini körsatişda juda foydali."
+
+#: agenda/timelabels.cpp:338
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Remove Timezone %1"
+msgstr "%1 vaqt mintaqasini &olib taşlaş"
+
+#: agenda/timelabels.cpp:342
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Remove the hour label column for the currently selected timezone, for non-syst"
+"em timezones only."
+msgstr "Faqat tizimga oid bölmağan vaqt mintaqalari uşun hozirda tanlangan vaqt mintaqasining soat yorliği ustunini olib taşlaş."
+
+#: agenda/timelabels.cpp:345
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"For non-system timezones, this menu selection removes the time hour labels dis"
+"play column for the currently selected timezone."
+msgstr "Tizimga oid bölmağan vaqt mintaqalari uşun uşbu menyu tanlovi hozirda tanlangan vaqt mintaqasi uşun vaqt soat yorliqlarini körsatiş ustunini olib taşlaydi."
+
+#: agenda/timelabels.cpp:349
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "12 Hour Clock"
+msgstr "12 soatlik soat"
+
+#: agenda/timelabels.cpp:351
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "24 Hour Clock"
+msgstr "24 soatlik soat"
+
+#: agenda/timelabels.cpp:353
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Display the time label hours in 24-hour \"military\" format or according to yo"
+"ur locale"
+msgstr "Vaqt yorliği soatlarini 24 soatlik \"harbiy\" formatda yoki mahalliy sozlamalaringizga köra körsatiş"
+
+#: agenda/timelabels.cpp:355
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"This menu selection shows the time hour labels according to 24-hour \"military"
+"\" time or your system locale."
+msgstr "Uşbu menyu tanlovi vaqt soat yorliqlarini 24 soatlik \"harbiy\" vaqtga yoki tizimingiz mahalliy sozlamasiga köra körsatadi."
+
+#: agenda/timelabels.cpp:360
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Right-side Time Labels"
+msgstr "Öng tomondagi vaqt yorliqlarini yaşiriş"
+
+#: agenda/timelabels.cpp:362
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Right-side Time Labels"
+msgstr "Öng tomondagi vaqt yorliqlarini körsatiş"
+
+#: agenda/timelabels.cpp:366
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Hide Left-side Time Labels"
+msgstr "Çap tomondagi vaqt yorliqlarini yaşiriş"
+
+#: agenda/timelabels.cpp:368
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Left-side Time Labels"
+msgstr "Çap tomondagi vaqt yorliqlarini körsatiş"
+
+#: agenda/timelabels.cpp:371
+#, kde-format
+msgctxt "@info::tooltip"
+msgid "Show or hide time labels on both sides of the agenda view"
+msgstr "Kun tartibi körinişining har ikki tomonida vaqt yorliqlarini körsatiş yoki yaşiriş"
+
+#: agenda/timelabels.cpp:373
+#, kde-format
+msgctxt "@info::whatsthis"
+msgid ""
+"This menu selection shows or hides the time labels on both sides of the agenda"
+" view. Only the system timezone (and no extra added timezones) is shown on the"
+" second side to save screen space. Similarly, the vertical scrollbar is remove"
+"d when the time labels are shown on both sides."
+msgstr "Uşbu menyu tanlovi kun tartibi körinişining har ikki tomonida vaqt yorliqlarini körsatadi yoki yaşiradi. Ekran joyini tejaş uşun ikkinçi tomonda faqat tizim vaqt mintaqasi (qöşilgan qöşimça vaqt mintaqalari emas) körsatiladi. Xuddi şunday, vaqt yorliqlari har ikki tomonda körsatilganda vertikal aylantiriş satri olib taşlanadi."
+
+#: agenda/timelabels.cpp:428
+#, kde-kuit-format
+msgctxt "@info:tooltip title for timezone info, the timezone id and utc offset"
+msgid "<b>%1 (%2)</b>"
+msgstr "<b>%1 (%2)</b>"
+
+#: agenda/timelabels.cpp:432
+#, kde-kuit-format
+msgctxt "@info:tooltip heading for timezone display name"
+msgid "<emphasis>Name:</emphasis> %1"
+msgstr "<emphasis>Nomi:</emphasis> %1"
+
+#: agenda/timelabels.cpp:436
+#, kde-kuit-format
+msgctxt "@info:tooltip heading for timezone country"
+msgid "<emphasis>Country:</emphasis> %1"
+msgstr "<emphasis>Mamlakat:</emphasis> %1"
+
+#: agenda/timelabels.cpp:448
+#, kde-kuit-format
+msgctxt ""
+"@info:tooltip heading for comma-separated list of timezone abbreviations"
+msgid "<emphasis>Abbreviations:</emphasis>"
+msgstr "<emphasis>Qisqartmalar:</emphasis>"
+
+#: agenda/timelabels.cpp:454
+#, kde-kuit-format
+msgctxt "@info:tooltip heading for the timezone comment"
+msgid "<emphasis>Comment:</emphasis> %1"
+msgstr "<emphasis>Izoh:</emphasis> %1"
+
+#: agenda/timelabels.cpp:476
+#, kde-kuit-format
+msgctxt ""
+"@info:tooltip [hour of the day][am/pm/00] [timezone id (timezone-offset)]"
+msgid "%1%2<nl/>%3 (%4)"
+msgstr "%1%2<nl/>%3 (%4)"
+
+#: agenda/timescaleconfigdialog.cpp:52
+#, kde-format
+msgctxt "@title:window"
+msgid "Timezone"
+msgstr "Vaqt zonasi:"
+
+#: eventview.cpp:119
+#, kde-format
+msgctxt "@title:window"
+msgid "Changing Recurring Item"
+msgstr "Takrorlanuvçi elementni özgartiriş"
+
+#: eventview.cpp:120
+#, kde-format
+msgid "Also &Future Items"
+msgstr "Şuningdek, &kelgusi elementlar"
+
+#: eventview.cpp:121
+#, kde-format
+msgid "Only &This Item"
+msgstr "Faqat &uşbu element"
+
+#: eventview.cpp:122
+#, kde-format
+msgid "&All Occurrences"
+msgstr "&Barşa takrorlanişlar"
+
+#: eventview.cpp:139
+#, kde-format
+msgid ""
+"The item you are trying to change is a recurring item. Should the changes be a"
+"pplied only to this single occurrence, also to future items, or to all items i"
+"n the recurrence?"
+msgstr "Siz özgartirmoqçi bölgan element takrorlanuvçi elementdir. Özgarişlar faqat uşbu bitta takrorlanişga, şuningdek kelgusi elementlarga yoki takrorlanişdagi barşa elementlarga qöllanilsinmi?"
+
+#: eventview.cpp:150
+#, kde-format
+msgid ""
+"The item you are trying to change is a recurring item. Should the changes be a"
+"pplied only to this single occurrence or to all items in the recurrence?"
+msgstr "Siz özgartirmoqçi bölgan element takrorlanuvçi elementdir. Özgarişlar faqat uşbu bitta takrorlanişga yoki takrorlanişdagi barşa elementlarga qöllanilsinmi?"
+
+#. i18n: ectx: label, entry (Confirm), group (Save Settings)
+#: eventviews.kcfg:9
+#, kde-format
+msgid "Confirm deletes"
+msgstr "Öçirişlarni tasdiqlaş"
+
+#. i18n: ectx: tooltip, entry (Confirm), group (Save Settings)
+#: eventviews.kcfg:10
+#, kde-format
+msgid "Always confirm when deleting items"
+msgstr "Elementlarni öçirişda har doim tasdiqlaş"
+
+#. i18n: ectx: whatsthis, entry (Confirm), group (Save Settings)
+#: eventviews.kcfg:11
+#, kde-format
+msgid "Check this box to display a confirmation dialog when deleting items."
+msgstr "Elementlarni öçirişda tasdiqlaş oynasini körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:15
+#, kde-format
+msgid "New Events, To-dos and Journal Entries Should"
+msgstr "Yangi tadbirlar, vazifalar va kundalik yozuvlari"
+
+#. i18n: ectx: label, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:18
+#, kde-format
+msgid "Be added to the default calendar"
+msgstr "Standart taqvimga qöşilişi kerak"
+
+#. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:19
+#, kde-format
+msgid "Always save to the default calendar"
+msgstr "Har doim standart taqvimga saqlaş"
+
+#. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:20
+#, kde-format
+msgid ""
+"Select this option to always record new events, to-dos and journal entries usi"
+"ng the current default calendar."
+msgstr "Yangi tadbirlar, vazifalar va kundalik yozuvlarini har doim joriy standart taqvimdan foydalanib yozib oliş uşun uşbu parametrni tanlang."
+
+#. i18n: ectx: label, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:23
+#, kde-format
+msgid "Be asked which calendar to use"
+msgstr "Qaysi taqvimdan foydalaniş söralişi kerak"
+
+#. i18n: ectx: tooltip, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:24
+#, kde-format
+msgid "Always prompt for the calendar to use"
+msgstr "Har doim foydalaniladigan taqvimni söraş"
+
+#. i18n: ectx: whatsthis, entry (Destination), group (Save Settings)
+#: eventviews.kcfg:25
+#, kde-format
+msgid ""
+"Select this option to choose the calendar to be used to record the item each t"
+"ime you create a new event, to-do or journal entry."
+msgstr "Har safar yangi tadbir, vazifa yoki kundalik yozuvini yaratganingizda elementni yozib oliş uşun işlatiladigan taqvimni tanlaş uşun uşbu parametrni tanlang."
+
+#. i18n: ectx: label, entry (WeekStartDay), group (Time &amp; Date)
+#: eventviews.kcfg:34
+#, kde-format
+msgid "Weekly start day:"
+msgstr "Hafta boşlaniş kuni:"
+
+#. i18n: ectx: tooltip, entry (WeekStartDay), group (Time &amp; Date)
+#: eventviews.kcfg:35
+#, kde-format
+msgid "Select the first day of each week"
+msgstr "Har bir haftaning birinçi kunini tanlang"
+
+#. i18n: ectx: whatsthis, entry (WeekStartDay), group (Time &amp; Date)
+#: eventviews.kcfg:36
+#, kde-format
+msgid ""
+"Select the first day of each week. Normally, you can ignore this since it is s"
+"et in your locale."
+msgstr "Har bir haftaning birinçi kunini tanlang. Odatda bunga eʼtibor bermasangiz ham böladi, çunki u mahalliy sozlamangizda belgilangan."
+
+#. i18n: ectx: label, entry (WorkingHoursStart), group (Time &amp; Date)
+#: eventviews.kcfg:40
+#, kde-format
+msgid "Daily starting hour"
+msgstr "Kunlik boşlaniş soati"
+
+#. i18n: ectx: tooltip, entry (WorkingHoursStart), group (Time &amp; Date)
+#: eventviews.kcfg:41
+#, kde-format
+msgid "Set the time you typically start your day"
+msgstr "Odatda kuningizni boşlaydigan vaqtni belgilang"
+
+#. i18n: ectx: whatsthis, entry (WorkingHoursStart), group (Time &amp; Date)
+#: eventviews.kcfg:42
+#, kde-format
+msgid ""
+"Enter the start time for your daily schedule here. Your daily schedule hours w"
+"ill be marked with a separate color."
+msgstr "Kunlik jadvalingiz boşlaniş vaqtini şu yerga kiriting. Kunlik jadval soatlaringiz alohida rang bilan belgilanadi."
+
+#. i18n: ectx: label, entry (WorkingHoursEnd), group (Time &amp; Date)
+#: eventviews.kcfg:46
+#, kde-format
+msgid "Daily ending hour"
+msgstr "Kunlik tugaş soati"
+
+#. i18n: ectx: tooltip, entry (WorkingHoursEnd), group (Time &amp; Date)
+#: eventviews.kcfg:47
+#, kde-format
+msgid "Set the time you typically end your day"
+msgstr "Odatda kuningizni tugatadigan vaqtni belgilang"
+
+#. i18n: ectx: whatsthis, entry (WorkingHoursEnd), group (Time &amp; Date)
+#: eventviews.kcfg:48
+#, kde-format
+msgid ""
+"Enter the ending time for your daily schedule here. Your daily schedule hours "
+"will be marked with a separate color."
+msgstr "Kunlik jadvalingiz tugaş vaqtini şu yerga kiriting. Kunlik jadval soatlaringiz alohida rang bilan belgilanadi."
+
+#. i18n: ectx: label, entry, group (General View)
+#: eventviews.kcfg:55 viewerapp/settings.kcfg:9
+#, kde-format
+msgid "Enable tooltips for displaying summaries"
+msgstr "Qisqaça maʼlumotlarni körsatiş uşun maslahat oynalarini yoqiş"
+
+#. i18n: ectx: tooltip, entry, group (General View)
+#: eventviews.kcfg:56
+#, kde-format
+msgid "Show event or to-do item tooltips"
+msgstr "Tadbir yoki vazifa elementi maslahatlarini körsatiş"
+
+#. i18n: ectx: whatsthis, entry, group (General View)
+#: eventviews.kcfg:57 viewerapp/settings.kcfg:10
+#, kde-format
+msgid ""
+"Check this box to display summary tooltips when hovering the mouse over an eve"
+"nt or a to-do."
+msgstr "Siçqonçani tadbir yoki vazifa ustiga olib borganda qisqaça maʼlumot maslahatlarini körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry, group (General View)
+#: eventviews.kcfg:61
+#, kde-format
+msgid "To-dos use tag colors"
+msgstr "Vazifalar teg ranglaridan foydalanadi"
+
+#. i18n: ectx: tooltip, entry, group (General View)
+#: eventviews.kcfg:62
+#, kde-format
+msgid "Draw to-do items using tag colors"
+msgstr "Vazifa elementlarini teg ranglari yordamida çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (General View)
+#: eventviews.kcfg:63
+#, kde-format
+msgid ""
+"Check this box so that to-dos will use tag colors and not colors specific to t"
+"heir due, due today or overdue state"
+msgstr "Vazifalar muddati, bugungi muddat yoki muddati ötgan holatiga xos ranglardan emas, balki teg ranglaridan foydalanişi uşun uşbu katakçani belgilang"
+
+#. i18n: ectx: label, entry, group (General View)
+#: eventviews.kcfg:67
+#, kde-format
+msgid "Next x days"
+msgstr "Keyingi x kun"
+
+#. i18n: ectx: whatsthis, entry, group (General View)
+#: eventviews.kcfg:68
+#, kde-format
+msgid ""
+"Select the number of \"x\" days to be displayed in the next days view. To acce"
+"ss the next \"x\" days view, choose the \"Next X Days\" menu item from the \"V"
+"iew\" menu."
+msgstr "Keyingi kunlar körinişida körsatiladigan \"x\" kunlar sonini tanlang. Keyingi \"x\" kunlar körinişiga kiriş uşun \"Köriniş\" menyusidan \"Keyingi X kun\" menyu bandini tanlang."
+
+#. i18n: ectx: tooltip, entry, group (General View)
+#: eventviews.kcfg:69
+#, kde-format
+msgid "Show this many days at a time in the Next \"x\" days view"
+msgstr "Keyingi \"x\" kunlar körinişida bir vaqtning özida şunça kunni körsatiş"
+
+#. i18n: ectx: label, entry (DailyRecur), group (General View)
+#: eventviews.kcfg:73
+#, kde-format
+msgid "Show items that recur daily"
+msgstr "Har kuni takrorlanadigan elementlarni körsatiş"
+
+#. i18n: ectx: tooltip, entry (DailyRecur), group (General View)
+#: eventviews.kcfg:74
+#, kde-format
+msgid "Use a bold typeface to more easily identify daily recurring incidences"
+msgstr "Har kuni takrorlanadigan hodisalarni osonroq aniqlaş uşun qalin şriftdan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (DailyRecur), group (General View)
+#: eventviews.kcfg:75
+#, kde-format
+msgid ""
+"Check this box to show the days containing daily recurring incidences in bold "
+"typeface in the Date Navigator, or uncheck it to give more prominence to other"
+" (non daily recurring) incidences."
+msgstr "Sana navigatorida har kuni takrorlanadigan hodisalar mavjud kunlarni qalin şriftda körsatiş uşun uşbu katakçani belgilang yoki boşqa (har kuni takrorlanmaydigan) hodisalarga köproq ahamiyat beriş uşun belgini olib taşlang."
+
+#. i18n: ectx: label, entry (WeeklyRecur), group (General View)
+#: eventviews.kcfg:79
+#, kde-format
+msgid "Show items that recur weekly"
+msgstr "Har hafta takrorlanadigan elementlarni körsatiş"
+
+#. i18n: ectx: tooltip, entry (WeeklyRecur), group (General View)
+#: eventviews.kcfg:80
+#, kde-format
+msgid "Use a bold typeface to more easily identify weekly recurring incidences"
+msgstr "Har hafta takrorlanadigan hodisalarni osonroq aniqlaş uşun qalin şriftdan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (WeeklyRecur), group (General View)
+#: eventviews.kcfg:81
+#, kde-format
+msgid ""
+"Check this box to show the days containing weekly recurring events in bold typ"
+"eface in the Date Navigator, or uncheck it to give more prominence to other (n"
+"on weekly recurring) events."
+msgstr "Sana navigatorida har hafta takrorlanadigan tadbirlar mavjud kunlarni qalin şriftda körsatiş uşun uşbu katakçani belgilang yoki boşqa (har hafta takrorlanmaydigan) tadbirlarga köproq ahamiyat beriş uşun belgini olib taşlang."
+
+#. i18n: ectx: label, entry (HighlightTodos), group (General View)
+#: eventviews.kcfg:85
+#, kde-format
+msgid "Show to-dos instead of events when in Todo View"
+msgstr "Vazifalar körinişida bölganda tadbirlar örniga vazifalarni körsatiş"
+
+#. i18n: ectx: tooltip, entry (HighlightTodos), group (General View)
+#: eventviews.kcfg:86
+#, kde-format
+msgid "In Todo View, use a bold typeface to more easily identify to-dos"
+msgstr "Vazifalar körinişida vazifalarni osonroq aniqlaş uşun qalin şriftdan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (HighlightTodos), group (General View)
+#: eventviews.kcfg:87
+#, kde-format
+msgid ""
+"Check this box to show the days containing to-dos in bold typeface in the Date"
+" Navigator when in Todo View."
+msgstr "Vazifalar körinişida bölganda Sana navigatorida vazifalar mavjud kunlarni qalin şriftda körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry (HighlightJournals), group (General View)
+#: eventviews.kcfg:91
+#, kde-format
+msgid "Show journals instead of events when in Journal View"
+msgstr "Kundalik körinişida bölganda tadbirlar örniga kundaliklarni körsatiş"
+
+#. i18n: ectx: tooltip, entry (HighlightJournals), group (General View)
+#: eventviews.kcfg:92
+#, kde-format
+msgid "In Journal View, use a bold typeface to more easily identify journals"
+msgstr "Kundalik körinişida kundaliklarni osonroq aniqlaş uşun qalin şriftdan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (HighlightJournals), group (General View)
+#: eventviews.kcfg:93
+#, kde-format
+msgid ""
+"Check this box to show the days containing journals in bold typeface in the Da"
+"te Navigator when in Journal View."
+msgstr "Kundalik körinişida bölganda Sana navigatorida kundaliklar mavjud kunlarni qalin şriftda körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry (WeekNumbersShowWork), group (General View)
+#: eventviews.kcfg:97
+#, kde-format
+msgid "Week numbers select a work week when in work week mode"
+msgstr "Iş haftasi rejimida hafta raqamlari iş haftasini tanlaydi"
+
+#. i18n: ectx: tooltip, entry (WeekNumbersShowWork), group (General View)
+#: eventviews.kcfg:98
+#, kde-format
+msgid ""
+"In work week mode, allow selecting a work week rather than the whole week"
+msgstr "Iş haftasi rejimida butun hafta örniga iş haftasini tanlaşga ruxsat beriş"
+
+#. i18n: ectx: whatsthis, entry (WeekNumbersShowWork), group (General View)
+#: eventviews.kcfg:99
+#, kde-format
+msgid ""
+"Check this box to select a working week when clicking on the Date Navigator's "
+"week numbers, or uncheck it to choose the whole week.  Ignored if week numbers"
+" are not shown."
+msgstr "Sana navigatorining hafta raqamlarini bosganda iş haftasini tanlaş uşun uşbu katakçani belgilang yoki butun haftani tanlaş uşun belgini olib taşlang. Agar hafta raqamlari körsatilmasa, eʼtiborsiz qoldiriladi."
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#: eventviews.kcfg:106 viewerapp/settings.kcfg:17
+#, kde-format
+msgid "Hour size"
+msgstr "Soat ölçami"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: eventviews.kcfg:107 viewerapp/settings.kcfg:18
+#, kde-format
+msgid ""
+"Select the height of the hour rows in the agenda grid, in pixels. Increasing t"
+"his value will make each row in the agenda grid taller."
+msgstr "Kun tartibi töridagi soat qatorlarining balandligini piksellarda tanlang. Uşbu qiymatni oşiriş kun tartibi töridagi har bir qatorni balandroq qiladi."
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: eventviews.kcfg:108 viewerapp/settings.kcfg:19
+#, kde-format
+msgid "Set the height (in pixels) for an hour in the agenda grid"
+msgstr "Kun tartibi törida bir soat uşun balandlikni (piksellarda) belgilang"
+
+#. i18n: ectx: label, entry (EnableAgendaItemIcons), group (Agenda View)
+#: eventviews.kcfg:114
+#, kde-format
+msgid "Show icons in Agenda View items"
+msgstr "Kun tartibi körinişi elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (EnableAgendaItemIcons), group (Agenda View)
+#: eventviews.kcfg:115
+#, kde-format
+msgid ""
+"Check this box to display icons (alarm, recursion, etc.) in Agenda View items."
+msgstr "Kun tartibi körinişi elementlarida nişonçalarni (signal, takrorlaniş va h.k.) körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (EnableAgendaItemIcons), group (Agenda View)
+#: eventviews.kcfg:116
+#, kde-format
+msgid "Display icons in Agenda View items"
+msgstr "Kun tartibi körinişi elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: label, entry (EnableAgendaBoldEvenHours), group (Agenda View)
+#: eventviews.kcfg:120
+#, kde-format
+msgid "Draw bold horizontal grid lines for the even hours"
+msgstr "Juft soatlar uşun qalin gorizontal tör çiziqlarini çiziş"
+
+#. i18n: ectx: whatsthis, entry (EnableAgendaBoldEvenHours), group (Agenda View)
+#: eventviews.kcfg:121
+#, kde-format
+msgid ""
+"Draw a bolder horizontal grid line for the even hours (12am, 2am, 4am, etc)."
+msgstr "Juft soatlar (00:00, 02:00, 04:00 va h.k.) uşun qalinroq gorizontal tör çiziğini çiziş."
+
+#. i18n: ectx: tooltip, entry (EnableAgendaBoldEvenHours), group (Agenda View)
+#: eventviews.kcfg:122
+#, kde-format
+msgid "Draw bolder even hour grid lines"
+msgstr "Qalinroq juft soat tör çiziqlarini çiziş"
+
+#. i18n: ectx: label, entry (EnableAgendaItemDesc), group (Agenda View)
+#: eventviews.kcfg:126
+#, kde-format
+msgid "Show incidence descriptions in Agenda View items"
+msgstr "Kun tartibi körinişi elementlarida hodisa tavsiflarini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (EnableAgendaItemDesc), group (Agenda View)
+#: eventviews.kcfg:127
+#, kde-format
+msgid ""
+"Check this box to display the incidence descriptions in Agenda View items."
+msgstr "Kun tartibi körinişi elementlarida hodisa tavsiflarini körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (EnableAgendaItemDesc), group (Agenda View)
+#: eventviews.kcfg:128
+#, kde-format
+msgid "Display incidence descriptions in Agenda View items"
+msgstr "Kun tartibi körinişi elementlarida hodisa tavsiflarini körsatiş"
+
+#. i18n: ectx: label, entry (EnableAgendaItemLocation), group (Agenda View)
+#: eventviews.kcfg:132
+#, kde-format
+msgid "Show incidence locations in Agenda View items"
+msgstr "Kun tartibi körinişi elementlarida hodisa joylaşuvlarini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (EnableAgendaItemLocation), group (Agenda View)
+#: eventviews.kcfg:133
+#, kde-format
+msgid "Check this box to display the incidence locations in Agenda View items."
+msgstr "Kun tartibi körinişi elementlarida hodisa joylaşuvlarini körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (EnableAgendaItemLocation), group (Agenda View)
+#: eventviews.kcfg:134
+#, kde-format
+msgid "Display incidence locations in Agenda View items"
+msgstr "Kun tartibi körinişi elementlarida hodisa joylaşuvlarini körsatiş"
+
+#. i18n: ectx: label, entry (ColorBusyDaysEnabled), group (Agenda View)
+#. i18n: ectx: label, entry (ColorMonthBusyDaysEnabled), group (Month View)
+#: eventviews.kcfg:138 eventviews.kcfg:246
+#, kde-format
+msgid "Color busy days with a different background color"
+msgstr "Band kunlarni boşqa fon rangi bilan böyaş"
+
+#. i18n: ectx: tooltip, entry (ColorBusyDaysEnabled), group (Agenda View)
+#. i18n: ectx: tooltip, entry (ColorMonthBusyDaysEnabled), group (Month View)
+#: eventviews.kcfg:139 eventviews.kcfg:247
+#, kde-format
+msgid "Use the busy days background color setting for busy days"
+msgstr "Band kunlar uşun band kunlar fon rangi sozlamasidan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (ColorBusyDaysEnabled), group (Agenda View)
+#: eventviews.kcfg:140
+#, kde-format
+msgid ""
+"Check this box if you want agenda's background to be filled with a different c"
+"olor on days which have at least one all day event marked as busy. Also, you c"
+"an change the background color used for this option on the Colors configuratio"
+"n page. Look for the \"Busy days background color\" setting."
+msgstr "Band deb belgilangan kamida bitta kun böyi tadbirga ega bölgan kunlarda kun tartibi foni boşqa rang bilan töldirilişini istasangiz, uşbu katakçani belgilang. Şuningdek, uşbu parametr uşun işlatiladigan fon rangini Ranglar moslamasi sahifasida özgartirişingiz mumkin. \"Band kunlar fon rangi\" sozlamasini qidiring."
+
+#. i18n: ectx: label, entry (ShowTodosAgendaView), group (Agenda View)
+#. i18n: ectx: label, entry (ShowTodosMonthView), group (Month View)
+#: eventviews.kcfg:144 eventviews.kcfg:252 viewerapp/settings.kcfg:31
+#: viewerapp/settings.kcfg:116
+#, kde-format
+msgid "Show to-dos"
+msgstr "Vazifalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowTodosAgendaView), group (Agenda View)
+#: eventviews.kcfg:145
+#, kde-format
+msgid "Check this box to display to-dos in the Agenda View."
+msgstr "Kun tartibi körinişida vazifalarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowTodosAgendaView), group (Agenda View)
+#: eventviews.kcfg:146
+#, kde-format
+msgid "Display to-dos in the Agenda View"
+msgstr "Kun tartibi körinişida vazifalarni körsatiş"
+
+#. i18n: ectx: label, entry (MarcusBainsEnabled), group (Agenda View)
+#: eventviews.kcfg:150 viewerapp/settings.kcfg:37
+#, kde-format
+msgid "Show current-time (Marcus Bains) line"
+msgstr "Joriy vaqt (Marcus Bains) çiziğini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (MarcusBainsEnabled), group (Agenda View)
+#: eventviews.kcfg:151 viewerapp/settings.kcfg:38
+#, kde-format
+msgid ""
+"Check this box to display a line in the day or week view indicating the curren"
+"t-time line (Marcus Bains line)."
+msgstr "Kun yoki hafta körinişida joriy vaqt çiziğini (Marcus Bains çiziği) körsatuvçi çiziqni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (MarcusBainsEnabled), group (Agenda View)
+#: eventviews.kcfg:152 viewerapp/settings.kcfg:39
+#, kde-format
+msgid "Display the current-time indicator"
+msgstr "Joriy vaqt indikatori körsatilsin"
+
+#. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
+#: eventviews.kcfg:156
+#, kde-format
+msgid "Show seconds and timezone on the current-time (Marcus Bains) line"
+msgstr "Joriy vaqt (Marcus Bains) çiziğida soniyalar va vaqt mintaqasini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
+#: eventviews.kcfg:157
+#, kde-format
+msgid ""
+"Check this box if you want to show seconds on the current-time (Marcus Bains) "
+"line. Depending on your locale, the timezone will also be displayed."
+msgstr "Joriy vaqt (Marcus Bains) çiziğida soniyalarni körsatişni istasangiz, uşbu katakçani belgilang. Mahalliy sozlamangizga qarab vaqt mintaqasi ham körsatiladi."
+
+#. i18n: ectx: tooltip, entry (MarcusBainsShowSeconds), group (Agenda View)
+#: eventviews.kcfg:158
+#, kde-format
+msgid ""
+"Display seconds (possibly with timezone) with the current-time indicator"
+msgstr "Joriy vaqt indikatori bilan soniyalarni (ehtimol vaqt mintaqasi bilan) körsatiş"
+
+#. i18n: ectx: label, entry (SelectionStartsEditor), group (Agenda View)
+#: eventviews.kcfg:162
+#, kde-format
+msgid "Time range selection in Agenda View starts event editor"
+msgstr "Kun tartibi körinişida vaqt oraliğini tanlaş tadbir tahrirlovçisini işga tuşiradi"
+
+#. i18n: ectx: whatsthis, entry (SelectionStartsEditor), group (Agenda View)
+#: eventviews.kcfg:163 viewerapp/settings.kcfg:50
+#, kde-format
+msgid ""
+"Check this box to start the event editor automatically when you select a time "
+"range in the daily and weekly view. To select a time range, drag the mouse fro"
+"m the start time to the end time of the event you are about to plan."
+msgstr "Kunlik va haftalik körinişda vaqt oraliğini tanlaganingizda tadbir tahrirlovçisini avtomatik işga tuşiriş uşun uşbu katakçani belgilang. Vaqt oraliğini tanlaş uşun siçqonçani rejalaştirmoqçi bölgan tadbirning boşlaniş vaqtidan tugaş vaqtigaça sudrang."
+
+#. i18n: ectx: tooltip, entry (SelectionStartsEditor), group (Agenda View)
+#: eventviews.kcfg:164 viewerapp/settings.kcfg:51
+#, kde-format
+msgid "Enable automatic event editor with time range selection"
+msgstr "Vaqt oraliğini tanlaş bilan avtomatik tadbir tahrirlovçisini yoqiş"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#: eventviews.kcfg:168
+#, kde-format
+msgid "Agenda Item Colors"
+msgstr "Kun tartibi elementi ranglari"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:171 eventviews.kcfg:280
+#, kde-format
+msgid "Tag inside, calendar outside"
+msgstr "Içida teg, taşqarisida taqvim"
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: eventviews.kcfg:172
+#, kde-format
+msgid ""
+"Draw agenda items with their tag color inside and calendar color for their bor"
+"der"
+msgstr "Kun tartibi elementlarini içida teg rangi va çegarasi uşun taqvim rangi bilan çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:173 eventviews.kcfg:282
+#, kde-format
+msgid ""
+"Select the \"Tag inside, calendar outside\" option if you would like to draw c"
+"alendar items using their associated tag color, with the item's border drawn i"
+"n the color of its calendar.  Please use the Colors and Fonts configuration pa"
+"ge for setting these colors."
+msgstr "Agar taqvim elementlarini tegişli teg rangi bilan, element çegarasini esa uning taqvimi rangida çizişni istasangiz, \"Içida teg, taşqarisida taqvim\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:176 eventviews.kcfg:285
+#, kde-format
+msgid "Calendar inside, tag outside"
+msgstr "Içida taqvim, taşqarisida teg"
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: eventviews.kcfg:177
+#, kde-format
+msgid ""
+"Draw agenda items with their calendar color inside and tag color for their bor"
+"der"
+msgstr "Kun tartibi elementlarini içida taqvim rangi va çegarasi uşun teg rangi bilan çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:178 eventviews.kcfg:287
+#, kde-format
+msgid ""
+"Select the \"Calendar inside, tag outside\" option if you would like to draw c"
+"alendar items using their associated calendar color, with the item's border dr"
+"awn in the color of its tag.  Please use the Colors and Fonts configuration pa"
+"ge for setting these colors."
+msgstr "Agar taqvim elementlarini tegişli taqvim rangi bilan, element çegarasini esa uning tegi rangida çizişni istasangiz, \"Içida taqvim, taşqarisida teg\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:181 eventviews.kcfg:290
+#, kde-format
+msgid "Only tag"
+msgstr "Faqat teg"
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: eventviews.kcfg:182
+#, kde-format
+msgid "Draw agenda items using their tag color for the inside and border"
+msgstr "Içki qismi va çegarasi uşun teg rangidan foydalanib kun tartibi elementlarini çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: eventviews.kcfg:183
+#, kde-format
+msgid ""
+"Select the \"Only tag\" option if you would like to draw calendar items (both "
+"inside and border) using the color of their associated tag.  Please use the Co"
+"lors and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) tegişli teg rangi yordamida çizişni istasangiz, \"Faqat teg\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:186 eventviews.kcfg:295 viewerapp/settings.kcfg:73
+#: viewerapp/settings.kcfg:151
+#, kde-format
+msgid "Only calendar"
+msgstr "Faqat taqvim"
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: eventviews.kcfg:187 viewerapp/settings.kcfg:75
+#, kde-format
+msgid "Draw agenda items using their calendar color for the inside and border"
+msgstr "Içki qismi va çegarasi uşun taqvim rangidan foydalanib kun tartibi elementlarini çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: eventviews.kcfg:188
+#, kde-format
+msgid ""
+"Select the \"Only calendar\" option if you would like to draw calendar items ("
+"both inside and border) using the color of their calendar. Please use the Colo"
+"rs and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) ularning taqvimi rangi yordamida çizişni istasangiz, \"Faqat taqvim\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: label, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:194 viewerapp/settings.kcfg:81
+#, kde-format
+msgid "Multiple Calendar Display"
+msgstr "Köp taqvimli köriniş"
+
+#. i18n: ectx: label, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:197 viewerapp/settings.kcfg:84
+#, kde-format
+msgid "Merge all calendars into one view"
+msgstr "Barşa taqvimlarni bitta körinişga birlaştiriş"
+
+#. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:198
+#, kde-format
+msgid ""
+"Select the \"Merge all calendars into one view\" option if you would like all "
+"your calendars to be shown together in one Agenda View."
+msgstr "Agar barşa taqvimlaringiz bitta Kun tartibi körinişida birgalikda körsatilişini istasangiz, \"Barşa taqvimlarni bitta körinişga birlaştiriş\" parametrini tanlang."
+
+#. i18n: ectx: tooltip, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:199 viewerapp/settings.kcfg:86
+#, kde-format
+msgid "Show all calendars merged together"
+msgstr "Barşa taqvimlarni birgalikda birlaştirib körsatiş"
+
+#. i18n: ectx: label, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:202 viewerapp/settings.kcfg:89
+#, kde-format
+msgid "Show calendars side by side"
+msgstr "Taqvimlarni yonma-yon körsatiş"
+
+#. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:203 viewerapp/settings.kcfg:90
+#, kde-format
+msgid ""
+"Select the \"Show calendars side by side\" option if you would like to see two"
+" calendars at once, in a side-by-side view."
+msgstr "Agar bir vaqtning özida ikkita taqvimni yonma-yon körinişda körişni istasangiz, \"Taqvimlarni yonma-yon körsatiş\" parametrini tanlang."
+
+#. i18n: ectx: tooltip, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:204 viewerapp/settings.kcfg:91
+#, kde-format
+msgid "Show two calendars side-by-side"
+msgstr "Ikkita taqvimni yonma-yon körsatiş"
+
+#. i18n: ectx: label, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:207 viewerapp/settings.kcfg:94
+#, kde-format
+msgid "Switch between views with tabs"
+msgstr "Körinişlar örtasida varaqlar bilan almaştiriş"
+
+#. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:208 viewerapp/settings.kcfg:95
+#, kde-format
+msgid ""
+"Select \"Switch between views with tabs\" if you would like to alternate betwe"
+"en calendars using the tab key."
+msgstr "Agar varaq tugmasi yordamida taqvimlar örtasida almaşişni istasangiz, \"Körinişlar örtasida varaqlar bilan almaştiriş\"ni tanlang."
+
+#. i18n: ectx: tooltip, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: eventviews.kcfg:209 viewerapp/settings.kcfg:96
+#, kde-format
+msgid "Tab through calendars"
+msgstr "Taqvimlar örtasida varaqlar bilan ötiş"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#: eventviews.kcfg:215
+#, kde-format
+msgid "Highlight color"
+msgstr "Ajratib körsatiş rangi"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: eventviews.kcfg:216
+#, kde-format
+msgid ""
+"Select the highlight color here. The highlight color will be used for marking "
+"the currently selected area in your agenda and in the date navigator."
+msgstr "Ajratib körsatiş rangini şu yerda tanlang. Ajratib körsatiş rangi kun tartibingizda va sana navigatorida hozirda tanlangan sohani belgilaş uşun işlatiladi."
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#. i18n: ectx: label, entry, group (Colors)
+#: eventviews.kcfg:220 eventviews.kcfg:314 eventviews.kcfg:367
+#: viewerapp/settings.kcfg:197
+#, kde-format
+msgid "Working hours color"
+msgstr "Iş soatlari rangi"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: eventviews.kcfg:221
+#, kde-format
+msgid "Select the working hours background color for the Agenda View here."
+msgstr "Kun tartibi körinişi uşun iş soatlari fon rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry (EnableMonthItemIcons), group (Month View)
+#: eventviews.kcfg:228
+#, kde-format
+msgid "Show icons in Month View items"
+msgstr "Oylik köriniş elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (EnableMonthItemIcons), group (Month View)
+#: eventviews.kcfg:229
+#, kde-format
+msgid ""
+"Check this box to display icons (alarm, recursion, etc.) in Month View items."
+msgstr "Oylik köriniş elementlarida nişonçalarni (signal, takrorlaniş va h.k.) körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (EnableMonthItemIcons), group (Month View)
+#: eventviews.kcfg:230
+#, kde-format
+msgid "Display icons in Month View items"
+msgstr "Oylik köriniş elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: label, entry (ShowTimeInMonthView), group (Month View)
+#: eventviews.kcfg:234
+#, kde-format
+msgid "Show start-times without end-times in Month View items"
+msgstr "Oylik köriniş elementlarida tugaş vaqtlarisiz boşlaniş vaqtlarini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowTimeInMonthView), group (Month View)
+#: eventviews.kcfg:235
+#, kde-format
+msgid ""
+"Check this box to display the start-time without the end-time in Month View it"
+"ems."
+msgstr "Oylik köriniş elementlarida tugaş vaqtisiz boşlaniş vaqtini körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowTimeInMonthView), group (Month View)
+#: eventviews.kcfg:236
+#, kde-format
+msgid "Display start-time without the end-time in Month View items"
+msgstr "Oylik köriniş elementlarida tugaş vaqtisiz boşlaniş vaqtini körsatiş"
+
+#. i18n: ectx: label, entry (ShowEndTimeInMonthView), group (Month View)
+#: eventviews.kcfg:240
+#, kde-format
+msgid "Show the start-time and the end-time in Month View items"
+msgstr "Oylik köriniş elementlarida boşlaniş va tugaş vaqtlarini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowEndTimeInMonthView), group (Month View)
+#: eventviews.kcfg:241
+#, kde-format
+msgid "Check this box to display the start and end times in Month View items."
+msgstr "Oylik köriniş elementlarida boşlaniş va tugaş vaqtlarini körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowEndTimeInMonthView), group (Month View)
+#: eventviews.kcfg:242
+#, kde-format
+msgid "Display the start and end times in Month View items"
+msgstr "Oylik köriniş elementlarida boşlaniş va tugaş vaqtlarini körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ColorMonthBusyDaysEnabled), group (Month View)
+#: eventviews.kcfg:248
+#, kde-format
+msgid ""
+"Check this box if you want Month View's background to be filled with a differe"
+"nt color on days which have at least one all day event marked as busy. Also, y"
+"ou can change the background color used for this option on the Colors configur"
+"ation page. Look for the \"Busy days background color\" setting."
+msgstr "Band deb belgilangan kamida bitta kun böyi tadbirga ega bölgan kunlarda Oylik köriniş foni boşqa rang bilan töldirilişini istasangiz, uşbu katakçani belgilang. Şuningdek, uşbu parametr uşun işlatiladigan fon rangini Ranglar moslamasi sahifasida özgartirişingiz mumkin. \"Band kunlar fon rangi\" sozlamasini qidiring."
+
+#. i18n: ectx: whatsthis, entry (ShowTodosMonthView), group (Month View)
+#: eventviews.kcfg:253
+#, kde-format
+msgid "Check this box to display to-dos in the Month View."
+msgstr "Oylik körinişda vazifalarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowTodosMonthView), group (Month View)
+#: eventviews.kcfg:254
+#, kde-format
+msgid "Display to-dos in the Month View"
+msgstr "Oylik körinişda vazifalarni körsatiş"
+
+#. i18n: ectx: label, entry (ShowJournalsMonthView), group (Month View)
+#: eventviews.kcfg:258 viewerapp/settings.kcfg:122
+#, kde-format
+msgid "Show journals"
+msgstr "Kundaliklarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowJournalsMonthView), group (Month View)
+#: eventviews.kcfg:259
+#, kde-format
+msgid "Check this box to display journals in the Month View."
+msgstr "Oylik körinişda kundaliklarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowJournalsMonthView), group (Month View)
+#: eventviews.kcfg:260
+#, kde-format
+msgid "Display journals in the Month View"
+msgstr "Oylik körinişda kundaliklarni körsatiş"
+
+#. i18n: ectx: label, entry (ShowHolidaysMonthView), group (Month View)
+#: eventviews.kcfg:264
+#, kde-format
+msgid "Show holidays"
+msgstr "Bayramlarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowHolidaysMonthView), group (Month View)
+#: eventviews.kcfg:265
+#, kde-format
+msgid "Check this box to display holidays in the Month View."
+msgstr "Oylik körinişda bayramlarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowHolidaysMonthView), group (Month View)
+#. i18n: ectx: tooltip, entry (ShowHolidaysBackgroundMonthView), group (Month View)
+#: eventviews.kcfg:266 eventviews.kcfg:273
+#, kde-format
+msgid "Display holidays in the Month View"
+msgstr "Oylik körinişda bayramlarni körsatiş"
+
+#. i18n: ectx: label, entry (ShowHolidaysBackgroundMonthView), group (Month View)
+#: eventviews.kcfg:270
+#, kde-format
+msgid "Use the Holiday background color when a holiday lands on the date"
+msgstr "Bayram sanaga töğri kelganda Bayram fon rangidan foydalaniş"
+
+#. i18n: ectx: tooltip, entry (ShowHolidaysBackgroundMonthView), group (Month View)
+#: eventviews.kcfg:271
+#, kde-format
+msgid ""
+"Use the custom holiday color as the date's background color if a holiday lands"
+" on the date"
+msgstr "Agar bayram sanaga töğri kelsa, sananing fon rangi sifatida maxsus bayram rangidan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry (ShowHolidaysBackgroundMonthView), group (Month View)
+#: eventviews.kcfg:272
+#, kde-format
+msgid ""
+"Check this box to use the custom holiday as the date's background color when a"
+"t least one holiday lands on a date. Configure the holiday color in the Settin"
+"gs->Colors and Fonts."
+msgstr "Sanaga kamida bitta bayram töğri kelganda sananing fon rangi sifatida maxsus bayram rangidan foydalaniş uşun uşbu katakçani belgilang. Bayram rangini Sozlamalar->Ranglar va şriftlar bölimida sozlang."
+
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:277
+#, kde-format
+msgid "Month Item Colors"
+msgstr "Oylik element ranglari"
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: eventviews.kcfg:281
+#, kde-format
+msgid ""
+"Draw month items with their tag color inside and calendar color for their bord"
+"er"
+msgstr "Oylik elementlarni içida teg rangi va çegarasi uşun taqvim rangi bilan çiziş"
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: eventviews.kcfg:286
+#, kde-format
+msgid ""
+"Draw month items with their calendar color inside and tag color for their bord"
+"er"
+msgstr "Oylik elementlarni içida taqvim rangi va çegarasi uşun teg rangi bilan çiziş"
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: eventviews.kcfg:291
+#, kde-format
+msgid "Draw month items using their tag color for the inside and border"
+msgstr "Içki qismi va çegarasi uşun teg rangidan foydalanib oylik elementlarni çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:292
+#, kde-format
+msgid ""
+"Select the \"Only tag\" option if you would like to draw calendar items (both "
+"inside and border) in the color of their associated tag.  Please use the Color"
+"s and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) tegişli teg rangi bilan çizişni istasangiz, \"Faqat teg\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: eventviews.kcfg:296 viewerapp/settings.kcfg:153
+#, kde-format
+msgid "Draw month items using their calendar color for the inside and border"
+msgstr "Içki qismi va çegarasi uşun taqvim rangidan foydalanib oylik elementlarni çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:297 viewerapp/settings.kcfg:152
+#, kde-format
+msgid ""
+"Select the \"Only calendar\" option if you would like to draw calendar items ("
+"both inside and border) in the color of their calendar.  Please use the Colors"
+" and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) ularning taqvimi rangi bilan çizişni istasangiz, \"Faqat taqvim\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:303
+#, kde-format
+msgid "Month View uses full window"
+msgstr "Oylik köriniş töliq oynadan foydalanadi"
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#. i18n: ectx: tooltip, entry, group (Todo View)
+#: eventviews.kcfg:304 eventviews.kcfg:329
+#, kde-format
+msgid "Display to-do list in a full KOrganizer window"
+msgstr "Vazifalar röyxatini töliq KOrganizer oynasida körsatiş"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:305
+#, kde-format
+msgid ""
+"Check this box to use the full KOrganizer window when displaying the Month Vie"
+"w. If this box is checked, you will gain some space for the monthly view, but "
+"other widgets, such as the date navigator, the item details and the calendars "
+"list, will not be displayed."
+msgstr "Oylik körinişni körsatişda töliq KOrganizer oynasidan foydalaniş uşun uşbu katakçani belgilang. Agar uşbu katakça belgilangan bölsa, oylik köriniş uşun köproq joy olasiz, ammo sana navigatori, element tafsilotlari va taqvimlar röyxati kabi boşqa vidjetlar körsatilmaydi."
+
+#. i18n: ectx: label, entry, group (Month View)
+#: eventviews.kcfg:309
+#, kde-format
+msgid "Month View background color"
+msgstr "Oylik köriniş fon rangi"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:310
+#, kde-format
+msgid "Select the Month View background color here."
+msgstr "Oylik köriniş fon rangini şu yerda tanlang."
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: eventviews.kcfg:315
+#, kde-format
+msgid "Select the working hours background color for the Month View here."
+msgstr "Oylik köriniş uşun iş soatlari fon rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry, group (Todo View)
+#: eventviews.kcfg:322 viewerapp/settings.kcfg:162
+#, kde-format
+msgid "Always display completed to-dos at the bottom of the list"
+msgstr "Bajarilgan vazifalarni har doim röyxatning pastki qismida körsatiş"
+
+#. i18n: ectx: tooltip, entry, group (Todo View)
+#: eventviews.kcfg:323
+#, kde-format
+msgid ""
+"Completed to-dos are displayed at the bottom of the list, regardless of priori"
+"ty"
+msgstr "Bajarilgan vazifalar ustuvorligidan qatʼi nazar röyxatning pastki qismida körsatiladi"
+
+#. i18n: ectx: whatsthis, entry, group (Todo View)
+#: eventviews.kcfg:324 viewerapp/settings.kcfg:163
+#, kde-format
+msgid ""
+"Check this box if you want all completed to-dos to be always grouped at the bo"
+"ttom of the to-do list."
+msgstr "Barşa bajarilgan vazifalar har doim vazifalar röyxatining pastki qismida guruhlanişini istasangiz, uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry, group (Todo View)
+#: eventviews.kcfg:328 viewerapp/settings.kcfg:167
+#, kde-format
+msgid "To-do list view uses full window"
+msgstr "Vazifalar röyxati körinişi töliq oynadan foydalanadi"
+
+#. i18n: ectx: whatsthis, entry, group (Todo View)
+#: eventviews.kcfg:330
+#, kde-format
+msgid ""
+"Check this box to use the full KOrganizer window when displaying the to-do lis"
+"t view. If this box is checked, you will gain some space for the to-do list vi"
+"ew, but other widgets, such as the Date Navigator, the to-do details and the c"
+"alendars list, will not be displayed."
+msgstr "Vazifalar röyxati körinişini körsatişda töliq KOrganizer oynasidan foydalaniş uşun uşbu katakçani belgilang. Agar uşbu katakça belgilangan bölsa, vazifalar röyxati körinişi uşun köproq joy olasiz, ammo Sana navigatori, vazifa tafsilotlari va taqvimlar röyxati kabi boşqa vidjetlar körsatilmaydi."
+
+#. i18n: ectx: label, entry, group (Todo View)
+#: eventviews.kcfg:334
+#, kde-format
+msgid "Display to-dos in a flat list"
+msgstr "Vazifalarni tekis röyxatda körsatiş"
+
+#. i18n: ectx: tooltip, entry, group (Todo View)
+#: eventviews.kcfg:335
+#, kde-format
+msgid "Display to-dos as a flat list instead of a hierarchical tree"
+msgstr "Vazifalarni iyerarxik daraxt örniga tekis röyxat sifatida körsatiş"
+
+#. i18n: ectx: whatsthis, entry, group (Todo View)
+#: eventviews.kcfg:336
+#, kde-format
+msgid ""
+"Check this box if you want to see all your to-dos in a flat list instead of be"
+"ing arranged in a hierarchical tree."
+msgstr "Barşa vazifalaringizni iyerarxik daraxtda joylaştiriş örniga tekis röyxatda körişni istasangiz, uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry, group (Todo View)
+#: eventviews.kcfg:340 viewerapp/settings.kcfg:172
+#, kde-format
+msgid "Record completed to-dos in journal entries"
+msgstr "Bajarilgan vazifalarni kundalik yozuvlarida qayd etiş"
+
+#. i18n: ectx: tooltip, entry, group (Todo View)
+#: eventviews.kcfg:341
+#, kde-format
+msgid "Add a journal entry each time a to-do is marked as completed"
+msgstr "Har safar vazifa bajarilgan deb belgilanganda kundalik yozuvini qöşiş"
+
+#. i18n: ectx: whatsthis, entry, group (Todo View)
+#: eventviews.kcfg:342 viewerapp/settings.kcfg:173
+#, kde-format
+msgid ""
+"Check this box to record the completion of a to-do in a new entry of your jour"
+"nal automatically."
+msgstr "Vazifaning bajarilişini avtomatik ravişda kundaligingizning yangi yozuvida qayd etiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: label, entry, group (Colors)
+#: eventviews.kcfg:349
+#, kde-format
+msgid "Use system colors for some background colors"
+msgstr "Baʼzi fon ranglari uşun tizim ranglaridan foydalaniş"
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: eventviews.kcfg:350
+#, kde-format
+msgid "Use system colors instead of custom colors for some background colors"
+msgstr "Baʼzi fon ranglari uşun maxsus ranglar örniga tizim ranglaridan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: eventviews.kcfg:351
+#, kde-format
+msgid ""
+"Use system colors instead of user defined colors for the \"Agenda View backgro"
+"und color\", \"Busy days background color\" and the \"Working hours color\" (a"
+"nd possibly others)."
+msgstr "\"Kun tartibi körinişi fon rangi\", \"Band kunlar fon rangi\" va \"Iş soatlari rangi\" (va ehtimol boşqalar) uşun foydalanuvçi tomonidan belgilangan ranglar örniga tizim ranglaridan foydalaniş."
+
+#. i18n: ectx: label, entry, group (Colors)
+#. i18n: ectx: label, entry (AgendaBgColor), group (Colors)
+#: eventviews.kcfg:355 eventviews.kcfg:403
+#, kde-format
+msgid "Agenda View background color"
+msgstr "Kun tartibi körinişi fon rangi"
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: eventviews.kcfg:356
+#, kde-format
+msgid ""
+"When not using system colors, set the color for the Agenda View background"
+msgstr "Tizim ranglaridan foydalanilmayotganda Kun tartibi körinişi foni uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#. i18n: ectx: whatsthis, entry (AgendaBgColor), group (Colors)
+#: eventviews.kcfg:357 eventviews.kcfg:404
+#, kde-format
+msgid "Select the Agenda View background color here."
+msgstr "Kun tartibi körinişi fon rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry (ViewBgBusyColor), group (Colors)
+#: eventviews.kcfg:361
+#, kde-format
+msgid "Busy days background color"
+msgstr "Band kunlar fon rangi"
+
+#. i18n: ectx: tooltip, entry (ViewBgBusyColor), group (Colors)
+#: eventviews.kcfg:362
+#, kde-format
+msgid ""
+"When not using system colors, set the color for all day events marked as busy"
+msgstr "Tizim ranglaridan foydalanilmayotganda band deb belgilangan kun böyi tadbirlar uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry (ViewBgBusyColor), group (Colors)
+#: eventviews.kcfg:363
+#, kde-format
+msgid ""
+"In Agenda and Month views, when you have an all day event marked as busy, draw"
+" that item's background using the specified color."
+msgstr "Kun tartibi va Oylik körinişlarida band deb belgilangan kun böyi tadbir bölganda, uşbu element fonini körsatilgan rang yordamida çizing."
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: eventviews.kcfg:368
+#, kde-format
+msgid ""
+"When not using system colors, set the color for the Agenda View working hours "
+"grid"
+msgstr "Tizim ranglaridan foydalanilmayotganda Kun tartibi körinişi iş soatlari töri uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: eventviews.kcfg:369
+#, kde-format
+msgid "Select the working hours color for the Agenda View here."
+msgstr "Kun tartibi körinişi uşun iş soatlari rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry, group (Colors)
+#: eventviews.kcfg:373
+#, kde-format
+msgid "Agenda View current-time (Marcus Bains) line color"
+msgstr "Kun tartibi körinişi joriy vaqt (Marcus Bains) çiziği rangi"
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: eventviews.kcfg:374
+#, kde-format
+msgid "Set the color for the Agenda View current-time (Marcus Bains) line"
+msgstr "Kun tartibi körinişi joriy vaqt (Marcus Bains) çiziği uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: eventviews.kcfg:375 viewerapp/settings.kcfg:191
+#, kde-format
+msgid "Select a color to use for the current-time (Marcus Bains) line."
+msgstr "Joriy vaqt (Marcus Bains) çiziği uşun işlatiladigan rangni tanlang."
+
+#. i18n: ectx: label, entry (TodoDueTodayColor), group (Colors)
+#: eventviews.kcfg:379 viewerapp/settings.kcfg:202
+#, kde-format
+msgid "To-do due today color"
+msgstr "Bugun muddati tugaydigan vazifa rangi"
+
+#. i18n: ectx: tooltip, entry (TodoDueTodayColor), group (Colors)
+#: eventviews.kcfg:380
+#, kde-format
+msgid "Set the color for to-dos that are due today"
+msgstr "Bugun muddati tugaydigan vazifalar uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry (TodoDueTodayColor), group (Colors)
+#: eventviews.kcfg:381 viewerapp/settings.kcfg:203
+#, kde-format
+msgid "Select the to-do due today color here."
+msgstr "Bugun muddati tugaydigan vazifa rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry (TodoOverdueColor), group (Colors)
+#: eventviews.kcfg:385 viewerapp/settings.kcfg:207
+#, kde-format
+msgid "To-do overdue color"
+msgstr "Muddati ötgan vazifa rangi"
+
+#. i18n: ectx: tooltip, entry (TodoOverdueColor), group (Colors)
+#: eventviews.kcfg:386
+#, kde-format
+msgid "Set the color for overdue to-dos"
+msgstr "Muddati ötgan vazifalar uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry (TodoOverdueColor), group (Colors)
+#: eventviews.kcfg:387 viewerapp/settings.kcfg:208
+#, kde-format
+msgid "Select the to-do overdue color here."
+msgstr "Muddati ötgan vazifa rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry (MonthTodayColor), group (Colors)
+#: eventviews.kcfg:391
+#, kde-format
+msgid "Month View today background color"
+msgstr "Oylik körinişda bugungi kun fon rangi"
+
+#. i18n: ectx: tooltip, entry (MonthTodayColor), group (Colors)
+#: eventviews.kcfg:392
+#, kde-format
+msgid "Set the background color for today's date in Month View"
+msgstr "Oylik körinişda bugungi sana uşun fon rangini belgilang"
+
+#. i18n: ectx: whatsthis, entry (MonthTodayColor), group (Colors)
+#: eventviews.kcfg:393
+#, kde-format
+msgid "In Month View, select the background color for today's date."
+msgstr "Oylik körinişda bugungi sana uşun fon rangini tanlang."
+
+#. i18n: ectx: label, entry, group (Colors)
+#: eventviews.kcfg:397
+#, kde-format
+msgid "Month View holiday color"
+msgstr "Oylik körinişda bayramlar rangi"
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: eventviews.kcfg:398
+#, kde-format
+msgid "Set the color for holidays in Month View"
+msgstr "Oylik körinişda bayramlar uşun rangni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: eventviews.kcfg:399
+#, kde-format
+msgid ""
+"In Month View, select the color for holidays. This color will be used for the "
+"holiday backgrounds in the Month View and the holiday dates in the Date Naviga"
+"tor."
+msgstr "Oylik körinişda bayramlar uşun rangni tanlang. Uşbu rang Oylik körinişdagi bayram fonlari va Sana navigatoridagi bayram sanalari uşun işlatiladi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: eventviews.kcfg:411 viewerapp/settings.kcfg:221
+#, kde-format
+msgid "Time bar"
+msgstr "Vaqt paneli"
+
+#. i18n: ectx: tooltip, entry, group (Fonts)
+#: eventviews.kcfg:412
+#, kde-format
+msgid "Set the Agenda View time bar labels font"
+msgstr "Kun tartibi körinişi vaqt paneli yorliqlari şriftini belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: eventviews.kcfg:413
+#, kde-format
+msgid ""
+"Press this button to configure the time bar font. The time bar is the widget t"
+"hat shows the hours in the Agenda View. This button will open the \"Select Fon"
+"t\" dialog, allowing you to choose the hour font for the time bar."
+msgstr "Vaqt paneli şriftini moslaş uşun uşbu tugmani bosing. Vaqt paneli Kun tartibi körinişida soatlarni körsatadigan vidjetdir. Uşbu tugma vaqt paneli uşun soat şriftini tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: eventviews.kcfg:416
+#, kde-format
+msgid "Month View"
+msgstr "Oy körinişi"
+
+#. i18n: ectx: tooltip, entry, group (Fonts)
+#: eventviews.kcfg:417
+#, kde-format
+msgid "Set the font for Month View items"
+msgstr "Oylik köriniş elementlari uşun şriftni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: eventviews.kcfg:418
+#, kde-format
+msgid ""
+"Press this button to configure the Month View font. This button will open the "
+"\"Select Font\" dialog, allowing you to choose the font for the items in the M"
+"onth View."
+msgstr "Oylik köriniş şriftini moslaş uşun uşbu tugmani bosing. Uşbu tugma Oylik körinişdagi elementlar uşun şriftni tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: eventviews.kcfg:421
+#, kde-format
+msgid "Agenda View"
+msgstr "Kun tartibi körinişi"
+
+#. i18n: ectx: tooltip, entry, group (Fonts)
+#: eventviews.kcfg:422
+#, kde-format
+msgid "Set the font for Agenda View items"
+msgstr "Kun tartibi körinişi elementlari uşun şriftni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: eventviews.kcfg:423
+#, kde-format
+msgid ""
+"Press this button to configure the Agenda View font. This button will open the"
+" \"Select Font\" dialog, allowing you to choose the font for the events in the"
+" Agenda View."
+msgstr "Kun tartibi körinişi şriftini moslaş uşun uşbu tugmani bosing. Uşbu tugma Kun tartibi körinişidagi tadbirlar uşun şriftni tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: eventviews.kcfg:426
+#, kde-format
+msgid "Current-time (Marcus Bains) line"
+msgstr "Joriy vaqt (Marcus Bains) çiziği"
+
+#. i18n: ectx: tooltip, entry, group (Fonts)
+#: eventviews.kcfg:427
+#, kde-format
+msgid "Set the font for the current-time (Marcus Bains) line in Agenda View"
+msgstr "Kun tartibi körinişida joriy vaqt (Marcus Bains) çiziği uşun şriftni belgilang"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: eventviews.kcfg:428
+#, kde-format
+msgid ""
+"Press this button to configure the current-time (Marcus Bains) line font. This"
+" button will open the \"Select Font\" dialog, allowing you to choose the font "
+"for the current-time line in the Agenda View."
+msgstr "Joriy vaqt (Marcus Bains) çiziği şriftini moslaş uşun uşbu tugmani bosing. Uşbu tugma Kun tartibi körinişidagi joriy vaqt çiziği uşun şriftni tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
+#: eventviews.kcfg:447
+#, kde-format
+msgid "Default todo attachment method"
+msgstr "Standart vazifa biriktiriş usuli"
+
+#. i18n: ectx: whatsthis, entry (DefaultTodoAttachMethod), group (Hidden Options)
+#: eventviews.kcfg:448
+#, kde-format
+msgid "The default way of attaching dropped emails to a task"
+msgstr "Taşlangan elektron xatlarni vazifaga biriktirişning standart usuli"
+
+#. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
+#: eventviews.kcfg:451
+#, kde-format
+msgid "Always ask"
+msgstr "Har doim söralsin"
+
+#. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
+#: eventviews.kcfg:454
+#, kde-format
+msgid "Only attach link to message"
+msgstr "Faqat xabarga havolani biriktiriş"
+
+#. i18n: ectx: label, entry (DefaultTodoAttachMethod), group (Hidden Options)
+#: eventviews.kcfg:457
+#, kde-format
+msgid "Attach complete message"
+msgstr "Töliq xabarni biriktiriş"
+
+#: journal/journalframe.cpp:152
+#, kde-format
+msgctxt "@action: button"
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#: journal/journalframe.cpp:155
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Edit this journal entry"
+msgstr "Uşbu kundalik yozuvini tahrirlaş"
+
+#: journal/journalframe.cpp:156
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Opens an editor dialog for this journal entry"
+msgstr "Uşbu kundalik yozuvi uşun tahrirlovçi oynasini oçadi"
+
+#: journal/journalframe.cpp:162
+#, kde-format
+msgctxt "@action: button"
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: journal/journalframe.cpp:165
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Delete this journal entry"
+msgstr "Uşbu kundalik yozuvini öçiriş"
+
+#: journal/journalframe.cpp:166
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Delete this journal entry"
+msgstr "Uşbu kundalik yozuvini öçiriş"
+
+#: journal/journalframe.cpp:171
+#, kde-format
+msgctxt "@action: button"
+msgid "&Print"
+msgstr "&Çop etiş"
+
+#: journal/journalframe.cpp:175
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Print this journal entry"
+msgstr "Uşbu kundalik yozuvini çop etiş"
+
+#: journal/journalframe.cpp:176
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Opens a print dialog for this journal entry"
+msgstr "Uşbu kundalik yozuvi uşun çop etiş oynasini oçadi"
+
+#: journal/journalframe.cpp:181
+#, kde-format
+msgctxt "@action: button"
+msgid "Print preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: journal/journalframe.cpp:185
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Print preview this journal entry"
+msgstr "Uşbu kundalik yozuvini çop etişdan oldin köriş"
+
+#: journal/journalframe.cpp:186
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Opens a print preview of this journal entry"
+msgstr "Uşbu kundalik yozuvining çop etişdan oldingi körinişini oçadi"
+
+#: list/listview.cpp:60
+#, kde-format
+msgctxt "%1 is an item summary. %2 is the date when this item reoccurs"
+msgid "%1 (next: %2)"
+msgstr "%1 (keyingisi: %2)"
+
+#: list/listview.cpp:326
+#, kde-format
+msgid "Summary"
+msgstr "Qisqaça mazmun"
+
+#: list/listview.cpp:327
+#, kde-format
+msgid "Start Date/Time"
+msgstr "Boşlaniş sanasi/vaqti"
+
+#: list/listview.cpp:328
+#, kde-format
+msgid "End Date/Time"
+msgstr "Tugaş sanasi/vaqti"
+
+#: list/listview.cpp:329
+#, kde-format
+msgid "Tags"
+msgstr "Teglar"
+
+#: list/listview.cpp:402
+#, kde-format
+msgid "Summary [%1 - %2]"
+msgstr "Qisqaça mazmuni [%1 - %2]"
+
+#: month/monthitem.cpp:305
+#, kde-format
+msgctxt "@info/plain a person's age"
+msgid "1 year old"
+msgid_plural "%1 years old"
+msgstr[0] "1 yoşda"
+msgstr[1] "%1 yoşda"
+
+#: month/monthitem.cpp:307
+#, kde-format
+msgctxt "@info/plain number of years of marriage"
+msgid "1 year"
+msgid_plural "%1 years"
+msgstr[0] "1 yil"
+msgstr[1] "%1 yil"
+
+#: month/monthitem.cpp:441
+#, kde-format
+msgctxt "@info/plain"
+msgid "Move occurrence(s)"
+msgstr "Takrorlaniş(lar)ni köçiriş"
+
+#: month/monthscene.cpp:202
+#, kde-format
+msgctxt "monthname year"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: month/monthscene.cpp:339
+#, kde-format
+msgctxt "'Month day' for month view cells"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: month/monthview.cpp:207 month/monthview.cpp:479
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display calendar in a normal size"
+msgstr "Taqvimni oddiy ölçamda körsatiş"
+
+#: month/monthview.cpp:208 month/monthview.cpp:482
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display calendar in a full window"
+msgstr "Taqvimni töliq oynada körsatiş"
+
+#: month/monthview.cpp:210
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Click this button and the month view will be enlarged to fill the maximum avai"
+"lable window space / or shrunk back to its normal size."
+msgstr "Uşbu tugmani bossangiz, oylik köriniş mavjud maksimal oyna maydonini töldiriş uşun kattalaştiriladi / yoki normal ölçamiga qaytariladi."
+
+#: month/monthview.cpp:217
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go back one month"
+msgstr "Bir oy orqaga qaytiş"
+
+#: month/monthview.cpp:218
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Click this button and the view will be scrolled back in time by 1 month."
+msgstr "Uşbu tugmani bossangiz, köriniş vaqt böyiça 1 oy orqaga aylantiriladi."
+
+#: month/monthview.cpp:224
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go back one week"
+msgstr "Bir hafta orqaga qaytiş"
+
+#: month/monthview.cpp:225
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Click this button and the view will be scrolled back in time by 1 week."
+msgstr "Uşbu tugmani bossangiz, köriniş vaqt böyiça 1 hafta orqaga aylantiriladi."
+
+#: month/monthview.cpp:231
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go forward one week"
+msgstr "Bir hafta oldinga ötiş"
+
+#: month/monthview.cpp:232
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Click this button and the view will be scrolled forward in time by 1 week."
+msgstr "Uşbu tugmani bossangiz, köriniş vaqt böyiça 1 hafta oldinga aylantiriladi."
+
+#: month/monthview.cpp:238
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Go forward one month"
+msgstr "Bir oy oldinga ötiş"
+
+#: month/monthview.cpp:239
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Click this button and the view will be scrolled forward in time by 1 month."
+msgstr "Uşbu tugmani bossangiz, köriniş vaqt böyiça 1 oy oldinga aylantiriladi."
+
+#: multiagenda/multiagendaview.cpp:98
+#, kde-format
+msgctxt "@item:intable"
+msgid "Agenda %1"
+msgstr "Kun tartibi %1"
+
+#: multiagenda/multiagendaview.cpp:180
+#, kde-format
+msgctxt "@label:textbox"
+msgid "All Day"
+msgstr "Kun böyi"
+
+#: timeline/timelineview.cpp:226
+#, kde-format
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: todo/tododelegates.cpp:148
+#, kde-format
+msgctxt "@action:inmenu Unspecified priority"
+msgid "unspecified"
+msgstr "körsatilmagan"
+
+#: todo/tododelegates.cpp:149 todo/todoview.cpp:490
+#, kde-format
+msgctxt "@action:inmenu highest priority"
+msgid "1 (highest)"
+msgstr "1 (eng yuqori)"
+
+#: todo/tododelegates.cpp:150
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "2"
+msgstr "2"
+
+#: todo/tododelegates.cpp:151
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "3"
+msgstr "3"
+
+#: todo/tododelegates.cpp:152
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "4"
+msgstr "4"
+
+#: todo/tododelegates.cpp:153 todo/todoview.cpp:494
+#, kde-format
+msgctxt "@action:inmenu medium priority"
+msgid "5 (medium)"
+msgstr "5 (örtaça)"
+
+#: todo/tododelegates.cpp:154
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "6"
+msgstr "6"
+
+#: todo/tododelegates.cpp:155
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "7"
+msgstr "7"
+
+#: todo/tododelegates.cpp:156
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "8"
+msgstr "8"
+
+#: todo/tododelegates.cpp:157 todo/todoview.cpp:498
+#, kde-format
+msgctxt "@action:inmenu lowest priority"
+msgid "9 (lowest)"
+msgstr "9 (eng past)"
+
+#: todo/todoview.cpp:261
+#, kde-format
+msgctxt "@info"
+msgid "Cannot move to-do to itself or a child of itself."
+msgstr "Vazifani öziga yoki özining quyi elementiga köçirib bölmaydi."
+
+#: todo/todoview.cpp:262
+#, kde-format
+msgctxt "@title:window"
+msgid "Drop To-do"
+msgstr "Vazifani taşlaş"
+
+#: todo/todoview.cpp:333
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Create an open-ended to-do"
+msgstr "Muddati belgilanmagan vazifa yaratiş"
+
+#: todo/todoview.cpp:336
+#, kde-kuit-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Enter the summary for a new to-do. <para><note>The new to-do will be open-ende"
+"d meaning that it has no start or end times nor will it have a reminder or rec"
+"urrence. Edit the newly created if you want to add more properties.</note></pa"
+"ra>"
+msgstr "Yangi vazifa uşun qisqaça mazmunni kiriting. <para><note>Yangi vazifa muddatsiz böladi, yaʼni uning boşlaniş yoki tugaş vaqtlari, eslatma yoki takrorlanişi bölmaydi. Köproq xususiyatlar qöşişni istasangiz, yangi yaratilganini tahrirlang.</note></para>"
+
+#: todo/todoview.cpp:346
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display to-dos in a full window without the sidebar"
+msgstr "Vazifalarni yon panelsiz töliq oynada körsatiş"
+
+#: todo/todoview.cpp:348
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Checking this button will cause the to-dos to be displayed in a larger window "
+"by hiding the sidebar."
+msgstr "Uşbu tugmani belgilaş yon panelni yaşiriş orqali vazifalarni kattaroq oynada körsatişga olib keladi."
+
+#: todo/todoview.cpp:354
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display to-dos in a flat list or a tree"
+msgstr "Vazifalarni tekis röyxat yoki daraxt körinişida körsatiş"
+
+#: todo/todoview.cpp:356
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Checking this button will cause the to-dos to be displayed either as a flat li"
+"st or a hierarchical tree where the parental relationships are removed."
+msgstr "Uşbu tugmani belgilaş vazifalarni tekis röyxat sifatida yoki yuqori-quyi munosabatlar olib taşlangan iyerarxik daraxt sifatida körsatişga olib keladi."
+
+#: todo/todoview.cpp:395
+#, kde-format
+msgctxt "@action:inmenu show the to-do"
+msgid "&Show"
+msgstr "&Körsatiş"
+
+#: todo/todoview.cpp:400
+#, kde-format
+msgctxt "@action:inmenu edit the to-do"
+msgid "&Edit…"
+msgstr "&Tahrirlaş…"
+
+#: todo/todoview.cpp:407
+#, kde-format
+msgctxt "@action:inmenu delete the to-do"
+msgid "&Delete"
+msgstr "&Öçiriş"
+
+#: todo/todoview.cpp:416
+#, kde-format
+msgctxt "@action:inmenu print the to-do"
+msgid "&Print…"
+msgstr "&Çop etiş…"
+
+#: todo/todoview.cpp:421
+#, kde-format
+msgctxt "@action:inmenu print preview the to-do"
+msgid "Print Previe&w…"
+msgstr "Çop etişdan oldin &köriş…"
+
+#: todo/todoview.cpp:428
+#, kde-format
+msgctxt "@action:inmenu create a new to-do"
+msgid "New &To-do…"
+msgstr "Yangi &vazifa…"
+
+#: todo/todoview.cpp:432
+#, kde-format
+msgctxt "@action:inmenu create a new sub-to-do"
+msgid "New Su&b-to-do…"
+msgstr "Yangi &quyi vazifa…"
+
+#: todo/todoview.cpp:436
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Make this To-do Independent"
+msgstr "Uşbu vazifani &mustaqil qiliş"
+
+#: todo/todoview.cpp:438
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Make all Sub-to-dos &Independent"
+msgstr "Barşa quyi vazifalarni &mustaqil qiliş"
+
+#: todo/todoview.cpp:449
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Create Event from To-do"
+msgstr "Vazifadan tadbir yaratiş"
+
+#: todo/todoview.cpp:457
+#, kde-format
+msgctxt "@action:inmenu set or unset to-do is completed"
+msgid "Togg&le To-do Completed"
+msgstr "Vazifa bajarilganligini &almaştiriş"
+
+#: todo/todoview.cpp:461
+#, kde-format
+msgctxt "@action:inmenu enable or disable reminder"
+msgid "&Toggle Reminder"
+msgstr "&Eslatmani almaştiriş"
+
+#: todo/todoview.cpp:468
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Copy To"
+msgstr "&Nusxa oliş"
+
+#: todo/todoview.cpp:475
+#, kde-format
+msgctxt "@title:menu"
+msgid "&Move To"
+msgstr "&Köçiriş"
+
+#: todo/todoview.cpp:486
+#, kde-format
+msgctxt "@action:inmenu delete completed to-dos"
+msgid "Pur&ge Completed"
+msgstr "Bajarilganlarni &tozalaş"
+
+#: todo/todoview.cpp:489
+#, kde-format
+msgctxt "@action:inmenu unspecified priority"
+msgid "unspecified"
+msgstr "körsatilmagan"
+
+#: todo/todoview.cpp:491
+#, kde-format
+msgctxt "@action:inmenu priority value=2"
+msgid "2"
+msgstr "2"
+
+#: todo/todoview.cpp:492
+#, kde-format
+msgctxt "@action:inmenu priority value=3"
+msgid "3"
+msgstr "3"
+
+#: todo/todoview.cpp:493
+#, kde-format
+msgctxt "@action:inmenu priority value=4"
+msgid "4"
+msgstr "4"
+
+#: todo/todoview.cpp:495
+#, kde-format
+msgctxt "@action:inmenu priority value=6"
+msgid "6"
+msgstr "6"
+
+#: todo/todoview.cpp:496
+#, kde-format
+msgctxt "@action:inmenu priority value=7"
+msgid "7"
+msgstr "7"
+
+#: todo/todoview.cpp:497
+#, kde-format
+msgctxt "@action:inmenu priority value=8"
+msgid "8"
+msgstr "8"
+
+#: todo/todoview.cpp:856
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Toggle Reminder Off"
+msgstr "&Eslatmani öçiriş"
+
+#: todo/todoview.cpp:857
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Toggle Reminder On"
+msgstr "&Eslatmani yoqiş"
+
+#: todo/todoview.cpp:1195
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display the sidebar"
+msgstr "Yon panelni körsatiş"
+
+#: todo/todoview.cpp:1198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide the sidebar"
+msgstr "Yon panelni yaşiriş"
+
+#: todo/todoview.cpp:1217
+#, kde-format
+msgctxt "@info::tooltip"
+msgid "Switch to the tree list display"
+msgstr "Daraxt röyxati körinişiga ötiş"
+
+#: todo/todoview.cpp:1220
+#, kde-format
+msgctxt "@info::tooltip"
+msgid "Switch to the flat list display"
+msgstr "Tekis röyxat körinişiga ötiş"
+
+#: todo/todoviewquickaddline.cpp:17
+#, kde-format
+msgid "Enter a summary to create a new to-do"
+msgstr "Yangi vazifa yaratiş uşun qisqaça mazmunni kiriting"
+
+#: todo/todoviewquicksearch.cpp:34
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Filter on matching summaries"
+msgstr "Mos keladigan qisqaça mazmunlar böyiça filtrlaş"
+
+#: todo/todoviewquicksearch.cpp:35
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Enter text here to filter the to-dos that are shown by matching summaries."
+msgstr "Körsatilayotgan vazifalarni mos keladigan qisqaça mazmunlar böyiça filtrlaş uşun matnni şu yerga kiriting."
+
+#: todo/todoviewquicksearch.cpp:36
+#, kde-format
+msgctxt "@label in QuickSearchLine"
+msgid "Search Summaries…"
+msgstr "Qisqaça mazmunlarni qidiriş…"
+
+#: todo/todoviewquicksearch.cpp:43
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Filter on these tags"
+msgstr "Uşbu teglar böyiça filtrlaş"
+
+#: todo/todoviewquicksearch.cpp:45
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Use this combobox to filter the to-dos that are shown by a list of selected ta"
+"gs."
+msgstr "Körsatilayotgan vazifalarni tanlangan teglar röyxati böyiça filtrlaş uşun uşbu oçiladigan röyxatdan foydalaning."
+
+#: todo/todoviewquicksearch.cpp:47
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Select Tags"
+msgstr "Teglarni tanlaş"
+
+#: todo/todoviewquicksearch.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Filter on these priorities"
+msgstr "Uşbu ustuvorliklar böyiça filtrlaş"
+
+#: todo/todoviewquicksearch.cpp:72
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid ""
+"Use this combobox to filter the to-dos that are shown by a list of selected pr"
+"iorities."
+msgstr "Körsatilayotgan vazifalarni tanlangan ustuvorliklar röyxati böyiça filtrlaş uşun uşbu oçiladigan röyxatdan foydalaning."
+
+#: todo/todoviewquicksearch.cpp:74
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Select Priority"
+msgstr "Ustuvorlikni tanlaş"
+
+#: todo/todoviewquicksearch.cpp:93
+#, kde-format
+msgctxt "@action:inmenu priority is unspecified"
+msgid "unspecified"
+msgstr "körsatilmagan"
+
+#: todo/todoviewquicksearch.cpp:94
+#, kde-format
+msgctxt "@action:inmenu highest priority"
+msgid "%1 (highest)"
+msgstr "%1 (eng yuqori)"
+
+#: todo/todoviewquicksearch.cpp:97
+#, kde-format
+msgctxt "@action:inmenu medium priority"
+msgid "%1 (medium)"
+msgstr "%1 (örtaça)"
+
+#: todo/todoviewquicksearch.cpp:99
+#, kde-format
+msgctxt "@action:inmenu lowest priority"
+msgid "%1 (lowest)"
+msgstr "%1 (eng past)"
+
+#: todo/todoviewquicksearch.cpp:101
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "%1"
+msgstr "%1"
+
+#: todo/todoviewsortfilterproxymodel.cpp:159
+#, kde-format
+msgctxt "priority is unspecified"
+msgid "unspecified"
+msgstr "körsatilmagan"
+
+#: todo/todoviewsortfilterproxymodel.cpp:160
+#: todo/todoviewsortfilterproxymodel.cpp:162
+#: todo/todoviewsortfilterproxymodel.cpp:164
+#: todo/todoviewsortfilterproxymodel.cpp:166
+#, kde-format
+msgid "%1"
+msgstr "%1"
+
+#: todo/todoviewsortfilterproxymodel.cpp:161
+#, kde-format
+msgctxt "highest priority"
+msgid "%1 (highest)"
+msgstr "%1 (eng yuqori)"
+
+#: todo/todoviewsortfilterproxymodel.cpp:163
+#, kde-format
+msgctxt "medium priority"
+msgid "%1 (medium)"
+msgstr "%1 (örtaça)"
+
+#: todo/todoviewsortfilterproxymodel.cpp:165
+#, kde-format
+msgctxt "lowest priority"
+msgid "%1 (lowest)"
+msgstr "%1 (eng past)"
+
+#: todo/todoviewview.cpp:49
+#, kde-format
+msgid "View Columns"
+msgstr "Köriniş ustunlari"
+
+#: viewerapp/main.cpp:19
+#, kde-format
+msgctxt "@label"
+msgid "ViewerApp"
+msgstr "ViewerApp"
+
+#: viewerapp/main.cpp:21
+#, kde-format
+msgctxt "@info"
+msgid "A test app for embedding calendarviews"
+msgstr "Taqvim körinişlarini joylaştiriş uşun sinov ilovasi"
+
+#: viewerapp/main.cpp:23
+#, kde-format
+msgctxt "@info"
+msgid ""
+"Copyright (C) 2010 Klarälvdalens Datakonsult AB, a KDAB Group company, info@kd"
+"ab.net"
+msgstr "Mualliflik huquqi (C) 2010 Klarälvdalens Datakonsult AB, KDAB Group kompaniyasi, info@kdab.net"
+
+#: viewerapp/main.cpp:24
+#, kde-format
+msgctxt "@info:credit"
+msgid "Kevin Krammer"
+msgstr "Kevin Krammer"
+
+#: viewerapp/main.cpp:33
+#, kde-format
+msgctxt "@info:shell"
+msgid "Optional list of view names to instantiate"
+msgstr "Yaratiladigan köriniş nomlarining ixtiyoriy röyxati"
+
+#. i18n: ectx: property (windowTitle), widget (QMainWindow, MainWindow)
+#: viewerapp/mainwindow.ui:14
+#, kde-format
+msgid "CalendarViews Viewer"
+msgstr "CalendarViews Viewer"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: viewerapp/mainwindow.ui:55
+#, kde-format
+msgctxt "@title:tab a generic tab"
+msgid "Tab 1"
+msgstr "Varaq 1"
+
+#. i18n: ectx: property (title), widget (QMenu, addViewMenu)
+#: viewerapp/mainwindow.ui:74
+#, kde-format
+msgid "Add View"
+msgstr "Köriniş qöşiş"
+
+#. i18n: ectx: property (text), widget (QStatusBar, statusbar)
+#: viewerapp/mainwindow.ui:86
+#, kde-format
+msgid "Agenda"
+msgstr "Agenda"
+
+#. i18n: ectx: property (text), widget (QStatusBar, statusbar)
+#: viewerapp/mainwindow.ui:91
+#, kde-format
+msgid "MultiAgenda"
+msgstr "MultiAgenda"
+
+#. i18n: ectx: property (text), widget (QStatusBar, statusbar)
+#: viewerapp/mainwindow.ui:96
+#, kde-format
+msgid "Month"
+msgstr "Oy"
+
+#. i18n: ectx: property (text), widget (QStatusBar, statusbar)
+#: viewerapp/mainwindow.ui:101
+#, kde-format
+msgid "Timeline"
+msgstr "Vaqt şkalasi"
+
+#. i18n: ectx: label, entry (EnableAgendaItemIcons), group (Agenda View)
+#: viewerapp/settings.kcfg:25
+#, kde-format
+msgid "Show icons in agenda view items"
+msgstr "Kun tartibi körinişi elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (EnableAgendaItemIcons), group (Agenda View)
+#: viewerapp/settings.kcfg:26
+#, kde-format
+msgid ""
+"Check this box to display icons (alarm, recursion, etc.) in agenda view items."
+msgstr "Kun tartibi körinişi elementlarida nişonçalarni (signal, takrorlaniş va h.k.) körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (EnableAgendaItemIcons), group (Agenda View)
+#: viewerapp/settings.kcfg:27
+#, kde-format
+msgid "Display icons in agenda view items"
+msgstr "Kun tartibi körinişi elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowTodosAgendaView), group (Agenda View)
+#: viewerapp/settings.kcfg:32
+#, kde-format
+msgid "Check this box to display to-dos in the agenda view."
+msgstr "Kun tartibi körinişida vazifalarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowTodosAgendaView), group (Agenda View)
+#: viewerapp/settings.kcfg:33
+#, kde-format
+msgid "Display to-dos in the agenda view"
+msgstr "Kun tartibi körinişida vazifalarni körsatiş"
+
+#. i18n: ectx: label, entry (MarcusBainsShowSeconds), group (Agenda View)
+#: viewerapp/settings.kcfg:43
+#, kde-format
+msgid "Show seconds on the current-time (Marcus Bains) line"
+msgstr "Joriy vaqt (Marcus Bains) çiziğida soniyalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (MarcusBainsShowSeconds), group (Agenda View)
+#: viewerapp/settings.kcfg:44
+#, kde-format
+msgid "Check this box if you want to show seconds on the current-time line."
+msgstr "Joriy vaqt çiziğida soniyalarni körsatişni istasangiz, uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (MarcusBainsShowSeconds), group (Agenda View)
+#: viewerapp/settings.kcfg:45
+#, kde-format
+msgid "Display seconds with the current-time indicator"
+msgstr "Joriy vaqt indikatori bilan soniyalarni körsatiş"
+
+#. i18n: ectx: label, entry (SelectionStartsEditor), group (Agenda View)
+#: viewerapp/settings.kcfg:49
+#, kde-format
+msgid "Time range selection in agenda view starts event editor"
+msgstr "Kun tartibi körinişida vaqt oraliğini tanlaş tadbir tahrirlovçisini işga tuşiradi"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: viewerapp/settings.kcfg:55 viewerapp/settings.kcfg:133
+#, kde-format
+msgid "Color Usage"
+msgstr "Rangdan foydalaniş"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: viewerapp/settings.kcfg:58 viewerapp/settings.kcfg:136
+#, kde-format
+msgid "Category inside, calendar outside"
+msgstr "Içida turkum, taşqarisida taqvim"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:59
+#, kde-format
+msgid ""
+"Select the \"Category inside, calendar outside\" option if you would like to d"
+"raw calendar items in their associated category color, with the item's border "
+"drawn in the color of its calendar. Please use the Colors and Fonts configurat"
+"ion page for setting these colors."
+msgstr "Agar taqvim elementlarini tegişli turkum rangida, element çegarasini esa uning taqvimi rangida çizişni istasangiz, \"Içida turkum, taşqarisida taqvim\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:60
+#, kde-format
+msgid ""
+"Draw agenda items in their category color inside and calendar color for their "
+"border"
+msgstr "Kun tartibi elementlarini içida turkum rangi va çegarasi uşun taqvim rangi bilan çiziş"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: viewerapp/settings.kcfg:63 viewerapp/settings.kcfg:141
+#, kde-format
+msgid "Calendar inside, category outside"
+msgstr "Içida taqvim, taşqarisida turkum"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:64
+#, kde-format
+msgid ""
+"Select the \"Calendar inside, category outside\" option if you would like to d"
+"raw calendar items in their associated calendar color, with the item's border "
+"drawn in the color of its category. Please use the Colors and Fonts configurat"
+"ion page for setting these colors."
+msgstr "Agar taqvim elementlarini tegişli taqvim rangida, element çegarasini esa uning turkumi rangida çizişni istasangiz, \"Içida taqvim, taşqarisida turkum\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:65
+#, kde-format
+msgid ""
+"Draw agenda items in their calendar color inside and category color for their "
+"border"
+msgstr "Kun tartibi elementlarini içida taqvim rangi va çegarasi uşun turkum rangi bilan çiziş"
+
+#. i18n: ectx: label, entry, group (Agenda View)
+#. i18n: ectx: label, entry, group (Month View)
+#: viewerapp/settings.kcfg:68 viewerapp/settings.kcfg:146
+#, kde-format
+msgid "Only category"
+msgstr "Faqat turkum"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:69
+#, kde-format
+msgid ""
+"Select the \"Only category\" option if you would like to draw calendar items ("
+"both inside and border) in the color of their associated category. Please use "
+"the Colors and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) tegişli turkum rangida çizişni istasangiz, \"Faqat turkum\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:70
+#, kde-format
+msgid "Draw agenda items using their category color for the inside and border"
+msgstr "Içki qismi va çegarasi uşun turkum rangidan foydalanib kun tartibi elementlarini çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Agenda View)
+#: viewerapp/settings.kcfg:74
+#, kde-format
+msgid ""
+"Select the \"Only calendar\" option if you would like to draw calendar items ("
+"both inside and border) in the color of their calendar. Please use the Colors "
+"and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) ularning taqvimi rangida çizişni istasangiz, \"Faqat taqvim\" parametrini tanlang. Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: whatsthis, entry (AgendaViewCalendarDisplay), group (Agenda View)
+#: viewerapp/settings.kcfg:85
+#, kde-format
+msgid ""
+"Select the \"Merge all calendars into one view\" option if you would like all "
+"your calendars to be shown together in one agenda view."
+msgstr "Agar barşa taqvimlaringiz bitta kun tartibi körinişida birgalikda körsatilişini istasangiz, \"Barşa taqvimlarni bitta körinişga birlaştiriş\" parametrini tanlang."
+
+#. i18n: ectx: label, entry (EnableMonthScroll), group (Month View)
+#: viewerapp/settings.kcfg:105
+#, kde-format
+msgid "Enable scrollbars in month view cells"
+msgstr "Oylik köriniş katakçalarida aylantiriş satrlarini yoqiş"
+
+#. i18n: ectx: whatsthis, entry (EnableMonthScroll), group (Month View)
+#: viewerapp/settings.kcfg:106
+#, kde-format
+msgid ""
+"Check this box to display scrollbars when clicking on a cell in the month view"
+"; they will only appear when needed though."
+msgstr "Oylik körinişdagi katakçani bosganda aylantiriş satrlarini körsatiş uşun uşbu katakçani belgilang; biroq ular faqat kerak bölganda paydo böladi."
+
+#. i18n: ectx: label, entry (EnableMonthItemIcons), group (Month View)
+#: viewerapp/settings.kcfg:110
+#, kde-format
+msgid "Show icons in month view items"
+msgstr "Oylik köriniş elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (EnableMonthItemIcons), group (Month View)
+#: viewerapp/settings.kcfg:111
+#, kde-format
+msgid ""
+"Check this box to display icons (alarm, recursion, etc.) in month view items."
+msgstr "Oylik köriniş elementlarida nişonçalarni (signal, takrorlaniş va h.k.) körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (EnableMonthItemIcons), group (Month View)
+#: viewerapp/settings.kcfg:112
+#, kde-format
+msgid "Display icons in month view items"
+msgstr "Oylik köriniş elementlarida nişonçalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowTodosMonthView), group (Month View)
+#: viewerapp/settings.kcfg:117
+#, kde-format
+msgid "Check this box to display to-dos in the month view."
+msgstr "Oylik körinişda vazifalarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowTodosMonthView), group (Month View)
+#: viewerapp/settings.kcfg:118
+#, kde-format
+msgid "Display to-dos in the month view"
+msgstr "Oylik körinişda vazifalarni körsatiş"
+
+#. i18n: ectx: whatsthis, entry (ShowJournalsMonthView), group (Month View)
+#: viewerapp/settings.kcfg:123
+#, kde-format
+msgid "Check this box to display journals in the month view."
+msgstr "Oylik körinişda kundaliklarni körsatiş uşun uşbu katakçani belgilang."
+
+#. i18n: ectx: tooltip, entry (ShowJournalsMonthView), group (Month View)
+#: viewerapp/settings.kcfg:124
+#, kde-format
+msgid "Display journals in the month view"
+msgstr "Oylik körinişda kundaliklarni körsatiş"
+
+#. i18n: ectx: label, entry, group (Month View)
+#: viewerapp/settings.kcfg:128
+#, kde-format
+msgid "Month view uses full window"
+msgstr "Oylik köriniş töliq oynadan foydalanadi"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: viewerapp/settings.kcfg:129
+#, kde-format
+msgid ""
+"Check this box to use the full KOrganizer window when displaying the month vie"
+"w. If this box is checked, you will gain some space for the monthly view, but "
+"other widgets, such as the date navigator, the item details and the calendars "
+"list, will not be displayed."
+msgstr "Oylik körinişni körsatişda töliq KOrganizer oynasidan foydalaniş uşun uşbu katakçani belgilang. Agar uşbu katakça belgilangan bölsa, oylik köriniş uşun köproq joy olasiz, ammo sana navigatori, element tafsilotlari va taqvimlar röyxati kabi boşqa vidjetlar körsatilmaydi."
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: viewerapp/settings.kcfg:137
+#, kde-format
+msgid ""
+"Select the \"Category inside, calendar outside\" option if you would like to d"
+"raw calendar items in their associated category color, with the item's border "
+"drawn in the color of its calendar.  Please use the Colors and Fonts configura"
+"tion page for setting these colors."
+msgstr "Agar taqvim elementlarini tegişli turkum rangida, element çegarasini esa uning taqvimi rangida çizişni istasangiz, \"Içida turkum, taşqarisida taqvim\" parametrini tanlang.  Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: viewerapp/settings.kcfg:138
+#, kde-format
+msgid ""
+"Draw month items in their category color inside and calendar color for their b"
+"order"
+msgstr "Oylik elementlarni içida turkum rangi va çegarasi uşun taqvim rangi bilan çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: viewerapp/settings.kcfg:142
+#, kde-format
+msgid ""
+"Select the \"Calendar inside, category outside\" option if you would like to d"
+"raw calendar items in their associated calendar color, with the item's border "
+"drawn in the color of its category.  Please use the Colors and Fonts configura"
+"tion page for setting these colors."
+msgstr "Agar taqvim elementlarini tegişli taqvim rangida, element çegarasini esa uning turkumi rangida çizişni istasangiz, \"Içida taqvim, taşqarisida turkum\" parametrini tanlang.  Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: viewerapp/settings.kcfg:143
+#, kde-format
+msgid ""
+"Draw month items in their calendar color inside and category color for their b"
+"order"
+msgstr "Oylik elementlarni içida taqvim rangi va çegarasi uşun turkum rangi bilan çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Month View)
+#: viewerapp/settings.kcfg:147
+#, kde-format
+msgid ""
+"Select the \"Only category\" option if you would like to draw calendar items ("
+"both inside and border) in the color of their associated category.  Please use"
+" the Colors and Fonts configuration page for setting these colors."
+msgstr "Agar taqvim elementlarini (ham içki qismi, ham çegarasini) tegişli turkum rangida çizişni istasangiz, \"Faqat turkum\" parametrini tanlang.  Uşbu ranglarni belgilaş uşun Ranglar va şriftlar moslamasi sahifasidan foydalaning."
+
+#. i18n: ectx: tooltip, entry, group (Month View)
+#: viewerapp/settings.kcfg:148
+#, kde-format
+msgid "Draw month items using their category color for the inside and border"
+msgstr "Içki qismi va çegarasi uşun turkum rangidan foydalanib oylik elementlarni çiziş"
+
+#. i18n: ectx: whatsthis, entry, group (Todo View)
+#: viewerapp/settings.kcfg:168
+#, kde-format
+msgid ""
+"Check this box to use the full KOrganizer window when displaying the to-do lis"
+"t view. If this box is checked, you will gain some space for the to-do list vi"
+"ew, but other widgets, such as the date navigator, the to-do details and the c"
+"alendars list, will not be displayed."
+msgstr "Vazifalar röyxati körinişini körsatişda töliq KOrganizer oynasidan foydalaniş uşun uşbu katakçani belgilang. Agar uşbu katakça belgilangan bölsa, vazifalar röyxati körinişi uşun köproq joy olasiz, ammo sana navigatori, vazifa tafsilotlari va taqvimlar röyxati kabi boşqa vidjetlar körsatilmaydi."
+
+#. i18n: ectx: label, entry, group (Colors)
+#: viewerapp/settings.kcfg:180
+#, kde-format
+msgid "Holiday color"
+msgstr "Bayram rangi"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: viewerapp/settings.kcfg:181
+#, kde-format
+msgid ""
+"Select the holiday color here. The holiday color will be used for the holiday "
+"name in the month view and the holiday number in the date navigator."
+msgstr "Bayram rangini şu yerda tanlang. Bayram rangi oylik körinişdagi bayram nomi va sana navigatoridagi bayram raqami uşun işlatiladi."
+
+#. i18n: ectx: label, entry (AgendaBgColor), group (Colors)
+#: viewerapp/settings.kcfg:185
+#, kde-format
+msgid "Agenda view background color"
+msgstr "Kun tartibi körinişi fon rangi"
+
+#. i18n: ectx: whatsthis, entry (AgendaBgColor), group (Colors)
+#: viewerapp/settings.kcfg:186
+#, kde-format
+msgid "Select the agenda view background color here."
+msgstr "Kun tartibi körinişi fon rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry, group (Colors)
+#: viewerapp/settings.kcfg:190
+#, kde-format
+msgid "Agenda view current-time line color"
+msgstr "Kun tartibi körinişi joriy vaqt çiziği rangi"
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: viewerapp/settings.kcfg:192
+#, kde-format
+msgid "Use this color for the Agenda View current-time (Marcus Bains) line"
+msgstr "Kun tartibi körinişi joriy vaqt (Marcus Bains) çiziği uşun uşbu rangdan foydalaning"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: viewerapp/settings.kcfg:198
+#, kde-format
+msgid "Select the working hours color for the agenda view here."
+msgstr "Kun tartibi körinişi uşun iş soatlari rangini şu yerda tanlang."
+
+#. i18n: ectx: label, entry, group (Colors)
+#: viewerapp/settings.kcfg:212
+#, kde-format
+msgid "\"No category\" color (for \"Only category\" drawing schemes)"
+msgstr "\"Turkumsiz\" rangi (\"Faqat turkum\" çiziş sxemalari uşun)"
+
+#. i18n: ectx: whatsthis, entry, group (Colors)
+#: viewerapp/settings.kcfg:213
+#, kde-format
+msgid ""
+"Select a color to use for the \"no category\" or \"unset category\" situation,"
+" when an item does not belong to any category. This color is used when drawing"
+" items in the agenda or month views using the \"Only category\" scheme."
+msgstr "Element heç qanday turkumga tegişli bölmağanda \"turkumsiz\" yoki \"belgilanmagan turkum\" holati uşun işlatiladigan rangni tanlang. Uşbu rang \"Faqat turkum\" sxemasidan foydalanib kun tartibi yoki oylik körinişlarda elementlarni çizişda işlatiladi."
+
+#. i18n: ectx: tooltip, entry, group (Colors)
+#: viewerapp/settings.kcfg:214
+#, kde-format
+msgid "Use this color when drawing items without a category"
+msgstr "Turkumsiz elementlarni çizişda uşbu rangdan foydalaning"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: viewerapp/settings.kcfg:222
+#, kde-format
+msgid ""
+"Press this button to configure the time bar font. The time bar is the widget t"
+"hat shows the hours in the agenda view. This button will open the \"Select Fon"
+"t\" dialog, allowing you to choose the hour font for the time bar."
+msgstr "Vaqt paneli şriftini moslaş uşun uşbu tugmani bosing. Vaqt paneli kun tartibi körinişida soatlarni körsatadigan vidjetdir. Uşbu tugma vaqt paneli uşun soat şriftini tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: viewerapp/settings.kcfg:225
+#, kde-format
+msgid "Month view"
+msgstr "Oylik köriniş"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: viewerapp/settings.kcfg:226
+#, kde-format
+msgid ""
+"Press this button to configure the month view font. This button will open the "
+"\"Select Font\" dialog, allowing you to choose the font for the items in the m"
+"onth view."
+msgstr "Oylik köriniş şriftini moslaş uşun uşbu tugmani bosing. Uşbu tugma oylik körinişdagi elementlar uşun şriftni tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: viewerapp/settings.kcfg:229
+#, kde-format
+msgid "Agenda view"
+msgstr "Kun tartibi körinişi"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: viewerapp/settings.kcfg:230
+#, kde-format
+msgid ""
+"Press this button to configure the agenda view font. This button will open the"
+" \"Select Font\" dialog, allowing you to choose the font for the events in the"
+" agenda view."
+msgstr "Kun tartibi körinişi şriftini moslaş uşun uşbu tugmani bosing. Uşbu tugma kun tartibi körinişidagi tadbirlar uşun şriftni tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Fonts)
+#: viewerapp/settings.kcfg:233
+#, kde-format
+msgid "Current-time line"
+msgstr "Joriy vaqt çiziği"
+
+#. i18n: ectx: whatsthis, entry, group (Fonts)
+#: viewerapp/settings.kcfg:234
+#, kde-format
+msgid ""
+"Press this button to configure the current-time line font. This button will op"
+"en the \"Select Font\" dialog, allowing you to choose the font for the current"
+"-time line in the agenda view."
+msgstr "Joriy vaqt çiziği şriftini moslaş uşun uşbu tugmani bosing. Uşbu tugma kun tartibi körinişidagi joriy vaqt çiziği uşun şriftni tanlaş imkonini beruvçi \"Şriftni tanlaş\" oynasini oçadi."
+
+#. i18n: ectx: label, entry, group (Group Scheduling)
+#: viewerapp/settings.kcfg:240
+#, kde-format
+msgid "Use Groupware communication"
+msgstr "Guruhli işlaş aloqasidan foydalaniş"
+
+#. i18n: ectx: whatsthis, entry, group (Group Scheduling)
+#: viewerapp/settings.kcfg:241
+#, kde-format
+msgid ""
+"Check this box to enable automatic generation of mails when creating, updating"
+" or deleting events (or to-dos) involving other attendees. You should check th"
+"is box if you want to use the groupware functionality (e.g. Configuring Kontac"
+"t as a KDE Kolab client)."
+msgstr "Boşqa qatnaşçilar iştirokidagi tadbirlarni (yoki vazifalarni) yaratiş, yangilaş yoki öçirişda avtomatik ravişda xatlarni yaratişni yoqiş uşun uşbu katakçani belgilang. Agar guruhli işlaş funksiyasidan foydalanmoqçi bölsangiz (masalan, Kontact'ni KDE Kolab mijozi sifatida sozlaş), uşbu katakçani belgilaşingiz kerak."
+
+#: whatsnext/whatsnextview.cpp:64
+#, kde-format
+msgid "To-dos:"
+msgstr "Vazifalar:"
+
+#: whatsnext/whatsnextview.cpp:80
+#, kde-format
+msgid "What's Next?"
+msgstr "Keyingi nima?"
+
+#: whatsnext/whatsnextview.cpp:87 whatsnext/whatsnextview.cpp:274
+#: whatsnext/whatsnextview.cpp:286
+#, kde-format
+msgctxt "date from - to"
+msgid "%1 - %2"
+msgstr "%1 - %2"
+
+#: whatsnext/whatsnextview.cpp:104
+#, kde-format
+msgid "Events:"
+msgstr "Tadbirlar:"
+
+#: whatsnext/whatsnextview.cpp:196 whatsnext/whatsnextview.cpp:220
+#, kde-format
+msgid "Events and to-dos that need a reply:"
+msgstr "Javob talab qiladigan tadbirlar va vazifalar:"
+
+#: whatsnext/whatsnextview.cpp:300
+#, kde-format
+msgctxt "date, from - to"
+msgid "%1, %2 - %3"
+msgstr "%1, %2 - %3"
+
+#: whatsnext/whatsnextview.cpp:334
+#, kde-format
+msgctxt "to-do due date"
+msgid "  (Due: %1)"
+msgstr "   (Muddat: %1)"

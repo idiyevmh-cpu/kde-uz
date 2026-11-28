@@ -1,0 +1,62 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: krdc._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-24 00:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: rdp/krdc_rdp.json
+msgctxt "Name"
+msgid "RDP"
+msgstr "RDP"
+
+#: spice/krdc_spice.json
+msgctxt "Name"
+msgid "SPICE"
+msgstr "SPICE"
+
+#: test/krdc_test.json
+msgctxt "Name"
+msgid "Test"
+msgstr "Sinov"
+
+#: vnc/krdc_vnc.json
+msgctxt "Name"
+msgid "VNC"
+msgstr "VNC"
+
+#: rdp/krdc_rdp.json
+msgctxt "Description"
+msgid "Allows managing RDP sessions through KRDC"
+msgstr "KRDC orqali RDP seanslarini boşqariş imkonini beradi"
+
+#: spice/krdc_spice.json
+msgctxt "Description"
+msgid "Allows managing SPICE sessions through KRDC"
+msgstr "KRDC orqali SPICE seanslarini boşqariş imkonini beradi"
+
+#: test/krdc_test.json
+msgctxt "Description"
+msgid "Testplugin for KRDC development"
+msgstr "KRDC işlab çiqiş uçun sinov plagini"
+
+#: vnc/krdc_vnc.json
+msgctxt "Description"
+msgid "Allows managing VNC sessions through KRDC"
+msgstr "KRDC orqali VNC seanslarini boşqariş imkonini beradi"
+
+#: rdp/krdc_rdp.json test/krdc_test.json vnc/krdc_vnc.json
+msgctxt "Authors Name"
+msgid "Urs Wolfer"
+msgstr "Urs Wolfer"

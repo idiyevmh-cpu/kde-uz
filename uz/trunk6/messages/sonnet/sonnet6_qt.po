@@ -1,0 +1,479 @@
+# translation of kdelibs4.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# translation of kdelibs4.po to
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: sonnet6_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: core/loader.cpp:177
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "40"
+msgstr "40"
+
+#: core/loader.cpp:178
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "60"
+msgstr "60"
+
+#: core/loader.cpp:179
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "80"
+msgstr "80"
+
+#: core/loader.cpp:180
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "-ise suffixes"
+msgstr "-ise qöşimçalari"
+
+#: core/loader.cpp:181
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "-ize suffixes"
+msgstr "-ize qöşimçalari"
+
+#: core/loader.cpp:182
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "-ise suffixes and with accents"
+msgstr "-ise qöşimçalari va urğu belgilari bilan"
+
+#: core/loader.cpp:183
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "-ise suffixes and without accents"
+msgstr "-ise qöşimçalari va urğu belgilarisiz"
+
+#: core/loader.cpp:184
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "-ize suffixes and with accents"
+msgstr "-ize qöşimçalari va urğu belgilari bilan"
+
+#: core/loader.cpp:185
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "-ize suffixes and without accents"
+msgstr "-ize qöşimçalari va urğu belgilarisiz"
+
+#: core/loader.cpp:186
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "large"
+msgstr "katta"
+
+#: core/loader.cpp:187
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "medium"
+msgstr "örtaça"
+
+#: core/loader.cpp:188
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "small"
+msgstr "kiçik"
+
+#: core/loader.cpp:189
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "variant 0"
+msgstr "0-variant"
+
+#: core/loader.cpp:190
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "variant 1"
+msgstr "1-variant"
+
+#: core/loader.cpp:191
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "variant 2"
+msgstr "2-variant"
+
+#: core/loader.cpp:192
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "without accents"
+msgstr "urğu belgilarisiz"
+
+#: core/loader.cpp:193
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "with accents"
+msgstr "urğu belgilari bilan"
+
+#: core/loader.cpp:194
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "with ye, modern russian"
+msgstr "ye bilan, zamonaviy rusça"
+
+#: core/loader.cpp:195
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "with yeyo, modern and old russian"
+msgstr "ye va yo bilan, zamonaviy va eski rusça"
+
+#: core/loader.cpp:196
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "with yo, old russian"
+msgstr "yo bilan, eski rusça"
+
+#: core/loader.cpp:197
+msgctxt "Sonnet::Loader|dictionary variant"
+msgid "extended"
+msgstr "kengaytirilgan"
+
+#: core/loader.cpp:231
+#, qt-format
+msgctxt "Sonnet::Loader|dictionary name; %1 = language name, %2 = country name and %3 = language variant name"
+msgid "%1 (%2) [%3]"
+msgstr "%1 (%2) [%3]"
+
+#: core/loader.cpp:234
+#, qt-format
+msgctxt "Sonnet::Loader|dictionary name; %1 = language name, %2 = country name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: quick/spellcheckhighlighter.cpp:263 quick/spellcheckhighlighter.cpp:287
+msgctxt "SpellcheckHighlighter|"
+msgid "As-you-type spell checking enabled."
+msgstr "Yozayotganda imloni tekşiriş yoqildi."
+
+#: quick/spellcheckhighlighter.cpp:267
+msgctxt "SpellcheckHighlighter|"
+msgid "Too many misspelled words. As-you-type spell checking disabled."
+msgstr "Xato yozilgan sözlar juda köp. Yozayotganda imloni tekşiriş öçirildi."
+
+#: quick/spellcheckhighlighter.cpp:289
+msgctxt "SpellcheckHighlighter|"
+msgid "As-you-type spell checking disabled."
+msgstr "Yozayotganda imloni tekşiriş öçirildi."
+
+#: ui/configdialog.cpp:40
+msgctxt "Sonnet::ConfigDialog|"
+msgid "Spell Checking Configuration"
+msgstr "Imlo tekşiruvi konfiguratsiyasi"
+
+#: ui/configui.ui:25
+msgctxt "SonnetConfigUI|"
+msgid "No backend like hunspell/aspell/myspell installed"
+msgstr "hunspell/aspell/myspell kabi tizim örnatilmagan"
+
+#: ui/configui.ui:35
+msgctxt "SonnetConfigUI|"
+msgid "Default language:"
+msgstr "Standart til:"
+
+#: ui/configui.ui:55
+msgctxt "SonnetConfigUI|"
+msgid "Preferred Languages"
+msgstr "Afzal körilgan tillar"
+
+#: ui/configui.ui:79
+msgctxt "SonnetConfigUI|"
+msgid "Choose your preferred languages"
+msgstr "Afzal körilgan tillaringizni tanlang"
+
+#: ui/configui.ui:89
+msgctxt "SonnetConfigUI|"
+msgid "Options"
+msgstr "Parametrlar"
+
+#: ui/configui.ui:113
+msgctxt "SonnetConfigUI|"
+msgid "Enable autodetection of &language"
+msgstr "Tilni &avtomatik aniqlaşni yoqiş"
+
+#: ui/configui.ui:120
+msgctxt "SonnetConfigUI|"
+msgid "Enable &background spellchecking"
+msgstr "&Fonda imloni tekşirişni yoqiş"
+
+#: ui/configui.ui:127
+msgctxt "SonnetConfigUI|"
+msgid "&Automatic spell checking enabled by default"
+msgstr "&Avtomatik imlo tekşiruvi standart sifatida yoqilgan"
+
+#: ui/configui.ui:134
+msgctxt "SonnetConfigUI|"
+msgid "Skip all &uppercase words"
+msgstr "Barça &katta harfli sözlarni ötkazib yuboriş"
+
+#: ui/configui.ui:141
+msgctxt "SonnetConfigUI|"
+msgid "S&kip run-together words"
+msgstr "&Qöşib yozilgan sözlarni ötkazib yuboriş"
+
+#: ui/configui.ui:151
+msgctxt "SonnetConfigUI|"
+msgid "Ignored Words"
+msgstr "Eʼtiborsiz qoldirilgan sözlar"
+
+#: ui/configui.ui:183
+msgctxt "SonnetConfigUI|"
+msgid "&Add"
+msgstr "&Qöşiş"
+
+#: ui/configui.ui:195
+msgctxt "SonnetConfigUI|"
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#: ui/dialog.cpp:84 ui/dialog.cpp:193 ui/dialog.cpp:398
+msgctxt "Sonnet::Dialog|@title:window"
+msgid "Check Spelling"
+msgstr "Imloni tekşiriş"
+
+#: ui/dialog.cpp:192
+msgctxt "Sonnet::Dialog|@info:progress"
+msgid "Spell checking in progress…"
+msgstr "Imlo tekşirilmoqda…"
+
+#: ui/dialog.cpp:213
+msgctxt "Sonnet::Dialog|"
+msgid "Spell check stopped."
+msgstr "Imlo tekşiruvi töxtatildi."
+
+#: ui/dialog.cpp:223
+msgctxt "Sonnet::Dialog|"
+msgid "Spell check canceled."
+msgstr "Imlo tekşiruvi bekor qilindi."
+
+#: ui/dialog.cpp:395 ui/dialog.cpp:398
+msgctxt "Sonnet::Dialog|"
+msgid "Spell check complete."
+msgstr "Imlo tekşiruvi yakunlandi."
+
+#: ui/highlighter.cpp:257 ui/highlighter.cpp:280
+msgctxt "Sonnet::Highlighter|"
+msgid "As-you-type spell checking enabled."
+msgstr "Yozayotganda imloni tekşiriş yoqildi."
+
+#: ui/highlighter.cpp:261
+msgctxt "Sonnet::Highlighter|"
+msgid "Too many misspelled words. As-you-type spell checking disabled."
+msgstr "Xato yozilgan sözlar juda köp. Yozayotganda imloni tekşiriş öçirildi."
+
+#: ui/highlighter.cpp:282
+msgctxt "Sonnet::Highlighter|"
+msgid "As-you-type spell checking disabled."
+msgstr "Yozayotganda imloni tekşiriş öçirildi."
+
+#: ui/sonnetui.ui:41 ui/sonnetui.ui:57
+msgctxt "SonnetUi|"
+msgid ""
+"<qt><p>This word was considered to be an \"unknown word\" because it does not match any entry in the dictionary currently in use. It may also be a word in a foreign language.</p>\n"
+"<p>If the word is not misspelled, you may add it to the dictionary by clicking <b>Add to Dictionary</b>. If you do not want to add the unknown word to the dictionary, but you want to leave it unchanged, click <b>Ignore</b> or <b>Ignore All</b>.</p>\n"
+"<p>However, if the word is misspelled, you can try to find the correct replacement in the list below. If you cannot find a replacement there, you may type it in the text box below, and click <b>Replace</b> or <b>Replace All</b>.</p>\n"
+"</qt>"
+msgstr ""
+"<qt><p>Uşbu söz \"nomaʼlum söz\" deb hisoblandi, çunki u hozirgi luğatdagi birorta ham yozuvga mos kelmaydi. U çet tilidagi söz ham bölişi mumkin.</p>\n"
+"<p>Agar söz xato yozilmagan bölsa, <b>Luğatga qöşiş</b> tugmasini bosib uni luğatga qöşişingiz mumkin. Agar nomaʼlum sözni luğatga qöşmasdan, özgarişsiz qoldirmoqçi bölsangiz, <b>Eʼtiborsiz qoldiriş</b> yoki <b>Barçasini eʼtiborsiz qoldiriş</b> tugmasini bosing.</p>\n"
+"<p>Biroq agar söz xato yozilgan bölsa, quyidagi röyxatdan töğri almaştirişni topişga harakat qilişingiz mumkin. Agar u yerda mos variant topilmasa, quyidagi matn maydoniga töğri variantni kiritib, <b>Almaştiriş</b> yoki <b>Barçasini almaştiriş</b> tugmasini bosişingiz mumkin.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:47
+msgctxt "SonnetUi|"
+msgid "Unknown word:"
+msgstr "Nomaʼlum söz:"
+
+#: ui/sonnetui.ui:54
+msgctxt "SonnetUi|"
+msgid "Unknown word"
+msgstr "Nomaʼlum söz"
+
+#: ui/sonnetui.ui:63
+msgctxt "SonnetUi|"
+msgid "<b>misspelled</b>"
+msgstr "<b>xato yozilgan</b>"
+
+#: ui/sonnetui.ui:70 ui/sonnetui.ui:180
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>Select the language of the document you are proofing here.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Tekşirilayotgan hujjat tilini şu yerda tanlang.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:75
+msgctxt "SonnetUi|"
+msgid "&Language:"
+msgstr "&Til:"
+
+#: ui/sonnetui.ui:85
+msgctxt "SonnetUi|"
+msgid "Text excerpt showing the unknown word in its context."
+msgstr "Nomaʼlum sözni kontekstida körsatuvçi matn parçasi."
+
+#: ui/sonnetui.ui:88
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>Here you can see a text excerpt showing the unknown word in its context. If this information is not sufficient to choose the best replacement for the unknown word, you can click on the document you are proofing, read a larger part of the text and then return here to continue proofing.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Bu yerda nomaʼlum sözni kontekstida körsatuvçi matn parçasini körişingiz mumkin. Agar bu maʼlumot eng yaxşi almaştirişni tanlaş uçun yetarli bölmasa, tekşirilayotgan hujjatni bosib matnning kattaroq qismini öqişingiz va söngra tekşirişni davom ettiriş uçun şu yerga qaytişingiz mumkin.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:96
+msgctxt "SonnetUi|"
+msgid "... the <b>misspelled</b> word shown in context ..."
+msgstr "... kontekstda körsatilgan <b>xato yozilgan</b> söz ..."
+
+#: ui/sonnetui.ui:106
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>The unknown word was detected and considered unknown because it is not included in the dictionary.<br>\n"
+"Click here if you consider the unknown word not to be misspelled, and you want to avoid wrongly detecting it again in the future. If you want to let it remain as is, but not add it to the dictionary, then click <b>Ignore</b> or <b>Ignore All</b> instead.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Nomaʼlum söz aniqlandi va luğatga kiritilmagani sababli nomaʼlum deb topildi.<br>\n"
+"Agar nomaʼlum söz xato yozilmagan deb hisoblasangiz va kelajakda uni yana notöğri aniqlaşning oldini olmoqçi bölsangiz, şu yerni bosing. Agar uni şundayligiça qoldirib, luğatga qöşmoqçi bölmasangiz, buning örniga <b>Eʼtiborsiz qoldiriş</b> yoki <b>Barçasini eʼtiborsiz qoldiriş</b> tugmasini bosing.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:112
+msgctxt "SonnetUi|"
+msgid "<< Add to Dictionary"
+msgstr "<< Luğatga qöşiş"
+
+#: ui/sonnetui.ui:135
+msgctxt "SonnetUi|"
+msgid "Suggestion List"
+msgstr "Takliflar röyxati"
+
+#: ui/sonnetui.ui:138
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>If the unknown word is misspelled, you should check if the correction for it is available and if it is, click on it. If none of the words in this list is a good replacement you may type the correct word in the edit box above.</p>\n"
+"<p>To correct this word click <b>Replace</b> if you want to correct only this occurrence or <b>Replace All</b> if you want to correct all occurrences.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Agar nomaʼlum söz xato yozilgan bölsa, uning tuzatilgan varianti borligini tekşiring va agar bölsa, ustiga bosing. Agar uşbu röyxatdagi birorta söz mos kelmasa, yuqoridagi tahrirlaş maydoniga töğri sözni kiritişingiz mumkin.</p>\n"
+"<p>Uşbu sözni tuzatiş uçun faqat şu öçraşuvni tuzatmoqçi bölsangiz <b>Almaştiriş</b> tugmasini yoki barça uçraşuvlarni tuzatmoqçi bölsangiz <b>Barçasini almaştiriş</b> tugmasini bosing.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:151 ui/sonnetui.ui:167
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>If the unknown word is misspelled, you should type the correction for your misspelled word here or select it from the list below.</p>\n"
+"<p>You can then click <b>Replace</b> if you want to correct only this occurrence of the word or <b>Replace All</b> if you want to correct all occurrences.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Agar nomaʼlum söz xato yozilgan bölsa, xato sözning töğri şaklini şu yerga kiriting yoki quyidagi röyxatdan tanlang.</p>\n"
+"<p>Söngra faqat şu öçraşuvni tuzatiş uçun <b>Almaştiriş</b> tugmasini yoki barça uçraşuvlarni tuzatiş uçun <b>Barçasini almaştiriş</b> tugmasini bosişingiz mumkin.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:157
+msgctxt "SonnetUi|"
+msgid "Replace &with:"
+msgstr "&Bilan almaştiriş:"
+
+#: ui/sonnetui.ui:177
+msgctxt "SonnetUi|"
+msgid "Language Selection"
+msgstr "Tilni tanlaş"
+
+#: ui/sonnetui.ui:206
+msgctxt "SonnetUi|"
+msgid "S&uggest"
+msgstr "&Taklif qiliş"
+
+#: ui/sonnetui.ui:213
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>Click here to replace this occurrence of the unknown text with the text in the edit box above (to the left).</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Nomaʼlum matnning uşbu uçraşuvini yuqoridagi (çapdagi) tahrirlaş maydonidagi matn bilan almaştiriş uçun şu yerni bosing.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:218
+msgctxt "SonnetUi|"
+msgid "&Replace"
+msgstr "&Almaştiriş"
+
+#: ui/sonnetui.ui:225
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>Click here to replace all occurrences of the unknown text with the text in the edit box above (to the left).</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Nomaʼlum matnning barça uçraşuvlarini yuqoridagi (çapdagi) tahrirlaş maydonidagi matn bilan almaştiriş uçun şu yerni bosing.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:230
+msgctxt "SonnetUi|"
+msgid "R&eplace All"
+msgstr "Barçasini &almaştiriş"
+
+#: ui/sonnetui.ui:237
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>Click here to let this occurrence of the unknown word remain as is.</p>\n"
+"<p>This action is useful when the word is a name, an acronym, a foreign word or any other unknown word that you want to use but not add to the dictionary.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Nomaʼlum sözning uşbu uçraşuvini özgarişsiz qoldiriş uçun şu yerni bosing.</p>\n"
+"<p>Bu amal söz ism, qisqartma, çet söz yoki siz işlatmoqçi bölgan, ammo luğatga qöşmoqçi bölmagan boşqa nomaʼlum söz bölganida foydali.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:243
+msgctxt "SonnetUi|"
+msgid "&Ignore"
+msgstr "&Eʼtiborsiz qoldiriş"
+
+#: ui/sonnetui.ui:250 ui/sonnetui.ui:263
+msgctxt "SonnetUi|"
+msgid ""
+"<qt>\n"
+"<p>Click here to let all occurrences of the unknown word remain as they are.</p>\n"
+"<p>This action is useful when the word is a name, an acronym, a foreign word or any other unknown word that you want to use but not add to the dictionary.</p>\n"
+"</qt>"
+msgstr ""
+"<qt>\n"
+"<p>Nomaʼlum sözning barça uçraşuvlarini özgarişsiz qoldiriş uçun şu yerni bosing.</p>\n"
+"<p>Bu amal söz ism, qisqartma, çet söz yoki siz işlatmoqçi bölgan, ammo luğatga qöşmoqçi bölmagan boşqa nomaʼlum söz bölganida foydali.</p>\n"
+"</qt>"
+
+#: ui/sonnetui.ui:256
+msgctxt "SonnetUi|"
+msgid "I&gnore All"
+msgstr "Barçasini &eʼtiborsiz qoldiriş"
+
+#: ui/sonnetui.ui:269
+msgctxt "SonnetUi|"
+msgid "Autocorrect"
+msgstr "Avtotuzatiş"
+
+#: ui/spellcheckdecorator.cpp:180
+#, qt-format
+msgctxt "Sonnet::SpellCheckDecorator|"
+msgid "No suggestions for %1"
+msgstr "%1 uçun takliflar yöq"
+
+#: ui/spellcheckdecorator.cpp:191
+msgctxt "Sonnet::SpellCheckDecorator|"
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: ui/spellcheckdecorator.cpp:192
+msgctxt "Sonnet::SpellCheckDecorator|"
+msgid "Add to Dictionary"
+msgstr "Luğatga qöşiş"

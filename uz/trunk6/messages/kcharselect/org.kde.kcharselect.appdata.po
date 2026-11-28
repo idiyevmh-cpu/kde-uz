@@ -1,0 +1,52 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kcharselect.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kcharselect.appdata.xml:9
+msgid "KCharSelect"
+msgstr "KCharSelect"
+
+#. (itstool) path: component/summary
+#: org.kde.kcharselect.appdata.xml:10
+msgid "Character Selector"
+msgstr "Belgilar tanlagiçi"
+
+#. (itstool) path: description/p
+#: org.kde.kcharselect.appdata.xml:12
+msgid "KCharSelect is a tool to select special characters from all installed fonts and copy them into the clipboard."
+msgstr "KCharSelect — örnatilgan barça şriftlardan maxsus belgilarni tanlaş va ularni vaqtinça xotiraga nusxalaş vositasi."
+
+#. (itstool) path: description/p
+#: org.kde.kcharselect.appdata.xml:15
+msgid "You can browse characters by their category or quickly find a certain character by searching for its name."
+msgstr "Belgilarni toifasi böyiça körişingiz yoki nomi böyiça qidiriş orqali maʼlum bir belgini tezda topişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.kcharselect.appdata.xml:18
+msgid "KCharSelect displays various information about the selected character. This includes not only the Unicode character name, but also aliases, general notes and cross references to similar characters."
+msgstr "KCharSelect tanlangan belgi haqida turli maʼlumotlarni körsatadi. Bunga nafaqat Unicode belgi nomi, balki taxalluslar, umumiy izohlar va öxşaş belgilarga havolalar ham kiradi."
+
+#. (itstool) path: description/p
+#: org.kde.kcharselect.appdata.xml:21
+msgid "For technical use, different representations of the character are shown."
+msgstr "Texnik foydalaniş uçun belgining turli körinişlari körsatiladi."
+
+#. (itstool) path: description/p
+#: org.kde.kcharselect.appdata.xml:24
+msgid "KCharSelect also contains Unihan data for East Asian characters to display English definitions and different pronunciations."
+msgstr "KCharSelect şuningdek Şarqiy Osiyo belgilari uçun inglizça taʼriflar va turli talaffuzlarni körsatiş maqsadida Unihan maʼlumotlarini ham öz içiga oladi."

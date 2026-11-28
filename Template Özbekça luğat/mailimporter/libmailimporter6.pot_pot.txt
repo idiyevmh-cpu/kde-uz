@@ -1,0 +1,129 @@
+Source text - Tarjima text
+Import Balsa Local Mails and Folder Structure - Balsa mahalliy xatlari va jild tuzilmasini import qiliş
+<p><b>Balsa import filter</b></p><p>Select the base directory of your local Balsa mailfolder (usually ~/mail/).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Balsa-Import".</p> - <p><b>Balsa import filtri</b></p><p>Mahalliy Balsa poçta jildining asosiy katalogini tanlang (odatda ~/mail/).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Balsa-Import» ostida saqlanadi.</p>
+Balsa - Balsa
+No directory selected. - Katalog tanlanmagan.
+No files found for import. - Import qiliş uçun fayllar topilmadi.
+Finished importing emails from %1 - %1 dan e-poçtalarni import qiliş yakunlandi
+1 duplicate message not imported - 1 ta takroriy xabar import qilinmadi
+Finished import, canceled by user. - Import yakunlandi, foydalanuvçi tomonidan bekor qilindi.
+Evolution-Import - Evolution-Import
+Import folder %1... - %1 jildi import qilinmoqda...
+Could not import %1 - %1 ni import qilib bölmadi
+Import Claws-mail Maildirs and Folder Structure - Claws-mail Maildir lari va jild tuzilmasini import qiliş
+<p><b>Claws-mail import filter</b></p><p>Select the base directory of the Claws-mail mailfolder you want to import (usually: ~/Mail ).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "ClawsMail-Import" in your local folder.</p><p>This filter also recreates the status of message, e.g. new or forwarded.</p> - <p><b>Claws-mail import filtri</b></p><p>Import qilmoqçi bölgan Claws-mail poçta jildining asosiy katalogini tanlang (odatda: ~/Mail ).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy jildingizdagi «ClawsMail-Import» ostida saqlanadi.</p><p>Uşbu filtr xabar holatini ham qayta yaratadi, masalan, yangi yoki yuborilgan.</p>
+ClawsMail - ClawsMail
+ClawsMail-Import - ClawsMail-Import
+Import Evolution 1.x Local Mails and Folder Structure - Evolution 1.x mahalliy xatlari va jild tuzilmasini import qiliş
+Simon MARTIN<br /><br />( Filter accelerated by Danny Kukawka ) - Simon MARTIN<br /><br />( Filtr Danny Kukawka tomonidan tezlaştirilgan )
+<p><b>Evolution 1.x import filter</b></p><p>Select the base directory of Evolution's mails (usually ~/evolution/local).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Evolution-Import".</p> - <p><b>Evolution 1.x import filtri</b></p><p>Evolution xatlarining asosiy katalogini tanlang (odatda ~/evolution/local).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Evolution-Import» ostida saqlanadi.</p>
+Evolution - Evolution
+Unable to open %1, skipping - %1 ni oçib bölmadi, ötkazib yuborilmoqda
+Importing emails from %1... - %1 dan e-poçtalar import qilinmoqda...
+Unable to create temporary file. - Vaqtinçalık fayl yaratib bölmadi.
+Import Evolution 2.x Local Mails and Folder Structure - Evolution 2.x mahalliy xatlari va jild tuzilmasini import qiliş
+<p><b>Evolution 2.x import filter</b></p><p>Select the base directory of your local Evolution mailfolder (usually ~/.evolution/mail/local/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Evolution-Import".</p> - <p><b>Evolution 2.x import filtri</b></p><p>Mahalliy Evolution poçta jildining asosiy katalogini tanlang (odatda ~/.evolution/mail/local/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Evolution-Import» ostida saqlanadi.</p>
+Evolution (v2) - Evolution (v2)
+Start import file %1... - %1 faylini import qiliş boşlanmoqda...
+Import Evolution 3.x Local Mails and Folder Structure - Evolution 3.x mahalliy xatlari va jild tuzilmasini import qiliş
+<p><b>Evolution 3.x import filter</b></p><p>Select the base directory of your local Evolution mailfolder (usually ~/.local/share/evolution/mail/local/).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Evolution-Import".</p> - <p><b>Evolution 3.x import filtri</b></p><p>Mahalliy Evolution poçta jildining asosiy katalogini tanlang (odatda ~/.local/share/evolution/mail/local/).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Evolution-Import» ostida saqlanadi.</p>
+Evolution (v3) - Evolution (v3)
+Import Icedove Mails and Folder Structure - Icedove xatlari va jild tuzilmasini import qiliş
+<p><b>Icedove import filter</b></p><p>Select your base Icedove mailfolder (usually ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example, a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Icedove-Import".</p> - <p><b>Icedove import filtri</b></p><p>Asosiy Icedove poçta jildingizni tanlang (odatda ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Icedove-Import» ostida saqlanadi.</p>
+Icedove - Icedove
+Import KMail Maildirs and Folder Structure - KMail Maildir lari va jild tuzilmasini import qiliş
+<p><b>KMail import filter</b></p><p>Select the base directory of the KMail mailfolder you want to import.</p><p><b>Note:</b> Never select your current local KMail maildir (usually ~/Mail or ~/.kde/share/apps/kmail/mail ): in this case, ImportWizard may become stuck in a continuous loop. </p><p>This filter does not import KMail mailfolders with mbox files.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "KMail-Import" in your local folder.</p> - <p><b>KMail import filtri</b></p><p>Import qilmoqçi bölgan KMail poçta jildining asosiy katalogini tanlang.</p><p><b>Eslatma:</b> Heç qaçon joriy mahalliy KMail maildir ini (odatda ~/Mail yoki ~/.kde/share/apps/kmail/mail ) tanlamang: bunday holda ImportWizard uzluksiz siklga tuşib qolişi mumkin. </p><p>Uşbu filtr mbox faylli KMail poçta jildlarini import qilmaydi.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy jildingizdagi «KMail-Import» ostida saqlanadi.</p>
+Could not import %1, duplicated message - %1 ni import qilib bölmadi, takroriy xabar
+Import KMail Archive File - KMail arxiv faylini import qiliş
+<p><b>KMail Archive File Import Filter</b></p><p>This filter will import archives files previously exported by KMail.</p><p>Archive files contain a complete folder subtree compressed into a single file.</p> - <p><b>KMail arxiv faylini import qiliş filtri</b></p><p>Uşbu filtr avval KMail tomonidan eksport qilingan arxiv fayllarini import qiladi.</p><p>Arxiv fayllari bitta faylga siqilgan töliq jild daraxtini öz içiga oladi.</p>
+Importing folder '%1'... - «%1» jildi import qilinmoqda...
+Unexpected subfolder %1 in folder %2. - %2 jildida kutilmagan %1 quyi jildi.
+No subfolder named 'cur' in folder %1. - %1 jildida «cur» nomli quyi jild yöq.
+Unexpected subdirectory named '%1'. - «%1» nomli kutilmagan quyi katalog.
+Select KMail Archive File to Import - Import qiliş uçun KMail arxiv faylini tanlang
+KMail Archive Files  - KMail arxiv fayllari 
+Please select an archive file that should be imported. - Iltimos, import qilinişi kerak bölgan arxiv faylini tanlang.
+No archive selected. - Arxiv tanlanmagan.
+The file '%1' does not appear to be a valid archive. - «%1» fayli yaroqli arxivga öxşamaydi.
+Unable to open archive file '%1' - «%1» arxiv faylini oçib bölmadi
+Counting files in archive... - Arxivdagi fayllar sanalmoqda...
+Importing the archive file '%1' into the folder '%2' succeeded. - «%1» arxiv faylini «%2» jildiga import qiliş muvaffaqiyatli yakunlandi.
+1 message was imported. - 1 ta xabar import qilindi.
+Importing the archive failed. - Arxivni import qiliş amalga oşmadi.
+Import Lotus Notes Emails - Lotus Notes e-poçtalarini import qiliş
+<p><b>Lotus Notes Structured Text mail import filter</b></p><p>This filter will import Structure Text files from an exported Lotus Notes email client into KMail. Use this filter if you want to import mails from Lotus or other mailers that use Lotus Notes' Structured Text format.</p><p><b>Note:</b> Since it is possible to recreate the folder structure, the imported messages will be stored in subfolders named by the files they came from under: "LNotes-Import" in your local folder.</p> - <p><b>Lotus Notes Tuzilgan Matn poçta import filtri</b></p><p>Uşbu filtr eksport qilingan Lotus Notes e-poçta mijozidan Structure Text fayllarini KMail ga import qiladi. Agar Lotus yoki Lotus Notes ning Structured Text formatidan foydalanadigan boşqa poçta dasturlaridan xatlarni import qilmoqçi bölsangiz, uşbu filtrdan foydalaning.</p><p><b>Eslatma:</b> Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, import qilingan xabarlar mahalliy jildingizdagi «LNotes-Import» ostida ular kelgan fayllar nomi bilan atalgan quyi jildlarda saqlanadi.</p>
+All Files (*) - Barça fayllar (*)
+No files selected. - Fayllar tanlanmagan.
+Importing emails from %1 - %1 dan e-poçtalar import qilinmoqda
+LNotes-Import - LNotes-Import
+Message %1 - %1-xabar
+Import From OS X Mail - OS X Mail dan import qiliş
+Chris Howells<br /><br />Filter accelerated by Danny Kukawka ) - Chris Howells<br /><br />Filtr Danny Kukawka tomonidan tezlaştirilgan )
+<p><b>OS X Mail Import Filter</b></p><p>This filter imports e-mails from the Mail client in Apple Mac OS X.</p> - <p><b>OS X Mail import filtri</b></p><p>Uşbu filtr Apple Mac OS X dagi Mail mijozidan e-poçtalarni import qiladi.</p>
+1 duplicate message not imported to folder %2 in KMail - 1 ta takroriy xabar KMail dagi %2 jildiga import qilinmadi
+Import mailman gzip Files - mailman gzip fayllarini import qiliş
+<p><b>mailman gzip import filter</b></p><p>This filter will import mailman gzipped files into KMail.</p><p><b>Note:</b> Emails will be imported into folders named after the file they came from, prefixed with MAILMAN-</p> - <p><b>mailman gzip import filtri</b></p><p>Uşbu filtr mailman gzip fayllarini KMail ga import qiladi.</p><p><b>Eslatma:</b> E-poçtalar ular kelgan fayl nomi bilan atalgan, MAILMAN- prefiksli jildlarga import qilinadi</p>
+gzip Files - gzip fayllari
+Unable to open archive file '%1', skipping - «%1» arxiv faylini oçib bölmadi, ötkazib yuborilmoqda
+Import mbox Files (UNIX, Evolution) - mbox fayllarini import qiliş (UNIX, Evolution)
+Laurence Anderson <p>( Filter accelerated by Danny Kukawka )</p> - Laurence Anderson <p>( Filtr Danny Kukawka tomonidan tezlaştirilgan )</p>
+<p><b>mbox import filter</b></p><p>This filter will import mbox files into KMail. Use this filter if you want to import mails from Ximian Evolution or other mailers that use this traditional UNIX format.</p><p><b>Note:</b> Emails will be imported into folders named after the file they came from, prefixed with MBOX-</p> - <p><b>mbox import filtri</b></p><p>Uşbu filtr mbox fayllarini KMail ga import qiladi. Agar Ximian Evolution yoki uşbu anʼanaviy UNIX formatidan foydalanadigan boşqa poçta dasturlaridan xatlarni import qilmoqçi bölsangiz, uşbu filtrdan foydalaning.</p><p><b>Eslatma:</b> E-poçtalar ular kelgan fayl nomi bilan atalgan, MBOX- prefiksli jildlarga import qilinadi</p>
+mbox Files - mbox fayllari
+Import Outlook Express Emails - Outlook Express e-poçtalarini import qiliş
+Laurence Anderson <br>( Filter enhanced by Danny Kukawka )</p> - Laurence Anderson <br>( Filtr Danny Kukawka tomonidan takomillaştirilgan )</p>
+<p><b>Outlook Express 4/5/6 import filter</b></p><p>You will need to locate the folder where the mailbox has been stored by searching for .dbx or .mbx files under <ul><li><i>C:\\Windows\\Application Data</i> in Windows 9x</li><li><i>Documents and Settings</i> in Windows 2000 or later</li></ul></p><p><b>Note:</b> Since it is possible to recreate the folder structure, the folders from Outlook Express 5 and 6 will be stored under: "OE-Import" in your local folder.</p> - <p><b>Outlook Express 4/5/6 import filtri</b></p><p>Quyidagi joylardan .dbx yoki .mbx fayllarini qidiriş orqali poçta qutisi saqlangan jildni topişingiz kerak böladi: <ul><li>Windows 9x da <i>C:\\Windows\\Application Data</i></li><li>Windows 2000 yoki undan keyingi versiyalarda <i>Documents and Settings</i></li></ul></p><p><b>Eslatma:</b> Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, Outlook Express 5 va 6 jildlari mahalliy jildingizdagi «OE-Import» ostida saqlanadi.</p>
+No Outlook Express mailboxes found in directory %1. - %1 katalogida Outlook Express poçta qutilari topilmadi.
+Import folder structure... - Jild tuzilmasi import qilinmoqda...
+Finished importing Outlook Express emails - Outlook Express e-poçtalarini import qiliş yakunlandi
+Unable to open mailbox %1 - %1 poçta qutisini oçib bölmadi
+Importing OE4 Mailbox %1 - OE4 poçta qutisi %1 import qilinmoqda
+Importing OE5+ Mailbox %1 - OE5+ poçta qutisi %1 import qilinmoqda
+Importing OE5+ Folder file %1 - OE5+ jild fayli %1 import qilinmoqda
+Import Opera Emails - Opera e-poçtalarini import qiliş
+<p><b>Opera email import filter</b></p><p>This filter will import mails from Opera mail folder. Use this filter if you want to import all mails within a account in the Opera maildir.</p><p>Select the directory of the account (usually ~/.opera/mail/store/account*).</p><p><b>Note:</b> Emails will be imported into a folder named after the account they came from, prefixed with OPERA-</p> - <p><b>Opera e-poçta import filtri</b></p><p>Uşbu filtr Opera poçta jildidan xatlarni import qiladi. Agar Opera maildir dagi hisob içidagi barça xatlarni import qilmoqçi bölsangiz, uşbu filtrdan foydalaning.</p><p>Hisob katalogini tanlang (odatda ~/.opera/mail/store/account*).</p><p><b>Eslatma:</b> E-poçtalar ular kelgan hisob nomi bilan atalgan, OPERA- prefiksli jildga import qilinadi</p>
+Opera - Opera
+Importing new mail files... - Yangi poçta fayllari import qilinmoqda...
+Counting files... - Fayllar sanalmoqda...
+Import Plain Text Emails - Oddiy matnli e-poçtalarni import qiliş
+<p>Select the directory containing the emails on your system. The emails are placed in a folder with the same name as the directory they were in, prefixed by PLAIN-</p><p>This filter will import all .msg, .eml and .txt emails.</p> - <p>Tizimingizdagi e-poçtalarni öz içiga olgan katalogni tanlang. E-poçtalar ular joylaşgan katalog bilan bir xil nomdagi, PLAIN- prefiksli jildga joylaştiriladi</p><p>Uşbu filtr barça .msg, .eml va .txt e-poçtalarini import qiladi.</p>
+Import Folders From Pegasus-Mail - Pegasus-Mail dan jildlarni import qiliş
+Holger Schurig <br>( rewritten by Danny Kukawka ) - Holger Schurig <br>( Danny Kukawka tomonidan qayta yozilgan )
+<p>Select the Pegasus-Mail directory on your system (containing *.CNM, *.PMM and *.MBX files). On many systems this is stored in C:\\pmail\\mail or C:\\pmail\\mail\\admin</p><p><b>Note:</b> Since it is possible to recreate the folder structure, the folders will be stored under: "PegasusMail-Import".</p> - <p>Tizimingizdagi Pegasus-Mail katalogini tanlang (*.CNM, *.PMM va *.MBX fayllarini öz içiga oladi). Köplab tizimlarda bu C:\\pmail\\mail yoki C:\\pmail\\mail\\admin da saqlanadi</p><p><b>Eslatma:</b> Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «PegasusMail-Import» ostida saqlanadi.</p>
+Cannot parse the folder structure; continuing import without subfolder support. - Jild tuzilmasini tahlil qilib bölmadi; quyi jildlarni qöllab-quvvatlamasdan import davom ettirilmoqda.
+Importing new mail files ('.cnm')... - Yangi poçta fayllari («.cnm») import qilinmoqda...
+Importing mail folders ('.pmm')... - Poçta jildlari («.pmm») import qilinmoqda...
+Importing 'UNIX' mail folders ('.mbx')... - «UNIX» poçta jildlari («.mbx») import qilinmoqda...
+PegasusMail-Import - PegasusMail-Import
+Importing %1 - %1 import qilinmoqda
+Parsing the folder structure... - Jild tuzilmasi tahlil qilinmoqda...
+Import SeaMonkey Mails and Folder Structure - SeaMonkey xatlari va jild tuzilmasini import qiliş
+<p><b>SeaMonkey import filter</b></p><p>Select your base SeaMonkey mailfolder (usually ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example, a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "SeaMonkey-Import".</p> - <p><b>SeaMonkey import filtri</b></p><p>Asosiy SeaMonkey poçta jildingizni tanlang (odatda ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «SeaMonkey-Import» ostida saqlanadi.</p>
+Import Sylpheed Maildirs and Folder Structure - Sylpheed Maildir lari va jild tuzilmasini import qiliş
+<p><b>Sylpheed import filter</b></p><p>Select the base directory of the Sylpheed mailfolder you want to import (usually: ~/Mail ).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Sylpheed-Import" in your local folder.</p><p>This filter also recreates the status of message, e.g. new or forwarded.</p> - <p><b>Sylpheed import filtri</b></p><p>Import qilmoqçi bölgan Sylpheed poçta jildining asosiy katalogini tanlang (odatda: ~/Mail ).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy jildingizdagi «Sylpheed-Import» ostida saqlanadi.</p><p>Uşbu filtr xabar holatini ham qayta yaratadi, masalan, yangi yoki yuborilgan.</p>
+Sylpheed - Sylpheed
+Sylpheed-Import - Sylpheed-Import
+Import The Bat! Mails and Folder Structure - The Bat! xatlari va jild tuzilmasini import qiliş
+<p><b>The Bat! import filter</b></p><p>Select the base directory of the 'The Bat!' local mailfolder you want to import.</p><p><b>Note:</b> This filter imports the *.tbb-files from 'The Bat!' local folder, e.g. from POP accounts, and not from IMAP/DIMAP accounts.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "TheBat-Import" in your local account.</p> - <p><b>The Bat! import filtri</b></p><p>Import qilmoqçi bölgan «The Bat!» mahalliy poçta jildining asosiy katalogini tanlang.</p><p><b>Eslatma:</b> Uşbu filtr «The Bat!» mahalliy jildidan (masalan, POP hisoblaridan) *.tbb fayllarini import qiladi, IMAP/DIMAP hisoblaridan emas.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy hisobingizdagi «TheBat-Import» ostida saqlanadi.</p>
+TheBat-Import - TheBat-Import
+Import Thunderbird/Mozilla Local Mails and Folder Structure - Thunderbird/Mozilla mahalliy xatlari va jild tuzilmasini import qiliş
+<p><b>Thunderbird/Mozilla import filter</b></p><p>Select your base Thunderbird/Mozilla mailfolder (usually ~/.thunderbird/*.default/Mail/Local Folders/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example, a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: "Thunderbird-Import".</p> - <p><b>Thunderbird/Mozilla import filtri</b></p><p>Asosiy Thunderbird/Mozilla poçta jildingizni tanlang (odatda ~/.thunderbird/*.default/Mail/Local Folders/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Thunderbird-Import» ostida saqlanadi.</p>
+Thunderbird - Thunderbird
+Trojita - Trojita
+Geary - Geary
+Nylas - Nylas
+Select thunderbird profile - thunderbird profilini tanlaş
+ (default) -  (andoza)
+From: - Kimdan:
+To: - Kimga:
+Current: - Joriy:
+... - ...
+Total: - Jami:
+Select Profile: - Profilni tanlang:
+Error: failed to read temporary file at %1 - Xato: %1 dagi vaqtinçalık faylni öqib bölmadi
+<b>Warning:</b> Got a bad message folder, adding to root folder. - <b>Ogohlantiriş:</b> Yaroqsiz xabar jildi olindi, ildiz jildiga qöşilmoqda.
+<b>Warning:</b> Could not check that the folder already exists. Reason: %1 - <b>Ogohlantiriş:</b> Jild allaqaçon mavjudligini tekşirib bölmadi. Sabab: %1
+<b>Error:</b> Could not create folder. Reason: %1 - <b>Xato:</b> Jild yaratib bölmadi. Sabab: %1
+<b>Warning:</b> Could not fetch mail in folder %1. Reason: %2 You may have duplicate messages. - <b>Ogohlantiriş:</b> %1 jildidagi xatni olib bölmadi. Sabab: %2 Sizda takroriy xabarlar bölişi mumkin.
+<b>Warning:</b> Got an invalid message in folder %1. - <b>Ogohlantiriş:</b> %1 jildida yaroqsiz xabar olindi.
+<b>Error:</b> Could not add message to folder %1. Reason: %2 - <b>Xato:</b> %1 jildiga xabar qöşib bölmadi. Sabab: %2
+Unable to retrieve folder for folder path %1. - %1 jild yöli uçun jildni olib bölmadi.

@@ -1,0 +1,562 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevclazy\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-07 00:43+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: analyzer.cpp:30
+#, kde-format
+msgid "Clazy"
+msgstr "Clazy"
+
+#: checksdb.cpp:28
+#, kde-format
+msgctxt "@item level of checks"
+msgid "Level 0"
+msgstr "0-daraja"
+
+#: checksdb.cpp:29
+#, kde-format
+msgctxt "@item level of checks"
+msgid "Level 1"
+msgstr "1-bosqiç"
+
+#: checksdb.cpp:30
+#, kde-format
+msgctxt "@item level of checks"
+msgid "Level 2"
+msgstr "2-bosqiç"
+
+#: checksdb.cpp:31
+#, kde-format
+msgctxt "@item level of checks"
+msgid "Level 3"
+msgstr "3-daraja"
+
+#: checksdb.cpp:32
+#, kde-format
+msgctxt "@item level of checks"
+msgid "Manual Level"
+msgstr "Qölda tanlanadigan daraja"
+
+#: checksdb.cpp:37
+#, kde-format
+msgid "Very stable checks, 99.99% safe, mostly no false-positives, very desirable."
+msgstr "Juda barqaror tekşiruvlar, 99.99% xavfsiz, deyarli xato ogohlantirişlarsiz, juda tavsiya etiladi."
+
+#: checksdb.cpp:40
+#, kde-format
+msgid "The default level. Very similar to level 0, slightly more false-positives but very few."
+msgstr "Standart daraja. 0-darajaga juda öxşaş, xato ogohlantirişlar biroz köproq, lekin baribir juda kam."
+
+#: checksdb.cpp:43
+#, kde-format
+msgid "Also very few false-positives, but contains noisy checks which not everyone agree should be default."
+msgstr "Xato ogohlantirişlar ham juda kam, ammo hamma ham standart bölişiga qöşilmaydigan şovqinli tekşiruvlarni öz içiga oladi."
+
+#: checksdb.cpp:46
+#, kde-format
+msgid "Contains checks with high rate of false-positives."
+msgstr "Xato ogohlantirişlar uluşi yuqori bölgan tekşiruvlarni öz içiga oladi."
+
+#: checksdb.cpp:49
+#, kde-format
+msgid "Checks here need to be enabled explicitly, as they don't belong to any level. Checks here are very stable and have very few false-positives."
+msgstr "Bu yerdagi tekşiruvlar heç qanday darajaga kirmagani uçun ularni alohida yoqiş kerak. Ular juda barqaror va xato ogohlantirişlari juda kam."
+
+#: checksdb.cpp:54
+#, kde-format
+msgid "Unable to load Clazy checks information from '%1'. Please check your settings."
+msgstr "'%1' dan Clazy tekşiruvlari maʼlumotini yuklab bölmadi. Sozlamalaringizni tekşiring."
+
+#: config/checksetmanagewidget.cpp:89
+#, kde-format
+msgctxt "@title:window"
+msgid "Enter Name of New Check Set"
+msgstr "Yangi tekşiruv töplami nomini kiriting"
+
+#: config/checksetmanagewidget.cpp:95
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Name:"
+msgstr "Nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: config/checksetmanagewidget.ui:31
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Check set:"
+msgstr "Tekşiruv töplami:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, addCheckSetSelectionButton)
+#: config/checksetmanagewidget.ui:48
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add check set"
+msgstr "Tekşiruv töplamini qöşiş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, cloneCheckSetSelectionButton)
+#: config/checksetmanagewidget.ui:58
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Clone check set"
+msgstr "Tekşiruv töplamidan klon oliş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, removeCheckSetSelectionButton)
+#: config/checksetmanagewidget.ui:68
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove check set"
+msgstr "Tekşiruv töplamini olib taşlaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, setAsDefaultCheckSetSelectionButton)
+#: config/checksetmanagewidget.ui:78
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Set as default"
+msgstr "Standart sifatida belgilaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, editCheckSetSelectionNameButton)
+#: config/checksetmanagewidget.ui:88
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Edit name of check set"
+msgstr "Tekşiruv töplami nomini tahrirlaş"
+
+#: config/checksetselectioncombobox.cpp:26
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Custom"
+msgstr "Maxsus"
+
+#: config/checksetselectioncombobox.cpp:30
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Use default (currently: %1)"
+msgstr "Standartdan foydalaniş (hozir: %1)"
+
+#: config/checksetselectionlistmodel.cpp:64
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "%1 (default selection)"
+msgstr "%1 (standart tanlov)"
+
+#: config/checkswidget.cpp:37
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search checks..."
+msgstr "Tekşiruvlarni qidiriş..."
+
+#. i18n: ectx: property (text), widget (QPushButton, resetButton)
+#: config/checkswidget.ui:31
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset Checks"
+msgstr "Tekşiruvlarni tiklaş"
+
+#. i18n: ectx: property (text), widget (KMessageWidget, messageLabel)
+#: config/checkswidget.ui:74
+#, kde-format
+msgid "Since nothing is selected Clazy will use all checks from levels 0 and 1."
+msgstr "Heç narsa tanlanmagani sababli Clazy 0 va 1-darajadagi barça tekşiruvlardan foydalanadi."
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/commandlinewidget.ui:29
+#, kde-format
+msgctxt "@title:group"
+msgid "Command Line"
+msgstr "Buyruqlar satri"
+
+#. i18n: ectx: property (placeholderText), widget (QLineEdit, cmdFilter)
+#: config/commandlinewidget.ui:37
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search..."
+msgstr "Qidiriş..."
+
+#. i18n: ectx: property (text), widget (QCheckBox, cmdBreak)
+#: config/commandlinewidget.ui:47
+#, kde-format
+msgctxt "@option:check"
+msgid "Break lines"
+msgstr "Satrlarni böliş"
+
+#: config/globalconfigpage.cpp:28
+#, kde-format
+msgid "1 check detected"
+msgid_plural "%1 checks detected"
+msgstr[0] "1 ta tekşiruv aniqlandi"
+msgstr[1] "%1 ta tekşiruv aniqlandi"
+
+#: config/globalconfigpage.cpp:78 config/projectconfigpage.cpp:106
+#, kde-format
+msgctxt "@title:tab"
+msgid "Clazy"
+msgstr "Clazy"
+
+#: config/globalconfigpage.cpp:83
+#, kde-format
+msgctxt "@title:tab"
+msgid "Configure Clazy Settings"
+msgstr "Clazy sozlamalarini moslaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, pathBox)
+#: config/globalconfigpage.ui:29
+#, kde-format
+msgctxt "@title:group"
+msgid "Paths"
+msgstr "Yöllar"
+
+#. i18n: ectx: property (text), widget (QLabel, executableLabel)
+#: config/globalconfigpage.ui:35
+#, kde-format
+msgctxt "@label:chooser"
+msgid "clazy-standalone:"
+msgstr "clazy-standalone:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kcfg_executablePath)
+#: config/globalconfigpage.ui:42
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Path to clazy-standalone executable."
+msgstr "clazy-standalone bajariluvçi fayliga yöl."
+
+#. i18n: ectx: property (text), widget (QLabel, docsLabel)
+#: config/globalconfigpage.ui:52
+#, kde-format
+msgctxt "@label:chooser"
+msgid "Documentation:"
+msgstr "Hujjatlar:"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, kcfg_docsPath)
+#: config/globalconfigpage.ui:59
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Path to clazy documentation directory."
+msgstr "Clazy hujjatlari jildiga yöl."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_parallelJobsEnabled)
+#: config/globalconfigpage.ui:85
+#, kde-format
+msgctxt "@option:check"
+msgid "Run analysis jobs in parallel"
+msgstr "Tahlil vazifalarini parallel bajariş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_parallelJobsAutoCount)
+#: config/globalconfigpage.ui:94
+#, kde-format
+msgctxt "@option:check"
+msgid "Use all CPU cores"
+msgstr "Barça CPU yadrolaridan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, parallelJobsFixedCountLabel)
+#: config/globalconfigpage.ui:114
+#, kde-format
+msgctxt "@label:spinbox"
+msgid "Maximum number of threads:"
+msgstr "Oqimlarning maksimal soni:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: config/globalconfigpage.ui:133
+#, kde-format
+msgctxt "@title:group"
+msgid "Output"
+msgstr "Çiqiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_hideOutputView)
+#: config/globalconfigpage.ui:139
+#, kde-format
+msgctxt "@option:check"
+msgid "Hide output view during check"
+msgstr "Tekşiruv vaqtida çiqiş oynasini yaşiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_verboseOutput)
+#: config/globalconfigpage.ui:146
+#, kde-format
+msgctxt "@option:check"
+msgid "Verbose output"
+msgstr "Batafsil çiqiş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, checksTab)
+#: config/projectconfigpage.ui:39
+#, kde-format
+msgctxt "@title:tab"
+msgid "Checks"
+msgstr "Tekşiruvlar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, optionsTab)
+#: config/projectconfigpage.ui:66
+#, kde-format
+msgctxt "@title:tab"
+msgid "Options"
+msgstr "Parametrlar"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_onlyQt)
+#: config/projectconfigpage.ui:78
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Do not emit warnings for non-Qt files, or in other words, if -DQT_CORE_LIB is missing."
+msgstr "Qt bölmagan fayllar uçun yoki başqaça aytganda, -DQT_CORE_LIB yöq bölganida ogohlantirişlar çiqarmaslik."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_onlyQt)
+#: config/projectconfigpage.ui:81
+#, kde-format
+msgctxt "@option:check"
+msgid "Only Qt"
+msgstr "Faqat Qt"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_qt4Compat)
+#: config/projectconfigpage.ui:88
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Disable checks not compatible with Qt 4."
+msgstr "Qt 4 bilan mos kelmaydigan tekşiruvlarni öçiriş."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_qt4Compat)
+#: config/projectconfigpage.ui:91
+#, kde-format
+msgctxt "@option:check"
+msgid "Qt4 compatible"
+msgstr "Qt4 mos"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_qtDeveloper)
+#: config/projectconfigpage.ui:98
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "For running clazy on Qt itself, optional, but honors specific guidelines."
+msgstr "Clazy'ni Qt'ning özida işga tuşiriş uçun, ixtiyoriy, ammo maxsus qoidalarga rioya qiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_qtDeveloper)
+#: config/projectconfigpage.ui:101
+#, kde-format
+msgctxt "@option:check"
+msgid "Qt developer"
+msgstr "Qt dasturçisi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_visitImplicitCode)
+#: config/projectconfigpage.ui:109
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"For visiting implicit code like compiler generated constructors.\n"
+"None of the built-in checks benefit from this, but can be useful for custom checks."
+msgstr ""
+"Kompilyator yaratgan konstruktorlar kabi noaniq kodni tekşiriş uçun.\n"
+"Içki tekşiruvlarning heç biri bundan foydalanmaydi, ammo maxsus tekşiruvlar uçun foydali bölişi mumkin."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_visitImplicitCode)
+#: config/projectconfigpage.ui:112
+#, kde-format
+msgctxt "@option:check"
+msgid "Visit implicit code"
+msgstr "Noaniq kodni tekşiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_ignoreIncludedFiles)
+#: config/projectconfigpage.ui:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Only emit warnings for the current file being compiled and ignore any includes.\n"
+"Useful for performance reasons."
+msgstr ""
+"Faqat kompilyatsiya qilinayotgan joriy fayl uçun ogohlantirişlar çiqariş va har qanday include'larni eʼtiborsiz qoldiriş.\n"
+"Unumdorlik uçun foydali."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_ignoreIncludedFiles)
+#: config/projectconfigpage.ui:132
+#, kde-format
+msgctxt "@option:check"
+msgid "Ignore included files"
+msgstr "Qöşilgan fayllarni eʼtiborsiz qoldiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, headerFilterLabel)
+#: config/projectconfigpage.ui:141
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Header filter:"
+msgstr "Sarlavha filtri:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_headerFilter)
+#: config/projectconfigpage.ui:149
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Regular expression matching the names of the headers to output diagnostics from.\n"
+"Diagnostics from the main file of each translation unit are always displayed."
+msgstr ""
+"Diagnostika çiqariladigan sarlavha fayllari nomlariga mos keladigan muntazam ifoda.\n"
+"Har bir tarjima birligining asosiy faylidan diagnostika har doim körsatiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_enableAllFixits)
+#: config/projectconfigpage.ui:172
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable all fix-its"
+msgstr "Barça tuzatişlarni yoqiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_noInplaceFixits)
+#: config/projectconfigpage.ui:179
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Fix-its will be applied to a separate file (for unit-test use only)."
+msgstr "Tuzatişlar alohida faylga qöllaniladi (faqat birlik testlari uçun)."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_noInplaceFixits)
+#: config/projectconfigpage.ui:182
+#, kde-format
+msgctxt "@option:check"
+msgid "No-inplace fix-its"
+msgstr "Joyida emas tuzatişlar"
+
+#. i18n: ectx: property (text), widget (KMessageWidget, kmessagewidget)
+#: config/projectconfigpage.ui:192
+#, kde-format
+msgid ""
+"Please backup your code before fix-its applying. For better results also disable \n"
+"parallel checking, which can lead to multiple fix-it applying for header files."
+msgstr ""
+"Tuzatişlarni qöllaşdan oldin kodingizning zaxira nusxasini oling. Yaxşiroq natijalar uçun \n"
+"parallel tekşiruvni ham öçiring, çunki u sarlavha fayllariga bir neçta tuzatiş qöllanişiga olib kelişi mumkin."
+
+#. i18n: ectx: attribute (title), widget (QWidget, extraTab)
+#: config/projectconfigpage.ui:209
+#, kde-format
+msgctxt "@title:tab"
+msgid "Extra Parameters"
+msgstr "Qöşimça parametrlar"
+
+#. i18n: ectx: property (text), widget (QLabel, extraAppendLabel)
+#: config/projectconfigpage.ui:215
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Compiler append:"
+msgstr "Kompilyatorga qöşiş:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_extraAppend)
+#: config/projectconfigpage.ui:222
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Additional parameters to append to the compiler command line."
+msgstr "Kompilyator buyruq satri oxiriga qöşiladigan qöşimça parametrlar."
+
+#. i18n: ectx: property (text), widget (QLabel, extraPrependLabel)
+#: config/projectconfigpage.ui:232
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Compiler prepend:"
+msgstr "Kompilyator oldiga qöşiş:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_extraPrepend)
+#: config/projectconfigpage.ui:239
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Additional parameters to prepend to the compiler command line."
+msgstr "Kompilyator buyruq satri boşiga qöşiladigan qöşimça parametrlar."
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, kcfg_extraClazy)
+#: config/projectconfigpage.ui:249
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Additional parameters to clazy-standalone."
+msgstr "clazy-standalone uçun qöşimça parametrlar."
+
+#. i18n: ectx: property (text), widget (QLabel, extraClazyLabel)
+#: config/projectconfigpage.ui:259
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Extra parameters:"
+msgstr "Qöşimça parametrlar:"
+
+#: job.cpp:105
+#, kde-format
+msgid "Clazy Analysis (%1)"
+msgstr "Clazy tahlili (%1)"
+
+#: job.cpp:135
+#, kde-format
+msgid "Unknown Level"
+msgstr "Nomaʼlum daraja"
+
+#: job.cpp:201
+#, kde-format
+msgid "Failed to start Clazy analysis process."
+msgstr "Clazy tahlil jarayonini işga tuşirib bölmadi."
+
+#: job.cpp:206
+#, kde-format
+msgid "Clazy analysis process crashed."
+msgstr "Clazy tahlil jarayoni halokatli yakunlandi."
+
+#: job.cpp:211
+#, kde-format
+msgid "Clazy analysis process timed out."
+msgstr "Clazy tahlil jarayonining kutiş vaqti tugadi."
+
+#: job.cpp:215
+#, kde-format
+msgid "Write to Clazy analysis process failed."
+msgstr "Clazy tahlil jarayoniga yozib bölmadi."
+
+#: job.cpp:219
+#, kde-format
+msgid "Read from Clazy analysis process failed."
+msgstr "Clazy tahlil jarayonidan öqib bölmadi."
+
+#: job.cpp:229
+#, kde-format
+msgctxt "@title:window"
+msgid "Clazy Error"
+msgstr "Clazy xatosi"
+
+#: jobparameters.cpp:41
+#, kde-format
+msgid "clazy-standalone path cannot be detected. Set the path manually if Clazy is already installed."
+msgstr "clazy-standalone yölini aniqlab bölmadi. Agar Clazy allaqaçon örnatilgan bölsa, yölni qölda belgilang."
+
+#: jobparameters.cpp:44
+#, kde-format
+msgid "clazy-standalone path is empty."
+msgstr "clazy-standalone yöli böş."
+
+#: jobparameters.cpp:52
+#, kde-format
+msgid "clazy-standalone path '%1' does not exists."
+msgstr "'%1' clazy-standalone yöli mavjud emas."
+
+#: jobparameters.cpp:57
+#, kde-format
+msgid "clazy-standalone path '%1' is not an executable."
+msgstr "'%1' clazy-standalone yöli bajariluvçi fayl emas."
+
+#: jobparameters.cpp:66
+#, kde-format
+msgid "Clazy documentation path cannot be detected. Set the path manually if Clazy is already installed."
+msgstr "Clazy hujjatlari yölini aniqlab bölmadi. Agar Clazy allaqaçon örnatilgan bölsa, yölni qölda belgilang."
+
+#: jobparameters.cpp:69
+#, kde-format
+msgid "Clazy documentation path is empty."
+msgstr "Clazy hujjatlari yöli böş."
+
+#: jobparameters.cpp:77
+#, kde-format
+msgid "Clazy documentation path '%1' does not exists."
+msgstr "'%1' Clazy hujjatlari yöli mavjud emas."
+
+#: jobparameters.cpp:82
+#, kde-format
+msgid "Clazy documentation path '%1' is not a directory."
+msgstr "'%1' Clazy hujjatlari yöli jild emas."
+

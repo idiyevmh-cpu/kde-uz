@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kbounce.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kbounce.appdata.xml:9
+msgid "KBounce"
+msgstr "KBounce"
+
+#. (itstool) path: component/summary
+#: org.kde.kbounce.appdata.xml:10
+msgid "KBounce is a single player arcade game with the elements of puzzle"
+msgstr "KBounce — boşqotirma elementlariga ega bir öyinçili arkada öyini"
+
+#. (itstool) path: description/p
+#: org.kde.kbounce.appdata.xml:12
+msgid "KBounce is a single player arcade game with the elements of puzzle. It is played on a field, surrounded by wall, with two or more balls that move about in the field bouncing off of walls. The player can build new walls, decreasing the size of active field. The goal of the game is to fill at least 75% of the field and advance to the next level."
+msgstr "KBounce — boşqotirma elementlariga ega bir öyinçili arkada öyini. U devorlar bilan öralgan maydonda devorlardan sakrab harakatlanuvçi ikki yoki undan ortiq şarlar bilan öynaladi. Öyinçi faol maydon ölçamini kiçiklaştirib yangi devorlar qurişi mumkin. Öyinning maqsadi — maydonning kamida 75% qismini töldiriş va keyingi bosqiçga ötiş."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kbounce.appdata.xml:22
+msgid "Playing KBounce"
+msgstr "KBounce öynaş"

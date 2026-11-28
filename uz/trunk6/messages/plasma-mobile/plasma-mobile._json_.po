@@ -1,0 +1,575 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-mobile._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-05-28 00:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: containments/homescreens/folio/metadata.json
+msgctxt "Name"
+msgid "Folio"
+msgstr "Folio"
+
+#: containments/homescreens/halcyon/metadata.json
+msgctxt "Name"
+msgid "Halcyon"
+msgstr "Halcyon"
+
+#: containments/panel/metadata.json
+msgctxt "Name"
+msgid "Phone Panel"
+msgstr "Telefon paneli"
+
+#: containments/taskpanel/metadata.json
+msgctxt "Name"
+msgid "Phone Task panel"
+msgstr "Telefon vazifalar paneli"
+
+#: initialstart/modules/cellular/package/metadata.json
+msgctxt "Name"
+msgid "Cellular"
+msgstr "Mobil aloqa"
+
+#: initialstart/modules/finished/metadata.json
+msgctxt "Name"
+msgid "Finished"
+msgstr "Tugadi"
+
+#: initialstart/modules/prepare/package/metadata.json
+msgctxt "Name"
+msgid "Prepare"
+msgstr "Tayyorlaş"
+
+#: initialstart/modules/systemnavigation/metadata.json
+msgctxt "Name"
+msgid "System Navigation"
+msgstr "Tizim navigatsiyasi"
+
+#: initialstart/modules/time/package/metadata.json
+msgctxt "Name"
+msgid "Time"
+msgstr "Vaqt"
+
+#: initialstart/modules/wifi/package/metadata.json
+msgctxt "Name"
+msgid "WiFi"
+msgstr "WiFi"
+
+#: kcms/info/kcm_mobile_info.json
+msgctxt "Name"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: kcms/mobileshell/kcm_mobileshell.json
+msgctxt "Name"
+msgid "Shell"
+msgstr "Qobiq (Shell)"
+
+#: kcms/navigation/kcm_navigation.json
+msgctxt "Name"
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: kcms/time/kcm_mobile_time.json
+msgctxt "Name"
+msgid "Time and Date"
+msgstr "Vaqt va sana"
+
+#: kcms/waydroidintegration/kcm_waydroidintegration.json
+msgctxt "Name"
+msgid "Waydroid Integration"
+msgstr "Waydroid integratsiyasi"
+
+#: kded/autodetectapn/kded_plasma_mobile_autodetectapn.json
+msgctxt "Name"
+msgid "Plasma Mobile Autodetect APNs"
+msgstr "Plasma Mobile APN-larni avtomatik aniqlaş"
+
+#: kded/start/kded_plasma_mobile_start.json
+msgctxt "Name"
+msgid "Plasma Mobile Start"
+msgstr "Plasma Mobile Start"
+
+#: kwin/mobiletaskswitcher/package/metadata.json
+msgctxt "Name"
+msgid "Mobile Task Switcher"
+msgstr "Mobil vazifalarni almaştirgiç"
+
+#: kwin/scripts/convergentwindows/metadata.json
+msgctxt "Name"
+msgid "Convergent Windows"
+msgstr "Konvergent oynalar"
+
+#: layout-templates/org.kde.plasma.mobile.defaultNavigationPanel/metadata.json
+msgctxt "Name"
+msgid "Default Mobile Navigation Panel"
+msgstr "Standart mobil navigatsiya paneli"
+
+#: layout-templates/org.kde.plasma.mobile.defaultStatusBar/metadata.json
+msgctxt "Name"
+msgid "Default Mobile Status Bar"
+msgstr "Standart mobil holat paneli"
+
+#: lookandfeel/metadata.json
+msgctxt "Name"
+msgid "Plasma Mobile Breeze"
+msgstr "Plasma Mobile Breeze"
+
+#: quicksettings/airplanemode/metadata.json
+msgctxt "Name"
+msgid "Airplane Mode"
+msgstr "Samolyot rejimi"
+
+#: quicksettings/audio/metadata.json
+msgctxt "Name"
+msgid "Audio"
+msgstr "Audio"
+
+#: quicksettings/autohidepanels/metadata.json
+msgctxt "Name"
+msgid "Auto Hide Panels"
+msgstr "Panellarni avtomatik yaşiriş"
+
+#: quicksettings/battery/metadata.json
+msgctxt "Name"
+msgid "Battery"
+msgstr "Batareya"
+
+#: quicksettings/bluetooth/metadata.json
+msgctxt "Name"
+msgid "Bluetooth"
+msgstr "Bluetooth"
+
+#: quicksettings/caffeine/metadata.json
+msgctxt "Name"
+msgid "Caffeine"
+msgstr "Kofein"
+
+#: quicksettings/darkmode/metadata.json
+msgctxt "Name"
+msgid "Dark Mode"
+msgstr "Qoronği rejim"
+
+#: quicksettings/docked/metadata.json
+msgctxt "Name"
+msgid "Docked Mode"
+msgstr "Dok rejimi"
+
+#: quicksettings/donotdisturb/metadata.json
+msgctxt "Name"
+msgid "Do Not Disturb"
+msgstr "Bezovta qilinmasin"
+
+#: quicksettings/flashlight/package/metadata.json
+msgctxt "Name"
+msgid "Flashlight"
+msgstr "Fonarçik"
+
+#: quicksettings/hotspot/metadata.json
+msgctxt "Name"
+msgid "Hotspot"
+msgstr "Hotspot (ulaniş nuqtasi)"
+
+#: quicksettings/keyboardtoggle/metadata.json
+msgctxt "Name"
+msgid "Virtual Keyboard Toggle"
+msgstr "Virtual klaviaturani almaştiriş"
+
+#: quicksettings/kscreenosd/package/metadata.json
+msgctxt "Name"
+msgid "Screen OSD"
+msgstr "Ekrandagi OSD"
+
+#: quicksettings/mobiledata/metadata.json
+msgctxt "Name"
+msgid "Mobile Data"
+msgstr "Mobil maʼlumotlar"
+
+#: quicksettings/nightcolor/package/metadata.json
+msgctxt "Name"
+msgid "Night Color"
+msgstr "Tungi rang"
+
+#: quicksettings/powermenu/package/metadata.json
+msgctxt "Name"
+msgid "Power Menu"
+msgstr "Quvvat menyusi"
+
+#: quicksettings/record/package/metadata.json
+msgctxt "Name"
+msgid "Record Screen"
+msgstr "Ekranni yozib oliş"
+
+#: quicksettings/screenrotation/package/metadata.json
+msgctxt "Name"
+msgid "Screen rotation"
+msgstr "Ekranni buriş"
+
+#: quicksettings/screenshot/package/metadata.json
+msgctxt "Name"
+msgid "Screenshot"
+msgstr "Skrinşot"
+
+#: quicksettings/settingsapp/metadata.json
+msgctxt "Name"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: quicksettings/waydroid/metadata.json
+msgctxt "Name"
+msgid "Waydroid"
+msgstr "Waydroid"
+
+#: quicksettings/wifi/metadata.json
+msgctxt "Name"
+msgid "Wi-Fi"
+msgstr "Wi-Fi"
+
+#: shell/metadata.json
+msgctxt "Name"
+msgid "Plasma Mobile"
+msgstr "Plasma Mobile"
+
+#: containments/homescreens/folio/metadata.json
+msgctxt "Description"
+msgid "Mobile homescreen with a focus on customizability."
+msgstr "Moslaşuvçanlikka yönaltirilgan mobil boş ekran."
+
+#: containments/homescreens/halcyon/metadata.json
+msgctxt "Description"
+msgid "A mobile homescreen focused on simplicity and ease-of-use."
+msgstr "Oddiylik va foydalaniş qulayligiga qaratilgan mobil boş ekran."
+
+#: containments/panel/metadata.json
+msgctxt "Description"
+msgid "Top panel for Plasma Mobile"
+msgstr "Plasma Mobile uçun yuqori panel"
+
+#: containments/taskpanel/metadata.json
+msgctxt "Description"
+msgid "Navigation panel for Plasma Mobile"
+msgstr "Plasma Mobile uçun navigatsiya paneli"
+
+#: initialstart/modules/cellular/package/metadata.json
+msgctxt "Description"
+msgid "Cellular initialstart module for Plasma Mobile"
+msgstr "Plasma Mobile uçun uyali aloqa dastlabki sozlaş moduli"
+
+#: initialstart/modules/finished/metadata.json
+msgctxt "Description"
+msgid "Finished initialstart module for Plasma Mobile"
+msgstr "Plasma Mobile uçun dastlabki sozlaş moduli yakunlandi"
+
+#: initialstart/modules/prepare/package/metadata.json
+msgctxt "Description"
+msgid "Prepare initialstart module for Plasma Mobile"
+msgstr "Plasma Mobile uçun dastlabki sozlaşga tayyorlaş moduli"
+
+#: initialstart/modules/systemnavigation/metadata.json
+msgctxt "Description"
+msgid "System navigation initialstart module for Plasma Mobile"
+msgstr "Plasma Mobile uçun tizim navigatsiyasi dastlabki sozlaş moduli"
+
+#: initialstart/modules/time/package/metadata.json
+msgctxt "Description"
+msgid "Time initialstart module for Plasma Mobile"
+msgstr "Plasma Mobile uçun vaqt dastlabki sozlaş moduli"
+
+#: initialstart/modules/wifi/package/metadata.json
+msgctxt "Description"
+msgid "WiFi initialstart module for Plasma Mobile"
+msgstr "Plasma Mobile uçun WiFi dastlabki sozlaş moduli"
+
+#: kcms/info/kcm_mobile_info.json
+msgctxt "Description"
+msgid "Software Versions"
+msgstr "Dasturiy taʼminot versiyalari"
+
+#: kcms/mobileshell/kcm_mobileshell.json
+msgctxt "Description"
+msgid "Configure the system shell"
+msgstr "Tizim qobiğini sozlaş"
+
+#: kcms/navigation/kcm_navigation.json
+msgctxt "Description"
+msgid "Configure System Navigation"
+msgstr "Tizim navigatsiyasini sozlaş"
+
+#: kcms/time/kcm_mobile_time.json
+msgctxt "Description"
+msgid "Timezone, Date Display"
+msgstr "Vaqt mintaqasi, Sana körsatiş"
+
+#: kcms/waydroidintegration/kcm_waydroidintegration.json
+msgctxt "Description"
+msgid "Waydroid configuration"
+msgstr "Waydroid sozlamalari"
+
+#: kded/autodetectapn/kded_plasma_mobile_autodetectapn.json
+msgctxt "Description"
+msgid "Autodetect cellular APNs in Plasma Mobile"
+msgstr "Plasma Mobile-da uyali aloqa APN-larini avtomatik aniqlaş"
+
+#: kded/start/kded_plasma_mobile_start.json
+msgctxt "Description"
+msgid "Run initial tasks for Plasma Mobile during session startup"
+msgstr "Seans işga tuşganda Plasma Mobile uçun dastlabki vazifalarni bajariş"
+
+#: kwin/mobiletaskswitcher/package/metadata.json
+msgctxt "Description"
+msgid "Allows you to switch between running tasks with a mobile interface."
+msgstr "Mobil interfeys bilan işlayotgan vazifalar orasida almaşiş imkonini beradi."
+
+#: kwin/scripts/convergentwindows/metadata.json
+msgctxt "Description"
+msgid "Removes window decorations and maximizes windows on the first screen only."
+msgstr "Oyna bezaklarini olib taşlaydi va oynalarni faqat birinçi ekranda kattalaştiradi."
+
+#: layout-templates/org.kde.plasma.mobile.defaultNavigationPanel/metadata.json
+msgctxt "Description"
+msgid "Default navigation panel for mobile"
+msgstr "Mobil uçun standart navigatsiya paneli"
+
+#: layout-templates/org.kde.plasma.mobile.defaultStatusBar/metadata.json
+msgctxt "Description"
+msgid "Default status bar for mobile"
+msgstr "Mobil uçun standart holat paneli"
+
+#: lookandfeel/metadata.json
+msgctxt "Description"
+msgid "Plasma for mobile devices"
+msgstr "Mobil qurilmalar uçun Plasma"
+
+#: quicksettings/airplanemode/metadata.json
+msgctxt "Description"
+msgid "Airplane mode quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun samolyot rejimi tezkor sozlamasi"
+
+#: quicksettings/audio/metadata.json
+msgctxt "Description"
+msgid "Audio quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun audio tezkor sozlamasi"
+
+#: quicksettings/autohidepanels/metadata.json
+msgctxt "Description"
+msgid "Auto Hide Panels quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun panellarni avtomatik yaşiriş tezkor sozlamasi"
+
+#: quicksettings/battery/metadata.json
+msgctxt "Description"
+msgid "Battery quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun batareya tezkor sozlamasi"
+
+#: quicksettings/bluetooth/metadata.json
+msgctxt "Description"
+msgid "Bluetooth quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun Bluetooth tezkor sozlamasi"
+
+#: quicksettings/caffeine/metadata.json
+msgctxt "Description"
+msgid "Quick setting to suspend system sleep for Plasma Mobile"
+msgstr "Plasma Mobile uçun tizim uyqu rejimini töxtatib turiş tezkor sozlamasi"
+
+#: quicksettings/darkmode/metadata.json
+msgctxt "Description"
+msgid "Dark Mode quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun qoronği rejim tezkor sozlamasi"
+
+#: quicksettings/docked/metadata.json
+msgctxt "Description"
+msgid "Quick setting to toggle docked mode for Plasma Mobile"
+msgstr "Plasma Mobile uçun dok rejimini yoqiş/öçiriş tezkor sozlamasi"
+
+#: quicksettings/donotdisturb/metadata.json
+msgctxt "Description"
+msgid "Quick setting to toggle do not disturb mode for Plasma Mobile"
+msgstr "Plasma Mobile uçun bezovta qilinmasin rejimini yoqiş/öçiriş tezkor sozlamasi"
+
+#: quicksettings/flashlight/package/metadata.json
+msgctxt "Description"
+msgid "Flashlight quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun fonarçik tezkor sozlamasi"
+
+#: quicksettings/hotspot/metadata.json
+msgctxt "Description"
+msgid "Hotspot quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun hotspot tezkor sozlamasi"
+
+#: quicksettings/keyboardtoggle/metadata.json
+msgctxt "Description"
+msgid "Quick setting for keyboard toggle for Plasma Mobile"
+msgstr "Plasma Mobile uçun klaviaturani yoqiş/öçiriş tezkor sozlamasi"
+
+#: quicksettings/kscreenosd/package/metadata.json
+msgctxt "Description"
+msgid "Screen setup OSD quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun ekran sozlamasi OSD tezkor sozlamasi"
+
+#: quicksettings/mobiledata/metadata.json
+msgctxt "Description"
+msgid "Location quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun joylaşuv tezkor sozlamasi"
+
+#: quicksettings/nightcolor/package/metadata.json
+msgctxt "Description"
+msgid "Night color quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun tungi rang tezkor sozlamasi"
+
+#: quicksettings/powermenu/package/metadata.json
+msgctxt "Description"
+msgid "Power menu quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun quvvat menyusi tezkor sozlamasi"
+
+#: quicksettings/record/package/metadata.json
+msgctxt "Description"
+msgid "Screen recording quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun ekranni yozib oliş tezkor sozlamasi"
+
+#: quicksettings/screenrotation/package/metadata.json
+msgctxt "Description"
+msgid "Screen rotation quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun ekranni buriş tezkor sozlamasi"
+
+#: quicksettings/screenshot/package/metadata.json
+msgctxt "Description"
+msgid "Screenshot quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun skrinşot tezkor sozlamasi"
+
+#: quicksettings/settingsapp/metadata.json
+msgctxt "Description"
+msgid "Settings application quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun sozlamalar ilovasi tezkor sozlamasi"
+
+#: quicksettings/waydroid/metadata.json
+msgctxt "Description"
+msgid "Waydroid quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun Waydroid tezkor sozlamasi"
+
+#: quicksettings/wifi/metadata.json
+msgctxt "Description"
+msgid "Wi-Fi quick setting for Plasma Mobile"
+msgstr "Plasma Mobile uçun Wi-Fi tezkor sozlamasi"
+
+#: shell/metadata.json
+msgctxt "Description"
+msgid "Plasma shell for mobile devices"
+msgstr "Mobil qurilmalar uçun Plasma qobiği"
+
+#: containments/homescreens/folio/metadata.json
+#: containments/panel/metadata.json containments/taskpanel/metadata.json
+msgctxt "Authors Name"
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: containments/homescreens/halcyon/metadata.json
+#: initialstart/modules/cellular/package/metadata.json
+#: initialstart/modules/finished/metadata.json
+#: initialstart/modules/prepare/package/metadata.json
+#: initialstart/modules/systemnavigation/metadata.json
+#: initialstart/modules/time/package/metadata.json
+#: initialstart/modules/wifi/package/metadata.json
+#: kcms/mobileshell/kcm_mobileshell.json
+#: kwin/mobiletaskswitcher/package/metadata.json
+#: layout-templates/org.kde.plasma.mobile.defaultNavigationPanel/metadata.json
+#: layout-templates/org.kde.plasma.mobile.defaultStatusBar/metadata.json
+#: quicksettings/audio/metadata.json quicksettings/battery/metadata.json
+#: quicksettings/bluetooth/metadata.json quicksettings/caffeine/metadata.json
+#: quicksettings/docked/metadata.json quicksettings/donotdisturb/metadata.json
+#: quicksettings/flashlight/package/metadata.json
+#: quicksettings/keyboardtoggle/metadata.json
+#: quicksettings/mobiledata/metadata.json
+#: quicksettings/powermenu/package/metadata.json
+#: quicksettings/screenrotation/package/metadata.json
+#: quicksettings/screenshot/package/metadata.json
+#: quicksettings/settingsapp/metadata.json quicksettings/wifi/metadata.json
+#: shell/metadata.json
+msgctxt "Authors Name"
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: kcms/navigation/kcm_navigation.json
+msgctxt "Authors Name"
+msgid "Luis Büchi"
+msgstr "Luis Büçi"
+
+#: kcms/waydroidintegration/kcm_waydroidintegration.json
+#: quicksettings/darkmode/metadata.json quicksettings/waydroid/metadata.json
+msgctxt "Authors Name"
+msgid "Florian RICHER"
+msgstr "Florian RICHER"
+
+#: kwin/scripts/convergentwindows/metadata.json
+msgctxt "Authors Name"
+msgid "Plata Hill"
+msgstr "Plata Hill"
+
+#: lookandfeel/metadata.json
+msgctxt "Authors Name"
+msgid "KDE Visual Design Group"
+msgstr "KDE Vizual Dizayn Guruhi"
+
+#: quicksettings/airplanemode/metadata.json
+msgctxt "Authors Name"
+msgid "Bhushan Shah"
+msgstr "Bhushan Shah"
+
+#: quicksettings/autohidepanels/metadata.json
+msgctxt "Authors Name"
+msgid "Micah Stanley"
+msgstr "Micah Stanley"
+
+#: quicksettings/hotspot/metadata.json
+msgctxt "Authors Name"
+msgid "Yari Polla"
+msgstr "Yari Polla"
+
+#: quicksettings/kscreenosd/package/metadata.json
+msgctxt "Authors Name"
+msgid "Sebastian Kügler"
+msgstr "Sebastian Kügler"
+
+#: quicksettings/nightcolor/package/metadata.json
+msgctxt "Authors Name"
+msgid "Aleix Pol"
+msgstr "Aleix Pol"
+
+#: quicksettings/record/package/metadata.json
+msgctxt "Authors Name"
+msgid "Aleix Pol i Gonzalez"
+msgstr "Aleix Pol i Gonzalez"
+
+#: kcms/info/kcm_mobile_info.json
+msgctxt "X-KDE-Keywords"
+msgid "info, distro, system"
+msgstr "maʼlumot, distributiv, tizim"
+
+#: kcms/mobileshell/kcm_mobileshell.json
+msgctxt "X-KDE-Keywords"
+msgid "system,shell,panel"
+msgstr "tizim,qobiq,panel"
+
+#: kcms/navigation/kcm_navigation.json
+msgctxt "X-KDE-Keywords"
+msgid "system,shell,panel,navigation,gesture"
+msgstr "tizim,qobiq,panel,navigatsiya,imo-işora"
+
+#: kcms/time/kcm_mobile_time.json
+msgctxt "X-KDE-Keywords"
+msgid "theme, look, feel"
+msgstr "mavzu, köriniş, hissiyot"
+
+#: kcms/waydroidintegration/kcm_waydroidintegration.json
+msgctxt "X-KDE-Keywords"
+msgid "waydroid"
+msgstr "waydroid"

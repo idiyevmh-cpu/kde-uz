@@ -1,0 +1,67 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kapptemplate.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kapptemplate.appdata.xml:9
+msgid "KAppTemplate"
+msgstr "KAppTemplate"
+
+#. (itstool) path: component/summary
+#: org.kde.kapptemplate.appdata.xml:10
+msgid "App Code Template Generator"
+msgstr "Ilova kodi şablonlarini yaratuvçi"
+
+#. (itstool) path: description/p
+#: org.kde.kapptemplate.appdata.xml:12
+msgid "KAppTemplate is an application to start development quickly using existing templates providing basic repeatedly written code and a proper structure."
+msgstr "KAppTemplate — takroriy yoziladigan asosiy kod va töğri tuzilmani taqdim etuvçi mavjud şablonlardan foydalanib, dasturlaşni tez boşlaş ilovasi."
+
+#. (itstool) path: description/p
+#: org.kde.kapptemplate.appdata.xml:16
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.kapptemplate.appdata.xml:18
+msgid "Templates for C++, Ruby, Python and PHP"
+msgstr "C++, Ruby, Python va PHP uçun şablonlar"
+
+#. (itstool) path: ul/li
+#: org.kde.kapptemplate.appdata.xml:19
+msgid "Categories"
+msgstr "Turkumlar"
+
+#. (itstool) path: ul/li
+#: org.kde.kapptemplate.appdata.xml:20
+msgid "Templates for different build-systems and frameworks"
+msgstr "Turli yiğiş tizimlari va freymvorklar uçun şablonlar"
+
+#. (itstool) path: ul/li
+#: org.kde.kapptemplate.appdata.xml:21
+msgid "Templates especially for KDE-development (plugins for Plasma, QtQuick, KTextEditor, KRunner, Akonadi)"
+msgstr "Ayniqsa KDE dasturlaş uçun şablonlar (Plasma, QtQuick, KTextEditor, KRunner, Akonadi plaginlari)"
+
+#. (itstool) path: ul/li
+#: org.kde.kapptemplate.appdata.xml:22
+msgid "It is easy to create new templates using space holders and a simple CMake-command"
+msgstr "Örin egallovçilar va oddiy CMake buyruği yordamida yangi şablonlar yaratiş oson"
+
+#. (itstool) path: ul/li
+#: org.kde.kapptemplate.appdata.xml:23
+msgid "Integrated into KDevelop"
+msgstr "KDevelopʼga integratsiya qilingan"

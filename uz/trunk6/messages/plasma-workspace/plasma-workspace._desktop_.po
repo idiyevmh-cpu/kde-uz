@@ -1,0 +1,605 @@
+# translation of desktop_kdebase.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-workspace._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:12+0000\n"
+"PO-Revision-Date: 2026-11-20 15:25+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: applets/devicenotifier/devicenotifications.notifyrc:2
+msgctxt "Name"
+msgid "Device Notifier"
+msgstr "Qurilmalar bildirişnomasi"
+
+#: applets/devicenotifier/devicenotifications.notifyrc:85
+msgctxt "Name"
+msgid "Device Status"
+msgstr "Qurilma holati"
+
+#: applets/devicenotifier/openWithFileManager.desktop:7
+msgctxt "Name"
+msgid "Open with File Manager"
+msgstr "Fayl boşqaruvçisida oçiş"
+
+#: components/shellprivate/plasmoids.knsrc:2
+msgctxt "Name"
+msgid "Plasma Widgets"
+msgstr "Plasma vidjetlari"
+
+#: components/shellprivate/wallpaperplugin.knsrc:2
+msgctxt "Name"
+msgid "Wallpaper Plugins"
+msgstr "Fon rasmi plaginlari"
+
+#: donationmessage/donationmessage.notifyrc:6
+#: donationmessage/donationmessage.notifyrc:178
+msgctxt "Name"
+msgid "Request for Donation"
+msgstr "Hayriya sörovi"
+
+#: donationmessage/donationmessage.notifyrc:58
+#: donationmessage/donationmessage.notifyrc:231
+msgctxt "Comment"
+msgid "Shows a yearly request to donate to KDE"
+msgstr "KDE loyihasiga yordam beriş böyiça yillik hayriya sörovini körsatadi"
+
+#: donationmessage/donationmessage.notifyrc:112
+msgctxt "Name"
+msgid "Application"
+msgstr "Ilova"
+
+#: freespacenotifier/freespacenotifier.notifyrc:3
+msgctxt "Comment"
+msgid "KDE Free Space Notifier Daemon"
+msgstr "Diskdagi böş joyni nazorat qiluvçi KDE xizmati"
+
+#: freespacenotifier/freespacenotifier.notifyrc:72
+msgctxt "Name"
+msgid "Low Disk Space"
+msgstr "Diskda joy kam qoldi"
+
+#: freespacenotifier/freespacenotifier.notifyrc:145
+msgctxt "Name"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: freespacenotifier/freespacenotifier.notifyrc:234
+msgctxt "Comment"
+msgid "Used for warning notifications"
+msgstr "Ogohlantiruvçi bildirişnomalar uçun işlatiladi"
+
+#: freespacenotifier/freespacenotifier.notifyrc:311
+msgctxt "Name"
+msgid "Running low on disk space"
+msgstr "Diskda böş joy tugab bormoqda"
+
+#: freespacenotifier/freespacenotifier.notifyrc:380
+msgctxt "Comment"
+msgid "You are running low on disk space"
+msgstr "Disk xotirasida böş joy kam qolmoqda"
+
+#: interactiveconsole/org.kde.plasma-interactiveconsole.desktop:3
+msgctxt "Name"
+msgid "Desktop Shell Scripting Console"
+msgstr "Iş stoli qobiği skriptlaş konsoli"
+
+#: kcms/colors/colorschemes.knsrc:2
+msgctxt "Name"
+msgid "Color Schemes"
+msgstr "Ranglar sxemalari"
+
+#: kcms/colors/editor/org.kde.kcolorschemeeditor.desktop:2
+msgctxt "GenericName"
+msgid "Color scheme editor"
+msgstr "Rang sxemasi tahrirçisi"
+
+#: kcms/colors/editor/org.kde.kcolorschemeeditor.desktop:61
+msgctxt "Name"
+msgid "KColorSchemeEditor"
+msgstr "KColorSchemeEditor"
+
+#: kcms/colors/editor/org.kde.kcolorschemeeditor.desktop:121
+msgctxt "Comment"
+msgid "Plasma color scheme editor"
+msgstr "Plasma rang sxemalari tahrirçisi"
+
+#: kcms/cursortheme/xcursor/xcursor.knsrc:2
+msgctxt "Name"
+msgid "Pointers"
+msgstr "Körsatkiçlar"
+
+#: kcms/desktoptheme/plasma-themes.knsrc:2
+msgctxt "Name"
+msgid "Plasma Styles"
+msgstr "Plasma uslublari"
+
+#: kcms/icons/icons.knsrc:2
+msgctxt "Name"
+msgid "Icons"
+msgstr "Belgilar"
+
+#: kcms/kfontinst/apps/kfontinst/installfont.desktop:7
+msgctxt "Name"
+msgid "Install..."
+msgstr "Örnatiş..."
+
+#: kcms/kfontinst/apps/kfontinst/org.kde.kfontinst.desktop:2
+msgctxt "Name"
+msgid "KFontInst"
+msgstr "Şrift örnatuvçisi (KFontInst)"
+
+#: kcms/kfontinst/apps/kfontinst/org.kde.kfontinst.desktop:60
+msgctxt "GenericName"
+msgid "Font Installer"
+msgstr "Şriftlarni örnatuvçi"
+
+#: kcms/kfontinst/apps/kfontview/org.kde.kfontview.desktop:2
+msgctxt "Name"
+msgid "KFontView"
+msgstr "Şriftlarni köruvçi (KFontView)"
+
+#: kcms/kfontinst/apps/kfontview/org.kde.kfontview.desktop:66
+msgctxt "GenericName"
+msgid "Font Viewer"
+msgstr "Şrift köruvçi"
+
+#: kcms/kfontinst/dbus/fontinst.actions:2
+msgctxt "Name"
+msgid "Font Installer"
+msgstr "Şriftlarni örnatuvçi"
+
+#: kcms/kfontinst/dbus/fontinst.actions:65
+msgctxt "Name"
+msgid "Manage system-wide fonts."
+msgstr "Butun tizim miqyosidagi şriftlarni boşqariş."
+
+#: kcms/kfontinst/dbus/fontinst.actions:124
+msgctxt "Description"
+msgid "Modifying the system-wide font configuration requires privileges."
+msgstr "Tizim şriftlari konfiguratsiyasini özgartiriş maʼmuriy huquqlarni talab qiladi."
+
+#: kcms/kfontinst/kcmfontinst/kfontinst.knsrc:2
+#: kcms/kfontinst/kio/fonts.desktop:5
+msgctxt "Name"
+msgid "Fonts"
+msgstr "Şriftlar"
+
+#: kcms/lookandfeel/lookandfeel.knsrc:2
+msgctxt "Name"
+msgid "Global Themes"
+msgstr "Global mavzular"
+
+#: kcms/style/gtk_themes.knsrc:2
+msgctxt "Name"
+msgid "GNOME/GTK Application Styles"
+msgstr "GNOME/GTK ilovalari uslublari"
+
+#: kioworkers/desktop/./directory.trash:2
+msgctxt "Name"
+msgid "Trash"
+msgstr "Çiqindilar qutisi (Savat)"
+
+#: kioworkers/desktop/./directory.trash:65
+msgctxt "Comment"
+msgid "Contains removed files"
+msgstr "Öçirilgan fayllarni saqlaydi"
+
+#: klipper/org.kde.klipper.desktop:2
+msgctxt "Name"
+msgid "Klipper"
+msgstr "Almaşiş buferi (Klipper)"
+
+#: klipper/org.kde.klipper.desktop:93
+msgctxt "GenericName"
+msgid "Clipboard Tool"
+msgstr "Almaşiş buferi vositasi"
+
+#: klipper/org.kde.klipper.desktop:192
+msgctxt "Comment"
+msgid "A cut & paste history utility"
+msgstr "Qirqiş va qöyiş tarixi vositasi"
+
+#: krunner/org.kde.krunner.desktop.cmake:3
+msgctxt "Name"
+msgid "KRunner"
+msgstr "KRunner"
+
+#: krunner/org.kde.krunner.desktop.cmake:78
+msgctxt "Name"
+msgid "Run command on clipboard contents"
+msgstr "Almaşiş buferi tarkibi böyiça buyruqni bajariş"
+
+#: ksecretprompter/src/org.kde.secretprompter.desktop:7
+msgctxt "Name"
+msgid "Secret Prompter"
+msgstr "Maxfiy söz sörovçisi"
+
+#: libnotificationmanager/libnotificationmanager.notifyrc:5
+msgctxt "Name"
+msgid "Notification Manager"
+msgstr "Bildirişnomalar menejeri"
+
+#: libnotificationmanager/libnotificationmanager.notifyrc:58
+msgctxt "Name"
+msgid "Summary for unread inhibited notifications"
+msgstr "Öqilmagan yaşirin bildirişnomalar xulosasi"
+
+#: login-sessions/plasmawayland.desktop.cmake:5
+#: shell/org.kde.plasmashell.desktop.cmake:4
+msgctxt "Name"
+msgid "Plasma"
+msgstr "Plasma"
+
+#: login-sessions/plasmawayland.desktop.cmake:49
+#: login-sessions/plasmawayland-dev.desktop.cmake:27
+msgctxt "Comment"
+msgid "Plasma by KDE"
+msgstr "KDE tomonidan taqdim etilgan Plasma"
+
+#: login-sessions/plasmawayland-dev.desktop.cmake:4
+msgctxt "Name"
+msgid "Plasma (Development ${CMAKE_INSTALL_FULL_BINDIR})"
+msgstr "Plasma (Işlab çiqiş ${CMAKE_INSTALL_FULL_BINDIR})"
+
+#: menu/desktop/hidden.directory:3
+msgctxt "Name"
+msgid "Internal Services"
+msgstr "Içki xizmatlar"
+
+#: menu/desktop/kf5-development.directory:3
+msgctxt "Name"
+msgid "Development"
+msgstr "Dasturlaş"
+
+#: menu/desktop/kf5-development-translation.directory:3
+msgctxt "Name"
+msgid "Translation"
+msgstr "Tarjima"
+
+#: menu/desktop/kf5-development-webdevelopment.directory:3
+msgctxt "Name"
+msgid "Web Development"
+msgstr "Veb-dasturlaş"
+
+#: menu/desktop/kf5-editors.directory:3
+msgctxt "Name"
+msgid "Editors"
+msgstr "Tahrirçilar"
+
+#: menu/desktop/kf5-education.directory:3
+msgctxt "Name"
+msgid "Education"
+msgstr "Taʼlim"
+
+#: menu/desktop/kf5-edu-languages.directory:4
+msgctxt "Name"
+msgid "Languages"
+msgstr "Tillar"
+
+#: menu/desktop/kf5-edu-mathematics.directory:4
+msgctxt "Name"
+msgid "Mathematics"
+msgstr "Matematika"
+
+#: menu/desktop/kf5-edu-miscellaneous.directory:4
+msgctxt "Name"
+msgid "Miscellaneous"
+msgstr "Har xil"
+
+#: menu/desktop/kf5-edu-science.directory:4
+msgctxt "Name"
+msgid "Science"
+msgstr "Fan"
+
+#: menu/desktop/kf5-edu-tools.directory:4
+msgctxt "Name"
+msgid "Teaching Tools"
+msgstr "Öqitiş vositalari"
+
+#: menu/desktop/kf5-games-arcade.directory:3
+msgctxt "Name"
+msgid "Arcade"
+msgstr "Arkada"
+
+#: menu/desktop/kf5-games-board.directory:3
+msgctxt "Name"
+msgid "Board Games"
+msgstr "Stol öyinlari"
+
+#: menu/desktop/kf5-games-card.directory:3
+msgctxt "Name"
+msgid "Card Games"
+msgstr "Qarta öyinlari"
+
+#: menu/desktop/kf5-games.directory:3
+msgctxt "Name"
+msgid "Games"
+msgstr "Öyinlar"
+
+#: menu/desktop/kf5-games-kids.directory:3
+msgctxt "Name"
+msgid "Games for Kids"
+msgstr "Bolalar uçun öyinlar"
+
+#: menu/desktop/kf5-games-logic.directory:3
+msgctxt "Name"
+msgid "Logic Games"
+msgstr "Mantiqiy öyinlar"
+
+#: menu/desktop/kf5-games-roguelikes.directory:3
+msgctxt "Name"
+msgid "Rogue-like Games"
+msgstr "Roguelike öyinlari"
+
+#: menu/desktop/kf5-games-strategy.directory:3
+msgctxt "Name"
+msgid "Tactics & Strategy"
+msgstr "Taktika va strategiya"
+
+#: menu/desktop/kf5-graphics.directory:3
+msgctxt "Name"
+msgid "Graphics"
+msgstr "Grafika"
+
+#: menu/desktop/kf5-help.directory:3
+msgctxt "Name"
+msgid "Help"
+msgstr "Yordam"
+
+#: menu/desktop/kf5-internet.directory:3
+msgctxt "Name"
+msgid "Internet"
+msgstr "Internet"
+
+#: menu/desktop/kf5-internet-terminal.directory:3
+#: menu/desktop/kf5-system-terminal.directory:3
+msgctxt "Name"
+msgid "Terminal Applications"
+msgstr "Terminal ilovalari"
+
+#: menu/desktop/kf5-main.directory:4
+msgctxt "Name"
+msgid "KDE Menu"
+msgstr "KDE menyusi"
+
+#: menu/desktop/kf5-more.directory:4
+msgctxt "Name"
+msgid "More Applications"
+msgstr "Boşqa ilovalar"
+
+#: menu/desktop/kf5-multimedia.directory:3
+msgctxt "Name"
+msgid "Multimedia"
+msgstr "Multimedia"
+
+#: menu/desktop/kf5-network.directory:3
+msgctxt "Name"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: menu/desktop/kf5-office.directory:3
+msgctxt "Name"
+msgid "Office"
+msgstr "Ofis"
+
+#: menu/desktop/kf5-science.directory:4
+msgctxt "Name"
+msgid "Science & Math"
+msgstr "Fan va matematika"
+
+#: menu/desktop/kf5-settingsmenu.directory:3
+msgctxt "Name"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: menu/desktop/kf5-system.directory:3
+msgctxt "Name"
+msgid "System"
+msgstr "Tizim"
+
+#: menu/desktop/kf5-toys.directory:3
+msgctxt "Name"
+msgid "Toys"
+msgstr "Köngiloçar vositalar"
+
+#: menu/desktop/kf5-unknown.directory:3
+msgctxt "Name"
+msgid "Lost & Found"
+msgstr "Yöqolgan va topilganlar"
+
+#: menu/desktop/kf5-utilities-accessibility.directory:3
+msgctxt "Name"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: menu/desktop/kf5-utilities-accessibility.directory:99
+msgctxt "Comment"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: menu/desktop/kf5-utilities-desktop.directory:3
+msgctxt "Name"
+msgid "Desktop"
+msgstr "Iş stoli"
+
+#: menu/desktop/kf5-utilities-desktop.directory:70
+msgctxt "Comment"
+msgid "Desktop"
+msgstr "Iş stoli"
+
+#: menu/desktop/kf5-utilities.directory:3
+msgctxt "Name"
+msgid "Utilities"
+msgstr "Yordamçi dasturlar"
+
+#: menu/desktop/kf5-utilities.directory:69
+msgctxt "Comment"
+msgid "Utilities"
+msgstr "Yordamçi dasturlar"
+
+#: menu/desktop/kf5-utilities-file.directory:3
+msgctxt "Name"
+msgid "File"
+msgstr "Fayl"
+
+#: menu/desktop/kf5-utilities-file.directory:71
+msgctxt "Comment"
+msgid "File"
+msgstr "Fayl"
+
+#: menu/desktop/kf5-utilities-peripherals.directory:3
+msgctxt "Name"
+msgid "Peripherals"
+msgstr "Taşqi qurilmalar"
+
+#: menu/desktop/kf5-utilities-peripherals.directory:94
+msgctxt "Comment"
+msgid "Peripherals"
+msgstr "Taşqi qurilmalar"
+
+#: menu/desktop/kf5-utilities-pim.directory:3
+msgctxt "Name"
+msgid "PIM"
+msgstr "Şaxsiy maʼlumotlar menejeri (PIM)"
+
+#: menu/desktop/kf5-utilities-pim.directory:90
+msgctxt "Comment"
+msgid "PIM"
+msgstr "Şaxsiy maʼlumotlar menejeri (PIM)"
+
+#: menu/desktop/kf5-utilities-xutils.directory:4
+msgctxt "Name"
+msgid "X-Utilities"
+msgstr "X-utilitalari"
+
+#: menu/desktop/kf5-utilities-xutils.directory:67
+msgctxt "Comment"
+msgid "X Window Utilities"
+msgstr "X Window utilitalari"
+
+#: oom_notifier/oom_notifier.notifyrc:6
+msgctxt "Name"
+msgid "Linux Kernel"
+msgstr "Linux yadrosi (Kernel)"
+
+#: oom_notifier/oom_notifier.notifyrc:59
+msgctxt "Comment"
+msgid "The core of the operating system"
+msgstr "Operatsion tizimning asosiy yadrosi"
+
+#: oom_notifier/oom_notifier.notifyrc:116
+msgctxt "Name"
+msgid "Catastrophe"
+msgstr "Favqulodda xatolik (Halokat)"
+
+#: oom_notifier/oom_notifier.notifyrc:170
+msgctxt "Comment"
+msgid "A very serious error has occurred"
+msgstr "Juda jiddiy xatolik yuz berdi"
+
+#: plasma-windowed/org.kde.plasmawindowed.desktop.cmake:2
+msgctxt "Name"
+msgid "Plasma Windowed"
+msgstr "Oynali Plasma"
+
+#: plasma-windowed/org.kde.plasmawindowed.desktop.cmake:61
+msgctxt "Comment"
+msgid "Run Plasmoids as simple applications"
+msgstr "Plasmoidlarni oddiy ilovalar sifatida işga tuşiriş"
+
+#: runners/baloo/org.kde.baloorunner.desktop:5
+#: runners/baloo/plasma-runner-baloosearch.desktop:2
+msgctxt "Name"
+msgid "File Search"
+msgstr "Fayl qidiruvi"
+
+#: runners/baloo/plasma-runner-baloosearch.desktop:56
+msgctxt "Comment"
+msgid "Searches for files by name and content"
+msgstr "Fayllarni nomi va mazmuni böyiça qidiradi"
+
+#: startkde/session-restore/org.kde.plasma-fallback-session-restore.desktop.in:3
+msgctxt "Name"
+msgid "Plasma Session Restore"
+msgstr "Plasma seansini qayta tiklaş"
+
+#: startkde/session-restore/org.kde.plasma-fallback-session-save.desktop.in:3
+msgctxt "Name"
+msgid "Plasma Session Save"
+msgstr "Plasma seansini saqlaş"
+
+#: themes/qtcde.themerc:2
+msgctxt "Name"
+msgid "CDE"
+msgstr "CDE"
+
+#: themes/qtcde.themerc:94
+msgctxt "Comment"
+msgid "Built-in unthemed CDE style"
+msgstr "Örnatilgan mavzusiz CDE uslubi"
+
+#: themes/qtcleanlooks.themerc:2
+msgctxt "Name"
+msgid "Cleanlooks"
+msgstr "Cleanlooks"
+
+#: themes/qtcleanlooks.themerc:73
+msgctxt "Comment"
+msgid "Built-in unthemed style similar to Clearlooks from GNOME"
+msgstr "GNOME'dagi Clearlooks'ga öxşaş örnatilgan mavzusiz uslub"
+
+#: themes/qtgtk.themerc:2
+msgctxt "Name"
+msgid "GTK+ Style"
+msgstr "GTK+ uslubi"
+
+#: themes/qtgtk.themerc:78
+msgctxt "Comment"
+msgid "Style that uses the GTK+ theming engine"
+msgstr "GTK+ mavzular mexanizmidan foydalanadigan uslub"
+
+#: themes/qtmotif.themerc:2
+msgctxt "Name"
+msgid "Motif"
+msgstr "Motif"
+
+#: themes/qtmotif.themerc:89
+msgctxt "Comment"
+msgid "Built-in unthemed Motif style"
+msgstr "Örnatilgan mavzusiz Motif uslubi"
+
+#: themes/qtplastique.themerc:2
+msgctxt "Name"
+msgid "Plastique"
+msgstr "Plastique"
+
+#: themes/qtplastique.themerc:75
+msgctxt "Comment"
+msgid "Built-in unthemed style similar to Plastik from KDE3"
+msgstr "KDE3'dagi Plastik'ga öxşaş örnatilgan mavzusiz uslub"
+
+#: themes/qtwindows.themerc:2
+msgctxt "Name"
+msgid "MS Windows 9x"
+msgstr "MS Windows 9x"
+
+#: themes/qtwindows.themerc:91
+msgctxt "Comment"
+msgid "Built-in unthemed Windows 9x style"
+msgstr "Örnatilgan mavzusiz Windows 9x uslubi"
+
+#: wallpapers/image/wallpaper.knsrc:2 wallpapers/image/wallpaper-mobile.knsrc:2
+msgctxt "Name"
+msgid "Wallpapers"
+msgstr "Fon rasmlari"

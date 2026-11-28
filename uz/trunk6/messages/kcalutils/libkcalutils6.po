@@ -1,0 +1,803 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libkcalutils6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-18 00:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/incidenceformatter.cpp:75 src/incidenceformatter.cpp:149
+#, kde-format
+msgid "No recurrence"
+msgstr "Takrorlanmaydi"
+
+#: src/incidenceformatter.cpp:79
+#, kde-format
+msgid "31st Last"
+msgstr "Oxiridan 31-"
+
+#: src/incidenceformatter.cpp:80
+#, kde-format
+msgid "30th Last"
+msgstr "Oxiridan 30-"
+
+#: src/incidenceformatter.cpp:81
+#, kde-format
+msgid "29th Last"
+msgstr "Oxiridan 29-"
+
+#: src/incidenceformatter.cpp:82
+#, kde-format
+msgid "28th Last"
+msgstr "Oxiridan 28-"
+
+#: src/incidenceformatter.cpp:83
+#, kde-format
+msgid "27th Last"
+msgstr "Oxiridan 27-"
+
+#: src/incidenceformatter.cpp:84
+#, kde-format
+msgid "26th Last"
+msgstr "Oxiridan 26-"
+
+#: src/incidenceformatter.cpp:85
+#, kde-format
+msgid "25th Last"
+msgstr "Oxiridan 25-"
+
+#: src/incidenceformatter.cpp:86
+#, kde-format
+msgid "24th Last"
+msgstr "Oxiridan 24-"
+
+#: src/incidenceformatter.cpp:87
+#, kde-format
+msgid "23rd Last"
+msgstr "Oxiridan 23-"
+
+#: src/incidenceformatter.cpp:88
+#, kde-format
+msgid "22nd Last"
+msgstr "Oxiridan 22-"
+
+#: src/incidenceformatter.cpp:89
+#, kde-format
+msgid "21st Last"
+msgstr "Oxiridan 21-"
+
+#: src/incidenceformatter.cpp:90
+#, kde-format
+msgid "20th Last"
+msgstr "Oxiridan 20-"
+
+#: src/incidenceformatter.cpp:91
+#, kde-format
+msgid "19th Last"
+msgstr "Oxiridan 19-"
+
+#: src/incidenceformatter.cpp:92
+#, kde-format
+msgid "18th Last"
+msgstr "Oxiridan 18-"
+
+#: src/incidenceformatter.cpp:93
+#, kde-format
+msgid "17th Last"
+msgstr "Oxiridan 17-"
+
+#: src/incidenceformatter.cpp:94
+#, kde-format
+msgid "16th Last"
+msgstr "Oxiridan 16-"
+
+#: src/incidenceformatter.cpp:95
+#, kde-format
+msgid "15th Last"
+msgstr "Oxiridan 15-"
+
+#: src/incidenceformatter.cpp:96
+#, kde-format
+msgid "14th Last"
+msgstr "Oxiridan 14-"
+
+#: src/incidenceformatter.cpp:97
+#, kde-format
+msgid "13th Last"
+msgstr "Oxiridan 13-"
+
+#: src/incidenceformatter.cpp:98
+#, kde-format
+msgid "12th Last"
+msgstr "Oxiridan 12-"
+
+#: src/incidenceformatter.cpp:99
+#, kde-format
+msgid "11th Last"
+msgstr "Oxiridan 11-"
+
+#: src/incidenceformatter.cpp:100
+#, kde-format
+msgid "10th Last"
+msgstr "Oxiridan 10-"
+
+#: src/incidenceformatter.cpp:101
+#, kde-format
+msgid "9th Last"
+msgstr "Oxiridan 9-"
+
+#: src/incidenceformatter.cpp:102
+#, kde-format
+msgid "8th Last"
+msgstr "Oxiridan 8-"
+
+#: src/incidenceformatter.cpp:103
+#, kde-format
+msgid "7th Last"
+msgstr "Oxiridan 7-"
+
+#: src/incidenceformatter.cpp:104
+#, kde-format
+msgid "6th Last"
+msgstr "Oxiridan 6-"
+
+#: src/incidenceformatter.cpp:105
+#, kde-format
+msgid "5th Last"
+msgstr "Oxiridan 5-"
+
+#: src/incidenceformatter.cpp:106
+#, kde-format
+msgid "4th Last"
+msgstr "Oxiridan 4-"
+
+#: src/incidenceformatter.cpp:107
+#, kde-format
+msgid "3rd Last"
+msgstr "Oxiridan 3-"
+
+#: src/incidenceformatter.cpp:108
+#, kde-format
+msgid "2nd Last"
+msgstr "Oxiridan 2-"
+
+#: src/incidenceformatter.cpp:109
+#, kde-format
+msgctxt "last day of the month"
+msgid "Last"
+msgstr "Oxirgi"
+
+#: src/incidenceformatter.cpp:110
+#, kde-format
+msgctxt "unknown day of the month"
+msgid "unknown"
+msgstr "nomaʼlum"
+
+#: src/incidenceformatter.cpp:111
+#, kde-format
+msgid "1st"
+msgstr "1-"
+
+#: src/incidenceformatter.cpp:112
+#, kde-format
+msgid "2nd"
+msgstr "2-"
+
+#: src/incidenceformatter.cpp:113
+#, kde-format
+msgid "3rd"
+msgstr "3-"
+
+#: src/incidenceformatter.cpp:114
+#, kde-format
+msgid "4th"
+msgstr "4-"
+
+#: src/incidenceformatter.cpp:115
+#, kde-format
+msgid "5th"
+msgstr "5-"
+
+#: src/incidenceformatter.cpp:116
+#, kde-format
+msgid "6th"
+msgstr "6-"
+
+#: src/incidenceformatter.cpp:117
+#, kde-format
+msgid "7th"
+msgstr "7-"
+
+#: src/incidenceformatter.cpp:118
+#, kde-format
+msgid "8th"
+msgstr "8-"
+
+#: src/incidenceformatter.cpp:119
+#, kde-format
+msgid "9th"
+msgstr "9-"
+
+#: src/incidenceformatter.cpp:120
+#, kde-format
+msgid "10th"
+msgstr "10-"
+
+#: src/incidenceformatter.cpp:121
+#, kde-format
+msgid "11th"
+msgstr "11-"
+
+#: src/incidenceformatter.cpp:122
+#, kde-format
+msgid "12th"
+msgstr "12-"
+
+#: src/incidenceformatter.cpp:123
+#, kde-format
+msgid "13th"
+msgstr "13-"
+
+#: src/incidenceformatter.cpp:124
+#, kde-format
+msgid "14th"
+msgstr "14-"
+
+#: src/incidenceformatter.cpp:125
+#, kde-format
+msgid "15th"
+msgstr "15-"
+
+#: src/incidenceformatter.cpp:126
+#, kde-format
+msgid "16th"
+msgstr "16-"
+
+#: src/incidenceformatter.cpp:127
+#, kde-format
+msgid "17th"
+msgstr "17-"
+
+#: src/incidenceformatter.cpp:128
+#, kde-format
+msgid "18th"
+msgstr "18-"
+
+#: src/incidenceformatter.cpp:129
+#, kde-format
+msgid "19th"
+msgstr "19-"
+
+#: src/incidenceformatter.cpp:130
+#, kde-format
+msgid "20th"
+msgstr "20-"
+
+#: src/incidenceformatter.cpp:131
+#, kde-format
+msgid "21st"
+msgstr "21-"
+
+#: src/incidenceformatter.cpp:132
+#, kde-format
+msgid "22nd"
+msgstr "22-"
+
+#: src/incidenceformatter.cpp:133
+#, kde-format
+msgid "23rd"
+msgstr "23-"
+
+#: src/incidenceformatter.cpp:134
+#, kde-format
+msgid "24th"
+msgstr "24-"
+
+#: src/incidenceformatter.cpp:135
+#, kde-format
+msgid "25th"
+msgstr "25-"
+
+#: src/incidenceformatter.cpp:136
+#, kde-format
+msgid "26th"
+msgstr "26-"
+
+#: src/incidenceformatter.cpp:137
+#, kde-format
+msgid "27th"
+msgstr "27-"
+
+#: src/incidenceformatter.cpp:138
+#, kde-format
+msgid "28th"
+msgstr "28-"
+
+#: src/incidenceformatter.cpp:139
+#, kde-format
+msgid "29th"
+msgstr "29-"
+
+#: src/incidenceformatter.cpp:140
+#, kde-format
+msgid "30th"
+msgstr "30-"
+
+#: src/incidenceformatter.cpp:141
+#, kde-format
+msgid "31st"
+msgstr "31-"
+
+#: src/incidenceformatter.cpp:156
+#, kde-format
+msgid "Recurs every minute until %2"
+msgid_plural "Recurs every %1 minutes until %2"
+msgstr[0] "Har daqiqada %2 gaça takrorlanadi"
+msgstr[1] "Har %1 daqiqada %2 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:158 src/incidenceformatter.cpp:169
+#: src/incidenceformatter.cpp:180 src/incidenceformatter.cpp:210
+#: src/incidenceformatter.cpp:231 src/incidenceformatter.cpp:254
+#: src/incidenceformatter.cpp:278 src/incidenceformatter.cpp:315
+#: src/incidenceformatter.cpp:343
+#, kde-format, kde-kuit-format
+msgctxt "number of occurrences"
+msgid " (%1 occurrences)"
+msgstr " (%1 marta)"
+
+#: src/incidenceformatter.cpp:161
+#, kde-format
+msgid "Recurs every minute"
+msgid_plural "Recurs every %1 minutes"
+msgstr[0] "Har daqiqada takrorlanadi"
+msgstr[1] "Har %1 daqiqada takrorlanadi"
+
+#: src/incidenceformatter.cpp:167
+#, kde-format
+msgid "Recurs hourly until %2"
+msgid_plural "Recurs every %1 hours until %2"
+msgstr[0] "Har soatda %2 gaça takrorlanadi"
+msgstr[1] "Har %1 soatda %2 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:172
+#, kde-format
+msgid "Recurs hourly"
+msgid_plural "Recurs every %1 hours"
+msgstr[0] "Har soatda takrorlanadi"
+msgstr[1] "Har %1 soatda takrorlanadi"
+
+#: src/incidenceformatter.cpp:178
+#, kde-format
+msgid "Recurs daily until %2"
+msgid_plural "Recurs every %1 days until %2"
+msgstr[0] "Har kuni %2 gaça takrorlanadi"
+msgstr[1] "Har %1 kunda %2 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:183
+#, kde-format
+msgid "Recurs daily"
+msgid_plural "Recurs every %1 days"
+msgstr[0] "Har kuni takrorlanadi"
+msgstr[1] "Har %1 kunda takrorlanadi"
+
+#: src/incidenceformatter.cpp:193
+#, kde-format
+msgctxt "separator for list of days"
+msgid ", "
+msgstr ", "
+
+#: src/incidenceformatter.cpp:200
+#, kde-format
+msgctxt "Recurs weekly on no days"
+msgid "no days"
+msgstr "kunlar yöq"
+
+#: src/incidenceformatter.cpp:204
+#, kde-format
+msgctxt "Recurs weekly on [list of days] until end-date"
+msgid "Recurs weekly on %2 until %3"
+msgid_plural "Recurs every %1 weeks on %2 until %3"
+msgstr[0] "Har haftada %2 kunlari %3 gaça takrorlanadi"
+msgstr[1] "Har %1 haftada %2 kunlari %3 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:213
+#, kde-format
+msgctxt "Recurs weekly on [list of days]"
+msgid "Recurs weekly on %2"
+msgid_plural "Recurs every %1 weeks on %2"
+msgstr[0] "Har haftada %2 kunlari takrorlanadi"
+msgstr[1] "Har %1 haftada %2 kunlari takrorlanadi"
+
+#: src/incidenceformatter.cpp:224
+#, kde-format
+msgctxt "Recurs every N months on the [2nd|3rd|...] weekdayname until end-date"
+msgid "Recurs every month on the %2 %3 until %4"
+msgid_plural "Recurs every %1 months on the %2 %3 until %4"
+msgstr[0] "Har oyda %2 %3 kuni %4 gaça takrorlanadi"
+msgstr[1] "Har %1 oyda %2 %3 kuni %4 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:235
+#, kde-format
+msgctxt "Recurs every N months on the [2nd|3rd|...] weekdayname"
+msgid "Recurs every month on the %2 %3"
+msgid_plural "Recurs every %1 months on the %2 %3"
+msgstr[0] "Har oyda %2 %3 kuni takrorlanadi"
+msgstr[1] "Har %1 oyda %2 %3 kuni takrorlanadi"
+
+#: src/incidenceformatter.cpp:248
+#, kde-format
+msgctxt "Recurs monthly on the [1st|2nd|...] day until end-date"
+msgid "Recurs monthly on the %2 day until %3"
+msgid_plural "Recurs every %1 months on the %2 day until %3"
+msgstr[0] "Har oyda %2-kuni %3 gaça takrorlanadi"
+msgstr[1] "Har %1 oyda %2-kuni %3 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:258
+#, kde-format
+msgctxt "Recurs monthly on the [1st|2nd|...] day"
+msgid "Recurs monthly on the %2 day"
+msgid_plural "Recurs every %1 month on the %2 day"
+msgstr[0] "Har oyda %2-kuni takrorlanadi"
+msgstr[1] "Har %1 oyda %2-kuni takrorlanadi"
+
+#: src/incidenceformatter.cpp:271
+#, kde-format
+msgctxt "Recurs Every N years on month-name [1st|2nd|...] until end-date"
+msgid "Recurs yearly on %2 %3 until %4"
+msgid_plural "Recurs every %1 years on %2 %3 until %4"
+msgstr[0] "Har yili %2 %3 kuni %4 gaça takrorlanadi"
+msgstr[1] "Har %1 yilda %2 %3 kuni %4 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:284
+#, kde-format
+msgctxt "Recurs Every N years on month-name [1st|2nd|...]"
+msgid "Recurs yearly on %2 %3"
+msgid_plural "Recurs every %1 years on %2 %3"
+msgstr[0] "Har yili %2 %3 kuni takrorlanadi"
+msgstr[1] "Har %1 yilda %2 %3 kuni takrorlanadi"
+
+#: src/incidenceformatter.cpp:292 src/incidenceformatter.cpp:297
+#, kde-format
+msgctxt "Recurs Every year on month-name [1st|2nd|...]"
+msgid "Recurs yearly on %1 %2"
+msgstr "Har yili %1 %2 kuni takrorlanadi"
+
+#: src/incidenceformatter.cpp:308
+#, kde-format
+msgctxt "Recurs every N years on day N until end-date"
+msgid "Recurs every year on day %2 until %3"
+msgid_plural "Recurs every %1 years on day %2 until %3"
+msgstr[0] "Har yili %2-kuni %3 gaça takrorlanadi"
+msgstr[1] "Har %1 yilda %2-kuni %3 gaça takrorlanadi"
+
+#: src/incidenceformatter.cpp:319
+#, kde-format
+msgctxt "Recurs every N YEAR[S] on day N"
+msgid "Recurs every year on day %2"
+msgid_plural "Recurs every %1 years on day %2"
+msgstr[0] "Har yili %2-kuni takrorlanadi"
+msgstr[1] "Har %1 yilda %2-kuni takrorlanadi"
+
+#: src/incidenceformatter.cpp:334
+#, kde-format
+msgctxt "Every N years on the [2nd|3rd|...] weekdayname of monthname until end-date"
+msgid "Every year on the %2 %3 of %4 until %5"
+msgid_plural "Every %1 years on the %2 %3 of %4 until %5"
+msgstr[0] "Har yili %4 oyining %2 %3 kuni %5 gaça"
+msgstr[1] "Har %1 yilda %4 oyining %2 %3 kuni %5 gaça"
+
+#: src/incidenceformatter.cpp:349
+#, kde-kuit-format
+msgctxt "Every N years on the [2nd|3rd|...] weekdayname of monthname"
+msgid "Every year on the %2 %3 of %4"
+msgid_plural "Every %1 years on the %2 %3 of %4"
+msgstr[0] "Har yili %4 oyining %2 %3 kuni"
+msgstr[1] "Har %1 yilda %4 oyining %2 %3 kuni"
+
+#: src/incidenceformatter.cpp:363
+#, kde-format
+msgid "Incidence recurs"
+msgstr "Hodisa takrorlanadi"
+
+#: src/incidenceformatter.cpp:376
+#, kde-format
+msgid "minute %1"
+msgstr "%1-daqiqa"
+
+#: src/incidenceformatter.cpp:418
+#, kde-format
+msgid "1 day"
+msgid_plural "%1 days"
+msgstr[0] "1 kun"
+msgstr[1] "%1 kun"
+
+#: src/incidenceformatter.cpp:449
+#, kde-format
+msgctxt "ellipsis"
+msgid "..."
+msgstr "Tanlaş"
+
+#: src/incidenceformatter.cpp:451
+#, kde-format
+msgid "%1 (excluding %2)"
+msgstr "%1 (%2 dan taşqari)"
+
+#: src/stringify.cpp:39
+#, kde-format
+msgctxt "@item incidence access if for everyone"
+msgid "Public"
+msgstr "Ommaviy"
+
+#: src/stringify.cpp:41
+#, kde-format
+msgctxt "@item incidence access is by owner only"
+msgid "Private"
+msgstr "Xususiy"
+
+#: src/stringify.cpp:43
+#, kde-format
+msgctxt "@item incidence access is by owner and a controlled group"
+msgid "Confidential"
+msgstr "Maxfiy (işonçli)"
+
+#: src/stringify.cpp:52
+#, kde-format
+msgctxt "@item event is tentative"
+msgid "Tentative"
+msgstr "Taxminiy"
+
+#: src/stringify.cpp:54
+#, kde-format
+msgctxt "@item event is definite"
+msgid "Confirmed"
+msgstr "Tasdiqlangan"
+
+#: src/stringify.cpp:56
+#, kde-format
+msgctxt "@item to-do is complete"
+msgid "Completed"
+msgstr "Bajarilgan"
+
+#: src/stringify.cpp:58
+#, kde-format
+msgctxt "@item to-do needs action"
+msgid "Needs-Action"
+msgstr "Harakat talab qilinadi"
+
+#: src/stringify.cpp:60
+#, kde-format
+msgctxt "@item event orto-do is canceled; journal is removed"
+msgid "Canceled"
+msgstr "Bekor qilindi"
+
+#: src/stringify.cpp:62
+#, kde-format
+msgctxt "@item to-do is in process"
+msgid "In-Process"
+msgstr "Jarayonda"
+
+#: src/stringify.cpp:64
+#, kde-format
+msgctxt "@item journal is in draft form"
+msgid "Draft"
+msgstr "Qoralama"
+
+#: src/stringify.cpp:66
+#, kde-format
+msgctxt "@item journal is in final form"
+msgid "Final"
+msgstr "Yakuniy"
+
+#: src/stringify.cpp:87
+#, kde-format
+msgctxt "@item chairperson"
+msgid "Chair"
+msgstr "Rais"
+
+#: src/stringify.cpp:89
+#, kde-format
+msgctxt "@item participation is required"
+msgid "Participant"
+msgstr "Iştirokçi"
+
+#: src/stringify.cpp:91
+#, kde-format
+msgctxt "@item participation is optional"
+msgid "Optional Participant"
+msgstr "Ixtiyoriy iştirokçi"
+
+#: src/stringify.cpp:93
+#, kde-format
+msgctxt "@item non-participant copied for information"
+msgid "Observer"
+msgstr "Kuzatuvçi"
+
+#: src/stringify.cpp:102
+#, kde-format
+msgctxt "@item event, to-do or journal needs action"
+msgid "Needs Action"
+msgstr "Harakat talab qilinadi"
+
+#: src/stringify.cpp:104
+#, kde-format
+msgctxt "@item event, to-do or journal accepted"
+msgid "Accepted"
+msgstr "Qabul qilindi"
+
+#: src/stringify.cpp:106
+#, kde-format
+msgctxt "@item event, to-do or journal declined"
+msgid "Declined"
+msgstr "Rad etildi"
+
+#: src/stringify.cpp:108
+#, kde-format
+msgctxt "@item event or to-do tentatively accepted"
+msgid "Tentative"
+msgstr "Taxminiy"
+
+#: src/stringify.cpp:110
+#, kde-format
+msgctxt "@item event or to-do delegated"
+msgid "Delegated"
+msgstr "Topşirilgan"
+
+#: src/stringify.cpp:112
+#, kde-format
+msgctxt "@item to-do completed"
+msgid "Completed"
+msgstr "Bajarilgan"
+
+#: src/stringify.cpp:114
+#, kde-format
+msgctxt "@item to-do in process of being completed"
+msgid "In Process"
+msgstr "Jarayonda"
+
+#: src/stringify.cpp:116
+#, kde-format
+msgctxt "@item event or to-do status unknown"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: src/stringify.cpp:125
+#, kde-format
+msgctxt "@item alarm will pop-up a notification"
+msgid "Display"
+msgstr "Displey"
+
+#: src/stringify.cpp:128
+#, kde-format
+msgctxt "@item alarm will run a command"
+msgid "Procedure"
+msgstr "Jarayon"
+
+#: src/stringify.cpp:131
+#, kde-format
+msgctxt "@item alarm will send an email"
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: src/stringify.cpp:133
+#, kde-format
+msgctxt "@item alarm will play a sound"
+msgid "Audio"
+msgstr "Audio"
+
+#: src/stringify.cpp:145
+#, kde-format
+msgctxt "@item"
+msgid "Load Error"
+msgstr "Yuklaş xatoligi"
+
+#: src/stringify.cpp:148
+#, kde-format
+msgctxt "@item"
+msgid "Save Error"
+msgstr "Saqlaş xatoligi"
+
+#: src/stringify.cpp:151
+#, kde-format
+msgctxt "@item"
+msgid "Parse Error in libical"
+msgstr "libical da tahlil xatoligi"
+
+#: src/stringify.cpp:154
+#, kde-format
+msgctxt "@item"
+msgid "Parse Error in the kcalcore library"
+msgstr "kcalcore kutubxonasida tahlil xatoligi"
+
+#: src/stringify.cpp:157
+#, kde-format
+msgctxt "@item"
+msgid "No calendar component found."
+msgstr "Taqvim komponenti topilmadi."
+
+#: src/stringify.cpp:160 src/stringify.cpp:189
+#, kde-format
+msgctxt "@item"
+msgid "Expected iCalendar, got vCalendar format"
+msgstr "iCalendar kutilgan edi, vCalendar formati olindi"
+
+#: src/stringify.cpp:163
+#, kde-format
+msgctxt "@item"
+msgid "iCalendar Version 2.0 detected."
+msgstr "iCalendar 2.0 versiyasi aniqlandi."
+
+#: src/stringify.cpp:166 src/stringify.cpp:192
+#, kde-format
+msgctxt "@item"
+msgid "Expected iCalendar, got unknown format"
+msgstr "iCalendar kutilgan edi, nomaʼlum format olindi"
+
+#: src/stringify.cpp:169
+#, kde-format
+msgctxt "@item"
+msgid "Restriction violation"
+msgstr "Çeklov buzilişi"
+
+#: src/stringify.cpp:172
+#, kde-format
+msgctxt "@item"
+msgid "No writable resource found"
+msgstr "Yozib böladigan resurs topilmadi"
+
+#: src/stringify.cpp:176
+#, kde-format
+msgctxt "@item"
+msgid "Error saving to '%1'."
+msgstr "«%1» ga saqlaşda xatolik."
+
+#: src/stringify.cpp:180
+#, kde-format
+msgctxt "@item"
+msgid "Could not save '%1'"
+msgstr "«%1» ni saqlab bölmadi"
+
+#: src/stringify.cpp:183
+#, kde-format
+msgctxt "@item"
+msgid "libical error"
+msgstr "libical xatoligi"
+
+#: src/stringify.cpp:186
+#, kde-format
+msgctxt "@item"
+msgid "No VERSION property found"
+msgstr "VERSION xususiyati topilmadi"
+
+#: src/stringify.cpp:195
+#, kde-format
+msgctxt "@item"
+msgid "object is not a freebusy, event, todo or journal"
+msgstr "obyekt freebusy, tadbir, vazifa yoki jurnal emas"
+
+#: src/stringify.cpp:198
+#, kde-format
+msgctxt "@item"
+msgid "messageText is empty, unable to parse into a ScheduleMessage"
+msgstr "messageText böş, ScheduleMessage ga tahlil qilib bölmadi"
+
+#: src/stringify.cpp:201
+#, kde-format
+msgctxt "@item"
+msgid "icalparser is unable to parse messageText into a ScheduleMessage"
+msgstr "icalparser messageText ni ScheduleMessage ga tahlil qila olmadi"
+
+#: src/stringify.cpp:204
+#, kde-format
+msgctxt "@item"
+msgid "message does not contain ICAL_METHOD_PROPERTY"
+msgstr "xabarda ICAL_METHOD_PROPERTY mavjud emas"

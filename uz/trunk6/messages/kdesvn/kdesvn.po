@@ -1,0 +1,5568 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdesvn\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/askpass/kdesvn-askpass.cpp:36
+#, kde-format
+msgid "kdesvnaskpass"
+msgstr "kdesvnaskpass"
+
+#: src/askpass/kdesvn-askpass.cpp:38
+#, kde-format
+msgid "ssh-askpass for kdesvn"
+msgstr "kdesvn uçun sş-askpass"
+
+#: src/askpass/kdesvn-askpass.cpp:40
+#, kde-format
+msgid "Copyright (c) 2005-2009 Rajko Albrecht"
+msgstr "Mualliflik huquqi (c) 2005-2009 Rajko Albreçt"
+
+#: src/askpass/kdesvn-askpass.cpp:43
+#, kde-format
+msgid "Prompt"
+msgstr "Sörov"
+
+#: src/askpass/kdesvn-askpass.cpp:55
+#, kde-format
+msgid "Please enter your password below."
+msgstr "Iltimos, quyida parolingizni kiriting."
+
+#: src/askpass/kdesvn-askpass.cpp:75
+#, kde-format
+msgctxt "@title:window"
+msgid "Password"
+msgstr "Parol"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:51
+#, kde-format
+msgid "Checkout From Repository..."
+msgstr "Repozitoriydan oliş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:54
+#, kde-format
+msgid "Export..."
+msgstr "Eksport qiliş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:57
+#, kde-format
+msgid "Update (Kdesvn)"
+msgstr "Yangilaş (Kdesvn)"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:60
+#, kde-format
+msgid "Commit (Kdesvn)"
+msgstr "Tasdiqlaş (Kdesvn)"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:63
+#, kde-format
+msgid "kdesvn log (last 100)"
+msgstr "kdesvn jurnali (oxirgi 100)"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:66
+#, kde-format
+msgid "Export from a Subversion repository..."
+msgstr "Subversion repozitoriyidan eksport qiliş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:69
+#, kde-format
+msgid "Checkout from a repository..."
+msgstr "Repozitoriydan oliş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:74
+#, kde-format
+msgid "Detailed Subversion info"
+msgstr "Batafsil Subversion ma‘lumotlari"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:77
+#, kde-format
+msgid "Add to Repository"
+msgstr "Repozitoriyga qöşiş"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:80
+#: src/svnfrontend/maintreewidget.cpp:655
+#, kde-format
+msgid "Check for unversioned items"
+msgstr "Versiyalanmagan bandlarni tekşiriş"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:83
+#, kde-format
+msgid "Delete From Repository"
+msgstr "Repozitoriydan öçiriş"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:86
+#, kde-format
+msgid "Revert Local Changes"
+msgstr "Mahalliy özgarişlarni bekor qiliş"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:89
+#, kde-format
+msgid "Rename..."
+msgstr "Nomini özgartiriş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:92
+#, kde-format
+msgid "Import Repository"
+msgstr "Repozitoriyni import qiliş"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:97
+#, kde-format
+msgid "Switch..."
+msgstr "Almaştiriş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:100
+#: src/svnfrontend/maintreewidget.cpp:826
+#, kde-format
+msgid "Merge..."
+msgstr "Birlaştiriş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:105
+#, kde-format
+msgid "Blame..."
+msgstr "Mualliflikni körsatiş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:108
+#, kde-format
+msgid "Create Patch..."
+msgstr "Patç yaratiş..."
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:113
+#, kde-format
+msgid "Diff (local)"
+msgstr "Farq (mahalliy)"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:116
+#, kde-format
+msgid "Display revision tree"
+msgstr "Reviziya daraxtini körsatiş"
+
+#: src/fileitemactions/kdesvnactionsplugin.cpp:127
+#, kde-format
+msgid "Subversion (kdesvn)"
+msgstr "Subversion (kdesvn)"
+
+#: src/kdesvn.cpp:82
+#, kde-format
+msgid "&Bookmarks"
+msgstr "&Xatçöplar"
+
+#: src/kdesvn.cpp:106
+#, kde-format
+msgid "Create and open new repository"
+msgstr "Yangi repozitoriy yaratiş va oçiş"
+
+#: src/kdesvn.cpp:107
+#, kde-format
+msgid "Create and opens a new local Subversion repository"
+msgstr "Yangi mahalliy Subversion repozitoriyini yaratadi va oçadi"
+
+#: src/kdesvn.cpp:110
+#, kde-format
+msgid "Dump repository to file"
+msgstr "Repozitoriyni faylga damp qiliş"
+
+#: src/kdesvn.cpp:111
+#, kde-format
+msgid "Dump a Subversion repository to a file"
+msgstr "Subversion repozitoriyini faylga damp qiliş"
+
+#: src/kdesvn.cpp:114
+#, kde-format
+msgid "Hotcopy a repository"
+msgstr "Repozitoriydan tezkor nusxa oliş"
+
+#: src/kdesvn.cpp:115
+#, kde-format
+msgid "Hotcopy a Subversion repository to a new folder"
+msgstr "Subversion repozitoriyidan yangi jildga tezkor nusxa oliş"
+
+#: src/kdesvn.cpp:118
+#, kde-format
+msgid "Load dump into repository"
+msgstr "Dampni repozitoriyga yuklaş"
+
+#: src/kdesvn.cpp:119
+#, kde-format
+msgid "Load a dump file into a repository."
+msgstr "Damp faylini repozitoriyga yuklaş."
+
+#: src/kdesvn.cpp:122
+#, kde-format
+msgid "Add ssh identities to ssh-agent"
+msgstr "sş-agent ga sş identifikatorlarini qöşiş"
+
+#: src/kdesvn.cpp:123
+#, kde-format
+msgid "Force add ssh-identities to ssh-agent for future use."
+msgstr "Kelgusida foydalaniş uçun sş-agent ga sş identifikatorlarini majburiy qöşiş."
+
+#: src/kdesvn.cpp:126
+#, kde-format
+msgid "Info about kdesvn part"
+msgstr "kdesvn qismi haqida ma‘lumot"
+
+#: src/kdesvn.cpp:127
+#, kde-format
+msgid "Shows info about the kdesvn plugin and not the standalone application."
+msgstr "Mustaqil ilova haqida emas, balki kdesvn plagini haqida ma‘lumot körsatadi."
+
+#: src/kdesvn.cpp:130
+#, kde-format
+msgid "Show database content"
+msgstr "Ma‘lumotlar bazasi tarkibini körsatiş"
+
+#: src/kdesvn.cpp:131
+#, kde-format
+msgid "Show the content of log cache database"
+msgstr "Jurnal keşi ma‘lumotlar bazasi tarkibini körsatiş"
+
+#: src/kdesvn.cpp:138
+#, kde-format
+msgid ""
+"Could not load our part:\n"
+"%1"
+msgstr ""
+"Qismimizni yuklab bölmadi:\n"
+"%1"
+
+#: src/kdesvn.cpp:169
+#, kde-format
+msgid "Could not open URL %1"
+msgstr "%1 URL manzilini oçib bölmadi"
+
+#: src/kdesvn.cpp:201
+#, kde-format
+msgid "Recent opened URLs"
+msgstr "Yaqinda oçilgan URL manzillar"
+
+#: src/kdesvn.cpp:210
+#, kde-format
+msgid "Load last opened URL on start"
+msgstr "Işga tuşganda oxirgi oçilgan URL manzilini yuklaş"
+
+#: src/kdesvn.cpp:212
+#, kde-format
+msgid "Reload last opened URL if no one is given on command line"
+msgstr "Agar buyruq satrida heç biri körsatilmagan bölsa, oxirgi oçilgan URL manzilini qayta yuklaş"
+
+#: src/kdesvn.cpp:295
+#, kde-format
+msgid "Ready"
+msgstr "Tayyor"
+
+#: src/kdesvn_part.cpp:156
+#, kde-format
+msgid "Logs follow node changes"
+msgstr "Jurnallar tugun özgarişlarini kuzatib boradi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_display_ignored_files)
+#. i18n: ectx: label, entry, group (subversion)
+#: src/kdesvn_part.cpp:161 src/settings/display_settings.ui:57
+#: src/settings/kdesvn_part.kcfg:80
+#, kde-format
+msgid "Display ignored files"
+msgstr "E‘tiborga olinmagan fayllarni körsatiş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/kdesvn_part.cpp:166 src/settings/kdesvn_part.kcfg:84
+#, kde-format
+msgid "Display unknown files"
+msgstr "Noma‘lum fayllarni körsatiş"
+
+#: src/kdesvn_part.cpp:171
+#, kde-format
+msgid "Hide unchanged files"
+msgstr "Özgarmagan fayllarni yaşiriş"
+
+#: src/kdesvn_part.cpp:176
+#, kde-format
+msgid "Work online"
+msgstr "Onlayn işlaş"
+
+#: src/kdesvn_part.cpp:183
+#, kde-format
+msgid "Configure Kdesvn..."
+msgstr "Kdesvn ni sozlaş..."
+
+#: src/kdesvn_part.cpp:187
+#, kde-format
+msgid "About kdesvn part"
+msgstr "kdesvn qismi haqida"
+
+#: src/kdesvn_part.cpp:191
+#, kde-format
+msgid "Kdesvn Handbook"
+msgstr "Kdesvn qöllanmasi"
+
+#: src/kdesvn_part.cpp:282
+#, kde-format
+msgid ""
+"Built with Subversion library: %1\n"
+"Running Subversion library: %2"
+msgstr ""
+"Subversion kutubxonasi bilan yiğilgan: %1\n"
+"Işlayotgan Subversion kutubxonasi: %2"
+
+#: src/kdesvn_part.cpp:285
+#, kde-format
+msgid "kdesvn Part"
+msgstr "kdesvn qismi"
+
+#: src/kdesvn_part.cpp:287
+#, kde-format
+msgid "A Subversion Client by KDE (dynamic Part component)"
+msgstr "KDE tomonidan yaratilgan Subversion mijozi (dinamik Part komponenti)"
+
+#: src/kdesvn_part.cpp:289
+#, kde-format
+msgid ""
+"(C) 2005-2009 Rajko Albrecht,\n"
+"(C) 2015-2018 Christian Ehrlicher"
+msgstr ""
+"(C) 2005-2009 Rajko Albrecht,\n"
+"(C) 2015-2018 Christian Ehrlicher"
+
+#: src/kdesvn_part.cpp:292
+#, kde-format
+msgid "Original author and maintainer"
+msgstr "Asl muallif va qöllab-quvvatlovçi"
+
+#: src/kdesvn_part.cpp:293 src/main.cpp:43 src/main.cpp:44
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#. i18n: ectx: Menu (subversion_general)
+#: src/kdesvn_part.cpp:329 src/kdesvn_part.rc:19
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: src/kdesvn_part.cpp:329
+#, kde-format
+msgid "General Settings"
+msgstr "Umumiy sozlamalar"
+
+#. i18n: ectx: Menu (subversion_main)
+#: src/kdesvn_part.cpp:330 src/kdesvn_part.rc:17 src/kdesvnui.rc:25
+#, kde-format
+msgid "Subversion"
+msgstr "Subversion"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, SubversionSettings)
+#: src/kdesvn_part.cpp:330 src/settings/subversion_settings.ui:6
+#, kde-format
+msgid "Subversion Settings"
+msgstr "Subversion sozlamalari"
+
+#: src/kdesvn_part.cpp:331
+#, kde-format
+msgid "Timed jobs"
+msgstr "Vaqtli vazifalar"
+
+#: src/kdesvn_part.cpp:331
+#, kde-format
+msgid "Settings for timed jobs"
+msgstr "Vaqtli vazifalar sozlamalari"
+
+#: src/kdesvn_part.cpp:332
+#, kde-format
+msgid "Diff & Merge"
+msgstr "Farq va birlaştiriş"
+
+#: src/kdesvn_part.cpp:332
+#, kde-format
+msgid "Settings for diff and merge"
+msgstr "Farq va birlaştiriş sozlamalari"
+
+#: src/kdesvn_part.cpp:333
+#, kde-format
+msgid "Colors"
+msgstr "Ranglar"
+
+#: src/kdesvn_part.cpp:333
+#, kde-format
+msgid "Color Settings"
+msgstr "Rang sozlamalari"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, RevisionTreeSettings)
+#: src/kdesvn_part.cpp:334 src/settings/revisiontree_settings.ui:6
+#, kde-format
+msgid "Revision tree Settings"
+msgstr "Reviziya daraxti sozlamalari"
+
+#: src/kdesvn_part.cpp:334
+#, kde-format
+msgid "Revision tree"
+msgstr "Reviziya daraxti"
+
+#: src/kdesvn_part.cpp:336
+#, kde-format
+msgid "KIO / Command line"
+msgstr "KIO / Buyruq satri"
+
+#: src/kdesvn_part.cpp:338
+#, kde-format
+msgid "Settings for command line and KIO execution"
+msgstr "Buyruq satri va KIO bajarişi uçun sozlamalar"
+
+#. i18n: ectx: Menu (settings)
+#: src/kdesvn_part.rc:5
+#, kde-format
+msgid "Subversion settings"
+msgstr "Subversion sozlamalari"
+
+#. i18n: ectx: Menu (quicksettings)
+#: src/kdesvn_part.rc:7 src/kdesvnui.rc:43
+#, kde-format
+msgid "Quick settings"
+msgstr "Tezkor sozlamalar"
+
+#. i18n: ectx: Menu (subversion_working_copy)
+#: src/kdesvn_part.rc:49
+#, kde-format
+msgid "Working copy"
+msgstr "Işçi nusxa"
+
+#. i18n: ectx: Menu (subversion_repo)
+#: src/kdesvn_part.rc:75
+#, kde-format
+msgid "Repository"
+msgstr "Repozitoriy"
+
+#. i18n: ectx: Menu (generic_view)
+#: src/kdesvn_part.rc:82
+#, kde-format
+msgid "View"
+msgstr "Köriniş"
+
+#. i18n: ectx: Menu (log_cache)
+#: src/kdesvn_part.rc:89
+#, kde-format
+msgid "Log cache"
+msgstr "Jurnal keşi"
+
+#. i18n: ectx: Menu (help)
+#: src/kdesvn_part.rc:98 src/kdesvnui.rc:52
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: Menu (local_context_single_conflicted)
+#. i18n: ectx: Menu (local_context_single_versioned)
+#. i18n: ectx: Menu (local_context_single_unversioned)
+#. i18n: ectx: Menu (local_context_multi)
+#: src/kdesvn_part.rc:106 src/kdesvn_part.rc:113 src/kdesvn_part.rc:154
+#: src/kdesvn_part.rc:162
+#, kde-format
+msgid "Actions"
+msgstr "Amallar"
+
+#. i18n: ectx: ToolBar (subversionToolBar)
+#: src/kdesvn_part.rc:242 src/kdesvnui.rc:58
+#, kde-format
+msgid "Subversion toolbar"
+msgstr "Subversion asboblar paneli"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: src/kdesvn_part.rc:260 src/kdesvnui.rc:62
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: src/kdesvnd/kdesvnd.cpp:233
+#, kde-format
+msgctxt "@title:window"
+msgid "Enter Password for Realm %1"
+msgstr "%1 sohasi uçun parolni kiriting"
+
+#: src/kdesvnd/kdesvnd.cpp:249 src/svnfrontend/ccontextlistener.cpp:284
+#, kde-format
+msgid "Open a file with a #PKCS12 certificate"
+msgstr "#PKCS12 sertifikati bölgan faylni oçiş"
+
+#: src/kdesvnd/kdesvnd.cpp:336
+#, kde-format
+msgid "Current task"
+msgstr "Joriy vazifa"
+
+#: src/kdesvnd/kdesvnd.cpp:348
+#, kde-format
+msgid "Current transfer"
+msgstr "Joriy uzatiş"
+
+#: src/kdesvnd/ksvnjobview.cpp:52
+#, kde-format
+msgid "bytes"
+msgstr "bayt"
+
+#. i18n: ectx: Menu (file)
+#: src/kdesvnui.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (subversion_admin)
+#: src/kdesvnui.rc:10
+#, kde-format
+msgid "Subversion Admin"
+msgstr "Subversion ma‘muriyati"
+
+#. i18n: ectx: Menu (database_menu)
+#: src/kdesvnui.rc:30
+#, kde-format
+msgid "Database"
+msgstr "Maʼlumot bazasi"
+
+#. i18n: ectx: Menu (settings)
+#: src/kdesvnui.rc:35
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#: src/kdesvnview.cpp:132 src/kdesvnview.cpp:166
+#, kde-format
+msgid "Repository opened"
+msgstr "Repozitoriy oçildi"
+
+#: src/kdesvnview.cpp:172
+#, kde-format
+msgid "Could not open repository"
+msgstr "Repozitoriyni oçib bölmadi"
+
+#: src/kdesvnview.cpp:197
+#, kde-format
+msgid "No repository open"
+msgstr "Heç qanday repozitoriy oçiq emas"
+
+#: src/kdesvnview.cpp:257
+#, kde-format
+msgctxt "@title:window"
+msgid "Hotcopy a Repository"
+msgstr "Repozitoriydan tezkor nusxa oliş"
+
+#: src/kdesvnview.cpp:275
+#, kde-format
+msgid "Hotcopy finished."
+msgstr "Tezkor nusxa oliş tugallandi."
+
+#: src/kdesvnview.cpp:284
+#, kde-format
+msgctxt "@title:window"
+msgid "Load a Repository From an svndump"
+msgstr "svndump dan repozitoriyni yuklaş"
+
+#: src/kdesvnview.cpp:334
+#, kde-format
+msgctxt "@title:window"
+msgid "Load Dump"
+msgstr "Dampni yuklaş"
+
+#: src/kdesvnview.cpp:334
+#, kde-format
+msgid "Loading a dump into a repository."
+msgstr "Damp repozitoriyga yuklanmoqda."
+
+#: src/kdesvnview.cpp:336
+#, kde-format
+msgid "Loading dump finished."
+msgstr "Dampni yuklaş tugallandi."
+
+#: src/kdesvnview.cpp:346
+#, kde-format
+msgctxt "@title:window"
+msgid "Dump a Repository"
+msgstr "Repozitoriyni damp qiliş"
+
+#: src/kdesvnview.cpp:386
+#, kde-format
+msgctxt "@title:window"
+msgid "Dump"
+msgstr "Damp"
+
+#: src/kdesvnview.cpp:386
+#, kde-format
+msgid "Dumping a repository"
+msgstr "Repozitoriy damp qilinmoqda"
+
+#: src/kdesvnview.cpp:388
+#, kde-format
+msgid "Dump finished."
+msgstr "Damp qiliş tugallandi."
+
+#: src/kdesvnview.cpp:433
+#, kde-format
+msgid "Inserted %v not cached log entries of %m."
+msgstr "%m dan %v ta keşlanmagan jurnal yozuvlari kiritildi."
+
+#: src/kiosvn/kiolistener.cpp:71 src/kiosvn/kiosvn.cpp:768
+#, kde-format
+msgid "Wrong or missing log (may cancel pressed)."
+msgstr "Notöğri yoki yetişmayotgan jurnal (bekor qiliş bosilgan bölişi mumkin)."
+
+#: src/kiosvn/kiolistener.cpp:102
+#, kde-format
+msgid "A (bin) %1"
+msgstr "A (bin) %1"
+
+#: src/kiosvn/kiolistener.cpp:104 src/kiosvn/kiolistener.cpp:139
+#, kde-format
+msgid "A %1"
+msgstr "A %1"
+
+#: src/kiosvn/kiolistener.cpp:112 src/kiosvn/kiolistener.cpp:135
+#, kde-format
+msgid "D %1"
+msgstr "D %1"
+
+#: src/kiosvn/kiolistener.cpp:115
+#, kde-format
+msgid "Restored %1."
+msgstr "%1 tiklandi."
+
+#: src/kiosvn/kiolistener.cpp:118
+#, kde-format
+msgid "Reverted %1."
+msgstr "%1 qaytarildi."
+
+#: src/kiosvn/kiolistener.cpp:121
+#, kde-format
+msgid ""
+"Failed to revert %1.\n"
+"Try updating instead."
+msgstr ""
+"%1 ni qaytarib bölmadi.\n"
+"Buning örniga yangilab köring."
+
+#: src/kiosvn/kiolistener.cpp:124
+#, kde-format
+msgid "Resolved conflicted state of %1."
+msgstr "%1 ning ziddiyatli holati hal qilindi."
+
+#: src/kiosvn/kiolistener.cpp:128
+#, kde-format
+msgid "Skipped missing target %1."
+msgstr "Yetişmayotgan %1 maqsadi ötkazib yuborildi."
+
+#: src/kiosvn/kiolistener.cpp:130
+#, kde-format
+msgid "Skipped %1."
+msgstr "%1 ötkazib yuborildi."
+
+#: src/kiosvn/kiolistener.cpp:180
+#, kde-format
+msgid "Finished at revision %1."
+msgstr "%1-reviziyada tugallandi."
+
+#: src/kiosvn/kiolistener.cpp:182
+#, kde-format
+msgid "Update finished."
+msgstr "Yangilaş tugallandi."
+
+#: src/kiosvn/kiolistener.cpp:186
+#, kde-format
+msgid "Finished external at revision %1."
+msgstr "Taşqi obyekt %1-reviziyada tugallandi."
+
+#: src/kiosvn/kiolistener.cpp:188
+#, kde-format
+msgid "Finished external."
+msgstr "Taşqi obyekt tugallandi."
+
+#: src/kiosvn/kiolistener.cpp:198
+#, kde-format
+msgid "Fetching external item into %1."
+msgstr "Taşqi band %1 ga olinmoqda."
+
+#: src/kiosvn/kiolistener.cpp:202
+#, kde-format
+msgid "Status against revision: %1."
+msgstr "Reviziyaga nisbatan holat: %1."
+
+#: src/kiosvn/kiolistener.cpp:206
+#, kde-format
+msgid "Performing status on external item at %1."
+msgstr "%1 dagi taşqi bandda holat tekşirilmoqda."
+
+#: src/kiosvn/kiolistener.cpp:209
+#, kde-format
+msgid "Sending %1."
+msgstr "%1 yuborilmoqda."
+
+#: src/kiosvn/kiolistener.cpp:213
+#, kde-format
+msgid "Adding (bin) %1."
+msgstr "%1 (bin) qöşilmoqda."
+
+#: src/kiosvn/kiolistener.cpp:215
+#, kde-format
+msgid "Adding %1."
+msgstr "%1 qöşilmoqda."
+
+#: src/kiosvn/kiolistener.cpp:219
+#, kde-format
+msgid "Deleting %1."
+msgstr "%1 öçirilmoqda."
+
+#: src/kiosvn/kiolistener.cpp:222
+#, kde-format
+msgid "Replacing %1."
+msgstr "%1 almaştirilmoqda."
+
+#: src/kiosvn/kiolistener.cpp:228
+#, kde-format
+msgid "Transmitting file data "
+msgstr "Fayl ma‘lumotlari uzatilmoqda "
+
+#: src/kiosvn/kiosvn.cpp:295 src/kiosvn/kiosvn.cpp:344
+#: src/kiosvn/kiosvn.cpp:484
+#, kde-format
+msgid "Can only write on HEAD revision."
+msgstr "Faqat HEAD reviziyasiga yoziş mumkin."
+
+#: src/kiosvn/kiosvn.cpp:331
+#, kde-format
+msgid "Renaming %1 to %2 successful"
+msgstr "%1 ni %2 ga qayta nomlaş muvaffaqiyatli yakunlandi"
+
+#: src/kiosvn/kiosvn.cpp:363
+#, kde-format
+msgid "Overwriting existing items is disabled in settings."
+msgstr "Mavjud bandlarning ustidan yoziş sozlamalarda öçirilgan."
+
+#: src/kiosvn/kiosvn.cpp:370
+#, kde-format
+msgid "Start checking out to temporary folder"
+msgstr "Vaqtinçalik jildga oliş boşlanmoqda"
+
+#: src/kiosvn/kiosvn.cpp:373
+#, kde-format
+msgid "Checking out %1"
+msgstr "%1 olinmoqda"
+
+#: src/kiosvn/kiosvn.cpp:381
+#, kde-format
+msgid "Temporary checkout done."
+msgstr "Vaqtinçalik oliş bajarildi."
+
+#: src/kiosvn/kiosvn.cpp:385
+#, kde-format
+msgid "Could not write to existing item."
+msgstr "Mavjud bandga yozib bölmadi."
+
+#: src/kiosvn/kiosvn.cpp:391
+#, kde-format
+msgid "Could not open temporary file"
+msgstr "Vaqtinçalik faylni oçib bölmadi"
+
+#: src/kiosvn/kiosvn.cpp:412
+#, kde-format
+msgid "Could not retrieve data for write."
+msgstr "Yoziş uçun ma‘lumotlarni olib bölmadi."
+
+#: src/kiosvn/kiosvn.cpp:419
+#, kde-format
+msgid "Committing %1"
+msgstr "%1 tasdiqlanmoqda"
+
+#: src/kiosvn/kiosvn.cpp:441
+#, kde-format
+msgid "Wrote %1 to repository"
+msgstr "%1 repozitoriyga yozildi"
+
+#: src/kiosvn/kiosvn.cpp:469
+#, kde-format
+msgid "Copied %1 to %2"
+msgstr "%1 dan %2 ga nusxa olindi"
+
+#: src/kiosvn/kiosvn.cpp:788 src/svnfrontend/svnactions.cpp:1122
+#: src/svnfrontend/svnactions.cpp:2340
+#, kde-format
+msgid "Committed revision %1."
+msgstr "%1-reviziya tasdiqlandi."
+
+#: src/kiosvn/kiosvn.cpp:790
+#, kde-format
+msgid "Nothing to commit."
+msgstr "Tasdiqlaş uçun heç narsa yöq."
+
+#: src/kiosvn/kiosvn.cpp:837
+#, kde-format
+msgid "Empty logs"
+msgstr "Böş jurnallar"
+
+#: src/ksvnwidgets/authdialogwidget.cpp:34
+#, kde-format
+msgid "Store password (into KDE Wallet)"
+msgstr "Parolni saqlaş (KDE Hamyoniga)"
+
+#: src/ksvnwidgets/authdialogwidget.cpp:35
+#, kde-format
+msgid "Store password (into Subversion' simple storage)"
+msgstr "Parolni saqlaş (Subversion ning oddiy saqlagiçiga)"
+
+#: src/ksvnwidgets/authdialogwidget.cpp:37
+#, kde-format
+msgid "Enter authentication info for %1"
+msgstr "%1 uçun autentifikatsiya ma‘lumotlarini kiriting"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, AuthDialogWidget)
+#: src/ksvnwidgets/authdlg.ui:14
+#, kde-format
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#. i18n: ectx: property (text), widget (QLabel, m_PasswordLabel)
+#: src/ksvnwidgets/authdlg.ui:32
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_UsernameLabel)
+#: src/ksvnwidgets/authdlg.ui:52
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, CommitMessage)
+#: src/ksvnwidgets/commitmessage.ui:6
+#, kde-format
+msgid "Commit Message"
+msgstr "Qayd xabari (commit message)"
+
+#. i18n: ectx: property (text), widget (QLabel, m_Reviewlabel)
+#: src/ksvnwidgets/commitmessage.ui:27
+#, kde-format
+msgid "Review affected items"
+msgstr "Ta‘sirlangan bandlarni körib çiqiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_SelectAllButton)
+#: src/ksvnwidgets/commitmessage.ui:63
+#, kde-format
+msgid "Select all"
+msgstr "Hammasini tanlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_UnselectAllButton)
+#: src/ksvnwidgets/commitmessage.ui:70
+#, kde-format
+msgid "Unselect all"
+msgstr "Tanlovni bekor qiliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_HideNewItems)
+#: src/ksvnwidgets/commitmessage.ui:77 src/ksvnwidgets/commitmsg_impl.cpp:457
+#, kde-format
+msgid "Hide new items"
+msgstr "Yangi bandlarni yaşiriş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_MarkUnversioned)
+#: src/ksvnwidgets/commitmessage.ui:87
+#, kde-format
+msgid "Mark all new e.g. not versioned items for add and commit."
+msgstr "Qöşiş va tasdiqlaş uçun barça yangi, ya‘ni versiyalanmagan bandlarni belgilaş."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_MarkUnversioned)
+#: src/ksvnwidgets/commitmessage.ui:90
+#, kde-format
+msgid "Select new items"
+msgstr "Yangi bandlarni tanlaş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_UnmarkUnversioned)
+#: src/ksvnwidgets/commitmessage.ui:97
+#, kde-format
+msgid "Unmark all unversioned items so they will be ignored."
+msgstr "Barça versiyalanmagan bandlarni e‘tiborga olinmasligi uçun tanlovdan çiqariş."
+
+#. i18n: ectx: property (text), widget (QPushButton, m_UnmarkUnversioned)
+#: src/ksvnwidgets/commitmessage.ui:100
+#, kde-format
+msgid "Unselect new items"
+msgstr "Yangi bandlar tanlovini bekor qiliş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_RevertItemButton)
+#: src/ksvnwidgets/commitmessage.ui:107
+#, kde-format
+msgid "Revert highlighted item"
+msgstr "Ajratilgan bandni qaytariş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_RevertItemButton)
+#: src/ksvnwidgets/commitmessage.ui:110
+#, kde-format
+msgid "Revert item"
+msgstr "Bandni qaytariş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_DiffItem)
+#: src/ksvnwidgets/commitmessage.ui:117
+#, kde-format
+msgid "Generates and display difference against repository of selected item"
+msgstr "Tanlangan bandning repozitoriyga nisbatan farqini yaratadi va körsatadi"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_DiffItem)
+#: src/ksvnwidgets/commitmessage.ui:120
+#, kde-format
+msgid "Diff item"
+msgstr "Band farqi"
+
+#. i18n: ectx: property (text), widget (QLabel, m_HeadLabel)
+#: src/ksvnwidgets/commitmessage.ui:152
+#, kde-format
+msgid "Enter a log message"
+msgstr "Jurnal xabarini kiriting"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, m_LogHistory)
+#: src/ksvnwidgets/commitmessage.ui:184
+#, kde-format
+msgid "Last used log messages"
+msgstr "Oxirgi işlatilgan jurnal xabarlari"
+
+#. i18n: ectx: property (text), widget (QLabel, m_LogLabel)
+#: src/ksvnwidgets/commitmessage.ui:199
+#, kde-format
+msgid "Or insert one of the last:"
+msgstr "Yoki oxirgilaridan birini kiriting:"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_insert_file_button)
+#: src/ksvnwidgets/commitmessage.ui:215
+#, kde-format
+msgid "Insert Text File..."
+msgstr "Matn faylini kiritiş..."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_keepLocksButton)
+#: src/ksvnwidgets/commitmessage.ui:226
+#, kde-format
+msgid "If checked commit will not release locks."
+msgstr "Agar belgilangan bölsa, tasdiqlaş qulflarni böşatmaydi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_keepLocksButton)
+#: src/ksvnwidgets/commitmessage.ui:229
+#, kde-format
+msgid "Keep locks"
+msgstr "Qulflarni saqlaş"
+
+#: src/ksvnwidgets/commitmsg_impl.cpp:291
+#, kde-format
+msgctxt "@title:window"
+msgid "Commit Log"
+msgstr "Tasdiqlaş jurnali"
+
+#: src/ksvnwidgets/commitmsg_impl.cpp:457
+#, kde-format
+msgid "Show new items"
+msgstr "Yangi bandlarni körsatiş"
+
+#: src/ksvnwidgets/commitmsg_impl.cpp:480
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Text File to Insert"
+msgstr "Kiritiş uçun matn faylini tanlaş"
+
+#: src/ksvnwidgets/commitmsg_impl.cpp:481
+#, kde-format
+msgid "Select text file to insert:"
+msgstr "Kiritiş uçun matn faylini tanlang:"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, DeleteForm)
+#: src/ksvnwidgets/deleteform.ui:14 src/svnfrontend/svnactions.cpp:1638
+#, kde-format
+msgid "Really delete these entries?"
+msgstr "Uşbu yozuvlarni haqiqatan ham öçirmoqçimisiz?"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_forceDelete)
+#: src/ksvnwidgets/deleteform.ui:23
+#, kde-format
+msgid "Force delete of changed items"
+msgstr "Özgarğan bandlarni majburiy öçiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_keepLocal)
+#: src/ksvnwidgets/deleteform.ui:30
+#, kde-format
+msgid "Keep local copies"
+msgstr "Mahalliy nusxalarni saqlaş"
+
+#. i18n: ectx: property (toolTip), widget (QComboBox, m_DepthCombo)
+#. i18n: ectx: property (statusTip), widget (QComboBox, m_DepthCombo)
+#: src/ksvnwidgets/depthselector.ui:29 src/ksvnwidgets/depthselector.ui:32
+#, kde-format
+msgid "Select depth of operation"
+msgstr "Amal çuqurligini tanlang"
+
+#. i18n: ectx: property (whatsThis), widget (QComboBox, m_DepthCombo)
+#: src/ksvnwidgets/depthselector.ui:41
+#, kde-format
+msgid ""
+"<p ><b>Kind of depth</b>: </p>\n"
+"<p ><i>empty depth</i><br />\n"
+"Just the named directory, no entries. Updates will not pull in any files or su"
+"bdirectories not already present. </p>\n"
+"<p><i>Files depth</i><br />Folder and its file children, but not subdirs. Upda"
+"tes will pull in any files not already present, but not subdirectories. </p>\n"
+"<p><i>Immediate depth</i><br />Folder and its entries. Updates will pull in an"
+"y files or subdirectories not already present; those subdirectories entries wi"
+"ll have depth-empty. </p>\n"
+"<p>\n"
+"<i>Infinity depth</i><br />Updates will pull in any files or subdirectories no"
+"t already present; those subdirectories' this_dir entries will have depth-infi"
+"nity.<br />Equivalent to the pre-1.5 default update behavior. </p>"
+msgstr ""
+"<p ><b>Çuqurlik turi</b>: </p>\n"
+"<p ><i>böş çuqurlik</i><br />\n"
+"Faqat nomlangan katalog, heç qanday yozuvlarsiz. Yangilaşlar hali mavjud bölmağan birorta fayl yoki içki kataloglarni tortib olmaydi. </p>\n"
+"<p><i>Fayllar çuqurligi</i><br />Jild va uning fayl bolalari, lekin içki kataloglar emas. Yangilaşlar hali mavjud bölmağan har qanday fayllarni tortib oladi, lekin içki kataloglarni emas. </p>\n"
+"<p><i>Bevosita çuqurlik</i><br />Jild va uning yozuvlari. Yangilaşlar hali mavjud bölmağan har qanday fayllar yoki içki kataloglarni tortib oladi; uşbu içki kataloglar yozuvlari depth-empty ga ega böladi. </p>\n"
+"<p>\n"
+"<i>Çeksiz çuqurlik</i><br />Yangilaşlar hali mavjud bölmağan har qanday fayllar yoki içki kataloglarni tortib oladi; uşbu içki kataloglarning this_dir yozuvlari depth-infinity ga ega böladi.<br />1.5 dan oldingi standart yangilaş xatti-harakatiga ekvivalent. </p>"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_DepthCombo)
+#: src/ksvnwidgets/depthselector.ui:45
+#, kde-format
+msgid "Empty Depth"
+msgstr "Böş çuqurlik"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_DepthCombo)
+#: src/ksvnwidgets/depthselector.ui:50
+#, kde-format
+msgid "Files Depth"
+msgstr "Fayllar çuqurligi"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_DepthCombo)
+#: src/ksvnwidgets/depthselector.ui:55
+#, kde-format
+msgid "Immediate Depth"
+msgstr "Bevosita çuqurlik"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, m_DepthCombo)
+#: src/ksvnwidgets/depthselector.ui:60
+#, kde-format
+msgid "Infinity Depth (recurse)"
+msgstr "Çeksiz çuqurlik (rekursiv)"
+
+#: src/ksvnwidgets/diffbrowser.cpp:51
+#, kde-format
+msgid "Ctrl-F for search, F3 or Shift-F3 for search again."
+msgstr "Qidiriş uçun Ctrl-F, qayta qidiriş uçun F3 yoki Şift-F3."
+
+#: src/ksvnwidgets/diffbrowser.cpp:53
+#, kde-format
+msgid ""
+"<b>Display differences between files</b><p>You may search inside text with Ctr"
+"l-F.</p><p>F3 for search forward again, Shift-F3 for search backward again.</p"
+"><p>You may save the (original) output with Ctrl-S.</p>"
+msgstr "<b>Fayllar orasidagi farqlarni körsatiş</b><p>Matn içida Ctrl-F bilan qidirişingiz mumkin.</p><p>Oldinga qayta qidiriş uçun F3, orqaga qayta qidiriş uçun Şift-F3.</p><p>(Asl) çiqişni Ctrl-S bilan saqlaşingiz mumkin.</p>"
+
+#: src/ksvnwidgets/diffbrowser.cpp:89
+#, kde-format
+msgid "Save diff"
+msgstr "Farqni saqlaş"
+
+#: src/ksvnwidgets/diffbrowser.cpp:89
+#, kde-format
+msgid "Patch file (*.diff *.patch)"
+msgstr "Patç fayli (*.diff *.patç)"
+
+#: src/ksvnwidgets/diffbrowser.cpp:172
+#, kde-format
+msgid ""
+"End of document reached.\n"
+"Continue from the beginning?"
+msgstr ""
+"Hujjatning oxiriga yetildi.\n"
+"Boşidan davom etilsinmi?"
+
+#: src/ksvnwidgets/diffbrowser.cpp:174 src/ksvnwidgets/diffbrowser.cpp:186
+#, kde-format
+msgid "Find"
+msgstr "Qidiriş"
+
+#: src/ksvnwidgets/diffbrowser.cpp:184
+#, kde-format
+msgid ""
+"Beginning of document reached.\n"
+"Continue from the end?"
+msgstr ""
+"Hujjatning boşiga yetildi.\n"
+"Oxiridan davom etilsinmi?"
+
+#. i18n: ectx: property (text), widget (QLabel, m_Mainlabel)
+#: src/ksvnwidgets/encodingselector.ui:30
+#, kde-format
+msgid "Select encoding:"
+msgstr "Kodlaşni tanlang:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, m_encodingList)
+#: src/ksvnwidgets/encodingselector.ui:44
+#, kde-format
+msgid "Default UTF-8"
+msgstr "Standart UTF-8"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_ChangedList)
+#: src/ksvnwidgets/models/commitmodel.cpp:191
+#: src/svnfrontend/svnlogdlg.ui:158
+#, kde-format
+msgid "Action"
+msgstr "Amal"
+
+#: src/ksvnwidgets/models/commitmodel.cpp:194
+#, kde-format
+msgid "Entry"
+msgstr "Yozuv"
+
+#: src/ksvnwidgets/models/commitmodelhelper.cpp:35
+#: src/svnfrontend/maintreewidget.cpp:696
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#: src/ksvnwidgets/models/commitmodelhelper.cpp:39
+#: src/svnfrontend/ccontextlistener.cpp:67
+#: src/svnfrontend/copymoveview_impl.cpp:50
+#: src/svnfrontend/maintreewidget.cpp:568
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: src/ksvnwidgets/models/commitmodelhelper.cpp:43
+#: src/svnfrontend/ccontextlistener.cpp:68
+#: src/svnfrontend/maintreewidget.cpp:711
+#: src/svnfrontend/maintreewidget.cpp:720
+#: src/svnfrontend/svnactions.cpp:1041
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: src/ksvnwidgets/models/commitmodelhelper.cpp:47
+#, kde-format
+msgid "Modify (content or property)"
+msgstr "Özgartiriş (tarkib yoki xususiyat)"
+
+#: src/ksvnwidgets/models/commitmodelhelper.cpp:51
+#: src/svnfrontend/svnactions.cpp:799
+#, kde-format
+msgid "Replace"
+msgstr "Almaştiriş"
+
+#: src/ksvnwidgets/models/commitmodelhelper.cpp:55
+#, kde-format
+msgid "(Un)Lock"
+msgstr "Qulflaş / Qulfdan çiqariş"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, RevertForm)
+#: src/ksvnwidgets/revertform.ui:14
+#, kde-format
+msgid "Revert entries"
+msgstr "Yozuvlarni qaytariş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_headLine)
+#: src/ksvnwidgets/revertform.ui:20
+#, kde-format
+msgid "Really revert these entries to pristine state?"
+msgstr "Uşbu yozuvlarni haqiqatan ham asl holatiga qaytarmoqçimisiz?"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:33
+#, kde-format
+msgid "Accept permanently"
+msgstr "Doimiy qabul qiliş"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:34
+#, kde-format
+msgid "Accept temporarily"
+msgstr "Vaqtinçalik qabul qiliş"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:35
+#, kde-format
+msgid "Reject"
+msgstr "Rad etiş"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:46
+#, kde-format
+msgid "Error validating server certificate for '%1'"
+msgstr "«%1» uçun server sertifikatini tekşirişda xato"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:71
+#, kde-format
+msgid "Failure reasons"
+msgstr "Muvaffaqiyatsizlik sabablari"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:79
+#, kde-format
+msgid "Realm"
+msgstr "Soha"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:80
+#, kde-format
+msgid "Host"
+msgstr "Xost"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:81
+#, kde-format
+msgid "Valid from"
+msgstr "Amal qiliş boşlanişi"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:82
+#, kde-format
+msgid "Valid until"
+msgstr "Amal qiliş tugaşi"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:83
+#, kde-format
+msgid "Issuer name"
+msgstr "Beruvçi nomi"
+
+#: src/ksvnwidgets/ssltrustprompt.cpp:84
+#, kde-format
+msgid "Fingerprint"
+msgstr "Barmoq izi"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, SslTrustPrompt)
+#: src/ksvnwidgets/ssltrustprompt.ui:14
+#, kde-format
+msgid "Trust SSL certificate"
+msgstr "SSL sertifikatiga işoniş"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "kdesvn"
+msgstr "kdesvn"
+
+#: src/main.cpp:40
+#, kde-format
+msgid "A Subversion Client by KDE (standalone application)"
+msgstr "KDE tomonidan yaratilgan Subversion mijozi (mustaqil ilova)"
+
+#: src/main.cpp:42
+#, kde-format
+msgid ""
+"(C) 2005-2009 Rajko Albrecht,\n"
+"(C) 2015-2019 Christian Ehrlicher"
+msgstr ""
+"(C) 2005-2009 Rajko Albrecht,\n"
+"(C) 2015-2019 Christian Ehrlicher"
+
+#: src/main.cpp:43
+#, kde-format
+msgid "Rajko Albrecht"
+msgstr "Rajko Albreçt"
+
+#: src/main.cpp:44
+#, kde-format
+msgid "Christian Ehrlicher"
+msgstr "Christian Ehrlicher"
+
+#: src/main.cpp:49
+#, kde-format
+msgid "Execute single Subversion command on specific revision(-range)"
+msgstr "Muayyan reviziyada (-diapazonda) bitta Subversion buyruğini bajariş"
+
+#: src/main.cpp:49
+#, kde-format
+msgid "startrev[:endrev]"
+msgstr "boşlanğiçrev[:oxirgirev]"
+
+#: src/main.cpp:50
+#, kde-format
+msgid "Ask for revision when executing single command"
+msgstr "Bitta buyruqni bajarişda reviziyani söraş"
+
+#: src/main.cpp:51
+#, kde-format
+msgid "Force operation"
+msgstr "Amalni majburlaş"
+
+#: src/main.cpp:52
+#, kde-format
+msgid "Save output of Subversion command (eg \"cat\") into file <file>"
+msgstr "Subversion buyruği (masalan, \"cat\") natijasini <file> fayliga saqlaş"
+
+#: src/main.cpp:52
+#, kde-format
+msgid "<file>"
+msgstr "<fayl>"
+
+#: src/main.cpp:53
+#, kde-format
+msgid "Limit log output to <number>"
+msgstr "Jurnal çiqişini <number> ta bilan çeklaş"
+
+#: src/main.cpp:53
+#, kde-format
+msgid "<number>"
+msgstr "<raqam>"
+
+#: src/main.cpp:54
+#, kde-format
+msgid "Execute Subversion command (\"exec help\" for more information)"
+msgstr "Subversion buyruğini bajariş (qöşimça ma‘lumot uçun \"exec help\")"
+
+#: src/main.cpp:55
+#, kde-format
+msgid "Document to open"
+msgstr "Oçiladigan hujjat"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_cmdline_show_logwindow)
+#: src/settings/cmdexecsettings.ui:11
+#, kde-format
+msgid "Show a small window containing the log after command executed"
+msgstr "Buyruq bajarilgandan söng jurnalni öz içiga olgan kiçik oynani körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_cmdline_show_logwindow)
+#: src/settings/cmdexecsettings.ui:14
+#, kde-format
+msgid "Show log after executing a command"
+msgstr "Buyruqni bajargandan söng jurnalni körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: src/settings/cmdexecsettings.ui:23
+#, kde-format
+msgid "Minimum log lines to show:"
+msgstr "Körsatiladigan minimal jurnal satrlari:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, kcfg_cmdline_log_minline)
+#: src/settings/cmdexecsettings.ui:33
+#, kde-format
+msgid ""
+"The minimum a log output must contain before kdesvn shows a single log window"
+msgstr "kdesvn bitta jurnal oynasini körsatişidan oldin jurnal çiqişida bölişi kerak bölgan minimal satrlar soni"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, kcfg_cmdline_log_minline)
+#: src/settings/cmdexecsettings.ui:39
+#, kde-format
+msgctxt "no limit"
+msgid "No minimum"
+msgstr "Minimumsiz"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_no_konqueror_contextmenu)
+#: src/settings/cmdexecsettings.ui:51
+#, kde-format
+msgid "If set, kdesvn will not show a menu inside \"Action\" menu of Konqueror"
+msgstr "Agar belgilangan bölsa, kdesvn Konqueror ning «Amal» menyusi içida menyu körsatmaydi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_no_konqueror_contextmenu)
+#: src/settings/cmdexecsettings.ui:54
+#, kde-format
+msgid "Do not display context menu in Konqueror"
+msgstr "Konqueror da kontekst menyusini körsatmaslik"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_no_konqueror_toplevelmenu)
+#: src/settings/cmdexecsettings.ui:61
+#, kde-format
+msgid ""
+"If set, kdesvn will not show some extra actions inside \"Action\" menu of Konq"
+"ueror/Dolphin"
+msgstr "Agar belgilangan bölsa, kdesvn Konqueror/Dolphin ning «Amal» menyusi içida ba‘zi qöşimça amallarni körsatmaydi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_no_konqueror_toplevelmenu)
+#: src/settings/cmdexecsettings.ui:64
+#, kde-format
+msgid "Do not display entries in toplevel action menu"
+msgstr "Yuqori darajadagi amal menyusida yozuvlarni körsatmaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_kio_use_standard_logmsg)
+#: src/settings/cmdexecsettings.ui:71
+#, kde-format
+msgid "KIO operations use standard log message"
+msgstr "KIO amallari standart jurnal xabaridan foydalanadi"
+
+#. i18n: ectx: property (text), widget (QLabel, stdLogmsgLabel)
+#: src/settings/cmdexecsettings.ui:80
+#, kde-format
+msgid "Standard message:"
+msgstr "Standart xabar:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_kio_can_overwrite)
+#: src/settings/cmdexecsettings.ui:98
+#, kde-format
+msgid "Can KIO overwrite existing files?"
+msgstr "KIO mavjud fayllarning ustidan yoza oladimi?"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_kio_can_overwrite)
+#: src/settings/cmdexecsettings.ui:103
+#, kde-format
+msgid ""
+"If this flag is set, you will have a simple write support for existing items. "
+"E.g. you can open files in your editor and save them direct without checking o"
+"ut them before (kdesvn will do it in background).\n"
+"\n"
+"Use this only if you are sure what you are doing."
+msgstr ""
+"Agar bu bayroq örnatilgan bölsa, mavjud bandlar uçun oddiy yoziş qöllab-quvvatlaşiga ega bölasiz. Masalan, fayllarni muharriringizda oçib, ularni oldindan repozitoriydan olmasdan töğridan-töğri saqlaşingiz mumkin (buni kdesvn fonda bajaradi).\n"
+"\n"
+"Bundan faqat nima qilayotganingizga işonçingiz komil bölsagina foydalaning."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_kio_can_overwrite)
+#: src/settings/cmdexecsettings.ui:106
+#, kde-format
+msgid "KIO can overwrite"
+msgstr "KIO ustidan yoza oladi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_display_dockmsg)
+#: src/settings/cmdexecsettings.ui:113
+#, kde-format
+msgid ""
+"If set KIO shows in KDE's Plasma detailed information about current operation"
+msgstr "Agar belgilangan bölsa, KIO KDE Plasma da joriy amal haqida batafsil ma‘lumot körsatadi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_display_dockmsg)
+#: src/settings/cmdexecsettings.ui:117
+#, kde-format
+msgid ""
+"<p>If set, the kdesvn KIO shows detailed messages in KDE's Plasma control area"
+".<br/>\n"
+"Error messages of KIO will always displayed and can <i>not</i> switched off.</"
+"p>"
+msgstr ""
+"<p>Agar belgilangan bölsa, kdesvn KIO KDE Plasma boşqaruv maydonida batafsil xabarlarni körsatadi.<br/>\n"
+"KIO xato xabarlari har doim körsatiladi va ularni öçirib <i>bölmaydi</i>.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_display_dockmsg)
+#: src/settings/cmdexecsettings.ui:120
+#, kde-format
+msgid "KIO shows progress messages"
+msgstr "KIO jarayon xabarlarini körsatadi"
+
+#: src/settings/cmdexecsettings_impl.cpp:27
+#, kde-format
+msgid " line(s)"
+msgstr " satr"
+
+#. i18n: ectx: label, entry, group (general_items)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_diff_ignore_content)
+#: src/settings/diffmergesettings.ui:11 src/settings/kdesvn_part.kcfg:29
+#, kde-format
+msgid "Diff ignores content type"
+msgstr "Farq tarkib turini e‘tiborga olmaydi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_tree_diff_rec)
+#: src/settings/diffmergesettings.ui:18 src/svnfrontend/graphtree/revgraphview.cpp:855
+#, kde-format
+msgid "Diff in revision tree is recursive"
+msgstr "Reviziya daraxtidagi farq rekursivdir"
+
+#. i18n: ectx: label, entry, group (general_items)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_diff_ignore_spaces)
+#: src/settings/diffmergesettings.ui:25 src/settings/kdesvn_part.kcfg:33
+#, kde-format
+msgid "Diff ignores white space changes"
+msgstr "Farq böş joy özgarişlarini e‘tiborga olmaydi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_diff_ignore_all_white_spaces)
+#: src/settings/diffmergesettings.ui:32
+#, kde-format
+msgid "Diff ignores all white spaces"
+msgstr "Farq barça böş joylarni e‘tiborga olmaydi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_use_external_diff)
+#: src/settings/diffmergesettings.ui:39
+#, kde-format
+msgid ""
+"If kdesvn should use an external diff display and/or generator. If not checked"
+" use internal display."
+msgstr "kdesvn taşqi farq körsatiş va/yoki yaratuvçisidan foydalanişi kerakmi. Belgilanmagan bölsa, içki körsatişdan foydalanadi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_use_external_diff)
+#: src/settings/diffmergesettings.ui:42
+#, kde-format
+msgid "Use external diff display"
+msgstr "Taşqi farq körsatişdan foydalaniş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_extern_merge_default)
+#: src/settings/diffmergesettings.ui:49
+#, kde-format
+msgid ""
+"Set if merge with external program is preferred and not Subversion's merge"
+msgstr "Agar Subversion birlaştirişi emas, balki taşqi dastur bilan birlaştiriş afzal körilsa belgilang"
+
+#. i18n: ectx: label, entry (extern_merge_default), group (diffmerge_items)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_extern_merge_default)
+#: src/settings/diffmergesettings.ui:52 src/settings/kdesvn_part.kcfg:158
+#, kde-format
+msgid "Prefer external merge program"
+msgstr "Taşqi birlaştiriş dasturini afzal köriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_diff_gitformat_default)
+#: src/settings/diffmergesettings.ui:59
+#, kde-format
+msgid "Use Git diff format"
+msgstr "Git farq formatidan foydalaniş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_diff_copies_as_add)
+#: src/settings/diffmergesettings.ui:66 src/settings/kdesvn_part.kcfg:45
+#, kde-format
+msgid "Show copies as add"
+msgstr "Nusxalarni qöşiş sifatida körsatiş"
+
+#. i18n: ectx: property (text), widget (QLabel, resolveLabel)
+#: src/settings/diffmergesettings.ui:77
+#, kde-format
+msgid "Conflict resolver program:"
+msgstr "Ziddiyatlarni hal qiliş dasturi:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: src/settings/diffmergesettings.ui:90
+#, kde-format
+msgid "External merge program:"
+msgstr "Taşqi birlaştiriş dasturi:"
+
+#. i18n: ectx: property (toolTip), widget (KLineEdit, kcfg_conflict_resolver)
+#: src/settings/diffmergesettings.ui:115
+#, kde-format
+msgid "Setup an external program for conflict resolving"
+msgstr "Ziddiyatlarni hal qiliş uçun taşqi dasturni sozlaş"
+
+#. i18n: ectx: property (whatsThis), widget (KLineEdit, kcfg_conflict_resolver)
+#: src/settings/diffmergesettings.ui:134
+#, no-c-format, kde-format
+msgid ""
+"<p>\n"
+"Enter how kdesvn should call the conflict resolver program. The form is\n"
+"<p align=\"center\">\n"
+"<b><tt>&lt;program&gt; &lt;programoptions&gt;</tt></b>\n"
+"</p>\n"
+"<p>\n"
+"Programoption may contain the place holders for substituting with filenames.\n"
+"</p>\n"
+"The substitutions means:<br>\n"
+"<b><tt>%o</tt></b> Old version<br>\n"
+"<b><tt>%m</tt></b> Mine or local edit version<br>\n"
+"<b><tt>%n</tt></b> Newest version<br>\n"
+"<b><tt>%t</tt></b> The target to save as, kdesvn will use the original file na"
+"me for it.\n"
+"</p>\n"
+"<p>\n"
+"Default: <tt>kdiff3 %o %m %n -o %t</tt>\n"
+"</p>"
+msgstr ""
+"<p>\n"
+"kdesvn ziddiyatlarni hal qiliş dasturini qanday çağirişini kiriting. Şakli quyidagiça\n"
+"<p align=\"center\">\n"
+"<b><tt>&lt;program&gt; &lt;programoptions&gt;</tt></b>\n"
+"</p>\n"
+"<p>\n"
+"Programoptions fayl nomlari bilan almaştiriladigan örin egallovçilarni öz içiga olişi mumkin.\n"
+"</p>\n"
+"Almaştirişlar nimani anglatadi:<br>\n"
+"<b><tt>%o</tt></b> Eski versiya<br>\n"
+"<b><tt>%m</tt></b> Mening yoki mahalliy tahrirlangan versiyam<br>\n"
+"<b><tt>%n</tt></b> Eng yangi versiya<br>\n"
+"<b><tt>%t</tt></b> Saqlanadigan maqsad, kdesvn buning uçun asl fayl nomidan foydalanadi.\n"
+"</p>\n"
+"<p>\n"
+"Standart: <tt>kdiff3 %o %m %n -o %t</tt>\n"
+"</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, mdiff_display_label)
+#: src/settings/diffmergesettings.ui:141
+#, kde-format
+msgid "External diff display:"
+msgstr "Taşqi farq körsatiş:"
+
+#. i18n: ectx: property (toolTip), widget (KLineEdit, kcfg_external_merge_program)
+#: src/settings/diffmergesettings.ui:154
+#, kde-format
+msgid "Setup an external program for merging"
+msgstr "Birlaştiriş uçun taşqi dasturni sozlaş"
+
+#. i18n: ectx: property (whatsThis), widget (KLineEdit, kcfg_external_merge_program)
+#: src/settings/diffmergesettings.ui:166
+#, no-c-format, kde-format
+msgid ""
+"<p>\n"
+"Enter how kdesvn should call the external merge program. The form is\n"
+"<p align=\"center\">\n"
+"<b><tt>&lt;program&gt; &lt;programoptions&gt; %s1 %s2 %t</tt></b>\n"
+"</p>\n"
+"The substitutions means:<br>\n"
+"<b><tt>%s1</tt></b> Source one for merge<br>\n"
+"<b><tt>%s2</tt></b> Source two for merge, if it was not set equal to source on"
+"e but other revision<br>\n"
+"<b><tt>%t</tt></b> Local target for merge.\n"
+"</p>"
+msgstr ""
+"<p>\n"
+"kdesvn taşqi birlaştiriş dasturini qanday çağirişini kiriting. Şakli quyidagiça\n"
+"<p align=\"center\">\n"
+"<b><tt>&lt;program&gt; &lt;programoptions&gt; %s1 %s2 %t</tt></b>\n"
+"</p>\n"
+"Almaştirişlar nimani anglatadi:<br>\n"
+"<b><tt>%s1</tt></b> Birlaştiriş uçun birinçi manba<br>\n"
+"<b><tt>%s2</tt></b> Birlaştiriş uçun ikkinçi manba, agar u birinçi manbaga teng qilib belgilanmagan bölsa, boşqa reviziya<br>\n"
+"<b><tt>%t</tt></b> Birlaştiriş uçun mahalliy maqsad.\n"
+"</p>"
+
+#. i18n: ectx: property (whatsThis), widget (KLineEdit, kcfg_external_diff_display)
+#: src/settings/diffmergesettings.ui:191
+#, no-c-format, kde-format
+msgid ""
+"<p align=\"left\">\n"
+"Enter an external program in form\n"
+"<p align=\"center\">\n"
+"<tt>&lt;program&gt; &lt;param&gt; %f</tt>\n"
+"</p>\n"
+"or\n"
+"<p align=\"center\">\n"
+"<tt>&lt;program&gt; &lt;param&gt;</tt>\n"
+"</p>\n"
+"or\n"
+"<p align=\"center\">\n"
+"<tt>&lt;program&gt; &lt;param&gt; %s1 %s2</tt>\n"
+"</p>\n"
+"<br>\n"
+"If one between the first or the second form is used, svn itself generates the "
+"diff. %f will be replaced with a temporary filename. If %f is not given,\n"
+"the diff-display should be able to read data from stdin.\n"
+"<br>\n"
+"When %s1 and %s2 are given, kdesvn lets this display make the diff. For that i"
+"t makes a temporary export or get (if needed) and fills out the parameters wit"
+"h the right values. %s1 will be filled with the content of the initial revisio"
+"n, %s2 with the final revision. On large recursive diffs this may get really s"
+"low.\n"
+"</p>"
+msgstr ""
+"<p align=\"left\">\n"
+"Taşqi dasturni quyidagi şaklda kiriting\n"
+"<p align=\"center\">\n"
+"<tt>&lt;program&gt; &lt;param&gt; %f</tt>\n"
+"</p>\n"
+"yoki\n"
+"<p align=\"center\">\n"
+"<tt>&lt;program&gt; &lt;param&gt;</tt>\n"
+"</p>\n"
+"yoki\n"
+"<p align=\"center\">\n"
+"<tt>&lt;program&gt; &lt;param&gt; %s1 %s2</tt>\n"
+"</p>\n"
+"<br>\n"
+"Agar birinçi yoki ikkinçi şakldan biri işlatilsa, svn ning özi farqni yaratadi. %f vaqtinçalik fayl nomi bilan almaştiriladi. Agar %f berilmagan bölsa,\n"
+"farq körsatiş dasturi stdin dan ma‘lumotlarni öqiy olişi kerak.\n"
+"<br>\n"
+"%s1 va %s2 berilganda, kdesvn farqni yaratişni uşbu körsatiş dasturiga topşiradi. Buning uçun u vaqtinçalik eksport yoki olişni (agar kerak bölsa) bajaradi va parametrlarni töğri qiymatlar bilan töldiradi. %s1 dastlabki reviziya tarkibi bilan, %s2 esa yakuniy reviziya bilan töldiriladi. Katta rekursiv farqlarda bu juda sekin işlaşi mumkin.\n"
+"</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, m_extern_hint)
+#: src/settings/diffmergesettings.ui:200
+#, kde-format
+msgid "see \"What's this\" for details"
+msgstr "tafsilotlar uçun «Bu nima» ga qarang"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DispColorSettings)
+#: src/settings/dispcolor_settings.ui:6
+#, kde-format
+msgid "ColorSettings"
+msgstr "RangSozlamalari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_colored_state)
+#: src/settings/dispcolor_settings.ui:14
+#, kde-format
+msgid "Mark changed and locked items colored"
+msgstr "Özgarğan va qulflangan bandlarni rangli belgilaş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: src/settings/dispcolor_settings.ui:56
+#, kde-format
+msgid "Locked items:"
+msgstr "Qulflangan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2_2)
+#: src/settings/dispcolor_settings.ui:76
+#, kde-format
+msgid "Not versioned items:"
+msgstr "Versiyalanmagan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: src/settings/dispcolor_settings.ui:89
+#, kde-format
+msgid "Remote changed items:"
+msgstr "Masofadan özgartirilgan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: src/settings/dispcolor_settings.ui:102
+#, kde-format
+msgid "Added items:"
+msgstr "Qöşilgan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: src/settings/dispcolor_settings.ui:115
+#, kde-format
+msgid "Deleted items:"
+msgstr "Öçirilgan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, Conflicted_items_label)
+#: src/settings/dispcolor_settings.ui:156
+#, kde-format
+msgid "Conflicted items:"
+msgstr "Ziddiyatli bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, Missed_items_label)
+#: src/settings/dispcolor_settings.ui:169
+#, kde-format
+msgid "Missed items:"
+msgstr "Ötkazib yuborilgan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: src/settings/dispcolor_settings.ui:182
+#, kde-format
+msgid "Local changed items:"
+msgstr "Mahalliy özgartirilgan bandlar:"
+
+#. i18n: ectx: property (text), widget (QLabel, Need_lock_label_2)
+#: src/settings/dispcolor_settings.ui:195
+#, kde-format
+msgid "Item needs lock:"
+msgstr "Band qulflaşni talab qiladi:"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DisplaySettings)
+#: src/settings/display_settings.ui:6
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#. i18n: ectx: property (text), widget (QLabel, m_ListIconsSize_label)
+#: src/settings/display_settings.ui:14
+#, kde-format
+msgid "Size of Listviewicons"
+msgstr "Röyxat körinişi belgilari ölçami"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_display_overlays)
+#: src/settings/display_settings.ui:24
+#, kde-format
+msgid "Mark Subversion states with an overlayed icon"
+msgstr "Subversion holatlarini ustma-ust belgi bilan belgilaş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_display_overlays)
+#: src/settings/display_settings.ui:30
+#, kde-format
+msgid ""
+"<p align=\"left\">\n"
+"Mark items with non-normal state with an overlayed icon. When you wish to\n"
+"see which items has newer items in repository you may have to set \"Check for "
+"updates on open\" in Subversion-Dialog.\n"
+"</p>"
+msgstr ""
+"<p align=\"left\">\n"
+"Oddiy bölmağan holatdagi bandlarni ustma-ust belgi bilan belgilaş. Qaysi bandlarning repozitoriyda yangiroq versiyasi borligini körişni istasangiz,\n"
+"Subversion oynasida «Oçişda yangilanişlarni tekşiriş» ni belgilaşingiz kerak bölişi mumkin.\n"
+"</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_display_overlays)
+#: src/settings/display_settings.ui:33
+#, kde-format
+msgid "Mark item status with icon overlay"
+msgstr "Band holatini ustma-ust belgi bilan belgilaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_case_sensitive_sort)
+#: src/settings/display_settings.ui:40
+#, kde-format
+msgid "Items sorting order is case sensitive"
+msgstr "Bandlarni saralaş tartibi katta-kiçik harflarga sezgir"
+
+#. i18n: ectx: property (text), widget (QLabel, m_MaxLogLabel)
+#: src/settings/display_settings.ui:47
+#, kde-format
+msgid "Maximum log messages in history:"
+msgstr "Tarixdagi maksimal jurnal xabarlari:"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_display_file_tips)
+#: src/settings/display_settings.ui:67
+#, kde-format
+msgid ""
+"Here you can control if, when moving the mouse over a file, you want to see a "
+"small popup window with additional information about that file"
+msgstr "Bu yerda siçqonçani fayl ustiga olib borganda, uşbu fayl haqida qöşimça ma‘lumot beruvçi kiçik qalqib çiquvçi oynani körişni xohlaysizmi yoki yöqmi, şuni nazorat qilişingiz mumkin"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_display_file_tips)
+#: src/settings/display_settings.ui:70
+#, kde-format
+msgid "Show file info"
+msgstr "Fayl ma‘lumotlarini körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_colored_blame)
+#: src/settings/display_settings.ui:77
+#, kde-format
+msgid "Display colored annotate"
+msgstr "Rangli izohni körsatiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_show_navigation_panel)
+#: src/settings/display_settings.ui:84
+#, kde-format
+msgid "Use navigation panel"
+msgstr "Navigatsiya panelidan foydalaniş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:9
+#, kde-format
+msgid "Set if items sortorder should be case sensitive or not"
+msgstr "Bandlarni saralaş tartibi katta-kiçik harflarga sezgir bölişi yoki bölmasligini belgilaş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:13
+#, kde-format
+msgid "Size of the icons"
+msgstr "Belgilar ölçami"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:17
+#, kde-format
+msgid "Show file information in tooltip"
+msgstr "Fayl ma‘lumotlarini maslahatda körsatiş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:21
+#, kde-format
+msgid "Use an external program for diff viewing/generating"
+msgstr "Farqni köriş/yaratiş uçun taşqi dasturdan foydalaniş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:25
+#, kde-format
+msgid "Use external program for diff viewing"
+msgstr "Farqni köriş uçun taşqi dasturdan foydalaniş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:37
+#, kde-format
+msgid "Diff ignores all white space"
+msgstr "Farq barça böş joylarni e‘tiborga olmaydi"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:41
+#, kde-format
+msgid "Show diff in Git format"
+msgstr "Farqni Git formatida körsatiş"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:49
+#, kde-format
+msgid "Maximum number of log messages"
+msgstr "Jurnal xabarlarining maksimal soni"
+
+#. i18n: ectx: label, entry, group (general_items)
+#: src/settings/kdesvn_part.kcfg:53
+#, kde-format
+msgid "Display colored blame lines"
+msgstr "Rangli mualliflik satrlarini körsatiş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:68
+#, kde-format
+msgid "Display icon overlays"
+msgstr "Ustma-ust belgilarni körsatiş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:72
+#, kde-format
+msgid "Get item information recursively"
+msgstr "Band ma‘lumotlarini rekursiv oliş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_review_commit)
+#: src/settings/kdesvn_part.kcfg:76 src/settings/subversion_settings.ui:174
+#, kde-format
+msgid "Review items before commit"
+msgstr "Tasdiqlaşdan oldin bandlarni körib çiqiş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:88
+#, kde-format
+msgid "Hide versioned unchanged files"
+msgstr "Versiyalangan özgarmagan fayllarni yaşiriş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_log_follows_nodes)
+#: src/settings/kdesvn_part.kcfg:92 src/settings/subversion_settings.ui:145
+#, kde-format
+msgid "Log follows node changes"
+msgstr "Jurnal tugun özgarişlarini kuzatib boradi"
+
+#. i18n: ectx: label, entry, group (subversion)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_log_always_list_changed_files)
+#: src/settings/kdesvn_part.kcfg:96 src/settings/subversion_settings.ui:161
+#, kde-format
+msgid "Log always reads list of changed files"
+msgstr "Jurnal har doim özgarğan fayllar röyxatini öqiydi"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:100
+#, kde-format
+msgid "Start check for updates when open working copy"
+msgstr "Işçi nusxani oçganda yangilanişlarni tekşirişni boşlaş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:104
+#, kde-format
+msgid "Start caching latest logs on open or commit"
+msgstr "Oçişda yoki tasdiqlaşda eng sönggi jurnallarni keşlaşni boşlaş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:108
+#, kde-format
+msgid "Get detailed information when making a remote listing"
+msgstr "Masofaviy röyxat tuzişda batafsil ma‘lumot oliş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:112
+#, kde-format
+msgid "Get properties on selected item on networked protocols"
+msgstr "Tarmoq protokollarida tanlangan bandning xususiyatlarini oliş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:116
+#, kde-format
+msgid "Use properties like bugtraq:url on repository listings"
+msgstr "Repozitoriy röyxatlarida bugtraq:url kabi xususiyatlardan foydalaniş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:120
+#, kde-format
+msgid "Check for property svn:needs-lock on listings"
+msgstr "Röyxatlarda svn:needs-lock xususiyatini tekşiriş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_store_passwords)
+#: src/settings/kdesvn_part.kcfg:124 src/settings/subversion_settings.ui:107
+#, kde-format
+msgid "Store passwords for remote connections"
+msgstr "Masofaviy ulanişlar uçun parollarni saqlaş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:128
+#, kde-format
+msgid "Store passwords in KDE Wallet instead of Subversion' storage"
+msgstr "Parollarni Subversion saqlagiçi örniga KDE Hamyonida saqlaş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_use_password_cache)
+#: src/settings/kdesvn_part.kcfg:132 src/settings/subversion_settings.ui:138
+#, kde-format
+msgid "Use internal password cache"
+msgstr "Içki parol keşidan foydalaniş"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:136
+#, kde-format
+msgid "Is networking enabled"
+msgstr "Tarmoq yoqilganmi"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:140
+#, kde-format
+msgid "Local add results in modification instead of conflicts"
+msgstr "Mahalliy qöşiş ziddiyatlar örniga özgartirişga olib keladi"
+
+#. i18n: ectx: label, entry, group (subversion)
+#: src/settings/kdesvn_part.kcfg:144
+#, kde-format
+msgid "create any non-existent parent at depth=empty"
+msgstr "depth=empty da mavjud bölmağan har qanday ota-onani yaratiş"
+
+#. i18n: ectx: label, entry, group (diffmerge_items)
+#: src/settings/kdesvn_part.kcfg:150
+#, kde-format
+msgid "Which program to use for external merges"
+msgstr "Taşqi birlaştirişlar uçun qaysi dasturdan foydalaniş"
+
+#. i18n: ectx: label, entry, group (diffmerge_items)
+#: src/settings/kdesvn_part.kcfg:154
+#, kde-format
+msgid "Which program for resolving conflicts"
+msgstr "Ziddiyatlarni hal qiliş uçun qaysi dastur"
+
+#. i18n: ectx: label, entry, group (display)
+#: src/settings/kdesvn_part.kcfg:164
+#, kde-format
+msgid "Display other than normal states colored"
+msgstr "Oddiy bölmağan holatlarni rangli körsatiş"
+
+#. i18n: ectx: label, entry, group (blame_dlg)
+#: src/settings/kdesvn_part.kcfg:197
+#, kde-format
+msgid "Locale for blame display"
+msgstr "Mualliflikni körsatiş uçun til (lokal)"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:209
+#, kde-format
+msgid "Check status of log cache when starting revision tree"
+msgstr "Reviziya daraxtini boşlaşda jurnal keşi holatini tekşiriş"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/settings/kdesvn_part.kcfg:213 src/settings/revisiontree_settings.ui:129
+#, kde-format
+msgid "Direction of revision tree"
+msgstr "Reviziya daraxti yönalişi"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:217
+#, kde-format
+msgid "Color for added items"
+msgstr "Qöşilgan bandlar uçun rang"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:221
+#, kde-format
+msgid "Color for deleted items"
+msgstr "Öçirilgan bandlar uçun rang"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:225
+#, kde-format
+msgid "Color for copied items"
+msgstr "Nusxa olingan bandlar uçun rang"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:229
+#, kde-format
+msgid "Color for renamed items"
+msgstr "Qayta nomlangan bandlar uçun rang"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:233
+#, kde-format
+msgid "Color for modified items"
+msgstr "Özgartirilgan bandlar uçun rang"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:237
+#, kde-format
+msgid "Height of detail view in tree widget"
+msgstr "Daraxt vidjetidagi tafsilotlar körinişi balandligi"
+
+#. i18n: ectx: label, entry, group (revision_tree)
+#: src/settings/kdesvn_part.kcfg:241
+#, kde-format
+msgid "Diffs from revision tree are recursive"
+msgstr "Reviziya daraxtidan farqlar rekursivdir"
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:247
+#, kde-format
+msgid "Should Konqueror not display context menus for kdesvn?"
+msgstr "Konqueror kdesvn uçun kontekst menyularini körsatmasligi kerakmi?"
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:251
+#, kde-format
+msgid "Should Konqueror not display kdesvn entries in main action menu?"
+msgstr "Konqueror asosiy amal menyusida kdesvn yozuvlarini körsatmasligi kerakmi?"
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:255
+#, kde-format
+msgid "Show a small log window after executing a command."
+msgstr "Buyruqni bajargandan söng kiçik jurnal oynasini körsatiş."
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:259
+#, kde-format
+msgid "Log must contain at least lines to show"
+msgstr "Körsatiş uçun jurnal kamida şunça satrdan iborat bölişi kerak"
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:263
+#, kde-format
+msgid "KIO::svn operations use a standard log message"
+msgstr "KIO::svn amallari standart jurnal xabaridan foydalanadi"
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:267
+#, kde-format
+msgid "The standard log message to use with KIO if not asking for it."
+msgstr "Söralmagan taqdirda KIO bilan foydalaniladigan standart jurnal xabari."
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:271
+#, kde-format
+msgid "Support overwrite for KIO module"
+msgstr "KIO moduli uçun ustidan yozişni qöllab-quvvatlaş"
+
+#. i18n: ectx: label, entry, group (cmdline)
+#: src/settings/kdesvn_part.kcfg:275
+#, kde-format
+msgid "Print progress messages in KDE dock area"
+msgstr "KDE dok maydonida jarayon xabarlarini çiqariş"
+
+#. i18n: ectx: whatsthis, entry, group (internals)
+#: src/settings/kdesvn_part.kcfg:294
+#, kde-format
+msgid ""
+"This value holds for log dialog which kind of log is used, it is internal only"
+"."
+msgstr "Bu qiymat jurnal oynasi uçun qaysi turdagi jurnal işlatilişini saqlaydi, u faqat içki maqsadlarda."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_poll_modified)
+#: src/settings/polling_settings.ui:11
+#, kde-format
+msgid "Check modified items every"
+msgstr "Özgartirilgan bandlarni har ... da tekşiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/settings/polling_settings.ui:28 src/settings/polling_settings.ui:55
+#, kde-format
+msgid "minutes"
+msgstr "daqiqa"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_poll_updates)
+#: src/settings/polling_settings.ui:35
+#, kde-format
+msgid ""
+"If set check for updates on working copy when network is enabled on regular ba"
+"se"
+msgstr "Agar belgilangan bölsa, tarmoq yoqilganda işçi nusxadagi yangilanişlarni muntazam ravişda tekşiradi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_poll_updates)
+#: src/settings/polling_settings.ui:38
+#, kde-format
+msgid "Check for updated items every"
+msgstr "Yangilangan bandlarni har ... da tekşiriş"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_tree_direction)
+#: src/settings/revisiontree_settings.ui:28
+#, kde-format
+msgid "Left to right"
+msgstr "Çapdan öngga"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_tree_direction)
+#: src/settings/revisiontree_settings.ui:33
+#, kde-format
+msgid "Bottom to top"
+msgstr "Pastdan yuqoriga"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_tree_direction)
+#: src/settings/revisiontree_settings.ui:38
+#, kde-format
+msgid "Right to left"
+msgstr "Öngdan çapga"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_tree_direction)
+#: src/settings/revisiontree_settings.ui:43
+#, kde-format
+msgid "Top to bottom"
+msgstr "Yuqoridan pastga"
+
+#. i18n: ectx: property (text), widget (QLabel, m_AddColorLabel)
+#: src/settings/revisiontree_settings.ui:51
+#, kde-format
+msgid "Color for added items:"
+msgstr "Qöşilgan bandlar uçun rang:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: src/settings/revisiontree_settings.ui:77
+#, kde-format
+msgid "Color for copied items:"
+msgstr "Nusxa olingan bandlar uçun rang:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: src/settings/revisiontree_settings.ui:90
+#, kde-format
+msgid "Color for renamed items:"
+msgstr "Qayta nomlangan bandlar uçun rang:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: src/settings/revisiontree_settings.ui:103
+#, kde-format
+msgid "Color for modified items:"
+msgstr "Özgartirilgan bandlar uçun rang:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: src/settings/revisiontree_settings.ui:136
+#, kde-format
+msgid "Color for deleted items:"
+msgstr "Öçirilgan bandlar uçun rang:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_fill_cache_on_tree)
+#: src/settings/revisiontree_settings.ui:175
+#, kde-format
+msgid "Should kdesvn check content of log cache before starting the tree"
+msgstr "Daraxtni boşlaşdan oldin kdesvn jurnal keşi tarkibini tekşirişi kerakmi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_fill_cache_on_tree)
+#: src/settings/revisiontree_settings.ui:180
+#, kde-format
+msgid ""
+"When starting the tree generation and reading data from log cache kdesvn may c"
+"heck for newer items in repository if network is enabled. \n"
+"\n"
+"But this may slow down tree generation so it is disabled by default."
+msgstr ""
+"Daraxt yaratişni boşlaşda va jurnal keşidan ma‘lumotlarni öqişda, agar tarmoq yoqilgan bölsa, kdesvn repozitoriydagi yangiroq bandlarni tekşirişi mumkin. \n"
+"\n"
+"Ammo bu daraxt yaratişni sekinlaştirişi mumkin, şuning uçun u standart sifatida öçirilgan."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_fill_cache_on_tree)
+#: src/settings/revisiontree_settings.ui:183
+#, kde-format
+msgid "Check log cache fill before reading tree"
+msgstr "Daraxtni öqişdan oldin jurnal keşi töldirilişini tekşiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_start_updates_check_on_open)
+#: src/settings/subversion_settings.ui:14
+#, kde-format
+msgid "Select if kdesvn should check for updates when open a working copy"
+msgstr "Işçi nusxani oçganda kdesvn yangilanişlarni tekşirişi kerakligini tanlang"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_start_updates_check_on_open)
+#: src/settings/subversion_settings.ui:17
+#, kde-format
+msgid "Start check for updates when open a working copy"
+msgstr "Işçi nusxani oçganda yangilanişlarni tekşirişni boşlaş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_log_cache_on_open)
+#: src/settings/subversion_settings.ui:33
+#, kde-format
+msgid "Start refreshing the log cache for repository when networking enabled"
+msgstr "Tarmoq yoqilganda repozitoriy uçun jurnal keşini yangilaşni boşlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_log_cache_on_open)
+#: src/settings/subversion_settings.ui:36
+#, kde-format
+msgid "Start fill log cache on open"
+msgstr "Oçişda jurnal keşini töldirişni boşlaş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_check_needslock)
+#: src/settings/subversion_settings.ui:43
+#, kde-format
+msgid "When listing on working copies kdesvn may check for this property"
+msgstr "Işçi nusxalarda röyxat tuzişda kdesvn uşbu xususiyatni tekşirişi mumkin"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_check_needslock)
+#: src/settings/subversion_settings.ui:46
+#, kde-format
+msgid ""
+"When listing on working copies kdesvn may check for <tt>svn:needs-lock</tt> pr"
+"operty.<br>However, on folders containing lots of items this listing/updating "
+"may get slow. Therefore, you should only switch on if you have repositories co"
+"ntaining many such entries."
+msgstr "Işçi nusxalarda röyxat tuzişda kdesvn <tt>svn:needs-lock</tt> xususiyatini tekşirişi mumkin.<br>Biroq, köplab bandlarni öz içiga olgan jildlarda bu röyxat tuziş/yangilaş sekinlaşişi mumkin. Şuning uçun, agar sizda şunday yozuvlari köp bölgan repozitoriylar bölsagina uni yoqişingiz kerak."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_check_needslock)
+#: src/settings/subversion_settings.ui:49
+#, kde-format
+msgid "Check if items have \"svn:needs-lock\" property set"
+msgstr "Bandlarda \"svn:needs-lock\" xususiyati örnatilganligini tekşiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_details_on_remote_listing)
+#: src/settings/subversion_settings.ui:56
+#, kde-format
+msgid ""
+"Whether to retrieve details about items when making listing on repositories"
+msgstr "Repozitoriylarda röyxat tuzişda bandlar haqida tafsilotlarni oliş kerakmi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_details_on_remote_listing)
+#: src/settings/subversion_settings.ui:61
+#, kde-format
+msgid ""
+"<p align=\"left\">When checked, kdesvn fetches more detailed info about file i"
+"tems when making a listing to remote repositories so that you may see remote l"
+"ocks in overview.\n"
+"</p>\n"
+"<p align=\"left\"><i>Be careful: This may let listings become REAL slow.</i></"
+"p>"
+msgstr ""
+"<p align=\"left\">Belgilanganda, kdesvn masofaviy repozitoriylarda röyxat tuzişda fayl bandlari haqida batafsilroq ma‘lumot oladi, şunda umumiy körinişda masofaviy qulflarni körişingiz mumkin.\n"
+"</p>\n"
+"<p align=\"left\"><i>Ehtiyot böling: Bu röyxat tuzişni JUDA sekinlaştirişi mumkin.</i></p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_details_on_remote_listing)
+#: src/settings/subversion_settings.ui:64
+#, kde-format
+msgid "Get file details while remote listing"
+msgstr "Masofaviy röyxat tuzişda fayl tafsilotlarini oliş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_info_recursive)
+#: src/settings/subversion_settings.ui:74
+#, kde-format
+msgid "Get item info recursively"
+msgstr "Band ma‘lumotlarini rekursiv oliş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_properties_on_remote_items)
+#: src/settings/subversion_settings.ui:84
+#, kde-format
+msgid "Should kdesvn retrieve properties on selected item in repositories"
+msgstr "kdesvn repozitoriylarda tanlangan bandning xususiyatlarini olişi kerakmi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_properties_on_remote_items)
+#: src/settings/subversion_settings.ui:88
+#, kde-format
+msgid ""
+"When browsing, kdesvn may try displaying properties below itemlist from a sele"
+"cted item. \n"
+"On networked repositories (e.g., not opened via file:// protocol) this may get"
+" very slow. Thus, if you have slow network connections or when browsing hangs "
+"often you should deactivate it."
+msgstr ""
+"Körib çiqişda kdesvn tanlangan banddan bandlar röyxati ostida xususiyatlarni körsatişga harakat qilişi mumkin. \n"
+"Tarmoq repozitoriylarida (masalan, file:// protokoli orqali oçilmagan) bu juda sekinlaşişi mumkin. Şuning uçun, agar tarmoq ulanişingiz sekin bölsa yoki körib çiqiş tez-tez osilib qolsa, uni öçirişingiz kerak."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_properties_on_remote_items)
+#: src/settings/subversion_settings.ui:91
+#, kde-format
+msgid "Always get properties on networked repositories"
+msgstr "Tarmoq repozitoriylarida har doim xususiyatlarni oliş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_store_passwords)
+#: src/settings/subversion_settings.ui:101
+#, kde-format
+msgid "Should Subversion store passwords by default"
+msgstr "Subversion standart sifatida parollarni saqlaşi kerakmi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_store_passwords)
+#: src/settings/subversion_settings.ui:104
+#, kde-format
+msgid ""
+"Storing passwords is often a security problem. Kdesvn itself does not store an"
+"y passwords, but the Subversion itself inside the configuration area of Subver"
+"sion. If this area is readable from others you should not set it, but you may "
+"select for single non critical accounts inside the authentication dialog."
+msgstr "Parollarni saqlaş köpinça xavfsizlik muammosi hisoblanadi. Kdesvn ning özi heç qanday parollarni saqlamaydi, lekin Subversion ning özi Subversion sozlamalar maydoni içida saqlaydi. Agar bu maydon boşqalar tomonidan öqilişi mumkin bölsa, uni belgilamasligingiz kerak, biroq autentifikatsiya oynasi içida muhim bölmağan bitta hisoblar uçun tanlaşingiz mumkin."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_passwords_in_wallet)
+#: src/settings/subversion_settings.ui:117
+#, kde-format
+msgid ""
+"When saving passwords, do it into KDE Wallet instead of Subversions storage?"
+msgstr "Parollarni saqlaşda buni Subversion saqlagiçi örniga KDE Hamyonida bajariş kerakmi?"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_passwords_in_wallet)
+#: src/settings/subversion_settings.ui:122
+#, kde-format
+msgid ""
+"<p>Tells if your passwords set in kdesvn should stored into KDE Wallet instead"
+" of simple clear text storage of Subversion.</p>\n"
+"<p>This would be a little bit more secure because KDE Wallet is (mostly) encry"
+"pted with a password. On other hand you must re-enter your passwords with othe"
+"r Subversion clients not accessing KDE wallet (e.g. svn command line itself, r"
+"apidsvn and so on).</p>\n"
+"<p>If you are HOME storage e.g. Subversion's config folder is on a network dri"
+"ve you should hard think about not storing passwords in a plain text file like"
+" Subversion does but put it into an encrypted storage like KDE Wallet or do no"
+"t save passwords.</p>"
+msgstr ""
+"<p>kdesvn da örnatilgan parollaringiz Subversion ning oddiy oçiq matnli saqlagiçi örniga KDE Hamyonida saqlanişi kerakligini bildiradi.</p>\n"
+"<p>Bu biroz xavfsizroq bölardi, çunki KDE Hamyoni (asosan) parol bilan şifrlangan. Boşqa tomondan, KDE hamyoniga kira olmaydigan boşqa Subversion mijozlari (masalan, svn buyruq satri, rapidsvn va hokazo) bilan parollaringizni qayta kiritişingiz kerak böladi.</p>\n"
+"<p>Agar HOME saqlagiçingiz, masalan, Subversion ning config jildi tarmoq diskida bölsa, parollarni Subversion kabi oddiy matnli faylda saqlamaslik, balki KDE Hamyoni kabi şifrlangan saqlagiçga joylaştiriş yoki parollarni saqlamaslik haqida jiddiy öylab körişingiz kerak.</p>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_passwords_in_wallet)
+#: src/settings/subversion_settings.ui:125
+#, kde-format
+msgid "Store passwords into KDE Wallet"
+msgstr "Parollarni KDE Hamyonida saqlaş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_use_password_cache)
+#: src/settings/subversion_settings.ui:135
+#, kde-format
+msgid "Use an internal password cache"
+msgstr "Içki parol keşidan foydalaniş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_log_always_list_changed_files)
+#: src/settings/subversion_settings.ui:155
+#, kde-format
+msgid "Read detailed change lists"
+msgstr "Batafsil özgarişlar röyxatini öqiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_log_always_list_changed_files)
+#: src/settings/subversion_settings.ui:158
+#, kde-format
+msgid ""
+"Reading lists of changed files may sometimes a little bit slow down things. Bu"
+"t if this feature is switched off, kdesvn may fail generating differences betw"
+"een node changes from within the log viewer."
+msgstr "Özgarğan fayllar röyxatini öqiş ba‘zan işni biroz sekinlaştirişi mumkin. Ammo agar bu funksiya öçirilgan bölsa, kdesvn jurnal köruvçisi içidan tugun özgarişlari orasidagi farqlarni yarata olmasligi mumkin."
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_review_commit)
+#: src/settings/subversion_settings.ui:171
+#, kde-format
+msgid "List items next commit will send or not"
+msgstr "Keyingi tasdiqlaş yuboradigan bandlar röyxatini çiqariş yoki yoq"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_commit_hide_new)
+#: src/settings/subversion_settings.ui:184
+#, kde-format
+msgid "Should unversioned items be displayed in commit dialog or not."
+msgstr "Versiyalanmagan bandlar tasdiqlaş oynasida körsatilişi kerakmi yoki yöq."
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_commit_hide_new)
+#: src/settings/subversion_settings.ui:187
+#, kde-format
+msgid "Hide new items in commit box"
+msgstr "Tasdiqlaş qutisida yangi bandlarni yaşiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_update_add_as_modification)
+#: src/settings/subversion_settings.ui:197
+#, kde-format
+msgid ""
+"<html><head/><body><p>If set, a local addition at the same path as an incoming"
+" addition of the same node kind results in a normal node with a possible local"
+" modification, instead of a tree conflict.</p></body></html>"
+msgstr "<html><head/><body><p>Agar belgilangan bölsa, bir xil tugun turidagi kiruvçi qöşiş bilan bir xil yöldagi mahalliy qöşiş daraxt ziddiyati örniga mahalliy özgartiriş ehtimoli bölgan oddiy tugunga olib keladi.</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_update_add_as_modification)
+#: src/settings/subversion_settings.ui:200
+#, kde-format
+msgid "Update modifies instead of creating conflicts"
+msgstr "Yangilaş ziddiyatlarni yaratiş örniga özgartiradi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, kcfg_update_make_parents)
+#: src/settings/subversion_settings.ui:207
+#, kde-format
+msgid ""
+"<html><head/><body><p>If set, create any non-existent parent directories also "
+"by checking them out at depth=empty</p></body></html>"
+msgstr "<html><head/><body><p>Agar belgilangan bölsa, mavjud bölmağan har qanday ota-ona kataloglarni ham ularni depth=empty da oliş orqali yaratadi</p></body></html>"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_update_make_parents)
+#: src/settings/subversion_settings.ui:210
+#, kde-format
+msgid "Update makes missing parents"
+msgstr "Yangilaş yetişmayotgan ota-onalarni yaratadi"
+
+#: src/svnfrontend/background/fillcachethread.cpp:76
+#, kde-format
+msgid ""
+"Not filling log cache because it is disabled due setting for this repository."
+msgstr "Jurnal keşi töldirilmayapti, çunki uşbu repozitoriy sozlamasiga köra öçirilgan."
+
+#: src/svnfrontend/background/fillcachethread.cpp:78
+#, kde-format
+msgid "Filling log cache in background."
+msgstr "Jurnal keşi fonda töldirilmoqda."
+
+#: src/svnfrontend/background/fillcachethread.cpp:100
+#, kde-format
+msgid "Filling cache canceled."
+msgstr "Keşni töldiriş bekor qilindi."
+
+#: src/svnfrontend/background/fillcachethread.cpp:115
+#, kde-format
+msgid "Cache filled up to revision %1."
+msgstr "Keş %1-reviziyagaça töldirildi."
+
+#: src/svnfrontend/background/fillcachethread.cpp:122
+#, kde-format
+msgid "Filling log cache in background finished."
+msgstr "Jurnal keşini fonda töldiriş tugallandi."
+
+#: src/svnfrontend/background/tcontextlistener.cpp:182
+#, kde-format
+msgid "%1 of %2 transferred."
+msgstr "%2 dan %1 uzatildi."
+
+#: src/svnfrontend/background/tcontextlistener.cpp:184
+#: src/svnfrontend/stopdlg.cpp:198
+#, kde-format
+msgid "%1 transferred."
+msgstr "%1 uzatildi."
+
+#: src/svnfrontend/blamedisplay.cpp:184 src/svnfrontend/blamedisplay.cpp:194
+#, kde-format
+msgid "Log message for revision"
+msgstr "Reviziya uçun jurnal xabari"
+
+#: src/svnfrontend/blamedisplay.cpp:188
+#, kde-format
+msgid "Go to line"
+msgstr "Satrga ötiş"
+
+#: src/svnfrontend/blamedisplay.cpp:320
+#, kde-format
+msgid "Show line"
+msgstr "Satrni körsatiş"
+
+#: src/svnfrontend/blamedisplay.cpp:320
+#, kde-format
+msgid "Show line number"
+msgstr "Satr raqamini körsatiş"
+
+#: src/svnfrontend/blamedisplay.cpp:356
+#, kde-format
+msgctxt "@title:window"
+msgid "Log Message for Revision %1"
+msgstr "%1-reviziya uçun jurnal xabari"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_BlameTree)
+#: src/svnfrontend/blamedisplay.ui:40
+#, kde-format
+msgid "Line"
+msgstr "Qator"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_BlameTree)
+#: src/svnfrontend/blamedisplay.ui:45 src/svnfrontend/models/logitemmodel.cpp:173
+#, kde-format
+msgid "Revision"
+msgstr "Versiya (reviziya)"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_BlameTree)
+#. i18n: ectx: property (text), widget (QRadioButton, m_startDateButton)
+#. i18n: ectx: property (text), widget (QRadioButton, m_stopDateButton)
+#: src/svnfrontend/blamedisplay.ui:50 src/svnfrontend/fronthelpers/rangeinput.ui:46
+#: src/svnfrontend/fronthelpers/rangeinput.ui:130
+#: src/svnfrontend/models/logitemmodel.cpp:177
+#, kde-format
+msgid "Date"
+msgstr "Sana"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_BlameTree)
+#: src/svnfrontend/blamedisplay.ui:55 src/svnfrontend/models/logitemmodel.cpp:175
+#, kde-format
+msgid "Author"
+msgstr "Muallif"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_BlameTree)
+#: src/svnfrontend/blamedisplay.ui:60
+#, kde-format
+msgid "Content"
+msgstr "Tarkib"
+
+#: src/svnfrontend/ccontextlistener.cpp:66
+#, kde-format
+msgid "Add to revision control"
+msgstr "Reviziya nazoratiga qöşiş"
+
+#: src/svnfrontend/ccontextlistener.cpp:69
+#, kde-format
+msgid "Restore missing"
+msgstr "Yetişmayotganini tiklaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:70
+#, kde-format
+msgid "Revert"
+msgstr "Qaytariş"
+
+#: src/svnfrontend/ccontextlistener.cpp:71
+#, kde-format
+msgid "Revert failed"
+msgstr "Qaytariş muvaffaqiyatsiz tugadi"
+
+#: src/svnfrontend/ccontextlistener.cpp:72
+#, kde-format
+msgid "Resolved"
+msgstr "Hal qilindi"
+
+#: src/svnfrontend/ccontextlistener.cpp:73
+#, kde-format
+msgid "Skip"
+msgstr "Ötkazib yuboriş"
+
+#: src/svnfrontend/ccontextlistener.cpp:74
+#: src/svnfrontend/svnitem.cpp:430
+#, kde-format
+msgid "Deleted"
+msgstr "Öçirilgan"
+
+#: src/svnfrontend/ccontextlistener.cpp:75
+#, kde-format
+msgid "Added"
+msgstr "Qöşildi"
+
+#: src/svnfrontend/ccontextlistener.cpp:76
+#, kde-format
+msgid "Update"
+msgstr "Yangilaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:77
+#, kde-format
+msgid "Update complete"
+msgstr "Yangilaş tugallandi"
+
+#: src/svnfrontend/ccontextlistener.cpp:78
+#, kde-format
+msgid "Update external module"
+msgstr "Taşqi modulni yangilaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:80
+#, kde-format
+msgid "Status on external"
+msgstr "Taşqi obyekt holati"
+
+#: src/svnfrontend/ccontextlistener.cpp:81
+#, kde-format
+msgid "Commit Modified"
+msgstr "Özgartirilganni tasdiqlaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:82
+#, kde-format
+msgid "Commit Added"
+msgstr "Qöşilganni tasdiqlaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:83
+#, kde-format
+msgid "Commit Deleted"
+msgstr "Öçirilganni tasdiqlaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:84
+#, kde-format
+msgid "Commit Replaced"
+msgstr "Almaştirilganni tasdiqlaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:87
+#, kde-format
+msgid "Locking"
+msgstr "Qulflaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:88
+#, kde-format
+msgid "Unlocked"
+msgstr "Qulftan çiqarildi"
+
+#: src/svnfrontend/ccontextlistener.cpp:89
+#, kde-format
+msgid "Lock failed"
+msgstr "Qulflaş muvaffaqiyatsiz tugadi"
+
+#: src/svnfrontend/ccontextlistener.cpp:90
+#, kde-format
+msgid "Unlock failed"
+msgstr "Qulftan çiqariş muvaffaqiyatsiz tugadi"
+
+#: src/svnfrontend/ccontextlistener.cpp:95
+#, kde-format
+msgid "unchanged"
+msgstr "özgarmagan"
+
+#: src/svnfrontend/ccontextlistener.cpp:96
+#, kde-format
+msgid "item wasn't present"
+msgstr "band mavjud emas edi"
+
+#: src/svnfrontend/ccontextlistener.cpp:97
+#, kde-format
+msgid "unversioned item obstructed work"
+msgstr "versiyalanmagan band işga xalaqit berdi"
+
+#: src/svnfrontend/ccontextlistener.cpp:100
+#, kde-format
+msgid "Modified state had mods merged in."
+msgstr "Özgartirilgan holatga özgarişlar birlaştirildi."
+
+#: src/svnfrontend/ccontextlistener.cpp:101
+#, kde-format
+msgid "Modified state got conflicting mods."
+msgstr "Özgartirilgan holatda ziddiyatli özgarişlar yuz berdi."
+
+#: src/svnfrontend/ccontextlistener.cpp:305
+#, kde-format
+msgid "Enter password for realm %1"
+msgstr "%1 sohasi uçun parolni kiriting"
+
+#: src/svnfrontend/ccontextlistener.cpp:336
+#, kde-format
+msgid ""
+"The certificate is not issued by a trusted authority. Use the fingerprint to v"
+"alidate the certificate manually."
+msgstr "Sertifikat işonçli taşkilot tomonidan berilmagan. Sertifikatni qölda tekşiriş uçun barmoq izidan foydalaning."
+
+#: src/svnfrontend/ccontextlistener.cpp:339
+#, kde-format
+msgid "The certificate hostname does not match."
+msgstr "Sertifikat xost nomi mos kelmaydi."
+
+#: src/svnfrontend/ccontextlistener.cpp:342
+#, kde-format
+msgid "The certificate is not yet valid."
+msgstr "Sertifikat hali kuçga kirmagan."
+
+#: src/svnfrontend/ccontextlistener.cpp:345
+#, kde-format
+msgid "The certificate has expired."
+msgstr "Sertifikatning amal qiliş muddati tugagan."
+
+#: src/svnfrontend/ccontextlistener.cpp:348
+#, kde-format
+msgid "The certificate has an unknown error."
+msgstr "Sertifikatda noma‘lum xato bor."
+
+#: src/svnfrontend/ccontextlistener.cpp:370
+#, kde-format
+msgid ""
+"%1\n"
+"Really store password as plain text?"
+msgstr ""
+"%1\n"
+"Parol haqiqatan ham oddiy matn sifatida saqlansinmi?"
+
+#: src/svnfrontend/ccontextlistener.cpp:371
+#, kde-format
+msgid "Save password"
+msgstr "Parolni saqlaş"
+
+#: src/svnfrontend/ccontextlistener.cpp:372
+#, kde-format
+msgctxt "@action:button"
+msgid "Store in Plain Text"
+msgstr "Oddiy matnda saqlaş"
+
+#: src/svnfrontend/commandexec.cpp:208 src/svnfrontend/commandexec.cpp:323
+#: src/svnfrontend/graphtree/revgraphview.cpp:994
+#: src/svnfrontend/maintreewidget.cpp:1235
+#: src/svnfrontend/maintreewidget.cpp:2399
+#: src/svnfrontend/maintreewidget.cpp:2606
+#, kde-format
+msgid "SVN Error"
+msgstr "SVN xatosi"
+
+#: src/svnfrontend/commandexec.cpp:208
+#, kde-format
+msgid "Command \"%1\" not implemented or known"
+msgstr "«%1» buyruği amalga oşirilmagan yoki noma‘lum"
+
+#: src/svnfrontend/commandexec.cpp:410
+#, kde-format
+msgid "\"GET\" requires output file"
+msgstr "«GET» çiqiş faylini talab qiladi"
+
+#: src/svnfrontend/commandexec.cpp:591
+#, kde-format
+msgid "May only switch one URL at time"
+msgstr "Bir vaqtning özida faqat bitta URL manzilini almaştiriş mumkin"
+
+#: src/svnfrontend/commandexec.cpp:595
+#, kde-format
+msgid "Switch only on working copies"
+msgstr "Faqat işçi nusxalarda almaştiring"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, CopyMoveView)
+#: src/svnfrontend/copymoveview.ui:14
+#, kde-format
+msgid "Copy / Move"
+msgstr "Nusxa oliş / Köçiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_HeadOneLabel)
+#: src/svnfrontend/copymoveview.ui:20
+#, kde-format
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#. i18n: ectx: property (text), widget (KSqueezedTextLabel, m_OldNameLabel)
+#. i18n: ectx: property (text), widget (KSqueezedTextLabel, m_PrefixLabel)
+#: src/svnfrontend/copymoveview.ui:33 src/svnfrontend/copymoveview.ui:58
+#, kde-format
+msgid "KSqueezedTextLabel"
+msgstr "KSqueezedTextLabel"
+
+#. i18n: ectx: property (text), widget (QLabel, m_HeadTwoLabel)
+#: src/svnfrontend/copymoveview.ui:43
+#, kde-format
+msgid "to"
+msgstr "dan"
+
+#: src/svnfrontend/copymoveview_impl.cpp:48
+#, kde-format
+msgid "Rename/move"
+msgstr "Qayta nomlaş/köçiriş"
+
+#: src/svnfrontend/copymoveview_impl.cpp:72
+#, kde-format
+msgctxt "@title:window"
+msgid "Move/Rename File/Directory"
+msgstr "Fayl/katalogni köçiriş/qayta nomlaş"
+
+#: src/svnfrontend/copymoveview_impl.cpp:72
+#, kde-format
+msgctxt "@title:window"
+msgid "Copy File/Directory"
+msgstr "Fayl/katalogni nusxalaş"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CreateRepoDlg)
+#: src/svnfrontend/createrepodlg.ui:14
+#, kde-format
+msgid "Create new repository"
+msgstr "Yangi repozitoriy yaratiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_DisableFsync)
+#: src/svnfrontend/createrepodlg.ui:22
+#, kde-format
+msgid "Disable fsync at commit (BDB only)"
+msgstr "Tasdiqlaşda fsync ni öçiriş (faqat BDB)"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1)
+#: src/svnfrontend/createrepodlg.ui:32
+#, kde-format
+msgid "Path to repository:"
+msgstr "Repozitoriyga yöl:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, m_FilesystemSelector)
+#: src/svnfrontend/createrepodlg.ui:45
+#, kde-format
+msgid "Select type of storage"
+msgstr "Saqlagiç turini tanlang"
+
+#. i18n: ectx: property (whatsThis), widget (KComboBox, m_FilesystemSelector)
+#: src/svnfrontend/createrepodlg.ui:48
+#, kde-format
+msgid "Select the storage type of repository (FSFS or Berkely DB)"
+msgstr "Repozitoriyning saqlagiç turini tanlang (FSFS yoki Berkely DB)"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, m_FilesystemSelector)
+#: src/svnfrontend/createrepodlg.ui:52
+#, kde-format
+msgid "FSFS"
+msgstr "FSFS"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, m_FilesystemSelector)
+#: src/svnfrontend/createrepodlg.ui:57
+#, kde-format
+msgid "BDB"
+msgstr "BDB"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_CreateMainDirs)
+#: src/svnfrontend/createrepodlg.ui:65
+#, kde-format
+msgid "Create trunk, tags and branches folders"
+msgstr "trunk, tags va brançes jildlarini yaratiş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_CreateMainDirs)
+#: src/svnfrontend/createrepodlg.ui:68
+#, kde-format
+msgid ""
+"If this is set then the base layout (<tt>/trunk</tt>,<tt>/branches</tt> and <t"
+"t>/tags</tt>) will created after opening the fresh repository."
+msgstr "Agar bu belgilangan bölsa, yangi repozitoriyni oçgandan söng asosiy tuzilma (<tt>/trunk</tt>,<tt>/branches</tt> va <tt>/tags</tt>) yaratiladi."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CreateMainDirs)
+#: src/svnfrontend/createrepodlg.ui:71
+#, kde-format
+msgid "Create main folders"
+msgstr "Asosiy jildlarni yaratiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_presvn16compat)
+#: src/svnfrontend/createrepodlg.ui:87
+#, kde-format
+msgid "Is created repository compatible to Subversion prior 1.6"
+msgstr "Yaratilgan repozitoriy 1.6 dan oldingi Subversion bilan mos keladimi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_presvn16compat)
+#: src/svnfrontend/createrepodlg.ui:90
+#, kde-format
+msgid ""
+"If set, the repository created will compatible to Subversion prior 1.5. This i"
+"s only useful when svnqt is running with Subversion 1.6 or above."
+msgstr "Agar belgilangan bölsa, yaratilgan repozitoriy 1.5 dan oldingi Subversion bilan mos keladi. Bu faqat svnqt Subversion 1.6 yoki undan yuqori versiyada işlayotganda foydali."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_presvn16compat)
+#: src/svnfrontend/createrepodlg.ui:93
+#, kde-format
+msgid "Compatible to Subversion prior 1.6"
+msgstr "1.6 dan oldingi Subversion bilan mos"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_LogKeep)
+#: src/svnfrontend/createrepodlg.ui:113
+#, kde-format
+msgid "Disable automatic log file removal (BDB only)"
+msgstr "Avtomatik jurnal faylini öçirişni öçiriş (faqat BDB)"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: src/svnfrontend/createrepodlg.ui:123
+#, kde-format
+msgid "Type of repository:"
+msgstr "Repozitoriy turi:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_presvn15compat)
+#: src/svnfrontend/createrepodlg.ui:139
+#, kde-format
+msgid "Is created repository compatible to Subversion prior 1.5"
+msgstr "Yaratilgan repozitoriy 1.5 dan oldingi Subversion bilan mos keladimi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_presvn15compat)
+#: src/svnfrontend/createrepodlg.ui:142
+#, kde-format
+msgid ""
+"If set, the repository created will compatible to Subversion prior 1.5. This i"
+"s only useful when svnqt is running with Subversion 1.5 or above."
+msgstr "Agar belgilangan bölsa, yaratilgan repozitoriy 1.5 dan oldingi Subversion bilan mos keladi. Bu faqat svnqt Subversion 1.5 yoki undan yuqori versiyada işlayotganda foydali."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_presvn15compat)
+#: src/svnfrontend/createrepodlg.ui:145
+#, kde-format
+msgid "Compatible to Subversion prior 1.5"
+msgstr "1.5 dan oldingi Subversion bilan mos"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_presvn18compat)
+#: src/svnfrontend/createrepodlg.ui:162
+#, kde-format
+msgid "Is created repository compatible to Subversion prior 1.8"
+msgstr "Yaratilgan repozitoriy 1.8 dan oldingi Subversion bilan mos keladimi"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_presvn18compat)
+#: src/svnfrontend/createrepodlg.ui:165
+#, kde-format
+msgid ""
+"If set, the repository created will compatible to Subversion prior 1.4. This i"
+"s only useful when svnqt is running with Subversion 1.8 or above."
+msgstr "Agar belgilangan bölsa, yaratilgan repozitoriy 1.4 dan oldingi Subversion bilan mos keladi. Bu faqat svnqt Subversion 1.8 yoki undan yuqori versiyada işlayotganda foydali."
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_presvn18compat)
+#: src/svnfrontend/createrepodlg.ui:168
+#, kde-format
+msgid "Compatible to Subversion prior 1.8"
+msgstr "1.8 dan oldingi Subversion bilan mos"
+
+#: src/svnfrontend/database/dboverview.cpp:113
+#, kde-format
+msgid "Log cache holds %1 log entries and consumes %2 on disk."
+msgstr "Jurnal keşi %1 ta jurnal yozuvini saqlaydi va diskda %2 joy egallaydi."
+
+#: src/svnfrontend/database/dboverview.cpp:129
+#, kde-format
+msgid ""
+"Really clean cache for repository\n"
+"%1?"
+msgstr "Haqiqatan ham %1 repozitoriyi uçun keş tozalansinmi?"
+
+#: src/svnfrontend/database/dboverview.cpp:130
+#, kde-format
+msgid "Clean repository cache"
+msgstr "Repozitoriy keşini tozalaş"
+
+#: src/svnfrontend/database/dboverview.cpp:131
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete Cache"
+msgstr "Keşni öçiriş"
+
+#: src/svnfrontend/database/dboverview.cpp:148
+#, kde-format
+msgid ""
+"Really clean cache and data for repository\n"
+"%1?"
+msgstr "Haqiqatan ham %1 repozitoriyi uçun keş va ma‘lumotlar tozalansinmi?"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_DeleteRepositoryButton)
+#: src/svnfrontend/database/dboverview.cpp:149
+#: src/svnfrontend/database/dboverview.ui:59
+#, kde-format
+msgid "Delete repository"
+msgstr "Repozitoriyni öçiriş"
+
+#: src/svnfrontend/database/dboverview.cpp:150
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete Repository"
+msgstr "Repozitoriyni öçiriş"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, DBOverView)
+#: src/svnfrontend/database/dboverview.ui:6
+#, kde-format
+msgid "Overview about cache database content"
+msgstr "Keş ma‘lumotlar bazasi tarkibi haqida umumiy ma‘lumot"
+
+#. i18n: ectx: property (text), widget (QLabel, m_RepositoryLabel)
+#: src/svnfrontend/database/dboverview.ui:19
+#, kde-format
+msgid "Known repositories"
+msgstr "Ma‘lum repozitoriylar"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_DeleteCacheButton)
+#. i18n: ectx: property (statusTip), widget (QPushButton, m_DeleteCacheButton)
+#: src/svnfrontend/database/dboverview.ui:40
+#: src/svnfrontend/database/dboverview.ui:43
+#, kde-format
+msgid "Delete cache entries for current selected repository"
+msgstr "Joriy tanlangan repozitoriy uçun keş yozuvlarini öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_DeleteCacheButton)
+#: src/svnfrontend/database/dboverview.ui:46
+#, kde-format
+msgid "Delete cache"
+msgstr "Keşni öçiriş"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_DeleteRepositoryButton)
+#. i18n: ectx: property (statusTip), widget (QPushButton, m_DeleteRepositoryButton)
+#: src/svnfrontend/database/dboverview.ui:53
+#: src/svnfrontend/database/dboverview.ui:56
+#, kde-format
+msgid "Delete all entries and settings for selected repository"
+msgstr "Tanlangan repozitoriy uçun barça yozuvlar va sozlamalarni öçiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_SettingsButton)
+#: src/svnfrontend/database/dboverview.ui:66
+#, kde-format
+msgid "Repository Settings"
+msgstr "Repozitoriy sozlamalari"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_StatisticButton)
+#: src/svnfrontend/database/dboverview.ui:73
+#, kde-format
+msgid "Statistics for repository"
+msgstr "Repozitoriy statistikasi"
+
+#: src/svnfrontend/database/dbsettings.cpp:41
+#, kde-format
+msgctxt "@title:window"
+msgid "Settings for %1"
+msgstr "%1 uçun moslamalar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab)
+#: src/svnfrontend/database/dbsettings.ui:21
+#, kde-format
+msgid "Log cache settings"
+msgstr "Jurnal keşi sozlamalari"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dbcfg_noCacheUpdate)
+#: src/svnfrontend/database/dbsettings.ui:27
+#, kde-format
+msgid "Do not update log cache on open"
+msgstr "Oçişda jurnal keşini yangilamaslik"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: src/svnfrontend/database/dbsettings.ui:40
+#, kde-format
+msgid "Prefixes to filter out in revision tree"
+msgstr "Reviziya daraxtida filtrlaş uçun prefikslar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, tab_2)
+#: src/svnfrontend/database/dbsettings.ui:58
+#, kde-format
+msgid "Log and statistics setting"
+msgstr "Jurnal va statistika sozlamasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/svnfrontend/database/dbsettings.ui:70
+#, kde-format
+msgid "Hide logs containing following words"
+msgstr "Quyidagi sözlarni öz içiga olgan jurnallarni yaşiriş"
+
+#. i18n: ectx: property (toolTip), widget (KEditListWidget, dbcfg_exclude_log_pattern)
+#: src/svnfrontend/database/dbsettings.ui:77
+#, kde-format
+msgid ""
+"This is a list which words/substrings a log entry must contain so it will be h"
+"idden from log and statistics"
+msgstr "Bu jurnal va statistikadan yaşirilişi uçun jurnal yozuvi öz içiga olişi kerak bölgan sözlar/qism satrlar röyxati"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: src/svnfrontend/database/dbsettings.ui:98
+#, kde-format
+msgid "Do not show commits from following users"
+msgstr "Quyidagi foydalanuvçilarning tasdiqlaşlarini körsatmaslik"
+
+#. i18n: ectx: property (toolTip), widget (KEditListWidget, dbcfg_exclude_userslog)
+#: src/svnfrontend/database/dbsettings.ui:105
+#, kde-format
+msgid ""
+"Do not display commits of listed users in log window and statistics view"
+msgstr "Jurnal oynasi va statistika körinişida röyxatdagi foydalanuvçilarning tasdiqlaşlarini körsatmaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, dbcfg_filter_empty_author)
+#: src/svnfrontend/database/dbsettings.ui:115
+#, kde-format
+msgid "Do not display commits without author"
+msgstr "Muallifsiz tasdiqlaşlarni körsatmaslik"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, DumpRepoDlg)
+#: src/svnfrontend/dumprepo_dlg.ui:14
+#, kde-format
+msgid "Dump repository"
+msgstr "Repozitoriyni damp qiliş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_UseDeltas)
+#: src/svnfrontend/dumprepo_dlg.ui:35
+#, kde-format
+msgid "Use deltas"
+msgstr "Deltalardan foydalaniş"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, m_StartNumber)
+#: src/svnfrontend/dumprepo_dlg.ui:54
+#, kde-format
+msgid "-1 for START"
+msgstr "START uçun -1"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblEnd)
+#: src/svnfrontend/dumprepo_dlg.ui:67
+#, kde-format
+msgid "End revision:"
+msgstr "Oxirgi reviziya:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_incrementalDump)
+#: src/svnfrontend/dumprepo_dlg.ui:94
+#, kde-format
+msgid "incremental Dump"
+msgstr "inkremental damp"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_Rangeonly)
+#: src/svnfrontend/dumprepo_dlg.ui:107
+#, kde-format
+msgid "Dump revision range"
+msgstr "Reviziya diapazonini damp qiliş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_OutfileLabel)
+#: src/svnfrontend/dumprepo_dlg.ui:117
+#, kde-format
+msgid "Dump into:"
+msgstr "Şunga damp qiliş:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, m_EndNumber)
+#: src/svnfrontend/dumprepo_dlg.ui:136
+#, kde-format
+msgid "-1 for HEAD"
+msgstr "HEAD uçun -1"
+
+#. i18n: ectx: property (text), widget (QLabel, m_lblStart)
+#: src/svnfrontend/dumprepo_dlg.ui:149
+#, kde-format
+msgid "Start revision:"
+msgstr "Boşlanğiç reviziya:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_RepoLabel)
+#: src/svnfrontend/dumprepo_dlg.ui:162
+#, kde-format
+msgid "Repository to dump:"
+msgstr "Damp qilinadigan repozitoriy:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_PatternLabel)
+#: src/svnfrontend/editignorepattern.ui:17
+#, kde-format
+msgid "Patterns to add or remove:"
+msgstr "Qöşiladigan yoki olib taşlanadigan andozalar:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_RemoveCheckBox)
+#: src/svnfrontend/editignorepattern.ui:40
+#, kde-format
+msgid "Remove patterns"
+msgstr "Andozalarni olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_DepthLabel)
+#: src/svnfrontend/editignorepattern.ui:49
+#, kde-format
+msgid "Depth for ignore"
+msgstr "E‘tiborga olmaslik çuqurligi"
+
+#: src/svnfrontend/editpropsdlg.cpp:32
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Property"
+msgstr "Xususiyat qöşiş"
+
+#: src/svnfrontend/editpropsdlg.cpp:44 src/svnfrontend/editpropsdlg.cpp:84
+#, kde-format
+msgid "One of <b>'native'</b>, <b>'LF'</b>, <b>'CR'</b>, <b>'CRLF'</b>."
+msgstr "<b>'native'</b>, <b>'LF'</b>, <b>'CR'</b>, <b>'CRLF'</b> lardan biri."
+
+#: src/svnfrontend/editpropsdlg.cpp:46 src/svnfrontend/editpropsdlg.cpp:86
+#, kde-format
+msgid ""
+"If present, make the file executable.<br/>This property can not be set on a di"
+"rectory. A non-recursive attempt will fail, and a recursive attempt will set t"
+"he property only on the file children of the folder."
+msgstr "Agar mavjud bölsa, faylni bajariladigan qiliş.<br/>Uşbu xususiyatni katalogga örnatib bölmaydi. Rekursiv bölmağan uriniş muvaffaqiyatsiz tugaydi, rekursiv uriniş esa xususiyatni faqat jildning fayl bolalariga örnatadi."
+
+#: src/svnfrontend/editpropsdlg.cpp:51
+#, kde-format
+msgid ""
+"Keywords to be expanded into the contents of a file.<br/>They can be inserted "
+"into documents by placing a keyword anchor which is formatted as $KeywordName$"
+".<br/>Valid keywords are:<br/><b>URL/HeadURL</b> The URL for the head revision"
+" of the project.<br/><b>Author/LastChangedBy</b> The last person to change the"
+" file.<br/><b>Date/LastChangedDate</b> The date/time the object was last modif"
+"ied.<br/><b>Revision/Rev/LastChangedRevision</b> The last revision the object "
+"changed.<br/><b>Id</b> A compressed summary of the previous 4 keywords."
+msgstr "Fayl tarkibiga kengaytiriladigan kalit sözlar.<br/>Ularni hujjatlarga $KeywordName$ formatidagi kalit söz langarini joylaştiriş orqali kiritiş mumkin.<br/>Töğri kalit sözlar:<br/><b>URL/HeadURL</b> Loyihaning boş (head) reviziyasi uçun URL.<br/><b>Author/LastÇangedBy</b> Faylni oxirgi özgartirgan şaxs.<br/><b>Date/LastÇangedDate</b> Obyekt oxirgi marta özgartirilgan sana/vaqt.<br/><b>Revision/Rev/LastÇangedRevision</b> Obyekt özgarğan oxirgi reviziya.<br/><b>Id</b> Oldingi 4 ta kalit sözning ixçam xulosasi."
+
+#: src/svnfrontend/editpropsdlg.cpp:61
+#, kde-format
+msgid ""
+"Set this to any value (e.g. <b>'*'</b>) to enforce locking for this file.<br/>"
+"The file will be set read-only when checked out or updated, indicating that a "
+"user must acquire a lock on the file before they can edit and commit changes."
+msgstr "Uşbu fayl uçun qulflaşni majburiy qiliş uçun buni istalgan qiymatga (masalan, <b>'*'</b>) örnating.<br/>Fayl olinganda yoki yangilanganda faqat öqiş uçun qilib qöyiladi, bu foydalanuvçi özgarişlarni tahrirlaş va tasdiqlaşdan oldin faylni qulflaşi kerakligini bildiradi."
+
+#: src/svnfrontend/editpropsdlg.cpp:66 src/svnfrontend/editpropsdlg.cpp:100
+#, kde-format
+msgid ""
+"The mimetype of the file. Used to determine whether to merge the file and how "
+"to serve it from Apache. A mimetype beginning with <b>'text/'</b> (or an absen"
+"t mimetype) is treated as text. Anything else is treated as binary."
+msgstr "Faylning MIME turi. Faylni birlaştiriş kerakmi va uni Apache dan qanday uzatişni aniqlaş uçun işlatiladi. <b>'text/'</b> bilan boşlanadigan MIME turi (yoki mavjud bölmağan MIME turi) matn sifatida qaraladi. Boşqa barça narsa ikkilik (binar) sifatida qaraladi."
+
+#: src/svnfrontend/editpropsdlg.cpp:93
+#, kde-format
+msgid ""
+"A newline separated list of module specifiers, each consisting of a relative d"
+"irectory path, optional revision flags, and a URL. For example:<br/><nobr><b>f"
+"oo http://example.com/repos/projectA</b></nobr><br/><nobr><b>foo/bar -r 1234 h"
+"ttp://example.com/repos/projectB</b></nobr>"
+msgstr "Har biri nisbiy katalog yöli, ixtiyoriy reviziya bayroqlari va URL dan iborat bölgan yangi satr bilan ajratilgan modul spetsifikatorlari röyxati. Masalan:<br/><nobr><b>foo http://example.com/repos/projectA</b></nobr><br/><nobr><b>foo/bar -r 1234 http://example.com/repos/projectB</b></nobr>"
+
+#: src/svnfrontend/editpropsdlg.cpp:98
+#, kde-format
+msgid "A newline separated list of file patterns to ignore."
+msgstr "E‘tiborga olinmaydigan fayl andozalarining yangi satr bilan ajratilgan röyxati."
+
+#: src/svnfrontend/editpropsdlg.cpp:104
+#, kde-format
+msgid ""
+"Label text to show for the edit box where the user enters the issue number."
+msgstr "Foydalanuvçi masala raqamini kiritadigan tahrirlaş maydoni uçun körsatiladigan yorliq matni."
+
+#: src/svnfrontend/editpropsdlg.cpp:108
+#, kde-format
+msgid ""
+"URL pointing to the issue tracker. It must contain <b>%BUGID%</b> which gets r"
+"eplaced with the bug issue number. Example:<br/><nobr><b>http://example.com/ma"
+"ntis/view.php?id=%BUGID%</b></nobr>"
+msgstr "Masalalar kuzatuvçisiga yönaltiruvçi URL. Unda xato masalasi raqami bilan almaştiriladigan <b>%BUGID%</b> bölişi kerak. Misol:<br/><nobr><b>http://example.com/mantis/view.php?id=%BUGID%</b></nobr>"
+
+#: src/svnfrontend/editpropsdlg.cpp:112
+#, kde-format
+msgid ""
+"String which is appended to a log message when an issue number is entered. The"
+" string must contain <b>%BUGID%</b> which gets replaced with the bug issue num"
+"ber."
+msgstr "Masala raqami kiritilganda jurnal xabariga qöşiladigan satr. Satrda xato masalasi raqami bilan almaştiriladigan <b>%BUGID%</b> bölişi kerak."
+
+#: src/svnfrontend/editpropsdlg.cpp:116
+#, kde-format
+msgid ""
+"Set to <b>'yes'</b> if a warning shall be shown when no issue is entered in th"
+"e commit dialog. Possible values:<br/><b>'true'</b>/<b>'yes'</b> or <b>'false'"
+"</b>/<b>'no'</b>."
+msgstr "Tasdiqlaş oynasida heç qanday masala kiritilmaganda ogohlantiriş körsatilişi kerak bölsa, <b>'yes'</b> ga örnating. Mumkin bölgan qiymatlar:<br/><b>'true'</b>/<b>'yes'</b> yoki <b>'false'</b>/<b>'no'</b>."
+
+#: src/svnfrontend/editpropsdlg.cpp:120
+#, kde-format
+msgid ""
+"Set to <b>'false'</b> if your bugtracking system has issues which are referenc"
+"ed not by numbers.<br/>Possible values: <b>'true'</b> or <b>'false'</b>."
+msgstr "Agar xatolarni kuzatiş tizimingizda masalalar raqamlar bilan emas, boşqaça havola qilinsa, <b>'false'</b> ga örnating.<br/>Mumkin bölgan qiymatlar: <b>'true'</b> yoki <b>'false'</b>."
+
+#: src/svnfrontend/editpropsdlg.cpp:124
+#, kde-format
+msgid ""
+"Set to <b>'false'</b> if you want the bugtracking ID to be inserted at the top"
+" of the log message. The default is <b>'true'</b> which means the bugtracking "
+"ID is appended to the log message."
+msgstr "Agar xatolar kuzatuvçisi ID si jurnal xabarining yuqori qismiga kiritilişini istasangiz, <b>'false'</b> ga örnating. Standart qiymat <b>'true'</b> bölib, bu xatolar kuzatuvçisi ID si jurnal xabarining oxiriga qöşilişini anglatadi."
+
+#: src/svnfrontend/editpropsdlg.cpp:129
+#, kde-format
+msgid ""
+"Two regular expressions separated by a newline.<br/>The first expression is us"
+"ed to find a string referring to an issue, the second expression is used to ex"
+"tract the bare bug ID from that string."
+msgstr "Yangi satr bilan ajratilgan ikkita muntazam ifoda.<br/>Birinçi ifoda masalaga işora qiluvçi satrni topiş uçun işlatiladi, ikkinçi ifoda esa öşa satrdan sof xato ID sini ajratib oliş uçun işlatiladi."
+
+#: src/svnfrontend/editpropsdlg.cpp:136
+#, kde-format
+msgid "Select or enter new property"
+msgstr "Yangi xususiyatni tanlang yoki kiriting"
+
+#: src/svnfrontend/editpropsdlg.cpp:160
+#, kde-format
+msgid "No help for this property available"
+msgstr "Uşbu xususiyat uçun yordam mavjud emas"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, EditPropsDlg)
+#: src/svnfrontend/editpropsdlg.ui:14
+#, kde-format
+msgid "Modify property"
+msgstr "Xususiyatni özgartiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_NameLabel)
+#: src/svnfrontend/editpropsdlg.ui:22
+#, kde-format
+msgid "Property name:"
+msgstr "Xususiyat nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_ValueLabel)
+#: src/svnfrontend/editpropsdlg.ui:46
+#, kde-format
+msgid "Property value:"
+msgstr "Xususiyat qiymati:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, helpButton)
+#: src/svnfrontend/editpropsdlg.ui:69
+#, kde-format
+msgid "Click for short info about pre-defined property name"
+msgstr "Oldindan belgilangan xususiyat nomi haqida qisqaça ma‘lumot oliş uçun bosing"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, CheckoutInfo)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:14
+#, kde-format
+msgid "Checkout info"
+msgstr "Oliş ma‘lumotlari"
+
+#. i18n: ectx: property (text), widget (QLabel, m_TargetLabel)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:26
+#, kde-format
+msgid "Select target directory:"
+msgstr "Maqsad katalogni tanlang:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_UrlLabel)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:40
+#, kde-format
+msgid "Enter URL:"
+msgstr "URL manzilini kiriting:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_ignoreExternals)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:67
+#, kde-format
+msgid "Ignore externals while operation"
+msgstr "Amal bajarilayotganda taşqi obyektlarni e‘tiborga olmaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_ignoreExternals)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:70
+#, kde-format
+msgid "Ignore externals"
+msgstr "Taşqi obyektlarni e‘tiborga olmaslik"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_overwriteButton)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:77
+#, kde-format
+msgid "May existing unversioned items overwritten"
+msgstr "Mavjud versiyalanmagan bandlarning ustidan yozilişi mumkinmi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_overwriteButton)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:80
+#, kde-format
+msgid "Overwrite existing"
+msgstr "Mavjudining ustidan yoziş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_IgnoreKeywords)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:93
+#, kde-format
+msgid "Ignore keywords"
+msgstr "Kalit sözlarni e‘tiborga olmaslik"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_CreateDirButton)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:110
+#, kde-format
+msgid "Append source URL name to subfolder"
+msgstr "Quyi jildga manba URL nomini qöşiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_ShowExplorer)
+#: src/svnfrontend/fronthelpers/checkoutinfo.ui:120
+#, kde-format
+msgid "Open after job"
+msgstr "Vazifadan söng oçiş"
+
+#: src/svnfrontend/fronthelpers/propertylist.cpp:43
+#, kde-format
+msgid "Property"
+msgstr "Xossa"
+
+#: src/svnfrontend/fronthelpers/propertylist.cpp:44
+#, kde-format
+msgid "Value"
+msgstr "Qiymat"
+
+#: src/svnfrontend/fronthelpers/propertylist.cpp:104
+#: src/svnfrontend/propertiesdlg.cpp:111 src/svnfrontend/propertiesdlg.cpp:162
+#, kde-format
+msgid ""
+"This property may not set by users.\n"
+"Rejecting it."
+msgstr ""
+"Uşbu xususiyat foydalanuvçilar tomonidan örnatilmasligi mumkin.\n"
+"U rad etilmoqda."
+
+#: src/svnfrontend/fronthelpers/propertylist.cpp:104
+#: src/svnfrontend/propertiesdlg.cpp:111 src/svnfrontend/propertiesdlg.cpp:162
+#, kde-format
+msgid "Protected property"
+msgstr "Himoyalangan xususiyat"
+
+#: src/svnfrontend/fronthelpers/propertylist.cpp:109
+#: src/svnfrontend/propertiesdlg.cpp:115 src/svnfrontend/propertiesdlg.cpp:166
+#, kde-format
+msgid ""
+"A property with that name exists.\n"
+"Rejecting it."
+msgstr ""
+"Şunday nomli xususiyat mavjud.\n"
+"U rad etilmoqda."
+
+#: src/svnfrontend/fronthelpers/propertylist.cpp:109
+#: src/svnfrontend/propertiesdlg.cpp:115 src/svnfrontend/propertiesdlg.cpp:166
+#, kde-format
+msgid "Double property"
+msgstr "Takroriy xususiyat"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, RangeInput)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:6
+#, kde-format
+msgid "Revisions"
+msgstr "Reviziyalar"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_startRevBox)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:12
+#: src/svnfrontend/fronthelpers/rangeinput_impl.cpp:205
+#, kde-format
+msgid "Start with revision"
+msgstr "Reviziya bilan boşlaş"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, m_startWorkingButton)
+#. i18n: ectx: property (toolTip), widget (QRadioButton, m_stopWorkingButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:23
+#: src/svnfrontend/fronthelpers/rangeinput.ui:140
+#, kde-format
+msgid "Select current working copy changes"
+msgstr "Joriy işçi nusxa özgarişlarini tanlaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_startWorkingButton)
+#. i18n: ectx: property (text), widget (QRadioButton, m_stopWorkingButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:26
+#: src/svnfrontend/fronthelpers/rangeinput.ui:143
+#, kde-format
+msgid "WORKING"
+msgstr "WORKING"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_startNumberButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:56
+#, kde-format
+msgid "N&umber"
+msgstr "&Raqam"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_startHeadButton)
+#. i18n: ectx: property (text), widget (QRadioButton, m_stopHeadButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:66
+#: src/svnfrontend/fronthelpers/rangeinput.ui:120
+#, kde-format
+msgid "HEAD"
+msgstr "HEAD"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_startStartButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:73
+#, kde-format
+msgid "S&TART"
+msgstr "S&TART"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_stopRevBox)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:85
+#, kde-format
+msgid "Stop with revision"
+msgstr "Reviziya bilan töxtatiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_stopNumberButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:93
+#, kde-format
+msgid "Number"
+msgstr "Son"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_stopStartButton)
+#: src/svnfrontend/fronthelpers/rangeinput.ui:113
+#, kde-format
+msgid "START"
+msgstr "START"
+
+#: src/svnfrontend/fronthelpers/rangeinput_impl.cpp:58
+#, kde-format
+msgctxt "@title:window"
+msgid "Select Revisions"
+msgstr "Reviziyalarni tanlaş"
+
+#: src/svnfrontend/fronthelpers/rangeinput_impl.cpp:201
+#, kde-format
+msgid "Select revision"
+msgstr "Reviziyani tanlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_RevisionButton)
+#: src/svnfrontend/fronthelpers/revisionbutton.ui:23
+#, kde-format
+msgid "-1"
+msgstr "-1"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:146
+#, kde-format
+msgid ""
+"Could not run process \"%1\".\n"
+"\n"
+"Process stopped with message:\n"
+"%2"
+msgstr ""
+"«%1» jarayonini işga tuşirib bölmadi.\n"
+"\n"
+"Jarayon şu xabar bilan töxtadi:\n"
+"%2"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:334
+#, kde-format
+msgid "Error running the graph layouting tool.\n"
+msgstr ""
+"Grafni joylaştiriş vositasini işga tuşirişda xato.\n"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:335
+#, kde-format
+msgid "Please check that 'dot' is installed (package GraphViz)."
+msgstr "«dot» örnatilganligini tekşiring (GraphViz paketi)."
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:424
+#, kde-format
+msgid "Deleted at revision %1"
+msgstr "%1-reviziyada öçirilgan"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:427
+#, kde-format
+msgid "Added at revision %1 as %2"
+msgstr "%1-reviziyada %2 sifatida qöşilgan"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:431
+#, kde-format
+msgid "Copied to %1 at revision %2"
+msgstr "%2-reviziyada %1 ga nusxalangan"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:434
+#, kde-format
+msgid "Renamed to %1 at revision %2"
+msgstr "%2-reviziyada %1 ga qayta nomlangan"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:437
+#, kde-format
+msgid "Modified at revision %1"
+msgstr "%1-reviziyada özgartirilgan"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:440
+#, kde-format
+msgid "Replaced at revision %1"
+msgstr "%1-reviziyada almaştirilgan"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:443
+#, kde-format
+msgid "Revision %1"
+msgstr "%1-reviziya"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:463
+#, kde-format
+msgid "Could not open temporary file %1 for writing."
+msgstr "Vaqtinçalik %1 faylini yoziş uçun oçib bölmadi."
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:556
+#, kde-format
+msgid "<br>Revision: %1<br>Author: %2<br>Date: %3<br>Log: %4</html>"
+msgstr "<br>Reviziya: %1<br>Muallif: %2<br>Sana: %3<br>Jurnal: %4</html>"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:559
+#, kde-format
+msgid "<b>Revision</b>%1%2%3"
+msgstr "<b>Reviziya</b>%1%2%3"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:559
+#, kde-format
+msgid "<b>Author</b>%1%2%3"
+msgstr "<b>Muallif</b>%1%2%3"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:560
+#, kde-format
+msgid "<b>Date</b>%1%2%3"
+msgstr "<b>Sana</b>%1%2%3"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:560
+#, kde-format
+msgid "<b>Log</b>%1%2%3"
+msgstr "<b>Jurnal</b>%1%2%3"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:835
+#, kde-format
+msgid "Diff to previous"
+msgstr "Oldingi bilan farq"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:838
+#, kde-format
+msgid "Diff to selected item"
+msgstr "Tanlangan band bilan farq"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:841
+#: src/svnfrontend/svnlogdlgimp.cpp:524
+#, kde-format
+msgid "Cat this version"
+msgstr "Uşbu versiyani körsatiş (Cat)"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:844
+#, kde-format
+msgid "Unselect item"
+msgstr "Band tanlovini bekor qiliş"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:846
+#, kde-format
+msgid "Select item"
+msgstr "Bandni tanlaş"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:849
+#, kde-format
+msgid "Display details"
+msgstr "Tafsilotlarni körsatiş"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:852
+#, kde-format
+msgid "Rotate counter-clockwise"
+msgstr "Soat miliga teskari aylantiriş"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:853
+#, kde-format
+msgid "Rotate clockwise"
+msgstr "Soat mili böylab aylantiriş"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:859
+#: src/svnfrontend/graphtree/revgraphview.cpp:877
+#, kde-format
+msgid "Save tree as PNG"
+msgstr "Daraxtni PNG sifatida saqlaş"
+
+#: src/svnfrontend/graphtree/revgraphview.cpp:877
+#, kde-format
+msgid "Image (*.png)"
+msgstr "Tasvir (*.png)"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:97
+#: src/svnfrontend/svnactions.cpp:321
+#, kde-format
+msgctxt "@title:window"
+msgid "Logs"
+msgstr "Jurnallar"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:97
+#: src/svnfrontend/svnactions.cpp:322
+#, kde-format
+msgid "Getting logs - hit Cancel for abort"
+msgstr "Jurnallar olinmoqda - bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:108
+#, kde-format
+msgid "No log cache possible due broken database and networking not allowed."
+msgstr "Buzilgan ma‘lumotlar bazasi va tarmoqqa ruxsat berilmaganligi sababli jurnal keşi mumkin emas."
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:108
+#: src/svnfrontend/graphtree/revisiontree.cpp:113
+#, kde-format
+msgid ""
+"Could not retrieve logs, reason:\n"
+"%1"
+msgstr ""
+"Jurnallarni olib bölmadi, sababi:\n"
+"%1"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:142
+#, kde-format
+msgid "Scanning the logs for %1"
+msgstr "%1 uçun jurnallar tekşirilmoqda"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:142
+#, kde-format
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:143
+#, kde-format
+msgctxt "@title:window"
+msgid "Scanning logs"
+msgstr "Jurnallar tekşirilmoqda"
+
+#: src/svnfrontend/graphtree/revisiontree.cpp:231
+#: src/svnfrontend/graphtree/revisiontree.cpp:268
+#: src/svnfrontend/graphtree/revisiontree.cpp:316
+#, kde-format
+msgid "%1<br>Check change entry %2 of %3"
+msgstr "%1<br>%3 dan %2-özgariş yozuvini tekşiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, m_Srclabel)
+#: src/svnfrontend/hotcopydlg.ui:11
+#, kde-format
+msgid "Repository to copy:"
+msgstr "Nusxa olinadigan repozitoriy:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_Destlabel)
+#: src/svnfrontend/hotcopydlg.ui:31
+#, kde-format
+msgid "Destination folder:"
+msgstr "Maqsad jildi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_Cleanlogs)
+#: src/svnfrontend/hotcopydlg.ui:51
+#, kde-format
+msgid "Clean logs"
+msgstr "Jurnallarni tozalaş"
+
+#: src/svnfrontend/importdir_logmsg.cpp:37
+#, kde-format
+msgid "No ignore"
+msgstr "E‘tiborga olmaslik yöq"
+
+#: src/svnfrontend/importdir_logmsg.cpp:38
+#, kde-format
+msgid "If set, add files or directories that match ignore patterns."
+msgstr "Agar belgilangan bölsa, e‘tiborga olmaslik andozalariga mos keladigan fayllar yoki kataloglarni qöşadi."
+
+#: src/svnfrontend/importdir_logmsg.cpp:43
+#, kde-format
+msgid "Ignore unknown node types"
+msgstr "Noma‘lum tugun turlarini e‘tiborga olmaslik"
+
+#: src/svnfrontend/importdir_logmsg.cpp:44
+#, kde-format
+msgid "Should files with unknown node types be ignored"
+msgstr "Noma‘lum tugun turlariga ega fayllar e‘tiborga olinmasligi kerakmi"
+
+#: src/svnfrontend/importdir_logmsg.cpp:45
+#, kde-format
+msgid ""
+"Ignore files of which the node type is unknown, such as device files and pipes"
+"."
+msgstr "Qurilma fayllari va quvurlar kabi tugun turi noma‘lum bölgan fayllarni e‘tiborga olmaslik."
+
+#: src/svnfrontend/importdir_logmsg.cpp:79
+#, kde-format
+msgid "(Last part)"
+msgstr "(Oxirgi qism)"
+
+#: src/svnfrontend/importdir_logmsg.cpp:79
+#, kde-format
+msgid "Create subdirectory %1 on import"
+msgstr "Import qilişda %1 quyi katalogini yaratiş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: src/svnfrontend/loaddmpdlg.ui:11
+#, kde-format
+msgid "Load into repository:"
+msgstr "Repozitoriyga yuklaş:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_UuidGroup)
+#: src/svnfrontend/loaddmpdlg.ui:24
+#, kde-format
+msgid "Uuid action"
+msgstr "Uuid amali"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_UUidForce)
+#. i18n: ectx: property (text), widget (QCheckBox, m_ForceCheck)
+#: src/svnfrontend/loaddmpdlg.ui:30 src/svnfrontend/merge_dlg.ui:116
+#, kde-format
+msgid "Force"
+msgstr "Majburiy"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_UUidIgnore)
+#: src/svnfrontend/loaddmpdlg.ui:40
+#, kde-format
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#. i18n: ectx: property (text), widget (QRadioButton, m_UUidDefault)
+#: src/svnfrontend/loaddmpdlg.ui:50
+#, kde-format
+msgid "Default"
+msgstr "Standart"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_UsePre)
+#: src/svnfrontend/loaddmpdlg.ui:66
+#, kde-format
+msgid "Use pre-commit hook"
+msgstr "Pre-commit ilgagidan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_UsePost)
+#: src/svnfrontend/loaddmpdlg.ui:76
+#, kde-format
+msgid "Use post-commit hook"
+msgstr "Post-commit ilgagidan foydalaniş"
+
+#. i18n: ectx: property (toolTip), widget (QLabel, textLabel5)
+#. i18n: ectx: property (toolTip), widget (KLineEdit, m_Rootfolder)
+#: src/svnfrontend/loaddmpdlg.ui:86 src/svnfrontend/loaddmpdlg.ui:144
+#, kde-format
+msgid "Path to load the dump into (see context help)"
+msgstr "Damp yuklanadigan yöl (kontekst yordamiga qarang)"
+
+#. i18n: ectx: property (whatsThis), widget (QLabel, textLabel5)
+#. i18n: ectx: property (whatsThis), widget (KLineEdit, m_Rootfolder)
+#: src/svnfrontend/loaddmpdlg.ui:89 src/svnfrontend/loaddmpdlg.ui:147
+#, kde-format
+msgid ""
+"If not empty, load the dump into a specific folder instead into root of reposi"
+"tory. This folder must exist before loading the dump."
+msgstr "Agar böş bölmasa, dampni repozitoriy ildizi örniga ma‘lum bir jildga yuklang. Dampni yuklaşdan oldin bu jild mavjud bölişi kerak."
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel5)
+#: src/svnfrontend/loaddmpdlg.ui:92
+#, kde-format
+msgid "Load into folder:"
+msgstr "Jildga yuklaş:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: src/svnfrontend/loaddmpdlg.ui:105
+#, kde-format
+msgid "Dump file:"
+msgstr "Damp fayli:"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_validateProps)
+#: src/svnfrontend/loaddmpdlg.ui:118
+#, kde-format
+msgid "Validate the properties on load (only Subversion 1.7 or newer)"
+msgstr "Yuklaşda xususiyatlarni tekşiriş (faqat Subversion 1.7 yoki undan yangisi)"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_validateProps)
+#: src/svnfrontend/loaddmpdlg.ui:121
+#, kde-format
+msgid "Validate properties"
+msgstr "Xususiyatlarni tekşiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:271
+#, kde-format
+msgid "Networked URL to open but networking is disabled."
+msgstr "Oçiş uçun tarmoq URL manzili, lekin tarmoq öçirilgan."
+
+#: src/svnfrontend/maintreewidget.cpp:497
+#, kde-format
+msgid "History of item"
+msgstr "Band tarixi"
+
+#: src/svnfrontend/maintreewidget.cpp:502
+#: src/svnfrontend/maintreewidget.cpp:510
+#: src/svnfrontend/maintreewidget.cpp:519
+#, kde-format
+msgid "History"
+msgstr "Tarix"
+
+#: src/svnfrontend/maintreewidget.cpp:503
+#, kde-format
+msgid "Displays the history log of selected item"
+msgstr "Tanlangan bandning tarix jurnalini körsatadi"
+
+#: src/svnfrontend/maintreewidget.cpp:505
+#: src/svnfrontend/maintreewidget.cpp:514
+#, kde-format
+msgid "History of item ignoring copies"
+msgstr "Nusxalarni e‘tiborga olmagan holda band tarixi"
+
+#: src/svnfrontend/maintreewidget.cpp:511
+#: src/svnfrontend/maintreewidget.cpp:520
+#, kde-format
+msgid "Displays the history log of selected item without following copies"
+msgstr "Nusxalarni kuzatmasdan tanlangan bandning tarix jurnalini körsatadi"
+
+#: src/svnfrontend/maintreewidget.cpp:523
+#, kde-format
+msgid "Full revision tree"
+msgstr "Töliq reviziya daraxti"
+
+#: src/svnfrontend/maintreewidget.cpp:528
+#, kde-format
+msgid "Shows history of item as linked tree"
+msgstr "Band tarixini boğlangan daraxt sifatida körsatadi"
+
+#: src/svnfrontend/maintreewidget.cpp:530
+#, kde-format
+msgid "Partial revision tree"
+msgstr "Qisman reviziya daraxti"
+
+#: src/svnfrontend/maintreewidget.cpp:535
+#, kde-format
+msgid "Shows history of item as linked tree for a revision range"
+msgstr "Reviziya diapazoni uçun band tarixini boğlangan daraxt sifatida körsatadi"
+
+#: src/svnfrontend/maintreewidget.cpp:538
+#: src/svnfrontend/maintreewidget.cpp:539
+#, kde-format
+msgid "Properties"
+msgstr "Xususiyatlar"
+
+#: src/svnfrontend/maintreewidget.cpp:541
+#, kde-format
+msgid "Display Properties"
+msgstr "Xususiyatlarni körsatiş"
+
+#: src/svnfrontend/maintreewidget.cpp:547
+#, kde-format
+msgid "Display last changes"
+msgstr "Oxirgi özgarişlarni körsatiş"
+
+#: src/svnfrontend/maintreewidget.cpp:552
+#, kde-format
+msgid "Display last changes as difference to previous commit."
+msgstr "Oxirgi özgarişlarni oldingi tasdiqlaşdan farq sifatida körsatiş."
+
+#: src/svnfrontend/maintreewidget.cpp:554
+#, kde-format
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: src/svnfrontend/maintreewidget.cpp:559
+#, kde-format
+msgid "Show details about selected item"
+msgstr "Tanlangan band haqida tafsilotlarni körsatiş"
+
+#: src/svnfrontend/maintreewidget.cpp:561
+#, kde-format
+msgid "Move"
+msgstr "Köçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:566
+#, kde-format
+msgid "Moves or renames current item"
+msgstr "Joriy bandni köçiradi yoki qayta nomlaydi"
+
+#: src/svnfrontend/maintreewidget.cpp:573
+#, kde-format
+msgid "Create a copy of current item"
+msgstr "Joriy bandning nusxasini yaratadi"
+
+#: src/svnfrontend/maintreewidget.cpp:575
+#, kde-format
+msgid "Check for updates"
+msgstr "Yangilanişlarni tekşiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:580
+#, kde-format
+msgid ""
+"Check if current working copy has items with newer version in repository"
+msgstr "Joriy işçi nusxada repozitoriyda yangiroq versiyaga ega bandlar bor-yöqligini tekşiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:582
+#, kde-format
+msgid "Check updates"
+msgstr "Yangilanişlarni tekşiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:586
+#, kde-format
+msgid "Blame"
+msgstr "Mualliflik"
+
+#: src/svnfrontend/maintreewidget.cpp:587
+#: src/svnfrontend/maintreewidget.cpp:595
+#, kde-format
+msgid ""
+"Output the content of specified files or URLs with revision and author informa"
+"tion in-line."
+msgstr "Körsatilgan fayllar yoki URL manzillarining tarkibini satr içi reviziya va muallif ma‘lumotlari bilan çiqariş."
+
+#: src/svnfrontend/maintreewidget.cpp:590
+#, kde-format
+msgid "Blame range"
+msgstr "Mualliflik diapazoni"
+
+#: src/svnfrontend/maintreewidget.cpp:599
+#, kde-format
+msgid "Cat head"
+msgstr "HEAD ni körsatiş (Cat)"
+
+#: src/svnfrontend/maintreewidget.cpp:600
+#, kde-format
+msgid "Output the content of specified files or URLs."
+msgstr "Körsatilgan fayllar yoki URL manzillarining tarkibini çiqariş."
+
+#: src/svnfrontend/maintreewidget.cpp:603
+#, kde-format
+msgid "Cat revision..."
+msgstr "Reviziyani körsatiş (Cat)..."
+
+#: src/svnfrontend/maintreewidget.cpp:608
+#, kde-format
+msgid "Output the content of specified files or URLs at specific revision."
+msgstr "Muayyan reviziyada körsatilgan fayllar yoki URL manzillarining tarkibini çiqariş."
+
+#: src/svnfrontend/maintreewidget.cpp:612
+#, kde-format
+msgid "Lock current items"
+msgstr "Joriy bandlarni qulflaş"
+
+#: src/svnfrontend/maintreewidget.cpp:617
+#, kde-format
+msgid "Try lock current item against changes from other users"
+msgstr "Joriy bandni boşqa foydalanuvçilarning özgarişlaridan qulflaşga harakat qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:620
+#, kde-format
+msgid "Unlock current items"
+msgstr "Joriy bandlarni qulftan çiqariş"
+
+#: src/svnfrontend/maintreewidget.cpp:625
+#, kde-format
+msgid "Free existing lock on current item"
+msgstr "Joriy banddagi mavjud qulfni böşatiş"
+
+#: src/svnfrontend/maintreewidget.cpp:630
+#: src/svnfrontend/svnactions.cpp:673
+#, kde-format
+msgid "New folder"
+msgstr "Yangi jild"
+
+#: src/svnfrontend/maintreewidget.cpp:635
+#, kde-format
+msgid "Create a new folder"
+msgstr "Yangi jild yaratiş"
+
+#: src/svnfrontend/maintreewidget.cpp:637
+#, kde-format
+msgid "Switch repository"
+msgstr "Repozitoriyni almaştiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:642
+#, kde-format
+msgid "Switch repository path of current working copy path (\"svn switch\")"
+msgstr "Joriy işçi nusxa yölining repozitoriy yölini almaştiriş (\"svn switch\")"
+
+#: src/svnfrontend/maintreewidget.cpp:646
+#, kde-format
+msgid "Relocate current working copy URL"
+msgstr "Joriy işçi nusxa URL manzilini köçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:651
+#, kde-format
+msgid "Relocate URL of current working copy path to other URL"
+msgstr "Joriy işçi nusxa yölining URL manzilini boşqa URL manziliga köçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:660
+#, kde-format
+msgid "Unversioned"
+msgstr "Versiyalanmagan"
+
+#: src/svnfrontend/maintreewidget.cpp:661
+#, kde-format
+msgid "Browse folder for unversioned items and add them if wanted."
+msgstr "Versiyalanmagan bandlar uçun jildni körib çiqiş va xohlasangiz ularni qöşiş."
+
+#: src/svnfrontend/maintreewidget.cpp:665
+#, kde-format
+msgid "Open repository of working copy"
+msgstr "Işçi nusxa repozitoriyini oçiş"
+
+#: src/svnfrontend/maintreewidget.cpp:670
+#, kde-format
+msgid "Opens the repository the current working copy was checked out from"
+msgstr "Joriy işçi nusxa olingan repozitoriyni oçadi"
+
+#: src/svnfrontend/maintreewidget.cpp:673
+#, kde-format
+msgid "Cleanup"
+msgstr "Tozalaş"
+
+#: src/svnfrontend/maintreewidget.cpp:678
+#, kde-format
+msgid ""
+"Recursively clean up the working copy, removing locks, resuming unfinished ope"
+"rations, etc."
+msgstr "Qulflarni olib taşlaş, tugallanmagan amallarni davom ettiriş va hokazolar orqali işçi nusxani rekursiv tozalaş."
+
+#: src/svnfrontend/maintreewidget.cpp:680
+#, kde-format
+msgid "Import folders into current"
+msgstr "Jildlarni joriyga import qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:685
+#, kde-format
+msgid "Import folder content into current URL"
+msgstr "Jild tarkibini joriy URL ga import qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:690
+#, kde-format
+msgid "Add selected files/dirs"
+msgstr "Tanlangan fayllar/kataloglarni qöşiş"
+
+#: src/svnfrontend/maintreewidget.cpp:695
+#, kde-format
+msgid "Adding selected files and/or directories to repository"
+msgstr "Tanlangan fayllar va/yoki kataloglarni repozitoriyga qöşiş"
+
+#: src/svnfrontend/maintreewidget.cpp:698
+#, kde-format
+msgid "Add selected files/dirs recursive"
+msgstr "Tanlangan fayllar/kataloglarni rekursiv qöşiş"
+
+#: src/svnfrontend/maintreewidget.cpp:703
+#, kde-format
+msgid ""
+"Adding selected files and/or directories to repository and all subitems of fol"
+"ders"
+msgstr "Tanlangan fayllar va/yoki kataloglarni hamda jildlarning barça quyi bandlarini repozitoriyga qöşiş"
+
+#: src/svnfrontend/maintreewidget.cpp:706
+#, kde-format
+msgid "Delete selected files/dirs"
+msgstr "Tanlangan fayllar/kataloglarni öçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:712
+#, kde-format
+msgid "Deleting selected files and/or directories from repository"
+msgstr "Tanlangan fayllar va/yoki kataloglarni repozitoriydan öçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:714
+#, kde-format
+msgid "Delete folder"
+msgstr "Jildni öçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:719
+#, kde-format
+msgid "Deleting selected directories from repository"
+msgstr "Tanlangan kataloglarni repozitoriydan öçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:722
+#, kde-format
+msgid "Revert current changes"
+msgstr "Joriy özgarişlarni qaytariş"
+
+#: src/svnfrontend/maintreewidget.cpp:729
+#, kde-format
+msgid "Mark resolved"
+msgstr "Hal qilingan deb belgilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:734
+#, kde-format
+msgid "Marking files or dirs resolved"
+msgstr "Fayllar yoki kataloglarni hal qilingan deb belgilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:737
+#, kde-format
+msgid "Resolve conflicts"
+msgstr "Ziddiyatlarni hal qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:743
+#, kde-format
+msgid "Ignore/Unignore current item"
+msgstr "Joriy bandni e‘tiborga olmaslik / olmaslikni bekor qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:745
+#: src/svnfrontend/maintreewidget.cpp:751
+#, kde-format
+msgid "Add or Remove ignore pattern"
+msgstr "E‘tiborga olmaslik andozasini qöşiş yoki olib taşlaş"
+
+#: src/svnfrontend/maintreewidget.cpp:758
+#: src/svnfrontend/maintreewidget.cpp:897
+#, kde-format
+msgid "Update to head"
+msgstr "HEAD gaça yangilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:763
+#, kde-format
+msgctxt "Menu item"
+msgid "Update"
+msgstr "Yangilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:765
+#, kde-format
+msgid "Update to revision..."
+msgstr "Reviziyagaça yangilaş..."
+
+#: src/svnfrontend/maintreewidget.cpp:771
+#: src/svnfrontend/maintreewidget.cpp:776
+#: src/svnfrontend/maintreewidget.cpp:891
+#: src/svnfrontend/svnactions.cpp:1048
+#, kde-format
+msgid "Commit"
+msgstr "Kommit qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:779
+#: src/svnfrontend/maintreewidget.cpp:786
+#, kde-format
+msgid "Diff local changes"
+msgstr "Mahalliy özgarişlar farqi"
+
+#: src/svnfrontend/maintreewidget.cpp:784
+#: src/svnfrontend/maintreewidget.cpp:791
+#, kde-format
+msgid ""
+"Diff working copy against BASE (last checked out version) - does not require a"
+"ccess to repository"
+msgstr "Işçi nusxaning BASE (oxirgi olingan versiya) ga nisbatan farqi — repozitoriyga kirişni talab qilmaydi"
+
+#: src/svnfrontend/maintreewidget.cpp:794
+#, kde-format
+msgid "Diff against HEAD"
+msgstr "HEAD ga nisbatan farq"
+
+#: src/svnfrontend/maintreewidget.cpp:799
+#, kde-format
+msgid ""
+"Diff working copy against HEAD (last checked in version)- requires access to r"
+"epository"
+msgstr "Işçi nusxaning HEAD (oxirgi tasdiqlangan versiya) ga nisbatan farqi — repozitoriyga kirişni talab qiladi"
+
+#: src/svnfrontend/maintreewidget.cpp:802
+#: src/svnfrontend/maintreewidget.cpp:809
+#, kde-format
+msgid "Diff items"
+msgstr "Bandlar farqi"
+
+#: src/svnfrontend/maintreewidget.cpp:807
+#: src/svnfrontend/maintreewidget.cpp:814
+#, kde-format
+msgid "Diff two items"
+msgstr "Ikki band farqi"
+
+#: src/svnfrontend/maintreewidget.cpp:817
+#, kde-format
+msgid "Merge two revisions"
+msgstr "Ikki reviziyani birlaştiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:822
+#, kde-format
+msgid "Merge"
+msgstr "Birlaştiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:823
+#, kde-format
+msgid "Merge two revisions of this entry into itself"
+msgstr "Uşbu yozuvning ikki reviziyasini öziga birlaştiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:831
+#, kde-format
+msgid ""
+"Merge repository path into current working copy path or current repository pat"
+"h into a target"
+msgstr "Repozitoriy yölini joriy işçi nusxa yöliga yoki joriy repozitoriy yölini maqsadga birlaştiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:832
+#: src/svnfrontend/maintreewidget.cpp:1394
+#: src/svnfrontend/maintreewidget.cpp:1461
+#, kde-format
+msgid "Open With..."
+msgstr "Bilan oçiş..."
+
+#: src/svnfrontend/maintreewidget.cpp:836
+#, kde-format
+msgid "Checkout current repository path"
+msgstr "Joriy repozitoriy yölini oliş"
+
+#: src/svnfrontend/maintreewidget.cpp:841
+#: src/svnfrontend/maintreewidget.cpp:857
+#, kde-format
+msgid "Checkout"
+msgstr "Checkout"
+
+#: src/svnfrontend/maintreewidget.cpp:843
+#, kde-format
+msgid "Export current repository path"
+msgstr "Joriy repozitoriy yölini eksport qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:848
+#, kde-format
+msgid "Select browse revision"
+msgstr "Körib çiqiş reviziyasini tanlaş"
+
+#: src/svnfrontend/maintreewidget.cpp:852
+#: src/svnfrontend/svnactions.cpp:1709 src/svnfrontend/svnactions.cpp:1716
+#, kde-format
+msgid "Checkout a repository"
+msgstr "Repozitoriyni oliş"
+
+#: src/svnfrontend/maintreewidget.cpp:859
+#, kde-format
+msgid "Export a repository"
+msgstr "Repozitoriyni eksport qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:864
+#, kde-format
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:866
+#, kde-format
+msgid "Refresh view"
+msgstr "Körinişni yangilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:871
+#, kde-format
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_DispSpecDiff)
+#: src/svnfrontend/maintreewidget.cpp:874
+#: src/svnfrontend/svnlogdlg.ui:211
+#, kde-format
+msgid "Diff revisions"
+msgstr "Reviziyalar farqi"
+
+#: src/svnfrontend/maintreewidget.cpp:881
+#, kde-format
+msgid "Unfold File Tree"
+msgstr "Fayl daraxtini yoyiş"
+
+#: src/svnfrontend/maintreewidget.cpp:882
+#, kde-format
+msgid "Opens all branches of the file tree"
+msgstr "Fayl daraxtining barça şoxlarini oçadi"
+
+#: src/svnfrontend/maintreewidget.cpp:883
+#, kde-format
+msgid "Fold File Tree"
+msgstr "Fayl daraxtini yiğiş"
+
+#: src/svnfrontend/maintreewidget.cpp:884
+#, kde-format
+msgid "Closes all branches of the file tree"
+msgstr "Fayl daraxtining barça şoxlarini yopadi"
+
+#: src/svnfrontend/maintreewidget.cpp:887
+#: src/svnfrontend/maintreewidget.cpp:1081
+#: src/svnfrontend/maintreewidget.cpp:2040
+#: src/svnfrontend/maintreewidget.cpp:2056
+#, kde-format
+msgid "Update log cache"
+msgstr "Jurnal keşini yangilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:888
+#, kde-format
+msgid "Update the log cache for current repository"
+msgstr "Joriy repozitoriy uçun jurnal keşini yangilaş"
+
+#: src/svnfrontend/maintreewidget.cpp:902
+#, kde-format
+msgid "Set property recursive"
+msgstr "Xususiyatni rekursiv örnatiş"
+
+#: src/svnfrontend/maintreewidget.cpp:905
+#, kde-format
+msgid "Settings for current repository"
+msgstr "Joriy repozitoriy uçun sozlamalar"
+
+#: src/svnfrontend/maintreewidget.cpp:1083
+#: src/svnfrontend/maintreewidget.cpp:2051
+#, kde-format
+msgid "Stop updating the log cache"
+msgstr "Jurnal keşini yangilaşni töxtatiş"
+
+#: src/svnfrontend/maintreewidget.cpp:1280
+#, kde-format
+msgctxt "@title:window"
+msgid "Edit Pattern to Ignore for \"%1\""
+msgstr "«%1» uçun e‘tiborga olinmaydigan andozani tahrirlaş"
+
+#: src/svnfrontend/maintreewidget.cpp:1558
+#: src/svnfrontend/maintreewidget.cpp:1601
+#, kde-format
+msgid "Nothing selected for unlock"
+msgstr "Qulftan çiqariş uçun heç narsa tanlanmagan"
+
+#: src/svnfrontend/maintreewidget.cpp:1562
+#, kde-format
+msgctxt "@title:window"
+msgid "Lock Message"
+msgstr "Qulflaş xabari"
+
+#: src/svnfrontend/maintreewidget.cpp:1569
+#, kde-format
+msgid "Steal lock?"
+msgstr "Qulfni tortib olişmi?"
+
+#: src/svnfrontend/maintreewidget.cpp:1605
+#, kde-format
+msgid "Break lock or ignore missing locks?"
+msgstr "Qulfni buziş yoki yetişmayotgan qulflarni e‘tiborga olmaslik kerakmi?"
+
+#: src/svnfrontend/maintreewidget.cpp:1606
+#, kde-format
+msgid "Unlocking items"
+msgstr "Bandlar qulftan çiqarilmoqda"
+
+#: src/svnfrontend/maintreewidget.cpp:1607
+#, kde-format
+msgctxt "@action:button"
+msgid "Break Lock"
+msgstr "Qulfni buziş"
+
+#: src/svnfrontend/maintreewidget.cpp:1608
+#, kde-format
+msgctxt "@action:button"
+msgid "Ignore"
+msgstr "Eʼtibor berilmasin"
+
+#: src/svnfrontend/maintreewidget.cpp:1902
+#, kde-format
+msgid "Nothing selected for delete"
+msgstr "Öçiriş uçun heç narsa tanlanmagan"
+
+#: src/svnfrontend/maintreewidget.cpp:2073
+#, kde-format
+msgid "Automatic generated base layout by kdesvn"
+msgstr "kdesvn tomonidan avtomatik yaratilgan asosiy tuzilma"
+
+#: src/svnfrontend/maintreewidget.cpp:2086
+#, kde-format
+msgid "May not make subdirectories of a file"
+msgstr "Faylning quyi kataloglarini yaratib bölmaydi"
+
+#: src/svnfrontend/maintreewidget.cpp:2198
+#: src/svnfrontend/svnactions.cpp:2306
+#, kde-format
+msgctxt "@title:window"
+msgid "Merge"
+msgstr "Birlaştiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:2260
+#, kde-format
+msgid "Error getting entry to relocate"
+msgstr "Köçiriladigan yozuvni olişda xato"
+
+#: src/svnfrontend/maintreewidget.cpp:2266
+#, kde-format
+msgctxt "@title:window"
+msgid "Relocate Path %1"
+msgstr "%1 yölini köçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:2280
+#: src/svnfrontend/svnactions.cpp:1709 src/svnfrontend/svnactions.cpp:1965
+#, kde-format
+msgid "Invalid url given!"
+msgstr "Notöğri URL berilgan!"
+
+#: src/svnfrontend/maintreewidget.cpp:2280
+#, kde-format
+msgid "Relocate path %1"
+msgstr "%1 yölini köçiriş"
+
+#: src/svnfrontend/maintreewidget.cpp:2303
+#, kde-format
+msgid "Cannot import into multiple targets"
+msgstr "Bir neçta maqsadga import qilib bölmaydi"
+
+#: src/svnfrontend/maintreewidget.cpp:2317
+#, kde-format
+msgid "Import files from folder"
+msgstr "Jilddan fayllarni import qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:2319
+#, kde-format
+msgid "Import file"
+msgstr "Faylni import qiliş"
+
+#: src/svnfrontend/maintreewidget.cpp:2341
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Log"
+msgstr "Import jurnali"
+
+#: src/svnfrontend/maintreewidget.cpp:2399
+#, kde-format
+msgid "Could not retrieve repository of working copy."
+msgstr "Işçi nusxa repozitoriyini olib bölmadi."
+
+#: src/svnfrontend/maintreewidget.cpp:2408
+#, kde-format
+msgid "Only in working copy possible."
+msgstr "Faqat işçi nusxada mumkin."
+
+#: src/svnfrontend/maintreewidget.cpp:2408
+#: src/svnfrontend/maintreewidget.cpp:2412
+#: src/svnfrontend/maintreewidget.cpp:2417
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: src/svnfrontend/maintreewidget.cpp:2412
+#, kde-format
+msgid "Only on single folder possible"
+msgstr "Faqat bitta jildda mumkin"
+
+#: src/svnfrontend/maintreewidget.cpp:2417
+#, kde-format
+msgid "Sorry - internal error"
+msgstr "Keçirasiz — içki xato"
+
+#: src/svnfrontend/maintreewidget.cpp:2481
+#, kde-format
+msgid "Hold Ctrl key while click on selected item for unselect"
+msgstr "Tanlovni bekor qiliş uçun Ctrl tugmasini bosib turib tanlangan bandga bosing"
+
+#. i18n: ectx: property (toolTip), widget (QTreeView, m_LogTreeView)
+#. i18n: ectx: property (toolTip), widget (QTreeWidget, m_ChangedList)
+#: src/svnfrontend/maintreewidget.cpp:2484
+#: src/svnfrontend/svnlogdlg.ui:114 src/svnfrontend/svnlogdlg.ui:148
+#, kde-format
+msgid "See context menu for more actions"
+msgstr "Köproq amallar uçun kontekst menyusiga qarang"
+
+#: src/svnfrontend/maintreewidget.cpp:2487
+#, kde-format
+msgid "Click for navigate"
+msgstr "Ötiş uçun bosing"
+
+#: src/svnfrontend/maintreewidget.cpp:2490
+#, kde-format
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: src/svnfrontend/maintreewidget.cpp:2606
+#, kde-format
+msgid "Could not retrieve repository."
+msgstr "Repozitoriyni olib bölmadi."
+
+#: src/svnfrontend/maintreewidget.cpp:2636
+#, kde-format
+msgid "Not yet implemented"
+msgstr "Hali amalga oşirilmagan"
+
+#: src/svnfrontend/maintreewidget.cpp:2636
+#, kde-format
+msgid "Edit property recursively"
+msgstr "Xususiyatni rekursiv tahrirlaş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, MergeDlg)
+#: src/svnfrontend/merge_dlg.ui:14
+#, kde-format
+msgid "MergeSettings"
+msgstr "BirlaştirişSozlamalari"
+
+#. i18n: ectx: property (text), widget (QLabel, m_SrcOneLabel)
+#: src/svnfrontend/merge_dlg.ui:22
+#, kde-format
+msgid "Source 1:"
+msgstr "1-manba:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_SrcTwoLabel)
+#: src/svnfrontend/merge_dlg.ui:38
+#, kde-format
+msgid "Source 2:"
+msgstr "2-manba:"
+
+#. i18n: ectx: property (text), widget (QLabel, m_OutLabel)
+#: src/svnfrontend/merge_dlg.ui:54
+#, kde-format
+msgid "Output to:"
+msgstr "Şunga çiqariş:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, m_MergeParameter)
+#: src/svnfrontend/merge_dlg.ui:72
+#, kde-format
+msgid "Merge parameter"
+msgstr "Birlaştiriş parametri"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_RecursiveCheck)
+#: src/svnfrontend/merge_dlg.ui:90
+#, kde-format
+msgid "Recursive"
+msgstr "Rekursiv"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_RelatedCheck)
+#: src/svnfrontend/merge_dlg.ui:103
+#, kde-format
+msgid "Handle unrelated as related items"
+msgstr "Boğliq bölmağanlarni boğliq bandlar sifatida qayta işlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_RelatedCheck)
+#: src/svnfrontend/merge_dlg.ui:106
+#, kde-format
+msgid "Ignore ancestry"
+msgstr "Kelib çiqişni e‘tiborga olmaslik"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_ForceCheck)
+#: src/svnfrontend/merge_dlg.ui:113
+#, kde-format
+msgid "Force delete on modified/unversioned items"
+msgstr "Özgartirilgan/versiyalanmagan bandlarni majburiy öçiriş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_Reintegrate)
+#: src/svnfrontend/merge_dlg.ui:126
+#, kde-format
+msgid "lump-merge all of source URL's unmerged changes"
+msgstr "manba URL manzilining barça birlaştirilmagan özgarişlarini yoppasiga birlaştiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_Reintegrate)
+#: src/svnfrontend/merge_dlg.ui:132
+#, kde-format
+msgid "Reintegrate merge"
+msgstr "Qayta integratsiya birlaştirişi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_DryCheck)
+#: src/svnfrontend/merge_dlg.ui:139
+#, kde-format
+msgid "Just dry run without modifications"
+msgstr "Özgarişlarsiz faqat sinov tariqasida işga tuşiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_DryCheck)
+#: src/svnfrontend/merge_dlg.ui:142
+#, kde-format
+msgid "Dry run"
+msgstr "Sinov işga tuşirişi"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_RecordOnly)
+#: src/svnfrontend/merge_dlg.ui:152
+#, kde-format
+msgid "Only write mergeinfo"
+msgstr "Faqat mergeinfo ni yoziş"
+
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, m_RecordOnly)
+#: src/svnfrontend/merge_dlg.ui:155
+#, kde-format
+msgid ""
+"The merge is not actually performed, but the mergeinfo for the revisions which"
+" would have been merged is recorded in the working copy"
+msgstr "Birlaştiriş aslida bajarilmaydi, lekin birlaştirilgan böladigan reviziyalar uçun mergeinfo işçi nusxada qayd etiladi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_RecordOnly)
+#: src/svnfrontend/merge_dlg.ui:158
+#, kde-format
+msgid "Record only"
+msgstr "Faqat qayd etiş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_useExternMerge)
+#: src/svnfrontend/merge_dlg.ui:165
+#, kde-format
+msgid "Use external merge not Subversion's merge"
+msgstr "Subversion birlaştirişi emas, balki taşqi birlaştirişdan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_useExternMerge)
+#: src/svnfrontend/merge_dlg.ui:168
+#, kde-format
+msgid "Use external merge"
+msgstr "Taşqi birlaştirişdan foydalaniş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, m_AllowMixedRev)
+#: src/svnfrontend/merge_dlg.ui:175
+#, kde-format
+msgid ""
+"If checked, allow merge into mixed revision working copy, otherwise raises err"
+"or in that case"
+msgstr "Agar belgilangan bölsa, aralaş reviziyali işçi nusxaga birlaştirişga ruxsat beradi, aks holda bunday holatda xato çiqaradi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, m_AllowMixedRev)
+#: src/svnfrontend/merge_dlg.ui:179
+#, kde-format
+msgid ""
+"Merge into mixed revision\n"
+"working copy"
+msgstr ""
+"Aralaş reviziyali işçi nusxaga\n"
+"birlaştiriş"
+
+#: src/svnfrontend/mergedlg_impl.cpp:196
+#, kde-format
+msgctxt "@title:window"
+msgid "Enter Merge Range"
+msgstr "Birlaştiriş diapazonini kiriting"
+
+#: src/svnfrontend/models/logitemmodel.cpp:179
+#, kde-format
+msgid "Message"
+msgstr "Xabar"
+
+#: src/svnfrontend/models/logmodelhelper.cpp:43
+#, kde-format
+msgid "%1 at revision %2"
+msgstr "%1 (%2-reviziyada)"
+
+#: src/svnfrontend/models/svnitemmodel.cpp:317
+#: src/svnfrontend/svnactions.cpp:749
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#: src/svnfrontend/models/svnitemmodel.cpp:319
+#, kde-format
+msgid "Status"
+msgstr "Holati"
+
+#: src/svnfrontend/models/svnitemmodel.cpp:321
+#, kde-format
+msgid "Last changed Revision"
+msgstr "Oxirgi özgarğan reviziya"
+
+#: src/svnfrontend/models/svnitemmodel.cpp:323
+#: src/svnfrontend/svnactions.cpp:808
+#, kde-format
+msgid "Last author"
+msgstr "Oxirgi muallif"
+
+#: src/svnfrontend/models/svnitemmodel.cpp:325
+#, kde-format
+msgid "Last change date"
+msgstr "Oxirgi özgariş sanasi"
+
+#: src/svnfrontend/models/svnitemmodel.cpp:327
+#, kde-format
+msgid "Locked by"
+msgstr "Qulflagan şaxs"
+
+#: src/svnfrontend/opencontextmenu.cpp:59
+#, kde-format
+msgid "Other..."
+msgstr "Boşqa..."
+
+#: src/svnfrontend/propertiesdlg.cpp:80
+#, kde-format
+msgid "Undelete property"
+msgstr "Xususiyatni öçirişni bekor qiliş"
+
+#: src/svnfrontend/propertiesdlg.cpp:82
+#, kde-format
+msgid "Delete property"
+msgstr "Xususiyatni öçiriş"
+
+#: src/svnfrontend/propertiesdlg.cpp:89
+#, kde-format
+msgid "Missing SVN link"
+msgstr "SVN havolasi yetişmayapti"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, PropertiesDlg)
+#: src/svnfrontend/propertiesdlg.ui:14
+#, kde-format
+msgid "View and modify properties"
+msgstr "Xususiyatlarni köriş va özgartiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbAdd)
+#: src/svnfrontend/propertiesdlg.ui:39
+#, kde-format
+msgid "Add Property"
+msgstr "Xususiyat qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbModify)
+#: src/svnfrontend/propertiesdlg.ui:46
+#, kde-format
+msgid "Modify Property"
+msgstr "Xususiyatni özgartiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, pbDelete)
+#: src/svnfrontend/propertiesdlg.ui:53
+#, kde-format
+msgid "Delete Property"
+msgstr "Xususiyatni öçiriş"
+
+#: src/svnfrontend/stopdlg.cpp:193
+#, kde-format
+msgid "%p% of %1"
+msgstr "%1 dan %p%"
+
+#: src/svnfrontend/stopdlg.cpp:201
+#, kde-format
+msgid "%1 of %2"
+msgstr "%2 tadan %1"
+
+#: src/svnfrontend/svnactions.cpp:190
+#, kde-format
+msgid "Finished"
+msgstr "Tugadi"
+
+#: src/svnfrontend/svnactions.cpp:360
+#, kde-format
+msgid "Got no logs"
+msgstr "Jurnallar olinmadi"
+
+#: src/svnfrontend/svnactions.cpp:484
+#, kde-format
+msgid "Got no info."
+msgstr "Ma‘lumot olinmadi."
+
+#: src/svnfrontend/svnactions.cpp:521
+#, kde-format
+msgctxt "@title:window"
+msgid "History of %1"
+msgstr "%1 tarixi"
+
+#: src/svnfrontend/svnactions.cpp:562
+#, kde-format
+msgctxt "@title:window"
+msgid "Annotate"
+msgstr "Izohlaş (belgilaş)"
+
+#: src/svnfrontend/svnactions.cpp:562
+#, kde-format
+msgid "Annotate lines - hit Cancel for abort"
+msgstr "Satrlarga izoh yoziş — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:570
+#, kde-format
+msgid "Got no annotate"
+msgstr "Izoh olinmadi"
+
+#: src/svnfrontend/svnactions.cpp:587
+#, kde-format
+msgctxt "@title:window"
+msgid "Content Get"
+msgstr "Tarkibni oliş"
+
+#: src/svnfrontend/svnactions.cpp:587
+#, kde-format
+msgid "Getting content - hit Cancel for abort"
+msgstr "Tarkib olinmoqda — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:594
+#, kde-format
+msgid "Error getting content"
+msgstr "Tarkibni olişda xato"
+
+#: src/svnfrontend/svnactions.cpp:607
+#, kde-format
+msgid "Error while open temporary file"
+msgstr "Vaqtinçalik faylni oçişda xato"
+
+#: src/svnfrontend/svnactions.cpp:638
+#, kde-format
+msgctxt "@title:window"
+msgid "Content of %1"
+msgstr "%1 tarkibi"
+
+#: src/svnfrontend/svnactions.cpp:648
+#, kde-format
+msgid "Got no content."
+msgstr "Tarkib olinmadi."
+
+#: src/svnfrontend/svnactions.cpp:673
+#, kde-format
+msgid "Enter folder name:"
+msgstr "Jild nomini kiriting:"
+
+#: src/svnfrontend/svnactions.cpp:712
+#, kde-format
+msgctxt "@title:window"
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: src/svnfrontend/svnactions.cpp:713
+#, kde-format
+msgid "Retrieving information - hit Cancel for abort"
+msgstr "Ma‘lumot olinmoqda — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:752
+#, kde-format
+msgid "URL"
+msgstr "URL"
+
+#: src/svnfrontend/svnactions.cpp:754
+#, kde-format
+msgid "Canonical repository URL"
+msgstr "Kanonik repozitoriy URL manzili"
+
+#: src/svnfrontend/svnactions.cpp:757
+#, kde-format
+msgid "Checksum"
+msgstr "Tekşiruv summasi"
+
+#: src/svnfrontend/svnactions.cpp:760
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#: src/svnfrontend/svnactions.cpp:763
+#, kde-format
+msgid "Absent"
+msgstr "Mavjud emas"
+
+#: src/svnfrontend/svnactions.cpp:766
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#: src/svnfrontend/svnactions.cpp:769
+#, kde-format
+msgid "Folder"
+msgstr "Jild"
+
+#: src/svnfrontend/svnactions.cpp:773 src/svnfrontend/svnactions.cpp:802
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: src/svnfrontend/svnactions.cpp:778
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: src/svnfrontend/svnactions.cpp:787
+#, kde-format
+msgid "Schedule"
+msgstr "Jadval"
+
+#: src/svnfrontend/svnactions.cpp:790
+#, kde-format
+msgid "Normal"
+msgstr "Oddiy (Normal)"
+
+#: src/svnfrontend/svnactions.cpp:793
+#, kde-format
+msgid "Addition"
+msgstr "Qöşiş"
+
+#: src/svnfrontend/svnactions.cpp:796
+#, kde-format
+msgid "Deletion"
+msgstr "Öçiriş"
+
+#: src/svnfrontend/svnactions.cpp:806
+#, kde-format
+msgid "UUID"
+msgstr "UUID"
+
+#: src/svnfrontend/svnactions.cpp:810
+#, kde-format
+msgid "Last committed"
+msgstr "Oxirgi tasdiqlangan"
+
+#: src/svnfrontend/svnactions.cpp:812
+#, kde-format
+msgid "Last revision"
+msgstr "Oxirgi reviziya"
+
+#: src/svnfrontend/svnactions.cpp:814
+#, kde-format
+msgid "Content last changed"
+msgstr "Tarkib oxirgi özgarğan"
+
+#: src/svnfrontend/svnactions.cpp:818
+#, kde-format
+msgid "Property last changed"
+msgstr "Xususiyat oxirgi özgarğan"
+
+#: src/svnfrontend/svnactions.cpp:821
+#, kde-format
+msgid "New version of conflicted file"
+msgstr "Ziddiyatli faylning yangi versiyasi"
+
+#: src/svnfrontend/svnactions.cpp:824
+#, kde-format
+msgid "Property reject file"
+msgstr "Xususiyatni rad etiş fayli"
+
+#: src/svnfrontend/svnactions.cpp:828
+#, kde-format
+msgid "Copy from URL"
+msgstr "URL manzilidan nusxa oliş"
+
+#: src/svnfrontend/svnactions.cpp:831 src/svnfrontend/svnactions.cpp:838
+#, kde-format
+msgid "Lock token"
+msgstr "Qulf tokeni"
+
+#: src/svnfrontend/svnactions.cpp:832 src/svnfrontend/svnactions.cpp:839
+#, kde-format
+msgid "Owner"
+msgstr "Egasi"
+
+#: src/svnfrontend/svnactions.cpp:833 src/svnfrontend/svnactions.cpp:840
+#, kde-format
+msgid "Locked on"
+msgstr "Qulflangan sana"
+
+#: src/svnfrontend/svnactions.cpp:834 src/svnfrontend/svnactions.cpp:841
+#, kde-format
+msgid "Lock comment"
+msgstr "Qulf izohi"
+
+#: src/svnfrontend/svnactions.cpp:888
+#, kde-format
+msgctxt "@title:window"
+msgid "Infolist"
+msgstr "Ma‘lumotlar röyxati"
+
+#: src/svnfrontend/svnactions.cpp:927
+#, kde-format
+msgctxt "@title:window"
+msgid "Applying Properties"
+msgstr "Xususiyatlar qöllanmoqda"
+
+#: src/svnfrontend/svnactions.cpp:928
+#, kde-format
+msgid "<center>Applying<br/>hit cancel for abort</center>"
+msgstr "<center>Qöllanmoqda<br/>bekor qiliş uçun «Bekor qiliş» ni bosing</center>"
+
+#: src/svnfrontend/svnactions.cpp:964
+#, kde-format
+msgid "Could not change to folder %1\n"
+msgstr ""
+"%1 jildiga ötib bölmadi\n"
+
+#: src/svnfrontend/svnactions.cpp:982
+#, kde-format
+msgid "Not commit because networking is disabled"
+msgstr "Tarmoq öçirilganligi sababli tasdiqlanmadi"
+
+#: src/svnfrontend/svnactions.cpp:1006 src/svnfrontend/svnactions.cpp:2465
+#, kde-format
+msgctxt "@title:window"
+msgid "Status / List"
+msgstr "Holat / Röyxat"
+
+#: src/svnfrontend/svnactions.cpp:1007 src/svnfrontend/svnactions.cpp:2466
+#, kde-format
+msgid "Creating list / check status"
+msgstr "Röyxat yaratilmoqda / holat tekşirilmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1046 src/svnfrontend/svnactions.cpp:1053
+#: src/svnfrontend/svnactions.cpp:1075
+#, kde-format
+msgid "Add and Commit"
+msgstr "Qöşiş va tasdiqlaş"
+
+#: src/svnfrontend/svnactions.cpp:1051
+#, kde-format
+msgid "Delete and Commit"
+msgstr "Öçiriş va tasdiqlaş"
+
+#: src/svnfrontend/svnactions.cpp:1114
+#, kde-format
+msgctxt "@title:window"
+msgid "Commit"
+msgstr "Kommit qiliş"
+
+#: src/svnfrontend/svnactions.cpp:1114
+#, kde-format
+msgid "Commit - hit Cancel for abort"
+msgstr "Tasdiqlaş — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:1141
+#, kde-format
+msgctxt "@title:window"
+msgid "Downloading"
+msgstr "Yuklab olinmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1142
+#, kde-format
+msgid "Download - hit Cancel for abort"
+msgstr "Yuklab oliş — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:1168
+#, kde-format
+msgid "Can not do this diff because networking is disabled."
+msgstr "Tarmoq öçirilganligi sababli bu farqni bajariş mumkin emas."
+
+#: src/svnfrontend/svnactions.cpp:1222
+#, kde-format
+msgid "Both entries seems to be the same, can not diff."
+msgstr "Ikkala yozuv ham bir xil körinadi, farqini körsatib bölmaydi."
+
+#: src/svnfrontend/svnactions.cpp:1283
+#, kde-format
+msgid "Diff-process could not started, check command."
+msgstr "Farq jarayonini işga tuşirib bölmadi, buyruqni tekşiring."
+
+#: src/svnfrontend/svnactions.cpp:1342 src/svnfrontend/svnactions.cpp:1404
+#, kde-format
+msgctxt "@title:window"
+msgid "Diffing"
+msgstr "Farq olinmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1342
+#, kde-format
+msgid "Diffing - hit Cancel for abort"
+msgstr "Farq olinmoqda — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:1355 src/svnfrontend/svnactions.cpp:1414
+#, kde-format
+msgid "No difference to display"
+msgstr "Körsatiş uçun farq yöq"
+
+#: src/svnfrontend/svnactions.cpp:1405
+#, kde-format
+msgid "Diffing - hit cancel for abort"
+msgstr "Farq olinmoqda — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:1460
+#, kde-format
+msgid "Display process could not started, check command."
+msgstr "Körsatiş jarayonini işga tuşirib bölmadi, buyruqni tekşiring."
+
+#: src/svnfrontend/svnactions.cpp:1472
+#, kde-format
+msgctxt "@title:window"
+msgid "Diff Display"
+msgstr "Farqni körsatiş"
+
+#: src/svnfrontend/svnactions.cpp:1520
+#, kde-format
+msgctxt "@title:window"
+msgid "Making update"
+msgstr "Yangilaş bajarilmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1521
+#, kde-format
+msgid "Making update - hit Cancel for abort"
+msgstr "Yangilaş bajarilmoqda — bekor qiliş uçun «Bekor qiliş» ni bosing"
+
+#: src/svnfrontend/svnactions.cpp:1606
+#, kde-format
+msgid "Which files or directories should I add?"
+msgstr "Qaysi fayllar yoki kataloglarni qöşişim kerak?"
+
+#: src/svnfrontend/svnactions.cpp:1613
+#, kde-format
+msgid "<center>The entry<br/>%1<br/>is versioned - break.</center>"
+msgstr "<center>Yozuv<br/>%1<br/>versiyalangan — töxtatildi.</center>"
+
+#: src/svnfrontend/svnactions.cpp:1640
+#, kde-format
+msgid "Delete from repository"
+msgstr "Repozitoriydan öçiriş"
+
+#: src/svnfrontend/svnactions.cpp:1691
+#, kde-format
+msgctxt "@title:window"
+msgid "Export a Repository"
+msgstr "Repozitoriyni eksport qiliş"
+
+#: src/svnfrontend/svnactions.cpp:1691
+#, kde-format
+msgctxt "@title:window"
+msgid "Checkout a Repository"
+msgstr "Repozitoriyni oliş"
+
+#: src/svnfrontend/svnactions.cpp:1709 src/svnfrontend/svnactions.cpp:1716
+#, kde-format
+msgid "Export repository"
+msgstr "Repozitoriyni eksport qiliş"
+
+#: src/svnfrontend/svnactions.cpp:1715
+#, kde-format
+msgid "Invalid local path given!"
+msgstr "Notöğri mahalliy yöl berilgan!"
+
+#: src/svnfrontend/svnactions.cpp:1735
+#, kde-format
+msgid "Exporting a file?"
+msgstr "Fayl eksport qilinsinmi?"
+
+#: src/svnfrontend/svnactions.cpp:1735
+#, kde-format
+msgid "Checking out a file?"
+msgstr "Fayl olinsinmi?"
+
+#: src/svnfrontend/svnactions.cpp:1791
+#, kde-format
+msgctxt "@title:window"
+msgid "Export"
+msgstr "Eksport qiliş"
+
+#: src/svnfrontend/svnactions.cpp:1791
+#, kde-format
+msgctxt "@title:window"
+msgid "Checkout"
+msgstr "Checkout"
+
+#: src/svnfrontend/svnactions.cpp:1792
+#, kde-format
+msgid "Exporting"
+msgstr "Eksport qilinmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1792
+#, kde-format
+msgid "Checking out"
+msgstr "Olinmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1830
+#, kde-format
+msgid "<center>The entry<br/>%1<br/>is not versioned - break.</center>"
+msgstr "<center>Yozuv<br/>%1<br/>versiyalanmagan — töxtatildi.</center>"
+
+#: src/svnfrontend/svnactions.cpp:1862
+#, kde-format
+msgctxt "@title:window"
+msgid "Revert"
+msgstr "Qaytariş"
+
+#: src/svnfrontend/svnactions.cpp:1862
+#, kde-format
+msgid "Reverting items"
+msgstr "Bandlar qaytarilmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1891 src/svnfrontend/svnactions.cpp:1955
+#, kde-format
+msgctxt "@title:window"
+msgid "Switch URL"
+msgstr "URL manzilini almaştiriş"
+
+#: src/svnfrontend/svnactions.cpp:1891
+#, kde-format
+msgid "Switching URL"
+msgstr "URL manzili almaştirilmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1912
+#, kde-format
+msgctxt "@title:window"
+msgid "Relocate Repository"
+msgstr "Repozitoriyni köçiriş"
+
+#: src/svnfrontend/svnactions.cpp:1913
+#, kde-format
+msgid "Relocate repository to new URL"
+msgstr "Repozitoriyni yangi URL manziliga köçiriş"
+
+#: src/svnfrontend/svnactions.cpp:1936
+#, kde-format
+msgid "Can only switch one item at time"
+msgstr "Bir vaqtning özida faqat bitta bandni almaştiriş mumkin"
+
+#: src/svnfrontend/svnactions.cpp:1942
+#, kde-format
+msgid "Error getting entry to switch"
+msgstr "Almaştiriladigan yozuvni olişda xato"
+
+#: src/svnfrontend/svnactions.cpp:1965
+#, kde-format
+msgid "Switch URL"
+msgstr "URL manzilini almaştiriş"
+
+#: src/svnfrontend/svnactions.cpp:1982
+#, kde-format
+msgctxt "@title:window"
+msgid "Cleanup"
+msgstr "Tozalaş"
+
+#: src/svnfrontend/svnactions.cpp:1982
+#, kde-format
+msgid "Cleaning up folder"
+msgstr "Jild tozalanmoqda"
+
+#: src/svnfrontend/svnactions.cpp:1998
+#, kde-format
+msgctxt "@title:window"
+msgid "Resolve"
+msgstr "Hal qiliş"
+
+#: src/svnfrontend/svnactions.cpp:1998
+#, kde-format
+msgid "Marking resolved"
+msgstr "Hal qilingan deb belgilanmoqda"
+
+#: src/svnfrontend/svnactions.cpp:2029
+#, kde-format
+msgid "Could not retrieve conflict information - giving up."
+msgstr "Ziddiyat ma‘lumotlarini olib bölmadi — voz keçilmoqda."
+
+#: src/svnfrontend/svnactions.cpp:2054
+#, kde-format
+msgid "Resolve-process could not started, check command."
+msgstr "Hal qiliş jarayonini işga tuşirib bölmadi, buyruqni tekşiring."
+
+#: src/svnfrontend/svnactions.cpp:2064
+#, kde-format
+msgctxt "@title:window"
+msgid "Import"
+msgstr "Import qiliş"
+
+#: src/svnfrontend/svnactions.cpp:2064
+#, kde-format
+msgid "Importing items"
+msgstr "Bandlar import qilinmoqda"
+
+#: src/svnfrontend/svnactions.cpp:2093
+#, kde-format
+msgid "Nothing to merge."
+msgstr "Birlaştiriş uçun heç narsa yöq."
+
+#: src/svnfrontend/svnactions.cpp:2097
+#, kde-format
+msgid "No destination to merge."
+msgstr "Birlaştiriş uçun manzil yöq."
+
+#: src/svnfrontend/svnactions.cpp:2116
+#, kde-format
+msgid "Both sources must be same type."
+msgstr "Ikkala manba ham bir xil turda bölişi kerak."
+
+#: src/svnfrontend/svnactions.cpp:2123
+#, kde-format
+msgid "Target for merge must same type like sources."
+msgstr "Birlaştiriş maqsadi manbalar bilan bir xil turda bölişi kerak."
+
+#: src/svnfrontend/svnactions.cpp:2146
+#, kde-format
+msgid "Both entries seems to be the same, will not do a merge."
+msgstr "Ikkala yozuv ham bir xil körinadi, birlaştiriş bajarilmaydi."
+
+#: src/svnfrontend/svnactions.cpp:2224
+#, kde-format
+msgid "Merge process could not started, check command."
+msgstr "Birlaştiriş jarayonini işga tuşirib bölmadi, buyruqni tekşiring."
+
+#: src/svnfrontend/svnactions.cpp:2306
+#, kde-format
+msgid "Merging items"
+msgstr "Bandlar birlaştirilmoqda"
+
+#: src/svnfrontend/svnactions.cpp:2332 src/svnfrontend/svnactions.cpp:2349
+#, kde-format
+msgctxt "@title:window"
+msgid "Move"
+msgstr "Köçiriş"
+
+#: src/svnfrontend/svnactions.cpp:2332
+#, kde-format
+msgid "Moving/Rename item"
+msgstr "Bandni köçiriş/qayta nomlaş"
+
+#: src/svnfrontend/svnactions.cpp:2349
+#, kde-format
+msgid "Moving entries"
+msgstr "Yozuvlar köçirilmoqda"
+
+#: src/svnfrontend/svnactions.cpp:2369 src/svnfrontend/svnactions.cpp:2383
+#, kde-format
+msgctxt "@title:window"
+msgid "Copy / Move"
+msgstr "Nusxa oliş / Köçiriş"
+
+#: src/svnfrontend/svnactions.cpp:2369 src/svnfrontend/svnactions.cpp:2383
+#, kde-format
+msgid "Copy or Moving entries"
+msgstr "Yozuvlardan nusxa oliş yoki köçiriş"
+
+#: src/svnfrontend/svnactions.cpp:2499
+#, kde-format
+msgid "No unversioned items found."
+msgstr "Heç qanday versiyalanmagan band topilmadi."
+
+#: src/svnfrontend/svnactions.cpp:2503
+#, kde-format
+msgctxt "@title:window"
+msgid "Add Unversioned Items"
+msgstr "Versiyalanmagan bandlarni qöşiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_ChangedList)
+#: src/svnfrontend/svnactions.cpp:2506 src/svnfrontend/svnlogdlg.ui:163
+#, kde-format
+msgid "Item"
+msgstr "Element"
+
+#: src/svnfrontend/svnactions.cpp:2621
+#, kde-format
+msgid "Found %1 modified item"
+msgid_plural "Found %1 modified items"
+msgstr[0] "%1 ta özgartirilgan band topildi"
+msgstr[1] "%1 ta özgartirilgan band topildi"
+
+#: src/svnfrontend/svnactions.cpp:2649
+#, kde-format
+msgid "Checking for updates finished"
+msgstr "Yangilanişlarni tekşiriş tugallandi"
+
+#: src/svnfrontend/svnactions.cpp:2651
+#, kde-format
+msgid "There are new items in repository"
+msgstr "Repozitoriyda yangi bandlar mavjud"
+
+#: src/svnfrontend/svnactions.cpp:2721
+#, kde-format
+msgid "Not filling log cache because networking is disabled"
+msgstr "Tarmoq öçirilganligi sababli jurnal keşi töldirilmayapti"
+
+#: src/svnfrontend/svnactions.cpp:2761
+#, kde-format
+msgid "Not checking for updates because networking is disabled"
+msgstr "Tarmoq öçirilganligi sababli yangilanişlar tekşirilmayapti"
+
+#: src/svnfrontend/svnactions.cpp:2767
+#, kde-format
+msgid "Checking for updates started in background"
+msgstr "Yangilanişlarni tekşiriş fonda boşlandi"
+
+#: src/svnfrontend/svnitem.cpp:401 src/svnfrontend/svnitem.cpp:414
+#, kde-format
+msgid "Not versioned"
+msgstr "Versiyalanmagan"
+
+#: src/svnfrontend/svnitem.cpp:404
+#, kde-format
+msgid "Added in repository"
+msgstr "Repozitoriyga qöşilgan"
+
+#: src/svnfrontend/svnitem.cpp:406
+#, kde-format
+msgid "Needs update"
+msgstr "Yangilaş talab qilinadi"
+
+#: src/svnfrontend/svnitem.cpp:418
+#, kde-format
+msgid "Locally modified"
+msgstr "Mahalliy özgartirilgan"
+
+#: src/svnfrontend/svnitem.cpp:420
+#, kde-format
+msgid "Property modified"
+msgstr "Xususiyat özgartirilgan"
+
+#: src/svnfrontend/svnitem.cpp:424
+#, kde-format
+msgid "Locally added"
+msgstr "Mahalliy qöşilgan"
+
+#: src/svnfrontend/svnitem.cpp:427
+#, kde-format
+msgid "Missing"
+msgstr "Yetişmayapti"
+
+#: src/svnfrontend/svnitem.cpp:433
+#, kde-format
+msgid "Replaced"
+msgstr "Almaştirilgan"
+
+#: src/svnfrontend/svnitem.cpp:436
+#, kde-format
+msgid "Ignored"
+msgstr "Eʼtiborsiz qoldirilgan"
+
+#: src/svnfrontend/svnitem.cpp:439
+#, kde-format
+msgid "External"
+msgstr "Taşqi"
+
+#: src/svnfrontend/svnitem.cpp:443
+#, kde-format
+msgid "Conflict"
+msgstr "Ziddiyat (konflikt)"
+
+#: src/svnfrontend/svnitem.cpp:445
+#, kde-format
+msgid "Property conflicted"
+msgstr "Xususiyat ziddiyatli"
+
+#: src/svnfrontend/svnitem.cpp:449
+#, kde-format
+msgid "Merged"
+msgstr "Birlaştirilgan"
+
+#: src/svnfrontend/svnitem.cpp:452
+#, kde-format
+msgid "Incomplete"
+msgstr "Tugallanmagan"
+
+#: src/svnfrontend/svnitem.cpp:455
+#, kde-format
+msgid "Obstructed"
+msgstr "Tösiqqa uçragan"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, LogDialog)
+#: src/svnfrontend/svnlogdlg.ui:18
+#, kde-format
+msgid "SVN Log"
+msgstr "SVN Jurnali"
+
+#. i18n: ectx: property (text), widget (QLabel, startLabel)
+#: src/svnfrontend/svnlogdlg.ui:31
+#, kde-format
+msgid "Start revision"
+msgstr "Boşlanğiç reviziya"
+
+#. i18n: ectx: property (text), widget (QLabel, endLabel)
+#: src/svnfrontend/svnlogdlg.ui:41
+#, kde-format
+msgid "End revision"
+msgstr "Oxirgi reviziya"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_goButton)
+#: src/svnfrontend/svnlogdlg.ui:57
+#, kde-format
+msgid "Get Logs"
+msgstr "Jurnallarni oliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_PrevFiftyButton)
+#: src/svnfrontend/svnlogdlg.ui:64
+#, kde-format
+msgid "Previous entries"
+msgstr "Oldingi yozuvlar"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_NextFiftyButton)
+#: src/svnfrontend/svnlogdlg.ui:71
+#, kde-format
+msgid "Show from HEAD"
+msgstr "HEAD dan körsatiş"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, m_ChangedList)
+#: src/svnfrontend/svnlogdlg.ui:168
+#, kde-format
+msgid "Copy from"
+msgstr "Şundan nusxa oliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_DispPrevButton)
+#: src/svnfrontend/svnlogdlg.ui:189 src/svnfrontend/svnlogdlgimp.cpp:519
+#, kde-format
+msgid "Diff previous"
+msgstr "Oldingi bilan farq"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, m_DispSpecDiff)
+#: src/svnfrontend/svnlogdlg.ui:208
+#, kde-format
+msgid "Select second revision with right mouse button"
+msgstr "Siçqonçaning öng tugmasi bilan ikkinçi reviziyani tanlang"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonListFiles)
+#: src/svnfrontend/svnlogdlg.ui:230
+#, kde-format
+msgid "List entries"
+msgstr "Yozuvlar röyxati"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonBlame)
+#: src/svnfrontend/svnlogdlg.ui:249 src/svnfrontend/svnlogdlgimp.cpp:514
+#, kde-format
+msgid "Annotate"
+msgstr "Izohlaş (belgilaş)"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_pbHelp)
+#: src/svnfrontend/svnlogdlg.ui:275
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#. i18n: ectx: property (text), widget (QPushButton, m_pbClose)
+#: src/svnfrontend/svnlogdlg.ui:282
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#: src/svnfrontend/svnlogdlgimp.cpp:109
+#, kde-format
+msgctxt "@title:window"
+msgid "SVN Log of %1"
+msgstr "%1 ning SVN jurnali"
+
+#: src/svnfrontend/svnlogdlgimp.cpp:111
+#, kde-format
+msgctxt "@title:window"
+msgid "SVN Log"
+msgstr "SVN Jurnali"
+
+#: src/svnfrontend/svnlogdlgimp.cpp:445
+#, kde-format
+msgid "Set version as right side of diff"
+msgstr "Versiyani farqning öng tomoni sifatida belgilaş"
+
+#: src/svnfrontend/svnlogdlgimp.cpp:451
+#, kde-format
+msgid "Set version as left side of diff"
+msgstr "Versiyani farqning çap tomoni sifatida belgilaş"
+
+#: src/svnfrontend/svnlogdlgimp.cpp:457
+#, kde-format
+msgid "Unset version for diff"
+msgstr "Farq uçun versiyani bekor qiliş"
+
+#: src/svnfrontend/svnlogdlgimp.cpp:461
+#, kde-format
+msgid "Revert this commit"
+msgstr "Uşbu tasdiqlaşni qaytariş"
+
+#: src/svnfrontend/svntreeview.cpp:111
+#, kde-format
+msgid "&Move Here"
+msgstr "Bu yerga &köçiriş"
+
+#: src/svnfrontend/svntreeview.cpp:115
+#, kde-format
+msgid "&Copy Here"
+msgstr "Bu yerga &nusxalaş"
+
+#: src/svnfrontend/svntreeview.cpp:117
+#, kde-format
+msgid "C&ancel"
+msgstr "&Bekor qiliş"
+
+#: src/urldlg.cpp:100
+#, kde-format
+msgctxt "@title:window"
+msgid "Open"
+msgstr "Oçiş"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, UrlDlg)
+#: src/urldlg.ui:14
+#, kde-format
+msgid "Open repository / working copy"
+msgstr "Repozitoriy / işçi nusxani oçiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/urldlg.ui:20
+#, kde-format
+msgid "Open repository or working copy"
+msgstr "Repozitoriy yoki işçi nusxani oçiş"

@@ -1,0 +1,1770 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: atcore_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: src/core/atcore.cpp:141
+msgctxt "AtCore|"
+msgid "Waiting for firmware detect."
+msgstr "Proşivka aniqlanişi kutilmoqda."
+
+#: src/core/atcore.cpp:195
+#, qt-format
+msgctxt "AtCore|"
+msgid "Connected to printer using %1 plugin"
+msgstr "%1 plagini yordamida printerga ulandi"
+
+#: src/core/atcore.cpp:199
+#, qt-format
+msgctxt "AtCore|"
+msgid "No plugin found for %1."
+msgstr "%1 uçun plagin topilmadi."
+
+#: src/core/atcore.cpp:238
+msgctxt "AtCore|"
+msgid "Waiting for machine restart"
+msgstr "Maşina qayta işga tuşişi kutilmoqda"
+
+#: src/core/atcore.cpp:251
+msgctxt "AtCore|"
+msgid "Failed to open device in read/write mode."
+msgstr "Qurilmani öqiş/yoziş rejimida oçib bölmadi."
+
+#: src/core/atcore.cpp:873
+msgctxt "AtCore|"
+msgid "Device not found"
+msgstr "Qurilma topilmadi"
+
+#: src/core/atcore.cpp:876
+msgctxt "AtCore|"
+msgid "Unable to write to device"
+msgstr "Qurilmaga yozib bölmadi"
+
+#: src/core/atcore.cpp:879
+msgctxt "AtCore|"
+msgid "Unable to read from device"
+msgstr "Qurilmadan öqib bölmadi"
+
+#: src/core/atcore.cpp:883
+msgctxt "AtCore|"
+msgid "The device no longer available"
+msgstr "Qurilma endi mavjud emas"
+
+#: src/core/atcore.cpp:887
+msgctxt "AtCore|"
+msgid "Device does not support the operation"
+msgstr "Qurilma uşbu amalni qöllab-quvvatlamaydi"
+
+#: src/core/atcore.cpp:890
+msgctxt "AtCore|"
+msgid "Unknown Error"
+msgstr "Nomalum xato"
+
+#: src/core/gcodecommands.cpp:12
+#, qt-format
+msgctxt "QObject|"
+msgid "%1%2: requires an argument"
+msgstr "%1%2: argument talab qilinadi"
+
+#: src/core/gcodecommands.cpp:13
+msgctxt "QObject|"
+msgid "Not implemented or not supported!"
+msgstr "Amalga oşirilmagan yoki qöllab-quvvatlanmaydi!"
+
+#: src/core/gcodecommands.cpp:19
+msgctxt "QObject|"
+msgid "G0: Rapid linear move"
+msgstr "G0: Tez çiziqli harakat"
+
+#: src/core/gcodecommands.cpp:21
+msgctxt "QObject|"
+msgid "G1: Linear move"
+msgstr "G1: Çiziqli harakat"
+
+#: src/core/gcodecommands.cpp:23
+msgctxt "QObject|"
+msgid "G2: Controlled Arc Move clockwise"
+msgstr "G2: Soat strelkasi böyiça boşqariladigan yoy harakati"
+
+#: src/core/gcodecommands.cpp:25
+msgctxt "QObject|"
+msgid "G3: Controlled Arc Move counterclockwise"
+msgstr "G3: Soat strelkasiga qarşi boşqariladigan yoy harakati"
+
+#: src/core/gcodecommands.cpp:27
+msgctxt "QObject|"
+msgid "G4: Dwell"
+msgstr "G4: Pauza (kutiş)"
+
+#: src/core/gcodecommands.cpp:29
+msgctxt "QObject|"
+msgid "G10: Retract"
+msgstr "G10: Tortib oliş (Retract)"
+
+#: src/core/gcodecommands.cpp:31
+msgctxt "QObject|"
+msgid "G11: Unretract"
+msgstr "G11: Qaytarib çiqariş (Unretract)"
+
+#: src/core/gcodecommands.cpp:33
+msgctxt "QObject|"
+msgid "G20: Set units to inches"
+msgstr "G20: Birliklarni dyuymlarga belgilaş"
+
+#: src/core/gcodecommands.cpp:35
+msgctxt "QObject|"
+msgid "G21: Set units to millimeters"
+msgstr "G21: Birliklarni millimetrlarga belgilaş"
+
+#: src/core/gcodecommands.cpp:37
+msgctxt "QObject|"
+msgid "G28: Move to Origin Home"
+msgstr "G28: Boşlanğiç uy holatiga ötiş"
+
+#: src/core/gcodecommands.cpp:39
+msgctxt "QObject|"
+msgid "G29: Detailed Z-Probe"
+msgstr "G29: Batafsil Z-zondlaş"
+
+#: src/core/gcodecommands.cpp:41
+msgctxt "QObject|"
+msgid "G30: Single Z-Probe"
+msgstr "G30: Yagona Z-zondlaş"
+
+#: src/core/gcodecommands.cpp:43
+msgctxt "QObject|"
+msgid "G31: Set or report current probe status / Dock Z Probe sled for Marlin"
+msgstr "G31: Joriy zond holatini belgilaş yoki hisobot beriş / Marlin uçun Z-zondni joylaş"
+
+#: src/core/gcodecommands.cpp:45
+msgctxt "QObject|"
+msgid "G32: Probe Z and calculate Z plane(Bed Leveling)/ UnDoc Z Probe sled for Marlin"
+msgstr "G32: Z ni zondlaş va Z tekisligini hisoblaş (Stolni tekislaş) / Marlin uçun Z-zondni çiqariş"
+
+#: src/core/gcodecommands.cpp:47
+msgctxt "QObject|"
+msgid "G33: Measure/List/Adjust Distortion Matrix"
+msgstr "G33: Buziliş matritsasini ölçaş/röyxatga oliş/sozlaş"
+
+#: src/core/gcodecommands.cpp:49
+msgctxt "QObject|"
+msgid "G90: Set to absolute positioning"
+msgstr "G90: Mutlaq joylaştirişga ötiş"
+
+#: src/core/gcodecommands.cpp:51
+msgctxt "QObject|"
+msgid "G91: Set to relative positioning"
+msgstr "G91: Nisbiy joylaştirişga ötiş"
+
+#: src/core/gcodecommands.cpp:53
+msgctxt "QObject|"
+msgid "G92: Set position"
+msgstr "G92: Joylaşuvni belgilaş"
+
+#: src/core/gcodecommands.cpp:55
+msgctxt "QObject|"
+msgid "G100: Calibrate floor or rod radius"
+msgstr "G100: Pol yoki sterjen radiusini kalibrlaş"
+
+#: src/core/gcodecommands.cpp:57
+msgctxt "QObject|"
+msgid "G130: Set digital potentiometer value"
+msgstr "G130: Raqamli potentsiometr qiymatini belgilaş"
+
+#: src/core/gcodecommands.cpp:59
+msgctxt "QObject|"
+msgid "G131: Recase Move offset"
+msgstr "G131: Harakat siljişini qayta belgilaş"
+
+#: src/core/gcodecommands.cpp:61
+msgctxt "QObject|"
+msgid "G132: Calibrate endstops offsets"
+msgstr "G132: Çeklovçilar siljişini kalibrlaş"
+
+#: src/core/gcodecommands.cpp:63
+msgctxt "QObject|"
+msgid "G133: Measure steps to top"
+msgstr "G133: Tepagaça qadamlarni ölçaş"
+
+#: src/core/gcodecommands.cpp:65
+msgctxt "QObject|"
+msgid "G161: Home axis to minimum"
+msgstr "G161: Öqni minimal holatga qaytariş"
+
+#: src/core/gcodecommands.cpp:67
+msgctxt "QObject|"
+msgid "G162: Home axis to maximum"
+msgstr "G162: Öqni maksimal holatga qaytariş"
+
+#: src/core/gcodecommands.cpp:99
+msgctxt "QObject|"
+msgid "M0: Stop or unconditional stop"
+msgstr "M0: Töxtatiş yoki şartsiz töxtatiş"
+
+#: src/core/gcodecommands.cpp:101
+msgctxt "QObject|"
+msgid "M1: Sleep or unconditional stop"
+msgstr "M1: Uxlaş yoki şartsiz töxtatiş"
+
+#: src/core/gcodecommands.cpp:103
+msgctxt "QObject|"
+msgid "M2: Program End"
+msgstr "M2: Dastur yakuni"
+
+#: src/core/gcodecommands.cpp:105
+msgctxt "QObject|"
+msgid "M6: Tool Change"
+msgstr "M6: Vositani almaştiriş"
+
+#: src/core/gcodecommands.cpp:107
+msgctxt "QObject|"
+msgid "M17: Enable/power all steppers motors"
+msgstr "M17: Barça qadam motorlarini yoqiş/quvvatlaş"
+
+#: src/core/gcodecommands.cpp:109
+msgctxt "QObject|"
+msgid "M18: Disable all steppers motors"
+msgstr "M18: Barça qadam motorlarini öçiriş"
+
+#: src/core/gcodecommands.cpp:111
+msgctxt "QObject|"
+msgid "M20: List SDCard"
+msgstr "M20: SD-karta röyxatini körsatiş"
+
+#: src/core/gcodecommands.cpp:113
+msgctxt "QObject|"
+msgid "M21: Initialize SDCard"
+msgstr "M21: SD-kartani boşlatiş"
+
+#: src/core/gcodecommands.cpp:115
+msgctxt "QObject|"
+msgid "M22: Release SDCard"
+msgstr "M22: SD-kartani boşatiş"
+
+#: src/core/gcodecommands.cpp:117
+msgctxt "QObject|"
+msgid "M23: Select SD file"
+msgstr "M23: SD faylni tanlaş"
+
+#: src/core/gcodecommands.cpp:119
+msgctxt "QObject|"
+msgid "M24: Start/resume SD print"
+msgstr "M24: SD çop etişni boşlaş/davom ettiriş"
+
+#: src/core/gcodecommands.cpp:121
+msgctxt "QObject|"
+msgid "M25: Pause SD print"
+msgstr "M25: SD çop etişni töxtatib turiş"
+
+#: src/core/gcodecommands.cpp:123
+msgctxt "QObject|"
+msgid "M26: Set SD position"
+msgstr "M26: SD joylaşuvini belgilaş"
+
+#: src/core/gcodecommands.cpp:125
+msgctxt "QObject|"
+msgid "M27: Report SD print status"
+msgstr "M27: SD çop etiş holati haqida hisobot beriş"
+
+#: src/core/gcodecommands.cpp:127
+msgctxt "QObject|"
+msgid "M28: Begin write to SD card"
+msgstr "M28: SD-kartaga yozişni boşlaş"
+
+#: src/core/gcodecommands.cpp:129
+msgctxt "QObject|"
+msgid "M29: Stop writing to SD card"
+msgstr "M29: SD-kartaga yozişni töxtatiş"
+
+#: src/core/gcodecommands.cpp:131
+msgctxt "QObject|"
+msgid "M30: Delete a file on the SD card"
+msgstr "M30: SD-kartadagi faylni öçiriş"
+
+#: src/core/gcodecommands.cpp:133
+msgctxt "QObject|"
+msgid "M31: Output time since last M109 or SD card start to serial"
+msgstr "M31: Oxirgi M109 yoki SD-karta boşlangandan beri ötgan vaqtni ketma-ket portga çiqariş"
+
+#: src/core/gcodecommands.cpp:135
+msgctxt "QObject|"
+msgid "M32: Select file and start SD print"
+msgstr "M32: Faylni tanlaş va SD çop etişni boşlaş"
+
+#: src/core/gcodecommands.cpp:137
+msgctxt "QObject|"
+msgid "M33: Get the long name for an SD card file or folder"
+msgstr "M33: SD-karta fayli yoki jildi uçun uzun nomni oliş"
+
+#: src/core/gcodecommands.cpp:139
+msgctxt "QObject|"
+msgid "M34: Set SD file sorting options"
+msgstr "M34: SD fayl saralaş parametrlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:141
+msgctxt "QObject|"
+msgid "M36: Return file information"
+msgstr "M36: Fayl maʼlumotlarini qaytariş"
+
+#: src/core/gcodecommands.cpp:143
+msgctxt "QObject|"
+msgid "M42: Switch I/O pin"
+msgstr "M42: Kiriş/çiqiş kontaktini almaştiriş"
+
+#: src/core/gcodecommands.cpp:145
+msgctxt "QObject|"
+msgid "M48: Measure Z-Probe repeatability"
+msgstr "M48: Z-zond takrorlanuvçanligini ölçaş"
+
+#: src/core/gcodecommands.cpp:147
+msgctxt "QObject|"
+msgid "M70: Display message"
+msgstr "M70: Xabarni körsatiş"
+
+#: src/core/gcodecommands.cpp:149
+msgctxt "QObject|"
+msgid "M72: Play a tone or song"
+msgstr "M72: Ohang yoki qöşiq öynaş"
+
+#: src/core/gcodecommands.cpp:151
+msgctxt "QObject|"
+msgid "M73: Set build percentage"
+msgstr "M73: Quriliş foizini belgilaş"
+
+#: src/core/gcodecommands.cpp:153
+msgctxt "QObject|"
+msgid "M80: ATX Power On"
+msgstr "M80: ATX quvvatini yoqiş"
+
+#: src/core/gcodecommands.cpp:155
+msgctxt "QObject|"
+msgid "M81: ATX Power Off"
+msgstr "M81: ATX quvvatini öçiriş"
+
+#: src/core/gcodecommands.cpp:157
+msgctxt "QObject|"
+msgid "M82: Set extruder to absolute mode"
+msgstr "M82: Ekstruderni mutlaq rejimga belgilaş"
+
+#: src/core/gcodecommands.cpp:159
+msgctxt "QObject|"
+msgid "M83: Set extruder to relative mode"
+msgstr "M83: Ekstruderni nisbiy rejimga belgilaş"
+
+#: src/core/gcodecommands.cpp:161
+msgctxt "QObject|"
+msgid "M84: Stop idle hold"
+msgstr "M84: Böş turiş uşlab turişini töxtatiş"
+
+#: src/core/gcodecommands.cpp:163
+msgctxt "QObject|"
+msgid "M85: Set Inactivity shutdown timer"
+msgstr "M85: Harakatsizlikdan öçiriş taymerini belgilaş"
+
+#: src/core/gcodecommands.cpp:165
+msgctxt "QObject|"
+msgid "M92: Set axis steps per unit"
+msgstr "M92: Birlik uçun öq qadamlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:167
+msgctxt "QObject|"
+msgid "M93: Send axis steps per unit"
+msgstr "M93: Birlik uçun öq qadamlarini yuboriş"
+
+#: src/core/gcodecommands.cpp:169
+msgctxt "QObject|"
+msgid "M98: Call Macro/Subprogram"
+msgstr "M98: Makros/Quyi dasturni çaqiriş"
+
+#: src/core/gcodecommands.cpp:171
+msgctxt "QObject|"
+msgid "M99: Return from Macro/Subprogram"
+msgstr "M99: Makros/Quyi dasturdan qaytiş"
+
+#: src/core/gcodecommands.cpp:173
+msgctxt "QObject|"
+msgid "M101: Turn extruder 1 on Forward, Undo Retraction"
+msgstr "M101: 1-ekstruderni Oldinga yoqiş, Tortib olişni bekor qiliş"
+
+#: src/core/gcodecommands.cpp:175
+msgctxt "QObject|"
+msgid "M103: Turn all extruders off - Extruder Retraction"
+msgstr "M103: Barça ekstruderlarni öçiriş - Ekstruderni tortib oliş"
+
+#: src/core/gcodecommands.cpp:177
+msgctxt "QObject|"
+msgid "M104: Set Extruder Temperature"
+msgstr "M104: Ekstruder haroratini belgilaş"
+
+#: src/core/gcodecommands.cpp:179
+msgctxt "QObject|"
+msgid "M105: Get Extruder Temperature"
+msgstr "M105: Ekstruder haroratini oliş"
+
+#: src/core/gcodecommands.cpp:181
+msgctxt "QObject|"
+msgid "M106: Fan On"
+msgstr "M106: Ventilyator yoqilgan"
+
+#: src/core/gcodecommands.cpp:183
+msgctxt "QObject|"
+msgid "M107: Fan Off"
+msgstr "M107: Ventilyator öçirilgan"
+
+#: src/core/gcodecommands.cpp:185
+msgctxt "QObject|"
+msgid "M108: Cancel Heating"
+msgstr "M108: Qizdirişni bekor qiliş"
+
+#: src/core/gcodecommands.cpp:187
+msgctxt "QObject|"
+msgid "M109: Set Extruder Temperature and Wait"
+msgstr "M109: Ekstruder haroratini belgilaş va kutiş"
+
+#: src/core/gcodecommands.cpp:189
+msgctxt "QObject|"
+msgid "M110: Set Current Line Number"
+msgstr "M110: Joriy qator raqamini belgilaş"
+
+#: src/core/gcodecommands.cpp:191
+msgctxt "QObject|"
+msgid "M111: Set Debug Level"
+msgstr "M111: Sozlaş darajasini belgilaş"
+
+#: src/core/gcodecommands.cpp:193
+msgctxt "QObject|"
+msgid "M112: Emergency Stop"
+msgstr "M112: Favqulodda töxtatiş"
+
+#: src/core/gcodecommands.cpp:195
+msgctxt "QObject|"
+msgid "M114: Get Current Position"
+msgstr "M114: Joriy joylaşuvni oliş"
+
+#: src/core/gcodecommands.cpp:197
+msgctxt "QObject|"
+msgid "M115: Get Firmware Version and Capabilities"
+msgstr "M115: Proşivka verciyasi va imkoniyatlarini oliş"
+
+#: src/core/gcodecommands.cpp:199
+msgctxt "QObject|"
+msgid "M116: Wait"
+msgstr "M116: Kutiş"
+
+#: src/core/gcodecommands.cpp:201
+msgctxt "QObject|"
+msgid "M117: Display Message"
+msgstr "M117: Xabarni körsatiş"
+
+#: src/core/gcodecommands.cpp:203
+msgctxt "QObject|"
+msgid "M119: Get Endstop Status"
+msgstr "M119: Çeklovçi holatini oliş"
+
+#: src/core/gcodecommands.cpp:205
+msgctxt "QObject|"
+msgid "M120: Push for Smoothie and RepRap Firmware / Enable Endstop detection for Marlin"
+msgstr "M120: Smoothie va RepRap proşivkasi uçun Push / Marlin uçun Çeklovçini aniqlaşni yoqiş"
+
+#: src/core/gcodecommands.cpp:207
+msgctxt "QObject|"
+msgid "M121: Pop for Smoothie and RepRap Firmware / Disable Endstop detection for Marlin"
+msgstr "M121: Smoothie va RepRap proşivkasi uçun Pop / Marlin uçun Çeklovçini aniqlaşni öçiriş"
+
+#: src/core/gcodecommands.cpp:209
+msgctxt "QObject|"
+msgid "M122: Diagnose"
+msgstr "M122: Taşxis"
+
+#: src/core/gcodecommands.cpp:211
+msgctxt "QObject|"
+msgid "M126: Open valve"
+msgstr "M126: Klapan oçiş"
+
+#: src/core/gcodecommands.cpp:213
+msgctxt "QObject|"
+msgid "M127: Close valve"
+msgstr "M127: Klapan yopiş"
+
+#: src/core/gcodecommands.cpp:215
+msgctxt "QObject|"
+msgid "M130: Set PID P value"
+msgstr "M130: PID P qiymatini belgilaş"
+
+#: src/core/gcodecommands.cpp:217
+msgctxt "QObject|"
+msgid "M131: Set PID I value"
+msgstr "M131: PID I qiymatini belgilaş"
+
+#: src/core/gcodecommands.cpp:219
+msgctxt "QObject|"
+msgid "M132: Set PID D value"
+msgstr "M132: PID D qiymatini belgilaş"
+
+#: src/core/gcodecommands.cpp:221
+msgctxt "QObject|"
+msgid "M133: Set PID I limit value"
+msgstr "M133: PID I çegara qiymatini belgilaş"
+
+#: src/core/gcodecommands.cpp:223
+msgctxt "QObject|"
+msgid "M134: Write PID values to EEPROM"
+msgstr "M134: PID qiymatlarini EEPROM ga yoziş"
+
+#: src/core/gcodecommands.cpp:225
+msgctxt "QObject|"
+msgid "M135: Set PID sample interval"
+msgstr "M135: PID namuna intervalini belgilaş"
+
+#: src/core/gcodecommands.cpp:227
+msgctxt "QObject|"
+msgid "M140: Set Bed Temperature - Fast"
+msgstr "M140: Stol haroratini belgilaş - Tez"
+
+#: src/core/gcodecommands.cpp:229
+msgctxt "QObject|"
+msgid "M141: Set Chamber Temperature - Fast"
+msgstr "M141: Kamera haroratini belgilaş - Tez"
+
+#: src/core/gcodecommands.cpp:231
+msgctxt "QObject|"
+msgid "M143: Maximum hot-end temperature"
+msgstr "M143: Maksimal hotend harorati"
+
+#: src/core/gcodecommands.cpp:233
+msgctxt "QObject|"
+msgid "M144: Stand by your bed"
+msgstr "M144: Stolni kutiş rejimiga ötkaziş"
+
+#: src/core/gcodecommands.cpp:235
+msgctxt "QObject|"
+msgid "M150: Set display color"
+msgstr "M150: Displey rangini belgilaş"
+
+#: src/core/gcodecommands.cpp:237
+msgctxt "QObject|"
+msgid "M155: Set Temperature auto report"
+msgstr "M155: Haroratni avto-hisobot qilişni belgilaş"
+
+#: src/core/gcodecommands.cpp:239
+msgctxt "QObject|"
+msgid "M163: Set weight of mixed material"
+msgstr "M163: Aralaş material vaznini belgilaş"
+
+#: src/core/gcodecommands.cpp:241
+msgctxt "QObject|"
+msgid "M164: Store weights"
+msgstr "M164: Vaznlarni saqlaş"
+
+#: src/core/gcodecommands.cpp:243
+msgctxt "QObject|"
+msgid "M190: Wait for bed temperature to reach target temp"
+msgstr "M190: Stol harorati maqsadli haroratga yetişini kutiş"
+
+#: src/core/gcodecommands.cpp:245
+msgctxt "QObject|"
+msgid "M200: Set filament diameter"
+msgstr "M200: Filament diametrini belgilaş"
+
+#: src/core/gcodecommands.cpp:247
+msgctxt "QObject|"
+msgid "M201: Set max printing acceleration"
+msgstr "M201: Maksimal çop etiş tezlanişini belgilaş"
+
+#: src/core/gcodecommands.cpp:249
+msgctxt "QObject|"
+msgid "M202: Set max travel acceleration"
+msgstr "M202: Maksimal harakatlaniş tezlanişini belgilaş"
+
+#: src/core/gcodecommands.cpp:251
+msgctxt "QObject|"
+msgid "M203: Set maximum feedrate"
+msgstr "M203: Maksimal uzatiş tezligini belgilaş"
+
+#: src/core/gcodecommands.cpp:253
+msgctxt "QObject|"
+msgid "M204: Set default acceleration"
+msgstr "M204: Andoza tezlanişni belgilaş"
+
+#: src/core/gcodecommands.cpp:255
+msgctxt "QObject|"
+msgid "M205: Advanced settings"
+msgstr "M205: Kengaytirilgan sozlamalar"
+
+#: src/core/gcodecommands.cpp:257
+msgctxt "QObject|"
+msgid "M206: Offset axes for Sprinter, Marlin, Smoothie, RepRap Firmware / Set eeprom value for Repetier"
+msgstr "M206: Sprinter, Marlin, Smoothie, RepRap proşivkasi uçun öqlarni siljitiş / Repetier uçun eeprom qiymatini belgilaş"
+
+#: src/core/gcodecommands.cpp:259
+msgctxt "QObject|"
+msgid "M207: Set retract length"
+msgstr "M207: Tortib oliş uzunligini belgilaş"
+
+#: src/core/gcodecommands.cpp:261
+msgctxt "QObject|"
+msgid "M208: Set unretract length"
+msgstr "M208: Qaytarib çiqariş uzunligini belgilaş"
+
+#: src/core/gcodecommands.cpp:263
+msgctxt "QObject|"
+msgid "M209: Enable automatic retract"
+msgstr "M209: Avtomatik tortib olişni yoqiş"
+
+#: src/core/gcodecommands.cpp:265
+msgctxt "QObject|"
+msgid "M212: Set Bed Level Sensor Offset"
+msgstr "M212: Stol darajasi sensori siljişini belgilaş"
+
+#: src/core/gcodecommands.cpp:267
+msgctxt "QObject|"
+msgid "M218: Set Hotend Offset"
+msgstr "M218: Hotend siljişini belgilaş"
+
+#: src/core/gcodecommands.cpp:269
+msgctxt "QObject|"
+msgid "M220: Set speed factor override percentage"
+msgstr "M220: Tezlik omilini ustiga yoziş foizini belgilaş"
+
+#: src/core/gcodecommands.cpp:271
+msgctxt "QObject|"
+msgid "M221: Set extrude factor override percentage"
+msgstr "M221: Ekstruziya omilini ustiga yoziş foizini belgilaş"
+
+#: src/core/gcodecommands.cpp:273
+msgctxt "QObject|"
+msgid "M226: Wait for pin state"
+msgstr "M226: Kontakt holatini kutiş"
+
+#: src/core/gcodecommands.cpp:275
+msgctxt "QObject|"
+msgid "M231: Set OPS parameter"
+msgstr "M231: OPS parametrini belgilaş"
+
+#: src/core/gcodecommands.cpp:277
+msgctxt "QObject|"
+msgid "M232: Read and reset max. advance values"
+msgstr "M232: Maksimal ilgarilaş qiymatlarini öqiş va tiklaş"
+
+#: src/core/gcodecommands.cpp:279
+msgctxt "QObject|"
+msgid "M240: Trigger camera"
+msgstr "M240: Kamerani işga tuşiriş"
+
+#: src/core/gcodecommands.cpp:281
+msgctxt "QObject|"
+msgid "M250: Set LCD contrast"
+msgstr "M250: LCD kontrastini belgilaş"
+
+#: src/core/gcodecommands.cpp:283
+msgctxt "QObject|"
+msgid "M251: Measure Z steps from homing stop (Delta printers)"
+msgstr "M251: Uy töxtatişidan Z qadamlarini ölçaş (Delta printerlar)"
+
+#: src/core/gcodecommands.cpp:285
+msgctxt "QObject|"
+msgid "M280: Set servo position"
+msgstr "M280: Servo holatini belgilaş"
+
+#: src/core/gcodecommands.cpp:287
+msgctxt "QObject|"
+msgid "M300: Play beep sound"
+msgstr "M300: Ovozli signal çaliş"
+
+#: src/core/gcodecommands.cpp:289
+msgctxt "QObject|"
+msgid "M301: Set PID parameters"
+msgstr "M301: PID parametrlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:291
+msgctxt "QObject|"
+msgid "M302: Allow cold extrudes "
+msgstr "M302: Sovuq ekstruziyaga ruxsat beriş "
+
+#: src/core/gcodecommands.cpp:293
+msgctxt "QObject|"
+msgid "M303: Run PID tuning"
+msgstr "M303: PID sozlaşni işga tuşiriş"
+
+#: src/core/gcodecommands.cpp:295
+msgctxt "QObject|"
+msgid "M304: Set PID parameters - Bed"
+msgstr "M304: PID parametrlarini belgilaş - Stol"
+
+#: src/core/gcodecommands.cpp:297
+msgctxt "QObject|"
+msgid "M305: Set thermistor and ADC parameters"
+msgstr "M305: Termistor va ADC parametrlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:299
+msgctxt "QObject|"
+msgid "M306: set home offset calculated from toolhead position"
+msgstr "M306: vosita boşidan hisoblangan uy siljişini belgilaş"
+
+#: src/core/gcodecommands.cpp:301
+msgctxt "QObject|"
+msgid "M320: Activate autolevel (Repetier)"
+msgstr "M320: Avtotekislaşni faollaştiriş (Repetier)"
+
+#: src/core/gcodecommands.cpp:303
+msgctxt "QObject|"
+msgid "M321: Deactivate autolevel (Repetier)"
+msgstr "M321: Avtotekislaşni öçiriş (Repetier)"
+
+#: src/core/gcodecommands.cpp:305
+msgctxt "QObject|"
+msgid "M322: Reset autolevel matrix (Repetier)"
+msgstr "M322: Avtotekislaş matritsasini tiklaş (Repetier)"
+
+#: src/core/gcodecommands.cpp:307
+msgctxt "QObject|"
+msgid "M323: Distortion correction on/off (Repetier)"
+msgstr "M323: Buzilişni tuzatişni yoqiş/öçiriş (Repetier)"
+
+#: src/core/gcodecommands.cpp:309
+msgctxt "QObject|"
+msgid "M340: Control the servos"
+msgstr "M340: Servolarni boşqariş"
+
+#: src/core/gcodecommands.cpp:311
+msgctxt "QObject|"
+msgid "M350: Set microstepping mode"
+msgstr "M350: Mikroqadam rejimini belgilaş"
+
+#: src/core/gcodecommands.cpp:313
+msgctxt "QObject|"
+msgid "M351: Toggle MS1 MS2 pins directly"
+msgstr "M351: MS1 MS2 kontaktlarini töğridan-töğri almaştiriş"
+
+#: src/core/gcodecommands.cpp:315
+msgctxt "QObject|"
+msgid "M355: Turn case lights on/off"
+msgstr "M355: Korpus yoruğligini yoqiş/öçiriş"
+
+#: src/core/gcodecommands.cpp:317
+msgctxt "QObject|"
+msgid "M360: Report firmware configuration"
+msgstr "M360: Proşivka moslamasi haqida hisobot beriş"
+
+#: src/core/gcodecommands.cpp:319
+msgctxt "QObject|"
+msgid "M361: Move to Theta 90 degree position"
+msgstr "M361: Teta 90 daraja holatiga ötiş"
+
+#: src/core/gcodecommands.cpp:321
+msgctxt "QObject|"
+msgid "M362: Move to Psi 0 degree position"
+msgstr "M362: Psi 0 daraja holatiga ötiş"
+
+#: src/core/gcodecommands.cpp:323
+msgctxt "QObject|"
+msgid "M363: Move to Psi 90 degree position"
+msgstr "M363: Psi 90 daraja holatiga ötiş"
+
+#: src/core/gcodecommands.cpp:325
+msgctxt "QObject|"
+msgid "M364: Move to Psi + Theta 90 degree position"
+msgstr "M364: Psi + Teta 90 daraja holatiga ötiş"
+
+#: src/core/gcodecommands.cpp:327
+msgctxt "QObject|"
+msgid "M365: SCARA scaling factor"
+msgstr "M365: SCARA masştablaş omili"
+
+#: src/core/gcodecommands.cpp:329
+msgctxt "QObject|"
+msgid "M366: SCARA convert trim"
+msgstr "M366: SCARA ögiriş trimi"
+
+#: src/core/gcodecommands.cpp:331
+msgctxt "QObject|"
+msgid "M370: Morgan manual bed level - clear map"
+msgstr "M370: Morgan stolni qölda tekislaş - xaritani tozalaş"
+
+#: src/core/gcodecommands.cpp:333
+msgctxt "QObject|"
+msgid "M371: Move to next calibration position"
+msgstr "M371: Keyingi kalibrlaş holatiga ötiş"
+
+#: src/core/gcodecommands.cpp:335
+msgctxt "QObject|"
+msgid "M372: Record calibration value, and move to next position"
+msgstr "M372: Kalibrlaş qiymatini yozib oliş va keyingi holatga ötiş"
+
+#: src/core/gcodecommands.cpp:337
+msgctxt "QObject|"
+msgid "M373: End bed level calibration mode"
+msgstr "M373: Stolni tekislaş kalibrlaş rejimini yakunlaş"
+
+#: src/core/gcodecommands.cpp:339
+msgctxt "QObject|"
+msgid "M374: Save calibration grid"
+msgstr "M374: Kalibrlaş törini saqlaş"
+
+#: src/core/gcodecommands.cpp:341
+msgctxt "QObject|"
+msgid "M375: Display matrix / Load Matrix"
+msgstr "M375: Matritsani körsatiş / Matritsani yuklaş"
+
+#: src/core/gcodecommands.cpp:343
+msgctxt "QObject|"
+msgid "M380: Activate solenoid"
+msgstr "M380: Solenoidni faollaştiriş"
+
+#: src/core/gcodecommands.cpp:345
+msgctxt "QObject|"
+msgid "M381: Disable all solenoids"
+msgstr "M381: Barça solenoidlarni öçiriş"
+
+#: src/core/gcodecommands.cpp:347
+msgctxt "QObject|"
+msgid "M400: Wait for current moves to finish"
+msgstr "M400: Joriy harakatlar tugallanişini kutiş"
+
+#: src/core/gcodecommands.cpp:349
+msgctxt "QObject|"
+msgid "M401: Lower z-probe"
+msgstr "M401: Z-zondni tuşiriş"
+
+#: src/core/gcodecommands.cpp:351
+msgctxt "QObject|"
+msgid "M402: Raise z-probe"
+msgstr "M402: Z-zondni kötariş"
+
+#: src/core/gcodecommands.cpp:353
+msgctxt "QObject|"
+msgid "M404: Filament width and nozzle diameter"
+msgstr "M404: Filament kengligi va soplo diametri"
+
+#: src/core/gcodecommands.cpp:355
+msgctxt "QObject|"
+msgid "M405: Filament Sensor on"
+msgstr "M405: Filament sensori yoqilgan"
+
+#: src/core/gcodecommands.cpp:357
+msgctxt "QObject|"
+msgid "M406: Filament Sensor off"
+msgstr "M406: Filament sensori öçirilgan"
+
+#: src/core/gcodecommands.cpp:359
+msgctxt "QObject|"
+msgid "M407: Display filament diameter"
+msgstr "M407: Filament diametrini körsatiş"
+
+#: src/core/gcodecommands.cpp:361
+msgctxt "QObject|"
+msgid "M408: Report JSON-style response"
+msgstr "M408: JSON uslubidagi javobni hisobot qiliş"
+
+#: src/core/gcodecommands.cpp:363
+msgctxt "QObject|"
+msgid "M420: Enable/Disable Mesh Leveling (Marlin)"
+msgstr "M420: Törli tekislaşni yoqiş/öçiriş (Marlin)"
+
+#: src/core/gcodecommands.cpp:365
+msgctxt "QObject|"
+msgid "M450: Report Printer Mode"
+msgstr "M450: Printer rejimi haqida hisobot beriş"
+
+#: src/core/gcodecommands.cpp:367
+msgctxt "QObject|"
+msgid "M451: Select FFF Printer Mode"
+msgstr "M451: FFF printer rejimini tanlaş"
+
+#: src/core/gcodecommands.cpp:369
+msgctxt "QObject|"
+msgid "M452: Select Laser Printer Mode"
+msgstr "M452: Lazer printer rejimini tanlaş"
+
+#: src/core/gcodecommands.cpp:371
+msgctxt "QObject|"
+msgid "M453: Select CNC Printer Mode"
+msgstr "M453: CNC printer rejimini tanlaş"
+
+#: src/core/gcodecommands.cpp:373
+msgctxt "QObject|"
+msgid "M460: Define temperature range for thermistor controlled fan"
+msgstr "M460: Termistor bilan boşqariladigan ventilyator uçun harorat oraliğini belgilaş"
+
+#: src/core/gcodecommands.cpp:375
+msgctxt "QObject|"
+msgid "M500: Store parameters in EEPROM"
+msgstr "M500: Parametrlarni EEPROM ga saqlaş"
+
+#: src/core/gcodecommands.cpp:377
+msgctxt "QObject|"
+msgid "M501: Read parameters from EEPROM"
+msgstr "M501: Parametrlarni EEPROM dan öqiş"
+
+#: src/core/gcodecommands.cpp:379
+msgctxt "QObject|"
+msgid "M502: Revert to the default 'factory settings'."
+msgstr "M502: Andoza «zavod sozlamalari»ga qaytiş."
+
+#: src/core/gcodecommands.cpp:381
+msgctxt "QObject|"
+msgid "M503: Print settings "
+msgstr "M503: Sozlamalarni çop etiş "
+
+#: src/core/gcodecommands.cpp:383
+msgctxt "QObject|"
+msgid "M540: Enable/Disable 'Stop SD Print on Endstop Hit'"
+msgstr "M540: «Çeklovçiga tekkanda SD çop etişni töxtatiş»ni yoqiş/öçiriş"
+
+#: src/core/gcodecommands.cpp:385
+msgctxt "QObject|"
+msgid "M550: Set Name"
+msgstr "M550: Nomni belgilaş"
+
+#: src/core/gcodecommands.cpp:387
+msgctxt "QObject|"
+msgid "M551: Set Password"
+msgstr "M551: Parolni belgilaş"
+
+#: src/core/gcodecommands.cpp:389
+msgctxt "QObject|"
+msgid "M552: Set IP address"
+msgstr "M552: IP manzilini belgilaş"
+
+#: src/core/gcodecommands.cpp:391
+msgctxt "QObject|"
+msgid "M553: Set Netmask"
+msgstr "M553: Tarmoq niqobini belgilaş"
+
+#: src/core/gcodecommands.cpp:393
+msgctxt "QObject|"
+msgid "M554: Set Gateway"
+msgstr "M554: Şlyuzni belgilaş"
+
+#: src/core/gcodecommands.cpp:395
+msgctxt "QObject|"
+msgid "M555: Set compatibility"
+msgstr "M555: Moslikni belgilaş"
+
+#: src/core/gcodecommands.cpp:397
+msgctxt "QObject|"
+msgid "M556: Axis compensation"
+msgstr "M556: Öq kompensatsiyasi"
+
+#: src/core/gcodecommands.cpp:399
+msgctxt "QObject|"
+msgid "M557: Set Z probe point"
+msgstr "M557: Z zond nuqtasini belgilaş"
+
+#: src/core/gcodecommands.cpp:401
+msgctxt "QObject|"
+msgid "M558: Set Z probe type"
+msgstr "M558: Z zond turini belgilaş"
+
+#: src/core/gcodecommands.cpp:403
+msgctxt "QObject|"
+msgid "M559: Upload configuration file"
+msgstr "M559: Moslama faylini yuklaş"
+
+#: src/core/gcodecommands.cpp:405
+msgctxt "QObject|"
+msgid "M560: Upload web page file"
+msgstr "M560: Veb-sahifa faylini yuklaş"
+
+#: src/core/gcodecommands.cpp:407
+msgctxt "QObject|"
+msgid "M561: Set Identity Transform"
+msgstr "M561: Birlik aylantirişni belgilaş"
+
+#: src/core/gcodecommands.cpp:409
+msgctxt "QObject|"
+msgid "M562: Reset temperature fault"
+msgstr "M562: Harorat nosozligini tiklaş"
+
+#: src/core/gcodecommands.cpp:411
+msgctxt "QObject|"
+msgid "M563: Define or remove a tool"
+msgstr "M563: Vositani belgilaş yoki olib taşlaş"
+
+#: src/core/gcodecommands.cpp:413
+msgctxt "QObject|"
+msgid "M564: Limit axes"
+msgstr "M564: Öqlarni çeklaş"
+
+#: src/core/gcodecommands.cpp:415
+msgctxt "QObject|"
+msgid "M565: Set Z probe offset"
+msgstr "M565: Z zond siljişini belgilaş"
+
+#: src/core/gcodecommands.cpp:417
+msgctxt "QObject|"
+msgid "M566: Set allowable instantaneous speed change"
+msgstr "M566: Ruxsat etilgan lahzali tezlik özgarişini belgilaş"
+
+#: src/core/gcodecommands.cpp:419
+msgctxt "QObject|"
+msgid "M567: Set tool mix ratio"
+msgstr "M567: Vosita aralaştiriş nisbatini belgilaş"
+
+#: src/core/gcodecommands.cpp:421
+msgctxt "QObject|"
+msgid "M568: Turn off/on tool mix ratio"
+msgstr "M568: Vosita aralaştiriş nisbatini öçiriş/yoqiş"
+
+#: src/core/gcodecommands.cpp:423
+msgctxt "QObject|"
+msgid "M569: Set axis direction and enable values"
+msgstr "M569: Öq yönalişi va yoqiş qiymatlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:425
+msgctxt "QObject|"
+msgid "M570: Set heater timeout"
+msgstr "M570: Isitgiç kutiş vaqtini belgilaş"
+
+#: src/core/gcodecommands.cpp:427
+msgctxt "QObject|"
+msgid "M571: Set output on extrude"
+msgstr "M571: Ekstruziyada çiqişni belgilaş"
+
+#: src/core/gcodecommands.cpp:429
+msgctxt "QObject|"
+msgid "M573: Report heater PWM"
+msgstr "M573: Isitgiç PWM ni hisobot qiliş"
+
+#: src/core/gcodecommands.cpp:431
+msgctxt "QObject|"
+msgid "M574: Set endstop configuration"
+msgstr "M574: Çeklovçi moslamasini belgilaş"
+
+#: src/core/gcodecommands.cpp:433
+msgctxt "QObject|"
+msgid "M575: Set serial comms parameters"
+msgstr "M575: Ketma-ket aloqa parametrlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:435
+msgctxt "QObject|"
+msgid "M577: Wait until endstop is triggered"
+msgstr "M577: Çeklovçi işga tuşgunça kutiş"
+
+#: src/core/gcodecommands.cpp:437
+msgctxt "QObject|"
+msgid "M578: Fire inkjet bits"
+msgstr "M578: Purkagiç bitlarini işga tuşiriş"
+
+#: src/core/gcodecommands.cpp:439
+msgctxt "QObject|"
+msgid "M579: Scale Cartesian axes"
+msgstr "M579: Dekart öqlarini masştablaş"
+
+#: src/core/gcodecommands.cpp:441
+msgctxt "QObject|"
+msgid "M580: Select Roland"
+msgstr "M580: Roland ni tanlaş"
+
+#: src/core/gcodecommands.cpp:443
+msgctxt "QObject|"
+msgid "M600: Filament change pause"
+msgstr "M600: Filamentni almaştiriş pauzasi"
+
+#: src/core/gcodecommands.cpp:445
+msgctxt "QObject|"
+msgid "M605: Set dual x-carriage movement mode"
+msgstr "M605: Ikki tomonlama x-kareta harakat rejimini belgilaş"
+
+#: src/core/gcodecommands.cpp:447
+msgctxt "QObject|"
+msgid "M665: Set delta configuration"
+msgstr "M665: Delta moslamasini belgilaş"
+
+#: src/core/gcodecommands.cpp:449
+msgctxt "QObject|"
+msgid "M666: Set delta endstop adjustment"
+msgstr "M666: Delta çeklovçi sozlamasini belgilaş"
+
+#: src/core/gcodecommands.cpp:451
+msgctxt "QObject|"
+msgid "M667: Select CoreXY mode"
+msgstr "M667: CoreXY rejimini tanlaş"
+
+#: src/core/gcodecommands.cpp:453
+msgctxt "QObject|"
+msgid "M851: Set Z-Probe Offset"
+msgstr "M851: Z-zond siljişini belgilaş"
+
+#: src/core/gcodecommands.cpp:455
+msgctxt "QObject|"
+msgid "M906: Set motor currents"
+msgstr "M906: Motor toklarini belgilaş"
+
+#: src/core/gcodecommands.cpp:457
+msgctxt "QObject|"
+msgid "M907: Set digital trimpot motor"
+msgstr "M907: Raqamli trimpot motorini belgilaş"
+
+#: src/core/gcodecommands.cpp:459
+msgctxt "QObject|"
+msgid "M908: Control digital trimpot directly"
+msgstr "M908: Raqamli trimpotni töğridan-töğri boşqariş"
+
+#: src/core/gcodecommands.cpp:461
+msgctxt "QObject|"
+msgid "M911: Set power monitor threshold voltages"
+msgstr "M911: Quvvat monitori çegara kuçlanişlarini belgilaş"
+
+#: src/core/gcodecommands.cpp:463
+msgctxt "QObject|"
+msgid "M912: Set electronics temperature monitor adjustment"
+msgstr "M912: Elektronika harorati monitori sozlamasini belgilaş"
+
+#: src/core/gcodecommands.cpp:465
+msgctxt "QObject|"
+msgid "M913: Set motor percentage of normal current"
+msgstr "M913: Motorning normal tok foizini belgilaş"
+
+#: src/core/gcodecommands.cpp:467
+msgctxt "QObject|"
+msgid "M928: Start SD logging"
+msgstr "M928: SD jurnallaşni boşlaş"
+
+#: src/core/gcodecommands.cpp:469
+msgctxt "QObject|"
+msgid "M997: Perform in-application firmware update"
+msgstr "M997: Ilova içida proşivkani yangilaşni bajariş"
+
+#: src/core/gcodecommands.cpp:471
+msgctxt "QObject|"
+msgid "M998: Request resend of line"
+msgstr "M998: Qatorni qayta yuborişni söraş"
+
+#: src/core/gcodecommands.cpp:473
+msgctxt "QObject|"
+msgid "M999: Restart after being stopped by error"
+msgstr "M999: Xato tufayli töxtatilgandan söng qayta işga tuşiriş"
+
+#: src/widgets/about.cpp:21
+#, qt-format
+msgctxt "About|"
+msgid "Version: %1"
+msgstr "Versiya: %1"
+
+#: src/widgets/about.cpp:22
+#, qt-format
+msgctxt "About|"
+msgid "Using Qt: %1"
+msgstr "Qt işlatilmoqda: %1"
+
+#: src/widgets/about.cpp:23
+msgctxt "About|"
+msgid ""
+"Authors:\n"
+"  Chris Rizzitello <rizzitello@kde.org>\n"
+"  Patrick José Pereira <patrickjp@kde.org>\n"
+"  Lays Rodrigues <lays.rodrigues@kde.org>\n"
+"  Tomaz Canabrava <tcanabrava@kde.org>"
+msgstr ""
+"Mualliflar:\n"
+"  Chris Rizzitello <rizzitello@kde.org>\n"
+"  Patrick José Pereira <patrickjp@kde.org>\n"
+"  Lays Rodrigues <lays.rodrigues@kde.org>\n"
+"  Tomaz Canabrava <tcanabrava@kde.org>"
+
+#: src/widgets/about.cpp:35
+msgctxt "About|"
+msgid "Close"
+msgstr "Yopiş"
+
+#: src/widgets/axiscontrol.cpp:22
+msgctxt "AxisControl|"
+msgid "Move Axis"
+msgstr "Öqni siljitiş"
+
+#: src/widgets/commandwidget.cpp:25
+msgctxt "CommandWidget|"
+msgid "Send Command"
+msgstr "Buyruq yuboriş"
+
+#: src/widgets/commandwidget.cpp:28 src/widgets/commandwidget.cpp:53
+msgctxt "CommandWidget|"
+msgid "Send"
+msgstr "Yuboriş"
+
+#: src/widgets/commandwidget.cpp:50
+msgctxt "CommandWidget|"
+msgid "Show Message"
+msgstr "Xabarni körsatiş"
+
+#: src/widgets/logwidget.cpp:62
+msgctxt "LogWidget|"
+msgid "                        <h4>Special Log Entries</h4>                         <p><strong>Failed to open device in read/write mode.</strong></p>                         <p>&nbsp;&nbsp;&nbsp; The Device was not able to be opened.</p>                         <p>&nbsp; &nbsp; &nbsp;&nbsp; Check the device is not opened by another program.</p>                         <p>&nbsp; &nbsp; &nbsp;&nbsp; Check you have the correct permissions to open the device.</p>                         <p><strong>No plugin found for &lt;Detected Firmware&gt;</strong></p>                         <p>&nbsp;&nbsp;&nbsp; Firmware plugins are missing or your firmware is not currently supported.</p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Manually select the Marlin or Repetier plugin.</p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; If your firmware does not have a plugin please let us know.</p>                         <p><strong>Lots of &ldquo;Waiting for firmware detect&rdquo;</strong></p>                         <p>&nbsp;&nbsp;&nbsp; Unable to send the firmware detect waiting for printer to restart</p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Push the restart button on your printer or turn it on and off. </p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Select a firmware plugin in place of auto detect.</p>"
+msgstr "                        <h4>Maxsus jurnal yozuvlari</h4>                         <p><strong>Qurilmani öqiş/yoziş rejimida oçib bölmadi.</strong></p>                         <p>&nbsp;&nbsp;&nbsp; Qurilmani oçib bölmadi.</p>                         <p>&nbsp; &nbsp; &nbsp;&nbsp; Qurilma boşqa dastur tomonidan oçilmaganligini tekşiring.</p>                         <p>&nbsp; &nbsp; &nbsp;&nbsp; Qurilmani oçiş uçun töğri ruxsatlarga ega ekanligingizni tekşiring.</p>                         <p><strong>&lt;Aniqlangan proşivka&gt; uçun plagin topilmadi</strong></p>                         <p>&nbsp;&nbsp;&nbsp; Proşivka plaginlari yetişmayapti yoki proşivkangiz hozirda qöllab-quvvatlanmaydi.</p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Marlin yoki Repetier plaginini qölda tanlang.</p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Agar proşivkangiz uçun plagin bölmasa, iltimos bizga xabar bering.</p>                         <p><strong>Köplab &ldquo;Proşivka aniqlanişi kutilmoqda&rdquo;</strong></p>                         <p>&nbsp;&nbsp;&nbsp; Printer qayta işga tuşişini kutib proşivkani aniqlaşni yuborib bölmadi</p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Printeringizdagi qayta işga tuşiriş tugmasini bosing yoki uni öçirib yoqing. </p>                         <p>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Avto-aniqlaş örniga proşivka plaginini tanlang.</p>"
+
+#: src/widgets/logwidget.cpp:82
+msgctxt "LogWidget|"
+msgid "Save Session Log"
+msgstr "Seans jurnalini saqlaş"
+
+#: src/widgets/logwidget.cpp:170
+msgctxt "LogWidget|"
+msgid "Save Log to file"
+msgstr "Jurnalni faylga saqlaş"
+
+#: src/widgets/movementwidget.cpp:51
+msgctxt "MovementWidget|"
+msgid "Home All"
+msgstr "Barçasini uyga"
+
+#: src/widgets/movementwidget.cpp:55
+msgctxt "MovementWidget|"
+msgid "Home X"
+msgstr "X ni uyga"
+
+#: src/widgets/movementwidget.cpp:59
+msgctxt "MovementWidget|"
+msgid "Home Y"
+msgstr "Y ni uyga"
+
+#: src/widgets/movementwidget.cpp:63
+msgctxt "MovementWidget|"
+msgid "Home Z"
+msgstr "Z ni uyga"
+
+#: src/widgets/movementwidget.cpp:69
+msgctxt "MovementWidget|"
+msgid "Disable Motors"
+msgstr "Dvigatellarni öçiriş"
+
+#: src/widgets/movementwidget.cpp:74
+msgctxt "MovementWidget|"
+msgid "Move X Axis to"
+msgstr "X öqini şunga siljitiş"
+
+#: src/widgets/movementwidget.cpp:75
+msgctxt "MovementWidget|"
+msgid "Move Y Axis to"
+msgstr "Y öqini şunga siljitiş"
+
+#: src/widgets/movementwidget.cpp:76
+msgctxt "MovementWidget|"
+msgid "Move Z Axis to"
+msgstr "Z öqini şunga siljitiş"
+
+#: src/widgets/movementwidget.cpp:85
+msgctxt "MovementWidget|"
+msgid "Go"
+msgstr "Ötiş"
+
+#: src/widgets/plotwidget.cpp:21
+msgctxt "PlotWidget|"
+msgid "Temp."
+msgstr "Haror."
+
+#: src/widgets/printwidget.cpp:25
+msgctxt "PrintWidget|"
+msgid "Print File"
+msgstr "Faylni çop etiş"
+
+#: src/widgets/printwidget.cpp:28
+msgctxt "PrintWidget|"
+msgid "Emergency Stop"
+msgstr "Favqulodda töxtatiş"
+
+#: src/widgets/printwidget.cpp:37
+msgctxt "PrintWidget|"
+msgid "Printer Speed"
+msgstr "Printer tezligi"
+
+#: src/widgets/printwidget.cpp:43 src/widgets/printwidget.cpp:60
+#: src/widgets/printwidget.cpp:75
+msgctxt "PrintWidget|"
+msgid "Set"
+msgstr "Örnatiş"
+
+#: src/widgets/printwidget.cpp:54
+msgctxt "PrintWidget|"
+msgid "Flow Rate"
+msgstr "Oqim tezligi"
+
+#: src/widgets/printwidget.cpp:100
+#, qt-format
+msgctxt "PrintWidget|"
+msgid "Fan %1 speed"
+msgstr "Ventilyator %1 tezligi"
+
+#: src/widgets/profilemanager.cpp:27
+msgctxt "ProfileManager|"
+msgid "Profile:"
+msgstr "Profil:"
+
+#: src/widgets/profilemanager.cpp:55
+msgctxt "ProfileManager|"
+msgid "Delete Current Profile"
+msgstr "Joriy profilni öçiriş"
+
+#: src/widgets/profilemanager.cpp:69
+msgctxt "ProfileManager|"
+msgid "Name"
+msgstr "Nomi"
+
+#: src/widgets/profilemanager.cpp:82
+msgctxt "ProfileManager|"
+msgid "Printer Type:"
+msgstr "Printer turi:"
+
+#: src/widgets/profilemanager.cpp:83
+msgctxt "ProfileManager|"
+msgid "Delta"
+msgstr "Siljiş"
+
+#: src/widgets/profilemanager.cpp:84
+msgctxt "ProfileManager|"
+msgid "Cartesian"
+msgstr "Dekart"
+
+#: src/widgets/profilemanager.cpp:94 src/widgets/profilemanager.cpp:251
+msgctxt "ProfileManager|"
+msgid "Maximum X"
+msgstr "Maksimal X"
+
+#: src/widgets/profilemanager.cpp:107
+msgctxt "ProfileManager|"
+msgid "Maximum Y"
+msgstr "Maksimal Y"
+
+#: src/widgets/profilemanager.cpp:123 src/widgets/profilemanager.cpp:252
+msgctxt "ProfileManager|"
+msgid "Maximum Z"
+msgstr "Maksimal Z"
+
+#: src/widgets/profilemanager.cpp:136
+msgctxt "ProfileManager|"
+msgid "Mechanics"
+msgstr "Mexanika"
+
+#: src/widgets/profilemanager.cpp:141
+msgctxt "ProfileManager|"
+msgid "Bed Maximum"
+msgstr "Stol maksimumi"
+
+#: src/widgets/profilemanager.cpp:156
+msgctxt "ProfileManager|"
+msgid "Extruder Maximum"
+msgstr "Ekstruder maksimumi"
+
+#: src/widgets/profilemanager.cpp:167
+msgctxt "ProfileManager|"
+msgid "Auto Temperature Report"
+msgstr "Avto harorat hisoboti"
+
+#: src/widgets/profilemanager.cpp:174
+msgctxt "ProfileManager|"
+msgid "Temperature"
+msgstr "Harorat"
+
+#: src/widgets/profilemanager.cpp:186
+msgctxt "ProfileManager|"
+msgid "Bit Rate"
+msgstr "Bit tezligi"
+
+#: src/widgets/profilemanager.cpp:192
+msgctxt "ProfileManager|"
+msgid "Firmware"
+msgstr "Dasturiy taʼminot (Firmware)"
+
+#: src/widgets/profilemanager.cpp:210
+msgctxt "ProfileManager|"
+msgid "PostPause"
+msgstr "Pauzadan keyin"
+
+#: src/widgets/profilemanager.cpp:216
+msgctxt "ProfileManager|"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: src/widgets/profilemanager.cpp:219
+msgctxt "ProfileManager|"
+msgid "Profile"
+msgstr "Profil"
+
+#: src/widgets/profilemanager.cpp:254
+msgctxt "ProfileManager|"
+msgid "Radius"
+msgstr "Radius"
+
+#: src/widgets/profilemanager.cpp:255
+msgctxt "ProfileManager|"
+msgid "Height"
+msgstr "Balandlik"
+
+#: src/widgets/sdwidget.cpp:20
+msgctxt "SdWidget|"
+msgid "Get List"
+msgstr "Röyxatni oliş"
+
+#: src/widgets/sdwidget.cpp:24
+msgctxt "SdWidget|"
+msgid "Print Selected"
+msgstr "Tanlanganni çop etiş"
+
+#: src/widgets/sdwidget.cpp:32
+msgctxt "SdWidget|"
+msgid "Delete Selected"
+msgstr "Tanlanganni öçiriş"
+
+#: src/widgets/sdwidget.cpp:41
+msgctxt "SdWidget|"
+msgid "Files On Sd Card"
+msgstr "SD kartadagi fayllar"
+
+#: src/widgets/statuswidget.cpp:49
+msgctxt "StatusWidget|"
+msgid "AtCore State:"
+msgstr "AtCore holati:"
+
+#: src/widgets/statuswidget.cpp:50
+msgctxt "StatusWidget|"
+msgid "Not Connected"
+msgstr "Ulanmagan"
+
+#: src/widgets/statuswidget.cpp:74
+msgctxt "StatusWidget|"
+msgid "SD"
+msgstr "SD"
+
+#: src/widgets/temperaturewidget.cpp:21
+msgctxt "TemperatureWidget|"
+msgid "Wait Until Temperature Stabilizes"
+msgstr "Harorat barqarorlaşgunça kutiş"
+
+#: src/widgets/temperaturewidget.cpp:24
+msgctxt "TemperatureWidget|"
+msgid "Bed Temp"
+msgstr "Stol harorati"
+
+#: src/widgets/temperaturewidget.cpp:30 src/widgets/temperaturewidget.cpp:46
+msgctxt "TemperatureWidget|"
+msgid "Set"
+msgstr "Örnatiş"
+
+#: src/widgets/temperaturewidget.cpp:66
+#, qt-format
+msgctxt "TemperatureWidget|"
+msgid "Extruder %1"
+msgstr "Ekstruder %1"
+
+#: testclient/mainwindow.cpp:30
+msgctxt "MainWindow|"
+msgid "AtCore - Test Client"
+msgstr "AtCore - Sinov mijozi"
+
+#: testclient/mainwindow.cpp:38
+msgctxt "MainWindow|"
+msgid "Attempting to locate Serial Ports"
+msgstr "Ketma-ket portlarni topişga urinilmoqda"
+
+#: testclient/mainwindow.cpp:49
+msgctxt "MainWindow|"
+msgid "AtCore First Run"
+msgstr "AtCore birinçi işga tuşişi"
+
+#: testclient/mainwindow.cpp:49
+msgctxt "MainWindow|"
+msgid "No Profiles Detected, use the Profile Manager to create one."
+msgstr "Heç qanday profillar aniqlanmadi, bittasini yaratiş uçun Profil menejeridan foydalaning."
+
+#: testclient/mainwindow.cpp:59
+msgctxt "MainWindow|"
+msgid "File"
+msgstr "Fayl"
+
+#: testclient/mainwindow.cpp:60
+msgctxt "MainWindow|"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: testclient/mainwindow.cpp:64
+msgctxt "MainWindow|"
+msgid "View"
+msgstr "Köriniş"
+
+#: testclient/mainwindow.cpp:65
+msgctxt "MainWindow|"
+msgid "Show Dock Titles"
+msgstr "Dok sarlavhalarini körsatiş"
+
+#: testclient/mainwindow.cpp:71
+msgctxt "MainWindow|"
+msgid "Help"
+msgstr "Yordam"
+
+#: testclient/mainwindow.cpp:72
+msgctxt "MainWindow|"
+msgid "About"
+msgstr "Haqida"
+
+#: testclient/mainwindow.cpp:136
+msgctxt "MainWindow|"
+msgid "Commands"
+msgstr "Buyruqlar"
+
+#: testclient/mainwindow.cpp:156
+msgctxt "MainWindow|"
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: testclient/mainwindow.cpp:167 testclient/mainwindow.cpp:171
+msgctxt "MainWindow|"
+msgid "Actual Bed"
+msgstr "Haqiqiy stol"
+
+#: testclient/mainwindow.cpp:174 testclient/mainwindow.cpp:178
+msgctxt "MainWindow|"
+msgid "Target Bed"
+msgstr "Maqsadli stol"
+
+#: testclient/mainwindow.cpp:181 testclient/mainwindow.cpp:185
+msgctxt "MainWindow|"
+msgid "Actual Ext.1"
+msgstr "Haqiqiy Ext.1"
+
+#: testclient/mainwindow.cpp:188 testclient/mainwindow.cpp:192
+msgctxt "MainWindow|"
+msgid "Target Ext.1"
+msgstr "Maqsadli Ext.1"
+
+#: testclient/mainwindow.cpp:196
+msgctxt "MainWindow|"
+msgid "Seconds Between Temperature Checks"
+msgstr "Harorat tekşiruvlari örtasidagi soniyalar"
+
+#: testclient/mainwindow.cpp:220
+msgctxt "MainWindow|"
+msgid "Temperature Timeline"
+msgstr "Harorat vaqt şkalasi"
+
+#: testclient/mainwindow.cpp:229
+msgctxt "MainWindow|"
+msgid "Session Log"
+msgstr "Seans jurnali"
+
+#: testclient/mainwindow.cpp:239
+msgctxt "MainWindow|"
+msgid "Port:"
+msgstr "Port:"
+
+#: testclient/mainwindow.cpp:260
+msgctxt "MainWindow|"
+msgid "Profile:"
+msgstr "Profil:"
+
+#: testclient/mainwindow.cpp:266
+msgctxt "MainWindow|"
+msgid "Attempt to stop Reset on connect"
+msgstr "Ulanişda Qayta tiklaşni töxtatişga uriniş"
+
+#: testclient/mainwindow.cpp:279 testclient/mainwindow.cpp:298
+#: testclient/mainwindow.cpp:571
+msgctxt "MainWindow|"
+msgid "Connect"
+msgstr "Ulaniş"
+
+#: testclient/mainwindow.cpp:288
+msgctxt "MainWindow|"
+msgid "Connection Error"
+msgstr "Ulaniş xatosi"
+
+#: testclient/mainwindow.cpp:289
+msgctxt "MainWindow|"
+msgid ""
+"Your machine did not respond after 20 seconds.\n"
+"\n"
+"Before connecting again check that your printer is on and your are connecting using the correct BAUD Rate for your device."
+msgstr ""
+"Qurilmangiz 20 soniyadan söng javob bermadi.\n"
+"\n"
+"Qayta ulanişdan oldin printeringiz yoqilganligini va qurilmangiz uçun töğri BAUD tezligidan foydalanib ulanayotganingizni tekşiring."
+
+#: testclient/mainwindow.cpp:310
+msgctxt "MainWindow|"
+msgid "Home All"
+msgstr "Barçasini uyga"
+
+#: testclient/mainwindow.cpp:315
+msgctxt "MainWindow|"
+msgid "Home X"
+msgstr "X ni uyga"
+
+#: testclient/mainwindow.cpp:320
+msgctxt "MainWindow|"
+msgid "Home Y"
+msgstr "Y ni uyga"
+
+#: testclient/mainwindow.cpp:325
+msgctxt "MainWindow|"
+msgid "Home Z"
+msgstr "Z ni uyga"
+
+#: testclient/mainwindow.cpp:349
+msgctxt "MainWindow|"
+msgid "Movement"
+msgstr "Harakatlaniş"
+
+#: testclient/mainwindow.cpp:362
+msgctxt "MainWindow|"
+msgid "Temperatures"
+msgstr "Haroratlar"
+
+#: testclient/mainwindow.cpp:375
+msgctxt "MainWindow|"
+msgid "Print Error"
+msgstr "Çap etişda xatolik"
+
+#: testclient/mainwindow.cpp:375 testclient/mainwindow.cpp:383
+msgctxt "MainWindow|"
+msgid "You must Select a file from the list"
+msgstr "Röyxatdan fayl tanlaşingiz kerak"
+
+#: testclient/mainwindow.cpp:383
+msgctxt "MainWindow|"
+msgid "Delete Error"
+msgstr "Öçiriş xatosi"
+
+#: testclient/mainwindow.cpp:389
+msgctxt "MainWindow|"
+msgid "Sd Card"
+msgstr "SD karta"
+
+#: testclient/mainwindow.cpp:398
+msgctxt "MainWindow|"
+msgid "Profile Manager"
+msgstr "Profil menejeri"
+
+#: testclient/mainwindow.cpp:454
+#, qt-format
+msgctxt "MainWindow|"
+msgid "Found %1 Ports"
+msgstr "%1 ta port topildi"
+
+#: testclient/mainwindow.cpp:456
+msgctxt "MainWindow|"
+msgid "No available ports! Please connect a serial device to continue!"
+msgstr "Mavjud portlar yöq! Davom etiş uçun ketma-ket qurilmani ulang!"
+
+#: testclient/mainwindow.cpp:474
+msgctxt "MainWindow|"
+msgid "Serial connected"
+msgstr "Ketma-ket port ulandi"
+
+#: testclient/mainwindow.cpp:486
+msgctxt "MainWindow|"
+msgid "Disconnected"
+msgstr "Uzilgan"
+
+#: testclient/mainwindow.cpp:495 testclient/mainwindow.cpp:500
+msgctxt "MainWindow|"
+msgid "Error"
+msgstr "Xato"
+
+#: testclient/mainwindow.cpp:495
+msgctxt "MainWindow|"
+msgid "Not Connected To a Printer"
+msgstr "Printerga ulanmagan"
+
+#: testclient/mainwindow.cpp:501
+msgctxt "MainWindow|"
+msgid ""
+" A Firmware Plugin was not loaded!\n"
+"  Please send the command M115 and let us know what your firmware returns, so we can improve our firmware detection. Edit your profile to use \"marlin\" and try again."
+msgstr ""
+" Proşivka plagini yuklanmadi!\n"
+"  Iltimos, M115 buyruğini yuboring va proşivkangiz nimani qaytarişini bizga bildiring, şunda biz proşivkani aniqlaşni yaxşilay olamiz. «marlin» dan foydalaniş uçun profilingizni tahrirlang va qayta urinib köring."
+
+#: testclient/mainwindow.cpp:506
+msgctxt "MainWindow|"
+msgid "Select a file to print"
+msgstr "Çop etiş uçun faylni tanlang"
+
+#: testclient/mainwindow.cpp:506
+msgctxt "MainWindow|"
+msgid "*.gcode"
+msgstr "*.gcode"
+
+#: testclient/mainwindow.cpp:508
+msgctxt "MainWindow|"
+msgid "No File Selected"
+msgstr "Fayl tanlanmagan"
+
+#: testclient/mainwindow.cpp:510
+#, qt-format
+msgctxt "MainWindow|"
+msgid "Print: %1"
+msgstr "Çop etiş: %1"
+
+#: testclient/mainwindow.cpp:537
+msgctxt "MainWindow|"
+msgid "Disconnect"
+msgstr "Uziş"
+
+#: testclient/mainwindow.cpp:538 testclient/mainwindow.cpp:551
+#: testclient/mainwindow.cpp:659
+msgctxt "MainWindow|"
+msgid "Print File"
+msgstr "Faylni çop etiş"
+
+#: testclient/mainwindow.cpp:539
+msgctxt "MainWindow|"
+msgid "Connected to "
+msgstr "Şunga ulandi: "
+
+#: testclient/mainwindow.cpp:544
+msgctxt "MainWindow|"
+msgid "START PRINT"
+msgstr "ÇOP ETIŞNI BOŞLAŞ"
+
+#: testclient/mainwindow.cpp:545 testclient/mainwindow.cpp:562
+msgctxt "MainWindow|"
+msgid "Pause Print"
+msgstr "Çop etişni pauza qiliş"
+
+#: testclient/mainwindow.cpp:550
+msgctxt "MainWindow|"
+msgid "Finished Print"
+msgstr "Çop etiş tugadi"
+
+#: testclient/mainwindow.cpp:556
+msgctxt "MainWindow|"
+msgid "Paused"
+msgstr "Pauzada"
+
+#: testclient/mainwindow.cpp:557
+msgctxt "MainWindow|"
+msgid "Resume Print"
+msgstr "Çop etişni davom ettiriş"
+
+#: testclient/mainwindow.cpp:561
+msgctxt "MainWindow|"
+msgid "Printing"
+msgstr "Çop etilmoqda"
+
+#: testclient/mainwindow.cpp:578
+msgctxt "MainWindow|"
+msgid "Abort"
+msgstr "Töxtatiş (Bekor qiliş)"
+
+#: testclient/mainwindow.cpp:585
+msgctxt "MainWindow|"
+msgid "Stopping Print"
+msgstr "Çop etiş töxtatilmoqda"
+
+#: testclient/mainwindow.cpp:589
+msgctxt "MainWindow|"
+msgid "Command ERROR"
+msgstr "Buyruq XATOSI"

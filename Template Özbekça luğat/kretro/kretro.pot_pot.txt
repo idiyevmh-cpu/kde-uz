@@ -1,0 +1,70 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+KRetro - KRetro
+Libretro frontend for Plasma - Plasma uçun Libretro grafik interfeysi
+© 2023–2025 KDE Community - © 2023–2025 KDE hamjamiyati
+Seshan Ravikumar - Seshan Ravikumar
+Developer - Dasturçi
+Devin Lin - Devin Lin
+KRetro Help - KRetro yordami
+Getting Started - Boşlaş
+Installing Retro Cores - Retro yadrolarni örnatiş
+KRetro (non-flatpak) requires you to install emulators, called 'libretro cores'.\nYou should find these from your distro's package manager, for example, 'libretro-mgba' for the GBA emulator core. Once installed, you can select them in the settings. - KRetro (flatpak bölmağan) 'libretro cores' deb ataladigan emulyatorlarni örnatişingizni talab qiladi.\nUlarni distributivingizning paketlar boşqaruvçisidan topişingiz mumkin, masalan, GBA emulyatori yadrosi uçun 'libretro-mgba'. Örnatilgandan söng ularni sozlamalarda tanlaşingiz mumkin.
+Installing Retro Cores (Flatpak) - Retro yadrolarni örnatiş (Flatpak)
+The flatpak version of KRetro comes with a curated set of cores already. If you installed KRetro from the official flatpak, you are all set! - KRetroʼning flatpak versiyasi allaqaçon tanlangan yadrolar töplami bilan birga keladi. Agar KRetroʼni rasmiy flatpakʼdan örnatgan bölsangiz, hammasi tayyor!
+Installing Games - Öyinlarni örnatiş
+Adding ROMs - ROMʼlarni qöşiş
+KRetro automatically detects supported games (by file extension) from the ROMs directory (which by default is ~/Documents/Games). Simply add your ROMs there and they will appear in the game library! - KRetro qöllab-quvvatlanadigan öyinlarni ROMʼlar katalogidan (standart böyiça ~/Documents/Games) fayl kengaytmasi böyiça avtomatik aniqlaydi. Şunçaki ROMʼlaringizni u yerga qöşing va ular öyinlar kutubxonasida paydo böladi!
+KRetro - KRetro
+Open ROMs Directory - ROMʼlar katalogini oçiş
+Settings - Sozlamalar
+Controller Settings - Kontroller sozlamalari
+About KRetro - KRetro haqida
+Quit - Çiqiş
+Help - Yordam
+Game Library - Öyinlar kutubxonasi
+Press Escape to exit fullscreen mode - Töliq ekran rejimidan çiqiş uçun Escape tugmasini bosing
+Fullscreen - Töliq ekran
+Reset Core - Yadroni qayta işga tuşiriş
+Core Settings - Yadro sozlamalari
+Save Slots - Saqlaş katakçalari
+KRetro Player - KRetro pleyeri
+Reset Game Core? - Öyin yadrosini qayta işga tuşirasizmi?
+This will restart the game. Any unsaved progress will be lost! - Bu öyinni qayta boşlaydi. Saqlanmagan har qanday natija yöqoladi!
+Save States - Saqlangan holatlar
+New Save State - Yangi saqlangan holat
+Game saved - Öyin saqlandi
+Slot 0 is the default auto save slot. It is restored on game start and saved on exit. - 0-katakça standart avtomatik saqlaş katakçasidir. U öyin boşlanganda tiklanadi va çiqişda saqlanadi.
+Slot %1 - %1-katakça
+Last modified: %1 - Oxirgi özgartiriş: %1
+Load - Yuklaş
+Save - Saqlaş
+Delete - Öçiriş
+Select ROMs Directory - ROMʼlar katalogini tanlaş
+Select Libretro Cores Directory - Libretro yadrolari katalogini tanlaş
+General - Umumiy
+ROMs Directory - ROMʼlar katalogi
+Libretro Cores Directory - Libretro yadrolari katalogi
+Override Mobile Controller Visibility - Mobil kontroller körinişini qayta belgilaş
+Overrides the default visibility of the touch controller. - Sensor kontrollerining standart körinişini qayta belgilaydi.
+Fullscreen Mode - Töliq ekran rejimi
+Open games in fullscreen mode by default. - Öyinlarni standart böyiça töliq ekran rejimida oçiş.
+Libretro Cores - Libretro yadrolari
+GBA Core: - GBA yadrosi:
+NES Core: - NES yadrosi:
+SNES Core: - SNES yadrosi:
+Master System Core: - Master System yadrosi:
+Genesis / Mega Drive Core: - Genesis / Mega Drive yadrosi:
+Flatpak releases of KRetro manage retro cores automatically. - KRetroʼning Flatpak relizlari retro yadrolarni avtomatik boşqaradi.
+Settings saved - Sozlamalar saqlandi
+Core Variables - Yadro özgaruvçilari
+Most settings require you to exit and reopen the game to take effect. - Aksariyat sozlamalar kuçga kirişi uçun öyindan çiqib, uni qayta oçişni talab qiladi.
+Default: %1 - Andoza: %1
+Reset Mappings - Tugma boğlamalarini asliga qaytarış
+Retropad mappings reset - Retropad tugma boğlamalari asliga qaytarildi
+RetroPad Controller Settings - RetroPad kontroller sozlamalari
+Controller Port 0 - Kontroller porti 0
+Press a controller button or key to bind… - Biriktiriş uçun kontroller tugmasini yoki klavişani bosing…
+Currently unbound - Hozirda biriktirilmagan
+Currently bound to: %1 - Hozirda şunga biriktirilgan: %1

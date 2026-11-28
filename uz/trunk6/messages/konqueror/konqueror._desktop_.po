@@ -1,0 +1,293 @@
+# translation of desktop_kdebase.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: konqueror._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-15 01:14+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kfmclient.desktop:10 kfmclient_dir.desktop:14 kfmclient_html.desktop:9
+#: kfmclient_war.desktop:9 konqbrowser.desktop:7 org.kde.konqueror.desktop:4
+msgctxt "Name"
+msgid "Konqueror"
+msgstr "Konqueror"
+
+#: konqbrowser.desktop:99
+msgctxt "GenericName"
+msgid "Web Browser"
+msgstr "Veb-brauzer"
+
+#: konqy_preload.desktop:4
+msgctxt "Name"
+msgid "Konqueror preloading during desktop environment startup"
+msgstr "Iş stoli muhiti işga tuşganda Konqueror ni oldindan yuklaş"
+
+#: libkonq/src/directory_bookmarkbar.desktop:3
+msgctxt "Name"
+msgid "Bookmark Toolbar"
+msgstr "Xatçöplar asboblar paneli"
+
+#: org.kde.konqueror.desktop:96
+msgctxt "GenericName"
+msgid "Web Browser, File Manager and Viewer"
+msgstr "Veb-brauzer, fayl menejeri va köruvçi"
+
+#: org.kde.konqueror.desktop:138
+msgctxt "Comment"
+msgid "KDE File Manager & Web Browser"
+msgstr "KDE fayl menejeri va veb-brauzeri"
+
+#: plugins/fsview/fsview.desktop:9
+msgctxt "Name"
+msgid "File Size Viewer"
+msgstr "Fayl ölçamini köruvçi"
+
+#: plugins/fsview/fsview.desktop:73
+msgctxt "Comment"
+msgid "View your filesystem as a TreeMap"
+msgstr "Fayl tizimingizni daraxt xaritasi (TreeMap) sifatida köriş"
+
+#: plugins/imagerotation/imageconverter.desktop:6
+msgctxt "X-KDE-Submenu"
+msgid "Convert To"
+msgstr "Özgartiriş"
+
+#: plugins/imagerotation/imageconverter.desktop:77
+msgctxt "Name"
+msgid "JPEG"
+msgstr "JPEG"
+
+#: plugins/imagerotation/imageconverter.desktop:150
+msgctxt "Name"
+msgid "PNG"
+msgstr "PNG"
+
+#: plugins/imagerotation/imageconverter.desktop:223
+msgctxt "Name"
+msgid "TIFF"
+msgstr "TIFF"
+
+#: plugins/imagerotation/imageconverter.desktop:290
+msgctxt "Name"
+msgid "GIF"
+msgstr "GIF"
+
+#: plugins/imagerotation/jpegorient.desktop:6
+msgctxt "X-KDE-Submenu"
+msgid "Transform Image"
+msgstr "Tasvirni özgartiriş"
+
+#: plugins/imagerotation/jpegorient.desktop:77
+msgctxt "Name"
+msgid "Rotate Clockwise"
+msgstr "Soat mili böyiça buriş"
+
+#: plugins/imagerotation/jpegorient.desktop:148
+msgctxt "Name"
+msgid "Rotate Counter-Clockwise"
+msgstr "Soat miliga qarşi buriş"
+
+#: plugins/imagerotation/jpegorient.desktop:224
+msgctxt "Name"
+msgid "Flip Vertically"
+msgstr "Vertikal ağdariş"
+
+#: plugins/imagerotation/jpegorient.desktop:298
+msgctxt "Name"
+msgid "Flip Horizontally"
+msgstr "Gorizontal ağdariş"
+
+#: plugins/webarchiver/thumbnailer/webarchivethumbnail.desktop:3
+msgctxt "Name"
+msgid "Web Archives and HTML files"
+msgstr "Veb-arxivlar va HTML fayllari"
+
+#: settings/keditfiletype/org.kde.keditfiletype.desktop:2
+msgctxt "Name"
+msgid "File Type Editor"
+msgstr "Fayl turi muharriri"
+
+#: settings/keditfiletype/org.kde.keditfiletype.desktop:15
+msgctxt "GenericName"
+msgid "File Type Editor"
+msgstr "Fayl turi muharriri"
+
+#: settings/konqhtml/css/kcmcss.desktop:10
+msgctxt "Name"
+msgid "Stylesheets"
+msgstr "Uslublar jadvali"
+
+#: settings/konqhtml/css/kcmcss.desktop:101
+msgctxt "Comment"
+msgid "Configure the stylesheets used to render web pages"
+msgstr "Veb-sahifalarni körsatişda işlatiladigan uslublar jadvallarini sozlaş"
+
+#: settings/konqhtml/css/kcmcss.desktop:193
+msgctxt "X-KDE-Keywords"
+msgid "CSS,HTML,style,stylesheet,accessibility"
+msgstr "CSS,HTML,uslub,uslublar jadvali,qulaylik"
+
+#: settings/performance/kcmkonqyperformance.desktop:9
+msgctxt "Name"
+msgid "Performance"
+msgstr "Yuqori unumdorlik"
+
+#: settings/performance/kcmkonqyperformance.desktop:99
+msgctxt "Comment"
+msgid "Configure settings that can improve Konqueror performance"
+msgstr "Konqueror unumdorligini oşirişi mumkin bölgan sozlamalarni sozlaş"
+
+#: settings/performance/kcmkonqyperformance.desktop:189
+msgctxt "X-KDE-Keywords"
+msgid "konqueror,reuse,preloading"
+msgstr "konqueror,qayta işlatiş,oldindan yuklaş"
+
+#: sidebar/default_entries/bookmarks.desktop:12
+#: sidebar/trees/init/bookmarks_module.desktop:5
+msgctxt "Name"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: sidebar/default_entries/bookmarks.desktop:103
+#: sidebar/trees/init/bookmarks_module.desktop:96
+msgctxt "Comment"
+msgid "This is the list of your bookmarks, for a faster access"
+msgstr "Tezkor kiriş uçun xatçöplaringiz röyxati"
+
+#: sidebar/default_entries/fonts.desktop:11
+msgctxt "Name"
+msgid "Fonts"
+msgstr "Şriftlar"
+
+#: sidebar/default_entries/fonts.desktop:90
+msgctxt "Comment"
+msgid "Personal and System fonts list."
+msgstr "Şaxsiy va tizim şriftlari röyxati."
+
+#: sidebar/default_entries/history.desktop:7
+msgctxt "Name"
+msgid "History"
+msgstr "Tarix"
+
+#: sidebar/default_entries/history.desktop:99
+msgctxt "Comment"
+msgid "This is the history of the URLs you have recently visited. You can sort them in many ways."
+msgstr "Yaqinda taşrif buyurgan URL manzillaringiz tarixi. Ularni turli usullarda saralaşingiz mumkin."
+
+#: sidebar/default_entries/home.desktop:10
+msgctxt "Name"
+msgid "Home Folder"
+msgstr "Uy jildi"
+
+#: sidebar/default_entries/home.desktop:101
+msgctxt "Comment"
+msgid "This folder contains your personal files"
+msgstr "Uşbu jildda şaxsiy fayllaringiz saqlanadi"
+
+#: sidebar/default_entries/places.desktop:9
+msgctxt "Name"
+msgid "Places"
+msgstr "Joylar"
+
+#: sidebar/default_entries/places.desktop:85
+msgctxt "Comment"
+msgid "This is the list of places."
+msgstr "Bu joylar röyxati."
+
+#: sidebar/default_entries/remote.desktop:11
+msgctxt "Name"
+msgid "Remote"
+msgstr "Masofaviy"
+
+#: sidebar/default_entries/root.desktop:11
+msgctxt "Name"
+msgid "Root Folder"
+msgstr "Ildiz jild"
+
+#: sidebar/default_entries/root.desktop:101
+msgctxt "Comment"
+msgid "This is the root of the filesystem"
+msgstr "Bu fayl tizimining ildizi"
+
+#: sidebar/default_entries/services.desktop:10
+#: sidebar/trees/init/services/.directory:3
+msgctxt "Name"
+msgid "Services"
+msgstr "Xizmatlar"
+
+#: sidebar/trees/init/dirtree_module.desktop:5
+#: sidebar/trees/konqsidebar_tree.desktop:4
+msgctxt "Name"
+msgid "Folder"
+msgstr "Jild"
+
+#: sidebar/trees/init/remote/.directory:2
+msgctxt "Name"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: sidebar/trees/init/remote/ftp/.directory:2
+msgctxt "Name"
+msgid "FTP Archives"
+msgstr "FTP arxivlari"
+
+#: sidebar/trees/init/remote/ftp/kde_ftp.desktop:5
+msgctxt "Name"
+msgid "KDE Official FTP"
+msgstr "KDE rasmiy FTP"
+
+#: sidebar/trees/init/remote/web/apps_web.desktop:4
+msgctxt "Name"
+msgid "KDE Applications"
+msgstr "KDE ilovalari"
+
+#: sidebar/trees/init/remote/web/.directory:2
+msgctxt "Name"
+msgid "Web Sites"
+msgstr "Veb-saytlar"
+
+#: sidebar/trees/init/remote/web/dot_web.desktop:4
+msgctxt "Name"
+msgid "KDE News"
+msgstr "KDE yangiliklari"
+
+#: sidebar/trees/init/remote/web/kde_web.desktop:4
+msgctxt "Name"
+msgid "KDE Home Page"
+msgstr "KDE boş sahifasi"
+
+#: sidebar/trees/init/remote/web/look_web.desktop:4
+msgctxt "Name"
+msgid "KDE Eye Candy"
+msgstr "KDE bezaklari"
+
+#: sidebar/trees/init/services/applications.desktop:5
+msgctxt "Name"
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: sidebar/trees/init/services/printsystem.desktop:5
+msgctxt "Name"
+msgid "Print System Browser"
+msgstr "Çop etiş tizimi brauzeri"
+
+#: sidebar/web_module/konqsidebar_web.desktop:4
+msgctxt "Name"
+msgid "Web SideBar Module"
+msgstr "Veb yon panel moduli"
+
+#: webenginepart/src/about/konq_aboutpage.desktop:3
+msgctxt "Name"
+msgid "About-Page for Konqueror"
+msgstr "Konqueror haqida sahifasi"

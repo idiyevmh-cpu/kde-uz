@@ -1,0 +1,117 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kmail2.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 00:56+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kmail2.appdata.xml:9
+msgid "KMail"
+msgstr "KMail"
+
+#. (itstool) path: component/summary
+#: org.kde.kmail2.appdata.xml:10
+msgid "A feature-rich email application"
+msgstr "Imkoniyatlarga boy elektron poçta ilovasi"
+
+#. (itstool) path: description/p
+#: org.kde.kmail2.appdata.xml:12
+msgid "KMail is a state-of-the-art email client that integrates well with widely used email providers like GMail. It provides many tools and features to maximize your productivity and makes working with large email accounts easy and fast. KMail supports a large variety of email protocols - POP3, IMAP, Microsoft Exchange (EWS) and more."
+msgstr "KMail — Gmail kabi keng tarqalgan poçta provayderlari bilan yaxşi integratsiyalaşadigan zamonaviy elektron poçta mijozi. U POP3, IMAP, Microsoft Exchange (EWS) va boşqa köplab protokollarni qöllab-quvvatlaydi."
+
+#. (itstool) path: description/p
+#: org.kde.kmail2.appdata.xml:15
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:17
+msgid "Secure - KMail has secure default settings to protect your privacy, great end-to-end encryption support, and spam detection."
+msgstr "Xavfsiz — KMail maxfiyligingizni himoya qiliş uçun xavfsiz standart sozlamalarga, şifrlaşga va spamni aniqlaşga ega."
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:18
+msgid "Powerful - Features include offline support, multiple sender identities, multi-language support, powerful filtering, searching and tagging functionality, mailing list management and very flexible configuration."
+msgstr "Kuçli — oflayn rejim, bir neçta yuboruvçi şaxsiyatlari, köp tillilik, kuçli filtrlaş, qidiruv, teglaş va moslaşuvçan sozlamalarni öz içiga oladi."
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:19
+msgid "Integrated - Meeting invitations can be easily added as events into KOrganizer, address auto-completion, avatars and crypto preferences are loaded from KAddressBook."
+msgstr "Integratsiyalaşgan — uçraşuv takliflarini KOrganizer'ga tadbir sifatida qöşiş, manzillar va avatarlarni KAddressBook'dan yuklaş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:20
+msgid "Standard Compliant - Supports standard mail protocols, push email, server-side filtering and inline OpenPGP, PGP/MIME and S/MIME."
+msgstr "Standartlarga mos — standart poçta protokollari, puş-poçta, server tomonida filtrlaş hamda OpenPGP, PGP/MIME va S/MIME ni qöllab-quvvatlaydi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kmail2.appdata.xml:38
+msgid "KMail main window with a list of email folders and emails."
+msgstr "Elektron poçta jildlari va xatlar röyxati körsatilgan KMail asosiy oynasi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kmail2.appdata.xml:42
+msgid "Email Composer with an embedded translator"
+msgstr "Örnatilgan tarjimonga ega xat tuzuvçi"
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:54
+msgid "Add Snooze Agent"
+msgstr "Keçiktiriş agenti qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:55
+msgid "Implement Plasma Activities."
+msgstr "Plasma faoliyatlari amalga oşirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:69
+msgid "HTML messages are shown with their intended colors by default. To override this, uncheck the \"Appearance-&gt;Colors-&gt;Do not change color from original HTML mail\" option"
+msgstr "HTML xabarlar sukut böyiça asl ranglarida körsatiladi. Buni özgartiriş uçun \"Köriniş-&gt;Ranglar-&gt;Asl HTML xat rangini özgartirmaslik\" bandidan belgini olib taşlang"
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:79
+msgid "Allow to export text in autogenerate editor plugins."
+msgstr "Avtomatik yaratuvçi muharrir plaginlarida matnni eksport qilişga ruxsat berildi."
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:80
+msgid "Fix text to speech support (enqueue messages)"
+msgstr "Matnni nutqqa aylantiriş qöllab-quvvatlovi tuzatildi (xabarlarni navbatga qöyiş)"
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:90
+msgid "Add new whatsnew widget."
+msgstr "Yangi nima yangiliklar vidjeti qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.kmail2.appdata.xml:91
+msgid "New plugin: show collection size."
+msgstr "Yangi plagin: töplam hajmini körsatiş."
+
+#. (itstool) path: description/p
+#: org.kde.kmail2.appdata.xml:114
+msgid "The KMail email viewer removes ads and tracking code from your emails using a more powerful ad blocker written in Rust. The email composer now directly shows the validity and the trust level of the OpenPGP keys of your recipients and warns you when one of their keys is almost expired or expired."
+msgstr "KMail xat köruvçisi Rust'da yozilgan kuçliroq reklama bloklagiç yordamida reklama va kuzatuv kodlarini olib taşlaydi. Xat tuzuvçi endi qabul qiluvçilarning OpenPGP kalitlari amal qiliş muddatini hamda işonçlilik darajasini körsatadi."
+
+#. (itstool) path: description/p
+#: org.kde.kmail2.appdata.xml:115
+msgid "In addition of a variety of pre-existing online services, KMail now supports a few offline and open source AI features. Translations can be configured to use the Bergamot translation model, also used by Firefox. It can also use the vosk-api engine to convert speech to text."
+msgstr "Mavjud onlayn xizmatlardan taşqari, KMail endi bir neçta oflayn va oçiq kodli SI imkoniyatlarini (Bergamot tarjima modeli va vosk-api nutqni taniş) qöllab-quvvatlaydi."
+
+#. (itstool) path: description/p
+#: org.kde.kmail2.appdata.xml:116
+msgid "Note that by default, all these AI features are disabled and you need to explicitly enable them in the KMail settings."
+msgstr "Eʼtibor bering, sukut böyiça barça SI imkoniyatlari öçirilgan bölib, ularni KMail sozlamalarida alohida yoqişingiz kerak."

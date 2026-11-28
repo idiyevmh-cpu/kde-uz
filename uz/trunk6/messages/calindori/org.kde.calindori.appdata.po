@@ -1,0 +1,192 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.calindori.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.calindori.appdata.xml:14
+msgid "Calindori"
+msgstr "Calindori"
+
+#. (itstool) path: component/summary
+#: org.kde.calindori.appdata.xml:15
+msgid "Calendar application"
+msgstr "Taqvim ilovasi"
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:17
+msgid "Calindori is a touch friendly calendar application. It has been designed for mobile devices but it can also run on desktop environments. Users of Calindori are able to check previous and future dates and manage tasks and events."
+msgstr "Calindori — sensorli ekranlarga mos taqvim ilovasi. U mobil qurilmalar uçun möljalangan, ammo iş stoli muhitlarida ham işlay oladi. Calindori foydalanuvçilari oldingi va kelajakdagi sanalarni tekşirişlari hamda vazifa va tadbirlarni boşqarişlari mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:18
+msgid "When executing the application for the first time, a new calendar file is created that follows the ical standard. Alternatively, users may create additional calendars or import existing ones."
+msgstr "Ilova birinçi marta işga tuşirilganda ical standartiga amal qiladigan yangi taqvim fayli yaratiladi. Muqobil ravişda foydalanuvçilar qöşimça taqvimlar yaratişlari yoki mavjudlarini import qilişlari mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:19
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:21
+msgid "Agenda"
+msgstr "Agenda"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:22
+msgid "Events"
+msgstr "Voqealar"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:23
+msgid "Todos"
+msgstr "Vazifalar"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:24
+msgid "Multiple calendars"
+msgstr "Bir neçta taqvimlar"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:25
+msgid "Import calendar"
+msgstr "Taqvimni import qiliş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.calindori.appdata.xml:43
+msgid "Calindori on Mobile"
+msgstr "Mobil qurilmada Calindori"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.calindori.appdata.xml:47
+msgid "Calindori on Desktop"
+msgstr "Kompyuterda Calindori"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:115 org.kde.calindori.appdata.xml:123
+msgid "General user interface improvements and backend rework"
+msgstr "Foydalanuvçi interfeysini umumiy yaxşilaş va backend ni qayta işlaş"
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:138
+msgid "Improvements and fixes"
+msgstr "Yaxşilaşlar va tuzatişlar"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:140
+msgid "Ensure that the footer inline message is displayed on top of the content"
+msgstr "Pastki qismdagi içki xabar tarkib ustida körsatilişini taʼminlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:141
+msgid "Show events by default only on wide screens"
+msgstr "Standart böyiça tadbirlarni faqat keng ekranlarda körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:142
+msgid "On desktop, ensure that no more than two page columns are visible at the same time"
+msgstr "Iş stolida bir vaqtning özida ikkitadan ortiq sahifa ustuni körinmasligini taʼminlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:143
+msgid "Update translations"
+msgstr "Tarjimalarni yangilaş"
+
+#. (itstool) path: description/p
+#: org.kde.calindori.appdata.xml:151
+msgid "New features, improvements and fixes"
+msgstr "Yangi imkoniyatlar, yaxşilaşlar va tuzatişlar"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:153
+msgid "Show progress of month swipes"
+msgstr "Oy surişlarining jarayonini körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:154
+msgid "Improve calendar month performance"
+msgstr "Taqvim oyi samaradorligini oşiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:155
+msgid "Directly open calendar files"
+msgstr "Taqvim fayllarini töğridan-töğri oçiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:156
+msgid "Show import notifications in the app footer"
+msgstr "Import bildirişnomalarini ilova pastki qismida körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:157
+msgid "Fix inline message display on desktop"
+msgstr "Iş stolida içki xabar körsatilişini tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:158
+msgid "Introduce the import-calendar-data action"
+msgstr "import-calendar-data amalini joriy etiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:159
+msgid "Fix scheduling of repeating events"
+msgstr "Takrorlanuvçi tadbirlarni rejalaştirişni tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:160
+msgid "Fix time picker display"
+msgstr "Vaqt tanlagiç körinişini tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:161
+msgid "Add attendees support to events"
+msgstr "Tadbirlarga iştirokçilarni qöllab-quvvatlaşni qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:162
+msgid "Refactor event and task editor pages"
+msgstr "Tadbir va vazifa muharriri sahifalarini qayta tuziş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:163
+msgid "Prevent accidental task or event deletion"
+msgstr "Vazifa yoki tadbirning tasodifiy öçirilişini oldini oliş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:164
+msgid "Offer attendee role editing"
+msgstr "Iştirokçi rolini tahrirlaşni taklif qiliş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:165
+msgid "Solve string puzzles"
+msgstr "Satrlar muammosini hal qiliş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:166
+msgid "Add a proper generic name for the application"
+msgstr "Ilova uçun töğri umumiy nom qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:167
+msgid "Offer export functionality"
+msgstr "Eksport funksiyasini taklif qiliş"
+
+#. (itstool) path: ul/li
+#: org.kde.calindori.appdata.xml:168
+msgid "Offer import on specific calendars"
+msgstr "Muayyan taqvimlarga import qilişni taklif qiliş"

@@ -1,0 +1,427 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.neochat.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.neochat.appdata.xml:12
+msgid "NeoChat"
+msgstr "NeoChat"
+
+#. (itstool) path: component/summary
+#: org.kde.neochat.appdata.xml:13
+msgid "Chat on Matrix"
+msgstr "Matrix tarmoğida suhbatlaşing"
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:15
+msgid "NeoChat is a chat app that lets you take full advantage of the Matrix network. It provides you with a secure way to send text messages, videos and audio files to your family, colleagues and friends."
+msgstr "NeoChat — bu Matrix tarmoğining barça imkoniyatlaridan töliq foydalaniş imkonini beruvçi suhbat ilovasi. U oilangiz, hamkasblaringiz va döstlaringizga matnli xabarlar, video va audio fayllarni xavfsiz yuboriş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:16
+msgid "NeoChat aims to be a fully featured application for the Matrix specification. As such everything in the current stable specification with the notable exceptions of VoIP, threads and some aspects of End-to-End Encryption are supported. There are a few other smaller omissions due to the fact that the Matrix spec is constantly evolving but the aim remains to provide eventual support for the entire spec."
+msgstr "NeoChat Matrix spetsifikatsiyasi uçun töliq funksional ilova bölişni maqsad qilgan. Şu bois joriy barqaror spetsifikatsiyadagi barça imkoniyatlar qöllab-quvvatlanadi, VoIP, mavzular (threads) va ucdan-ucga şifrlaşning baʼzi jihatlari bundan mustasno. Matrix spetsifikatsiyasi doimiy ravişda rivojlanib borayotgani sababli bir neçta kiçik çetlaşişlar mavjud, ammo asosiy maqsad butun spetsifikatsiyani töliq qöllab-quvvatlaşdir."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:17
+msgid "Due to the nature of the Matrix specification development NeoChat also supports numerous unstable features. Currently these are:"
+msgstr "Matrix spetsifikatsiyasi rivojlaniş xususiyati tufayli NeoChat köplab beqaror funksiyalarni ham qöllab-quvvatlaydi. Hozirda bular:"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:19
+msgid "Polls - MSC3381"
+msgstr "Sörovnomalar - MSC3381"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:20
+msgid "Sticker Packs - MSC2545"
+msgstr "Stiker töplamlari - MSC2545"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:21
+msgid "Location Events - MSC3488"
+msgstr "Joylaşuv hodisalari - MSC3488"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.neochat.appdata.xml:56 org.kde.neochat.appdata.xml:71
+msgid "Main view with room list, chat, and room information"
+msgstr "Xonalar röyxati, suhbat va xona maʼlumotlari bilan asosiy köriniş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.neochat.appdata.xml:60
+msgid "Discover new communities with Matrix Spaces"
+msgstr "Matrix Spaces bilan yangi hamjamiyatlarni kaşf eting"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.neochat.appdata.xml:75
+msgid "Login screen"
+msgstr "Kiriş ekrani"
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:118
+msgid "In the newest version, when launching the app, you will get a welcome page that lets you choose which account you want to use and lets you log in to other accounts. The welcome screen will also warn you when NeoChat cannot load an account."
+msgstr "Eng yangi versiyada ilovani işga tuşirganingizda, qaysi hisobdan foydalanişni tanlaş va başqa hisoblarga kiriş imkonini beruvçi xuş kelibsiz sahifasi oçiladi. Şuningdek, NeoChat hisobni yuklay olmaganda xuş kelibsiz ekrani sizni ogohlantiradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:119
+msgid "NeoChat will also let you register a new account directly from the app itself. Deactivating your Matrix account is also possible from within NeoChat."
+msgstr "NeoChat şuningdek töğridan-töğri ilovaning özidan yangi hisob röyxatdan ötkaziş imkonini beradi. Matrix hisobingizni faolsizlantiriş ham NeoChat içidan mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:120
+msgid "Spaces are a relatively new feature of Matrix that let you group chat channels together. This is used to improve the discoverability of rooms, manage large communities, or just tidy all the channels you are in. You can now do all this without leaving NeoChat."
+msgstr "Spaces (Boşliqlar) — bu suhbat kanallarini birgalikda guruhlaş imkonini beruvçi Matrix'ning nisbatan yangi funksiyasi. Bundan xonalarni topişni yaxşilaş, yirik hamjamiyatlarni boşqariş yoki şunçaki öz kanallaringizni tartibga keltiriş uçun foydalaniladi. Endi bularning barçasini NeoÇat'dan çiqmasdan bajarişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:121
+msgid "NeoChat won't let you miss any new notifications anymore. We added a new page that includes all your recent notifications and when NeoChat is closed, you will still be able to receive push notifications. The main timeline will let you know when more messages are loading and when you reach the end of it."
+msgstr "NeoChat endi birorta ham yangi bildirişnomani ötkazib yuborişingizga yöl qöymaydi. Biz barça sönggi bildirişnomalaringizni öz içiga olgan yangi sahifa qöşdik va NeoChat yopiq bölganida ham push-bildirişnomalarni olişda davom etasiz. Asosiy vaqt şkalasi köproq xabarlar yuklanayotganini va uning oxiriga yetganingizni bildiradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:122
+msgid "More NeoChat Goodies"
+msgstr "NeoÇat'ning başqa qulayliklari"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:124
+msgid "QR Codes to share contacts"
+msgstr "Kontaktlarni ulaşiş uçun QR kodlar"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:125
+msgid "Improved room upgrades"
+msgstr "Xonalarni yangilaş yaxşilandirilgan"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:126
+msgid "Added button to reject invitation and ignore user"
+msgstr "Taklifni rad etiş va foydalanuvçini eʼtiborsiz qoldiriş tugmasi qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:127
+msgid "Display device security details"
+msgstr "Qurilma xavfsizligi tafsilotlarini körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:128
+msgid "Added room security settings"
+msgstr "Xona xavfsizligi sozlamalari qöşildi"
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:139
+msgid "Apart from a visual overhaul, NeoChat can now display location events and also a map with the location of all the users currently broadcasting their location using Itineray's Matrix integration. Great for locating where your friends are."
+msgstr "Vizual yangilanişdan taşqari, NeoChat endi joylaşuv hodisalarini hamda Itinerary'ning Matrix integratsiyasi yordamida öz joylaşuvini uzatayotgan barça foydalanuvçilarning joylaşuvi körsatilgan xaritani namoyiş eta oladi. Döstlaringiz qayerda ekanligini aniqlaş uçun ajoyib imkoniyat."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:148
+msgid "NeoChat improves its design with tweaks that provide a more compact layout and a simpler menu which works better for the collapsed room list."
+msgstr "NeoChat yanada ixçam joylaşuv va yiğilgan xonalar röyxati uçun yaxşiroq işlaydigan soddaroq menyuni taʼminlovçi özgartirişlar bilan dizaynini yaxşiladi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:149
+msgid "We have also improved the video controls, added a new command /knock &lt;room-id&gt; to send a knock event to a room, and you can now edit a prior message inline, within the chat pane."
+msgstr "Biz şuningdek video boşqaruvini yaxşiladik, xonaga taqillatiş hodisasini yuboriş uçun yangi /knock &lt;xona-id&gt; buyruğini qöşdik va endi oldingi xabarni suhbat panelining özida tahrirlaşingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:150
+msgid "Other usability improvements include an overhaul of the keyboard navigation and shortcuts like Ctrl+PgUp/PgDn that allow you to skip from room to room."
+msgstr "Foydalanuvçi qulayligini oşirişning başqa yaxşilanişlari qatoriga klaviatura orqali navigatsiyani qayta işlaş va xonadan xonaga ötiş imkonini beruvçi Ctrl+PgUp/PgDn kabi tezkor tugmalar kiradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:163
+msgid "New features and bugfixes:"
+msgstr "Yangi imkoniyatlar va xato tuzatişlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:165
+msgid "Notifications will now be shown for all accounts, not just the active one"
+msgstr "Bildirişnomalar endi faqat faol hisob uçun emas, balki barça hisoblar uçun körsatiladi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:166
+msgid "There is a new \"compact\" mode for the room list"
+msgstr "Xonalar röyxati uçun yangi \"ixçam\" rejim mavjud"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:167
+msgid "You can now search in the room history"
+msgstr "Endi xona tarixida qidirişingiz mumkin"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:168
+msgid "Emojis and Reactions have been significantly improved"
+msgstr "Emojilar va reaksiyalar sezilarli darajada yaxşilandirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:169
+msgid "Fixed several crashes around user invitations"
+msgstr "Foydalanuvçi takliflari bilan boğliq bir neçta halokatli xatolar tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:170
+msgid "Room permission settings can now be configured"
+msgstr "Xona ruxsatlari sozlamalarini endi moslaş mumkin"
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:183
+msgid "This release brings you various small bugfixes and improvements:"
+msgstr "Uşbu çiqariş sizga turli kiçik xatoliklarni tuzatişlar va yaxşilanişlarni taqdim etadi:"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:185
+msgid "Sending of typing notifications can now be disabled."
+msgstr "Yozayotganlik bildirişnomalarini yuborişni endi öçiriş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:186
+msgid "In the room list, the scrollbar will now disappear correctly when it is not needed."
+msgstr "Xonalar röyxatida aylantiriş çiziği kerak bölmaganda endi töğri yöqoladi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:187
+msgid "On wayland, NeoChat will now raise correctly when clicking on a notification."
+msgstr "Wayland'da bildirişnomaga bosilganda NeoChat endi töğri oldinga çiqadi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:188
+msgid "Several bugs have been fixed that would sometimes cause messages containing markdown and/or HTML elements to be sent incorrectly."
+msgstr "Baʼzida markdown va/yoki HTML elementlarini öz içiga olgan xabarlarning notöğri yuborilişiga sabab bölgan bir neçta xatoliklar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:189
+msgid "The quick switcher can now be controlled using the mouse."
+msgstr "Tezkor almaştirgiçni endi siçqonça yordamida boşqariş mumkin."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:190
+msgid "There is now an option to disable automatic room sidebar opening when resizing the window."
+msgstr "Endi oyna ölçamini özgartirganda xona yon panelining avtomatik oçilişini öçiriş parametri mavjud."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:191
+msgid "Creation of custom emojis has been fixed."
+msgstr "Maxsus emojilarni yaratiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:192
+msgid "Editing or replying to the last message using the keyboard shortcuts now works correctly."
+msgstr "Klaviatura tezkor tugmalari yordamida oxirgi xabarni tahrirlaş yoki unga javob beriş endi töğri işlaydi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:193
+msgid "When switching between rooms using the keyboard, the switching direction is now correct."
+msgstr "Klaviatura yordamida xonalar orasida ötganda almaştiriş yönalişi endi töğri."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:200
+msgid "NeoChat now lets you filter and enter a room directly from KRunner (Plasma Search). Aside from that there is also various bug fixes regarding the typing notifications."
+msgstr "NeoChat endi töğridan-töğri KRunner (Plasma qidiruvi) orqali xonalarni filtrlaş va ularga kiriş imkonini beradi. Bundan taşqari, yozayotganlik bildirişnomalari bilan boğliq turli xatoliklar ham tuzatildi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:205
+msgid "NeoChat 22.02 focus on stability and adds a few quality of life improvements"
+msgstr "NeoChat 22.02 barqarorlikka eʼtibor qaratadi va bir neçta qulayliklarni qöşadi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:207
+msgid "Add support for minimizing to system tray on startup"
+msgstr "Işga tuşganda tizim patnisiga yiğişni qöllab-quvvatlaş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:208
+msgid "Improved internet connectivity check"
+msgstr "Internetga ulanişni tekşiriş yaxşilandirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:209
+msgid "Add support for sharing images and files with other apps (Nextcloud, Imgur, ...)"
+msgstr "Rasmlar va fayllarni başqa ilovalar (Nextcloud, Imgur, ...) bilan ulaşişni qöllab-quvvatlaş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:210
+msgid "Implement adding labels for account. This allow for an easier organization when using multiple accounts."
+msgstr "Hisoblar uçun yorliqlar qöşiş amalga oşirildi. Bu bir neçta hisobdan foydalanganda osonroq taşkil etiş imkonini beradi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:211
+msgid "Redesign of our config dialogs to follow the new Plasma System Settings style"
+msgstr "Yangi Plasma tizim sozlamalari uslubiga moslaş uçun moslama muloqot oynalarimiz qayta dizayn qilindi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:212
+msgid "Fix various others issues and small feature requests. Decreasing the total amount of open issues by 20%."
+msgstr "Turli başqa muammolar va kiçik funksiya sörovlari tuzatildi. Oçiq muammolar umumiy soni 20% ga kamaytirildi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:219
+msgid "NeoChat 21.12 brings lots of new features and fixes"
+msgstr "NeoChat 21.12 köplab yangi funksiyalar va tuzatişlarni taqdim etadi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:221
+msgid "Solved various problems related to login, logout and account switching"
+msgstr "Kiriş, çiqiş va hisoblarni almaştiriş bilan boğliq turli muammolar hal qilindi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:222
+msgid "Fixed a few problems in the timeline layout"
+msgstr "Vaqt şkalasi joylaşuvidagi bir neçta muammolar tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:223
+msgid "Added Spell checking while writing a message"
+msgstr "Xabar yoziş vaqtida imloni tekşiriş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:224
+msgid "Improved Settings pages"
+msgstr "Sozlamalar sahifalari yaxşilandirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:225
+msgid "Many improvements to the android and general mobile support"
+msgstr "Android va umumiy mobil qöllab-quvvatlaşga köplab yaxşilanişlar kiritildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:226
+msgid "Show blurhashes while images load"
+msgstr "Rasmlar yuklanayotganda xira tasvirlar (blurhaş) körsatiladi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:227
+msgid "Support showing custom emojis"
+msgstr "Maxsus emojilarni körsatişni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:228
+msgid "Added a global menu"
+msgstr "Global menyu qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:229
+msgid "Added support for spoilers"
+msgstr "Spoylerlarni qöllab-quvvatlaş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:230
+msgid "Added a quick switcher to switch between rooms"
+msgstr "Xonalar orasida ötiş uçun tezkor almaştirgiç qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:231
+msgid "Added support for an optional fancy blur background effect"
+msgstr "Ixtiyoriy xira fon effektini qöllab-quvvatlaş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:232
+msgid "Resizable left and right drawers"
+msgstr "Ölçami özgaruvçan çap va öng tortmalar"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:233
+msgid "Added Syntax highlighting in raw json messages"
+msgstr "Xom JSON xabarlarida sintaksisni ajratib körsatiş qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:234
+msgid "Better wayland support"
+msgstr "Yaxşiroq Wayland qöllab-quvvatlaşi"
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:235
+msgid "Improved file reception and download"
+msgstr "Fayllarni qabul qiliş va yuklab oliş yaxşilandirildi"
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:242
+msgid "NeoChat 1.2 brings a major redesign of the user interface. The chat page is now using bubbles for the messages and the input component was completely rewritten with a nicer look as well."
+msgstr "NeoChat 1.2 foydalanuvçi interfeysining katta qayta dizaynini taqdim etadi. Suhbat sahifasi endi xabarlar uçun pufakçalardan foydalanadi va kiritiş komponenti ham yanada çiroyli köriniş bilan töliq qayta yozildi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:243
+msgid "It's now possible to send custom reactions by replying to a comment with /react &lt;message&gt;."
+msgstr "Endi izohga /react &lt;xabar&gt; bilan javob beriş orqali maxsus reaksiyalar yuboriş mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:244
+msgid "NeoChat now supports opening Matrix URIs from your browser."
+msgstr "NeoChat endi brauzeringizdan Matrix URI'larini oçişni qöllab-quvvatlaydi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:251
+msgid "Probably the highlight of this release is the completely new login page. It detects the server configuration based on your Matrix Id. This allows you to login to servers requiring Single Sign On (SSO) (like the Mozilla or the incoming Fedora Matrix instance)."
+msgstr "Ehtimol, uşbu çiqarişning eng muhim jihati butunlay yangi kiriş sahifasidir. U sizning Matrix ID'ingizga asoslanib server moslamasini aniqlaydi. Bu sizga Single Sign On (SSO) talab qiladigan serverlarga (masalan, Mozilla yoki Fedora Matrix nusxalariga) kiriş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:252
+msgid "Servers that require agreeing to the TOS before usage are correctly detected now and redirect to their TOS webpage, allowing the user to agree to them instead of silently failing to load the account."
+msgstr "Foydalanişdan oldin xizmat körsatiş şartlariga (TOS) rozilikni talab qiladigan serverlar endi töğri aniqlanadi va hisobni yuklaşda jim xatolik beriş örniga foydalanuvçiga rozilik bildiriş imkonini berib, ularning TOS veb-sahifasiga yönaltiradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:253
+msgid "It is now possible to open a room into a new window. This allows you to view and interact with multiple rooms at the same time."
+msgstr "Endi xonani yangi oynada oçiş mumkin. Bu bir vaqtning özida bir neçta xonani köriş va ularda muloqot qiliş imkonini beradi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:254
+msgid "We added a few commands to NeoChat (/shrug, /lenny, /join, /ignore, ...)."
+msgstr "Biz NeoÇat'ga bir neçta buyruqlarni qöşdik (/shrug, /lenny, /join, /ignore, ...)."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:255
+msgid "We improved the Plasma integration a bit. Now the number of unread messages is displayed in the Plasma Taskbar."
+msgstr "Biz Plasma integratsiyasini biroz yaxşiladik. Endi öqilmagan xabarlar soni Plasma vazifalar panelida körsatiladi."
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:261
+msgid "This version fixes several bugs."
+msgstr "Uşbu versiya bir neçta xatoliklarni tuzatadi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:263
+msgid "NeoChat doesn't require a .well-know configuration in the server to work."
+msgstr "NeoChat işlaşi uçun serverda .well-known moslamasini talab qilmaydi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:264
+msgid "Edited messages won't show up duplicated anymore."
+msgstr "Tahrirlangan xabarlar endi takrorlanib körinmaydi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:265
+msgid "Various graphic glitches have been fixed."
+msgstr "Turli grafik nosozliklar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:266
+msgid "NeoChat now ask for consent to terms and conditions if required instead of displaying nothing."
+msgstr "NeoChat endi heç narsa körsatmaslik örniga kerak bölsa foydalaniş şartlariga rozilik söraydi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:267
+msgid "Users avatar in the room list are now displayed correctly."
+msgstr "Xonalar röyxatidagi foydalanuvçilar avatarlari endi töğri körsatiladi."
+
+#. (itstool) path: ul/li
+#: org.kde.neochat.appdata.xml:268
+msgid "Fix image saving"
+msgstr "Rasmni saqlaşni tuzatiş"
+
+#. (itstool) path: description/p
+#: org.kde.neochat.appdata.xml:275
+msgid "Initial release of NeoChat, the KDE matrix client."
+msgstr "KDE Matrix mijozi — NeoÇat'ning dastlabki çiqarişi."

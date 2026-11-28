@@ -1,0 +1,562 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: fiery\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/main.cpp:36
+#, kde-format
+msgid "Browse and organize the web."
+msgstr "Veb-sahifalarni köriş va tartibga soliş."
+
+#: src/main.cpp:41
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: src/main.qml:94
+#, kde-format
+msgid "Open"
+msgstr "Oçiş"
+
+#: src/main.qml:102
+#, kde-format
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: src/main.qml:123
+#, kde-format
+msgid "Download Finished"
+msgstr "Yuklab oliş tugadi"
+
+#: src/main.qml:123
+#, kde-format
+msgid "File has been saved."
+msgstr "Fayl saqlandi."
+
+#: src/main.qml:141
+#, kde-format
+msgid "Do you want to download and save this file?"
+msgstr "Bu faylni yuklab oliş va saqlaşni xohlaysizmi?"
+
+#: src/views/AppView.qml:42
+#, kde-format
+msgid "Home"
+msgstr "Home"
+
+#: src/views/AppView.qml:50
+#, kde-format
+msgid "Recent"
+msgstr "Yaqinda işlatilgan"
+
+#: src/views/AppView.qml:58 src/views/AppView.qml:98 src/views/browser/BrowserView.qml:435
+#: src/views/widgets/SettingsDialog.qml:134
+#, kde-format
+msgid "Downloads"
+msgstr "Yuklanmalar"
+
+#: src/views/AppView.qml:99
+#, kde-format
+msgid "Your downloads will be listed in here."
+msgstr "Yuklanmalaringiz şu yerda röyxatda körsatiladi."
+
+#: src/views/AppView.qml:121 src/views/browser/ActionsMenu.qml:200
+#, kde-format
+msgid "Pause"
+msgstr "Pauza"
+
+#: src/views/AppView.qml:129
+#, kde-format
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: src/views/browser/ActionsMenu.qml:43
+#, kde-format
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: src/views/browser/ActionsMenu.qml:56
+#, kde-format
+msgid "Translate"
+msgstr "Tarjima qiliş"
+
+#: src/views/browser/ActionsMenu.qml:67
+#, kde-format
+msgid "Select All"
+msgstr "Yangi jild"
+
+#: src/views/browser/ActionsMenu.qml:79
+#, kde-format
+msgid "Copy Text"
+msgstr "Matnni nusxalaş"
+
+#: src/views/browser/ActionsMenu.qml:90
+#, kde-format
+msgid "Copy Link"
+msgstr "Havoladan nusxa oliş"
+
+#: src/views/browser/ActionsMenu.qml:101
+#, kde-format
+msgid "Open Link"
+msgstr "Havolani oçiş"
+
+#: src/views/browser/ActionsMenu.qml:112
+#, kde-format
+msgid "Open Link in Split View"
+msgstr "Havolani bölinğan körinişda oçiş"
+
+#: src/views/browser/ActionsMenu.qml:123
+#, kde-format
+msgid "Open Link in New Window"
+msgstr "Havolani yangi oynada oçiş"
+
+#: src/views/browser/ActionsMenu.qml:152
+#, kde-format
+msgid "Save Video"
+msgstr "Videoni saqlaş"
+
+#: src/views/browser/ActionsMenu.qml:160
+#, kde-format
+msgid "Open Video"
+msgstr "Videoni oçiş"
+
+#: src/views/browser/ActionsMenu.qml:160
+#, kde-format
+msgid "Open Audio"
+msgstr "Audioni oçiş"
+
+#: src/views/browser/ActionsMenu.qml:171
+#, kde-format
+msgid "Save Image"
+msgstr "Tasvirni saqlaş"
+
+#: src/views/browser/ActionsMenu.qml:179
+#, kde-format
+msgid "Copy Image"
+msgstr "Rasmdan nusxa oliş"
+
+#: src/views/browser/ActionsMenu.qml:187
+#, kde-format
+msgid "Open Image"
+msgstr "Rasmni oçiş"
+
+#: src/views/browser/ActionsMenu.qml:199
+#, kde-format
+msgid "Play"
+msgstr "Ijro"
+
+#: src/views/browser/ActionsMenu.qml:209
+#, kde-format
+msgid "Unmute"
+msgstr "Ovozni yoqiş"
+
+#: src/views/browser/ActionsMenu.qml:210
+#, kde-format
+msgid "Mute"
+msgstr "Ovozni öçiriş"
+
+#: src/views/browser/ActionsMenu.qml:223
+#, kde-format
+msgid "Speed"
+msgstr "Tezlik"
+
+#: src/views/browser/ActionsMenu.qml:249
+#, kde-format
+msgid "Loop"
+msgstr "Takrorlaş (sikl)"
+
+#: src/views/browser/ActionsMenu.qml:258
+#, kde-format
+msgid "Exit fullscreen"
+msgstr "Töliq ekrandan çiqiş"
+
+#: src/views/browser/ActionsMenu.qml:258
+#, kde-format
+msgid "Fullscreen"
+msgstr "&Butun ekranga"
+
+#: src/views/browser/ActionsMenu.qml:273
+#, kde-format
+msgid "Hide controls"
+msgstr "Boşqaruv elementlarini yaşiriş"
+
+#: src/views/browser/ActionsMenu.qml:274
+#, kde-format
+msgid "Show controls"
+msgstr "Boşqaruv elementlarini körsatiş"
+
+#: src/views/browser/Browser.qml:127
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#: src/views/browser/Browser.qml:127 src/views/browser/BrowserView.qml:217
+#, kde-format
+msgid "Start Browsing"
+msgstr "Körişni boşlaş"
+
+#: src/views/browser/Browser.qml:128 src/views/browser/BrowserView.qml:218
+#, kde-format
+msgid "Enter a new URL or open a recent site."
+msgstr "Yangi URL manzilni kiriting yoki yaqinda oçilgan saytni oçing."
+
+#: src/views/browser/BrowserView.qml:106
+#, kde-format
+msgid "Search or enter URL"
+msgstr "Qidiriş yoki URL manzil kiritiş"
+
+#: src/views/browser/BrowserView.qml:149
+#, kde-format
+msgid "Search on default search engine"
+msgstr "Andoza qidiruv tizimida qidiriş"
+
+#: src/views/browser/BrowserView.qml:165
+#, kde-format
+msgid "Search on page."
+msgstr "Sahifada qidiriş."
+
+#: src/views/browser/BrowserView.qml:225
+#, kde-format
+msgid "Detach"
+msgstr "Ajratiş"
+
+#: src/views/browser/BrowserView.qml:294
+#, kde-format
+msgid "Toggle sidebar"
+msgstr "Yon panelni yoqiş/öçiriş"
+
+#: src/views/browser/BrowserView.qml:304
+#, kde-format
+msgid "Previous"
+msgstr "Oldingi"
+
+#: src/views/browser/BrowserView.qml:311
+#, kde-format
+msgid "Next"
+msgstr "Keyingi"
+
+#: src/views/browser/BrowserView.qml:364
+#, kde-format
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: src/views/browser/BrowserView.qml:404
+#, kde-format
+msgid "New Tab"
+msgstr "Yangi tab"
+
+#: src/views/browser/BrowserView.qml:411
+#, kde-format
+msgid "Incognito Tab"
+msgstr "Inkognito varaq"
+
+#: src/views/browser/BrowserView.qml:420
+#, kde-format
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: src/views/browser/BrowserView.qml:427
+#, kde-format
+msgid "History"
+msgstr "Tarix"
+
+#: src/views/browser/BrowserView.qml:445
+#, kde-format
+msgid "Find In Page"
+msgstr "Sahifadan topiş"
+
+#: src/views/browser/BrowserView.qml:455
+#, kde-format
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: src/views/browser/BrowserView.qml:462
+#, kde-format
+msgid "About"
+msgstr "Haqida"
+
+#: src/views/widgets/SettingsDialog.qml:13
+#, kde-format
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: src/views/widgets/SettingsDialog.qml:14
+#, kde-format
+msgid "Configure the app basic navigation features."
+msgstr "Ilovaning asosiy navigatsiya imkoniyatlarini sozlaş."
+
+#: src/views/widgets/SettingsDialog.qml:19
+#, kde-format
+msgid "Restore Session"
+msgstr "Seansni tiklaş"
+
+#: src/views/widgets/SettingsDialog.qml:20
+#, kde-format
+msgid "Open previous tabs."
+msgstr "Oldingi varaqlarni oçiş."
+
+#: src/views/widgets/SettingsDialog.qml:33
+#, kde-format
+msgid "Switch to Tab"
+msgstr "Varaqqa ötiş"
+
+#: src/views/widgets/SettingsDialog.qml:34
+#, kde-format
+msgid "When opening a new link jump to the new tab."
+msgstr "Yangi havolani oçganda yangi varaqqa ötiş."
+
+#: src/views/widgets/SettingsDialog.qml:47
+#, kde-format
+msgid "Auto Load Images"
+msgstr "Rasmlarni avtomatik yuklaş"
+
+#: src/views/widgets/SettingsDialog.qml:48
+#, kde-format
+msgid "Automatically loads images on web pages."
+msgstr "Veb-sahifalardagi rasmlarni avtomatik yuklaydi."
+
+#: src/views/widgets/SettingsDialog.qml:61
+#, kde-format
+msgid "Hyperlink Auditing"
+msgstr "Giperhavolalar auditi"
+
+#: src/views/widgets/SettingsDialog.qml:62
+#, kde-format
+msgid "Enables support for the ping attribute for hyperlinks."
+msgstr "Giperhavolalar uçun ping atributini qöllab-quvvatlaşni yoqadi."
+
+#: src/views/widgets/SettingsDialog.qml:76
+#: src/views/widgets/SettingsDialog.qml:106
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: src/views/widgets/SettingsDialog.qml:77
+#, kde-format
+msgid "Configure global preferences."
+msgstr "Global parametrlarni sozlaş."
+
+#: src/views/widgets/SettingsDialog.qml:89
+#: src/views/widgets/SettingsDialog.qml:173
+#, kde-format
+msgid "Features"
+msgstr "Xususiyatlari"
+
+#: src/views/widgets/SettingsDialog.qml:90
+#, kde-format
+msgid "Configure the browser plugins and features."
+msgstr "Brauzer plaginlari va imkoniyatlarini sozlaş."
+
+#: src/views/widgets/SettingsDialog.qml:110
+#, kde-format
+msgid "Home Page"
+msgstr "Boş sahifa"
+
+#: src/views/widgets/SettingsDialog.qml:111
+#, kde-format
+msgid "Page to load initially and default."
+msgstr "Dastlab va andoza böyiça yuklanadigan sahifa."
+
+#: src/views/widgets/SettingsDialog.qml:122
+#, kde-format
+msgid "Search Engine"
+msgstr "Qidiruv tizimi"
+
+#: src/views/widgets/SettingsDialog.qml:123
+#, kde-format
+msgid "Engine to be use for default searching content."
+msgstr "Kontentni andoza qidiriş uçun işlatiladigan tizim."
+
+#: src/views/widgets/SettingsDialog.qml:138
+#, kde-format
+msgid "Downloads Path"
+msgstr "Yuklanmalar yöli"
+
+#: src/views/widgets/SettingsDialog.qml:139
+#, kde-format
+msgid "Pick a path where files will be saved."
+msgstr "Fayllar saqlanadigan yölni tanlang."
+
+#: src/views/widgets/SettingsDialog.qml:150
+#, kde-format
+msgid "Auto Save"
+msgstr "Avtomatik saqlaş"
+
+#: src/views/widgets/SettingsDialog.qml:151
+#, kde-format
+msgid "Download files without asking."
+msgstr "Fayllarni söramasdan yuklab oliş."
+
+#: src/views/widgets/SettingsDialog.qml:179
+#, kde-format
+msgid "Accelerated 2D Canvas"
+msgstr "Tezlaştirilgan 2D Canvas"
+
+#: src/views/widgets/SettingsDialog.qml:180
+#, kde-format
+msgid "Specifies whether the HTML 5 2D canvas should be an OpenGL framebuffer. This makes many painting operations faster, but slows down pixel access."
+msgstr "HTML 5 2D canvas OpenGL freymbuferi bölişi kerakligini belgilaydi. Bu köplab çiziş amallarini tezlaştiradi, lekin pikselga kirişni sekinlaştiradi."
+
+#: src/views/widgets/SettingsDialog.qml:193
+#, kde-format
+msgid "PDF Viewer"
+msgstr "PDF köruvçi"
+
+#: src/views/widgets/SettingsDialog.qml:194
+#, kde-format
+msgid "PDF documents will be opened in the internal PDF viewer instead of being downloaded."
+msgstr "PDF hujjatlar yuklab oliniş örniga içki PDF köruvçida oçiladi."
+
+#: src/views/widgets/SettingsDialog.qml:207
+#, kde-format
+msgid "Plugins Enabled"
+msgstr "Plaginlar yoqilgan"
+
+#: src/views/widgets/SettingsDialog.qml:208
+#, kde-format
+msgid "Enables support for Pepper plugins, such as the Flash player."
+msgstr "Flash pleyer kabi Pepper plaginlarini qöllab-quvvatlaşni yoqadi."
+
+#: src/views/widgets/SettingsDialog.qml:224
+#: src/views/widgets/SettingsDialog.qml:241
+#, kde-format
+msgid "JavaScript"
+msgstr "JavaScript"
+
+#: src/views/widgets/SettingsDialog.qml:225
+#, kde-format
+msgid "Configure JavaScript behaviour."
+msgstr "JavaScript xatti-harakatini sozlaş."
+
+#: src/views/widgets/SettingsDialog.qml:247
+#, kde-format
+msgid "Javascript Enabled"
+msgstr "JavaScript yoqilgan"
+
+#: src/views/widgets/SettingsDialog.qml:248
+#, kde-format
+msgid "Enables the running of JavaScript programs."
+msgstr "JavaScript dasturlarini işga tuşirişni yoqadi."
+
+#: src/views/widgets/SettingsDialog.qml:261
+#, kde-format
+msgid "Javascript Can Access Clipboard"
+msgstr "JavaScript vaqtinçalik xotiraga kira oladi"
+
+#: src/views/widgets/SettingsDialog.qml:262
+#, kde-format
+msgid "Allows JavaScript programs to read from or write to the clipboard."
+msgstr "JavaScript dasturlariga vaqtinçalik xotiradan öqiş yoki unga yoziş imkonini beradi."
+
+#: src/views/widgets/SettingsDialog.qml:275
+#, kde-format
+msgid "Javascript Can Paste"
+msgstr "JavaScript joylaştira oladi"
+
+#: src/views/widgets/SettingsDialog.qml:276
+#, kde-format
+msgid "Enables JavaScript execCommand(paste)."
+msgstr "JavaScript execCommand(paste) ni yoqadi."
+
+#: src/views/widgets/SettingsDialog.qml:289
+#, kde-format
+msgid "Allow Window Activation From JavaScript"
+msgstr "JavaScript dan oynani faollaştirişga ruxsat beriş"
+
+#: src/views/widgets/SettingsDialog.qml:290
+#, kde-format
+msgid "Allows the window.focus() method in JavaScript."
+msgstr "JavaScript da window.focus() metodiga ruxsat beradi."
+
+#: src/views/widgets/SettingsDialog.qml:307
+#: src/views/widgets/SettingsDialog.qml:323
+#, kde-format
+msgid "Security & Privacy"
+msgstr "Xavfsizlik va maxfiylik"
+
+#: src/views/widgets/SettingsDialog.qml:308
+#, kde-format
+msgid "Configure the look and feel of the editor. The settings are applied globally"
+msgstr "Muharrirning körinişi va işlaşini sozlang. Sozlamalar global miqyosda qöllaniladi"
+
+#: src/views/widgets/SettingsDialog.qml:329
+#, kde-format
+msgid "Allow Geolocation On Insecure Origins"
+msgstr "Xavfsiz bölmağan manbalarda geolokatsiyaga ruxsat beriş"
+
+#: src/views/widgets/SettingsDialog.qml:330
+#, kde-format
+msgid "Only secure origins such as HTTPS have been able to request Geolocation features."
+msgstr "Faqat HTTPS kabi xavfsiz manbalar geolokatsiya imkoniyatlarini söray olgan."
+
+#: src/views/widgets/SettingsDialog.qml:343
+#, kde-format
+msgid "Allow Running Insecure Content"
+msgstr "Xavfsiz bölmağan kontentni işga tuşirişga ruxsat beriş"
+
+#: src/views/widgets/SettingsDialog.qml:344
+#, kde-format
+msgid "By default, HTTPS pages cannot run JavaScript, CSS, plugins or web-sockets from HTTP URLs."
+msgstr "Andoza böyiça HTTPS sahifalar HTTP URL manzillaridan JavaScript, CSS, plaginlar yoki veb-soketlarni işga tuşira olmaydi."
+
+#: src/views/widgets/SettingsDialog.qml:358
+#, kde-format
+msgid "DNS Prefetch Enabled"
+msgstr "DNS ni oldindan oliş yoqilgan"
+
+#: src/views/widgets/SettingsDialog.qml:359
+#, kde-format
+msgid "Enables speculative prefetching of DNS records for HTML links before they are activated."
+msgstr "HTML havolalar faollaştirilişidan oldin DNS yozuvlarini oldindan olişni yoqadi."
+
+#: src/views/widgets/SettingsDialog.qml:372
+#, kde-format
+msgid "Local Content Can Access File Urls"
+msgstr "Mahalliy kontent fayl URL manzillariga kira oladi"
+
+#: src/views/widgets/SettingsDialog.qml:373
+#, kde-format
+msgid "Allows locally loaded documents to access other local URLs."
+msgstr "Mahalliy yuklangan hujjatlarga boşqa mahalliy URL manzillarga kirişga ruxsat beradi."
+
+#: src/views/widgets/SettingsDialog.qml:386
+#, kde-format
+msgid "Local Content Can Access Remote Urls"
+msgstr "Mahalliy kontent masofaviy URL manzillarga kira oladi"
+
+#: src/views/widgets/SettingsDialog.qml:387
+#, kde-format
+msgid "Allows locally loaded documents to access remote URLs."
+msgstr "Mahalliy yuklangan hujjatlarga masofaviy URL manzillarga kirişga ruxsat beradi."
+
+#: src/views/widgets/SettingsDialog.qml:400
+#, kde-format
+msgid "Local Storage"
+msgstr "Mahalliy xotira"
+
+#: src/views/widgets/SettingsDialog.qml:401
+#, kde-format
+msgid "Enables support for the HTML 5 local storage feature."
+msgstr "HTML 5 mahalliy xotira imkoniyatini qöllab-quvvatlaşni yoqadi."
+
+#: src/views/widgets/SettingsDialog.qml:414
+#, kde-format
+msgid "WebRTC Public Interfaces Only"
+msgstr "Faqat WebRTC ommaviy interfeyslari"
+
+#: src/views/widgets/SettingsDialog.qml:415
+#, kde-format
+msgid "Limits WebRTC to public IP addresses only. When disabled WebRTC may also use local network IP addresses, but remote hosts can also see your local network IP address."
+msgstr "WebRTC ni faqat ommaviy IP manzillar bilan çeklaydi. Öçirilganda WebRTC mahalliy tarmoq IP manzillaridan ham foydalanişi mumkin, lekin masofaviy xostlar ham mahalliy tarmoq IP manzilingizni körişi mumkin."

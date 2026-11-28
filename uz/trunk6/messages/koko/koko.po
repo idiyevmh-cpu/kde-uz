@@ -1,0 +1,1990 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: koko\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 00:55+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: editor/AnnotationOptionsToolBarContents.qml:60
+#, kde-format
+msgctxt "@label, annotation tool option"
+msgid "Stroke:"
+msgstr "Çiziq (kontur):"
+
+#. i18n uses so it doesn't matter that much
+#. unless someone decides to set the locale for a specific
+#. part of spectacle in the future.
+#: editor/AnnotationOptionsToolBarContents.qml:92
+#, kde-format
+msgctxt "px: pixels"
+msgid "%1px"
+msgid_plural "%1px"
+msgstr[0] "%1px"
+msgstr[1] "%1px"
+
+#: editor/AnnotationOptionsToolBarContents.qml:97
+#, kde-format
+msgctxt "@label, annotation tool option"
+msgid "Stroke Width"
+msgstr "Çiziq qalinligi"
+
+#: editor/AnnotationOptionsToolBarContents.qml:127
+#, kde-format
+msgctxt "@label, annotation tool option"
+msgid "Stroke Color"
+msgstr "Çiziq rangi"
+
+#: editor/AnnotationOptionsToolBarContents.qml:178
+#, kde-format
+msgctxt "@label, annotation tool option"
+msgid "Fill:"
+msgstr "Töldiriş:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:190
+#, kde-format
+msgctxt "@label"
+msgid "Fill Color"
+msgstr "Töldiriş rangi"
+
+#: editor/AnnotationOptionsToolBarContents.qml:243
+#, kde-format
+msgctxt "@label:slider Strength of annotation tool effect"
+msgid "Strength:"
+msgstr "Jadallik:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:261
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "The strength of the effect."
+msgstr "Effektning kuçi (jadalligi)."
+
+#: editor/AnnotationOptionsToolBarContents.qml:286
+#, kde-format
+msgctxt "@label"
+msgid "Font:"
+msgstr "Şrift:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:299
+#, kde-format
+msgctxt "%2 font family, %3 font style name, %1 font point size"
+msgid "%2 %3 %1pt"
+msgid_plural "%2 %3 %1pts"
+msgstr[0] "%2 %3 %1pt"
+msgstr[1] "%2 %3 %1pt"
+
+#: editor/AnnotationOptionsToolBarContents.qml:300
+#, kde-format
+msgctxt "%2 font family %1 font point size"
+msgid "%2 %1pt"
+msgid_plural "%2 %1pts"
+msgstr[0] "%2 %1pt"
+msgstr[1] "%2 %1pt"
+
+#: editor/AnnotationOptionsToolBarContents.qml:345
+#, kde-format
+msgctxt "@label"
+msgid "Font Color"
+msgstr "Şrift rangi"
+
+#: editor/AnnotationOptionsToolBarContents.qml:398
+#, kde-format
+msgctxt "@label, annotation tool option"
+msgid "Number:"
+msgstr "Raqam:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:417
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Number for number annotations"
+msgstr "Raqamli izohlar uçun raqam"
+
+#: editor/AnnotationOptionsToolBarContents.qml:441
+#, kde-format
+msgctxt "@label, annotation tool option"
+msgid "Shadow"
+msgstr "Soya"
+
+#: editor/AnnotationOptionsToolBarContents.qml:481
+#, kde-format
+msgctxt "@label crop area position"
+msgid "Position:"
+msgstr "Joylaşuvi:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:502
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Crop area X position"
+msgstr "Qirqiş maydoni X örni"
+
+#: editor/AnnotationOptionsToolBarContents.qml:518
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Crop area Y position"
+msgstr "Qirqiş maydoni Y örni"
+
+#: editor/AnnotationOptionsToolBarContents.qml:533
+#, kde-format
+msgctxt "@label crop area size"
+msgid "Size:"
+msgstr "Ölçami:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:541
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Crop area width"
+msgstr "Qirqiş maydoni eni"
+
+#: editor/AnnotationOptionsToolBarContents.qml:558
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Crop area height"
+msgstr "Qirqiş maydoni balandligi"
+
+#: editor/AnnotationOptionsToolBarContents.qml:573
+#, kde-format
+msgctxt "@label"
+msgid "Aspect Ratio:"
+msgstr "Tomonlar nisbati:"
+
+#: editor/AnnotationOptionsToolBarContents.qml:604
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "Unlocked"
+msgstr "Qulflanmagan"
+
+#: editor/AnnotationOptionsToolBarContents.qml:605
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "Current Image"
+msgstr "Joriy tasvir"
+
+#: editor/AnnotationOptionsToolBarContents.qml:606
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "Square"
+msgstr "Kvadrat"
+
+#: editor/AnnotationOptionsToolBarContents.qml:607
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "This Screen"
+msgstr "Uşbu ekran"
+
+#: editor/AnnotationOptionsToolBarContents.qml:608
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "16:9"
+msgstr "16:9"
+
+#: editor/AnnotationOptionsToolBarContents.qml:609
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "7:5"
+msgstr "7:5"
+
+#: editor/AnnotationOptionsToolBarContents.qml:610
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "3:2"
+msgstr "3:2"
+
+#: editor/AnnotationOptionsToolBarContents.qml:611
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "4:3"
+msgstr "4:3"
+
+#: editor/AnnotationOptionsToolBarContents.qml:612
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "5:4"
+msgstr "5:4"
+
+#: editor/AnnotationOptionsToolBarContents.qml:613
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "ISO Paper (Landscape)"
+msgstr "ISO qoğoz (Albom)"
+
+#: editor/AnnotationOptionsToolBarContents.qml:614
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "US Letter (Landscape)"
+msgstr "US Letter (Albom)"
+
+#: editor/AnnotationOptionsToolBarContents.qml:615
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "9:16"
+msgstr "9:16"
+
+#: editor/AnnotationOptionsToolBarContents.qml:616
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "5:7"
+msgstr "5:7"
+
+#: editor/AnnotationOptionsToolBarContents.qml:617
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "2:3"
+msgstr "2:3"
+
+#: editor/AnnotationOptionsToolBarContents.qml:618
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "3:4"
+msgstr "3:4"
+
+#: editor/AnnotationOptionsToolBarContents.qml:619
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "4:5"
+msgstr "4:5"
+
+#: editor/AnnotationOptionsToolBarContents.qml:620
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "ISO Paper (Portrait)"
+msgstr "ISO qoğoz (Portret)"
+
+#: editor/AnnotationOptionsToolBarContents.qml:621
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio"
+msgid "US Letter (Portrait)"
+msgstr "US Letter (Portret)"
+
+#: editor/AnnotationOptionsToolBarContents.qml:631
+#, kde-format
+msgctxt "@item:inlistbox aspect ratio placeholder"
+msgid "Width:Height"
+msgstr "Eni:Balandligi"
+
+#: editor/AnnotationOptionsToolBarContents.qml:665
+#, kde-format
+msgctxt "@action reset selection"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: editor/AnnotationOptionsToolBarContents.qml:675
+#, kde-format
+msgctxt "@action accept selection"
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: editor/AnnotationsToolBarContents.qml:92
+#, kde-format
+msgctxt "@action:intoolbar no tool, to allow dragging"
+msgid "None"
+msgstr "Yöq"
+
+#: editor/AnnotationsToolBarContents.qml:99
+#, kde-format
+msgctxt "@action:intoolbar select annotation tool"
+msgid "Select"
+msgstr "Tanlang"
+
+#: editor/AnnotationsToolBarContents.qml:108
+#, kde-format
+msgctxt "@action:intoolbar freehand line tool"
+msgid "Freehand"
+msgstr "Erkin çiziq"
+
+#: editor/AnnotationsToolBarContents.qml:109
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Shift: Snap to straight lines"
+msgstr "Shift: Töğri çiziqlarga yopişiş"
+
+#: editor/AnnotationsToolBarContents.qml:116
+#, kde-format
+msgctxt "@action:intoolbar highlighter line tool"
+msgid "Highlighter"
+msgstr "Marker (Ajratib körsatuvçi)"
+
+#: editor/AnnotationsToolBarContents.qml:125
+#, kde-format
+msgctxt "@action:intoolbar straight line tool"
+msgid "Line"
+msgstr "Qator"
+
+#: editor/AnnotationsToolBarContents.qml:126
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Shift: Snap to 45 degree increments"
+msgstr "Shift: 45 daraja qadamlar bilan yopişiş"
+
+#: editor/AnnotationsToolBarContents.qml:133
+#, kde-format
+msgctxt "@action:intoolbar arrow line tool"
+msgid "Arrow"
+msgstr "Körsatkiç"
+
+#: editor/AnnotationsToolBarContents.qml:142
+#, kde-format
+msgctxt "@action:intoolbar rectangle tool"
+msgid "Rectangle"
+msgstr "Töğri törtburçak"
+
+#: editor/AnnotationsToolBarContents.qml:144
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Shift: Snap to diagonal movements\n"
+"Control: Resize from center"
+msgstr ""
+"Shift: Diagonal harakatlarga yopişiş\nControl: Markazdan ölçamini özgartiriş"
+
+#: editor/AnnotationsToolBarContents.qml:151
+#, kde-format
+msgctxt "@action:intoolbar ellipse tool"
+msgid "Ellipse"
+msgstr "Ellips"
+
+#: editor/AnnotationsToolBarContents.qml:159
+#, kde-format
+msgctxt "@action:intoolbar pixelate tool"
+msgid "Pixelate"
+msgstr "Piksellaştiriş"
+
+#: editor/AnnotationsToolBarContents.qml:167
+#, kde-format
+msgctxt "@action:intoolbar blur tool"
+msgid "Blur"
+msgstr "Xiralaştiriş (Blur)"
+
+#: editor/AnnotationsToolBarContents.qml:175
+#, kde-format
+msgctxt "@action:intoolbar text tool"
+msgid "Text"
+msgstr "Matn"
+
+#: editor/AnnotationsToolBarContents.qml:182
+#, kde-format
+msgctxt "@action:intoolbar number stamp tool"
+msgid "Number"
+msgstr "Son"
+
+#: editor/ConfirmDiscardingChanges.qml:17
+#, kde-format
+msgctxt "@title"
+msgid "Unsaved Changes"
+msgstr "Saqlanmagan özgartirişlar"
+
+#: editor/ConfirmDiscardingChanges.qml:18
+#, kde-kuit-format
+msgctxt "@label"
+msgid ""
+"The image <filename>%1</filename> has been modified. Do you want to save your "
+"changes or discard them?"
+msgstr ""
+"<filename>%1</filename> rasmi özgartirilgan. Özgartirişlarni saqlaysizmi yoki "
+"bekor qilasizmi?"
+
+#: editor/EditorView.qml:42
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Edit <filename>%1</filename>"
+msgstr "<filename>%1</filename> ni tahrirlaş"
+
+#: editor/EditorView.qml:52 editor/EditorView.qml:1052
+#, kde-format
+msgctxt "@label"
+msgid ""
+"Unable to save file. Check if you have the correct permissions to save this fi"
+"le."
+msgstr ""
+"Faylni saqlab bölmadi. Uşbu faylni saqlaş uçun töğri ruxsatlaringiz borligini "
+"tekşiring."
+
+#: editor/EditorView.qml:322
+#, kde-format
+msgctxt "@action:button Resize an image"
+msgid "Resize"
+msgstr "Ölçamini özgartiriş"
+
+#: editor/EditorView.qml:366
+#, kde-format
+msgctxt "@title:group for radio buttons to resize by type"
+msgid "Resize by:"
+msgstr "Ölçamini şunga köra özgartiriş:"
+
+#: editor/EditorView.qml:377
+#, kde-format
+msgctxt "@option:radio resize by pixels"
+msgid "Pixels"
+msgstr "Piksellar"
+
+#: editor/EditorView.qml:384
+#, kde-format
+msgctxt "@option:radio resize by percentage"
+msgid "Percentage"
+msgstr "Foiz"
+
+#: editor/EditorView.qml:395
+#, kde-format
+msgctxt "@info:tooltip resize width spinbox"
+msgid "Width"
+msgstr "Kenglik"
+
+#: editor/EditorView.qml:447
+#, kde-format
+msgctxt "@info:tooltip resize height spinbox"
+msgid "Height"
+msgstr "Balandlik"
+
+#: editor/EditorView.qml:468
+#, kde-format
+msgctxt "@option:check"
+msgid "Keep aspect ratio"
+msgstr "Tomonlar nisbatini saqlab qoliş"
+
+#: editor/EditorView.qml:472
+#, kde-format
+msgctxt "@info"
+msgid "Original file size: %1"
+msgstr "Asl fayl ölçami: %1"
+
+#: editor/EditorView.qml:500
+#, kde-format
+msgctxt "@info"
+msgid "Estimated file size: %1"
+msgstr "Taxminiy fayl ölçami: %1"
+
+#: editor/EditorView.qml:507
+#, kde-format
+msgctxt "@action:button reset size spinboxes"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: editor/EditorView.qml:518
+#, kde-format
+msgctxt "@action:button apply resize to image"
+msgid "Resize"
+msgstr "Ölçamini özgartiriş"
+
+#: editor/EditorView.qml:568
+#, kde-format
+msgctxt "@action:button Rotate an image"
+msgid "Rotate"
+msgstr "Aylantiriş"
+
+#: editor/EditorView.qml:593
+#, kde-format
+msgctxt "@action:button Flip/mirror an image"
+msgid "Flip"
+msgstr "Vertikal aks ettiriş"
+
+#: editor/EditorView.qml:621
+#, kde-format
+msgctxt "@action:button Adjust the colors of an image"
+msgid "Adjust Colors"
+msgstr "Ranglarni sozlaş"
+
+#: editor/EditorView.qml:685
+#, kde-format
+msgctxt "@label:slider"
+msgid "Brightness:"
+msgstr "Yorqinlik:"
+
+#: editor/EditorView.qml:735
+#, kde-format
+msgctxt "@info:tooltip color brightness spinbox"
+msgid "Brightness"
+msgstr "Yorqinlik"
+
+#: editor/EditorView.qml:766
+#, kde-format
+msgctxt "@label:slider"
+msgid "Contrast:"
+msgstr "Kontrast:"
+
+#: editor/EditorView.qml:814
+#, kde-format
+msgctxt "@info:tooltip color contrast spinbox"
+msgid "Contrast"
+msgstr "Kontrast"
+
+#: editor/EditorView.qml:835
+#, kde-format
+msgctxt "@label:slider"
+msgid "Gamma:"
+msgstr "Gamma:"
+
+#: editor/EditorView.qml:887
+#, kde-format
+msgctxt "@info:tooltip color gamma spinbox"
+msgid "Gamma"
+msgstr "Gamma-funksiya"
+
+#: editor/EditorView.qml:913
+#, kde-format
+msgctxt "@action:button reset color adjustment controls"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: editor/EditorView.qml:920
+#, kde-format
+msgctxt "@action:button apply color adjustment to image"
+msgid "Apply"
+msgstr "Qöllaş"
+
+#: editor/EditorView.qml:950
+#, kde-format
+msgctxt "@action:button"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: editor/EditorView.qml:958
+#, kde-format
+msgctxt "@action:button"
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: editor/EditorView.qml:972
+#, kde-format
+msgctxt "@action:button Save image modification"
+msgid "Save"
+msgstr "Saqlaş"
+
+#: editor/EditorView.qml:980
+#, kde-format
+msgctxt "@action:button Save As image modification"
+msgid "Save As"
+msgstr "Boşqaça saqlaş"
+
+#: editor/EditorView.qml:1110
+#, kde-format
+msgctxt "@label"
+msgid "Zoom:"
+msgstr "Kattalaştiriş (Zoom):"
+
+#: editor/EditorView.qml:1125
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Image Zoom"
+msgstr "Tasvir massştabi"
+
+#: editor/ImageView.qml:197
+#, kde-format
+msgctxt "@info crop tool explanation"
+msgid ""
+"Click and drag to make a selection.\n"
+"Double click the selection to accept and crop.\n"
+"Right click to clear the selection."
+msgstr ""
+"Tanlaş uçun bosing va suring.\nTasdiqlaş va qirqiş uçun tanlovga ikki marta bo"
+"sing.\nTanlovni tozaş uçun öng tugmani bosing."
+
+#: exiv2extractor.cpp:71 qml/PlacesPage.qml:22
+#, kde-format
+msgctxt "@title:group"
+msgid "General"
+msgstr "Umumiy"
+
+#: exiv2extractor.cpp:73
+#, kde-format
+msgctxt "@title:group"
+msgid "EXIF"
+msgstr "EXIF"
+
+#: exiv2extractor.cpp:75
+#, kde-format
+msgctxt "@title:group"
+msgid "IPTC"
+msgstr "IPTC"
+
+#: exiv2extractor.cpp:77
+#, kde-format
+msgctxt "@title:group"
+msgid "XMPP"
+msgstr "XMPP"
+
+#: exiv2extractor.cpp:385
+#, kde-format
+msgctxt "@item:intable"
+msgid "Location"
+msgstr "Joylaşuv"
+
+#: exiv2extractor.cpp:521
+#, kde-format
+msgctxt ""
+"@item:intable %1 is the image width, %2 is the image height, %3 is the number "
+"of megapixels in the image"
+msgid "%1 × %2 (%3 MP)"
+msgstr "%1 × %2 (%3 MP)"
+
+#: exiv2extractor.cpp:527
+#, kde-format
+msgctxt "@item:intable %1 is the image width, %2 is the image height"
+msgid "%1 × %2"
+msgstr "%1 × %2"
+
+#: exiv2extractor.cpp:531
+#, kde-format
+msgctxt "@item:intable Image file name"
+msgid "Name"
+msgstr "Nomi"
+
+#: exiv2extractor.cpp:532
+#, kde-format
+msgctxt "@item:intable"
+msgid "File Size"
+msgstr "Fayl hajmi"
+
+#: exiv2extractor.cpp:535
+#, kde-format
+msgctxt "@item:intable"
+msgid "Date Created"
+msgstr "Yaratilgan sana"
+
+#: exiv2extractor.cpp:537
+#, kde-format
+msgctxt "@item:intable"
+msgid "Date Modified"
+msgstr "Özgartirilgan sana"
+
+#: exiv2extractor.cpp:538
+#, kde-format
+msgctxt "@item:intable"
+msgid "Date Accessed"
+msgstr "Kirilgan sana"
+
+#: exiv2extractor.cpp:539
+#, kde-format
+msgctxt "@item:intable"
+msgid "Path"
+msgstr "Qöyiş"
+
+#: exiv2extractor.cpp:540
+#, kde-format
+msgctxt "@item:intable"
+msgid "Image Size"
+msgstr "Tasvir ölçami"
+
+#: exiv2extractor.cpp:541
+#, kde-format
+msgctxt "@item:intable"
+msgid "File Type"
+msgstr "Fayl turi"
+
+#: exiv2extractor.cpp:552
+#, kde-format
+msgctxt "@item:intable"
+msgid "Comment"
+msgstr "Izoh"
+
+#: main.cpp:66
+#, kde-kuit-format
+msgctxt "@title"
+msgid "<application>Koko</application>"
+msgstr "<application>Koko</application>"
+
+#: main.cpp:68
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Koko is an image viewer for your image collection."
+msgstr "Koko — bu rasmlar töplamingiz uçun rasm köruvçi."
+
+#: main.cpp:70
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "(c) 2013-%1 KDE Contributors"
+msgstr "(c) 2013-%1 KDE hissa qöşuvçilari"
+
+#: main.cpp:77
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Vishesh Handa"
+msgstr "Vishesh Handa"
+
+#: main.cpp:77 main.cpp:79 main.cpp:81 main.cpp:83 main.cpp:86 main.cpp:91
+#: main.cpp:93
+#, kde-format, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: main.cpp:79
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Atul Sharma"
+msgstr "Atul Sharma"
+
+#: main.cpp:81
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: main.cpp:83
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Nicolas Fella"
+msgstr "Nicolas Fella"
+
+#: main.cpp:85
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:91
+#, kde-kuit-format
+msgctxt "@info:credit"
+msgid "Mikel Johnson"
+msgstr "Mikel Johnson"
+
+#: main.cpp:93
+#, kde-format
+msgctxt "@info:credit"
+msgid "Oliver Beard"
+msgstr "Oliver Beard"
+
+#: main.cpp:101
+#, kde-format
+msgid "Reset the database"
+msgstr "Maʼlumotlar bazasini tiklaş"
+
+#: main.cpp:102
+#, kde-format
+msgid "path of image you want to open"
+msgstr "oçmoqçi bölgan rasmingiz yöli"
+
+#: models/galleryallimagesmodel.cpp:23
+#, kde-format
+msgctxt "@title"
+msgid "All media"
+msgstr "Barça media"
+
+#: models/galleryfavoritesmodel.cpp:23
+#, kde-format
+msgctxt "@title"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: models/galleryfoldermodel.cpp:64
+#, kde-format
+msgid "Root"
+msgstr "Root (Maʼmur)"
+
+#: models/galleryfoldermodel.cpp:68
+#, kde-format
+msgid "Home"
+msgstr "Home"
+
+#: models/galleryfoldermodel.cpp:73
+#, kde-format
+msgid "Trash"
+msgstr "Çiqindi qutisi"
+
+#: models/galleryfoldermodel.cpp:77
+#, kde-format
+msgid "Network"
+msgstr "Tarmoq"
+
+#: models/gallerylocationmodel.cpp:56 models/gallerylocationmodel.cpp:191
+#, kde-format
+msgid "Countries"
+msgstr "Mamlakatlar"
+
+#: models/gallerylocationmodel.cpp:58 models/gallerylocationmodel.cpp:192
+#, kde-format
+msgid "States"
+msgstr "Viloyatlar"
+
+#: models/gallerylocationmodel.cpp:60 models/gallerylocationmodel.cpp:193
+#, kde-format
+msgid "Cities"
+msgstr "Şaharlar"
+
+#: models/gallerylocationmodel.cpp:74 qml/PlacesPage.qml:93
+#: qml/Sidebar.qml:256
+#, kde-format
+msgid "Locations"
+msgstr "Joylaşuvlar"
+
+#: models/galleryopenmodel.cpp:134
+#, kde-format
+msgctxt "@title"
+msgid "Selected Files"
+msgstr "Tanlangan fayllar"
+
+#: models/gallerytagsmodel.cpp:37 qml/PlacesPage.qml:155 qml/Sidebar.qml:297
+#, kde-format
+msgid "Tags"
+msgstr "Teglar"
+
+#: models/gallerytimemodel.cpp:58 models/gallerytimemodel.cpp:195
+#, kde-format
+msgid "Years"
+msgstr "Yillar"
+
+#: models/gallerytimemodel.cpp:60 models/gallerytimemodel.cpp:196
+#, kde-format
+msgid "Months"
+msgstr "Oylar"
+
+#: models/gallerytimemodel.cpp:62 models/gallerytimemodel.cpp:197
+#, kde-format
+msgid "Weeks"
+msgstr "Hafta"
+
+#: models/gallerytimemodel.cpp:64 models/gallerytimemodel.cpp:198
+#, kde-format
+msgid "Days"
+msgstr "Kunlar"
+
+#: models/gallerytimemodel.cpp:78
+#, kde-format
+msgid "Times"
+msgstr "Vaqtlar"
+
+#: navigationactions.cpp:24
+#, kde-format
+msgctxt "Navigation buttons actions group"
+msgid "Navigation"
+msgstr "Navigatsiya"
+
+#: navigationactions.cpp:52
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures"
+msgstr "Rasmlarga ötiş"
+
+#: navigationactions.cpp:57
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to videos"
+msgstr "Videolarga ötiş"
+
+#: navigationactions.cpp:59
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to all media"
+msgstr "Barça mediaga ötiş"
+
+#: navigationactions.cpp:60
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to favorites"
+msgstr "Sevimlilarga ötiş"
+
+#: navigationactions.cpp:64
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to the trash"
+msgstr "Çiqitga ötiş"
+
+#: navigationactions.cpp:69
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to the remote folders"
+msgstr "Masofaviy jildlarga ötiş"
+
+#: navigationactions.cpp:74
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures grouped by country"
+msgstr "Mamlakat böyça guruhlangan rasmlarga ötiş"
+
+#: navigationactions.cpp:79
+#, kde-format
+msgctxt "@action:button Navigation button, state as in country subdivision"
+msgid "Navigate to pictures grouped by state"
+msgstr "Viloyat böyça guruhlangan rasmlarga ötiş"
+
+#: navigationactions.cpp:84
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures grouped by cities"
+msgstr "Şaharlar böyça guruhlangan rasmlarga ötiş"
+
+#: navigationactions.cpp:89
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures grouped by year"
+msgstr "Yil böyça guruhlangan rasmlarga ötiş"
+
+#: navigationactions.cpp:94
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures grouped by month"
+msgstr "Oy böyça guruhlangan rasmlarga ötiş"
+
+#: navigationactions.cpp:99
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures grouped by week"
+msgstr "Hafta böyça guruhlangan rasmlarga ötiş"
+
+#: navigationactions.cpp:104
+#, kde-format
+msgctxt "@action:button Navigation button"
+msgid "Navigate to pictures grouped by day"
+msgstr "Kun böyça guruhlangan rasmlarga ötiş"
+
+#: notificationmanager.cpp:16
+#, kde-format
+msgid "Sharing failed"
+msgstr "Ulaşiş muvaffaqiyatsiz tugadi"
+
+#: notificationmanager.cpp:22
+#, kde-format
+msgid "Shared url for image is <a href='%1'>%1</a>"
+msgstr "Tasvir uçun ulaşilgan URL manzil: <a href='%1'>%1</a>"
+
+#: qml/ActionCollection.qml:20
+#, kde-format
+msgctxt "Actions category"
+msgid "Gallery"
+msgstr "Galereya"
+
+#: qml/ActionCollection.qml:24
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Select all media"
+msgstr "Barça mediani tanlaş"
+
+#: qml/ActionCollection.qml:29
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Deselect all media"
+msgstr "Barça mediadan tanlovni olib taşlaş"
+
+#: qml/ActionCollection.qml:34
+#, kde-format
+msgctxt "@action:button"
+msgid "Invert Selection"
+msgstr "Tanlovni teskari qiliş"
+
+#: qml/ActionCollection.qml:35
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Invert the selected media"
+msgstr "Tanlangan mediani teskari aylantiriş"
+
+#: qml/ActionCollection.qml:41
+#, kde-format
+msgctxt "Actions category"
+msgid "Media View"
+msgstr "Media körinişi"
+
+#: qml/ActionCollection.qml:46
+#, kde-format
+msgctxt "@action:intoolbar Edit an image"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: qml/ActionCollection.qml:47
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Edit this image"
+msgstr "Uşbu rasmni tahrirlaş"
+
+#: qml/ActionCollection.qml:53
+#, kde-format
+msgctxt "@action:intoolbar Share an image/video"
+msgid "Share"
+msgstr "Ulaşiş"
+
+#: qml/ActionCollection.qml:58
+#, kde-format
+msgctxt "@action:intoolbar Show information about an image/video"
+msgid "Info"
+msgstr "Maʼlumot"
+
+#: qml/ActionCollection.qml:65
+#, kde-format
+msgctxt "@action:intoolbar Start a slideshow"
+msgid "Slideshow"
+msgstr "Slayd-şou"
+
+#: qml/ActionCollection.qml:67
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Start slideshow"
+msgstr "Slayd-şouni boşlaş"
+
+#: qml/ActionCollection.qml:71
+#, kde-format
+msgctxt "@action:intoolbar Toggle visibility of toolbars and other UI elements"
+msgid "Show Controls"
+msgstr "Boşqaruv elementlarini körsatiş"
+
+#: qml/ActionCollection.qml:76
+#, kde-format
+msgctxt "@action:intoolbar Toggle visibility of toolbar"
+msgid "Show Thumbnail Toolbar"
+msgstr "Eskizlar panelini körsatiş"
+
+#: qml/ActionCollection.qml:77
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the thumbnail toolbar"
+msgstr "Eskizlar panelini körsatiş"
+
+#: qml/ActionCollection.qml:78
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Hide the thumbnail toolbar"
+msgstr "Eskizlar panelini yaşiriş"
+
+#: qml/ActionCollection.qml:89
+#, kde-format
+msgctxt "@action:button Play or pause video"
+msgid "Play/Pause Video"
+msgstr "Videoni ijro etiş/töxtatiş"
+
+#: qml/ActionCollection.qml:95
+#, kde-format
+msgctxt "@action:button"
+msgid "Previous image"
+msgstr "Oldingi rasm"
+
+#: qml/ActionCollection.qml:96
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the previous image"
+msgstr "Oldingi rasmni körsatiş"
+
+#: qml/ActionCollection.qml:102
+#, kde-format
+msgctxt "@action:button"
+msgid "Next image"
+msgstr "Keyingi rasm"
+
+#: qml/ActionCollection.qml:103
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show the next image"
+msgstr "Keyingi rasmni körsatiş"
+
+#: qml/ActionCollection.qml:110
+#, kde-format
+msgctxt "Actions category"
+msgid "File"
+msgstr "Fayl"
+
+#: qml/ActionCollection.qml:115
+#, kde-format
+msgctxt "@action:intoolbar Favorite an image/video"
+msgid "Favorite"
+msgstr "Sevimli"
+
+#: qml/ActionCollection.qml:124
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Open Containing Folder"
+msgstr "Saqlovçi jildni oçiş"
+
+#: qml/ActionCollection.qml:129
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Open With…"
+msgstr "&Bilan oçiş…"
+
+#: qml/ActionCollection.qml:140
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy Location"
+msgstr "Manzilni nusxalaş"
+
+#: qml/ActionCollection.qml:160
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Properties"
+msgstr "&Xossalari"
+
+#: qml/ActionCollection.qml:168
+#, kde-format
+msgctxt "Actions category"
+msgid "Edit mode actions"
+msgstr "Tahrirlaş rejimi amallari"
+
+#: qml/ActionCollection.qml:172
+#, kde-format
+msgctxt "@action:intoolbar crop image tool"
+msgid "Crop"
+msgstr "Qirqiş"
+
+#: qml/ActionCollection.qml:178
+#, kde-format
+msgctxt "@action:button Rotate an image to the left"
+msgid "Rotate Left"
+msgstr "Çapga buriş"
+
+#: qml/ActionCollection.qml:184
+#, kde-format
+msgctxt "@action:button Rotate an image to the right"
+msgid "Rotate Right"
+msgstr "Öngga buriş"
+
+#: qml/ActionCollection.qml:190
+#, kde-format
+msgctxt "@action:button Flip/mirror an image horizontally"
+msgid "Flip Horizontally"
+msgstr "Gorizontal ağdariş"
+
+#: qml/ActionCollection.qml:196
+#, kde-format
+msgctxt "@action:button Flip/mirror an image vertically"
+msgid "Flip Vertically"
+msgstr "Vertikal ağdariş"
+
+#: qml/BottomNavBar.qml:50 qml/PlacesPage.qml:27 qml/Sidebar.qml:207
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Pictures"
+msgstr "Rasmlar"
+
+#: qml/BottomNavBar.qml:57 qml/PlacesPage.qml:35 qml/Sidebar.qml:212
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Videos"
+msgstr "Videolar"
+
+#: qml/BottomNavBar.qml:65 qml/PlacesPage.qml:44 qml/Sidebar.qml:233
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Favorites"
+msgstr "Saralanganlar"
+
+#: qml/BottomNavBar.qml:71 qml/Sidebar.qml:64
+#, kde-format
+msgid "Places"
+msgstr "Joylar"
+
+#: qml/gallery/GalleryDelegate.qml:155
+#, kde-format
+msgid "1 item"
+msgid_plural "%1 items"
+msgstr[0] "1 ta element"
+msgstr[1] "%1 ta element"
+
+#: qml/gallery/GalleryPage.qml:181 qml/mediaview/MediaViewPage.qml:75
+#, kde-format
+msgctxt "@info"
+msgid "%1 item moved to trash"
+msgid_plural "%1 items moved to trash"
+msgstr[0] "%1 ta element çiqitga taşlandi"
+msgstr[1] "%1 ta element çiqitga taşlandi"
+
+#: qml/gallery/GalleryPage.qml:183
+#, kde-format
+msgctxt "@action:button Undo moving items to trash"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: qml/gallery/GalleryPage.qml:196
+#, kde-format
+msgctxt "@action:button Restore the selected media from the trash"
+msgid "Restore"
+msgstr "Qayta tiklaş"
+
+#: qml/gallery/GalleryPage.qml:197
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Restore the selected media to their former locations"
+msgstr "Tanlangan mediani avvalgi joylariga qaytariş"
+
+#: qml/gallery/GalleryPage.qml:216
+#, kde-format
+msgctxt "@action:button %1 is the selected sort order, e.g. Name"
+msgid "Sort: %1"
+msgstr "Saralaş: %1"
+
+#: qml/gallery/GalleryPage.qml:222
+#, kde-format
+msgctxt "@action:inmenu An order to sort media items"
+msgid "Name"
+msgstr "Nomi"
+
+#: qml/gallery/GalleryPage.qml:229
+#, kde-format
+msgctxt "@action:inmenu An order to sort media items"
+msgid "Size"
+msgstr "Ölçami"
+
+#: qml/gallery/GalleryPage.qml:236
+#, kde-format
+msgctxt "@action:inmenu An order to sort media items"
+msgid "Modified"
+msgstr "Özgargan:"
+
+#: qml/gallery/GalleryPage.qml:237
+#, kde-format
+msgctxt "@info:tooltip An order to sort media items"
+msgid "Date Modified"
+msgstr "Özgartirilgan sana"
+
+#: qml/gallery/GalleryPage.qml:244
+#, kde-format
+msgctxt "@action:inmenu An order to sort media items"
+msgid "Created"
+msgstr "Yaratilgan"
+
+#: qml/gallery/GalleryPage.qml:245
+#, kde-format
+msgctxt "@info:tooltip An order to sort media items"
+msgid "Date Created"
+msgstr "Yaratilgan sana"
+
+#: qml/gallery/GalleryPage.qml:252
+#, kde-format
+msgctxt "@action:inmenu An order to sort media items"
+msgid "Accessed"
+msgstr "Kirilgan vaqti"
+
+#: qml/gallery/GalleryPage.qml:253
+#, kde-format
+msgctxt "@info:tooltip An order to sort media items"
+msgid "Date Accessed"
+msgstr "Kirilgan sana"
+
+#: qml/gallery/GalleryPage.qml:266
+#, kde-format
+msgctxt "@action:inmenu Sort media items in ascending order"
+msgid "Ascending"
+msgstr "Ösiş tartibida"
+
+#: qml/gallery/GalleryPage.qml:268
+#, kde-format
+msgctxt "@action:inmenu Sort media items by name in ascending order"
+msgid "A-Z"
+msgstr "A-Z"
+
+#: qml/gallery/GalleryPage.qml:270
+#, kde-format
+msgctxt "@action:inmenu Sort media items by size in ascending order"
+msgid "Smallest First"
+msgstr "Avval kiçiklari"
+
+#: qml/gallery/GalleryPage.qml:274
+#, kde-format
+msgctxt "@action:inmenu Sort media items by date in ascending order"
+msgid "Oldest First"
+msgstr "Avval eskilari"
+
+#: qml/gallery/GalleryPage.qml:277
+#, kde-format
+msgctxt "@info:tooltip Sort media items in ascending order"
+msgid "Ascending"
+msgstr "Ösiş tartibida"
+
+#: qml/gallery/GalleryPage.qml:288
+#, kde-format
+msgctxt "@action:inmenu Sort media items in descending order"
+msgid "Descending"
+msgstr "Kamayiş tartibida"
+
+#: qml/gallery/GalleryPage.qml:290
+#, kde-format
+msgctxt "@action:inmenu Sort media items by name in descending order"
+msgid "Z-A"
+msgstr "Z-A"
+
+#: qml/gallery/GalleryPage.qml:292
+#, kde-format
+msgctxt "@action:inmenu Sort media items by size in descending order"
+msgid "Largest First"
+msgstr "Avval kattalari"
+
+#: qml/gallery/GalleryPage.qml:296
+#, kde-format
+msgctxt "@action:inmenu Sort media items by date in descending order"
+msgid "Newest First"
+msgstr "Avval yangilari"
+
+#: qml/gallery/GalleryPage.qml:299
+#, kde-format
+msgctxt "@info:tooltip Sort media items in descending order"
+msgid "Descending"
+msgstr "Kamayiş tartibida"
+
+#: qml/gallery/GalleryPage.qml:318
+#, kde-format
+msgctxt "@action:button Bookmark the current folder"
+msgid "Bookmark Folder"
+msgstr "Jildni xatçöplarga qöşiş"
+
+#: qml/gallery/GalleryPage.qml:319
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Bookmark the current folder"
+msgstr "Joriy jildni xatçöplarga qöşiş"
+
+#: qml/gallery/GalleryPage.qml:358 qml/mediaview/MediaViewPage.qml:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Remove from favorites"
+msgstr "Sevimlilardan olib taşlaş"
+
+#: qml/gallery/GalleryPage.qml:358 qml/mediaview/MediaViewPage.qml:129
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Add to favorites"
+msgstr "Sevimlilarga qöşiş"
+
+#: qml/gallery/GalleryPage.qml:373
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Share the selected media"
+msgstr "Tanlangan mediani ulaşiş"
+
+#: qml/gallery/GalleryPage.qml:931
+#, kde-format
+msgid "%1 item"
+msgid_plural "%1 items"
+msgstr[0] "%1 ta element"
+msgstr[1] "%1 ta element"
+
+#: qml/gallery/GalleryPage.qml:969
+#, kde-format
+msgid "No media found"
+msgstr "Media topilmadi"
+
+#: qml/gallery/GalleryPage.qml:993
+#, kde-format
+msgctxt "@info:status"
+msgid "%1 item selected"
+msgid_plural "%1 items selected"
+msgstr[0] "%1 ta band tanlandi"
+msgstr[1] "%1 ta band tanlandi"
+
+#: qml/gallery/GalleryPage.qml:998
+#, kde-format
+msgctxt "@info:status"
+msgid "%1 item"
+msgid_plural "%1 items"
+msgstr[0] "%1 ta element"
+msgstr[1] "%1 ta element"
+
+#: qml/gallery/NavigatorComponent.qml:53
+#, kde-format
+msgctxt "@action:button"
+msgid "Back"
+msgstr "Orqaga"
+
+#: qml/gallery/NavigatorComponent.qml:68
+#, kde-format
+msgctxt "@action:button"
+msgid "Forward"
+msgstr "Oldinga"
+
+#: qml/Main.qml:83
+#, kde-format
+msgctxt "@title"
+msgid "Places"
+msgstr "Joylar"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:197
+#, kde-format
+msgid "Seek slider"
+msgstr "Ötkaziş slayderi"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:248
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:271
+#, kde-format
+msgid "Skip backward 1 second"
+msgid_plural "Skip backward %1 seconds"
+msgstr[0] "1 soniya orqaga ötkaziş"
+msgstr[1] "%1 soniya orqaga ötkaziş"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:259
+#, kde-format
+msgid "Pause playback"
+msgstr "Ijroni vaqtinça töxtatiş"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:259
+#, kde-format
+msgid "Continue playback"
+msgstr "Ijroni davom ettiriş"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:281
+#, kde-format
+msgid "Mute audio"
+msgstr "Audioni öçiriş"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:301
+#, kde-format
+msgid "Volume slider"
+msgstr "Ovoz balandligi slayderi"
+
+#: qml/mediaview/imagedelegate/VideoPlayer.qml:322
+#, kde-format
+msgid "Repeat current video"
+msgstr "Joriy videoni takrorlaş"
+
+#: qml/mediaview/InfoDrawer.qml:36
+#, kde-format
+msgid "Metadata"
+msgstr "Metamaʼlumotlar"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:42
+#, kde-format
+msgid "Set rating to %1"
+msgstr "Reytingni %1 qilib belgilaş"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:96
+#, kde-format
+msgctxt "@label %1 is a translated title e.g. 'Date Created'"
+msgid "%1:"
+msgstr "%1:"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:109
+#, kde-format
+msgctxt "@label"
+msgid "Rating:"
+msgstr "Baho:"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:136
+#, kde-format
+msgid "Current rating %1"
+msgstr "Joriy reyting %1"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:226
+#, kde-format
+msgctxt "@label"
+msgid "Comment:"
+msgstr "Izoh:"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:247
+#, kde-format
+msgctxt "@label"
+msgid "Tags:"
+msgstr "Teglar:"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:288
+#, kde-format
+msgctxt "@action open tag dialog"
+msgid "Add…"
+msgstr "Qöşiş…"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:304
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search for tags or write a new tag…"
+msgstr "Teglarni qidiring yoki yangi teg yozing…"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:305
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "No tag found."
+msgstr "Teg topilmadi."
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:330
+#, kde-format
+msgctxt "@title:group"
+msgid "Create New Tag"
+msgstr "Yangi teg yaratiş"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:330
+#, kde-format
+msgctxt "@title:group"
+msgid "Existing Tags"
+msgstr "Mavjud teglar"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:366
+#, kde-format
+msgctxt "@action close tag dialog"
+msgid "Close"
+msgstr "Yopiş"
+
+#: qml/mediaview/InfoDrawerSidebarBase.qml:413
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose What's Shown"
+msgstr "Nima körsatilişini tanlang"
+
+#: qml/mediaview/MediaMetadataPage.qml:16
+#, kde-format
+msgctxt "@title"
+msgid "Configure Metadata Display"
+msgstr "Metamaʼlumotlarni körsatişni sozlaş"
+
+#: qml/mediaview/MediaMetadataPage.qml:32
+#, kde-format
+msgctxt "@label Placeholder for missing metadata"
+msgid "—"
+msgstr "—"
+
+#: qml/mediaview/MediaViewPage.qml:77
+#, kde-format
+msgctxt "Undo moving items to trash"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: qml/mediaview/MediaViewPage.qml:108
+#, kde-format
+msgctxt "@info"
+msgid "%1 of %2"
+msgstr "%2 tadan %1"
+
+#: qml/mediaview/MediaViewPage.qml:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Share this video"
+msgstr "Uşbu videoni ulaşiş"
+
+#: qml/mediaview/MediaViewPage.qml:172
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Share this image"
+msgstr "Uşbu rasmni ulaşiş"
+
+#: qml/mediaview/MediaViewPage.qml:194
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "See information about this video"
+msgstr "Uşbu video haqida maʼlumotni köriş"
+
+#: qml/mediaview/MediaViewPage.qml:196
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "See information about this image"
+msgstr "Uşbu rasm haqida maʼlumotni köriş"
+
+#: qml/mediaview/MediaViewPage.qml:213
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Actions"
+msgstr "Amallar"
+
+#: qml/mediaview/MediaViewPage.qml:364
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Enter immersive viewing mode"
+msgstr "Töliq ekranli köriş rejimiga kiriş"
+
+#: qml/mediaview/MediaViewPage.qml:365
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Exit immersive viewing mode"
+msgstr "Töliq ekranli köriş rejimidan çiqiş"
+
+#: qml/mediaview/MediaViewPage.qml:931
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "25%"
+msgstr "25%"
+
+#: qml/mediaview/MediaViewPage.qml:932
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "50%"
+msgstr "50%"
+
+#: qml/mediaview/MediaViewPage.qml:933
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "75%"
+msgstr "75%"
+
+#: qml/mediaview/MediaViewPage.qml:934
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "100%"
+msgstr "100%"
+
+#: qml/mediaview/MediaViewPage.qml:935
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "150%"
+msgstr "150%"
+
+#: qml/mediaview/MediaViewPage.qml:936
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "200%"
+msgstr "200%"
+
+#: qml/mediaview/MediaViewPage.qml:937
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "300%"
+msgstr "300%"
+
+#: qml/mediaview/MediaViewPage.qml:938
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "400%"
+msgstr "400%"
+
+#: qml/mediaview/MediaViewPage.qml:939
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "600%"
+msgstr "600%"
+
+#: qml/mediaview/MediaViewPage.qml:940
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "800%"
+msgstr "800%"
+
+#: qml/mediaview/MediaViewPage.qml:992
+#, kde-format
+msgctxt "@item:inlistbox zoom percent"
+msgid "%1%"
+msgstr "%1%"
+
+#: qml/mediaview/MediaViewPage.qml:1008
+#, kde-format
+msgctxt "@action"
+msgid "Zoom Out"
+msgstr "Kiçraytiriş"
+
+#: qml/mediaview/MediaViewPage.qml:1017
+#, kde-format
+msgctxt "@action"
+msgid "Zoom In"
+msgstr "Kattalaştiriş"
+
+#: qml/mediaview/MediaViewPage.qml:1027
+#, kde-format
+msgctxt "@action:button Fit the whole image within the view"
+msgid "Fit"
+msgstr "Moslaştiriş"
+
+#: qml/mediaview/MediaViewPage.qml:1034
+#, kde-format
+msgctxt "@action:button Fill the view with the image, cropping it if necessary"
+msgid "Fill"
+msgstr "Töldiriş"
+
+#: qml/mediaview/MediaViewPage.qml:1276 qml/Settings/GeneralConfigPage.qml:255
+#, kde-format
+msgctxt "@label:spinbox Slideshow image changing interval"
+msgid "Slideshow interval:"
+msgstr "Slayd-şou oraliği:"
+
+#: qml/mediaview/MediaViewPage.qml:1293 qml/Settings/GeneralConfigPage.qml:266
+#, kde-format
+msgctxt "Slideshow image changing interval"
+msgid "1 second"
+msgid_plural "%1 seconds"
+msgstr[0] "1 soniya"
+msgstr[1] "%1 soniya"
+
+#: qml/mediaview/MediaViewPage.qml:1348 qml/mediaview/MediaViewPage.qml:1446
+#, kde-format
+msgctxt "@option:check"
+msgid "Loop"
+msgstr "Takrorlaş (sikl)"
+
+#: qml/mediaview/MediaViewPage.qml:1357 qml/mediaview/MediaViewPage.qml:1455
+#: qml/Settings/GeneralConfigPage.qml:243
+#, kde-format
+msgctxt "@option:check"
+msgid "Randomize"
+msgstr "Tasodifiy tanlaş"
+
+#: qml/mediaview/MediaViewPage.qml:1369
+#, kde-format
+msgid "Stop Slideshow"
+msgstr "Slayd-şouni töxtatiş"
+
+#: qml/mediaview/MediaViewPage.qml:1380
+#, kde-format
+msgid "Show All Controls"
+msgstr "Barça boşqaruvlarni körsatiş"
+
+#: qml/mediaview/MediaViewPage.qml:1409
+#, kde-format
+msgctxt "@action: button"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: qml/mediaview/MediaViewPage.qml:1409
+#, kde-format
+msgctxt "@action: button"
+msgid "Start"
+msgstr "Işga tuşiriş"
+
+#: qml/mediaview/MediaViewPage.qml:1428
+#, kde-format
+msgctxt "@label:Slideshow image changing interval"
+msgid "Interval:"
+msgstr "Interval:"
+
+#: qml/mediaview/MediaViewPage.qml:1441
+#, kde-format
+msgid "seconds"
+msgstr "soniya"
+
+#: qml/mediaview/TagInput.qml:66
+#, kde-format
+msgid "Add new tag…"
+msgstr "Yangi teg qöşiş…"
+
+#: qml/PlacesPage.qml:53 qml/Sidebar.qml:225
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Trash"
+msgstr "Çiqindi qutisi"
+
+#: qml/PlacesPage.qml:61 qml/Sidebar.qml:219
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: qml/PlacesPage.qml:70 qml/Sidebar.qml:244
+#, kde-format
+msgctxt "@title:group"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: qml/PlacesPage.qml:98 qml/Sidebar.qml:259
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Countries"
+msgstr "Mamlakatlar"
+
+#: qml/PlacesPage.qml:105 qml/Sidebar.qml:264
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "States"
+msgstr "Viloyatlar"
+
+#: qml/PlacesPage.qml:112 qml/Sidebar.qml:269
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Cities"
+msgstr "Şaharlar"
+
+#: qml/PlacesPage.qml:120 qml/Sidebar.qml:274
+#, kde-format
+msgid "Time"
+msgstr "Vaqt"
+
+#: qml/PlacesPage.qml:125 qml/Sidebar.qml:277
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Years"
+msgstr "Yillar"
+
+#: qml/PlacesPage.qml:132 qml/Sidebar.qml:282
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Months"
+msgstr "Oylar"
+
+#: qml/PlacesPage.qml:139 qml/Sidebar.qml:287
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Weeks"
+msgstr "Hafta"
+
+#: qml/PlacesPage.qml:146 qml/Sidebar.qml:292
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "Days"
+msgstr "Kunlar"
+
+#: qml/Settings/ColorScheme.qml:15
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Color scheme:"
+msgstr "Rang sxemasi:"
+
+#: qml/Settings/GeneralConfigPage.qml:17
+#, kde-format
+msgctxt "@label:slider"
+msgid "Thumbnail size:"
+msgstr "Eskiz ölçami:"
+
+#: qml/Settings/GeneralConfigPage.qml:37
+#, kde-format
+msgctxt "@info:tooltip, %1 is a size in pixels"
+msgid "%1 px"
+msgstr "%1 px"
+
+#: qml/Settings/GeneralConfigPage.qml:48
+#, kde-format
+msgctxt "@title:group"
+msgid "File types"
+msgstr "Fayl turlari"
+
+#: qml/Settings/GeneralConfigPage.qml:56
+#, kde-format
+msgctxt "@option:check"
+msgid "Images and videos"
+msgstr "Rasmlar va videolar"
+
+#: qml/Settings/GeneralConfigPage.qml:69
+#, kde-format
+msgctxt "@option:check"
+msgid "Images only"
+msgstr "Faqat rasmlar"
+
+#: qml/Settings/GeneralConfigPage.qml:82
+#, kde-format
+msgctxt "@title:group"
+msgid "Gallery Sorting"
+msgstr "Galereyani saralaş"
+
+#: qml/Settings/GeneralConfigPage.qml:90
+#, kde-format
+msgctxt "@option:radio As in, sorting mode"
+msgid "Natural sorting"
+msgstr "Tabiiy saralaş"
+
+#: qml/Settings/GeneralConfigPage.qml:103
+#, kde-format
+msgctxt "@option:radio As in, sorting mode"
+msgid "Alphabetical (case insensitive)"
+msgstr "Alifbo böyça (registrni hisobga olmasdan)"
+
+#: qml/Settings/GeneralConfigPage.qml:116
+#, kde-format
+msgctxt "@option:radio As in, sorting mode"
+msgid "Alphabetical (case sensitive)"
+msgstr "Alifbo böyça (registrni hisobga olgan holda)"
+
+#: qml/Settings/GeneralConfigPage.qml:129
+#, kde-format
+msgctxt "@title:group"
+msgid "Image Background"
+msgstr "Rasm foni"
+
+#: qml/Settings/GeneralConfigPage.qml:137
+#, kde-format
+msgctxt "@option:radio As in, background color"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: qml/Settings/GeneralConfigPage.qml:150
+#, kde-format
+msgctxt "@option:radio As in, background color"
+msgid "Gray"
+msgstr "Kulrang"
+
+#: qml/Settings/GeneralConfigPage.qml:163
+#, kde-format
+msgctxt "@option:radio As in, background color"
+msgid "White"
+msgstr "Oq"
+
+#: qml/Settings/GeneralConfigPage.qml:175
+#, kde-format
+msgctxt "info"
+msgid "Use the background color specified by the theme"
+msgstr "Mavzu tomonidan belgilangan fon rangidan foydalaniş"
+
+#: qml/Settings/GeneralConfigPage.qml:179
+#, kde-format
+msgctxt "@option:radio As in, background color"
+msgid "Theme default"
+msgstr "Mavzu standarti"
+
+#: qml/Settings/GeneralConfigPage.qml:195
+#, kde-format
+msgctxt "@option:check"
+msgid "Show a checkerboard behind transparent images"
+msgstr "Şaffof rasmlar orqasida şaxmat katagini körsatiş"
+
+#: qml/Settings/GeneralConfigPage.qml:207
+#, kde-format
+msgctxt "@title:group"
+msgid "Image View"
+msgstr "Tasvirni köriş"
+
+#: qml/Settings/GeneralConfigPage.qml:212
+#, kde-format
+msgctxt "@option:check"
+msgid "Enlarge images that are smaller than the viewport"
+msgstr "Köriniş maydonidan kiçik bölgan rasmlarni kattalaştiriş"
+
+#: qml/Settings/GeneralConfigPage.qml:225
+#, kde-format
+msgctxt "@option:check"
+msgid "Remember zoom level when switching between images"
+msgstr "Rasmlar orasida ötganda masştab darajasini eslab qoliş"
+
+#: qml/Settings/GeneralConfigPage.qml:237
+#, kde-format
+msgctxt "@title:group"
+msgid "Slideshow"
+msgstr "Slayd-şou"
+
+#: qml/Settings/PhotosConfigurationView.qml:16
+#, kde-format
+msgctxt "@action:button"
+msgid "General"
+msgstr "Umumiy"
+
+#: qml/Settings/PhotosConfigurationView.qml:22
+#, kde-format
+msgctxt "@action:button"
+msgid "Keyboard Shortcuts"
+msgstr "Klaviatura tezkor tugmalari"
+
+#: qml/Settings/PhotosConfigurationView.qml:30
+#, kde-format
+msgid "About Photos"
+msgstr "Rasmlar haqida"
+
+#: qml/Settings/PhotosConfigurationView.qml:33
+#: qml/Settings/PhotosConfigurationView.qml:41
+#, kde-format
+msgctxt "@title:group"
+msgid "About"
+msgstr "Haqida"
+
+#: qml/Settings/PhotosConfigurationView.qml:38
+#, kde-format
+msgid "About KDE"
+msgstr "KDE haqida"
+
+#: qml/ShareAction.qml:21
+#, kde-format
+msgctxt "@action Share an image/video"
+msgid "&Share"
+msgstr "&Ulaşiş"
+
+#: qml/Sidebar.qml:75
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Show menu"
+msgstr "Menyuni körsatiş"
+
+#: qml/Sidebar.qml:204
+#, kde-format
+msgid "Folders"
+msgstr "Jildlar"
+
+#: qml/Sidebar.qml:230
+#, kde-format
+msgid "Collections"
+msgstr "Töplamlar"
+
+#: qml/Sidebar.qml:238
+#, kde-format
+msgctxt "@action:button Navigation entry in sidebar"
+msgid "All media"
+msgstr "Barça media"

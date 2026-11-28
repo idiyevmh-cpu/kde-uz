@@ -1,0 +1,177 @@
+Source text - Tarjima text
+Your names - İsmingiz
+Your emails - Elektron poçtangiz
+Invalid format string '%1' - Yaroqsiz format satri: '%1'
+Invalid format character '%1' - Yaroqsiz format belgisi: '%1'
+Invalid date '%1' - Yaroqsiz sana: '%1'
+Invalid day entry: %1 - Yaroqsiz kun qiymati: %1
+Invalid month entry: %1 - Yaroqsiz oy qiymati: %1
+Invalid year entry: %1 - Yaroqsiz yil qiymati: %1
+Length of year (%1) does not match expected length (%2). - Yil uzunligi (%1) kutilgan uzunlikka (%2) mos kelmaydi.
+Source <placeholder>%1</placeholder> does not exist. - <placeholder>%1</placeholder> manbasi mavjud emas.
+Cannot resolve input date. - Kiritilgan sanani aniqlab bölmadi.
+Start date moved to before the weekend - Boşlaniş sanasi dam oliş kunlaridan oldinga surildi
+Unable to fetch url for %1 - %1 uçun URL manzilini olib bölmadi
+The URL has been redirected; check an update of the online quote URL - URL qayta yönaltirildi; onlayn kotirovka URL manzili yangilanişini tekşiring
+Fetching URL %1... - %1 URL manzili olinmoqda...
+Executing %1... - %1 bajarilmoqda...
+Unable to launch: %1 - İşga tuşirib bölmadi: %1
+URL found: %1... - URL topildi: %1...
+Executing %1 %2 %3... - %1 %2 %3 bajarilmoqda...
+Price found: '%1' (%2) - Narx topildi: '%1' (%2)
+Price '%1' cannot be converted to a number for '%2' - '%2' uçun '%1' narxini raqamga aylantirib bölmadi
+Unable to parse price for '%1' - '%1' uçun narxni tahlil qilib bölmadi
+Date found: '%1' - Sana topildi: '%1'
+Date format found: '%1' -> '%2' - Sana formati topildi: '%1' -> '%2'
+Unable to parse date '%1' using format '%2': %3 - '%2' formati yordamida '%1' sanasini tahlil qilib bölmadi: %3
+Using current date for '%1' - '%1' uçun joriy sana işlatilmoqda
+Parsing date is disabled for '%1' - '%1' uçun sanani tahlil qiliş öçirilgan
+Unable to parse date for '%1' - '%1' uçun sanani tahlil qilib bölmadi
+Symbol found: '%1' - Belgi topildi: '%1'
+Unable to parse symbol for %1 - %1 uçun belgini tahlil qilib bölmadi
+Unable to detect field delimiter in first line (header line) of quote data. - Kotirovka maʼlumotlarining birinçi qatorida (sarlavha qatorida) maydon ajratuvçisini aniqlab bölmadi.
+Unable to find date column '%1' in quote data - Kotirovka maʼlumotlarida '%1' sana ustuni topilmadi
+Unable to find price column '%1' in quote data - Kotirovka maʼlumotlarida '%1' narx ustuni topilmadi
+Unable to convert date '%1' with '%2' in quote data - Kotirovka maʼlumotlarida '%1' sanasini '%2' bilan aylantirib bölmadi
+Unable to find date/price pairs in quote data - Kotirovka maʼlumotlarida sana/narx juftliklari topilmadi
+Json file with invalid content found for '%1' - '%1' uçun yaroqsiz tarkibli JSON fayli topildi
+Unable to find '%1' from date pattern '%2' in quote data - Kotirovka maʼlumotlarida '%2' sana andozasidan '%1' topilmadi
+Unable to find '%1' from price pattern '%2' in quote data - Kotirovka maʼlumotlarida '%2' narx andozasidan '%1' topilmadi
+Unable to update price for %1 (empty quote data) - %1 uçun narxni yangilab bölmadi (böş kotirovka maʼlumotlari)
+Timeout exceeded on fetching url for %1 - %1 uçun URL manzilini olişda kutiş vaqti tugadi
+Online Quotes - Onlayn kotirovkalar
+<html><head/><body><p><span style=\" font-style:italic;\">Enter regular expressions which can be used to parse the data returned from the URL entered above. The symbol, price, and date must be found in the quote data to be usable. You may also try the KMyMoney forum at </span><a href=\"https://forum.kde.org/viewforum.php?f=69\"><span style=\" text-decoration: underline; color:#2980b9;\">https://forum.kde.org/viewforum.php?f=69</span></a>  or the <span style=\" font-style:italic;\">user's mailinglist at </span><a href=\"mailto:kmymoney@kde.org\"><span style=\" font-style:italic; text-decoration: underline; color:#2980b9;\">kmymoney@kde.org</span></a><span style=\" font-style:italic;\"> to find what settings work for other users in your country.</span></p></body></html> - <html><head/><body><p><span style=\" font-style:italic;\">Yuqorida kiritilgan URL manzilidan qaytarilgan maʼlumotlarni tahlil qiliş uçun işlatilişi mumkin bölgan muntazam ifodalarni kiriting. Foydalaniş uçun kotirovka maʼlumotlarida belgi, narx va sana topilişi kerak. Şuningdek, mamlakatingizdagi bošqa foydalanuvçilar uçun qaysi moslamalar işlaşini biliş uçun </span><a href=\"https://forum.kde.org/viewforum.php?f=69\"><span style=\" text-decoration: underline; color:#2980b9;\">https://forum.kde.org/viewforum.php?f=69</span></a> manzilidagi KMyMoney forumiga yoki <a href=\"mailto:kmymoney@kde.org\"><span style=\" font-style:italic; text-decoration: underline; color:#2980b9;\">kmymoney@kde.org</span></a><span style=\" font-style:italic;\"> foydalanuvçilar röyxatiga murojaat qilişingiz mumkin.</span></p></body></html>
+Details - Tafsilotlar
+Download mode - Yuklab oliş rejimi
+Remote source - Masofaviy manba
+Regular Expression to extract the price from the downloaded data - Yuklab olingan maʼlumotlardan narxni ajratib oliş uçun muntazam ifoda
+Regular Expression to extract the identifier from the downloaded data - Yuklab olingan maʼlumotlardan identifikatorni ajratib oliş uçun muntazam ifoda
+Regular Expression to extract the date from the downloaded data - Yuklab olingan maʼlumotlardan sanani ajratib oliş uçun muntazam ifoda
+Identifier - Identifikator
+Price - Narx
+Default Identifier - Standart identifikator
+Selected by - Tanlaş usuli
+Price decimal separator - Narx önlik ajratuvçisi
+How to select the identifier - Identifikatorni qanday tanlaş
+Data Format - Maʼlumot formati
+URL to be used to download the quote - Kotirovkani yuklab oliş uçun işlatiladigan URL
+Enter the URL from which stock quotes will be fetched.  <b>%1</b> will be replaced with the symbol for the security being quoted. For currency conversions, <b>%2</b> will be replaced with the currency to be quoted and <b>%1</b> with the currency the quote is based on. - Aksiya kotirovkalari olinadigan URL manzilini kiriting. <b>%1</b> kotirovka qilinayotgan qimmatli qoğoz belgisi bilan almaştiriladi. Valyuta konvertatsiyasi uçun <b>%2</b> kotirovka qilinadigan valyuta bilan va <b>%1</b> kotirovka asoslangan valyuta bilan almaştiriladi.
+Period (.) - Nuqta (.)
+Comma (,) - Vergul (,)
+Legacy - Eskirgan
+Options - Parametrlar
+Date Format - Sana formati
+URL - URL
+An identifier that is known to work for this online quote source - Uşbu onlayn kotirovka manbasi uçun işlaşi maʼlum bölgan identifikator
+Date - Sana
+The type of data expected to downloaded and processed. - Yuklab olinişi va qayta işlanişi kutilayotgan maʼlumot turi.
+Accepts the entered data and stores it - Kiritilgan maʼlumotlarni qabul qiladi va saqlaydi
+Use this to accept the modified data. - Özgartirilgan maʼlumotlarni qabul qiliş uçun bundan foydalaning.
+Accept - Qabul qiliş
+Cancel - Bekor qiliş
+Copies the details as text to the clipboard. - Tafsilotlarni matn sifatida almaşuv buferiga nusxalaydi.
+Use this to copy the details as text to the clipboard to e.g. paste it in an email. - Tafsilotlarni masalan elektron poçtaga qöyiş uçun almaşuv buferiga matn sifatida nusxalaşda bundan foydalaning.
+Copy - Nusxalaş
+build_key - build_key
+Debugging - Sozlaş
+Check the selected source entry - Tanlangan manba yozuvini tekşiriş
+Use this to check the selected online source entry - Tanlangan onlayn manba yozuvini tekşiriş uçun bundan foydalaning
+Check Source - Manbani tekşiriş
+Display the response of a query of the selected source entry in a web browser - Tanlangan manba yozuvi sörovi javobini veb-brauzerda körsatiş
+Use this option to display the response to a query from the selected online source. - Tanlangan onlayn manbadan sörovga javobni körsatiş uçun uşbu parametrdan foydalaning.
+Show Page - Sahifani körsatiş
+End date - Tugaş sanasi
+Two Symbols - Ikki belgi
+Start date - Boşlaniş sanasi
+One Symbol - Bitta belgi
+Return last price state - Oxirgi narx holatini qaytariş
+Enable reverse search - Teskari qidiruvni yoqiş
+<html><head/><body><p>online price quotes</p></body></html> - <html><head/><body><p>onlayn narx kotirovkalari</p></body></html>
+Create a new source entry for online quotes - Onlayn kotirovkalar uçun yangi manba yozuvini yaratiş
+Use this to create a new entry for online quotes. - Onlayn kotirovkalar uçun yangi yozuv yaratişda bundan foydalaning.
+New - Yangi
+Delete the selected source entry - Tanlangan manba yozuvini öçiriş
+Use this to delete the selected online source entry - Tanlangan onlayn manba yozuvini öçiriş uçun bundan foydalaning
+Delete - Öçiriş
+Create a duplicate of the currently selected source entry under a different name. - Hozirda tanlangan manba yozuvining nusxasini bošqa nom bilan yaratiş.
+Use this to create a duplicate of an entry for an online source - Onlayn manba yozuvining nusxasini yaratiş uçun bundan foydalaning
+Duplicate - Nusxa yaratiş
+Creates a new local online source as reference to a remote online quote source - Masofaviy onlayn kotirovka manbasiga havola sifatida yangi mahalliy onlayn manba yaratadi
+Use this to create a new local online quote source that links to a remote online quote source. The attributes of the remote online course source are then used for a price or quote request. - Masofaviy onlayn kotirovka manbasiga ulanadigan yangi mahalliy onlayn kotirovka manbasini yaratiş uçun bundan foydalaning. Şundan söng narx yoki kotirovka sörovi uçun masofaviy onlayn manba atributlari işlatiladi.
+Add reference - Havola qöşiş
+Install online quote source from the KDE Store - KDE Store dan onlayn kotirovka manbasini örnatiş
+Use this to install an online quote source from the KDE Store. - KDE Store dan onlayn kotirovka manbasini örnatiş uçun bundan foydalaning.
+Install - Örnatiş
+Upload modified remote online quote source to the KDE Store - Özgartirilgan masofaviy onlayn kotirovka manbasini KDE Store ga yuklaş
+Use this to upload a modified online quote source to the KDE Store. - Özgartirilgan onlayn kotirovka manbasini KDE Store ga yuklaş uçun bundan foydalaning.
+Upload - Yuklaş
+Reset changes to local sources that were made after the last selection of this profile - Uşbu profil oxirgi marta tanlangandan söng mahalliy manbalarga kiritilgan özgarişlarni tiklaş
+Use this to reset changes to local sources that were made after the last selection of this profile. - Uşbu profil oxirgi marta tanlangandan söng mahalliy manbalarga kiritilgan özgarişlarni tiklaş uçun bundan foydalaning.
+Reset - Tiklaş
+Remote unpublished - Masofaviy naşr qilinmagan
+Remote - Masofaviy
+Finance::Quote - Finance::Quote
+Local - Mahalliy
+Format - Format
+Name - Nomi
+Source - Manba
+Reference to - Havola
+Updateable - Yangilanuvçi
+Stripped HTML - Tozalangan HTML
+HTML - HTML
+CSV - CSV
+CSS - CSS
+JSON - JSON
+GHNS Source - GHNS manbasi
+<p>For easier processing of the data returned by the online source, KMyMoney usually strips unused parts before it is parsed with the regular expressions. If matching of the fields relies on those items, then use this option to turn stripping off.</p>\n\n<p>The following items are usually removed by stripping:\n\n<ul>\n<li>HTML tags such as <b>&lt;tag&gt;</b></li>\n<li>& encoded characters such as <b>&amp;nbsp;</b></li>\n<li>duplicate whitespace</li>\n</ul>\n</p> - <p>Onlayn manba tomonidan qaytarilgan maʼlumotlarni osonroq qayta işlaş uçun KMyMoney odatda muntazam ifodalar bilan tahlil qilişdan oldin keraksiz qismlarni olib taşlaydi. Agar maydonlarni moslaştiriş şu elementlarga tayansa, tozalaşni öçiriş uçun uşbu parametrdan foydalaning.</p>\n\n<p>Odatda tozalaşda quyidagi elementlar olib taşlanadi:\n\n<ul>\n<li><b>&lt;tag&gt;</b> kabi HTML teglari</li>\n<li><b>&amp;nbsp;</b> kabi & bilan kodlangan belgilar</li>\n<li>takroriy böşliqlar</li>\n</ul>\n</p>
+Skip HTML stripping - HTML tozalaşni ötkazib yuboriş
+Profile details - Profil tafsilotlari
+Config file - Moslama fayli
+GHNS config file - GHNS moslama fayli
+GHNS data path - GHNS maʼlumotlar yöli
+<html><head/><body><p>Select, add or delete an application profile, where to load profiles from and save into eg. kmymoney or skrooge.</p></body></html> - <html><head/><body><p>Profillarni yuklaş va saqlaş uçun ilova profilini tanlang, qöşing yoki öçiring, masalan kmymoney yoki skrooge.</p></body></html>
+Application Profiles - Ilova profillari
+Symbol - Belgi
+Identification number - Identifikatsiya raqami
+Default - Standart
+Javascript - Javascript
+Off - Öçirilgan
+Always - Doim
+Always when today - Doim bugun bölganda
+Are you sure to delete this online quote ? - Haqiqatan ham uşbu onlayn kotirovkani öçirişni istaysizmi?
+Delete online quote - Onlayn kotirovkani öçiriş
+.copy - .nusxa
+Online quote settings generated with Alkimia %1 - Alkimia %1 bilan yaratilgan onlayn kotirovka moslamalari
+URL: %1 - URL: %1
+Download mode: %1 - Yuklab oliş rejimi: %1
+Data format: %1 - Maʼlumot formati: %1
+Identifier: %1 - Identifikator: %1
+Select by: %1 - Tanlaş usuli: %1
+Price: %1 - Narx: %1
+Price decimal separator: %1 - Narx önlik ajratuvçisi: %1
+Date: %1 - Sana: %1
+Date format: %1 - Sana formati: %1
+Default identifier: %1 - Standart identifikator: %1
+Remote source: %1 - Masofaviy manba: %1
+checked - belgilangan
+not checked - belgilanmagan
+.reference - .havola
+New Quote Source - Yangi kotirovka manbasi
+<b>New Quote Source</b> already exists. - <b>Yangi kotirovka manbasi</b> allaqaçon mavjud.
+Online Quote HTML Result Window - Onlayn kotirovka HTML natija oynasi
+Upload online quote - Onlayn kotirovkani yuklaş
+Version to create: - Yaratiladigan versiya:
+Copy path to clipboard - Yölni almaşuv buferiga nusxalaş
+TextLabel - Matn yorliği
+Enter store and close dialog - Dökonga kiriş va oynani yopiş
+Online quote source: - Onlayn kotirovka manbasi:
+Close dialog - Oynani yopiş
+This dialog allows you to create a package for an online quote source, which you can then upload to the online store used by alkimia to share with other users. - Uşbu oyna onlayn kotirovka manbasi uçun paket yaratiş imkonini beradi, söngra uni bošqa foydalanuvçilar bilan ulaşiş uçun alkimia foydalanadigan onlayn dökonga yuklaşingiz mumkin.
+Failed to create package at: - Quyidagi manzilda paket yaratib bölmadi:
+To upload the generated package to the online store, copy the path of the generated file into the clipboard, log in to the store mentioned below and paste the copied url into the corresponding package (see the <b>files</b> tab). - Yaratilgan paketni onlayn dökonga yuklaş uçun yaratilgan fayl yölini almaşuv buferiga nusxalang, quyida keltirilgan dökonga kiring va nusxalangan URL manzilini tegişli paketga qöying (<b>fayllar</b> varaqiga qarang).
+Create package for uploading - Yuklaş uçun paket yaratiş
+Create package - Paket yaratiş
+Package has been created at: - Paket quyidagi manzilda yaratildi:
+Package edit url: - Paketni tahrirlaş URL manzili:
+Open inspector in new window - Inspektor oynasini yangi oynada oçiş
+Inspect element - Elementni tekşiriş

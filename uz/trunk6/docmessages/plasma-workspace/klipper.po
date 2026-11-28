@@ -1,0 +1,533 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: klipper\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 01:10+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Tag: title
+#: index.docbook:12
+#, no-c-format
+msgid "The &klipper; Handbook"
+msgstr ""
+
+#. Tag: date
+#: index.docbook:16
+#, no-c-format
+msgid "2026-09-09"
+msgstr ""
+
+#. Tag: releaseinfo
+#: index.docbook:17
+#, no-c-format
+msgid "Plasma 6.8"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:20
+#, no-c-format
+msgid "&klipper; is the &plasma; clipboard cut &amp; paste utility."
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:24
+#, no-c-format
+msgid "<keyword>KDE</keyword>"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:25
+#, no-c-format
+msgid "Klipper"
+msgstr "Almaşiş buferi (Klipper)"
+
+#. Tag: keyword
+#: index.docbook:26
+#, no-c-format
+msgid "kdebase"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:27
+#, no-c-format
+msgid "clipboard"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:31
+#, no-c-format
+msgid "Introduction"
+msgstr "Kiriş"
+
+#. Tag: para
+#: index.docbook:32
+#, no-c-format
+msgid "&klipper; is the &plasma; clipboard utility. It stores clipboard history, and allows you to link clipboard contents to application actions. Please report any problems or feature requests to <ulink url=\"http://bugs.kde.org\">KDE’s Bugtracking System</ulink>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:39
+#, no-c-format
+msgid "Using &klipper;"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:42
+#, no-c-format
+msgid "Basic Usage"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:43
+#, no-c-format
+msgid "You can use &klipper; in the system tray either as a &plasma; widget or classic application. Both share the same functionality but have a different &GUI; and show the last item of the history when hovering the &klipper; icon in the system tray:"
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:49
+#, no-c-format
+msgid "The &klipper; icon."
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:55
+#, no-c-format
+msgid "The &klipper; icon"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:60
+#, no-c-format
+msgid "To display the clipboard history, click on the &klipper; icon in the system tray."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:64
+#, no-c-format
+msgid "&klipper; Widget"
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:66
+#, no-c-format
+msgid "The &klipper; Widget."
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:72
+#, no-c-format
+msgid "The &klipper; Widget"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:78
+#, no-c-format
+msgid "Hover an entry with the mouse pointer and four icons appear which enable you to invoke an action, show the barcode, edit the content or remove the entry from the history. Use &spectacle; to capture the barcodes and save them."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:83
+#, no-c-format
+msgid "You can search through the clipboard history by typing your query into the search field. The results are updated as you type. To clear the clipboard history, click on the icon at the right of the search field."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:88
+#, no-c-format
+msgid "The <guilabel>Configure Clipboard...</guilabel> action in the context menu opens the <link linkend=\"preferences\">settings dialog</link>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:96
+#, no-c-format
+msgid "Actions"
+msgstr "Amallar"
+
+#. Tag: para
+#: index.docbook:98
+#, no-c-format
+msgid "&klipper; can perform actions on the contents of the clipboard, based on whether they match a particular regular expression. There is a built-in action that acts on web addresses and files. It allows you to pass a web address that starts with <quote>http://</quote> or <quote>https://</quote> to a web browser, or a file, for example a <acronym>PDF</acronym>, to a compatible application like &okular;."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:104
+#, no-c-format
+msgid "You can write your own actions in the <guilabel>Actions Configuration</guilabel> page of the <link linkend=\"preferences\">settings dialog</link>, where you can also disable the built-in action with <guilabel>Offer applications for copied links and files</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:111
+#, no-c-format
+msgid "You can always access the matching action menu with a button next to the item in your history. You can also choose to have an action menu pop up any time a match is placed on the clipboard by using the <guilabel>Automatic Action Popup Menu</guilabel> shortcut that you can set up on the <guilabel>Shortcuts</guilabel> page, or by checking <guilabel>When text or a file is copied</guilabel> under <guilabel>Show action popup menu</guilabel> on the <guilabel>Action Menu</guilabel> page. There, with the option <guilabel>Automatic action menu time</guilabel>, you can also change how long it takes the automatic menu to close on its own if you do not act up on it."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:122
+#, no-c-format
+msgid "Clipboard contents which match a regular expression can also be edited before performing an action on them. Select <guimenuitem>Edit contents...</guimenuitem> at the right of the clipboard entry, and you can change the clipboard contents in the dialog which appears, before clicking the <guibutton>OK</guibutton> button. The actions pop-up is then shown automatically for the edited contents if <guilabel>When an item is chosen from history</guilabel> is checked."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:130
+#, no-c-format
+msgid "If you define a shortcut for <guilabel>Manually Invoke Action on Current Clipboard</guilabel> pressing this shortcut will show the appropriate pop-up menu."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:137
+#, no-c-format
+msgid "Clipboard/Selection Behavior"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:140
+#, no-c-format
+msgid "General"
+msgstr "Umumiy"
+
+#. Tag: para
+#: index.docbook:141
+#, no-c-format
+msgid "&klipper; can be used to set the behavior of the clipboard and selection in &plasma;. To adjust their behavior, see <xref linkend=\"general-page\"/>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:146
+#, no-c-format
+msgid "There are two separate clipboard buffers: the <quote>selection</quote> and the <quote>clipboard</quote>. Text is placed in the selection buffer by simply selecting it, and can be pasted with the middle mouse button. To place text in the clipboard buffer, select it and press <keycombo>&Ctrl;<keycap>X</keycap> </keycombo> or <keycombo>&Ctrl;<keycap>C</keycap> </keycombo>. Text from the clipboard buffer is pasted using <keycombo>&Ctrl;<keycap>V</keycap> </keycombo> or by selecting <guimenuitem>Paste</guimenuitem> in a context menu."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:162
+#, no-c-format
+msgid "Configuring &klipper;"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:165
+#, no-c-format
+msgid "General Options"
+msgstr "Umumiy parametrlar"
+
+#. Tag: para
+#: index.docbook:166
+#, no-c-format
+msgid "Options below distinguish between <emphasis>selection</emphasis> and <emphasis>clipboard</emphasis>. To understand the difference, see <xref linkend=\"clipboard-modes\"/>."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:175
+#, no-c-format
+msgid "Clipboard history: Save history across desktop sessions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:176
+#, no-c-format
+msgid "Toggles whether clipboard history is preserved when you log off or shut down the computer."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:180
+#, no-c-format
+msgid "History size"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:181
+#, no-c-format
+msgid "Sets the number of items that are stored in the clipboard history. The value can be between 1 and 2048."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:185
+#, no-c-format
+msgid "Selection and Clipboard: Keep the selection and clipboard the same"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:186
+#, no-c-format
+msgid "When checked, this option keeps the selection and the clipboard the same, so that any selection or clipboard is immediately available to paste by any means. If it is turned off, the selection may still be saved in the clipboard history (subject to the options below), but it can only be pasted using the middle mouse button."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:195
+#, no-c-format
+msgid "Include in history: Text selected with the pointer or keyboard"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:196
+#, no-c-format
+msgid "When checked, selection is saved into history. Clipboard is always saved."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:202
+#, no-c-format
+msgid "Include in history: Image data copied explicitly"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:203
+#, no-c-format
+msgid "When checked, images copied as data — layers and selections copied in an image editor, for example — are saved in the clipboard history. Image files copied from a file manager are always saved. In the history, they appear as images, but those are only previews, underneath they are just filenames. Screenshots saved by &spectacle; will also be saved when configured so there."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:217
+#, no-c-format
+msgid "Action Menu"
+msgstr "Amallar menyusi"
+
+#. Tag: guilabel
+#: index.docbook:222
+#, no-c-format
+msgid "Show action popup menu: When text or a file is copied"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:223
+#, no-c-format
+msgid "If checked, the popup menu appears as soon as matching text or file is copied. If the option below is checked, the only effect of this option is to make the menu appear when copying files."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:230
+#, no-c-format
+msgid "Show action popup menu: When text is selected"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:231
+#, no-c-format
+msgid "If checked, the popup menu appears as soon as matching text is selected, without waiting for it to be copied. This works even when selections are not saved in the clipboard history."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:238
+#, no-c-format
+msgid "Show action popup menu: When an item is chosen from history"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:239
+#, no-c-format
+msgid "If checked, selecting an item from the history, editing an item in history or cycling to it with a keyboard shortcut causes &klipper; to display the actions pop-up on that item, if appropriate."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:246
+#, no-c-format
+msgid "Automatic action menu time"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:247
+#, no-c-format
+msgid "Set how long it takes the automatic menu to close on its own if you do not act up on it."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:251
+#, no-c-format
+msgid "Trim whitespace"
+msgstr "Böş joylarni qirqib taşlaş"
+
+#. Tag: para
+#: index.docbook:252
+#, no-c-format
+msgid "If selected, any white space (spaces, tabs, &etc;) at the beginning and end of the clipboard contents will be removed before passing the clipboard contents to an application. The text saved in history is not affected."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:261
+#, no-c-format
+msgid "Actions Configuration"
+msgstr "Amallar moslamasi"
+
+#. Tag: guilabel
+#: index.docbook:265
+#, no-c-format
+msgid "Offer applications for copied links and files"
+msgstr "Nusxalangan havolalar va fayllar uçun ilovalarni taklif qiliş"
+
+#. Tag: para
+#: index.docbook:266
+#, no-c-format
+msgid "If selected, the popup menu offers applications that can open a copied file, or a copied link starting with <quote>http://</quote> or <quote>https://</quote>, even when no action of your own matches."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:273
+#, no-c-format
+msgid "Editing Expressions/Actions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:274
+#, no-c-format
+msgid "On the <guilabel>Actions</guilabel> page, double-click the regular expression or action that you want to edit or select it and press the <guibutton>Edit Action</guibutton> button. A dialog will appear in which the expression text can be edited as you wish."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:281
+#, no-c-format
+msgid "Adding Expressions/Actions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:282
+#, no-c-format
+msgid "Click the <guibutton>Add Action...</guibutton> button to add a regular expression for &klipper; to match. &klipper; uses &Qt;'s <classname>QRegularExpression</classname>, which uses PCRE (Perl Compatible Regular Expressions)."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:286
+#, no-c-format
+msgid "You can add a description of the regular expression type (&eg; <quote>HTTP URL</quote>) by <mousebutton>left</mousebutton> clicking in the <guilabel>Description</guilabel> column."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:290
+#, no-c-format
+msgid "You can find detailed information about the use of <classname>QRegularExpression</classname> regular expressions in <ulink url=\"https://doc.qt.io/qt-5/qregularexpression.html#details\">the Qt upstream documentation</ulink>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:295
+#, no-c-format
+msgid "Edit the regular expression as described above. To add a command to execute, click <guimenuitem>Add Command</guimenuitem> and edit the command in an in-place text editing box. Double-clicking on a command allows you to edit it."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:299
+#, no-c-format
+msgid "Note that <token>%s</token> in the command line is replaced with the clipboard contents, &eg; if your command definition is <userinput><command>kwrite</command> <token>%s</token></userinput> and your clipboard contents are <filename>/home/phil/textfile</filename>, the command <userinput><command>kwrite</command> <filename>/home/phil/textfile</filename></userinput> will be run. To include <token>%s</token> in the command line, escape it with a backslash, as so: <userinput>\\%s</userinput>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:308
+#, no-c-format
+msgid "Entries <userinput><token>%0</token></userinput> through <userinput><token>%9</token></userinput> will be replaced by the corresponding captured texts from the match pattern."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:319
+#, no-c-format
+msgid "Shortcuts Options"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:321
+#, no-c-format
+msgid "The shortcuts page allows you to change the keyboard shortcuts which are used to access &klipper; functions. You can change the shortcut to one of three things:"
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:327
+#, no-c-format
+msgid "None"
+msgstr "Heç qanday"
+
+#. Tag: para
+#: index.docbook:328
+#, no-c-format
+msgid "The selected action cannot be accessed directly from the keyboard"
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:332
+#, no-c-format
+msgid "Default"
+msgstr "Standart"
+
+#. Tag: para
+#: index.docbook:333
+#, no-c-format
+msgid "The selected action uses &klipper;'s default key. These are the shortcuts referred to in this manual."
+msgstr ""
+
+#. Tag: guilabel
+#: index.docbook:337
+#, no-c-format
+msgid "Custom"
+msgstr "Maxsus"
+
+#. Tag: para
+#: index.docbook:338
+#, no-c-format
+msgid "The selected action is assigned to the keys you choose."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:339
+#, no-c-format
+msgid "To choose a custom key for the action you have selected, click on <guilabel>Custom</guilabel> and then <guilabel>None</guilabel>. Now type the desired key combination on your keyboard, as in any &kde; application."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:346
+#, no-c-format
+msgid "If you define a shortcut for <guilabel>Open Klipper at Mouse Position</guilabel> pressing this shortcut will open the &klipper; popup menu at the position of the mouse cursor, instead of their default position (in the &plasma; Panel). Useful if you use the mouse more than the keyboard."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:355
+#, no-c-format
+msgid "Credits and License"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:357
+#, no-c-format
+msgid "&klipper;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:360
+#, no-c-format
+msgid "Program copyright 1998 &Andrew.Stanley-Jones; <email>asj@cban.com</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:363
+#, no-c-format
+msgid "Program copyright 1998-2000 &Carsten.Pfeiffer; &Carsten.Pfeiffer.mail;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:365
+#, no-c-format
+msgid "Currently maintained by KDE &plasma; developers."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:369
+#, no-c-format
+msgid "Documentation copyright 2000-2003, 2005 &Philip.Rodrigues; &Philip.Rodrigues.mail;"
+msgstr ""
+
+#. Tag: trans_comment
+#: index.docbook:373
+#, no-c-format
+msgid "CREDIT_FOR_TRANSLATORS"
+msgstr ""
+
+#. Tag: chapter
+#: index.docbook:373
+#, no-c-format
+msgid "&underFDL; &underGPL;"
+msgstr ""

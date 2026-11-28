@@ -1,0 +1,418 @@
+# translation of karbon.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2004, 2006, 2007.
+# Nurali Abdurahmonov <mavnur@gamil.com>, 2006.#.
+# Nurali Abdurahmonov <mavnur@paradox-neo.uz>, 2006.
+# Nurali Abdurahmonov <mavnur@gmail.com>, 2006.
+# translation of karbon.po to
+# #-#-#-#-#  org_po_only_translated.po (karbon)  #-#-#-#-#
+# Copyright (C) 2004, 2006, 2007 Free Software Foundation, Inc.
+# #-#-#-#-#  karbon.diff.po (karbon.diff)  #-#-#-#-#
+# #-#-#-#-#  org_po_only_translated.po (karbon)  #-#-#-#-#
+# Copyright (C) 2004, 2006 Free Software Foundation, Inc.
+# #-#-#-#-#  cur_po_only_translated.po (karbon)  #-#-#-#-#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: KarbonTools\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:15
+#, kde-format
+msgid "A calligraphic shape"
+msgstr "Xattotlik şakli"
+
+#: CalligraphyTool/KarbonCalligraphicShapeFactory.cpp:17
+#, kde-format
+msgid "Calligraphic Shape"
+msgstr "Xattotlik şakli"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:56
+#, kde-format
+msgid "Save profile as..."
+msgstr "Profilni başqa nom bilan saqlaş..."
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:61
+#, kde-format
+msgid "Remove profile"
+msgstr "Profilni olib taşlaş"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:69
+#, kde-format
+msgid "&Follow selected path"
+msgstr "Tanlangan yöl &böyça"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:72
+#, kde-format
+msgid "Use tablet &pressure"
+msgstr "Planşet &bosimidan foydalaniş"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:75
+#, kde-format
+msgid "Width:"
+msgstr "Kengligi:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:83
+#, kde-format
+msgid "Thinning:"
+msgstr "Ingiçkalaş:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:92
+#, kde-format
+msgid "Use tablet &angle"
+msgstr "Planşet &burçagidan foydalaniş"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:95
+#, kde-format
+msgid "Angle:"
+msgstr "Burçak:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:104
+#, kde-format
+msgid "Fixation:"
+msgstr "Mahkamlaş:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:113
+#, kde-format
+msgid "Caps:"
+msgstr "Uçlari:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:122
+#, kde-format
+msgid "Mass:"
+msgstr "Massa:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:131
+#, kde-format
+msgid "Drag:"
+msgstr "Tortiş:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:188
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:189
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:216
+#, kde-format
+msgid "Current"
+msgstr "Joriy"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:207
+#, kde-format
+msgid "Profile name"
+msgstr "Profil nomi"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:208
+#, kde-format
+msgid "Please insert the name by which you want to save this profile:"
+msgstr "Uşbu profilni saqlaş uçun nom kiriting:"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
+#, kde-format
+msgctxt "invalid profile name"
+msgid "Invalid name."
+msgstr "Notöğri nom."
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:217
+#, kde-format
+msgid "Sorry, the name you entered is invalid."
+msgstr "Keçirasiz, kiritilgan nom notöğri."
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:225
+#, kde-format
+msgid ""
+"A profile with that name already exists.\n"
+"Do you want to overwrite it?"
+msgstr ""
+"Bunday nomli profil allaqaçon mavjud.\n"
+"Uni almaştirasizmi?"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:340
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:365
+#, kde-format
+msgid "Mouse"
+msgstr "Siçqonça"
+
+#: CalligraphyTool/KarbonCalligraphyOptionWidget.cpp:353
+#, kde-format
+msgid "Graphics Pen"
+msgstr "Grafik qalam"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:330
+#, kde-format
+msgid "Fill"
+msgstr "Töldiriş"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:358
+#, kde-format
+msgid "Calligraphy: increase width"
+msgstr "Xattotlik: enini oşiriş"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:363
+#, kde-format
+msgid "Calligraphy: decrease width"
+msgstr "Xattotlik: enini kamaytiriş"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:368
+#, kde-format
+msgid "Calligraphy: increase angle"
+msgstr "Xattotlik: burçakni oşiriş"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:373
+#, kde-format
+msgid "Calligraphy: decrease angle"
+msgstr "Xattotlik: burçakni kamaytiriş"
+
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:380
+#: CalligraphyTool/KarbonCalligraphyTool.cpp:381
+#: CalligraphyTool/KarbonCalligraphyToolFactory.cpp:19
+#, kde-format
+msgid "Calligraphy"
+msgstr "Xattotlik"
+
+#: filterEffectTool/FilterAddCommand.cpp:21
+msgctxt "(qtundo-format)"
+msgid "Add filter effect"
+msgstr "Filtr effektini qöşiş"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:60
+#, kde-format
+msgid "Add effect to current filter stack"
+msgstr "Joriy filtrlar töplamiga effekt qöşiş"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:70
+#, kde-format
+msgid "Add to filter presets"
+msgstr "Filtr andozalariga qöşiş"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:74
+#, kde-format
+msgid "Remove filter preset"
+msgstr "Filtr andozasini olib taşlaş"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#, kde-format
+msgid "Effect name"
+msgstr "Effekt nomi"
+
+#: filterEffectTool/FilterEffectEditWidget.cpp:335
+#, kde-format
+msgid "Please enter a name for the filter effect"
+msgstr "Filtr effekti uçun nom kiriting"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, FilterEffectEditWidget)
+#: filterEffectTool/FilterEffectEditWidget.ui:32
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:320
+#, kde-format
+msgid "Filter Effect Editor"
+msgstr "Filtr effekti muharriri"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: filterEffectTool/FilterEffectEditWidget.ui:40
+#, kde-format
+msgid "Effects and Connections"
+msgstr "Effektlar va ulanişlar"
+
+#. i18n: ectx: property (text), widget (QToolButton, removeEffect)
+#. i18n: ectx: property (text), widget (QToolButton, addEffect)
+#. i18n: ectx: property (text), widget (QToolButton, raiseEffect)
+#. i18n: ectx: property (text), widget (QToolButton, lowerEffect)
+#. i18n: ectx: property (text), widget (QToolButton, addPreset)
+#. i18n: ectx: property (text), widget (QToolButton, removePreset)
+#: filterEffectTool/FilterEffectEditWidget.ui:57
+#: filterEffectTool/FilterEffectEditWidget.ui:67
+#: filterEffectTool/FilterEffectEditWidget.ui:74
+#: filterEffectTool/FilterEffectEditWidget.ui:81
+#: filterEffectTool/FilterEffectEditWidget.ui:102
+#: filterEffectTool/FilterEffectEditWidget.ui:109
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: filterEffectTool/FilterEffectEditWidget.ui:92
+#, kde-format
+msgid "Filter Presets"
+msgstr "Filtr andozalari"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: filterEffectTool/FilterEffectEditWidget.ui:116
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:474
+#, kde-format
+msgid "Effect Properties"
+msgstr "Effekt xossalari"
+
+#: filterEffectTool/FilterRemoveCommand.cpp:23
+msgctxt "(qtundo-format)"
+msgid "Remove filter effect"
+msgstr "Filtr effektini olib taşlaş"
+
+#: filterEffectTool/FilterStackSetCommand.cpp:25
+msgctxt "(qtundo-format)"
+msgid "Set filter stack"
+msgstr "Filtrlar töplamini örnatiş"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:439
+#, kde-format
+msgid "Effects"
+msgstr "Effektlar"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:447
+#, kde-format
+msgid "View and edit filter"
+msgstr "Filtrni köriş va tahrirlaş"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:453
+#, kde-format
+msgid "Remove filter from object"
+msgstr "Obyektdan filtrni olib taşlaş"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:457
+#, kde-format
+msgid "Add Filter"
+msgstr "Filtr qöşiş"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:486
+#, kde-format
+msgid "X:"
+msgstr "X:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:492
+#, kde-format
+msgid "Y:"
+msgstr "Y:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:498
+#, kde-format
+msgid "W:"
+msgstr "K:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:504
+#, kde-format
+msgid "H:"
+msgstr "B:"
+
+#: filterEffectTool/KarbonFilterEffectsTool.cpp:509
+#, kde-format
+msgid "Effect Region"
+msgstr "Effekt sohasi"
+
+#: filterEffectTool/KarbonFilterEffectsToolFactory.cpp:16
+#, kde-format
+msgid "Filter effects editing"
+msgstr "Filtr effektlarini tahrirlaş"
+
+#: KarbonGradientTool.cpp:199
+#, kde-format
+msgid "Drag to move gradient position."
+msgstr "Gradiyent örnini siljitiş uçun sudrang."
+
+#: KarbonGradientTool.cpp:208
+#, kde-format
+msgid "Drag to move color stop. Double click to remove color stop."
+msgstr "Rang nuqtasini siljitiş uçun sudrang. Olib taşlaş uçun ikki marta bosing."
+
+#: KarbonGradientTool.cpp:210
+#, kde-format
+msgid "Drag to move color stop."
+msgstr "Rang nuqtasini siljitiş uçun sudrang."
+
+#: KarbonGradientTool.cpp:217
+#, kde-format
+msgid "Drag to move gradient position. Double click to insert color stop."
+msgstr "Gradiyent örnini siljitiş uçun sudrang. Rang nuqtasi qöşiş uçun ikki marta bosing."
+
+#: KarbonGradientTool.cpp:493
+#, kde-format
+msgid "Edit Gradient"
+msgstr "Gradiyentni tahrirlaş"
+
+#: KarbonGradientTool.cpp:495
+#, kde-format
+msgid "Predefined Gradients"
+msgstr "Oldindan belgilangan gradiyentlar"
+
+#: KarbonGradientToolFactory.cpp:17
+#, kde-format
+msgid "Gradient editing"
+msgstr "Gradiyentni tahrirlaş"
+
+#: KarbonPatternOptionsWidget.cpp:22
+#, kde-format
+msgid "Original"
+msgstr "Asl nusxa"
+
+#: KarbonPatternOptionsWidget.cpp:23
+#, kde-format
+msgid "Tiled"
+msgstr "Koşinlangan (Tiled)"
+
+#: KarbonPatternOptionsWidget.cpp:24
+#, kde-format
+msgid "Stretched"
+msgstr "Çözilgan"
+
+#: KarbonPatternOptionsWidget.cpp:26
+#, kde-format
+msgid "Top Left"
+msgstr "Yuqori Çap"
+
+#: KarbonPatternOptionsWidget.cpp:27
+#, kde-format
+msgid "Top"
+msgstr "Yuqori"
+
+#: KarbonPatternOptionsWidget.cpp:28
+#, kde-format
+msgid "Top Right"
+msgstr "Yuqori Öng"
+
+#: KarbonPatternOptionsWidget.cpp:29
+#, kde-format
+msgid "Left"
+msgstr "Çapga"
+
+#: KarbonPatternOptionsWidget.cpp:30
+#, kde-format
+msgid "Center"
+msgstr "Markazda"
+
+#: KarbonPatternOptionsWidget.cpp:31
+#, kde-format
+msgid "Right"
+msgstr "Öngga"
+
+#: KarbonPatternOptionsWidget.cpp:32
+#, kde-format
+msgid "Bottom Left"
+msgstr "Pastki Çap"
+
+#: KarbonPatternOptionsWidget.cpp:33
+#, kde-format
+msgid "Bottom"
+msgstr "Pastki"
+
+#: KarbonPatternOptionsWidget.cpp:34
+#, kde-format
+msgid "Bottom Right"
+msgstr "Pastki Öng"
+
+#: KarbonPatternTool.cpp:270
+#, kde-format
+msgid "Pattern Options"
+msgstr "Naqş parametrlari"
+
+#: KarbonPatternTool.cpp:272
+#, kde-format
+msgid "Patterns"
+msgstr "Şablonlar"
+
+#: KarbonPatternToolFactory.cpp:17
+#, kde-format
+msgid "Pattern editing"
+msgstr "Naqşni tahrirlaş"

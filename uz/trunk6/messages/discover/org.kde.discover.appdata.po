@@ -1,0 +1,47 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.discover.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.discover.appdata.xml:10
+msgid "Discover"
+msgstr "Discover"
+
+#. (itstool) path: component/summary
+#: org.kde.discover.appdata.xml:11
+msgid "Install and remove apps and add-ons"
+msgstr "Ilovalar va qöşimçalarni örnatiş hamda öçiriş"
+
+#. (itstool) path: description/p
+#: org.kde.discover.appdata.xml:13
+msgid "Discover helps you find and install applications, games, and tools. You can search or browse by category, and look at screenshots and read reviews to help you pick the perfect app."
+msgstr "Discover ilovalar, öyinlar va foydali vositalarni topişingiz hamda örnatişingizga yordam beradi. Siz toifalar böyiça qidirişingiz yoki varaqlab körişingiz, mos keluvçi eng maqbul ilovani tanlaş uçun skrinşotlar va fikr-mulohazalarni öqib çiqişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.discover.appdata.xml:14
+msgid "With Discover, you can manage software from multiple sources, including your operating system's software repository, Flatpak repos, the Snap store, or even AppImages from store.kde.org."
+msgstr "Discover yordamida dasturlarni bir neçta manbalardan, jumladan operatsion tizimingizning dasturiy omborlaridan, Flatpak omborlaridan, Snap dökoni yoki hatto store.kde.org saytidagi AppImage fayllaridan boşqarişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.discover.appdata.xml:15
+msgid "Finally, Discover also allows you to find, install, and manage add-ons for Plasma and all your favorite KDE apps!"
+msgstr "Şuningdek, Discover sizga Plasma va barça sevimli KDE ilovalaringiz uçun kengaytmalar va qöşimçalarni topiş, örnatiş va boşqariş imkonini beradi!"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.discover.appdata.xml:22
+msgid "Plasma Discover"
+msgstr "Plasma Discover"

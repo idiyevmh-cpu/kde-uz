@@ -1,0 +1,88 @@
+# translation of desktop_kdebase.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kinfocenter._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: categories/basicinformation.desktop:8
+msgctxt "Name"
+msgid "Basic Information"
+msgstr "Asosiy maʼlumotlar"
+
+#: categories/deviceinfocategory.desktop:8
+msgctxt "Name"
+msgid "Devices"
+msgstr "Qurilmalar"
+
+#: categories/graphicalinfocategory.desktop:8
+msgctxt "Name"
+msgid "Graphics"
+msgstr "Grafika"
+
+#: categories/lostfoundcategory.desktop:8
+msgctxt "Name"
+msgid "Lost And Found"
+msgstr "Yöqolgan va topilganlar"
+
+#: categories/networkinfocategory.desktop:8
+msgctxt "Name"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: kcms/helpers/dmidecode-helper/org.kde.kinfocenter.dmidecode.actions:8
+msgctxt "Name"
+msgid "Desktop Management Interface"
+msgstr "Iş stoli boşqaruvi interfeysi (DMI)"
+
+#: kcms/helpers/dmidecode-helper/org.kde.kinfocenter.dmidecode.actions:62
+msgctxt "Name"
+msgid "Memory Information"
+msgstr "Xotira haqida maʼlumot"
+
+#: kcms/helpers/dmidecode-helper/org.kde.kinfocenter.dmidecode.actions:107
+msgctxt "Description"
+msgid "Read memory information from system's Desktop Management Interface (DMI)"
+msgstr "Tizimning DMI interfeysidan xotira maʼlumotlarini öqiş"
+
+#: kcms/helpers/dmidecode-helper/org.kde.kinfocenter.dmidecode.actions:156
+msgctxt "Name"
+msgid "System Information"
+msgstr "Tizim maʼlumotlari"
+
+#: kcms/helpers/dmidecode-helper/org.kde.kinfocenter.dmidecode.actions:211
+msgctxt "Description"
+msgid "Read system information from system's Desktop Management Interface (DMI)"
+msgstr "Tizimning DMI interfeysidan tizim axborotini öqiş"
+
+#: org.kde.kinfocenter.desktop:10
+msgctxt "Name"
+msgid "Info Center"
+msgstr "Tizim axborot markazi"
+
+#: org.kde.kinfocenter.desktop:65
+msgctxt "GenericName"
+msgid "Info Center"
+msgstr "Tizim axborot markazi"
+
+#: org.kde.kinfocenter.desktop:157
+msgctxt "Comment"
+msgid "Learn about the system's hardware and status"
+msgstr "Tizimning apparat taʼminoti va holati haqida bilib oling"
+
+#: org.kde.kinfocenter.desktop:197
+msgctxt "Keywords"
+msgid "kinfocenter"
+msgstr "tizimaxborotmarkazi;maʼlumot;apparat;"

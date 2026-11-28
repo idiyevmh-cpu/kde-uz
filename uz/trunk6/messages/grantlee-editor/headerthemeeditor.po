@@ -1,0 +1,270 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: headerthemeeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-06 00:47+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: editorpage.cpp:55
+#, kde-format
+msgid "Theme Templates:"
+msgstr "Mavzu şablonlari:"
+
+#. i18n: ectx: Menu (edit)
+#: headerthemeeditorui.rc:16
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (Display)
+#: headerthemeeditorui.rc:22
+#, kde-format
+msgid "&Display"
+msgstr "&Köriniş"
+
+#: main.cpp:26
+#, kde-format
+msgid "Header Theme Editor"
+msgstr "Sarlavha mavzusi tahrirlovçisi"
+
+#: main.cpp:28
+#, kde-format
+msgid "Messageviewer Header Theme Editor"
+msgstr "Messageviewer sarlavha mavzusi tahrirlovçisi"
+
+#: main.cpp:30
+#, kde-format
+msgid "Copyright © 2013-%1 headerthemeeditor authors"
+msgstr "Mualliflik huquqi © 2013-%1 headerthemeeditor mualliflari"
+
+#: main.cpp:31
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:31
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: previewwidget.cpp:37
+#, kde-format
+msgctxt "@action:button"
+msgid "Update view"
+msgstr "Körinişni yangilaş"
+
+#: themeconfiguredialog.cpp:30
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: themeconfiguredialog.cpp:40
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Default email:"
+msgstr "Andoza e-poçta:"
+
+#: themeconfiguredialog.cpp:45
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: themeconfiguredialog.cpp:48
+#, kde-format
+msgid "Default Template"
+msgstr "Andoza şablon"
+
+#: themedefaulttemplate.cpp:14
+#, kde-format
+msgid "Subject"
+msgstr "Subyekt"
+
+#: themedefaulttemplate.cpp:21
+#, kde-format
+msgid "From"
+msgstr "Qayerdan"
+
+#: themedefaulttemplate.cpp:28
+#, kde-format
+msgid "To"
+msgstr "Qayerga"
+
+#: themedefaulttemplate.cpp:35
+#, kde-format
+msgid "Cc"
+msgstr "Nusxa"
+
+#: themeeditormainwindow.cpp:82
+#, kde-format
+msgid "Load Recent Theme..."
+msgstr "Yaqindagi mavzuni yuklaş..."
+
+#: themeeditormainwindow.cpp:89
+#, kde-format
+msgctxt "@action"
+msgid "Add Extra Page..."
+msgstr "Qöşimça sahifa qöşiş..."
+
+#: themeeditormainwindow.cpp:94
+#, kde-format
+msgid "Upload theme..."
+msgstr "Mavzuni yuklaş..."
+
+#: themeeditormainwindow.cpp:100
+#, kde-format
+msgid "New theme..."
+msgstr "Yangi mavzu..."
+
+#: themeeditormainwindow.cpp:103
+#, kde-format
+msgid "Open theme..."
+msgstr "Mavzuni oçiş..."
+
+#: themeeditormainwindow.cpp:105
+#, kde-format
+msgid "Save theme"
+msgstr "Mavzuni saqlaş"
+
+#: themeeditormainwindow.cpp:108
+#, kde-format
+msgid "Save theme as..."
+msgstr "Mavzuni boşqa nom bilan saqlaş..."
+
+#: themeeditormainwindow.cpp:114
+#, kde-format
+msgctxt "@action"
+msgid "Install theme"
+msgstr "Mavzuni örnatiş"
+
+#: themeeditormainwindow.cpp:118
+#, kde-format
+msgctxt "@action"
+msgid "Insert File..."
+msgstr "Fayl qöyiş..."
+
+#: themeeditormainwindow.cpp:124
+#, kde-format
+msgid "Printing mode"
+msgstr "Çop etiş rejimi"
+
+#: themeeditormainwindow.cpp:129
+#, kde-format
+msgid "Normal mode"
+msgstr "Oddiy rejim"
+
+#: themeeditormainwindow.cpp:135
+#, kde-format
+msgctxt "@action"
+msgid "Manage themes..."
+msgstr "Mavzularni boşqariş..."
+
+#: themeeditormainwindow.cpp:139
+#, kde-format
+msgid "Update view"
+msgstr "Körinişni yangilaş"
+
+#: themeeditormainwindow.cpp:217 themeeditormainwindow.cpp:350
+#, kde-format
+msgid "Select theme directory"
+msgstr "Mavzu katalogini tanlang"
+
+#: themeeditormainwindow.cpp:233
+#, kde-format
+msgid "Directory does not contain a theme file. We cannot load theme."
+msgstr "Katalogda mavzu fayli yöq. Mavzuni yuklab bölmaydi."
+
+#: themeeditorpage.cpp:39
+#, kde-format
+msgid "Editor (%1)"
+msgstr "Tahrirlovçi (%1)"
+
+#: themeeditorpage.cpp:48
+#, kde-format
+msgid "Desktop File"
+msgstr "Desktop fayli"
+
+#: themeeditorpage.cpp:159
+#, kde-format
+msgid "Theme already exists. Do you want to overwrite it?"
+msgstr "Mavzu allaqaçon mavjud. Uning ustidan yozişni xohlaysizmi?"
+
+#: themeeditorpage.cpp:160
+#, kde-format
+msgid "Theme already exists"
+msgstr "Mavzu allaqaçon mavjud"
+
+#: themeeditorpage.cpp:168
+#, kde-format
+msgid "Cannot create theme folder."
+msgstr "Mavzu jildini yaratib bölmadi."
+
+#: themeeditorpage.cpp:179
+#, kde-format
+msgid "Theme installed in \"%1\""
+msgstr "Mavzu «%1» ga örnatildi"
+
+#: themeeditorpage.cpp:200
+#, kde-format
+msgid "We cannot add preview file in zip file"
+msgstr "Zip fayliga oldindan köriş faylini qöşib bölmaydi"
+
+#: themeeditorpage.cpp:200
+#, kde-format
+msgid "Failed to add file."
+msgstr "Fayl qöşib bölmadi."
+
+#: themeeditorpage.cpp:214
+#, kde-format
+msgid "My favorite KMail header"
+msgstr "Mening sevimli KMail sarlavham"
+
+#: themeeditorpage.cpp:237
+#, kde-format
+msgid "Filename of extra page"
+msgstr "Qöşimça sahifa fayl nomi"
+
+#: themeeditorpage.cpp:237
+#, kde-format
+msgid "Filename:"
+msgstr "Fayl nomi:"
+
+#: themeeditorpage.cpp:285
+#, kde-format
+msgid "Do you want to save current project?"
+msgstr "Joriy loyihani saqlaşni xohlaysizmi?"
+
+#: themeeditorpage.cpp:286
+#, kde-format
+msgid "Save current project"
+msgstr "Joriy loyihani saqlaş"
+
+#: themetemplatewidget.cpp:36
+#, kde-format
+msgid "You can drag and drop element on editor to import template"
+msgstr ""
+"Şablonni import qiliş uçun elementni tahrirlovçiga sudrab taşlaşingiz mumkin"

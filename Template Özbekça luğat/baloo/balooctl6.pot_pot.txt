@@ -1,0 +1,97 @@
+Source text - Tarjima text
+Your names - İsmingiz
+Your emails - Elektron poçtangiz
+Immediately clear entries from the index - Yozuvlarni indeksdan darhol tozalaş
+Manipulate the Baloo configuration - Baloo moslamalarini boşqariş
+The config command can be used to manipulate the Baloo Configuration\n - config buyruğidan Baloo moslamalarini boşqariş uçun foydalaniş mumkin\n
+Usage: balooctl config <command>\n\n - Foydalaniş: balooctl config <buyruq>\n\n
+Possible Commands:\n - Mumkin bölgan buyruqlar:\n
+Add a value to config parameter - Moslama parametriga qiymat qöşiş
+Remove a value from a config parameter - Moslama parametridan qiymatni olib taşlaş
+Show the value of a config parameter - Moslama parametri qiymatini körsatiş
+Set the value of a config parameter - Moslama parametri qiymatini belgilaş
+Display this help menu - Uşbu yordam menyusini körsatiş
+The following configuration options may be listed:\n\n - Quyidagi moslama parametrlari röyxatga olinişi mumkin:\n\n
+Controls if Baloo indexes hidden files and folders - Baloo yaşirin fayl va jildlarni indekslaydimi-yöqmi boşqaradi
+Controls if Baloo indexes file content - Baloo fayl tarkibini indekslaydimi-yöqmi boşqaradi
+The list of folders which Baloo indexes - Baloo indekslaydigan jildlar röyxati
+The list of folders which Baloo will never index - Baloo heç qaçon indekslamaydigan jildlar röyxati
+The list of filters which are used to exclude files - Fayllarni istisno qiliş uçun işlatiladigan filtrlar röyxati
+The list of mimetypes which are used to exclude files - Fayllarni istisno qiliş uçun işlatiladigan MIME turlari röyxati
+Config parameter could not be found\n - Moslama parametri topilmadi\n
+The following configuration options may be modified:\n\n - Quyidagi moslama parametrlarini özgartiriş mumkin:\n\n
+A folder must be provided\n - Jild körsatilişi kerak\n
+%1 is not in the list of include folders - %1 qöşiladigan jildlar röyxatida yöq
+%1 is not in the list of exclude folders - %1 istisno qilinadigan jildlar röyxatida yöq
+A filter must be provided\n - Filtr körsatilişi kerak\n
+%1 is not in list of exclude filters - %1 istisno filtrlar röyxatida yöq
+A mimetype must be provided\n - MIME turi körsatilişi kerak\n
+%1 is not in list of exclude mimetypes - %1 istisno MIME turlari röyxatida yöq
+Path does not exist\n - Yöl mavjud emas\n
+Path is not a directory\n - Yöl katalog emas\n
+%1 is already in the list of include folders - %1 allaqaçon qöşiladigan jildlar röyxatida
+%1 is in the list of exclude folders - %1 istisno qilinadigan jildlar röyxatida
+%1 is already in the list of exclude folders - %1 allaqaçon istisno qilinadigan jildlar röyxatida
+%1 is in the list of include folders - %1 qöşiladigan jildlar röyxatida
+Exclude filter is already in the list\n - İstisno filtri allaqaçon röyxatda\n
+Exclude mimetype is already in the list\n - İstisno MIME turi allaqaçon röyxatda\n
+A value must be provided\n - Qiymat körsatilişi kerak\n
+Invalid value\n - Yaroqsiz qiymat\n
+Immediately index files - Fayllarni darhol indekslas
+balooctl - balooctl
+Vishesh Handa - Vishesh Handa
+The command to execute - Bajariladigan buyruq
+Print the status of the indexer - İndekslovçi holatini çop etiş
+Enable the file indexer - Fayl indekslovçisini yoqiş
+Disable the file indexer - Fayl indekslovçisini öçiriş
+Remove the index database - İndeks maʼlumotlar bazasini olib taşlaş
+Suspend the file indexer - Fayl indekslovçisini vaqtinça töxtatiş
+Resume the file indexer - Fayl indekslovçisini davom ettiriş
+Check for any unindexed files and index them - İndekslanmagan fayllarni tekşiriş va ularni indekslas
+Index the specified files - Körsatilgan fayllarni indekslas
+Forget the specified files - Körsatilgan fayllarni unutiş
+Modify the Baloo configuration - Baloo moslamalarini özgartiriş
+Monitor the file indexer - Fayl indekslovçisini kuzatiş
+Display the disk space used by index - İndeks tomonidan band qilingan disk joyini körsatiş
+Display files which could not be indexed - İndekslab bölmagan fayllarni körsatiş
+Output format <%1|%2|%3>.\nThe default format is \"%1\".\nOnly applies to \"%4\" - Çiqariş formati <%1|%2|%3>.\nStandart format: \"%1\".\nFaqat \"%4\" ga qöllaniladi
+format - format
+Ok - Yaxşi
+File path ignored - Fayl yöli eʼtiborsiz qoldirildi
+File type ignored - Fayl turi eʼtiborsiz qoldirildi
+File type not supported - Fayl turi qöllab-quvvatlanmaydi
+File too large - Fayl juda katta
+File not found - Fayl topilmadi
+Failed to extract metadata/content - Metamaʼlumot/tarkibni ajratib oliş amalga oşmadi
+<unknown> [%1] - <nomaʼlum> [%1]
+Press ctrl+c to stop monitoring\n - Kuzatişni töxtatiş uçun ctrl+c tugmalarini bosing\n
+Waiting for file indexer to start\n - Fayl indekslovçisi işga tuşişi kutilmoqda\n
+Press Ctrl+C to stop monitoring\n - Kuzatişni töxtatiş uçun Ctrl+C tugmalarini bosing\n
+File indexer is running\n - Fayl indekslovçisi işlamoqda\n
+Indexing: %1 - İndekslanmoqda: %1
+: %1\n - : %1\n
+CLI interface for monitoring Baloo - Baloo ni kuzatiş uçun buyruq satri interfeysi
+Remove the complete DB, and restart the daemon if enabled - Töliq maʼlumotlar bazasini olib taşlaş va agar yoqilgan bölsa demonni qayta işga tuşiriş
+Print the status of the Indexer - İndekslovçi holatini çop etiş
+File ignored - Fayl eʼtiborsiz qoldirildi
+Basic Indexing: Disabled - Asosiy indekslas: Öçirilgan
+Basic Indexing: Scheduled - Asosiy indekslas: Rejalaştirilgan
+Basic Indexing: Done - Asosiy indekslas: Bajarildi
+Content Indexing: Scheduled - Tarkibni indekslas: Rejalaştirilgan
+Content Indexing: Failed - Tarkibni indekslas: Amalga oşmadi
+Content Indexing: Done - Tarkibni indekslas: Bajarildi
+Ignoring non-existent file %1 - Mavjud bölmagan %1 fayli eʼtiborsiz qoldirilmoqda
+Ignoring symlink/special file %1 - Ramziy havola/maxsus %1 fayli eʼtiborsiz qoldirilmoqda
+File: %1 - Fayl: %1
+Output format \"%1\" is invalid, use one of:\n - \"%1\" çiqariş formati yaroqsiz, quyidagilardan birini işlating:\n
+- %1\n - - %1\n
+Baloo is currently disabled. To enable, please run %1\n - Baloo hozirda öçirilgan. Yoqiş uçun %1 ni işga tuşiring\n
+Baloo Index could not be opened\n - Baloo indeksini oçib bölmadi\n
+Baloo File Indexer is running\n - Baloo fayl indekslovçisi işlamoqda\n
+Indexer state: %1 - İndekslovçi holati: %1
+Baloo File Indexer is not running\n - Baloo fayl indekslovçisi işlamayapti\n
+Total files indexed: %1 - Jami indekslangan fayllar: %1
+Files waiting for content indexing: %1 - Tarkibni indekslasni kutayotgan fayllar: %1
+Files failed to index: %1 - İndekslas amalga oşmagan fayllar: %1
+Current size of index is %1 - İndeksning joriy ölçami: %1
+Index does not exist yet\n - İndeks hali mavjud emas\n

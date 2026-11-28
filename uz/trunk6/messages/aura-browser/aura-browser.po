@@ -1,0 +1,515 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: aura-browser\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 00:58+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: main.cpp:49
+#, kde-format
+msgid "Aura Browser"
+msgstr "Aura brauzeri"
+
+#: main.cpp:51
+#, kde-format
+msgid "Browse the web from your couch"
+msgstr "Divandan turmasdan internetni körib çiqing"
+
+#: main.cpp:53
+#, kde-format
+msgid "© 2022-2026 KDE Community"
+msgstr "© 2022-2026 KDE hamjamiyati"
+
+#: main.cpp:54
+#, kde-format
+msgid "Aditya Mehra"
+msgstr "Aditya Mehra"
+
+#: main.cpp:55
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: main.cpp:65
+#, kde-format
+msgid "Web pages to open"
+msgstr "Oçiladigan veb-sahifalar"
+
+#: qml/AddressDialog.qml:36
+#, kde-format
+msgctxt "@action:button suggestion, %1 is the typed text"
+msgid "Search for \"%1\""
+msgstr "\"%1\" ni qidiriş"
+
+#: qml/AddressDialog.qml:36
+#, kde-format
+msgctxt "@action:button suggestion, %1 is the typed address"
+msgid "Go to %1"
+msgstr "%1 manziliga ötiş"
+
+#: qml/AddressDialog.qml:109
+#, kde-format
+msgctxt "@title address dialog, opening a new tab"
+msgid "New tab"
+msgstr "Yangi varaq"
+
+#: qml/AddressDialog.qml:109
+#, kde-format
+msgctxt "@title address dialog"
+msgid "Search or enter address"
+msgstr "Qidiring yoki manzilni kiriting"
+
+#: qml/AddressDialog.qml:119
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search the web, or type an address"
+msgstr "Internetdan qidiring yoki manzilni yozing"
+
+#: qml/BrowserControls.qml:124
+#, kde-format
+msgctxt "@info:status %1 is the page load progress in percent"
+msgid "Loading… %1%"
+msgstr "Yuklanmoqda… %1%"
+
+#: qml/BrowserControls.qml:127
+#, kde-format
+msgctxt "@info:status %1 is the page zoom in percent"
+msgid "Zoom %1%"
+msgstr "Masştab %1%"
+
+#: qml/BrowserControls.qml:155
+#, kde-format
+msgctxt "@action:button go back in page history"
+msgid "Back"
+msgstr "Orqaga"
+
+#: qml/BrowserControls.qml:169
+#, kde-format
+msgctxt "@action:button go forward in page history"
+msgid "Forward"
+msgstr "Oldinga"
+
+#: qml/BrowserControls.qml:181
+#, kde-format
+msgctxt "@action:button leave the page and show the home screen"
+msgid "Home"
+msgstr "Home"
+
+#: qml/BrowserControls.qml:197
+#, kde-format
+msgctxt "@info accessible name, %1 is the page address"
+msgid "Address: %1"
+msgstr "Manzil: %1"
+
+#: qml/BrowserControls.qml:205
+#, kde-format
+msgctxt "@action:button stop loading the page"
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: qml/BrowserControls.qml:205
+#, kde-format
+msgctxt "@action:button reload the page"
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: qml/BrowserControls.qml:211
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom out"
+msgstr "Kiçraytiriş"
+
+#: qml/BrowserControls.qml:216
+#, kde-format
+msgctxt "@action:button"
+msgid "Zoom in"
+msgstr "Kattalaştiriş"
+
+#: qml/BrowserControls.qml:221
+#, kde-format
+msgctxt "@action:button"
+msgid "New tab"
+msgstr "Yangi varaq"
+
+#: qml/BrowserControls.qml:226
+#, kde-format
+msgctxt "@action:button"
+msgid "Close tab"
+msgstr "Varaqni yopiş"
+
+#: qml/BrowserControls.qml:255
+#, kde-format
+msgctxt "@title:group"
+msgid "1 tab"
+msgid_plural "%1 tabs"
+msgstr[0] "1 ta varaqa"
+msgstr[1] "%1 ta varaqa"
+
+#: qml/BrowserPage.qml:155
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 use your microphone?"
+msgstr "%1 ga mikrofoningizdan foydalanişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:157
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 use your camera?"
+msgstr "%1 ga kamerangizdan foydalanişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:159
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 use your camera and microphone?"
+msgstr "%1 ga kamera va mikrofoningizdan foydalanişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:162
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 see your screen?"
+msgstr "%1 ga ekraningizni körişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:164
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 show notifications?"
+msgstr "%1 ga bildirişnomalar körsatişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:166
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 know your location?"
+msgstr "%1 ga joylaşuvingizni bilişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:168
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 use the clipboard?"
+msgstr "%1 ga vaqtinça xotiradan foydalanişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:170
+#, kde-format
+msgctxt "@title:window %1 is a website host name"
+msgid "Let %1 use this feature?"
+msgstr "%1 ga uşbu funksiyadan foydalanişga ruxsat berasizmi?"
+
+#: qml/BrowserPage.qml:177
+#, kde-format
+msgctxt "@info"
+msgid "You can change your mind by clearing site data in the settings."
+msgstr ""
+"Sozlamalarda sayt maʼlumotlarini tozalaş orqali fikringizni özgartirişingiz mu"
+"mkin."
+
+#: qml/BrowserPage.qml:183
+#, kde-format
+msgctxt "@action:button grant a site permission"
+msgid "Allow"
+msgstr "Ruxsat beriş"
+
+#: qml/BrowserPage.qml:184
+#, kde-format
+msgctxt "@action:button deny a site permission"
+msgid "Don't Allow"
+msgstr "Ruxsat bermaslik"
+
+#: qml/HomePage.qml:59
+#, kde-format
+msgctxt "@title"
+msgid "Browse the web"
+msgstr "Internetni köriş"
+
+#: qml/HomePage.qml:72
+#, kde-format
+msgctxt "@action:button opens the address dialog"
+msgid "Search or enter address"
+msgstr "Qidiring yoki manzilni kiriting"
+
+#: qml/HomePage.qml:84
+#, kde-format
+msgctxt "@title:group"
+msgid "1 open tab"
+msgid_plural "%1 open tabs"
+msgstr[0] "1 ta oçiq varaqa"
+msgstr[1] "%1 ta oçiq varaqa"
+
+#: qml/HomePage.qml:115
+#, kde-format
+msgctxt "@title:window"
+msgid "Close this tab?"
+msgstr "Uşbu varaqni yopasizmi?"
+
+#: qml/HomePage.qml:128
+#, kde-format
+msgctxt "@action:button"
+msgid "Close Tab"
+msgstr "Tabni yopiş"
+
+#: qml/Main.qml:23
+#, kde-format
+msgctxt "@title:window"
+msgid "Aura Browser"
+msgstr "Aura brauzeri"
+
+#: qml/Main.qml:31
+#, kde-format
+msgctxt "@action:button sidebar page"
+msgid "Home"
+msgstr "Home"
+
+#: qml/Main.qml:36
+#, kde-format
+msgctxt "@action:button sidebar page"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/Main.qml:162
+#, kde-format
+msgctxt "@title sidebar header"
+msgid "Aura Browser"
+msgstr "Aura brauzeri"
+
+#: qml/Main.qml:233
+#, kde-format
+msgctxt "@info:status %1 is a file name"
+msgid "Downloading %1"
+msgstr "%1 yuklab olinmoqda"
+
+#: qml/Main.qml:238
+#, kde-format
+msgctxt "@info:status %1 is a file name"
+msgid "Saved %1 to Downloads"
+msgstr "%1 Yuklanmalar jildiga saqlandi"
+
+#: qml/Main.qml:240
+#, kde-format
+msgctxt "@info:status %1 is a file name, %2 is the error reason"
+msgid "Could not download %1: %2"
+msgstr "%1 ni yuklab olib bölmadi: %2"
+
+#: qml/SettingsPage.qml:31
+#, kde-format
+msgctxt "@item:inlistbox page zoom, %1 is the current zoom in percent"
+msgid "Automatic (%1%)"
+msgstr "Avtomatik (%1%)"
+
+#: qml/SettingsPage.qml:32 qml/SettingsPage.qml:33 qml/SettingsPage.qml:34
+#: qml/SettingsPage.qml:35 qml/SettingsPage.qml:36
+#, kde-format
+msgctxt "@item:inlistbox page zoom, %1 is a percentage"
+msgid "%1%"
+msgstr "%1%"
+
+#: qml/SettingsPage.qml:40
+#, kde-format
+msgctxt "@item:inlistbox pointer speed"
+msgid "Slow"
+msgstr "Sekin"
+
+#: qml/SettingsPage.qml:41
+#, kde-format
+msgctxt "@item:inlistbox pointer speed"
+msgid "Normal"
+msgstr "Oddiy"
+
+#: qml/SettingsPage.qml:42
+#, kde-format
+msgctxt "@item:inlistbox pointer speed"
+msgid "Fast"
+msgstr "Tez"
+
+#: qml/SettingsPage.qml:43
+#, kde-format
+msgctxt "@item:inlistbox pointer speed"
+msgid "Fastest"
+msgstr "Eng tez"
+
+#: qml/SettingsPage.qml:58
+#, kde-format
+msgctxt "@title"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: qml/SettingsPage.qml:69
+#, kde-format
+msgctxt "@title:group"
+msgid "Browsing"
+msgstr "Köriş"
+
+#: qml/SettingsPage.qml:75
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Search engine"
+msgstr "Qidiruv tizimi"
+
+#: qml/SettingsPage.qml:92
+#, kde-format
+msgctxt "@option:check"
+msgid "Block ads"
+msgstr "Reklamalarni bloklaş"
+
+#: qml/SettingsPage.qml:93
+#, kde-format
+msgctxt "@info"
+msgid "Hides ads and trackers on most sites"
+msgstr "Aksariyat saytlarda reklamalar va kuzatuvçilarni yaşiradi"
+
+#: qml/SettingsPage.qml:104
+#, kde-format
+msgctxt "@option:check"
+msgid "Dark pages"
+msgstr "Qoronği sahifalar"
+
+#: qml/SettingsPage.qml:105
+#, kde-format
+msgctxt "@info"
+msgid "Shows light pages in dark colors"
+msgstr "Yoruğ sahifalarni qoronği ranglarda körsatadi"
+
+#: qml/SettingsPage.qml:116
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Page zoom"
+msgstr "Sahifa masştabi"
+
+#: qml/SettingsPage.qml:130
+#, kde-format
+msgctxt "@option:check"
+msgid "Reopen tabs"
+msgstr "Varaqlarni qayta oçiş"
+
+#: qml/SettingsPage.qml:131
+#, kde-format
+msgctxt "@info"
+msgid "Brings back the tabs that were open when the browser last closed"
+msgstr "Brauzer oxirgi marta yopilganda oçiq bölgan varaqlarni qaytaradi"
+
+#: qml/SettingsPage.qml:141
+#, kde-format
+msgctxt "@title:group"
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#: qml/SettingsPage.qml:149
+#, kde-format
+msgctxt "@title:group"
+msgid "Remote control"
+msgstr "Masofadan boşqariş"
+
+#: qml/SettingsPage.qml:154
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Arrow keys on pages"
+msgstr "Sahifalardagi yönaliş tugmalari"
+
+#: qml/SettingsPage.qml:156
+#, kde-format
+msgctxt "@item:inlistbox what the arrow keys do on pages"
+msgid "Move between links"
+msgstr "Havolalar orasida harakatlaniş"
+
+#: qml/SettingsPage.qml:156
+#, kde-format
+msgctxt "@item:inlistbox what the arrow keys do on pages"
+msgid "Move a pointer"
+msgstr "Körsatkiçni siljitiş"
+
+#: qml/SettingsPage.qml:166
+#, kde-format
+msgctxt "@label:listbox"
+msgid "Pointer speed"
+msgstr "Körsatkiç tezligi"
+
+#: qml/SettingsPage.qml:179
+#, kde-format
+msgctxt "@title:group"
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+#: qml/SettingsPage.qml:186
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear site data…"
+msgstr "Sayt maʼlumotlarini tozalaş…"
+
+#: qml/SettingsPage.qml:187
+#, kde-format
+msgctxt "@info"
+msgid "Signs you out of sites, and forgets cached pages and permissions"
+msgstr "Saytlardan çiqaradi hamda keşlangan sahifalar va ruxsatlarni unutadi"
+
+#: qml/SettingsPage.qml:193
+#, kde-format
+msgctxt "@title:group"
+msgid "About"
+msgstr "Haqida"
+
+#: qml/SettingsPage.qml:205
+#, kde-format
+msgctxt "@title:window"
+msgid "Clear site data?"
+msgstr "Sayt maʼlumotlarini tozalaysizmi?"
+
+#: qml/SettingsPage.qml:210
+#, kde-format
+msgctxt "@info"
+msgid "You will be signed out of sites."
+msgstr "Siz saytlardan çiqarilasiz."
+
+#: qml/SettingsPage.qml:214
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: qml/SettingsPage.qml:217
+#, kde-format
+msgctxt "@info:status"
+msgid "Site data cleared"
+msgstr "Sayt maʼlumotlari tozalandi"
+
+#: qml/SiteCard.qml:27
+#, kde-format
+msgid "Current tab"
+msgstr "Joriy varaq"
+
+#: qml/SiteCard.qml:59
+#, kde-format
+msgctxt "@info:status the tab being shown"
+msgid "Current"
+msgstr "Joriy"
+
+#: qml/WebView.qml:125
+#, kde-format
+msgctxt "@info:status"
+msgid "Blocked a pop-up window"
+msgstr "Qalqib çiquvçi oyna bloklandi"
+
+#: qml/WebView.qml:146
+#, kde-format
+msgctxt "@info:status"
+msgid "This page keeps crashing, so it was stopped"
+msgstr "Bu sahifa doimiy ravişda işdan çiqmoqda, şu sababli u töxtatildi"

@@ -1,0 +1,82 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.ktrip.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.ktrip.appdata.xml:14
+msgid "KTrip"
+msgstr "KTrip"
+
+#. (itstool) path: component/summary
+#: org.kde.ktrip.appdata.xml:15
+msgid "Public transport navigator"
+msgstr "Jamoat transporti navigatori"
+
+#. (itstool) path: description/p
+#: org.kde.ktrip.appdata.xml:17
+msgid "KTrip helps you navigate in public transport. It allows you to find journeys between specified locations, departures for a specific station and shows real-time delay and disruption information."
+msgstr "KTrip jamoat transportida harakatlanişga yordam beradi. U körsatilgan joylar orasidagi yönalişlarni, maʼlum bir bekatdan jönaşlarni topiş imkonini beradi hamda real vaqtdagi keçikişlar va uzilişlar haqida maʼlumot körsatadi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.ktrip.appdata.xml:21
+msgid "Journey view"
+msgstr "Safar körinişi"
+
+#. (itstool) path: description/p
+#: org.kde.ktrip.appdata.xml:101
+msgid "Plasma Mobile Gear 22.06 release"
+msgstr "Plasma Mobile Gear 22.06 relizi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:103
+msgid "Translation updates"
+msgstr "Tarjima yangilanişlari"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:112
+msgid "Fix application icon on Windows"
+msgstr "Windowsʼda ilova nişonçasi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:113 org.kde.ktrip.appdata.xml:121
+msgid "Code refactoring and improvements."
+msgstr "Kodni qayta işlaş va yaxşilaşlar."
+
+#. (itstool) path: description/p
+#: org.kde.ktrip.appdata.xml:136
+msgid "Plasma Mobile Gear 21.06 release"
+msgstr "Plasma Mobile Gear 21.06 relizi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:138
+msgid "Show correct version number in About page"
+msgstr "Haqida sahifasida töğri versiya raqamini körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:139
+msgid "Fix app icon being unsharp in About page"
+msgstr "Haqida sahifasida ilova nişonçasining xiraligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:140
+msgid "Fix text overflow in departures page"
+msgstr "Jönaşlar sahifasida matn toşib ketişi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktrip.appdata.xml:141
+msgid "Set proper category in desktop file"
+msgstr "desktop faylida töğri toifa belgilandi"

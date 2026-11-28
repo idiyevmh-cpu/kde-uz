@@ -1,0 +1,108 @@
+Source text - Tarjima text
+None - Yöq
+see - köriş
+talk - gaplaşiş
+own - egalik qiliş
+OFF - ÖÇİRİLGAN
+read/write - öqiş/yoziş
+read-only - faqat öqiş
+create - yaratış
+Internet connection - Internetga ulaniş
+Inter-process communication - Jarayonlararo aloqa
+X11 windowing system - X11 oyna tizimi
+Wayland windowing system - Wayland oyna tizimi
+Fallback to X11 windowing system - X11 oyna tizimiga qaytış
+Pulseaudio sound server - Pulseaudio ovoz serveri
+Session bus access - Seans şinasiga kiriş
+System bus access - Tizim şinasiga kiriş
+Remote login access - Masofadan kiriş ruxsati
+Smart card access - Smart-kartaga kiriş
+Print system access - Çop etiş tizimiga kiriş
+Kernel-based Virtual Machine access - Yadroga asoslangan virtual maşinaga (KVM) kiriş
+Direct graphic rendering - Töğridan-töğri grafik renderlaş
+Host dev/shm - Xost dev/shm
+Device access - Qurilmaga kiriş
+System calls by development tools - İşlab çiqariş vositalarining tizim çağiruvlari
+Run multiarch/multilib binaries - Multiarch/multilib ikkilik fayllarni işga tuşiriş
+Bluetooth - Bluetooth
+Canbus socket access - Canbus soketiga kiriş
+Share dev/shm across all instances of an app per user ID - Har bir foydalanuvçi ID si uçun ilovaning barça nusxalari orasida dev/shm ni ulaşiş
+All user files - Barça foydalanuvçi fayllari
+All system files - Barça tizim fayllari
+All system libraries, executables and binaries - Barça tizim kutubxonalari, bajariladigan va ikkilik fayllar
+All system configurations - Barça tizim konfiguratsiyalari
+Basic Permissions - Asosiy ruxsatlar
+Filesystem Access - Fayl tizimiga kiriş
+Advanced Permissions - Kengaytirilgan ruxsatlar
+Subsystems Shared - Ulaşilgan quyi tizimlar
+Sockets - Soketlar
+Device Access - Qurilmaga kiriş
+Features Allowed - Ruxsat etilgan funksiyalar
+Session Bus Policy - Seans şinasi siyosati
+System Bus Policy - Tizim şinasi siyosati
+Environment - Muhit
+Add a new filesystem path - Yangi fayl tizimi yölini qöşiş
+Add a new session bus - Yangi seans şinasini qöşiş
+Add a new system bus - Yangi tizim şinasini qöşiş
+Add a new environment variable - Yangi muhit özgaruvçisini qöşiş
+Record the Screen - Ekranni yozib oliş
+Control the Clipboard - Vaqtinçalık xotirani boşqariş
+Keyboard - Klaviatura
+Mouse - Siçqonça
+Touchscreen - Sensorli ekran
+Control %1 - %1 ni boşqariş
+Window "%1" of %2 - %2 ning «%1» oynasi
+Region at (%1,%2) with size %3x%4 - (%1,%2) koordinatasidagi %3x%4 ölçamli hudud
+Virtual Screen - Virtual ekran
+The entire Workspace - Butun iş maydoni
+A disconnected Screen at %1 - %1 dagi uzilgan ekran
+Capture input from: %1 - Kiritişni şu yerdan oliş: %1
+Set Environment Variable - Muhit özgaruvçisini örnatiş
+Name: - Nomi:
+Value: - Qiymati:
+Apply Permissions - Ruxsatlarni qöllaş
+The permissions of application %1 have been changed. Do you want to apply these changes or discard them? - %1 ilovasining ruxsatlari özgartirildi. Uşbu özgartirişlarni qöllaysizmi yoki bekor qilasizmi?
+%1 – Flatpak Settings - %1 – Flatpak sozlamalari
+ID %1 - ID %1
+Hide advanced permissions - Kengaytirilgan ruxsatlarni yaşiriş
+Show advanced permissions - Kengaytirilgan ruxsatlarni körsatiş
+Add New… - Yangi qöşiş…
+Add New File System Permission - Yangi fayl tizimi ruxsatini qöşiş
+Select an application from the list to view its permissions here - Ruxsatlarini şu yerda köriş uçun röyxatdan ilovani tanlang
+Manage Flatpak Settings - Flatpak sozlamalarini boşqariş
+General: - Umumiy:
+Send notifications - Bildirişnomalar yuboriş
+Block automatic sleep and screen locking - Avtomatik uyqu va ekran qulflanişini bloklaş
+Activate game mode - Öyin rejimini faollaştiriş
+Allows the application to activate game mode if you are using it on your system. - Agar tizimingizda işlatayotgan bölsangiz, ilovaga öyin rejimini faollaştirişga ruxsat beradi.
+Gain higher process priority - Yuqoriroq jarayon ustuvorligini oliş
+Take screenshots: - Skrinşot oliş:
+Ask Once - Bir marta söraş
+Deny - Rad etiş
+Allow - Ruxsat beriş
+Always Ask - Har doim söraş
+Camera access: - Kameraga kiriş:
+Location accuracy: - Joylaşuv aniqligi:
+Deny - Rad etiş
+Country - Mamlakat
+City - Şahar
+Neighborhood - Mahalla
+Street - Köça
+Exact - Aniq
+Set desktop and lock screen background: - İş stoli va qulf ekrani orqa fonini örnatiş:
+Screen sharing: - Ekranni ulaşiş:
+Manage %1 Session - %1 seansini boşqariş
+%1 – Screencast Sessions - %1 – Ekran translyatsiyasi seanslari
+Capture pointer & keyboard input: - Körsatkiç va klaviatura kiritişini oliş:
+%1 – Input Capture Sessions - %1 – Kiritişni oliş seanslari
+ Remote control: -  Masofadan boşqariş:
+Control pointer & keyboard, and share screen with other apps without asking - Söramasdan körsatkiç va klaviaturani boşqariş hamda ekranni boşqa ilovalar bilan ulaşiş
+%1 – Remote Desktop Sessions - %1 – Masofaviy iş stoli seanslari
+Revoke - Qaytarib oliş
+Revoke All - Barçasini qaytarib oliş
+Add Filesystem Path Permission - Fayl tizimi yöli ruxsatini qöşiş
+Add Session Bus Permission - Seans şinasi ruxsatini qöşiş
+Add System Bus Permission - Tizim şinasi ruxsatini qöşiş
+Enter filesystem path: - Fayl tizimi yölini kiriting:
+Enter session bus name: - Seans şinasi nomini kiriting:
+Enter system bus name: - Tizim şinasi nomini kiriting:

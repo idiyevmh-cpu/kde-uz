@@ -1,0 +1,236 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kclockd\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-20 00:49+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: alarm.cpp:75 alarm.h:51
+#, kde-format
+msgid "Alarm"
+msgstr "Budilnik"
+
+#: alarm.cpp:79 timer.cpp:69
+#, kde-format
+msgctxt "@action:button"
+msgid "Dismiss"
+msgstr "Yopiş"
+
+#: alarm.cpp:82
+#, kde-format
+msgid "Dismiss"
+msgstr "Yopiş"
+
+#: alarm.cpp:85
+#, kde-format
+msgid "Snooze"
+msgstr "Keyinga qoldiriş"
+
+#: alarmmodel.cpp:270
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Alarm: <shortcut>%1 %2</shortcut>"
+msgstr "Budilnik: <shortcut>%1 %2</shortcut>"
+
+#: kclockrunner.cpp:74
+#, kde-format
+msgctxt "@action:button Add 1 minute to timer"
+msgid "+1 Minute"
+msgstr "+1 daqiqa"
+
+#: kclockrunner.cpp:75
+#, kde-format
+msgctxt "@action:button"
+msgid "Reset Timer"
+msgstr "Taymerni tiklaş"
+
+#: kclockrunner.cpp:82
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "timer"
+msgstr "taymer"
+
+#: kclockrunner.cpp:99
+#, kde-format
+msgctxt "Timer running or paused (remaining time)"
+msgid "%1 (%2 Remaining)"
+msgstr "%1 (%2 qoldi)"
+
+#: kclockrunner.cpp:101
+#, kde-format
+msgctxt "Timer not running (timer length)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kclockrunner.cpp:112
+#, kde-format
+msgctxt "KRunner category"
+msgid "Timer"
+msgstr "Taymer"
+
+#: kclockrunner.cpp:116
+#, kde-format
+msgctxt "@action"
+msgid "Pause"
+msgstr "Pauza"
+
+#: kclockrunner.cpp:118
+#, kde-format
+msgctxt "@action"
+msgid "Resume"
+msgstr "Davom ettiriş"
+
+#: kclockrunner.cpp:120
+#, kde-format
+msgctxt "@action"
+msgid "Start Timer"
+msgstr "Taymerni boşlaş"
+
+#: kclockrunner.cpp:135
+#, kde-format
+msgctxt "Note this is a KRunner keyword"
+msgid "alarm"
+msgstr "budilnik"
+
+#: kclockrunner.cpp:157
+#, kde-format
+msgctxt "Alarm name (time)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kclockrunner.cpp:167
+#, kde-format
+msgctxt "KRunner category"
+msgid "Alarm"
+msgstr "Budilnik"
+
+#: kclockrunner.cpp:171
+#, kde-format
+msgctxt "@action Dismiss Alarm"
+msgid "Dismiss"
+msgstr "Yopiş"
+
+#: kclockrunner.cpp:174
+#, kde-format
+msgctxt "Disable timer (rings in time)"
+msgid "Disable (Rings in %1)"
+msgstr "Öçiriş (%1 dan söng jiringlaydi)"
+
+#: kclockrunner.cpp:176
+#, kde-format
+msgctxt "@action Enable Alarm"
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: main.cpp:32
+#, kde-format
+msgid "Don’t use PowerDevil for alarms if it is available"
+msgstr "Agar PowerDevil mavjud bölsa, budilniklar uçun undan foydalanmaslik"
+
+#: main.cpp:48
+#, kde-format
+msgid "© 2020–2026 KDE Community"
+msgstr "© 2020–2026 KDE hamjamiyati"
+
+#: main.cpp:49
+#, kde-format
+msgid "Devin Lin"
+msgstr "Devin Lin"
+
+#: main.cpp:50
+#, kde-format
+msgid "Han Young"
+msgstr "Han Young"
+
+#: main.cpp:51
+#, kde-format
+msgid "Kai Uwe Broulik"
+msgstr "Kai Uwe Broulik"
+
+#: main.cpp:51
+#, kde-format
+msgctxt "Author"
+msgid "Desktop Integration"
+msgstr "Iş stoli integratsiyasi"
+
+#: timer.cpp:65
+#, kde-format
+msgid "Timer complete"
+msgstr "Taymer yakunlandi"
+
+#: timer.cpp:292
+#, kde-format
+msgid "Your timer %1 has finished!"
+msgstr "%1 taymeringiz yakunlandi!"
+
+#: timermodel.cpp:287
+#, kde-format
+msgctxt "@action:button Open kclock app"
+msgid "Open Clock"
+msgstr "Soatni oçiş"
+
+#: timermodel.cpp:292
+#, kde-format
+msgctxt "@action:button Add minute to timer"
+msgid "+1 Minute"
+msgstr "+1 daqiqa"
+
+#: timermodel.cpp:295
+#, kde-format
+msgctxt "@action:button Reset timer"
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: timermodel.cpp:298 timermodel.cpp:323
+#, kde-format
+msgctxt "@action:button Pause timer"
+msgid "Pause"
+msgstr "Pauza"
+
+#: timermodel.cpp:316
+#, kde-format
+msgctxt "@title:notification Timer name (paused)"
+msgid "%1 (Paused)"
+msgstr "%1 (Pauzada)"
+
+#: timermodel.cpp:325
+#, kde-format
+msgctxt "@action:button Resume timer"
+msgid "Resume"
+msgstr "Davom ettiriş"
+
+#: xdgportal.cpp:62
+#, kde-format
+msgid ""
+"Allow the clock process to be in the background and launched on startup."
+msgstr ""
+"Soat jarayonining fonda bölişiga va tizim işga tuşganda işga tuşişiga ruxsat b"
+"eriş."
+
+#: xdgportal.cpp:63
+#, kde-format
+msgid "Allow the clock process to run in the background."
+msgstr "Soat jarayonining fonda işlaşiga ruxsat beriş."

@@ -1,0 +1,157 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.knights.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.knights.appdata.xml:9
+msgid "KNights"
+msgstr "KNights"
+
+#. (itstool) path: component/summary
+#: org.kde.knights.appdata.xml:10
+msgid "Chess game"
+msgstr "Şaxmat öyini"
+
+#. (itstool) path: description/p
+#: org.kde.knights.appdata.xml:12
+msgid "KNights is a chess game. As a player, your goal is to defeat your opponent by checkmating their king."
+msgstr "KNights — şaxmat öyini. Öyinçi sifatida sizning maqsadingiz — raqibning şohini mot qilib uni mağlub etişdir."
+
+#. (itstool) path: description/p
+#: org.kde.knights.appdata.xml:15
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:17
+msgid "Local play between two players on the same computer"
+msgstr "Bir kompyuterda ikki öyinçi örtasida mahalliy öyin"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:18
+msgid "Play against any computer program that supports the XBoard protocol"
+msgstr "XBoard protokolini qöllab-quvvatlaydigan har qanday kompyuter dasturiga qarşi öynaş"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:19
+msgid "Play on the Free Internet Chess Server (FICS)"
+msgstr "Bepul Internet Şaxmat Serverida (FICS) öynaş"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:20
+msgid "Watching two computer engines play against each other"
+msgstr "Ikki kompyuter dvigatelining bir-biriga qarşi öyinini kuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:21
+msgid "Support for legal move checking"
+msgstr "Qoidaga mos yurişlarni tekşiriş qöllab-quvvatlovi"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:22
+msgid "Markers for possible moves, opponent’s last move and sources of check"
+msgstr "Mumkin bölgan yurişlar, raqibning oxirgi yurişi va şox manbalari uçun belgilar"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:23
+msgid "Board borders and site notations"
+msgstr "Taxta çegaralari va katak belgilari"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:24
+msgid "Complete time control, with Plasma-styled clocks"
+msgstr "Plasma uslubidagi soatlar bilan töliq vaqt nazorati"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:25
+msgid "Several themes, with the possibility of downloading new ones from within the program"
+msgstr "Bir neçta mavzular, dastur içidan yangilarini yuklab oliş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:26
+msgid "Animated moves (configurable)"
+msgstr "Animatsiyali yurişlar (sozlanadigan)"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:27
+msgid "Views for playing on a chess server, including a seek graph, text console, and chat widget"
+msgstr "Şaxmat serverida öynaş uçun körinişlar: qidiruv grafi, matn konsoli va suhbat vidjeti"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:28
+msgid "Option to undo and redo moves"
+msgstr "Yurişlarni bekor qiliş va qaytariş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:29
+msgid "Graphic interface for making and receiving offers from remote players"
+msgstr "Masofaviy öyinçilardan takliflar yuboriş va qabul qiliş uçun grafik interfeys"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:30
+msgid "Support for the UCI protocol (used by Stockfish, Chessbase, and many others)"
+msgstr "UCI protokolini qöllab-quvvatlaş (Stockfish, ÇessBase va boşqalar tomonidan işlatiladi)"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:31
+msgid "Support for saving and loading Portable game notation (PGN) files"
+msgstr "Portable Game Notation (PGN) fayllarini saqlaş va yuklaş qöllab-quvvatlovi"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:32
+msgid "Speak opponent’s moves"
+msgstr "Raqibning yurişlarini ovoz bilan öqiş"
+
+#. (itstool) path: ul/li
+#: org.kde.knights.appdata.xml:33
+msgid "Ability to control the program via a D-Bus interface"
+msgstr "Dasturni D-Bus interfeysi orqali boşqariş imkoniyati"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:38
+msgid "Knights, chess game"
+msgstr "Knights, şaxmat öyini"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:42
+msgid "Main Window - Human vs. Chess Engine"
+msgstr "Asosiy oyna — Inson va şaxmat dvigateli"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:46
+msgid "Main Window - Chess Engine vs. Chess Engine"
+msgstr "Asosiy oyna — Şaxmat dvigateli va şaxmat dvigateli"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:50
+msgid "\"New Game\" Dialog"
+msgstr "\"Yangi öyin\" oynasi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:54
+msgid "Auto-Detection of Chess Engines"
+msgstr "Şaxmat dvigatellarini avtomatik aniqlaş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:58
+msgid "Playing online - FICS Console"
+msgstr "Onlayn öynaş — FICS konsoli"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.knights.appdata.xml:62
+msgid "Playing online - graphical Seek-Graph"
+msgstr "Onlayn öynaş — grafik qidiruv grafi"

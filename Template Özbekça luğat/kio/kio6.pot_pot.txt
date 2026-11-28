@@ -1,0 +1,1166 @@
+Source text - Tarjima text
+Your names - İsmingiz
+Your emails - Elektron poçtangiz
+Could not modify the ownership of file %1 - %1 faylining egaligini özgartirib bölmadi
+Could not modify the ownership of file <filename>%1</filename>. You have insufficient access to the file to perform the change. - <filename>%1</filename> faylining egaligini özgartirib bölmadi. Özgarişni amalga oşiriş uçun faylga yetarli ruxsatingiz yöq.
+Could not create symlink \"%1\".\nThe destination filesystem (%2) doesn't support symlinks. - \"%1\" ramziy havolasini yaratib bölmadi.\nManzil fayl tizimi (%2) ramziy havolalarni qöllab-quvvatlamaydi.
+Could not create \"%1\".\nThe destination filesystem (%2) disallows the following characters in folder names: %3\nSelecting Replace will replace any invalid characters (in the destination folder name) with an underscore \"_\". - \"%1\" ni yaratib bölmadi.\nManzil fayl tizimi (%2) jild nomlarida quyidagi belgilarga ruxsat bermaydi: %3\n«Almaştiriş»ni tanlaş (manzil jild nomidagi) barça yaroqsiz belgilarni pastki çiziq «_» bilan almaştiradi.
+Could not create \"%1\".\nThe destination filesystem (%2) disallows the following characters in file names: %3\nSelecting Replace will replace any invalid characters (in the destination file name) with an underscore \"_\". - \"%1\" ni yaratib bölmadi.\nManzil fayl tizimi (%2) fayl nomlarida quyidagi belgilarga ruxsat bermaydi: %3\n«Almaştiriş»ni tanlaş (manzil fayl nomidagi) barça yaroqsiz belgilarni pastki çiziq «_» bilan almaştiradi.
+Folder Already Exists - Jild allaqaçon mavjud
+File Already Exists - Fayl allaqaçon mavjud
+Already Exists as Folder - Jild sifatida allaqaçon mavjud
+Trash - Çiqindi qutisi
+%1 changed after it was copied, so it was not deleted. - %1 nusxalangandan keyin özgargan, şuning uçun öçirilmadi.
+No Exec field in %1 - %1 da Exec maydoni yöq
+Could not find the program '%1' - '%1' dasturi topilmadi
+The program '%1' was found at '%2' but it is missing executable permissions. - '%1' dasturi '%2' manzilida topildi, ammo unda bajariliş ruxsati yöq.
+The program '%1' is missing executable permissions. - '%1' dasturida bajariliş ruxsati yöq.
+Syntax error in command %1 coming from %2 - %2 dan kelgan %1 buyruğida sintaksis xatosi
+Terminal %1 not found while trying to run %2 - %2 ni işga tuşirişga urinayotganda %1 terminali topilmadi
+Syntax error in command %1 while trying to run %2 - %2 ni işga tuşirişga urinayotganda %1 buyruğida sintaksis xatosi
+1 day %2 - 1 kun %2
+%1 days %2 - %1 kun %2
+%1 Item - %1 ta element
+%1 Items - %1 ta element
+1 Folder - 1 ta jild
+%1 Folders - %1 ta jild
+1 File - 1 ta fayl
+%1 Files - %1 ta fayl
+%1, %2 (%3) - %1, %2 (%3)
+%1, %2 - %1, %2
+%1 (%2) - %1 (%2)
+%1: %2 - %1: %2
+Moving - Köçirilmoqda
+Source - Manba
+Destination - Manzil
+Renaming - Qayta nomlanmoqda
+Copying - Nusxalanmoqda
+Creating directory - Katalog yaratilmoqda
+Directory - Katalog
+Deleting - Öçirilmoqda
+File - Fayl
+Examining - Tekşirilmoqda
+Transferring - Uzatilmoqda
+Mounting - Ulanmoqda
+Device - Qurilma
+Mountpoint - Ulaş nuqtasi
+Unmounting - Uzilmoqda
+Could not read %1. - %1 ni öqib bölmadi.
+Could not write to %1. - %1 ga yozib bölmadi.
+Could not start process %1. - %1 jarayonini işga tuşirib bölmadi.
+Internal Error\nPlease send a full bug report at https://bugs.kde.org\n%1 - İçki xato\nIltimos, https://bugs.kde.org manziliga töliq xato hisobotini yuboring\n%1
+Malformed URL %1. - Notöğri tuzilgan URL: %1.
+The protocol %1 is not supported. - %1 protokoli qöllab-quvvatlanmaydi.
+The protocol %1 is only a filter protocol. - %1 protokoli faqat filtr protokolidir.
+%1 is a folder, but a file was expected. - %1 — jild, ammo fayl kutilgan edi.
+%1 is a file, but a folder was expected. - %1 — fayl, ammo jild kutilgan edi.
+The file or folder %1 does not exist. - %1 fayli yoki jildi mavjud emas.
+A file named %1 already exists. - %1 nomli fayl allaqaçon mavjud.
+A folder named %1 already exists. - %1 nomli jild allaqaçon mavjud.
+No hostname specified. - Xost nomi körsatilmagan.
+Unknown host %1 - Nomaʼlum xost: %1
+Access denied to %1. - %1 ga kiriş rad etildi.
+Access denied.\nCould not write to %1. - Kiriş rad etildi.\n%1 ga yozib bölmadi.
+Could not enter folder %1. - %1 jildiga kirib bölmadi.
+The protocol %1 does not implement a folder service. - %1 protokoli jild xizmatini amalga oşirmaydi.
+Found a cyclic link in %1. - %1 da siklik havola topildi.
+Found a cyclic link while copying %1. - %1 ni nusxalaşda siklik havola topildi.
+Could not create socket for accessing %1. - %1 ga kiriş uçun soket yaratib bölmadi.
+Could not connect to host %1. - %1 xostiga ulanib bölmadi.
+Connection to host %1 is broken. - %1 xosti bilan aloqa uzildi.
+The protocol %1 is not a filter protocol. - %1 protokoli filtr protokoli emas.
+Could not mount device.\nThe reported error was:\n%1 - Qurilmani ulab bölmadi.\nKörsatilgan xato:\n%1
+Could not unmount device.\nThe reported error was:\n%1 - Qurilmani uzib bölmadi.\nKörsatilgan xato:\n%1
+Could not read file %1. - %1 faylini öqib bölmadi.
+Could not write to file %1. - %1 fayliga yozib bölmadi.
+Could not bind %1. - %1 ni boğlab bölmadi.
+Could not listen %1. - %1 ni tinglab bölmadi.
+Could not accept %1. - %1 ni qabul qilib bölmadi.
+Could not access %1. - %1 ga kirib bölmadi.
+Could not terminate listing %1. - %1 röyxatini yakunlab bölmadi.
+Could not make folder %1. - %1 jildini yaratib bölmadi.
+Could not remove folder %1. - %1 jildini olib taşlab bölmadi.
+Could not resume file %1. - %1 faylini davom ettirib bölmadi.
+Could not rename file %1. - %1 faylini qayta nomlab bölmadi.
+Could not change permissions for %1. - %1 uçun ruxsatlarni özgartirib bölmadi.
+Could not change ownership for %1. - %1 uçun egalikni özgartirib bölmadi.
+Could not delete file %1. - %1 faylini öçirib bölmadi.
+The process for the %1 protocol died unexpectedly. - %1 protokoli uçun jarayon kutilmaganda töxtadi.
+Error. Out of memory.\n%1 - Xato. Xotira yetarli emas.\n%1
+Unknown proxy host\n%1 - Nomaʼlum proksi xost\n%1
+Authorization failed, %1 authentication not supported - Avtorizatsiya amalga oşmadi, %1 autentifikatsiyasi qöllab-quvvatlanmaydi
+User canceled action\n%1 - Foydalanuvçi amalni bekor qildi\n%1
+Internal error in server\n%1 - Serverda içki xato\n%1
+Timeout on server\n%1 - Serverda kutiş vaqti tugadi\n%1
+Unknown error\n%1 - Nomaʼlum xato\n%1
+Unknown interrupt\n%1 - Nomaʼlum uziliş\n%1
+Could not delete original file %1.\nPlease check permissions. - Asl %1 faylini öçirib bölmadi.\nIltimos, ruxsatlarni tekşiring.
+Could not delete partial file %1.\nPlease check permissions. - Qisman %1 faylini öçirib bölmadi.\nIltimos, ruxsatlarni tekşiring.
+Could not rename original file %1.\nPlease check permissions. - Asl %1 faylini qayta nomlab bölmadi.\nIltimos, ruxsatlarni tekşiring.
+Could not rename partial file %1.\nPlease check permissions. - Qisman %1 faylini qayta nomlab bölmadi.\nIltimos, ruxsatlarni tekşiring.
+Could not create symlink %1.\nPlease check permissions. - %1 ramziy havolasini yaratib bölmadi.\nIltimos, ruxsatlarni tekşiring.
+Cannot create symlinks at %1.\nThe destination filesystem doesn't support symlinks. - %1 da ramziy havolalarni yaratib bölmaydi.\nManzil fayl tizimi ramziy havolalarni qöllab-quvvatlamaydi.
+There is not enough space on the disk to write %1. - %1 ni yoziş uçun diskda böş joy yetarli emas.
+The source and destination are the same file.\n%1 - Manba va manzil bir xil fayldir.\n%1
+%1 is required by the server, but is not available. - %1 server tomonidan talab qilinadi, ammo mavjud emas.
+Access to restricted port in POST denied. - POST da çeklangan portga kiriş rad etildi.
+The required content size information was not provided for a POST operation. - POST amali uçun talab qilingan tarkib ölçami maʼlumoti taqdim etilmadi.
+A file or folder cannot be dropped onto itself - Fayl yoki jildni öziga taşlab bölmaydi
+A folder cannot be moved into itself - Jildni öz i¸iga köçirib bölmaydi
+Communication with the local password server failed - Mahalliy parol serveri bilan aloqa uzildi
+Unable to create KIO worker. %1 - KIO işçi yaratib bölmadi. %1
+Cannot transfer <filename>%1</filename> because it is too large. The destination filesystem only supports files up to 4GiB - <filename>%1</filename> ni uzatib bölmaydi, çunki u juda katta. Manzil fayl tizimi faqat 4 GiB gaça bölgan fayllarni qöllab-quvvatlaydi
+Privilege escalation is not necessary because \n'%1' is owned by the current user.\nPlease retry after changing permissions. - Imtiyozlarni oşiriş şart emas, çunki \n'%1' joriy foydalanuvçiga tegişli.\nRuxsatlarni özgartirgandan söng qayta urinib köring.
+File is too large to be trashed. - Fayl çiqindi qutisiga taşlaş uçun juda katta.
+A trash folder could not be found or created for this location. - Uşbu manzil uçun çiqindi qutisi jildi topilmadi yoki yaratib bölmadi.
+Unknown error code %1\n%2\nPlease send a full bug report at https://bugs.kde.org. - Nomaʼlum xato kodi %1\n%2\nIltimos, https://bugs.kde.org manziliga töliq xato hisobotini yuboring.
+(unknown) - (nomaʼlum)
+<qt><p><b>%1</b></p><p>%2</p></qt> - <qt><p><b>%1</b></p><p>%2</p></qt>
+<b>Technical reason</b>:  - <b>Texnik sabab</b>: 
+<b>Details of the request</b>: - <b>Sörov tafsilotlari</b>:
+<li>URL: %1</li> - <li>URL: %1</li>
+<li>Protocol: %1</li> - <li>Protokol: %1</li>
+<li>Date and time: %1</li> - <li>Sana va vaqt: %1</li>
+<li>Additional information: %1</li> - <li>Qöşimça maʼlumot: %1</li>
+<b>Possible causes</b>: - <b>Ehtimoliy sabablar</b>:
+<b>Possible solutions</b>: - <b>Ehtimoliy yeçimlar</b>:
+Contact your appropriate computer support system, whether the system administrator, or technical support group for further assistance. - Qöşimça yordam oliş uçun tegişli kompyuter yordam xizmatiga, tizim maʼmuriga yoki texnik yordam guruhiga murojaat qiling.
+Contact the administrator of the server for further assistance. - Qöşimça yordam oliş uçun server maʼmuriga murojaat qiling.
+Check your access permissions on this resource. - Uşbu resursga kiriş ruxsatlaringizni tekşiring.
+Your access permissions may be inadequate to perform the requested operation on this resource. - Uşbu resursda söralgan amalni bajariş uçun kiriş ruxsatlaringiz yetarli bölmasligi mumkin.
+The file may be in use (and thus locked) by another user or application. - Fayl bošqa foydalanuvçi yoki ilova tomonidan işlatilayotgan (va şuning uçun qulflangan) bölişi mumkin.
+Check to make sure that no other application or user is using the file or has locked the file. - Bošqa heç bir ilova yoki foydalanuvçi fayldan foydalanmayotgani yoki uni qulflamaganiga işonç hosil qiling.
+Although unlikely, a hardware error may have occurred. - Ehtimoliy bölmasa-da, apparat xatosi yuz bergan bölişi mumkin.
+You may have encountered a bug in the program. - Dasturda xatoga duç kelgan bölişingiz mumkin.
+This is most likely to be caused by a bug in the program. Please consider submitting a full bug report as detailed below. - Bunga katta ehtimol bilan dasturdagi xato sabab bölgan. Iltimos, quyida batafsil bayon qilinganidek töliq xato hisobotini yuborişni öylab köring.
+Update your software to the latest version. Your distribution should provide tools to update your software. - Dasturiy taʼminotingizni eng sönggi versiyaga yangilang. Distributivingiz dasturlarni yangilaş vositalarini taqdim etişi kerak.
+When all else fails, please consider helping the KDE team or the third party maintainer of this software by submitting a high quality bug report. If the software is provided by a third party, please contact them directly. Otherwise, first look to see if the same bug has been submitted by someone else by searching at the <a href=\"https://bugs.kde.org/\">KDE bug reporting website</a>. If not, take note of the details given above, and include them in your bug report, along with as many other details as you think might help. - Agar bošqa barça çoralar yordam bermasa, sifatli xato hisoboti yuboriş orqali KDE jamoasiga yoki uşbu dasturning uçinçi tomon taʼminotçisiga yordam berişni öylab köring. Agar dastur uçinçi tomon tomonidan taqdim etilgan bölsa, bevosita ularga murojaat qiling. Aks holda, avval <a href=\"https://bugs.kde.org/\">KDE xato xabarlari veb-saytidan</a> qidirib, xuddi şu xato bošqa birov tomonidan yuborilgan-yuborilmaganligini tekşiring. Agar yöq bölsa, yuqorida keltirilgan tafsilotlarni belgilab oling va yordam berişi mumkin bölgan bošqa köplab tafsilotlar bilan birga xato hisobotingizga kiriting.
+There may have been a problem with your network connection. - Tarmoq ulanişingizda muammo yuz bergan bölişi mumkin.
+There may have been a problem with your network configuration. If you have been accessing the Internet with no problems recently, this is unlikely. - Tarmoq moslamalaringizda muammo bölgan bölişi mumkin. Agar yaqinda Internetga muammosiz kirgan bölsangiz, bu ehtimoldan yiroq.
+There may have been a problem at some point along the network path between the server and this computer. - Server va uşbu kompyuter örtasidagi tarmoq yölida biror nuqtada muammo yuz bergan bölişi mumkin.
+Try again, either now or at a later time. - Hozir yoki keyinroq qayta urinib köring.
+A protocol error or incompatibility may have occurred. - Protokol xatosi yoki nomutanosiblik yuz bergan bölişi mumkin.
+Ensure that the resource exists, and try again. - Resurs mavjudligiga işonç hosil qiling va qayta urinib köring.
+The specified resource may not exist. - Körsatilgan resurs mavjud bölmasligi mumkin.
+Double-check that you have entered the correct location and try again. - Töğri manzilni kiritganingizni qayta tekşiring va qayta urinib köring.
+Check your network connection status. - Tarmoq ulanişi holatini tekşiring.
+Cannot Open Resource For Reading - Resursni öqiş uçun oçib bölmadi
+This means that the contents of the requested file or folder <strong>%1</strong> could not be retrieved, as read access could not be obtained. - Bu söralgan <strong>%1</strong> fayli yoki jildi tarkibini olib bölmaganini anglatadi, çunki öqiş ruxsati olinmadi.
+You may not have permissions to read the file or open the folder. - Faylni öqiş yoki jildni oçiş uçun ruxsatlaringiz bölmasligi mumkin.
+Cannot Open Resource For Writing - Resursni yoziş uçun oçib bölmadi
+This means that the file, <strong>%1</strong>, could not be written to as requested, because access with permission to write could not be obtained. - Bu <strong>%1</strong> fayliga söralganidek yozib bölmaganini anglatadi, çunki yoziş ruxsati bilan kiriş olinmadi.
+Cannot Launch Process required by the %1 Protocol - %1 protokoli talab qiladigan jarayonni işga tuşirib bölmadi
+Unable to Launch Process - Jarayonni işga tuşirib bölmadi
+The program on your computer which provides access to the <strong>%1</strong> protocol could not be found or started. This is usually due to technical reasons. - Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur topilmadi yoki işga tuşirilmadi. Bu odatda texnik sabablarga köra yuz beradi.
+The program which provides compatibility with this protocol may not have been updated with your last update of KDE. This can cause the program to be incompatible with the current version and thus not start. - Uşbu protokol bilan moslikni taʼminlovçi dastur sönggi KDE yangilanişingizda yangilanmagan bölişi mumkin. Bu dasturning joriy versiya bilan mos kelmasligiga va işga tuşmasligiga olib kelişi mumkin.
+Internal Error - İçki xato
+The program on your computer which provides access to the <strong>%1</strong> protocol has reported an internal error. - Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur içki xato haqida xabar berdi.
+Improperly Formatted URL - Notöğri formatlangan URL
+The <strong>U</strong>niform <strong>R</strong>esource <strong>L</strong>ocator (URL) that you entered was not properly formatted. The format of a URL is generally as follows:<blockquote><strong>protocol://user:password@www.example.org:port/folder/filename.extension?query=value</strong></blockquote> - Siz kiritgan <strong>U</strong>niform <strong>R</strong>esource <strong>L</strong>ocator (URL) töğri formatlanmagan. URL formati odatda quyidagiça böladi:<blockquote><strong>protokol://foydalanuvçi:parol@www.example.org:port/jild/fayl_nomi.kengaytma?sörov=qiymat</strong></blockquote>
+Unsupported Protocol %1 - Qöllab-quvvatlanmaydigan protokol: %1
+The protocol <strong>%1</strong> is not supported by the KDE programs currently installed on this computer. - <strong>%1</strong> protokoli hozirda uşbu kompyuterda örnatilgan KDE dasturlari tomonidan qöllab-quvvatlanmaydi.
+The requested protocol may not be supported. - Söralgan protokol qöllab-quvvatlanmasligi mumkin.
+The versions of the %1 protocol supported by this computer and the server may be incompatible. - Uşbu kompyuter va server tomonidan qöllab-quvvatlanadigan %1 protokoli versiyalari mos kelmasligi mumkin.
+You may perform a search on the Internet for a software plugin (called a \"KIO worker\") which supports this protocol. Places to search include <a href=\"https://store.kde.org/\">https://store.kde.org</a>. - Uşbu protokolni qöllab-quvvatlaydigan dasturiy plagin (\"KIO işçi\" deb ataladi) uçun Internetdan qidiruv amalga oşirişingiz mumkin. Qidiriş mumkin bölgan joylarga <a href=\"https://store.kde.org/\">https://store.kde.org</a> kiradi.
+URL Does Not Refer to a Resource. - URL resursga işora qilmaydi.
+Protocol is a Filter Protocol - Protokol filtr protokolidir
+The <strong>U</strong>niform <strong>R</strong>esource <strong>L</strong>ocator (URL) that you entered did not refer to a specific resource. - Siz kiritgan <strong>U</strong>niform <strong>R</strong>esource <strong>L</strong>ocator (URL) maʼlum bir resursga işora qilmaydi.
+KDE is able to communicate through a protocol within a protocol; the protocol specified is only for use in such situations, however this is not one of these situations. This is a rare event, and is likely to indicate a programming error. - KDE protokol içidagi protokol orqali aloqa qila oladi; körsatilgan protokol faqat şunday vaziyatlarda foydalaniş uçun möljalangan, ammo hozir bunday vaziyat emas. Bu kamdan-kam uçraydigan hodisa bölib, katta ehtimol bilan dasturlaş xatosini bildiradi.
+Unsupported Action: %1 - Qöllab-quvvatlanmaydigan amal: %1
+The requested action is not supported by the KDE program which is implementing the <strong>%1</strong> protocol. - Söralgan amal <strong>%1</strong> protokolini amalga oşiruvçi KDE dasturi tomonidan qöllab-quvvatlanmaydi.
+This error is very much dependent on the KDE program. The additional information should give you more information than is available to the KDE input/output architecture. - Uşbu xato KDE dasturiga juda boğliq. Qöşimça maʼlumotlar sizga KDE kiritiş/çiqariş arxitekturasida mavjud bölganidan köproq maʼlumot berişi kerak.
+Attempt to find another way to accomplish the same outcome. - Xuddi şu natijaga erişişning bošqa yölini topişga harakat qiling.
+File Expected - Fayl kutilgan edi
+The request expected a file, however the folder <strong>%1</strong> was found instead. - Sörov faylni kutgan edi, ammo uning örniga <strong>%1</strong> jildi topildi.
+This may be an error on the server side. - Bu server tomonidagi xato bölişi mumkin.
+Folder Expected - Jild kutilgan edi
+The request expected a folder, however the file <strong>%1</strong> was found instead. - Sörov jildni kutgan edi, ammo uning örniga <strong>%1</strong> fayli topildi.
+File or Folder Does Not Exist - Fayl yoki jild mavjud emas
+The specified file or folder <strong>%1</strong> does not exist. - Körsatilgan <strong>%1</strong> fayli yoki jildi mavjud emas.
+The requested file could not be created because a file with the same name already exists. - Söralgan faylni yaratib bölmadi, çunki xuddi şunday nomli fayl allaqaçon mavjud.
+Try moving the current file out of the way first, and then try again. - Avval joriy faylni bošqa joyga köçirişga harakat qiling, söngra qayta urinib köring.
+Delete the current file and try again. - Joriy faylni öçiring va qayta urinib köring.
+Choose an alternate filename for the new file. - Yangi fayl uçun muqobil fayl nomini tanlang.
+The requested folder could not be created because a folder with the same name already exists. - Söralgan jildni yaratib bölmadi, çunki xuddi şunday nomli jild allaqaçon mavjud.
+Try moving the current folder out of the way first, and then try again. - Avval joriy jildni bošqa joyga köçirişga harakat qiling, söngra qayta urinib köring.
+Delete the current folder and try again. - Joriy jildni öçiring va qayta urinib köring.
+Choose an alternate name for the new folder. - Yangi jild uçun muqobil nom tanlang.
+Unknown Host - Nomaʼlum xost
+An unknown host error indicates that the server with the requested name, <strong>%1</strong>, could not be located on the Internet. - Nomaʼlum xost xatosi söralgan <strong>%1</strong> nomli serverni Internetda topib bölmaganligini bildiradi.
+The name that you typed, %1, may not exist: it may be incorrectly typed. - Siz kiritgan %1 nomi mavjud bölmasligi mumkin: u notöğri kiritilgan bölişi ehtimoli bor.
+Access Denied - Kiriş rad etildi
+Access was denied to the specified resource, <strong>%1</strong>. - Körsatilgan <strong>%1</strong> resursiga kiriş rad etildi.
+You may have supplied incorrect authentication details or none at all. - Siz notöğri autentifikatsiya maʼlumotlarini kiritgan bölişingiz yoki umuman kiritmagan bölişingiz mumkin.
+Your account may not have permission to access the specified resource. - Hisobingizda körsatilgan resursga kiriş ruxsati bölmasligi mumkin.
+Retry the request and ensure your authentication details are entered correctly. - Sörovni qayta urinib köring va autentifikatsiya maʼlumotlaringiz töğri kiritilganligiga işonç hosil qiling.
+Write Access Denied - Yoziş ruxsati rad etildi
+This means that an attempt to write to the file <strong>%1</strong> was rejected. - Bu <strong>%1</strong> fayliga yozişga uriniş rad etilganligini bildiradi.
+Unable to Enter Folder - Jildga kirib bölmadi
+This means that an attempt to enter (in other words, to open) the requested folder <strong>%1</strong> was rejected. - Bu söralgan <strong>%1</strong> jildiga kiriş (bošqaça aytganda, oçiş) urinişi rad etilganligini bildiradi.
+Folder Listing Unavailable - Jild röyxati mavjud emas
+Protocol %1 is not a Filesystem - %1 protokoli fayl tizimi emas
+This means that a request was made which requires determining the contents of the folder, and the KDE program supporting this protocol is unable to do so. - Bu jild tarkibini aniqlaşni talab qiladigan sörov yuborilganligini va uşbu protokolni qöllab-quvvatlovçi KDE dasturi buni bajara olmasligini bildiradi.
+Cyclic Link Detected - Siklik havola aniqlandi
+UNIX environments are commonly able to link a file or folder to a separate name and/or location. KDE detected a link or series of links that results in an infinite loop - i.e. the file was (perhaps in a roundabout way) linked to itself. - UNIX muhitlari odatda fayl yoki jildni alohida nom va/yoki manzilga boğlaş imkoniyatiga ega. KDE çeksiz siklga olib keladigan havola yoki havolalar ketma-ketligini aniqladi — yaʼni fayl (ehtimol bilvosita) öziga boğlangan.
+Delete one part of the loop in order that it does not cause an infinite loop, and try again. - Çeksiz siklga olib kelmasligi uçun siklning bir qismini öçiring va qayta urinib köring.
+Request Aborted By User - Sörov foydalanuvçi tomonidan bekor qilindi
+The request was not completed because it was aborted. - Sörov bekor qilinganligi sababli yakunlanmadi.
+Retry the request. - Sörovni qayta urinib köring.
+Cyclic Link Detected During Copy - Nusxalaş vaqtida siklik havola aniqlandi
+UNIX environments are commonly able to link a file or folder to a separate name and/or location. During the requested copy operation, KDE detected a link or series of links that results in an infinite loop - i.e. the file was (perhaps in a roundabout way) linked to itself. - UNIX muhitlari odatda fayl yoki jildni alohida nom va/yoki manzilga boğlaş imkoniyatiga ega. Söralgan nusxalaş amali davomida KDE çeksiz siklga olib keladigan havola yoki havolalar ketma-ketligini aniqladi — yaʼni fayl (ehtimol bilvosita) öziga boğlangan.
+Could Not Create Network Connection - Tarmoq ulanişini yaratib bölmadi
+Could Not Create Socket - Soket yaratib bölmadi
+This is a fairly technical error in which a required device for network communications (a socket) could not be created. - Bu tarmoq aloqasi uçun zarur bölgan qurilma (soket) yaratib bölmagan ança texnik xatodir.
+The network connection may be incorrectly configured, or the network interface may not be enabled. - Tarmoq ulanişi notöğri moslangan yoki tarmoq interfeysi yoqilmagan bölişi mumkin.
+Connection to Server Refused - Serverga ulaniş rad etildi
+The server <strong>%1</strong> refused to allow this computer to make a connection. - <strong>%1</strong> serveri uşbu kompyuterning ulanişiga ruxsat berişni rad etdi.
+The server, while currently connected to the Internet, may not be configured to allow requests. - Server hozirda Internetga ulangan bölsa-da, sörovlarga ruxsat beriş uçun moslanmagan bölişi mumkin.
+The server, while currently connected to the Internet, may not be running the requested service (%1). - Server hozirda Internetga ulangan bölsa-da, söralgan xizmatni (%1) işga tuşirmagan bölişi mumkin.
+A network firewall (a device which restricts Internet requests), either protecting your network or the network of the server, may have intervened, preventing this request. - Tarmoğingizni yoki server tarmoğini himoya qiluvçi tarmoq xavfsizlik devori (Internet sörovlarini çeklovçi qurilma) aralaşib, uşbu sörovni töxtatgan bölişi mumkin.
+Connection to Server Closed Unexpectedly - Serverga ulaniş kutilmaganda yopildi
+Although a connection was established to <strong>%1</strong>, the connection was closed at an unexpected point in the communication. - <strong>%1</strong> bilan aloqa örnatilgan bölsa-da, ulaniş aloqaning kutilmagan nuqtasida yopildi.
+A protocol error may have occurred, causing the server to close the connection as a response to the error. - Protokol xatosi yuz bergan bölişi mumkin, bu esa serverning xatoga javoban ulanişni yopişiga sabab bölgan.
+URL Resource Invalid - URL resursi yaroqsiz
+Protocol %1 is not a Filter Protocol - %1 protokoli filtr protokoli emas
+The <strong>U</strong>niform <strong>R</strong>esource <strong>L</strong>ocator (URL) that you entered did not refer to a valid mechanism of accessing the specific resource, <strong>%1%2</strong>. - Siz kiritgan <strong>U</strong>niform <strong>R</strong>esource <strong>L</strong>ocator (URL) maʼlum bir <strong>%1%2</strong> resursiga kirişning töğri mexanizmiga işora qilmaydi.
+KDE is able to communicate through a protocol within a protocol. This request specified a protocol be used as such, however this protocol is not capable of such an action. This is a rare event, and is likely to indicate a programming error. - KDE protokol içidagi protokol orqali aloqa qila oladi. Uşbu sörovda şunday protokol işlatiş körsatilgan, ammo bu protokol bunday amalga qodir emas. Bu kamdan-kam uçraydigan hodisa bölib, katta ehtimol bilan dasturlaş xatosini bildiradi.
+Unable to Initialize Input/Output Device - Kiritiş/çiqariş qurilmasini işga tayyorlab bölmadi
+Could Not Mount Device - Qurilmani ulab bölmadi
+The requested device could not be initialized (\"mounted\"). The reported error was: <strong>%1</strong> - Söralgan qurilmani işga tayyorlab (\"ulab\") bölmadi. Körsatilgan xato: <strong>%1</strong>
+The device may not be ready, for example there may be no media in a removable media device (i.e. no CD-ROM in a CD drive), or in the case of a peripheral/portable device, the device may not be correctly connected. - Qurilma tayyor bölmasligi mumkin, masalan, olinadigan taşuvçi qurilmasida disk yöq (yaʼni CD-diskovodda CD-ROM yöq) yoki periferik/koçma qurilma töğri ulanmagan bölişi mumkin.
+You may not have permissions to initialize (\"mount\") the device. On UNIX systems, often system administrator privileges are required to initialize a device. - Qurilmani işga tayyorlaş (\"ulaş\") uçun ruxsatlaringiz bölmasligi mumkin. UNIX tizimlarida qurilmani işga tayyorlaş uçun köpinça tizim maʼmuri imtiyozlari talab qilinadi.
+Check that the device is ready; removable drives must contain media, and portable devices must be connected and powered on.; and try again. - Qurilma tayyorligini tekşiring; olinadigan disklarda taşuvçi bölişi, koçma qurilmalar esa ulangan va yoqilgan bölişi kerak; söng qayta urinib köring.
+Unable to Uninitialize Input/Output Device - Kiritiş/çiqariş qurilmasini uzib bölmadi
+Could Not Unmount Device - Qurilmani uzib bölmadi
+The requested device could not be uninitialized (\"unmounted\"). The reported error was: <strong>%1</strong> - Söralgan qurilmani işdan çiqarib (\"uzib\") bölmadi. Körsatilgan xato: <strong>%1</strong>
+The device may be busy, that is, still in use by another application or user. Even such things as having an open browser window on a location on this device may cause the device to remain in use. - Qurilma band bölişi mumkin, yaʼni u hali ham bošqa ilova yoki foydalanuvçi tomonidan işlatilmoqda. Hatto uşbu qurilmadagi manzilda oçiq brauzer oynasining bölişi ham qurilmaning band qolişiga sabab bölişi mumkin.
+You may not have permissions to uninitialize (\"unmount\") the device. On UNIX systems, often system administrator privileges are required to uninitialize a device. - Qurilmani işdan çiqariş (\"uziş\") uçun ruxsatlaringiz bölmasligi mumkin. UNIX tizimlarida qurilmani işdan çiqariş uçun köpinça tizim maʼmuri imtiyozlari talab qilinadi.
+Check that no applications are accessing the device, and try again. - Heç bir ilova qurilmaga murojaat qilmayotganligini tekşiring va qayta urinib köring.
+Cannot Read From Resource - Resursdan öqib bölmadi
+This means that although the resource, <strong>%1</strong>, was able to be opened, an error occurred while reading the contents of the resource. - Bu <strong>%1</strong> resursini oçiş imkoni bölgan bölsa-da, resurs tarkibini öqiş vaqtida xato yuz berganligini bildiradi.
+You may not have permissions to read from the resource. - Resursdan öqiş uçun ruxsatlaringiz bölmasligi mumkin.
+Cannot Write to Resource - Resursga yozib bölmadi
+This means that although the resource, <strong>%1</strong>, was able to be opened, an error occurred while writing to the resource. - Bu <strong>%1</strong> resursini oçiş imkoni bölgan bölsa-da, resursga yoziş vaqtida xato yuz berganligini bildiradi.
+You may not have permissions to write to the resource. - Resursga yoziş uçun ruxsatlaringiz bölmasligi mumkin.
+Could Not Listen for Network Connections - Tarmoq ulanişlarini tinglab bölmadi
+Could Not Bind - Boğlab bölmadi
+This is a fairly technical error in which a required device for network communications (a socket) could not be established to listen for incoming network connections. - Bu kiruvçi tarmoq ulanişlarini tinglaş uçun zarur bölgan tarmoq aloqasi qurilmasini (soketni) örnatib bölmagan ança texnik xatodir.
+Could Not Listen - Tinglab bölmadi
+Could Not Accept Network Connection - Tarmoq ulanişini qabul qilib bölmadi
+This is a fairly technical error in which an error occurred while attempting to accept an incoming network connection. - Bu kiruvçi tarmoq ulanişini qabul qilişga urinayotganda xato yuz bergan ança texnik xatodir.
+You may not have permissions to accept the connection. - Ulanişni qabul qiliş uçun ruxsatlaringiz bölmasligi mumkin.
+Could Not Login: %1 - Tizimga kirib bölmadi: %1
+An attempt to login to perform the requested operation was unsuccessful. - Söralgan amalni bajariş uçun tizimga kiriş urinişi muvaffaqiyatsiz tugadi.
+Could Not Determine Resource Status - Resurs holatini aniqlab bölmadi
+Could Not Stat Resource - Resurs holatini olib bölmadi
+An attempt to determine information about the status of the resource <strong>%1</strong>, such as the resource name, type, size, etc., was unsuccessful. - <strong>%1</strong> resursining holati, masalan, resurs nomi, turi, ölçami va hokazolar haqida maʼlumot oliş urinişi muvaffaqiyatsiz tugadi.
+The specified resource may not have existed or may not be accessible. - Körsatilgan resurs mavjud bölmasligi yoki unga kiriş imkoni bölmasligi mumkin.
+Could Not Cancel Listing - Röyxatga olişni bekor qilib bölmadi
+FIXME: Document this - FIXME: Buni hujjatlaştiriş kerak
+Could Not Create Folder - Jildni yaratib bölmadi
+An attempt to create the requested folder failed. - Söralgan jildni yaratiş urinişi muvaffaqiyatsiz tugadi.
+The location where the folder was to be created may not exist. - Jild yaratilişi kerak bölgan manzil mavjud bölmasligi mumkin.
+Could Not Remove Folder - Jildni olib taşlab bölmadi
+An attempt to remove the specified folder, <strong>%1</strong>, failed. - Körsatilgan <strong>%1</strong> jildini olib taşlaş urinişi muvaffaqiyatsiz tugadi.
+The specified folder may not exist. - Körsatilgan jild mavjud bölmasligi mumkin.
+The specified folder may not be empty. - Körsatilgan jild böş bölmasligi mumkin.
+Ensure that the folder exists and is empty, and try again. - Jild mavjudligi va böş ekanligiga işonç hosil qiling va qayta urinib köring.
+Could Not Resume File Transfer - Fayl uzatişni davom ettirib bölmadi
+The specified request asked that the transfer of file <strong>%1</strong> be resumed at a certain point of the transfer. This was not possible. - Körsatilgan sörovda <strong>%1</strong> faylini uzatişni maʼlum bir nuqtadan davom ettiriş söralgan edi. Bunıng imkoni bölmadi.
+The protocol, or the server, may not support file resuming. - Protokol yoki server faylni davom ettirişni qöllab-quvvatlamasligi mumkin.
+Retry the request without attempting to resume transfer. - Uzatişni davom ettirişga urinmasdan sörovni qayta yuboring.
+Could Not Rename Resource - Resursni qayta nomlab bölmadi
+An attempt to rename the specified resource <strong>%1</strong> failed. - Körsatilgan <strong>%1</strong> resursini qayta nomlaş urinişi muvaffaqiyatsiz tugadi.
+Could Not Alter Permissions of Resource - Resurs ruxsatlarini özgartirib bölmadi
+An attempt to alter the permissions on the specified resource <strong>%1</strong> failed. - Körsatilgan <strong>%1</strong> resursining ruxsatlarini özgartiriş urinişi muvaffaqiyatsiz tugadi.
+Could Not Change Ownership of Resource - Resurs egaligini özgartirib bölmadi
+An attempt to change the ownership of the specified resource <strong>%1</strong> failed. - Körsatilgan <strong>%1</strong> resursining egaligini özgartiriş urinişi muvaffaqiyatsiz tugadi.
+Could Not Delete Resource - Resursni öçirib bölmadi
+An attempt to delete the specified resource <strong>%1</strong> failed. - Körsatilgan <strong>%1</strong> resursini öçiriş urinişi muvaffaqiyatsiz tugadi.
+Unexpected Program Termination - Dasturning kutilmaganda töxtaşi
+The program on your computer which provides access to the <strong>%1</strong> protocol has unexpectedly terminated. - Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur kutilmaganda töxtadi.
+Out of Memory - Xotira yetarli emas
+The program on your computer which provides access to the <strong>%1</strong> protocol could not obtain the memory required to continue. - Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur davom etiş uçun zarur bölgan xotirani ola olmadi.
+Unknown Proxy Host - Nomaʼlum proksi xost
+While retrieving information about the specified proxy host, <strong>%1</strong>, an Unknown Host error was encountered. An unknown host error indicates that the requested name could not be located on the Internet. - Körsatilgan <strong>%1</strong> proksi xosti haqida maʼlumot oliş vaqtida «Nomaʼlum xost» xatosi yuz berdi. Nomaʼlum xost xatosi söralgan nomni Internetda topib bölmaganligini bildiradi.
+There may have been a problem with your network configuration, specifically your proxy's hostname. If you have been accessing the Internet with no problems recently, this is unlikely. - Tarmoq moslamalaringizda, xususan proksi xost nomida muammo bölgan bölişi mumkin. Agar yaqinda Internetga muammosiz kirgan bölsangiz, bu ehtimoldan yiroq.
+Double-check your proxy settings and try again. - Proksi moslamalaringizni qayta tekşiring va qayta urinib köring.
+Authentication Failed: Method %1 Not Supported - Autentifikatsiya amalga oşmadi: %1 usuli qöllab-quvvatlanmaydi
+Although you may have supplied the correct authentication details, the authentication failed because the method that the server is using is not supported by the KDE program implementing the protocol %1. - Töğri autentifikatsiya maʼlumotlarini taqdim etgan bölsangiz-da, autentifikatsiya amalga oşmadi, çunki server foydalanayotgan usul %1 protokolini amalga oşiruvçi KDE dasturi tomonidan qöllab-quvvatlanmaydi.
+Please file a bug at <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/</a> to inform the KDE team of the unsupported authentication method. - Qöllab-quvvatlanmaydigan autentifikatsiya usuli haqida KDE jamoasini xabardor qiliş uçun <a href=\"https://bugs.kde.org/\">https://bugs.kde.org/</a> manzilida xato hisobotini yuboring.
+Request Aborted - Sörov bekor qilindi
+Internal Error in Server - Serverda içki xato
+The program on the server which provides access to the <strong>%1</strong> protocol has reported an internal error: %2. - Serverdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur içki xato haqida xabar berdi: %2.
+This is most likely to be caused by a bug in the server program. Please consider submitting a full bug report as detailed below. - Bunga katta ehtimol bilan server dasturidagi xato sabab bölgan. Iltimos, quyida batafsil bayon qilinganidek töliq xato hisobotini yuborişni öylab köring.
+Contact the administrator of the server to advise them of the problem. - Muammo haqida xabar beriş uçun server maʼmuriga murojaat qiling.
+If you know who the authors of the server software are, submit the bug report directly to them. - Agar server dasturiy taʼminoti mualliflari kimligini bilsangiz, xato hisobotini bevosita ularga yuboring.
+Timeout Error - Kutiş vaqti xatosi
+Although contact was made with the server, a response was not received within the amount of time allocated for the request. - Server bilan aloqa örnatilgan bölsa-da, sörov uçun ajratilgan vaqt içida javob olinmadi.
+The server was too busy responding to other requests to respond. - Server bošqa sörovlarga javob beriş bilan juda band bölganligi sababli javob bera olmadi.
+Unknown Error - Nomaʼlum xato
+The program on your computer which provides access to the <strong>%1</strong> protocol has reported an unknown error: %2. - Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur nomaʼlum xato haqida xabar berdi: %2.
+Unknown Interruption - Nomaʼlum uziliş
+The program on your computer which provides access to the <strong>%1</strong> protocol has reported an interruption of an unknown type: %2. - Kompyuteringizdagi <strong>%1</strong> protokoliga kirişni taʼminlovçi dastur nomaʼlum turdagi uziliş haqida xabar berdi: %2.
+Could Not Delete Original File - Asl faylni öçirib bölmadi
+The requested operation required the deleting of the original file, most likely at the end of a file move operation. The original file <strong>%1</strong> could not be deleted. - Söralgan amal asl faylni öçirişni talab qildi (katta ehtimol bilan faylni köçiriş amali yakunida). Asl <strong>%1</strong> faylini öçirib bölmadi.
+Could Not Delete Temporary File - Vaqtinçalık faylni öçirib bölmadi
+The requested operation required the creation of a temporary file in which to save the new file while being downloaded. This temporary file <strong>%1</strong> could not be deleted. - Söralgan amal yuklab olinayotganda yangi faylni saqlaş uçun vaqtinçalık fayl yaratişni talab qildi. Uşbu vaqtinçalık <strong>%1</strong> faylini öçirib bölmadi.
+Could Not Rename Original File - Asl faylni qayta nomlab bölmadi
+The requested operation required the renaming of the original file <strong>%1</strong>, however it could not be renamed. - Söralgan amal asl <strong>%1</strong> faylini qayta nomlaşni talab qildi, ammo uni qayta nomlab bölmadi.
+Could Not Rename Temporary File - Vaqtinçalık faylni qayta nomlab bölmadi
+The requested operation required the creation of a temporary file <strong>%1</strong>, however it could not be created. - Söralgan amal vaqtinçalık <strong>%1</strong> faylini yaratişni talab qildi, ammo uni yaratib bölmadi.
+Could Not Create Link - Havola yaratib bölmadi
+Could Not Create Symbolic Link - Ramziy havola yaratib bölmadi
+The requested symbolic link %1 could not be created. - Söralgan %1 ramziy havolasini yaratib bölmadi.
+No Content - Tarkib yöq
+Disk Full - Disk töldi
+The requested file <strong>%1</strong> could not be written to as there is inadequate disk space. - Söralgan <strong>%1</strong> fayliga yozib bölmadi, çunki diskda böş joy yetarli emas.
+Free up enough disk space by 1) deleting unwanted and temporary files; 2) archiving files to removable media storage such as CD-Recordable discs; or 3) obtain more storage capacity. - 1) keraksiz va vaqtinçalık fayllarni öçiriş; 2) fayllarni CD-R kabi olinadigan taşuvçilarga arxivlaş; yoki 3) qöşimça saqlaş hajmini oliş orqali diskda yetarli joy böşating.
+Source and Destination Files Identical - Manba va manzil fayllari bir xil
+The operation could not be completed because the source and destination files are the same file. - Amalni yakunlab bölmadi, çunki manba va manzil fayllari bir xil fayldir.
+Choose a different filename for the destination file. - Manzil fayli uçun bošqa fayl nomini tanlang.
+File or Folder dropped onto itself - Fayl yoki jild öziga taşlandi
+The operation could not be completed because the source and destination file or folder are the same. - Amalni yakunlab bölmadi, çunki manba va manzil fayli yoki jildi bir xildir.
+Drop the item into a different file or folder. - Elementni bošqa fayl yoki jildga taşlang.
+Folder moved into itself - Jild öz içiga köçirildi
+The operation could not be completed because the source can not be moved into itself. - Amalni yakunlab bölmadi, çunki manbani öz içiga köçirib bölmaydi.
+Move the item into a different folder. - Elementni bošqa jildga köçiring.
+Could not communicate with password server - Parol serveri bilan aloqa qilib bölmadi
+The operation could not be completed because the service for requesting passwords (kpasswdserver) couldn't be contacted - Amalni yakunlab bölmadi, çunki parollarni sörovçi xizmat (kpasswdserver) bilan boğlanib bölmadi
+Try restarting your session, or look in the logs for errors from kiod. - Seansni qayta işga tuşirişga harakat qiling yoki jurnallarda kiod xatolarini qidiring.
+Cannot Initiate the %1 Protocol - %1 protokolini işga tuşirib bölmadi
+Unable to Create KIO Worker - KIO işçi yaratib bölmadi
+The KIO worker which provides access to the <strong>%1</strong> protocol could not be started. This is usually due to technical reasons. - <strong>%1</strong> protokoliga kirişni taʼminlovçi KIO işçi işga tuşirilmadi. Bu odatda texnik sabablarga köra yuz beradi.
+klauncher could not find or start the plugin which provides the protocol. This means you may have an outdated version of the plugin. - klauncher protokolni taqdim etuvçi plaginni topa olmadi yoki işga tuşira olmadi. Bu sizda plaginning eskirgan versiyasi borligini anglatişi mumkin.
+Cannot transfer <filename>%1</filename> - <filename>%1</filename> ni uzatib bölmaydi
+The file <filename>%1</filename> cannot be transferred, because the destination filesystem does not support files that large - <filename>%1</filename> faylini uzatib bölmaydi, çunki manzil fayl tizimi bunday katta fayllarni qöllab-quvvatlamaydi
+Reformat the destination drive to use a filesystem that supports files that large. - Bunday katta fayllarni qöllab-quvvatlaydigan fayl tizimidan foydalaniş uçun manzil diskini qayta formatlang.
+Undocumented Error - Hujjatlaştirilmagan xato
+(Symbolic Link to %1) - (%1 ga ramziy havola)
+(%1, Link to %2) - (%1, %2 ga havola)
+ (Points to %1) -  (%1 ga işora qiladi)
+Malformed URL\n%1 - Notöğri tuzilgan URL\n%1
+Unable to determine the type of file for %1 - %1 uçun fayl turini aniqlab bölmadi
+No file type can be defined for the extension \"%1\". - \"%1\" kengaytmasi uçun fayl turini belgilab bölmaydi.
+Could not create the folder %1. - %1 jildini yaratib bölmadi.
+Could not write the file type definition %1: %2 - %1 fayl turi taʼrifini yozib bölmadi: %2
+Could not update the file type database with the extension \"%1\". - Fayl turlari maʼlumotlar bazasini \"%1\" kengaytmasi bilan yangilab bölmadi.
+Could not extract executable name from '%1', please type a valid program name. - '%1' dan bajariluvçi fayl nomini ajratib bölmadi, iltimos, töğri dastur nomini kiriting.
+<filename>%1</filename> does not appear to be an executable program. - <filename>%1</filename> bajariluvçi dasturga öxşamaydi.
+<filename>%1</filename> was not found; please enter a valid path to an executable program. - <filename>%1</filename> topilmadi; iltimos, bajariluvçi dasturga töğri yöl kiriting.
+Opening connections is not supported with the protocol %1. - %1 protokoli bilan ulanişlarni oçiş qöllab-quvvatlanmaydi.
+Closing connections is not supported with the protocol %1. - %1 protokoli bilan ulanişlarni yopiş qöllab-quvvatlanmaydi.
+Accessing files is not supported with the protocol %1. - %1 protokoli bilan fayllarga kiriş qöllab-quvvatlanmaydi.
+Writing to %1 is not supported. - %1 ga yoziş qöllab-quvvatlanmaydi.
+There are no special actions available for protocol %1. - %1 protokoli uçun maxsus amallar mavjud emas.
+Listing folders is not supported for protocol %1. - %1 protokoli uçun jildlarni röyxatga oliş qöllab-quvvatlanmaydi.
+Retrieving data from %1 is not supported. - %1 dan maʼlumot oliş qöllab-quvvatlanmaydi.
+Retrieving mime type information from %1 is not supported. - %1 dan MIME turi maʼlumotini oliş qöllab-quvvatlanmaydi.
+Renaming or moving files within %1 is not supported. - %1 içida fayllarni qayta nomlaş yoki köçiriş qöllab-quvvatlanmaydi.
+Creating symlinks is not supported with protocol %1. - %1 protokoli bilan ramziy havolalar yaratiş qöllab-quvvatlanmaydi.
+Copying files within %1 is not supported. - %1 içida fayllarni nusxalaş qöllab-quvvatlanmaydi.
+Deleting files from %1 is not supported. - %1 dan fayllarni öçiriş qöllab-quvvatlanmaydi.
+Creating folders is not supported with protocol %1. - %1 protokoli bilan jildlar yaratiş qöllab-quvvatlanmaydi.
+Changing the attributes of files is not supported with protocol %1. - %1 protokoli bilan fayl atributlarini özgartiriş qöllab-quvvatlanmaydi.
+Changing the ownership of files is not supported with protocol %1. - %1 protokoli bilan fayl egaligini özgartiriş qöllab-quvvatlanmaydi.
+Opening files is not supported with protocol %1. - %1 protokoli bilan fayllarni oçiş qöllab-quvvatlanmaydi.
+Protocol %1 does not support action %2. - %1 protokoli %2 amalini qöllab-quvvatlamaydi.
+Unable to create KIO worker: %1 - KIO işçi yaratib bölmadi: %1
+The security of the KIO worker for protocol ’%1’, which typically asks for elevated permissions, can not be guaranteed because users other than root have permission to modify it at %2. - Odatda yuqori ruxsatlarni söraydigan ’%1’ protokoli uçun KIO işçining xavfsizligini kafolatlab bölmaydi, çunki root dan bošqa foydalanuvçilarda uni %2 da özgartiriş ruxsati bor.
+Unknown protocol '%1'. - Nomaʼlum protokol: '%1'.
+Can not find a KIO worker for protocol '%1'. - '%1' protokoli uçun KIO işçi topilmadi.
+The KIO worker for protocol “%1” in %2 was not loaded because all KIO workers which are located outside of %3 and ask for elevated privileges are considered insecure. - %2 dagi “%1” protokoli uçun KIO işçi yuklanmadi, çunki %3 dan taşqarida joylaşgan va yuqori imtiyozlarni söraydigan barça KIO işçilar xavfli hisoblanadi.
+Can not create a socket for launching a KIO worker for protocol '%1'. - '%1' protokoli uçun KIO işçini işga tuşirişga soket yaratib bölmadi.
+Can not find 'kioworker' executable at '%1' - '%1' manzilida 'kioworker' bajariluvçi fayli topilmadi
+&Details - &Tafsilotlar
+&Forever - &Doim
+Co&ntinue - Da&vom etiş
+&Current Session only - Faqat &joriy seans uçun
+Move Into New Folder - Yangi jildga köçiriş
+Create New Folder for These Items - Uşbu elementlar uçun yangi jild yaratiş
+%p% - %p%
+You did not select a file to delete. - Öçiriş uçun fayl tanlamadingiz.
+Nothing to Delete - Öçiriş uçun heç narsa yöq
+You did not select a file to trash. - Çiqindi qutisiga taşlaş uçun fayl tanlamadingiz.
+Nothing to Trash - Çiqindi qutisiga taşlaş uçun heç narsa yöq
+The specified folder does not exist or was not readable. - Körsatilgan jild mavjud emas yoki uni öqib bölmaydi.
+Menu - Menyu
+Parent Folder - Yuqori jild
+Go back - Orqaga qaytiş
+Go forward - Oldinga ötiş
+Home Folder - Uy jildi
+Reload - Qayta yuklaş
+New Folder… - Yangi jild…
+Move to Trash - Çiqindi qutisiga taşlaş
+Delete - Öçiriş
+Sorting - Saralaş
+Sort by Name - Nom böyiça saralaş
+Sort by Size - Ölçam böyiça saralaş
+Sort by Date - Sana böyiça saralaş
+Sort by Type - Tur böyiça saralaş
+Ascending - Ösiş tartibida
+Descending - Kamayiş tartibida
+Folders First - Avval jildlar
+Hidden Files Last - Yaşirin fayllar oxirida
+Icons View - Belgilar körinişi
+Compact View - İxçam köriniş
+Details View - Tafsilotlar körinişi
+Icon Position - Belgi joylaşuvi
+Next to File Name - Fayl nomi yonida
+Above File Name - Fayl nomi ustida
+Short View - Qisqa köriniş
+Detailed View - Batafsil köriniş
+Tree View - Daraxt körinişi
+Detailed Tree View - Batafsil daraxt körinişi
+Allow Expansion in Details View - Tafsilotlar körinişida yoyişga ruxsat beriş
+Show Hidden Files - Yaşirin fayllarni körsatiş
+Show Preview Panel - Oldindan köriş panelini körsatiş
+Show Preview - Oldindan körişni körsatiş
+Open Containing Folder - Saqlovçi jildni oçiş
+Properties - Xususiyatlar
+&View Mode - &Köriniş rejimi
+Z-A - Z-A
+A-Z - A-Z
+Oldest First - Avval eskilari
+Newest First - Avval yangilari
+Largest First - Avval kattalari
+Smallest First - Avval kiçiklari
+Encoding: - Kodlaş:
+Open - Oçiş
+Save As - Boşqaça saqlaş
+Copy To - Nusxalaş
+Move To - Köçiriş
+Root Folder - İldiz jild
+Browse… - Köriş…
+Copy Here - Bu yerga nusxalaş
+Move Here - Bu yerga köçiriş
+*|All Files - *|Barça fayllar
+All Supported Files - Barça qöllab-quvvatlanadigan fayllar
+All Files - Barça fayllar
+Add Places Entry - «Joylar» bandini qöşiş
+Edit Places Entry - «Joylar» bandini tahrirlaş
+<qt>This is the text that will appear in the Places panel.<br /><br />The label should consist of one or two words that will help you remember what this entry refers to. If you do not enter a label, it will be derived from the location's URL.</qt> - <qt>Bu «Joylar» panelida körinadigan matndir.<br /><br />Yorliq uşbu band nimani anglatişini eslab qolişga yordam beradigan bir yoki ikki sözdan iborat bölişi kerak. Agar yorliq kiritmasangiz, u manzilning URL manzilidan olinadi.</qt>
+L&abel: - Yo&rliq:
+Enter descriptive label here - Bu yerga tavsiflovçi yorliqni kiriting
+<qt>This is the location associated with the entry. Any valid URL may be used. For example:<br /><br />%1<br />http://www.kde.org<br />ftp://ftp.kde.org/pub/kde/stable<br /><br />By clicking on the button next to the text edit box you can browse to an appropriate URL.</qt> - <qt>Bu band bilan boğlangan manzildir. Har qanday töğri URL manzilidan foydalaniş mumkin. Masalan:<br /><br />%1<br />http://www.kde.org<br />ftp://ftp.kde.org/pub/kde/stable<br /><br />Matn kiritiş maydoni yonidagi tugmani bosiş orqali mos URL manzilini tanlaşingiz mumkin.</qt>
+&Location: - &Manzil:
+<qt>This is the icon that will appear in the Places panel.<br /><br />Click on the button to select a different icon.</qt> - <qt>Bu «Joylar» panelida körinadigan belgidir.<br /><br />Bošqa belgi tanlaş uçun tugmani bosing.</qt>
+Choose an &icon: - &Belgi tanlang:
+&Only show when using this application (%1) - Faqat uşbu ilovadan (%1) foydalanganda &körsatiş
+<qt>Select this setting if you want this entry to show only when using the current application (%1).<br /><br />If this setting is not selected, the entry will be available in all applications.</qt> - <qt>Agar uşbu band faqat joriy ilovadan (%1) foydalanganda körinişini istasangiz, şu moslamani tanlang.<br /><br />Agar bu moslama tanlanmasa, band barça ilovalarda mavjud böladi.</qt>
+Places - Joylar
+Remote - Masofaviy
+Recent - Yaqinda işlatilgan
+Search For - Qidiriş
+Devices - Qurilmalar
+Removable Devices - Olinadigan qurilmalar
+Tags - Teglar
+%1 (from %2) - %1 (%2 dan)
+All tags - Barça teglar
+Home - Uy
+Desktop - İş stoli
+Documents - Hujjatlar
+Downloads - Yuklanmalar
+Network - Tarmoq
+Music - Musiqa
+Pictures - Rasmlar
+Videos - Videolar
+Recent Files - Yaqindagi fayllar
+Recent Locations - Yaqindagi manzillar
+Modified Today - Bugun özgartirilgan
+Modified Yesterday - Keça özgartirilgan
+Could not add to the Places panel: %1 - «Joylar» paneliga qöşib bölmadi: %1
+Only folders can be added to the Places panel. - «Joylar» paneliga faqat jildlarni qöşiş mumkin.
+Configure… - Moslaş…
+Releasing… - Böşatilmoqda…
+&Release - &Böşatiş
+Safely Removing… - Xavfsiz olib taşlanmoqda…
+&Safely Remove - &Xavfsiz olib taşlaş
+Unmounting… - Uzilmoqda…
+&Unmount - &Uziş
+&Eject - &Çiqariş
+The device '%1' is not a disk and cannot be ejected. - '%1' qurilmasi disk emas va uni çiqarib bölmaydi.
+An error occurred while accessing '%1', the system responded: %2 - '%1' ga kirişda xato yuz berdi, tizim javobi: %2
+An error occurred while accessing '%1' - '%1' ga kirişda xato yuz berdi
+One or more files on this device are open within an application. - Uşbu qurilmadagi bir yoki bir neçta fayl biror ilovada oçiq.
+One or more files on this device are opened in application <application>\"%2\"</application>. - Uşbu qurilmadagi bir yoki bir neçta fayl <application>\"%2\"</application> ilovasida oçilgan.
+One or more files on this device are opened in following applications: <application>%2</application>. - Uşbu qurilmadagi bir yoki bir neçta fayl quyidagi ilovalarda oçilgan: <application>%2</application>.
+,  - , 
+Reformat or Edit with Partition Manager - Partition Manager bilan qayta formatlaş yoki tahrirlaş
+%1 free of %2 (%3% used) - %2 dan %1 böş (%3% band)
+%1 (hidden) - %1 (yaşirin)
+Empty Trash - Çiqindi qutisini tozalaş
+Mount - Ulaş
+Open in New Tab - Yangi varaqda oçiş
+Open in New Window - Yangi oynada oçiş
+Add Entry… - Band qöşiş…
+&Edit… - &Tahrirlaş…
+Remove from Places - «Joylar»dan olib taşlaş
+&Hide - &Yaşiriş
+Hide Section '%1' - '%1' bölimini yaşiriş
+Hide Section - Bölimni yaşiriş
+&Show All Entries - Barça bandlarni &körsatiş
+Icon Size - Belgi ölçami
+Auto Resize - Avtomatik ölçam
+Small (%1x%1) - Kiçik (%1x%1)
+Medium (%1x%1) - Örta (%1x%1)
+Large (%1x%1) - Katta (%1x%1)
+Huge (%1x%1) - Ulkan (%1x%1)
+You can only select one file - Faqat bitta faylni tanlaşingiz mumkin
+More than one file provided - Birdan ortiq fayl taqdim etildi
+You can only select local files - Faqat mahalliy fayllarni tanlaşingiz mumkin
+Remote files not accepted - Masofaviy fayllar qabul qilinmaydi
+The selected URL uses an unsupported scheme. Please use the following scheme: %2 - Tanlangan URL qöllab-quvvatlanmaydigan sxemadan foydalanadi. Iltimos, quyidagi sxemadan foydalaning: %2
+The selected URL uses an unsupported scheme. Please use one of the following schemes: %2 - Tanlangan URL qöllab-quvvatlanmaydigan sxemadan foydalanadi. Iltimos, quyidagi sxemalardan birini işlating: %2
+Unsupported URL scheme - Qöllab-quvvatlanmaydigan URL sxemasi
+The file \"%1\" could not be found - \"%1\" fayli topilmadi
+Cannot open file - Faylni oçib bölmadi
+<qt>Click this button to enter the parent folder.<br /><br />For instance, if the current location is file:/home/konqi clicking this button will take you to file:/home.</qt> - <qt>Yuqori jildga ötiş uçun uşbu tugmani bosing.<br /><br />Masalan, joriy manzil file:/home/konqi bölsa, bu tugmani bosiş sizni file:/home manziliga olib ötaadi.</qt>
+Click this button to move backwards one step in the browsing history. - Köriş tarixida bir qadam orqaga qaytiş uçun uşbu tugmani bosing.
+Click this button to move forward one step in the browsing history. - Köriş tarixida bir qadam oldinga ötiş uçun uşbu tugmani bosing.
+Click this button to reload the contents of the current location. - Joriy manzil tarkibini qayta yuklaş uçun uşbu tugmani bosing.
+Click this button to create a new folder. - Yangi jild yaratiş uçun uşbu tugmani bosing.
+Show Places Panel - «Joylar» panelini körsatiş
+Show Quick Filter - Tezkor filtrni körsatiş
+Options - Parametrlar
+<qt>This is the preferences menu for the file dialog. Various options can be accessed from this menu including: <ul><li>how files are sorted in the list</li><li>types of view, including icon and list</li><li>showing of hidden files</li><li>the Places panel</li><li>file previews</li><li>separating folders from files</li></ul></qt> - <qt>Bu fayl muloqot oynasining parametrlar menyusidir. Uşbu menyudan turli parametrlarga kiriş mumkin, jumladan: <ul><li>fayllarni röyxatda saralaş usuli</li><li>köriniş turlari, jumladan belgi va röyxat</li><li>yaşirin fayllarni körsatiş</li><li>«Joylar» paneli</li><li>fayllarni oldindan köriş</li><li>jildlarni fayllardan ajratiş</li></ul></qt>
+Bookmarks - Xatçöplar
+<qt>This button allows you to bookmark specific locations. Click on this button to open the bookmark menu where you may add, edit or select a bookmark.<br /><br />These bookmarks are specific to the file dialog, but otherwise operate like bookmarks elsewhere in KDE.</qt> - <qt>Uşbu tugma maʼlum manzillarni xatçöplarga qöşiş imkonini beradi. Xatçöp qöşiş, tahrirlaş yoki tanlaş uçun xatçöplar menyusini oçiş uçun bu tugmani bosing.<br /><br />Uşbu xatçöplar fayl muloqot oynasiga xos bölib, bošqa jihatdan KDE ning bošqa joylaridagi xatçöplar kabi işlaydi.</qt>
+&Name: - &Nomi:
+Undo filename change - Fayl nomi özgarişini bekor qiliş
+Keep Filter When Changing Folders - Jildlarni özgartirganda filtrni saqlab qoliş
+Filter by name… - Nom böyiça filtrlaş…
+Hide Filter Bar - Filtr panelini yaşiriş
+<qt>While typing in the text area, you may be presented with possible matches. This feature can be controlled by clicking with the right mouse button and selecting a preferred mode from the <b>Text Completion</b> menu.</qt> - <qt>Matn maydoniga yozayotganingizda sizga ehtimoliy mosliklar taklif qilinişi mumkin. Uşbu imkoniyatni siçqonçaning öng tugmasini bosib, <b>Matnni töldiriş</b> menyusidan maʼqul rejimni tanlaş orqali boşqariş mumkin.</qt>
+This is the name to save the file as. - Bu faylni saqlaş uçun nomdir.
+This is the list of files to open. More than one file can be specified by listing several files, separated by spaces. - Bu oçiladigan fayllar röyxatidir. Bir neçta faylni böşliqlar bilan ajratib körsatiş mumkin.
+This is the name of the file to open. - Bu oçiladigan faylning nomidir.
+The file \"%1\" already exists. Do you wish to overwrite it? - \"%1\" fayli allaqaçon mavjud. Uni qayta yozişni istaysizmi?
+Overwrite File? - Fayl ustiga yozilsinmi?
+You can only select local files. - Faqat mahalliy fayllarni tanlaşingiz mumkin.
+Remote Files Not Accepted - Masofaviy fayllar qabul qilinmaydi
+All Folders - Barça jildlar
+Current Directory: %1 - Joriy katalog: %1
+&Open - &Oçiş
+Icon size: %1 pixels - Belgi ölçami: %1 piksel
+Automatically select filename e&xtension (%1) - Fayl kengaytmasini &avtomatik tanlaş (%1)
+the extension <b>%1</b> - <b>%1</b> kengaytmasi
+Automatically select filename e&xtension - Fayl kengaytmasini &avtomatik tanlaş
+a suitable extension - mos keluvçi kengaytma
+This option enables some convenient features for saving files with extensions:<br /><ol><li>Any extension specified in the <b>%1</b> text area will be updated if you change the file type to save in.<br /><br /></li><li>If no extension is specified in the <b>%2</b> text area when you click <b>Save</b>, %3 will be added to the end of the filename (if the filename does not already exist). This extension is based on the file type that you have chosen to save in.<br /><br />If you do not want KDE to supply an extension for the filename, you can either turn this option off or you can suppress it by adding a period (.) to the end of the filename (the period will be automatically removed).</li></ol>If unsure, keep this option enabled as it makes your files more manageable. - Uşbu parametr fayllarni kengaytmalar bilan saqlaş uçun qulay imkoniyatlarni yoqadi:<br /><ol><li>Agar saqlaş uçun fayl turini özgartirsangiz, <b>%1</b> matn maydonida körsatilgan har qanday kengaytma yangilanadi.<br /><br /></li><li>Agar <b>Saqlaş</b> tugmasini bosganingizda <b>%2</b> matn maydonida heç qanday kengaytma körsatilmagan bölsa, fayl nomining oxiriga %3 qöşiladi (agar fayl nomi allaqaçon mavjud bölmasa). Uşbu kengaytma siz saqlaş uçun tanlagan fayl turiga asoslanadi.<br /><br />Agar KDE fayl nomiga kengaytma qöşişini istamasangiz, uşbu parametrni öçirişingiz yoki fayl nomining oxiriga nuqta (.) qöşiş orqali uni bekor qilişingiz mumkin (nuqta avtomatik ravişda olib taşlanadi).</li></ol>Agar işonçingiz komil bölmasa, uşbu parametrni yoqilgan holda qoldiring, çunki u fayllaringizni boşqarişni osonlaştiradi.
+&File type: - &Fayl turi:
+<qt>This is the file type selector. It is used to select the format that the file will be saved as.</qt> - <qt>Bu fayl turini tanlagiçdir. U fayl saqlanadigan formatni tanlaş uçun işlatiladi.</qt>
+<qt>This is the file type selector. It is used to select the format of the files shown.</qt> - <qt>Bu fayl turini tanlagiçdir. U körsatiladigan fayllar formatini tanlaş uçun işlatiladi.</qt>
+Enter %1 filename: - %1 fayl nomini kiriting:
+Sorry - Uzr
+<qt>The template file <b>%1</b> does not exist.</qt> - <qt><b>%1</b> andoza fayli mavjud emas.</qt>
+Name for new link: - Yangi havola nomi:
+Create Symlink - Ramziy havola yaratiş
+Create link to URL - URL ga havola yaratiş
+Create New %1 - Yangi %1 yaratiş
+%1 - %1
+The name <filename>%1</filename> cannot be used because it is reserved for use by the operating system. - <filename>%1</filename> nomidan foydalanib bölmaydi, çunki u operatsion tizim foydalanişi uçun zaxiralangan.
+The name <filename>%1</filename> cannot be used because the file system of this folder (%2) does not allow these characters in names: %3 - <filename>%1</filename> nomidan foydalanib bölmaydi, çunki uşbu jildning fayl tizimi (%2) nomlarda quyidagi belgilarga ruxsat bermaydi: %3
+The name <filename>%1</filename> starts with a dot, so it will be hidden by default. - <filename>%1</filename> nomi nuqta bilan boşlanadi, şuning uçun u standart böyiça yaşirin böladi.
+The name <filename>%1</filename> starts with a space, which will result in it being shown before other items when sorting alphabetically, among other potential oddities. - <filename>%1</filename> nomi böşliq bilan boşlanadi, bu esa alifbo böyiça saralaşda bošqa elementlardan oldin körsatilişiga va bošqa kutilmagan holatlarga olib kelişi mumkin.
+Using slashes in folder names will create sub-folders, like so: - Jild nomlarida qiya çiziqlardan (/) foydalaniş quyidagi kabi quyi jildlarni yaratadi:
+Using slashes in folder names will create sub-folders. - Jild nomlarida qiya çiziqlardan (/) foydalaniş quyi jildlarni yaratadi.
+Slashes cannot be used in file and folder names. - Fayl va jild nomlarida qiya çiziqlardan (/) foydalanib bölmaydi.
+Backslashes cannot be used in file and folder names. - Fayl va jild nomlarida teskari qiya çiziqlardan (\) foydalanib bölmaydi.
+Creating a file or folder with the name <filename>%1</filename> is not possible since it would overlap with the location of a user's home folder. - <filename>%1</filename> nomli fayl yoki jild yaratiş mumkin emas, çunki u foydalanuvçining uy jildi manzili bilan ustma-ust tuşadi.
+Starting a file or folder name with a tilde is not recommended because it may be confusing or dangerous when using the terminal to delete things. - Fayl yoki jild nomini tilda (~) bilan boşlaş tavsiya etilmaydi, çunki terminal orqali biror narsani öçirişda bu çalkaşlikka yoki xavfga olib kelişi mumkin.
+A directory with name <filename>%1</filename> already exists. - <filename>%1</filename> nomli katalog allaqaçon mavjud.
+A file with name <filename>%1</filename> already exists. - <filename>%1</filename> nomli fayl allaqaçon mavjud.
+Create New - Yangi yaratiş
+New Folder - Yangi jild
+Create New Folder - Yangi jild yaratiş
+Create new folder in <filename>%1</filename>: - <filename>%1</filename> içida yangi jild yaratiş:
+Enter folder name - Jild nomini kiriting
+Default - Standart
+Create New File - Yangi fayl yaratiş
+Enter file name - Fayl nomini kiriting
+Choose custom icon or color - Maxsus belgi yoki rangni tanlaş
+Choose Other Icon… - Bošqa belgi tanlaş…
+You can change the icon later in folder properties. - Keyinroq belgini jild xususiyatlarida özgartirişingiz mumkin.
+Copy Location - Manzilni nusxalaş
+Paste - Qöyiş
+Open \"%1\" in New Tab - \"%1\" ni yangi varaqda oçiş
+Open \"%1\" in New Window - \"%1\" ni yangi oynada oçiş
+Edit - Tahrirlaş
+Navigate - Harakatlaniş
+Show Full Path - Töliq yölni körsatiş
+Go to any location on the path <filename>%1</filename> - <filename>%1</filename> yölidagi istalgan manzilga ötiş
+More - Köproq
+Go to Location on Path - Yöldagi manzilga ötiş
+Subversion - Subversion
+Other - Bošqa
+Edit mode - Tahrirlaş rejimi
+Click for Location Navigation - Manzil böyiça harakatlaniş uçun bosing
+Click to Edit Location - Manzilni tahrirlaş uçun bosing
+You are not authorized to execute this file. - Uşbu faylni işga tuşiriş uçun vakolatingiz yöq.
+Launching %1 - %1 işga tuşirilmoqda
+Unable to make the service %1 executable, aborting execution.\n%2. - %1 xizmatini bajariluvçi qilib bölmadi, bajariliş bekor qilinmoqda.\n%2.
+You are not authorized to select an application to open this file. - Uşbu faylni oçiş uçun ilova tanlaşga vakolatingiz yöq.
+Internal error: could not prompt the user for which application to start - İçki xato: foydalanuvçidan qaysi ilovani işga tuşirişni sörab bölmadi
+Empty command provided - Böş buyruq berildi
+No favicon found for %1 - %1 uçun sayt belgisi (favicon) topilmadi
+Error saving image to %1 - Rasmni %1 ga saqlaşda xato
+Icon file too big, download aborted - Belgi fayli juda katta, yuklab oliş bekor qilindi
+FilePreviewJob: skipping an empty file, might be a broken symlink: %1 - FilePreviewJob: böş fayl ötkazib yuborilmoqda, buzilgan ramziy havola bölişi mumkin: %1
+Failed to open email client - Elektron poçta mijozini oçib bölmadi
+No mail client found - Elektron poçta mijozı topilmadi
+The desktop entry file\n%1\nis not valid. - İş stoli yozuvi fayli\n%1\nyaroqsiz.
+The command <command>%1</command> could not be found. - <command>%1</command> buyruği topilmadi.
+No terminal emulator found - Terminal emulyatori topilmadi
+Failed to open %1 - %1 ni oçib bölmadi
+The desktop entry file\n%1\nis of type Link but has no URL=... entry. - İş stoli yozuvi fayli\n%1\nLink turida, ammo URL=... yozuviga ega emas.
+The executable file \"%1\" is located on a remote filesystem. For safety reasons it will not be started. - \"%1\" bajariluvçi fayli masofaviy fayl tizimida joylaşgan. Xavfsizlik sababli u işga tuşirilmaydi.
+For security reasons, launching executables is not allowed in this context. - Xavfsizlik sababli uşbu kontekstda bajariluvçi fayllarni işga tuşirişga ruxsat berilmaydi.
+The program \"%1\" needs to have executable permission before it can be launched. - \"%1\" dasturini işga tuşirişdan oldin unda bajariliş ruxsati bölişi kerak.
+Unable to make file \"%1\" executable.\n%2. - \"%1\" faylini bajariluvçi qilib bölmadi.\n%2.
+The desktop entry file %1 has no Type=... entry. - %1 iş stoli yozuvi faylida Type=... yozuvi yöq.
+This file is incomplete and should not be opened.\nCheck your open applications and the notification area for any pending tasks or downloads. - Uşbu fayl tugallanmagan va uni oçmaslik kerak.\nKutilayotgan vazifalar yoki yuklanmalar bor-yöqligini oçiq ilovalar va bildirişnomalar hududidan tekşiring.
+Failed to open the file. - Faylni oçib bölmadi.
+The program \"%1\" could not be launched. - \"%1\" dasturini işga tuşirib bölmadi.
+Failed to launch process (status code: %1) - Jarayonni işga tuşirib bölmadi (holat kodi: %1)
+The file <filename>%1</filename><nl/>has been modified. Do you want to upload the changes? - <filename>%1</filename><nl/>fayli özgartirildi. Özgarişlarni yuklaşni istaysizmi?
+File Changed - Fayl özgardi
+Upload - Yuklaş
+Do Not Upload - Yuklamaslik
+Invalid URL: %1 - Yaroqsiz URL: %1
+File not found: %1 - Fayl topilmadi: %1
+The URL %1\nis malformed - %1 URL manzili\nnotöğri tuzilgan
+Remote URL %1\nnot allowed with --tempfiles switch - Masofaviy URL %1\n--tempfiles kaliti bilan ruxsat etilmagan
+The supposedly temporary file\n%1\nhas been modified.\nDo you still want to delete it? - Vaqtinçalık deb hisoblangan\n%1 fayli\nözgartirilgan.\nUni baribir öçirişni istaysizmi?
+Do Not Delete - Öçirmaslik
+The file\n%1\nhas been modified.\nDo you want to upload the changes? - %1\nfayli özgartirildi.\nÖzgarişlarni yuklaşni istaysizmi?
+KIOExec - KIOExec
+KIO Exec - Opens remote files, watches modifications, asks for upload - KIO Exec — Masofaviy fayllarni oçadi, özgarişlarni kuzatadi, yuklaşni söraydi
+(c) 1998-2000,2003 The KFM/Konqueror Developers - (c) 1998-2000,2003 KFM/Konqueror dasturçilari
+David Faure - David Faure
+Stephan Kulow - Stephan Kulow
+Bernhard Rosenkraenzer - Bernhard Rosenkraenzer
+Waldo Bastian - Waldo Bastian
+Oswald Buddenhagen - Oswald Buddenhagen
+Treat URLs as local files and delete them afterwards - URL manzillarini mahalliy fayllar sifatida köriş va keyin ularni öçiriş
+Suggested file name for the downloaded file - Yuklab olingan fayl uçun tavsiya etilgan fayl nomi
+Command to execute - Bajariladigan buyruq
+URL(s) or local file(s) used for 'command' - 'command' uçun işlatiladigan URL(lar) yoki mahalliy fayl(lar)
+Could not change owner and group for\n%1 - %1 uçun ega va guruhni özgartirib bölmadi
+Could not change permissions for\n%1 - %1 uçun ruxsatlarni özgartirib bölmadi
+Could not open temporary file - Vaqtinçalık faylni oçib bölmadi
+Could not find program \"mount\" - \"mount\" dasturi topilmadi
+Could not find program \"umount\" - \"umount\" dasturi topilmadi
+No media in device for %1 - %1 uçun qurilmada taşuvçi yöq
+Could not get user id for given user name %1 - Berilgan %1 foydalanuvçi nomi uçun foydalanuvçi ID sini olib bölmadi
+Could not get group id for given group name %1 - Berilgan %1 guruh nomi uçun guruh ID sini olib bölmadi
+Writing the copied data to the device... - Nusxalangan maʼlumotlar qurilmaga yozilmoqda...
+Opening connection to host %1 - %1 xostiga ulaniş oçilmoqda
+Connected to host %1 - %1 xostiga ulandi
+%1 (Error %2) - %1 (Xato %2)
+Sending login information - Kiriş maʼlumotlari yuborilmoqda
+Message sent:\nLogin using username=%1 and password=[hidden]\n\nServer replied:\n%2\n\n - Yuborilgan xabar:\nFoydalanuvçi=%1 va parol=[yaşirin] yordamida kiriş\n\nServer javobi:\n%2\n\n
+You need to supply a username and a password to access this site. - Uşbu saytga kiriş uçun foydalanuvçi nomi va parolni kiritişingiz kerak.
+Site: - Sayt:
+<b>%1</b> - <b>%1</b>
+Login OK - Kiriş muvaffaqiyatli
+Could not login to %1. - %1 ga kirib bölmadi.
+\nThe server said: \"%1\" - \nServer javobi: \"%1\"
+You need to supply a username and a password for the proxy server listed below before you are allowed to access any sites. - Har qanday saytga kirişga ruxsat olişdan oldin quyida körsatilgan proksi-server uçun foydalanuvçi nomi va parolni kiritişingiz kerak.
+Proxy: - Proksi:
+Proxy Authentication Failed. - Proksi autentifikatsiyasi amalga oşmadi.
+There is no documentation available for %1. - %1 uçun hujjatlar mavjud emas.
+Looking up correct file - Töğri fayl qidirilmoqda
+Preparing document - Hujjat tayyorlanmoqda
+The requested help file could not be parsed:<br />%1 - Söralgan yordam faylini tahlil qilib bölmadi:<br />%1
+Saving to cache - Keşga saqlanmoqda
+Using cached version - Keşlangan versiyadan foydalanilmoqda
+Looking up section - Bölim qidirilmoqda
+Could not find filename %1 in %2. - %2 içida %1 fayl nomi topilmadi.
+<b>%1</b> at <b>%2</b> - <b>%1</b> (<b>%2</b> da)
+Would you like to accept this certificate forever without being prompted? - Uşbu sertifikatni söramsdan doimiy ravişda qabul qilişni istaysizmi?
+Server Authentication - Server autentifikatsiyasi
+Otherwise, the request would have succeeded. - Aks holda, sörov muvaffaqiyatli yakunlangan bölardi.
+retrieve property values - xususiyat qiymatlarini oliş
+set property values - xususiyat qiymatlarini örnatiş
+create the requested folder - söralgan jildni yaratiş
+copy the specified file or folder - körsatilgan fayl yoki jildni nusxalaş
+move the specified file or folder - körsatilgan fayl yoki jildni köçiriş
+search in the specified folder - körsatilgan jildda qidiriş
+lock the specified file or folder - körsatilgan fayl yoki jildni qulflaş
+unlock the specified file or folder - körsatilgan fayl yoki jild qulfini oçiş
+delete the specified file or folder - körsatilgan fayl yoki jildni öçiriş
+query the server's capabilities - server imkoniyatlarini söraş
+retrieve the contents of the specified file or folder - körsatilgan fayl yoki jild tarkibini oliş
+run a report in the specified folder - körsatilgan jildda hisobotni işga tuşiriş
+An unexpected error (%1) occurred while attempting to %2. - %2 ga urinayotganda kutilmagan xato (%1) yuz berdi.
+An error occurred while attempting to %1, %2. A summary of the reasons is below. - %1, %2 ga urinayotganda xato yuz berdi. Sabablarining qisqaça mazmuni quyida keltirilgan.
+Access was denied while attempting to %1. - %1 ga urinayotganda kiriş rad etildi.
+A resource cannot be created at the destination until one or more intermediate collections (folders) have been created. - Bir yoki bir neçta oraliq töplamlar (jildlar) yaratilmagunça manzilda resurs yaratib bölmaydi.
+The server was unable to maintain the liveness of the\nproperties listed in the propertybehavior XML element\nor you attempted to overwrite a file while requesting\nthat files are not overwritten.\n %1 - Server propertybehavior XML elementida körsatilgan\nxususiyatlarning faolligini saqlab tura olmadi\nyoki fayllarni qayta yozmaslikni sörayotib,\nfayl ustiga yozişga urindingiz.\n %1
+The requested lock could not be granted. %1 - Söralgan qulfni berib bölmadi. %1
+The server does not support the request type of the body. - Server tana sörov turini qöllab-quvvatlamaydi.
+Unable to %1 because the resource is locked. - %1 ni bajarib bölmadi, çunki resurs qulflangan.
+This action was prevented by another error. - Uşbu amal bošqa bir xato tufayli töxtatildi.
+Unable to %1 because the destination server refuses to accept the file or folder. - %1 ni bajarib bölmadi, çunki manzil serveri fayl yoki jildni qabul qilişni rad etmoqda.
+The destination resource does not have sufficient space to record the state of the resource after the execution of this method. - Manzil resursida uşbu usul bajarilgandan keyin resurs holatini yozib oliş uçun yetarli joy yöq.
+The resource cannot be deleted. - Resursni öçirib bölmaydi.
+upload %1 - %1 ni yuklaş
+Malformed URL %1 - Notöğri tuzilgan URL: %1
+The directory %1 does not exist anymore, so it is not possible to restore this item to its original location. You can either recreate that directory and use the restore operation again, or drag the item anywhere else to restore it. - %1 katalogi endi mavjud emas, şuning uçun uşbu elementni asl manziliga tiklaş mumkin emas. Siz şu katalogni qayta yaratib tiklaş amalini yana işlatişingiz yoki elementni tiklaş uçun bošqa istalgan joyga sudrab ötişingiz mumkin.
+Invalid combination of protocols. - Protokollarning yaroqsiz birikmasi.
+This file is already in the trash bin. - Uşbu fayl allaqaçon çiqindi qutisida.
+The trash item %1 cannot be restored. - %1 çiqindi elementini tiklab bölmaydi.
+Internal error in rename, should never happen - Qayta nomlaşda içki xato, heç qaçon yuz bermasligi kerak
+not supported - qöllab-quvvatlanmaydi
+Internal error in copy, should never happen - Nusxalaşda içki xato, heç qaçon yuz bermasligi kerak
+Trash operation failed with error code 0x%1. - Çiqindi qutisi amali 0x%1 xato kodi bilan muvaffaqiyatsiz tugadi.
+Helper program to handle the KDE trash can\nNote: to move files to the trash, do not use ktrash, but \"kioclient move 'url' trash:/\" - KDE çiqindi qutisini boşqariş uçun yordamçi dastur\nEslatma: fayllarni çiqindi qutisiga köçiriş uçun ktrash dan emas, balki \"kioclient move 'url' trash:/\" buyruğidan foydalaning
+Empty the contents of the trash - Çiqindi qutisi tarkibini tozalaş
+Restore a trashed file to its original location - Çiqindi qutisidagi faylni asl manziliga tiklaş
+The trash is full. Empty it or remove items manually. - Çiqindi qutisi töldi. Uni tozalang yoki elementlarni qölda olib taşlang.
+Do you want to retry? - Qayta urinib körişni istaysizmi?
+Retry Authentication - Autentifikatsiyani qayta uriniş
+Retry - Qayta uriniş
+Authentication Dialog - Autentifikatsiya oynasi
+Access denied - Kiriş rad etildi
+You do not have permission to access the %1 protocol. - Sizda %1 protokoliga kiriş ruxsati yöq.
+No preferred search providers were found. - Afzal körilgan qidiruv taʼminotçilari topilmadi.
+No search providers were found. - Qidiruv taʼminotçilari topilmadi.
+<qt><b>%1</b> does not have a home folder.</qt> - <qt><b>%1</b> ning uy jildi yöq.</qt>
+<qt>There is no user called <b>%1</b>.</qt> - <qt><b>%1</b> ismli foydalanuvçi yöq.</qt>
+Common name: - Umumiy nom:
+Acme Co. - Acme Co.
+Organization: - Taşkilot:
+Acme Sundry Products Company - Acme Sundry Products Company
+Organizational unit: - Bölim:
+Fraud Department - Firibgarlikka qarşi kuraş bölimi
+Country: - Mamlakat:
+Canada - Kanada
+State: - Viloyat/Ştat:
+Quebec - Kvebek
+City: - Şahar:
+Lakeridge Meadows - Lakeridge Meadows
+Copy and paste a checksum in the field below.<br/>A checksum is usually provided by the website you downloaded this file from. - Quyidagi maydonga nazorat summasini nusxalab qöying.<br/>Nazorat summasi odatda siz uşbu faylni yuklab olgan veb-sayt tomonidan taqdim etiladi.
+Expected checksum (MD5, SHA1, SHA256 or SHA512)... - Kutilayotgan nazorat summasi (MD5, SHA1, SHA256 yoki SHA512)...
+Click to paste the checksum from the clipboard to the input field. - Nazorat summasini almaşuv buferidan kiritiş maydoniga qöyiş uçun bosing.
+MD5: - MD5:
+SHA1: - SHA1:
+SHA256: - SHA256:
+SHA512: - SHA512:
+Calculate - Hisoblaş
+Click to copy the checksum to the clipboard. - Nazorat summasini almaşuv buferiga nusxalaş uçun bosing.
+Copy - Nusxalaş
+C&ancel - &Bekor qiliş
+&Move Here - Bu yerga &köçiriş
+&Download Here - Bu yerga &yuklab oliş
+&Copy Here - Bu yerga &nusxalaş
+&Link Here - Bu yerga &havola qöyiş
+&Launch - &İşga tuşiriş
+What do you wish to do with this file? - Uşbu fayl bilan nima qilmoqçisiz?
+&Open with %1 - %1 bilan &oçiş
+Would you like to launch this file? - Uşbu faylni işga tuşirişni istaysizmi?
+Moving to Trash - Çiqindi qutisiga köçirilmoqda
+Und&o - Bek&or qiliş
+Und&o: Copy - Bek&or qiliş: Nusxalaş
+Und&o: Link - Bek&or qiliş: Havola
+Und&o: Move - Bek&or qiliş: Köçiriş
+Und&o: Rename - Bek&or qiliş: Qayta nomlaş
+Und&o: Trash - Bek&or qiliş: Çiqindi qutisi
+Und&o: Create Folder - Bek&or qiliş: Jild yaratiş
+Und&o: Create Folder(s) - Bek&or qiliş: Jild(lar) yaratiş
+Und&o: Create File - Bek&or qiliş: Fayl yaratiş
+Und&o: Batch Rename - Bek&or qiliş: Ommaviy qayta nomlaş
+&Redo - &Qaytariş
+&Redo: Copy - &Qaytariş: Nusxalaş
+&Redo: Link - &Qaytariş: Havola
+&Redo: Move - &Qaytariş: Köçiriş
+&Redo: Rename - &Qaytariş: Qayta nomlaş
+&Redo: Trash - &Qaytariş: Çiqindi qutisi
+&Redo: Create Folder - &Qaytariş: Jild yaratiş
+&Redo: Create Folder(s) - &Qaytariş: Jild(lar) yaratiş
+&Redo: Create File - &Qaytariş: Fayl yaratiş
+&Redo: Batch Rename - &Qaytariş: Ommaviy qayta nomlaş
+The file %1 was copied from %2, but since then it has apparently been modified at %3.\nUndoing the copy will delete the file, and all modifications will be lost.\nAre you sure you want to delete %4? - %1 fayli %2 dan nusxalangan, ammo şundan beri u %3 da özgartirilganga öxşaydi.\nNusxalaşni bekor qiliş faylni öçiradi va barça özgarişlar yöqoladi.\n%4 ni öçirişga işonçingiz komilmi?
+Undo File Copy Confirmation - Fayl nusxasini bekor qilişni tasdiqlaş
+Do you really want to permanently delete this item?<nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Haqiqatan ham uşbu elementni butunlay öçirişni istaysizmi?<nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+Delete Permanently - Butunlay öçiriş
+Do you really want to permanently delete this item?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Haqiqatan ham uşbu elementni butunlay öçirişni istaysizmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+Do you really want to permanently delete these %1 items?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Haqiqatan ham uşbu %1 ta elementni butunlay öçirişni istaysizmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+Do you want to permanently delete all items from the Trash?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Çiqindi qutisidagi barça elementlarni butunlay öçirişni istaysizmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+Do you really want to move this item to the Trash?<nl/><filename>%1</filename> - Haqiqatan ham uşbu elementni çiqindi qutisiga köçirişni istaysizmi?<nl/><filename>%1</filename>
+Do you really want to move this item to the Trash? - Haqiqatan ham uşbu elementni çiqindi qutisiga köçirişni istaysizmi?
+Do you really want to move these %1 items to the Trash? - Haqiqatan ham uşbu %1 ta elementni çiqindi qutisiga köçirişni istaysizmi?
+Add… - Qöşiş…
+Edit… - Tahrirlaş…
+Owner - Egasi
+Owning Group - Egalik qiluvçi guruh
+Others - Bošqalar
+Mask - Niqob
+Named User - Nomlangan foydalanuvçi
+Owner (Default) - Egasi (Standart)
+Edit ACL Entry - ACL yozuvini tahrirlaş
+Entry Type - Yozuv turi
+Default for new files in this folder - Uşbu jilddagi yangi fayllar uçun standart
+Named user - Nomlangan foydalanuvçi
+Named group - Nomlangan guruh
+User:  - Foydalanuvçi: 
+Group:  - Guruh: 
+Type - Turi
+Name - Nomi
+r - r
+w - w
+x - x
+Effective - Amaldagi
+Updating System Configuration - Tizim moslamalari yangilanmoqda
+Updating system configuration… - Tizim moslamalari yangilanmoqda…
+Size - Ölçami
+Date - Sana
+Permissions - Ruxsatlar
+Group - Guruh
+&Actions - &Amallar
+Open &with %1 - %1 &bilan oçiş
+&Open Folder With… - Jildni &bilan oçiş…
+&Open Folders With… - Jildlarni &bilan oçiş…
+&Open With… - &Bilan oçiş…
+&Run Executable - Bajariluvçi faylni &işga tuşiriş
+&Open folder with %2 - Jildni %2 &bilan oçiş
+&Open folders with %2 - Jildlarni %2 &bilan oçiş
+&Open Folder With - Jildni bilan oçiş
+&Open Folders With - Jildlarni bilan oçiş
+&Open With - Bilan oçiş
+&Other Application… - &Bošqa ilova…
+1 item - 1 ta element
+%1 items - %1 ta element
+Unknown - Nomaʼlum
+Type: - Turi:
+Content: - Tarkibi:
+Open with: - Bilan oçiş:
+Change... - Özgartiriş...
+Location: - Manzil:
+Size: - Ölçami:
+Size on disk: - Diskdagi ölçami:
+Determine the folder size - Jild ölçamini aniqlaş
+Stop - Töxtatiş
+Stop determining the folder size - Jild ölçamini aniqlaşni töxtatiş
+Explore in Filelight - Filelight da köriş
+Points to: - İşora qiladi:
+Show target - Manzilni körsatiş
+Created: - Yaratilgan:
+Modified: - Özgartirilgan:
+Accessed: - Murojaat qilingan:
+File system: - Fayl tizimi:
+Mounted on: - Ulangan joy:
+Mounted from: - Ulangan manba:
+Free space: - Böş joy:
+Unknown size - Nomaʼlum ölçam
+Known Applications - Maʼlum ilovalar
+Open With - Bilan oçiş
+<qt>Select the program that should be used to open <b>%1</b>. If the program is not listed, enter the name or click the browse button.</qt> - <qt><b>%1</b> ni oçiş uçun işlatilişi kerak bölgan dasturni tanlang. Agar dastur röyxatda bölmasa, nomini kiriting yoki köriş tugmasini bosing.</qt>
+Choose the name of the program with which to open the selected files. - Tanlangan fayllarni oçiş uçun dastur nomini tanlang.
+<qt>Select the program you want to use to open the file<br/>%1</qt> - <qt>Faylni oçiş uçun foydalanmoqçi bölgan dasturni tanlang<br/>%1</qt>
+<qt>Select the program you want to use to open the file.</qt> - <qt>Faylni oçiş uçun foydalanmoqçi bölgan dasturni tanlang.</qt>
+<qt>Select the program you want to use to open the %1 files.</qt> - <qt>%1 ta faylni oçiş uçun foydalanmoqçi bölgan dasturni tanlang.</qt>
+Choose Application - Ilovani tanlaş
+Choose Application for %1 - %1 uçun ilovani tanlaş
+<qt>Select the program for the file type: <b>%1</b>. If the program is not listed, enter the name or click the browse button.</qt> - <qt>Fayl turi uçun dasturni tanlang: <b>%1</b>. Agar dastur röyxatda bölmasa, nomini kiriting yoki köriş tugmasini bosing.</qt>
+<qt>Select a program. If the program is not listed, enter the name or click the browse button.</qt> - <qt>Dasturni tanlang. Agar dastur röyxatda bölmasa, nomini kiriting yoki köriş tugmasini bosing.</qt>
+Type to filter the applications below, or specify the name of a command.\nPress down arrow to navigate the results. - Quyidagi ilovalarni filtrlaş uçun yozing yoki buyruq nomini körsating.\nNatijalar böyiça harakatlaniş uçun pastga öq tugmasini bosing.
+Following the command, you can have several place holders which will be replaced with the actual values when the actual program is run:\n%f - a single file name\n%F - a list of files; use for applications that can open several local files at once\n%u - a single URL\n%U - a list of URLs\n%d - the directory of the file to open\n%D - a list of directories\n%i - the icon\n%m - the mini-icon\n%c - the comment - Buyruqdan söng bir neçta örinbosuvçilar bölişi mumkin, ular dastur işga tuşirilganda haqiqiy qiymatlar bilan almaştiriladi:\n%f - bitta fayl nomi\n%F - fayllar röyxati; bir vaqtning özida bir neçta mahalliy fayllarni oça oladigan ilovalar uçun işlating\n%u - bitta URL\n%U - URL manzillar röyxati\n%d - oçiladigan fayl katalogi\n%D - kataloglar röyxati\n%i - belgi\n%m - kichik belgi\n%c - izoh
+&Remember application association for all files of type\n\"%1\" (%2) - \"%1\" (%2) turidagi barça fayllar uçun\nilova boğlanişini &eslab qoliş
+&Remember application association for all files of type\n\"%1\" - \"%1\" turidagi barça fayllar uçun\nilova boğlanişini &eslab qoliş
+&Remember application association for all \"*.%1\" files - Barça \"*.%1\" fayllari uçun ilova boğlanişini &eslab qoliş
+Terminal options - Terminal parametrlari
+Run in &terminal - &Terminalda işga tuşiriş
+&Do not close when command exits - Buyruq yakunlanganda &yopmaslik
+Get more Apps from Discover - Discover dan köproq ilovalar oliş
+Terminal - Terminal
+Check this option if the application you want to run is a text mode application or if you want the information that is provided by the terminal emulator window. - Agar işga tuşirmoqçi bölgan ilovangiz matn rejimida işlaydigan ilova bölsa yoki terminal emulyatori oynasi taqdim etadigan maʼlumotlarni olişni istasangiz, uşbu parametrni belgilang.
+Run in terminal - Terminalda işga tuşiriş
+Terminal options: - Terminal parametrlari:
+Check this option if the text mode application offers relevant information on exit. Keeping the terminal emulator open allows you to retrieve this information. - Agar matn rejimidagi ilova çiqişda muhim maʼlumot taqdim etsa, uşbu parametrni belgilang. Terminal emulyatorini oçiq qoldiriş uşbu maʼlumotni oliş imkonini beradi.
+Do not close when command exits - Buyruq yakunlanganda yopmaslik
+User - Foydalanuvçi
+Check this option if you want to run this application with a different user id. Every process has a different user id associated with it. This id code determines file access and other permissions. The password of the user is required to use this option. - Agar uşbu ilovani bošqa foydalanuvçi ID si bilan işga tuşirişni istasangiz, şu parametrni belgilang. Har bir jarayon öziga xos foydalanuvçi ID si bilan boğlangan. Uşbu ID kodi faylga kiriş va bošqa ruxsatlarni belgilaydi. Bu parametrdan foydalaniş uçun foydalanuvçining paroli talab qilinadi.
+Run as a different user - Bošqa foydalanuvçi sifatida işga tuşiriş
+Enter the user name you want to run the application as. - Ilovani işga tuşirmoqçi bölgan foydalanuvçi nomini kiriting.
+Username: - Foydalanuvçi nomi:
+Enter the user name you want to run the application as here. - Bu yerga ilovani işga tuşirmoqçi bölgan foydalanuvçi nomini kiriting.
+Discrete GPU - Diskret GPU
+Run using dedicated graphics card - Alohida grafik karta yordamida işga tuşiriş
+Startup - İşga tuşiş
+Check this option if you want to make clear that your application has started. This visual feedback may appear as a busy cursor or in the taskbar. - Ilovangiz işga tuşganligini aniq körsatişni istasangiz, uşbu parametrni belgilang. Bu vizual aks sado band kursor yoki vazifalar panelida körinişi mumkin.
+Enable launch feedback - İşga tuşiriş aks sadosini yoqiş
+Type the name you want to give to this application here. This application will appear under this name in the applications menu and in the panel. - Bu yerga uşbu ilovaga bermoqçi bölgan nomingizni kiriting. Uşbu ilova ilovalar menyusida va panelda şu nom ostida paydo böladi.
+Type a generic name for the application here. Examples: an image viewing application would be \"Image Viewer\". - Bu yerga ilova uçun umumiy nomni kiriting. Masalan: tasvirlarni köriş ilovasi \"Tasvir köruvçi\" böladi.
+&Generic name: - &Umumiy nomi:
+Type the description of this application, based on its use, here. Examples: an image viewing application would be \"View and edit images\". - Bu yerga foydalaniş maqsadiga köra ilovaning tavsifini kiriting. Masalan: tasvirlarni köriş ilovasi \"Tasvirlarni köriş va tahrirlaş\" böladi.
+Comm&ent: - &İzoh:
+Environment variables: - Muhit özgaruvçilari:
+Type the command to start this application here. - Bu yerga uşbu ilovani işga tuşiradigan buyruqni kiriting.
+Program: - Dastur:
+Click here to browse your file system in order to find the desired executable. - Kerakli bajariluvçi faylni topiş uçun fayl tizimingizni körişga şu yerni bosing.
+&Browse... - &Köriş...
+Type the arguments to use when starting this application here.\n\nYou can have several placeholders which will be replaced with the actual values when the actual program is run:\n\n%f - a single filename\n%F - a list of files (for apps that can open several files at once)\n%u - a single URL\n%U - a list of URLs\n%i - the icon of the .desktop file\n%c - the name of the .desktop file\n%k - the location of the .desktop file - Bu yerga ilovani işga tuşirişda işlatiladigan argumentlarni kiriting.\n\nDastur işga tuşirilganda haqiqiy qiymatlar bilan almaştiriladigan bir neçta örinbosuvçilar bölişi mumkin:\n\n%f - bitta fayl nomi\n%F - fayllar röyxati (bir vaqtning özida bir neçta faylni oça oladigan ilovalar uçun)\n%u - bitta URL\n%U - URL manzillar röyxati\n%i - .desktop faylining belgisi\n%c - .desktop faylining nomi\n%k - .desktop faylining manzili
+&Arguments: - &Argumentlar:
+Sets the working directory for your application. - Ilovangiz uçun işçi katalogni belgilaydi.
+&Work path: - &İşçi yöl:
+<qt><p>This list should show the types of file that your application can handle. This list is organized by <u>mimetypes</u>.</p>\n<p>MIME, Multipurpose Internet (e)Mail Extension, is a standard protocol for identifying the type of data based on filename extensions and correspondent <u>mimetypes</u>. Example: the \"bmp\" part that comes after the dot in flower.bmp indicates that it is a specific kind of image, <u>image/x-bmp</u>. To know which application should open each type of file, the system should be informed about the abilities of each application to handle these extensions and mimetypes.</p>\n<p>If you want to associate this application with one or more mimetypes that are not in this list, click on the button <b>Add</b> below. If there are one or more filetypes that this application cannot handle, you may want to remove them from the list clicking on the button <b>Remove</b> below.</p></qt> - <qt><p>Uşbu röyxatda ilovangiz qaytara oladigan fayl turlari körsatilişi kerak. Röyxat <u>MIME turlari</u> böyiça tartiblangan.</p>\n<p>MIME (Multipurpose Internet Mail Extension) — fayl nomi kengaytmalari va tegişli <u>MIME turlari</u> asosida maʼlumotlar turini aniqlaşning standart protokolidir. Masalan: flower.bmp faylidagi nuqtadan keyingi \"bmp\" qismi uning maʼlum bir tasvir turi — <u>image/x-bmp</u> ekanligini bildiradi. Tizim qaysi ilova qaysi turdagi faylni oçişi kerakligini bilişi uçun har bir ilovaning uşbu kengaytmalar va MIME turlari bilan işlaş qobiliyati haqida xabardor qilinişi kerak.</p>\n<p>Agar uşbu ilovani röyxatda bölmagan bir yoki bir neçta MIME turlari bilan boğlamoqçi bölsangiz, quyidagi <b>Qöşiş</b> tugmasini bosing. Agar ilova qaytara olmaydigan bir yoki bir neçta fayl turlari mavjud bölsa, quyidagi <b>Olib taşlaş</b> tugmasini bosib ularni röyxatdan olib taşlaşingiz mumkin.</p></qt>
+&Supported file types: - &Qöllab-quvvatlanadigan fayl turlari:
+Mimetype - MIME turi
+Description - Tavsif
+Click on this button if you want to add a type of file (mimetype) that your application can handle. - Agar ilovangiz qaytara oladigan fayl turini (MIME turini) qöşmoqçi bölsangiz, uşbu tugmani bosing.
+Add... - Qöşiş...
+If you want to remove a type of file (mimetype) that your application cannot handle, select the mimetype in the list above and click on this button. - Agar ilovangiz qaytara olmaydigan fayl turini (MIME turini) olib taşlamoqçi bölsangiz, yuqoridagi röyxatdan MIME turini tanlang va uşbu tugmani bosing.
+Remove - Olib taşlaş
+Click here to modify the way this application will run, launch feedback, D-Bus options or to run it as a different user. - Ilovaning işga tuşiş usulini, işga tuşiriş aks sadosini, D-Bus parametrlarini özgartiriş yoki uni bošqa foydalanuvçi sifatida işga tuşiriş uçun şu yerni bosing.
+Ad&vanced Options - &Kengaytirilgan parametrlar
+Properties for %1 - %1 xususiyatlari
+Properties for 1 item - 1 ta element xususiyatlari
+Properties for %1 Selected Items - Tanlangan %1 ta element xususiyatlari
+Share - Ulaşiş
+Could not save properties due to insufficient write access to:<nl/><filename>%1</filename>. - <nl/><filename>%1</filename> ga yoziş ruxsati yetarli emasligi sababli xususiyatlarni saqlab bölmadi.
+%1 byte - %1 bayt
+%1 bytes - %1 bayt
+&General - &Umumiy
+Explore in %1 - %1 da köriş
+Refresh - Yangilaş
+Enter target location - Manzilni kiriting
+Show <filename>%1</filename> - <filename>%1</filename> ni körsatiş
+%1: - %1:
+Calculating... %1\n%2, %3 - Hisoblanmoqda... %1\n%2, %3
+1 file - 1 ta fayl
+%1 files - %1 ta fayl
+1 sub-folder - 1 ta quyi jild
+%1 sub-folders - %1 ta quyi jild
+Calculating...\n - Hisoblanmoqda...\n
+At least %1\n - Kamida %1\n
+The new file name is empty. - Yangi fayl nomi böş.
+No registered file type - Röyxatdan ötgan fayl turi yöq
+No associated application - Boğlangan ilova yöq
+Create… - Yaratiş…
+Change… - Özgartiriş…
+Change the default application for opening files of type “%1”. - “%1” turidagi fayllarni oçiş uçun standart ilovani özgartiriş.
+No Access - Kiriş yöq
+Can Only View - Faqat köriş mumkin
+Can View & Modify - Köriş va özgartiriş mumkin
+Can Only View Content - Faqat tarkibni köriş mumkin
+Can View & Modify Content - Tarkibni köriş va özgartiriş mumkin
+Can Only View/Read Content - Tarkibni faqat köriş/öqiş mumkin
+Can View/Read & Modify/Write - Köriş/öqiş va özgartiriş/yoziş mumkin
+&Permissions - &Ruxsatlar
+Access Permissions - Kiriş ruxsatlari
+This file is a link and does not have permissions. - Bu fayl havola bölib, ruxsatlarga ega emas.
+All files are links and do not have permissions. - Barça fayllar havola bölib, ruxsatlarga ega emas.
+Only the owner can change permissions. - Ruxsatlarni faqat egasi özgartirişi mumkin.
+O&wner: - &Egasi:
+Specifies the actions that the owner is allowed to do. - Egasiga ruxsat berilgan amallarni belgilaydi.
+Gro&up: - &Guruh:
+Specifies the actions that the members of the group are allowed to do. - Guruh aʼzolariga ruxsat berilgan amallarni belgilaydi.
+O&thers: - &Bošqalar:
+Specifies the actions that all users, who are neither owner nor in the group, are allowed to do. - Egasi ham, guruh aʼzosi ham bölmagan barça foydalanuvçilarga ruxsat berilgan amallarni belgilaydi.
+Only own&er can delete or rename contents - Tarkibni faqat &egasi öçirişi yoki qayta nomlaşi mumkin
+Allow &executing file as program - Faylni dastur sifatida &bajarişga ruxsat beriş
+Delete or rename: - Öçiriş yoki qayta nomlaş:
+Execute: - Bajariş:
+Enable this option to allow only the folder's owner to delete or rename the contained files and folders. Other users can only add new files, which requires the 'Modify Content' permission. - Jild içidagi fayl va jildlarni faqat jild egasi öçirişi yoki qayta nomlaşi uçun uşbu parametrni yoqing. Bošqa foydalanuvçilar faqat yangi fayllar qöşişi mumkin, buning uçun «Tarkibni özgartiriş» ruxsati talab qilinadi.
+Enable this option to mark the file as executable. This only makes sense for programs and scripts. It is required when you want to execute them. - Faylni bajariluvçi sifatida belgilaş uçun uşbu parametrni yoqing. Bu faqat dasturlar va skriptlar uçun maʼnoga ega. Ularni işga tuşirişni istaganingizda bu talab qilinadi.
+A&dvanced Permissions - &Kengaytirilgan ruxsatlar
+Ownership - Egalik
+User: - Foydalanuvçi:
+Group: - Guruh:
+Apply changes to all subfolders and their contents - Özgarişlarni barça quyi jildlar va ularning tarkibiga qöllaş
+Advanced Permissions - Kengaytirilgan ruxsatlar
+Class - Sinf
+Show\nEntries - Yozuvlarni\nkörsatiş
+This flag allows viewing the content of the folder. - Uşbu bayroq jild tarkibini köriş imkonini beradi.
+Read - Öqiş
+The Read flag allows viewing the content of the file. - Öqiş bayroği fayl tarkibini köriş imkonini beradi.
+Write\nEntries - Yozuvlarni\nyoziş
+This flag allows adding, renaming and deleting of files. Note that deleting and renaming can be limited using the Sticky flag. - Uşbu bayroq fayllarni qöşiş, qayta nomlaş va öçiriş imkonini beradi. Öçiriş va qayta nomlaş Sticky bayroği yordamida çeklanişi mumkinligini unutmang.
+Write - Yoziş
+The Write flag allows modifying the content of the file. - Yoziş bayroği fayl tarkibini özgartiriş imkonini beradi.
+Enter - Kiriş
+Enable this flag to allow entering the folder. - Jildga kirişga ruxsat beriş uçun uşbu bayroqni yoqing.
+Exec - Bajariş
+Enable this flag to allow executing the file as a program. - Faylni dastur sifatida bajarişga ruxsat beriş uçun uşbu bayroqni yoqing.
+Special - Maxsus
+Special flag. Valid for the whole folder, the exact meaning of the flag can be seen in the right hand column. - Maxsus bayroq. Butun jild uçun amal qiladi, bayroqning aniq maʼnosini öng ustunda köriş mumkin.
+Special flag. The exact meaning of the flag can be seen in the right hand column. - Maxsus bayroq. Bayroqning aniq maʼnosini öng ustunda köriş mumkin.
+If this flag is set, the owner of this folder will be the owner of all new files. - Agar uşbu bayroq örnatilgan bölsa, jild egasi barça yangi fayllarning egasi böladi.
+If this file is an executable and the flag is set, it will be executed with the permissions of the owner. - Agar uşbu fayl bajariluvçi bölsa va bayroq örnatilgan bölsa, u egasining ruxsatlari bilan bajariladi.
+If this flag is set, the group of this folder will be set for all new files. - Agar uşbu bayroq örnatilgan bölsa, jild guruhi barça yangi fayllar uçun belgilanadi.
+If this file is an executable and the flag is set, it will be executed with the permissions of the group. - Agar uşbu fayl bajariluvçi bölsa va bayroq örnatilgan bölsa, u guruh ruxsatlari bilan bajariladi.
+If the Sticky flag is set on a folder, only the owner and root can delete or rename files. Otherwise everybody with write permissions can do this. - Agar jildda Sticky bayroği örnatilgan bölsa, faqat egasi va root fayllarni öçirişi yoki qayta nomlaşi mumkin. Aks holda yoziş ruxsatiga ega bölgan har kim buni qila oladi.
+The Sticky flag on a file is ignored on Linux, but may be used on some systems - Fayldagi Sticky bayroği Linux da eʼtiborsiz qoldiriladi, ammo baʼzi tizimlarda işlatilişi mumkin
+Set UID - UID örnatiş
+Set GID - GID örnatiş
+Sticky - Sticky
+Link - Havola
+Varying (No Change) - Har xil (Özgarişsiz)
+This file uses advanced permissions - Uşbu fayl kengaytirilgan ruxsatlardan foydalanadi
+These files use advanced permissions. - Uşbu fayllar kengaytirilgan ruxsatlardan foydalanadi.
+This folder uses advanced permissions. - Uşbu jild kengaytirilgan ruxsatlardan foydalanadi.
+These folders use advanced permissions. - Uşbu jildlar kengaytirilgan ruxsatlardan foydalanadi.
+C&hecksums - &Nazorat summalari
+Verifying checksum… (%1%) - Nazorat summasi tekşirilmoqda… (%1%)
+Calculating… (%1/%2) - Hisoblanmoqda… (%1/%2)
+Calculating… (%1%) - Hisoblanmoqda… (%1%)
+Invalid checksum. - Yaroqsiz nazorat summasi.
+The given input is not a valid MD5, SHA1 or SHA256 checksum. - Kiritilgan qiymat töğri MD5, SHA1 yoki SHA256 nazorat summasi emas.
+Checksums match. - Nazorat summalari mos keladi.
+The computed checksum and the expected checksum match. - Hisoblangan nazorat summasi va kutilayotgan nazorat summasi mos keladi.
+<p>Checksums do not match.</p>This may be due to a faulty download. Try re-downloading the file.<br/>If the verification still fails, contact the source of the file. - <p>Nazorat summalari mos kelmaydi.</p>Bu notöğri yuklab oliş tufayli bölişi mumkin. Faylni qayta yuklab körişga urining.<br/>Agar tekşiruv baribir muvaffaqiyatsiz tugasa, fayl manbasiga murojaat qiling.
+The computed checksum and the expected checksum differ. - Hisoblangan nazorat summasi va kutilayotgan nazorat summasi farq qiladi.
+Verifying checksum… - Nazorat summasi tekşirilmoqda…
+The checksums of all files are identical. - Barça fayllarning nazorat summalari bir xil.
+The selected files have different checksums. - Tanlangan fayllar turli nazorat summalariga ega.
+Calculating… - Hisoblanmoqda…
+U&RL - U&RL
+URL: - URL:
+Could not save properties. Only entries on local file systems are supported. - Xususiyatlarni saqlab bölmadi. Faqat mahalliy fayl tizimlaridagi yozuvlar qöllab-quvvatlanadi.
+&Application - &Ilova
+Add File Type for %1 - %1 uçun fayl turini qöşiş
+Select one or more file types to add: - Qöşiş uçun bir yoki bir neçta fayl turlarini tanlang:
+Only executables on local file systems are supported. - Faqat mahalliy fayl tizimlaridagi bajariluvçi fayllar qöllab-quvvatlanadi.
+Advanced Options for %1 - %1 uçun kengaytirilgan parametrlar
+KDE SSL Information - KDE SSL maʼlumotlari
+Subject - Subyekt
+Issuer - Emissiya qiluvçi
+Current connection is secured with SSL. - Joriy ulaniş SSL bilan himoyalangan.
+The main part of this document is secured with SSL, but some parts are not. - Uşbu hujjatning asosiy qismi SSL bilan himoyalangan, ammo baʼzi qismlari himoyalanmagan.
+Some of this document is secured with SSL, but the main part is not. - Uşbu hujjatning baʼzi qismlari SSL bilan himoyalangan, ammo asosiy qismi himoyalanmagan.
+Current connection is not secured with SSL. - Joriy ulaniş SSL bilan himoyalanmagan.
+%1, %2 %3 - %1, %2 %3
+using %1 bit - %1 bitdan foydalanilmoqda
+using %1 bits - %1 bitdan foydalanilmoqda
+of a %1 bit key - %1 bitli kalitning
+NO, there were errors: - YÖQ, xatolar yuz berdi:
+Yes - Ha
+%1 to %2 - %1 dan %2 gaça
+Search for '%1' with - '%1' ni quyidagi bilan qidiriş
+Configure Web Shortcuts… - Veb-tezlatkiçlarni moslaş…
+Open file dialog - Fayl oynasini oçiş
+pasted file - qöyilgan fayl
+Paste Clipboard Content - Almaşuv buferi tarkibini qöyiş
+The clipboard has changed since you used 'paste': the chosen data format is no longer applicable. Please copy again what you wanted to paste. - «Qöyiş»ni işlatganingizdan beri almaşuv buferi özgardi: tanlangan maʼlumot formati endi qöllanilmaydi. Iltimos, qöymoqçi bölgan narsangizni qayta nusxalang.
+Paste One Folder - Bitta jildni qöyiş
+Paste One File - Bitta faylni qöyiş
+Paste One Item - Bitta elementni qöyiş
+Paste %1 Items - %1 ta elementni qöyiş
+Paste Clipboard Contents… - Almaşuv buferi tarkibini qöyiş…
+Data format: - Maʼlumot formati:
+Filename for clipboard content: - Almaşuv buferi tarkibi uçun fayl nomi:
+Filename for dropped contents: - Taşlangan tarkib uçun fayl nomi:
+Date: %1 - Sana: %1
+Size: %1 - Ölçami: %1
+Appl&y to All - Barçasiga &qöllaş
+When this is checked, the button pressed will be applied to all subsequent folder conflicts for the remainder of the current job.\nUnless you press Skip you will still be prompted in case of a conflict with an existing file in the directory. - Bu belgilanganda, bosilgan tugma joriy vazifaning qolgan qismidagi barça keyingi jild ziddiyatlariga qöllaniladi.\n«Ötkazib yuboriş»ni bosmasangiz, katalogdagi mavjud fayl bilan ziddiyat yuzaga kelganda sizdan yana söraladi.
+When this is checked, the button pressed will be applied to all subsequent conflicts for the remainder of the current job. - Bu belgilanganda, bosilgan tugma joriy vazifaning qolgan qismidagi barça keyingi ziddiyatlarga qöllaniladi.
+&Rename - &Qayta nomlaş
+Suggest New &Name - Yangi &nom taklif qiliş
+&Skip - Ö&tkazib yuboriş
+Do not copy or move this folder, skip to the next item instead - Uşbu jildni nusxalamaslik yoki köçirmaslik, uning örniga keyingi elementga ötiş
+Do not copy or move this file, skip to the next item instead - Uşbu faylni nusxalamaslik yoki köçirmaslik, uning örniga keyingi elementga ötiş
+&Write Into - &İçiga yoziş
+Files and folders will be copied into the existing directory, alongside its existing contents.\nYou will be prompted again in case of a conflict with an existing file in the directory. - Fayllar va jildlar mavjud katalogga, uning mavjud tarkibi yoniga nusxalanadi.\nKatalogdagi mavjud fayl bilan ziddiyat yuzaga kelganda sizdan yana söraladi.
+&Overwrite older files - Eski fayllar ustiga &yoziş
+Destination files which have older modification times will be overwritten by the source, skipped otherwise. - Özgartirilgan vaqti eskiroq bölgan manzil fayllari manba fayllari bilan qayta yoziladi, aks holda ötkazib yuboriladi.
+&Resume - &Davom ettiriş
+This action would overwrite '%1' with itself.\nPlease enter a new file name: - Uşbu amal '%1' ni özining ustiga yozib yuboradi.\nIltimos, yangi fayl nomini kiriting:
+C&ontinue - Da&vom etiş
+Would you like to overwrite the destination? - Manzil ustiga yozişni istaysizmi?
+Would you like to merge the contents of '%1' into '%2'? - '%1' tarkibini '%2' ga birlaştirişni istaysizmi?
+The source is <b>more recent</b>. - Manba <b>yangiroq</b>.
+The source is <b>older</b>. - Manba <b>eskiroq</b>.
+The source is <b>smaller by %1</b>. - Manba <b>%1 ga kiçikroq</b>.
+The source is <b>bigger by %1</b>. - Manba <b>%1 ga kattaroq</b>.
+The files are <b>identical</b>. - Fayllar <b>bir xil</b>.
+The files <b>seem identical</b>. - Fayllar <b>bir xilga öxşaydi</b>.
+The files are <b>different</b>. - Fayllar <b>farqli</b>.
+The files are likely to be identical: they have the same size and their contents are the same at the beginning, middle and end. - Fayllar katta ehtimol bilan bir xil: ularning ölçami bir xil va boşida, örtasida hamda oxirida tarkibi bir xil.
+Compare Files - Fayllarni soliştiş
+An older item named '%1' already exists. - '%1' nomli eskiroq element allaqaçon mavjud.
+A similar file named '%1' already exists. - '%1' nomli öxşaş fayl allaqaçon mavjud.
+A more recent item named '%1' already exists. - '%1' nomli yangiroq element allaqaçon mavjud.
+Rename: - Qayta nomlaş:
+Rename the item <filename>%1</filename> to: - <filename>%1</filename> elementini quyidağiça qayta nomlaş:
+A file named <filename>%1</filename> already exists. - <filename>%1</filename> nomli fayl allaqaçon mavjud.
+<filename>%1</filename> is not a valid file name. - <filename>%1</filename> töğri fayl nomi emas.
+Adding a dot to the beginning of this folder's name will hide it from view. - Uşbu jild nomining boşiga nuqta qöşiş uni körinişdan yaşiradi.
+Adding a dot to the beginning of this file's name will hide it from view. - Uşbu fayl nomining boşiga nuqta qöşiş uni körinişdan yaşiradi.
+The file's type may change, which could prevent it from opening correctly. - Fayl turi özgarişi mumkin, bu esa uning töğri oçilişiga tösqinlik qilişi mumkin.
+Rename the %1 selected item to: - Tanlangan %1 ta elementni quyidağiça qayta nomlaş:
+Rename the %1 selected items to: - Tanlangan %1 ta elementni quyidağiça qayta nomlaş:
+# will be replaced by ascending numbers starting with: - # belgisi quyidagidan boşlanuvçi ösib boruvçi raqamlar bilan almaştiriladi:
+Replace filename - Fayl nomini almaştiriş
+Before filename - Fayl nomidan oldin
+After filename - Fayl nomidan keyin
+#_ - #_
+_# - _#
+New name # - Yangi nom #
+Invalid filename: The new name should contain one sequence of #, unless all the files have different file extensions. - Yaroqsiz fayl nomi: agar barça fayllar turli kengaytmalarga ega bölmasa, yangi nom bitta # ketma-ketligini öz içiga olişi kerak.
+Rename the %1 selected item by: - Tanlangan %1 ta elementni quyidagiga köra qayta nomlaş:
+Rename the %1 selected items by: - Tanlangan %1 ta elementni quyidagiga köra qayta nomlaş:
+Replacing: - Almaştiriş:
+Pattern - Andoza
+With: - Bilan:
+Replacement - Almaştiriş
+No file name contains the pattern. - Heç bir fayl nomida uşbu andoza mavjud emas.
+Replacing “%1” with an empty replacement would cause <filename>%2</filename> to have an empty file name. - “%1” ni böş qiymat bilan almaştiriş <filename>%2</filename> ning fayl nomi böş bölişiga olib keladi.
+Rename the %1 selected item: - Tanlangan %1 ta elementni qayta nomlaş:
+Rename the %1 selected items: - Tanlangan %1 ta elementni qayta nomlaş:
+Add Text: - Matn qöşiş:
+Text to add - Qöşiladigan matn
+Rename Item - Elementni qayta nomlaş
+Rename Items - Elementlarni qayta nomlaş
+How to rename: - Qanday qayta nomlaş:
+Enumerate - Raqamlaş
+Replace text - Matnni almaştiriş
+Add text - Matn qöşiş
+Preview: - Oldindan köriş:
+<filename>%1</filename> cannot be renamed to an empty file name. - <filename>%1</filename> ni böş fayl nomiga qayta nomlab bölmaydi.
+Rename and Hide - Qayta nomlaş va yaşiriş
+Adding a dot to the beginning of this folder's name will hide it from view.\nDo you still want to rename it? - Uşbu jild nomining boşiga nuqta qöşiş uni körinişdan yaşiradi.\nBaribir uni qayta nomlaşni istaysizmi?
+Adding a dot to the beginning of this file's name will hide it from view.\nDo you still want to rename it? - Uşbu fayl nomining boşiga nuqta qöşiş uni körinişdan yaşiradi.\nBaribir uni qayta nomlaşni istaysizmi?
+Hide this Folder? - Uşbu jild yaşirilsinmi?
+Hide this File? - Uşbu fayl yaşirilsinmi?
+Do not ask again - Qayta söramaslik
+Rename - Qayta nomlaş
+This will make the file type unknown.\nThe file's content won't change but applications may no longer recognize it.\nDo you still want to rename it? - Bu fayl turini nomaʼlum qilib qöyadi.\nFayl tarkibi özgarmaid, ammo ilovalar uni endi taniy olmasligi mumkin.\nBaribir uni qayta nomlaşni istaysizmi?
+This will change the file type from \"%1\" to \"%2\".\nThe file's content won't change but applications may no longer recognize it.\nDo you still want to rename it? - Bu fayl turini \"%1\" dan \"%2\" ga özgartiradi.\nFayl tarkibi özgarmaydi, ammo ilovalar uni endi taniy olmasligi mumkin.\nBaribir uni qayta nomlaşni istaysizmi?
+Change File Type - Fayl turini özgartiriş
+Information - Maʼlumot
+Replace - Almaştiriş
+Replace All - Barçasini almaştiriş
+Skip - Ötkazib yuboriş
+Skip All - Barçasini ötkazib yuboriş
+[padlock] - [qulf]
+Address: - Manzil:
+IP address: - IP manzil:
+Encryption: - Şifrlaş:
+Details: - Tafsilotlar:
+SSL version: - SSL versiyasi:
+Certificate chain: - Sertifikatlar zanjiri:
+Trusted: - İşonçli:
+Validity period: - Amal qiliş muddati:
+Serial number: - Seriya raqami:
+MD5 digest: - MD5 dayjesti:
+SHA1 digest: - SHA1 dayjesti:
+The remote host did not send any SSL certificates.\nAborting because the identity of the host cannot be established. - Masofaviy xost heç qanday SSL sertifikatlarini yubormadi.\nXostning haqiqiyligini tasdiqlab bölmaganligi sababli bekor qilinmoqda.
+The server failed the authenticity check (%1).\n\n - Server haqiqiylik tekşiruvidan öta olmadi (%1).\n\n
+Do you really want to permanently delete this item?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Haqiqatan ham uşbu elementni butunlay öçirişni istaysizmi?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+Do you really want to permanently delete this %1 item?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Haqiqatan ham uşbu %1 ta elementni butunlay öçirişni istaysizmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+The trash is too full to accept this file. Permanently delete it instead?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Çiqindi qutisi uşbu faylni qabul qiliş uçun juda töla. Uning örniga butunlay öçirilsinmi?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+The trash is too full to accept this %1 file. Permanently delete it instead?<nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Çiqindi qutisi uşbu %1 ta faylni qabul qiliş uçun juda töla. Uning örniga butunlay öçirilsinmi?<nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+The trash is too full to accept these %1 files. Permanently delete them instead?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Çiqindi qutisi uşbu %1 ta faylni qabul qiliş uçun juda töla. Uning örniga butunlay öçirilsinmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+The trash is not available for this item’s location. Permanently delete it instead?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Uşbu elementning manzili uçun çiqindi qutisi mavjud emas. Uning örniga butunlay öçirilsinmi?<nl/><nl/><filename>%1</filename><nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+The trash is not available for the location of this %1 item. Permanently delete it instead?<nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Uşbu %1 ta elementning manzili uçun çiqindi qutisi mavjud emas. Uning örniga butunlay öçirilsinmi?<nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+The trash is not available for the location of these %1 items. Permanently delete them instead?<nl/><nl/><emphasis strong='true'>This action cannot be undone.</emphasis> - Uşbu %1 ta elementning manzili uçun çiqindi qutisi mavjud emas. Uning örniga butunlay öçirilsinmi?<nl/><nl/><emphasis strong='true'>Uşbu amalni ortga qaytarib bölmaydi.</emphasis>
+Do you really want to move this %1 item to the Trash? - Haqiqatan ham uşbu %1 ta elementni çiqindi qutisiga köçirişni istaysizmi?
+Do not show this message again - Uşbu xabarni qayta körsatmaslik
+The peer SSL certificate chain appears to be corrupt. - Hamkorning SSL sertifikatlar zanjiri buzilganga öxşaydi.
+SSL - SSL
+Warning - Ogohlantiriş
+This will start the program: - Bu quyidagi dasturni işga tuşiradi:
+If you do not trust this program, click Cancel - Agar uşbu dasturga işonmasangiz, «Bekor qiliş» tugmasini bosing

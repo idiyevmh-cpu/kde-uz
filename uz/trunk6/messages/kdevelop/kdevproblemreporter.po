@@ -1,0 +1,257 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevproblemreporter\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-22 00:43+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: problemreporterplugin.cpp:103
+#, kde-format
+msgid "Parser"
+msgstr "Tahlilçi (Parser)"
+
+#: problemreporterplugin.cpp:104 problemreporterplugin.cpp:250
+#: problemsview.cpp:318
+#, kde-format
+msgctxt "@title:window"
+msgid "Problems"
+msgstr "Muammolar"
+
+#: problemreporterplugin.cpp:291
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Solve Problem"
+msgstr "Muammoni hal qiliş"
+
+#: problemreporterplugin.cpp:293
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Solve: %1"
+msgstr "Hal qiliş: %1"
+
+#: problemsview.cpp:36
+#, kde-format
+msgctxt "@action"
+msgid "Force Full Update"
+msgstr "Töliq yangilaşni majburlaş"
+
+#: problemsview.cpp:47
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Which files to display the problems for"
+msgstr "Qaysi fayllar uçun muammolarni körsatiş"
+
+#: problemsview.cpp:53
+#, kde-format
+msgctxt "@option:check"
+msgid "Current Document"
+msgstr "Joriy hujjat"
+
+#: problemsview.cpp:54
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems in current document"
+msgstr "Joriy hujjatdagi muammolarni körsatiş"
+
+#: problemsview.cpp:57
+#, kde-format
+msgctxt "@option:check"
+msgid "Open Documents"
+msgstr "Oçiq hujjatlar"
+
+#: problemsview.cpp:58
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems in all open documents"
+msgstr "Barça oçiq hujjatlardagi muammolarni körsatiş"
+
+#: problemsview.cpp:61
+#, kde-format
+msgctxt "@option:check"
+msgid "Current Project"
+msgstr "Joriy loyiha"
+
+#: problemsview.cpp:62
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems in current project"
+msgstr "Joriy loyihadagi muammolarni körsatiş"
+
+#: problemsview.cpp:65
+#, kde-format
+msgctxt "@option:check"
+msgid "All Projects"
+msgstr "Barça loyihalar"
+
+#: problemsview.cpp:66
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems in all projects"
+msgstr "Barça loyihalardagi muammolarni körsatiş"
+
+#: problemsview.cpp:69
+#, kde-format
+msgctxt "@option:check"
+msgid "Documents In Path"
+msgstr "Yöldagi hujjatlar"
+
+#: problemsview.cpp:70
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems from all files in a specific path"
+msgstr "Muayyan yöldagi barça fayllar muammolarini körsatiş"
+
+#: problemsview.cpp:73
+#, kde-format
+msgctxt "@option:check"
+msgid "Documents In Current Path"
+msgstr "Joriy yöldagi hujjatlar"
+
+#: problemsview.cpp:75
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems from all files in the path of the current document"
+msgstr "Joriy hujjat yölidagi barça fayllar muammolarini körsatiş"
+
+#: problemsview.cpp:78
+#, kde-format
+msgctxt "@option:check"
+msgid "Show All"
+msgstr "Barçasini körsatiş"
+
+#: problemsview.cpp:79
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display all problems"
+msgstr "Barça muammolarni körsatiş"
+
+#: problemsview.cpp:100
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Path Filter..."
+msgstr "Yöl filtri..."
+
+#: problemsview.cpp:132
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Imports"
+msgstr "Importlarni körsatiş"
+
+#: problemsview.cpp:133
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display problems in imported files"
+msgstr "Import qilingan fayllardagi muammolarni körsatiş"
+
+#: problemsview.cpp:143
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display errors"
+msgstr "Xatolarni körsatiş"
+
+#: problemsview.cpp:145
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Errors"
+msgstr "Xatolarni körsatiş"
+
+#: problemsview.cpp:148
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display warnings"
+msgstr "Ogohlantirişlarni körsatiş"
+
+#: problemsview.cpp:150
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Warnings"
+msgstr "Ogohlantirişlarni körsatiş"
+
+#: problemsview.cpp:153
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Display hints"
+msgstr "Maslahatlarni körsatiş"
+
+#: problemsview.cpp:155
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Hints"
+msgstr "Maslahatlarni körsatiş"
+
+#: problemsview.cpp:175
+#, kde-format
+msgctxt "@title:menu"
+msgid "Grouping"
+msgstr "Guruhlaş"
+
+#: problemsview.cpp:180
+#, kde-format
+msgctxt "@option:check"
+msgid "None"
+msgstr "Yöq"
+
+#: problemsview.cpp:181
+#, kde-format
+msgctxt "@option:check"
+msgid "Path"
+msgstr "Qöyiş"
+
+#: problemsview.cpp:182
+#, kde-format
+msgctxt "@option:check"
+msgid "Severity"
+msgstr "Jiddiylik"
+
+#: problemsview.cpp:210
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search..."
+msgstr "Qidiriş..."
+
+#: problemsview.cpp:456
+#, kde-format
+msgctxt "@title:tab %1: tab name, %2: number of problems"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: problemsview.cpp:494
+#, kde-format
+msgctxt "@title:menu"
+msgid "Scope: %1"
+msgstr "Soha: %1"
+
+#: problemtreeview.cpp:96
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Problems"
+msgstr "Muammolar"
+
+#: problemtreeview.cpp:251
+#, kde-format
+msgctxt "@title:menu"
+msgid "Problem"
+msgstr "Muammo"
+
+#: problemtreeview.cpp:253
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Copy Description"
+msgstr "Tavsifni &nusxalaş"
+
+#: problemtreeview.cpp:272
+#, kde-format
+msgctxt "@title:menu"
+msgid "Solve: %1"
+msgstr "Hal qiliş: %1"

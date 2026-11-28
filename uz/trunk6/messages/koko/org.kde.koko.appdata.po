@@ -1,0 +1,222 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.koko.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-14 01:01+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.koko.appdata.xml:13
+msgid "Koko"
+msgstr "Koko"
+
+#. (itstool) path: component/summary
+#: org.kde.koko.appdata.xml:14
+msgid "Image Gallery"
+msgstr "Rasm galereyasi"
+
+#. (itstool) path: description/p
+#: org.kde.koko.appdata.xml:16
+msgid "An Image gallery application"
+msgstr "Tasvirlar galereyasi ilovasi"
+
+#. (itstool) path: description/heading
+#: org.kde.koko.appdata.xml:35
+msgid "New features"
+msgstr "Yangi imkoniyatlar"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:37
+msgid "“All Photos” view"
+msgstr "“Barça suratlar” körinişi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:38
+msgid "Rename items"
+msgstr "Elementlar nomini özgartiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:39
+msgid "Show standard “properties” window"
+msgstr "Standart “xossalar” oynasini körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:40
+msgid "Cut &amp; paste items"
+msgstr "Elementlarni qirqib oliş &amp; qöyiş"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:41
+msgid "“Fit” and “Fill” zoom modes"
+msgstr "“Moslaş” va “Töldiriş” miqyoslaş rejimlari"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:42
+msgid "Drag-and-drop"
+msgstr "Sudrab taşlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:43
+msgid "Adjustable brightness, contrast, and gamma for images"
+msgstr "Tasvirlar uçun sozlanadigan yorqinlik, kontrast va gamma"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:44
+msgid "Option for a neutral gray background"
+msgstr "Neytral kulrang fon parametri"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:45
+msgid "Option for an app-specific color scheme"
+msgstr "Ilovaga xos ranglar sxemasi parametri"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:46
+msgid "Open more than one instance of the app"
+msgstr "Ilovaning birdan ortiq nusxasini oçiş"
+
+#. (itstool) path: description/heading
+#: org.kde.koko.appdata.xml:48
+msgid "Significant UI improvements"
+msgstr "Sezilarli interfeys yaxşilaşlari"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:50
+msgid "Pressing space plays and pauses videos"
+msgstr "Böş joy (Space) tugmasini bosiš videolarni ijro etadi va töxtatadi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:51
+msgid "Pressing Esc exits from the editing view"
+msgstr "Esc tugmasini bosiš tahrirlaş körinişidan çiqaradi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:52
+msgid "Pressing F11 and Ctrl+Shift+F also enter and exit full screen mode, in addition to the existing F key binding"
+msgstr "Mavjud F tugmasi birikmasidan taşqari, F11 va Ctrl+Shift+F tugmalarini bosiš ham töliq ekran rejimiga kiradi va undan çiqadi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:54
+msgid "The previous visibility state of the controls is now remembered when entering and exiting full screen"
+msgstr "Töliq ekranga kiriş va undan çiqişda boşqaruv elementlarining oldingi köriniş holati endi eslab qolinadi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:56
+msgid "Pressing the Delete key trashes an image, with a visible option to undo it"
+msgstr "Delete tugmasini bosiš tasvirni bekor qiliş imkoniyati bilan çiqindi qutisiga taşlaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:57
+msgid "Shortcuts for all actions in the editing view"
+msgstr "Tahrirlaş körinişidagi barça amallar uçun tezkor tugmalar"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:58
+msgid "You can get to the settings from the menu on the viewer page"
+msgstr "Sozlamalarga köruvçi sahifasidagi menyudan ötişingiz mumkin"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:59
+msgid "Images smaller than the viewport are scaled up fit within it by default"
+msgstr "Köriniş maydonidan kiçikroq tasvirlar standart böyiça unga moslaş uçun kattalaştiriladi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:60
+msgid "You can independently scroll the thumbnail strip"
+msgstr "Eskizlar tasmasini mustaqil ravişda aylantirişingiz mumkin"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:61
+msgid "More natural text in the sharing notification"
+msgstr "Ulaşiş bildirişnomasida tabiiyroq matn"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:62
+msgid "Fewer separator lines in toolbars"
+msgstr "Asboblar panellarida kamroq ajratuvçi çiziqlar"
+
+#. (itstool) path: description/heading
+#: org.kde.koko.appdata.xml:64
+msgid "Significant bug fixes"
+msgstr "Muhim xatoliklar tuzatişi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:66
+msgid "Can no longer open multiple overlapping image editing views by pressing Ctrl+E repeatedly"
+msgstr "Endi Ctrl+E ni qayta-qayta bosiš orqali bir neçta ustma-ust tuşadigan tasvir tahrirlaş körinişlarini oçib bölmaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:67
+msgid "Thumbnails refresh when the source image is updated elsewhere"
+msgstr "Manba tasviri boşqa joyda yangilanganda eskizlar yangilanadi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:68
+msgid "Editing images with square brackets in their names now works"
+msgstr "Endi nomlarida kvadrat qavslar bölgan tasvirlarni tahrirlaş işlaydi"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:69
+msgid "Cropping is now accessible on mobile and with small window sizes"
+msgstr "Qirqiş endi mobil qurilmalarda va kiçik oyna ölçamlarida ham mavjud"
+
+#. (itstool) path: description/p
+#: org.kde.koko.appdata.xml:120
+msgid "This release modernizes the settings page, updates the style of the album page and adds a confirmation dialog before discarding image edits. This also fixes the full screen and slideshow mode."
+msgstr "Uşbu naşr sozlamalar sahifasini zamonaviylaştiradi, albom sahifasi uslubini yangilaydi va tasvir tahrirlarini bekor qilişdan oldin tasdiqlaş muloqot oynasini qöşadi. Şuningdek, bu töliq ekran va slayd-şou rejimini ham tuzatadi."
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:133
+msgid "Fixes related to window activation"
+msgstr "Oynani faollaştiriş bilan boğliq tuzatişlar"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:134
+msgid "Various code improvements and bugfixes"
+msgstr "Turli kod yaxşilaşlari va xatoliklarni tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:145
+msgid "Raise window on activation."
+msgstr "Faollaştirişda oynani yuqoriga kötariş."
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:153
+msgid "User interface improvements."
+msgstr "Foydalanuvçi interfeysi yaxşilaşlari."
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:154
+msgid "Image resizing and cropping support improvements."
+msgstr "Tasvir ölçamini özgartiriş va qirqişni qöllab-quvvatlaş yaxşilaşlari."
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:155
+msgid "Improvements for SVG rendering"
+msgstr "SVG çizişni yaxşilaş"
+
+#. (itstool) path: ul/li
+#: org.kde.koko.appdata.xml:156
+msgid "Support for color correction on X11"
+msgstr "X11 da ranglarni tuzatişni qöllab-quvvatlaş"
+
+#. (itstool) path: description/p
+#: org.kde.koko.appdata.xml:168
+msgid "This release contains only a small bugfix and updated translations."
+msgstr "Uşbu naşr faqat kiçik xatolik tuzatişi va yangilangan tarjimalarni öz içiga oladi."
+
+#. (itstool) path: description/p
+#: org.kde.koko.appdata.xml:175
+msgid "Initial release of Koko, an convergent image viewer for Plasma Mobile and desktop"
+msgstr "Plasma Mobile va iş stoli uçun konvergent tasvirlar köruvçisi bölgan Koko ning dastlabki naşri"

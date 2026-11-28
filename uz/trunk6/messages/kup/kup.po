@@ -1,0 +1,1665 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kup\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-30 00:47+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: daemon/backupjob.cpp:49
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"One source folder no longer exists. Please open settings and confirm what to i"
+"nclude in backup.<nl/><filename>%2</filename>"
+msgid_plural ""
+"%1 source folders no longer exist. Please open settings and confirm what to in"
+"clude in backup.<nl/><filename>%2</filename>"
+msgstr[0] ""
+"Bitta manba jildi endi mavjud emas. Iltimos, sozlamalarni oçing va zaxira nusx"
+"aga nimalarni kiritişni tasdiqlang.<nl/><filename>%2</filename>"
+msgstr[1] ""
+"%1 ta manba jildi endi mavjud emas. Iltimos, sozlamalarni oçing va zaxira nusx"
+"aga nimalarni kiritişni tasdiqlang.<nl/><filename>%2</filename>"
+
+#: daemon/bupjob.cpp:49 daemon/buprepairjob.cpp:26 daemon/bupverificationjob.cpp:25
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"The <application>bup</application> program is needed but could not be found, m"
+"aybe it is not installed?"
+msgstr ""
+"<application>bup</application> dasturi kerak, lekin topilmadi, balki u örnatil"
+"magandir?"
+
+#: daemon/bupjob.cpp:56 daemon/buprepairjob.cpp:33
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"The <application>par2</application> program is needed but could not be found, "
+"maybe it is not installed?"
+msgstr ""
+"<application>par2</application> dasturi kerak, lekin topilmadi, balki u örnati"
+"lmagandir?"
+
+#: daemon/bupjob.cpp:77
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Backup destination could not be initialised. See log file for more details."
+msgstr ""
+"Zaxira nusxa manzilini işga tuşirib bölmadi. Batafsil maʼlumot uçun jurnal fay"
+"liga qarang."
+
+#: daemon/bupjob.cpp:101
+#, kde-format
+msgid "Checking backup integrity"
+msgstr "Zaxira nusxa yaxlitligi tekşirilmoqda"
+
+#: daemon/bupjob.cpp:120 daemon/bupverificationjob.cpp:63
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Failed backup integrity check. Your backups could be corrupted! See log file f"
+"or more details. Do you want to try repairing the backup files?"
+msgstr ""
+"Zaxira nusxa yaxlitligi tekşiruvi muvaffaqiyatsiz tugadi. Zaxira nusxalaringiz"
+" buzilgan bölişi mumkin! Batafsil maʼlumot uçun jurnal fayliga qarang. Zaxira "
+"fayllarini tiklaşga urinib körişni xohlaysizmi?"
+
+#: daemon/bupjob.cpp:125
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Failed backup integrity check. Your backups could be corrupted! See log file f"
+"or more details."
+msgstr ""
+"Zaxira nusxa yaxlitligi tekşiruvi muvaffaqiyatsiz tugadi. Zaxira nusxalaringiz"
+" buzilgan bölişi mumkin! Batafsil maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/bupjob.cpp:162 daemon/rsyncjob.cpp:51
+#, kde-format
+msgid "Checking what to copy"
+msgstr "Nima nusxalanişi tekşirilmoqda"
+
+#: daemon/bupjob.cpp:176
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid "Failed to analyze files. See log file for more details."
+msgstr ""
+"Fayllarni tahlil qilib bölmadi. Batafsil maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/bupjob.cpp:198 daemon/bupjob.cpp:317 daemon/rsyncjob.cpp:181
+#, kde-format
+msgid "Saving backup"
+msgstr "Zaxira nusxa saqlanmoqda"
+
+#: daemon/bupjob.cpp:215 daemon/rsyncjob.cpp:125
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid "Failed to save backup. See log file for more details."
+msgstr ""
+"Zaxira nusxani saqlab bölmadi. Batafsil maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/bupjob.cpp:239
+#, kde-format
+msgid "Generating recovery information"
+msgstr "Tiklaş maʼlumoti yaratilmoqda"
+
+#: daemon/bupjob.cpp:256
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Failed to generate recovery info for the backup. See log file for more details"
+"."
+msgstr ""
+"Zaxira nusxa uçun tiklaş maʼlumotini yaratib bölmadi. Batafsil maʼlumot uçun j"
+"urnal fayliga qarang."
+
+#: daemon/bupjob.cpp:317 daemon/rsyncjob.cpp:181
+#, kde-format
+msgctxt "Label for file currently being copied"
+msgid "File"
+msgstr "Fayl"
+
+#: daemon/buprepairjob.cpp:70
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Backup repair failed. Your backups could be corrupted! See log file for more d"
+"etails."
+msgstr ""
+"Zaxira nusxani tiklaş muvaffaqiyatsiz tugadi. Zaxira nusxalaringiz buzilgan bö"
+"lişi mumkin! Batafsil maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/buprepairjob.cpp:74
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid "Success! Backup repair worked. See log file for more details."
+msgstr ""
+"Muvaffaqiyat! Zaxira nusxani tiklaş işladi. Batafsil maʼlumot uçun jurnal fayl"
+"iga qarang."
+
+#: daemon/buprepairjob.cpp:82
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Backup repair was not necessary. Your backups are not corrupted. See log file "
+"for more details."
+msgstr ""
+"Zaxira nusxani tiklaş zarur emas edi. Zaxira nusxalaringiz buzilmagan. Batafsi"
+"l maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/buprepairjob.cpp:91
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Backup repair failed. Your backups could still be corrupted! See log file for "
+"more details."
+msgstr ""
+"Zaxira nusxani tiklaş muvaffaqiyatsiz tugadi. Zaxira nusxalaringiz hali ham bu"
+"zilgan bölişi mumkin! Batafsil maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/bupverificationjob.cpp:68 daemon/bupverificationjob.cpp:94
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Failed backup integrity check. Your backups are corrupted! See log file for mo"
+"re details."
+msgstr ""
+"Zaxira nusxa yaxlitligi tekşiruvi muvaffaqiyatsiz tugadi. Zaxira nusxalaringiz"
+" buzilgan! Batafsil maʼlumot uçun jurnal fayliga qarang."
+
+#: daemon/bupverificationjob.cpp:78
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid "Backup integrity test was successful. Your backups are fine."
+msgstr ""
+"Zaxira nusxa yaxlitligi testi muvaffaqiyatli ötdi. Zaxira nusxalaringiz yaxşi "
+"holatda."
+
+#: daemon/bupverificationjob.cpp:88
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"Failed backup integrity check. Your backups are corrupted! See log file for mo"
+"re details. Do you want to try repairing the backup files?"
+msgstr ""
+"Zaxira nusxa yaxlitligi tekşiruvi muvaffaqiyatsiz tugadi. Zaxira nusxalaringiz"
+" buzilgan! Batafsil maʼlumot uçun jurnal fayliga qarang. Zaxira fayllarini tik"
+"laşga urinib körişni xohlaysizmi?"
+
+#: daemon/kupdaemon.cpp:204
+#, kde-format
+msgid "Continue"
+msgstr "Davom etiş"
+
+#: daemon/kupdaemon.cpp:205
+#, kde-format
+msgid "Stop"
+msgstr "Töxtatiş"
+
+#: daemon/kupdaemon.cpp:206
+#, kde-format
+msgctxt "%1 is a text explaining the current activity"
+msgid "Currently busy: %1"
+msgstr "Hozirda band: %1"
+
+#: daemon/kupdaemon.cpp:207
+#, kde-format
+msgid "Do you really want to stop?"
+msgstr "Rostdan ham töxtatmoqçimisiz?"
+
+#: daemon/kupdaemon.cpp:210
+#, kde-format
+msgid "User Backups"
+msgstr "Foydalanuvçi zaxira nusxalari"
+
+#: daemon/main.cpp:30
+#, kde-kuit-format
+msgctxt "@info:shell Error message at startup"
+msgid ""
+"Kup is not enabled, enable it from the system settings module. You can do that"
+" by running <command>kcmshell6 kup</command>"
+msgstr ""
+"Kup yoqilmagan, uni tizim sozlamalari modulidan yoqing. Buni <command>kcmshell"
+"6 kup</command> buyruğini işga tuşiriş orqali qilişingiz mumkin"
+
+#: daemon/main.cpp:37
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Kup Daemon"
+msgstr "Kup demoni"
+
+#: daemon/main.cpp:39
+#, kde-format
+msgid ""
+"Kup is a flexible backup solution using the backup storage system 'bup'. This "
+"allows it to quickly perform incremental backups, only saving the parts of fil"
+"es that has actually changed since last backup was saved."
+msgstr ""
+"Kup — 'bup' zaxira saqlaş tizimidan foydalanadigan moslaşuvçan zaxira nusxalaş"
+" yeçimi. Bu unga oxirgi zaxira nusxa saqlangandan beri faqat haqiqatan özgarti"
+"rilgan fayl qismlarini saqlab, inkremental zaxira nusxalarni tez bajariş imkon"
+"ini beradi."
+
+#: daemon/main.cpp:43
+#, kde-format
+msgid "© 2011–2020 Simon Persson"
+msgstr "© 2011–2020 Simon Persson"
+
+#: daemon/main.cpp:44 filedigger/main.cpp:32 purger/main.cpp:28
+#, kde-format
+msgid "Simon Persson"
+msgstr "Simon Persson"
+
+#: daemon/main.cpp:44 filedigger/main.cpp:32 purger/main.cpp:28
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: daemon/main.cpp:45 filedigger/main.cpp:33 purger/main.cpp:29
+#, kde-format, kde-kuit-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: daemon/main.cpp:45 filedigger/main.cpp:33 purger/main.cpp:29
+#, kde-format, kde-kuit-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: daemon/planexecutor.cpp:69 plasmoid/qml/main.qml:33
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Saving backup"
+msgstr "Zaxira nusxa saqlanmoqda"
+
+#: daemon/planexecutor.cpp:71 plasmoid/qml/main.qml:34
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Checking backup integrity"
+msgstr "Zaxira nusxa yaxlitligi tekşirilmoqda"
+
+#: daemon/planexecutor.cpp:73 plasmoid/qml/main.qml:35
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Repairing backups"
+msgstr "Zaxira nusxalar tiklanmoqda"
+
+#: daemon/planexecutor.cpp:79 plasmoid/qml/main.qml:41
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Backup status OK"
+msgstr "Zaxira nusxa holati yaxşi"
+
+#: daemon/planexecutor.cpp:81 plasmoid/qml/main.qml:42
+#, kde-format
+msgctxt "status in tooltip"
+msgid "New backup suggested"
+msgstr "Yangi zaxira nusxa tavsiya etiladi"
+
+#: daemon/planexecutor.cpp:83 plasmoid/qml/main.qml:43
+#, kde-format
+msgctxt "status in tooltip"
+msgid "New backup needed"
+msgstr "Yangi zaxira nusxa kerak"
+
+#: daemon/planexecutor.cpp:104 daemon/planexecutor.cpp:122
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Save the first backup now?"
+msgstr "Birinçi zaxira nusxani hozir saqlaymi?"
+
+#: daemon/planexecutor.cpp:108
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"It has been %1 since last backup was saved.\n"
+"Save a new backup now?"
+msgstr ""
+"Oxirgi zaxira nusxa saqlanganidan beri %1 ötdi.\nHozir yangi zaxira nusxa saql"
+"aymi?"
+
+#: daemon/planexecutor.cpp:126
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"You have been active for %1 since last backup was saved.\n"
+"Save a new backup now?"
+msgstr ""
+"Oxirgi zaxira nusxa saqlanganidan beri %1 faol böldingiz.\nHozir yangi zaxira "
+"nusxa saqlaymi?"
+
+#: daemon/planexecutor.cpp:160
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Save Backup"
+msgstr "Zaxira nusxani saqlaş"
+
+#: daemon/planexecutor.cpp:163 daemon/planexecutor.cpp:198
+#: daemon/planexecutor.cpp:348
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: daemon/planexecutor.cpp:186
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Saving of Backup Failed"
+msgstr "Zaxira nusxani saqlaş muvaffaqiyatsiz tugadi"
+
+#: daemon/planexecutor.cpp:190 daemon/planexecutor.cpp:340
+#: daemon/planexecutor.cpp:378
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Show log file"
+msgstr "Jurnal faylini körsatiş"
+
+#: daemon/planexecutor.cpp:195 daemon/planexecutor.cpp:345
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Repair"
+msgstr "Tiklaş"
+
+#: daemon/planexecutor.cpp:201
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Open settings"
+msgstr "Sozlamalarni oçiş"
+
+#: daemon/planexecutor.cpp:224
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Backup Saved"
+msgstr "Zaxira nusxa saqlandi"
+
+#: daemon/planexecutor.cpp:225
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid "Saving backup completed successfully."
+msgstr "Zaxira nusxani saqlaş muvaffaqiyatli yakunlandi."
+
+#: daemon/planexecutor.cpp:281 daemon/planexecutor.cpp:288
+#: daemon/planexecutor.cpp:321
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Problem"
+msgstr "Muammo"
+
+#: daemon/planexecutor.cpp:282
+#, kde-kuit-format
+msgctxt "notification"
+msgid "You don't have write permission to backup destination."
+msgstr "Zaxira nusxa manziliga yoziş huquqingiz yöq."
+
+#: daemon/planexecutor.cpp:288
+#, kde-kuit-format
+msgctxt "notification"
+msgid "Invalid type of backup in configuration."
+msgstr "Sozlamada notöğri zaxira nusxa turi."
+
+#: daemon/planexecutor.cpp:336
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Integrity Check Completed"
+msgstr "Yaxlitlik tekşiruvi yakunlandi"
+
+#: daemon/planexecutor.cpp:375
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Repair Completed"
+msgstr "Tiklaş yakunlandi"
+
+#: daemon/planexecutor.cpp:407
+#, kde-format
+msgid "Kup Backup System"
+msgstr "Kup zaxira nusxa tizimi"
+
+#: daemon/rsyncjob.cpp:34
+#, kde-kuit-format
+msgctxt "@info notification"
+msgid ""
+"The <application>rsync</application> program is needed but could not be found,"
+" maybe it is not installed?"
+msgstr ""
+"<application>rsync</application> dasturi kerak, lekin topilmadi, balki u örnat"
+"ilmagandir?"
+
+#: filedigger/filedigger.cpp:112
+#, kde-kuit-format
+msgctxt "@info messagebox, %1 is a folder path"
+msgid ""
+"The backup archive <filename>%1</filename> could not be opened. Check if the b"
+"ackups really are located there."
+msgstr ""
+"<filename>%1</filename> zaxira arxivini oçib bölmadi. Zaxira nusxalar haqiqata"
+"n ham u yerda joylaşganligini tekşiring."
+
+#: filedigger/filedigger.cpp:119
+#, kde-kuit-format
+msgctxt "@info messagebox"
+msgid "You do not have permission needed to read this backup archive."
+msgstr "Uşbu zaxira arxivini öqiş uçun zarur huquqingiz yöq."
+
+#: filedigger/filedigger.cpp:184
+#, kde-format
+msgid "Select location of backup archive to open."
+msgstr "Oçiş uçun zaxira arxivi joylaşuvini tanlang."
+
+#: filedigger/main.cpp:27
+#, kde-kuit-format
+msgctxt "@title"
+msgid "File Digger"
+msgstr "File Digger"
+
+#: filedigger/main.cpp:29
+#, kde-format
+msgid "Browser for bup archives."
+msgstr "bup arxivlari uçun brauzer."
+
+#: filedigger/main.cpp:31
+#, kde-format
+msgid "© 2013–2020 Simon Persson"
+msgstr "© 2013–2020 Simon Persson"
+
+#: filedigger/main.cpp:39 purger/main.cpp:36
+#, kde-format
+msgid "Name of the branch to be opened."
+msgstr "Oçiladigan tarmoq nomi."
+
+#: filedigger/main.cpp:40
+#, kde-format
+msgid "File or folder path to be focused."
+msgstr "Fokuslanadigan fayl yoki jild yöli."
+
+#: filedigger/main.cpp:41 purger/main.cpp:39
+#, kde-format
+msgid "Path to the bup repository to be opened."
+msgstr "Oçiladigan bup omboriga yöl."
+
+#: filedigger/mergedvfs.cpp:101
+#, kde-kuit-format
+msgctxt "@info messagebox"
+msgid ""
+"Could not read this backup archive. Perhaps some files have become corrupted. "
+"Do you want to run an integrity check to test this?"
+msgstr ""
+"Uşbu zaxira arxivini öqib bölmadi. Ehtimol, baʼzi fayllar buzilgandir. Buni si"
+"nab köriş uçun yaxlitlik tekşiruvini işga tuşirişni xohlaysizmi?"
+
+#: filedigger/mergedvfs.cpp:152
+#, kde-kuit-format
+msgctxt "added after folder name in some cases"
+msgid " (folder)"
+msgstr " (jild)"
+
+#: filedigger/mergedvfs.cpp:154
+#, kde-kuit-format
+msgctxt "added after file name in some cases"
+msgid " (symlink)"
+msgstr " (ramziy havola)"
+
+#: filedigger/mergedvfs.cpp:156
+#, kde-kuit-format
+msgctxt "added after file name in some cases"
+msgid " (file)"
+msgstr " (fayl)"
+
+#: filedigger/restoredialog.cpp:112 kcm/backupplanwidget.cpp:457
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "New Folder…"
+msgstr "Yangi jild…"
+
+#: filedigger/restoredialog.cpp:138 filedigger/restoredialog.cpp:157
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid "No destination was selected, please select one."
+msgstr "Manzil tanlanmadi, iltimos birortasini tanlang."
+
+#: filedigger/restoredialog.cpp:259
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid "There was a problem while getting a list of all files to restore: %1"
+msgstr "Tiklaş uçun barça fayllar röyxatini olişda muammo yuz berdi: %1"
+
+#: filedigger/restoredialog.cpp:274
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid ""
+"The destination does not have enough space available. Please choose a differen"
+"t destination or free some space."
+msgstr ""
+"Manzilda yetarli böş joy mavjud emas. Iltimos, boşqa manzil tanlang yoki biroz"
+" joy böşating."
+
+#: filedigger/restoredialog.cpp:286
+#, kde-kuit-format
+msgctxt ""
+"added to the suggested filename when restoring, %1 is the time when backup was"
+" saved"
+msgid " - saved at %1"
+msgstr " - %1 da saqlangan"
+
+#: filedigger/restoredialog.cpp:287
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Folder already exists, please choose a solution"
+msgstr "Jild allaqaçon mavjud, iltimos yeçim tanlang"
+
+#: filedigger/restoredialog.cpp:293
+#, kde-kuit-format
+msgctxt "@info"
+msgid "File already exists"
+msgstr "Fayl allaqaçon mavjud"
+
+#: filedigger/restoredialog.cpp:306
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid "The new name entered already exists, please enter a different one."
+msgstr "Kiritilgan yangi nom allaqaçon mavjud, iltimos boşqa nom kiriting."
+
+#: filedigger/restoredialog.cpp:379 kcm/dirselector.cpp:39
+#, kde-kuit-format
+msgctxt "default folder name when creating a new folder"
+msgid "New Folder"
+msgstr "Yangi jild"
+
+#: filedigger/restoredialog.cpp:385 kcm/dirselector.cpp:45
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "New Folder"
+msgstr "Yangi jild"
+
+#: filedigger/restoredialog.cpp:386 kcm/dirselector.cpp:46
+#, kde-kuit-format
+msgctxt "@label:textbox"
+msgid ""
+"Create new folder in:\n"
+"%1"
+msgstr "Yangi jild yaratiş joyi:\n%1"
+
+#: filedigger/restoredialog.cpp:401 kcm/dirselector.cpp:60
+#, kde-format
+msgid "A folder named %1 already exists."
+msgstr "%1 nomli jild allaqaçon mavjud."
+
+#: filedigger/restoredialog.cpp:407 kcm/dirselector.cpp:66
+#, kde-format
+msgid "You do not have permission to create %1."
+msgstr "%1 ni yaratiş huquqingiz yöq."
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, RestoreDialog)
+#: filedigger/restoredialog.ui:14
+#, kde-format
+msgctxt "@title:window"
+msgid "Restore Guide"
+msgstr "Tiklaş yöriqçisi"
+
+#. i18n: ectx: property (text), widget (QPushButton, mRestoreOriginalButton)
+#: filedigger/restoredialog.ui:55
+#, kde-format
+msgctxt "@action:button"
+msgid "Restore to original location"
+msgstr "Asl joyiga tiklaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, mRestoreCustomButton)
+#: filedigger/restoredialog.ui:78
+#, kde-format
+msgctxt "@action:button"
+msgid "Choose where to restore…"
+msgstr "Qayerga tiklaşni tanlaş…"
+
+#. i18n: ectx: property (text), widget (QPushButton, mDestBackButton)
+#: filedigger/restoredialog.ui:132
+#, kde-format
+msgctxt "@action:button"
+msgid "Back"
+msgstr "Orqaga"
+
+#. i18n: ectx: property (text), widget (QPushButton, mDestNextButton)
+#: filedigger/restoredialog.ui:143
+#, kde-format
+msgctxt "@action:button"
+msgid "Next"
+msgstr "Keyingi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, mNewNameRadioButton)
+#: filedigger/restoredialog.ui:173
+#, kde-format
+msgctxt "@option:radio "
+msgid "Restore the folder under a new name"
+msgstr "Jildni yangi nom bilan tiklaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, mOverwriteRadioButton)
+#: filedigger/restoredialog.ui:206
+#, kde-format
+msgctxt "@option:radio"
+msgid "Merge folders"
+msgstr "Jildlarni birlaştiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, mConfirmOverwriteLabel)
+#: filedigger/restoredialog.ui:236
+#, kde-format
+msgctxt "@info Question to user, in dialog"
+msgid ""
+"The following files would be overwritten, please confirm that you wish to cont"
+"inue."
+msgstr ""
+"Quyidagi fayllarning ustiga yoziladi, davom etişni xohlaşingizni tasdiqlang."
+
+#. i18n: ectx: property (text), widget (QPushButton, mOverwriteBackButton)
+#: filedigger/restoredialog.ui:272
+#, kde-format
+msgctxt "@action:button go to previous page in dialog"
+msgid "Back"
+msgstr "Orqaga"
+
+#. i18n: ectx: property (text), widget (QPushButton, mConfirmButton)
+#: filedigger/restoredialog.ui:283
+#, kde-format
+msgctxt "@action:button User answers \"yes I confirm: overwrite files\""
+msgid "Confirm"
+msgstr "Tasdiqlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: filedigger/restoredialog.ui:320
+#, kde-format
+msgctxt "Title above progress bar"
+msgid "Restoring files"
+msgstr "Fayllar tiklanmoqda"
+
+#. i18n: ectx: property (text), widget (QLabel, mErrorLabel)
+#: filedigger/restoredialog.ui:347
+#, kde-format
+msgctxt "@label above the detailed error message"
+msgid "An error occurred while restoring:"
+msgstr "Tiklaş vaqtida xatolik yuz berdi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: filedigger/restoredialog.ui:378
+#, kde-format
+msgctxt "@label"
+msgid "Restoration completed successfully!"
+msgstr "Tiklaş muvaffaqiyatli yakunlandi!"
+
+#. i18n: ectx: property (text), widget (QPushButton, mOpenDestinationButton)
+#: filedigger/restoredialog.ui:419
+#, kde-format
+msgid "Open Destination"
+msgstr "Manzilni oçiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, mCloseButton)
+#: filedigger/restoredialog.ui:477
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Yopiş"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: filedigger/restoredialog.ui:510
+#, kde-format
+msgctxt "Title above progress bar"
+msgid "Checking file sizes"
+msgstr "Fayl ölçamlari tekşirilmoqda"
+
+#: filedigger/restorejob.cpp:95
+#, kde-kuit-format
+msgctxt "progress report, current operation"
+msgid "Restoring"
+msgstr "Tiklanmoqda"
+
+#: filedigger/restorejob.cpp:95
+#, kde-kuit-format
+msgctxt "progress report, label"
+msgid "File"
+msgstr "Fayl"
+
+#: filedigger/versionlistdelegate.cpp:120
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Open"
+msgstr "Oçiş"
+
+#: filedigger/versionlistdelegate.cpp:122
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Restore…"
+msgstr "Tiklaş…"
+
+#: fileitemaction/fileitemaction.cpp:63
+#, kde-format
+msgid "Restore Missing Files…"
+msgstr "Yöqolgan fayllarni tiklaş…"
+
+#: fileitemaction/fileitemaction.cpp:63
+#, kde-format
+msgid "Restore Previous Version…"
+msgstr "Oldingi versiyani tiklaş…"
+
+#: kcm/backupplanwidget.cpp:281
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Exclude Folder"
+msgstr "Jildni istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:284
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Include Folder"
+msgstr "Jildni qöşiş"
+
+#: kcm/backupplanwidget.cpp:385
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid ""
+"You don't have permission to read this folder: <filename>%1</filename><nl/>It "
+"cannot be included in the source selection. If it does not contain anything im"
+"portant to you, one possible solution is to exclude the folder from the backup"
+" plan."
+msgstr ""
+"Uşbu jildni öqiş huquqingiz yöq: <filename>%1</filename><nl/>Uni manba tanlovi"
+"ga qöşib bölmaydi. Agar unda siz uçun muhim narsa bölmasa, mumkin bölgan yeçim"
+"lardan biri jildni zaxira rejasidan çiqarib taşlaşdir."
+
+#: kcm/backupplanwidget.cpp:396
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid ""
+"You don't have permission to read this file: <filename>%1</filename><nl/>It ca"
+"nnot be included in the source selection. If the file is not important to you,"
+" one possible solution is to exclude the whole folder where the file is stored"
+" from the backup plan."
+msgstr ""
+"Uşbu faylni öqiş huquqingiz yöq: <filename>%1</filename><nl/>Uni manba tanlovi"
+"ga qöşib bölmaydi. Agar fayl siz uçun muhim bölmasa, mumkin bölgan yeçimlardan"
+" biri fayl saqlangan butun jildni zaxira rejasidan çiqarib taşlaşdir."
+
+#: kcm/backupplanwidget.cpp:412
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid ""
+"The symbolic link <filename>%1</filename> points to a folder which is not incl"
+"uded: <filename>%2</filename>.<nl/>That is probably not what you want. One sol"
+"ution is to simply include the target folder in the backup plan."
+msgstr ""
+"<filename>%1</filename> ramziy havolasi qöşilmagan jildga işora qilmoqda: <fil"
+"ename>%2</filename>.<nl/>Ehtimol, bu siz xohlagan narsa emas. Yeçimlardan biri"
+" şunçaki maqsadli jildni zaxira rejasiga qöşişdir."
+
+#: kcm/backupplanwidget.cpp:421
+#, kde-kuit-format
+msgctxt "@info message bar appearing on top"
+msgid ""
+"The symbolic link <filename>%1</filename> points to a file which is not includ"
+"ed: <filename>%2</filename>.<nl/>That is probably not what you want. One solut"
+"ion is to simply include the folder where the file is stored in the backup pla"
+"n."
+msgstr ""
+"<filename>%1</filename> ramziy havolasi qöşilmagan faylga işora qilmoqda: <fil"
+"ename>%2</filename>.<nl/>Ehtimol, bu siz xohlagan narsa emas. Yeçimlardan biri"
+" şunçaki fayl saqlangan jildni zaxira rejasiga qöşişdir."
+
+#: kcm/backupplanwidget.cpp:447
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Select Folder"
+msgstr "Jildni tanlaş"
+
+#: kcm/backupplanwidget.cpp:483
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#: kcm/backupplanwidget.cpp:485
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Back to overview"
+msgstr "Umumiy körinişga qaytiş"
+
+#: kcm/backupplanwidget.cpp:524
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Back up multiple versions over time of the files in the source folders. This a"
+"llows older versions of files or deleted files to be recovered.<nl/><nl/>The b"
+"ackup archive will grow in size over time, and can only be accessed using the "
+"recovery tools provided by this program."
+msgstr ""
+"Vaqt ötişi bilan manba jildlardagi fayllarning bir neçta versiyasini zaxiralan"
+"g. Bu fayllarning eski versiyalarini yoki öçirilgan fayllarni tiklaş imkonini "
+"beradi.<nl/><nl/>Zaxira arxivi vaqt ötişi bilan hajmi oşib boradi va unga faqa"
+"t uşbu dastur taqdim etadigan tiklaş vositalari orqali kiriş mumkin."
+
+#: kcm/backupplanwidget.cpp:536
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid ""
+"Versioned Backup (not available because <application>bup</application> is not "
+"installed)"
+msgstr ""
+"Versiyali zaxira nusxa (<application>bup</application> örnatilmagani uçun mavj"
+"ud emas)"
+
+#: kcm/backupplanwidget.cpp:541
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "Versioned Backup (recommended)"
+msgstr "Versiyali zaxira nusxa (tavsiya etiladi)"
+
+#: kcm/backupplanwidget.cpp:546
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Make the destination folder identical to the source folder. Files deleted from"
+" a source folder will be deleted from the backup folder as well.<nl/><nl/>This"
+" can prevent data loss due to a broken disk, but not due to files being accide"
+"ntally deleted or changed."
+msgstr ""
+"Manzil jildini manba jildi bilan bir xil qiliş. Manba jildidan öçirilgan fayll"
+"ar zaxira jildidan ham öçiriladi.<nl/><nl/>Bu disk buzilişi tufayli maʼlumotla"
+"r yöqolişining oldini olişi mumkin, lekin fayllarning tasodifan öçirilişi yoki"
+" özgartirilişi tufayli emas."
+
+#: kcm/backupplanwidget.cpp:558
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid ""
+"Synchronized Backup (not available because <application>rsync</application> is"
+" not installed)"
+msgstr ""
+"Sinxronlangan zaxira nusxa (<application>rsync</application> örnatilmagani uçu"
+"n mavjud emas)"
+
+#: kcm/backupplanwidget.cpp:563
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "Synchronized Backup"
+msgstr "Sinxronlangan zaxira nusxa"
+
+#: kcm/backupplanwidget.cpp:591
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Backup Type"
+msgstr "Zaxira nusxa turi"
+
+#: kcm/backupplanwidget.cpp:592
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Select what type of backup you want"
+msgstr "Qanday turdagi zaxira nusxani xohlaşingizni tanlang"
+
+#: kcm/backupplanwidget.cpp:608
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Some files and folders (such as caches or encrypted folders) are automatically"
+" excluded. You can configure this in the <interface><link>Advanced</link></int"
+"erface> settings."
+msgstr ""
+"Baʼzi fayl va jildlar (masalan, keşlar yoki şifrlangan jildlar) avtomatik ravi"
+"şda istisno qilinadi. Buni <interface><link>Kengaytirilgan</link></interface> "
+"sozlamalarda sozlaşingiz mumkin."
+
+#: kcm/backupplanwidget.cpp:619
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Sources"
+msgstr "Manbalar"
+
+#: kcm/backupplanwidget.cpp:620
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Select which folders to include in backup"
+msgstr "Zaxira nusxaga qaysi jildlarni kiritişni tanlang"
+
+#: kcm/backupplanwidget.cpp:635
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "Filesystem Path"
+msgstr "Fayl tizimi yöli"
+
+#: kcm/backupplanwidget.cpp:636
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "External Storage"
+msgstr "Taşqi xotira"
+
+#: kcm/backupplanwidget.cpp:642
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"You can use this option for backing up to a secondary internal harddrive, an e"
+"xternal eSATA drive or networked storage. The requirement is just that you alw"
+"ays mount it at the same path in the filesystem. The path specified here does "
+"not need to exist at all times, its existence will be monitored."
+msgstr ""
+"Uşbu parametrdan ikkinçi içki qattiq diskka, taşqi eSATA diskka yoki tarmoq xo"
+"tirasiga zaxira nusxa oliş uçun foydalanişingiz mumkin. Talab şuki, uni har do"
+"im fayl tizimidagi bir xil yölga ulang. Bu yerda körsatilgan yöl doimo mavjud "
+"bölişi şart emas, uning mavjudligi kuzatib boriladi."
+
+#: kcm/backupplanwidget.cpp:649
+#, kde-kuit-format
+msgctxt "@label:textbox"
+msgid "Destination Path for Backup:"
+msgstr "Zaxira nusxa uçun manzil yöli:"
+
+#: kcm/backupplanwidget.cpp:660
+#, kde-kuit-format
+msgctxt "@info message bar near text edit"
+msgid "Only local filesystem paths will work!"
+msgstr "Faqat mahalliy fayl tizimi yöllari işlaydi!"
+
+#: kcm/backupplanwidget.cpp:667
+#, kde-kuit-format
+msgctxt "@info message bar near text edit"
+msgid "Folder does not exist! No backups will be saved until you create it."
+msgstr ""
+"Jild mavjud emas! Uni yaratmaguningizça heç qanday zaxira nusxa saqlanmaydi."
+
+#: kcm/backupplanwidget.cpp:686
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Use this option if you want to backup your files on an external storage that c"
+"an be plugged in to this computer, such as a USB hard drive or memory stick."
+msgstr ""
+"Agar fayllaringizni uşbu kompyuterga ulanadigan taşqi xotiraga, masalan, USB q"
+"attiq disk yoki xotira kartasiga zaxiralaşni istasangiz, uşbu parametrdan foyd"
+"alaning."
+
+#: kcm/backupplanwidget.cpp:695 kcm/backupplanwidget.cpp:698
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "The specified folder will be created if it does not exist."
+msgstr "Körsatilgan jild mavjud bölmasa, yaratiladi."
+
+#: kcm/backupplanwidget.cpp:697
+#, kde-kuit-format
+msgctxt "@label:textbox"
+msgid "Folder on Destination Drive:"
+msgstr "Manzil diskidagi jild:"
+
+#: kcm/backupplanwidget.cpp:704
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Open dialog to select a folder"
+msgstr "Jild tanlaş oynasini oçiş"
+
+#: kcm/backupplanwidget.cpp:734
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Destination"
+msgstr "Manzil"
+
+#: kcm/backupplanwidget.cpp:735
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Select the backup destination"
+msgstr "Zaxira nusxa manzilini tanlang"
+
+#: kcm/backupplanwidget.cpp:753
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "Manual Activation"
+msgstr "Qölda faollaştiriş"
+
+#: kcm/backupplanwidget.cpp:754
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "Interval"
+msgstr "Oraliq"
+
+#: kcm/backupplanwidget.cpp:755
+#, kde-kuit-format
+msgctxt "@option:radio"
+msgid "Active Usage Time"
+msgstr "Faol foydalaniş vaqti"
+
+#: kcm/backupplanwidget.cpp:758
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Backups are only saved when manually requested. This can be done by using the "
+"Backup Status plasma widget."
+msgstr ""
+"Zaxira nusxalar faqat qölda söralganda saqlanadi. Buni Zaxira nusxa holati Pla"
+"sma vidjeti orqali qiliş mumkin."
+
+#: kcm/backupplanwidget.cpp:773
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"New backup will be triggered when backup destination becomes available and mor"
+"e than the configured interval has passed since the last backup was saved."
+msgstr ""
+"Zaxira nusxa manzili mavjud bölganda va oxirgi zaxira nusxa saqlanganidan beri"
+" sozlangan oraliqdan köproq vaqt ötganda yangi zaxira nusxa işga tuşiriladi."
+
+#: kcm/backupplanwidget.cpp:790
+#, kde-kuit-format
+msgctxt "@item:inlistbox"
+msgid "Minutes"
+msgstr "Daqiqa"
+
+#: kcm/backupplanwidget.cpp:791 kcm/backupplanwidget.cpp:818
+#, kde-kuit-format
+msgctxt "@item:inlistbox"
+msgid "Hours"
+msgstr "Soat"
+
+#: kcm/backupplanwidget.cpp:792
+#, kde-kuit-format
+msgctxt "@item:inlistbox"
+msgid "Days"
+msgstr "Kunlar"
+
+#: kcm/backupplanwidget.cpp:793
+#, kde-kuit-format
+msgctxt "@item:inlistbox"
+msgid "Weeks"
+msgstr "Hafta"
+
+#: kcm/backupplanwidget.cpp:803
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"New backup will be triggered when backup destination becomes available and you"
+" have been using your computer actively for more than the configured time limi"
+"t since the last backup was saved."
+msgstr ""
+"Zaxira nusxa manzili mavjud bölganda va oxirgi zaxira nusxa saqlanganidan beri"
+" kompyuteringizdan sozlangan vaqt çegarasidan köproq vaqt faol foydalanganingi"
+"zda yangi zaxira nusxa işga tuşiriladi."
+
+#: kcm/backupplanwidget.cpp:823
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Ask for confirmation before saving backup"
+msgstr "Zaxira nusxani saqlaşdan oldin tasdiq söraş"
+
+#: kcm/backupplanwidget.cpp:842
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Schedule"
+msgstr "Jadval"
+
+#: kcm/backupplanwidget.cpp:843
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Specify the backup schedule"
+msgstr "Zaxira nusxa jadvalini belgilang"
+
+#: kcm/backupplanwidget.cpp:881
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Show hidden folders in source selection"
+msgstr "Manba tanlovida yaşirin jildlarni körsatiş"
+
+#: kcm/backupplanwidget.cpp:883
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"This makes it possible to explicitly include or exclude hidden folders in the "
+"backup source selection. Hidden folders have a name that starts with a dot. Th"
+"ey are typically located in your home folder and are used to store settings an"
+"d temporary files for your applications."
+msgstr ""
+"Bu zaxira manbasi tanlovida yaşirin jildlarni aniq kiritiş yoki istisno qiliş "
+"imkonini beradi. Yaşirin jildlarning nomi nuqta bilan boşlanadi. Ular odatda u"
+"y jildingizda joylaşgan bölib, ilovalaringiz uçun sozlamalar va vaqtinçalik fa"
+"yllarni saqlaş uçun işlatiladi."
+
+#: kcm/backupplanwidget.cpp:895
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"This will make your backups use around 10% more storage space and saving backu"
+"ps will take slightly longer time. In return it will be possible to recover fr"
+"om a partially corrupted backup."
+msgstr ""
+"Bu zaxira nusxalaringizning taxminan 10% köproq xotira joyini işlatişiga va za"
+"xira nusxalarni saqlaş biroz köproq vaqt olişiga olib keladi. Buning evaziga q"
+"isman buzilgan zaxira nusxadan tiklaş mumkin böladi."
+
+#: kcm/backupplanwidget.cpp:903
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Generate recovery information"
+msgstr "Tiklaş maʼlumotini yaratiş"
+
+#: kcm/backupplanwidget.cpp:906
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid ""
+"Generate recovery information (not available because <application>par2</applic"
+"ation> is not installed)"
+msgstr ""
+"Tiklaş maʼlumotini yaratiş (<application>par2</application> örnatilmagani uçun"
+" mavjud emas)"
+
+#: kcm/backupplanwidget.cpp:913
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Verify integrity of backups"
+msgstr "Zaxira nusxalar yaxlitligini tekşiriş"
+
+#: kcm/backupplanwidget.cpp:915
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Checks the whole backup archive for corruption every time you save new data. S"
+"aving backups will take a little bit longer time but it allows you to catch co"
+"rruption problems sooner than at the time you need to use a backup, at that ti"
+"me it could be too late."
+msgstr ""
+"Har safar yangi maʼlumot saqlaganingizda butun zaxira arxivini buzilişga tekşi"
+"radi. Zaxira nusxalarni saqlaş biroz köproq vaqt oladi, lekin bu sizga buziliş"
+" muammolarini zaxira nusxadan foydalaniş kerak bölgan vaqtdan oldinroq aniqlaş"
+" imkonini beradi, çunki öşa paytda keç bölişi mumkin."
+
+#: kcm/backupplanwidget.cpp:926
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude files and folders based on patterns"
+msgstr "Şablonlar asosida fayl va jildlarni istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:943
+#, kde-format
+msgctxt "manual as in 'documentation'"
+msgid "bup-index manual"
+msgstr "bup-index qöllanmasi"
+
+#: kcm/backupplanwidget.cpp:943
+#, kde-format
+msgctxt "manual as in 'documentation'"
+msgid "rsync manual"
+msgstr "rsync qöllanmasi"
+
+#: kcm/backupplanwidget.cpp:945
+#, kde-kuit-format
+msgctxt "@info %2 is either 'bup-index manual' or 'rsync manual'"
+msgid ""
+"Patterns need to be listed in a text file with one pattern per line. Files and"
+" folders with names that match any of the patterns will be excluded from the b"
+"ackup. The pattern format is documented in the <link url='%1'>%2</link>."
+msgstr ""
+"Şablonlar matn faylida har bir satrda bitta şablon bilan röyxatga olinişi kera"
+"k. Nomlari şablonlardan birortasiga mos keladigan fayl va jildlar zaxira nusxa"
+"dan çiqarib taşlanadi. Şablon formati <link url='%1'>%2</link> da hujjatlaştir"
+"ilgan."
+
+#: kcm/backupplanwidget.cpp:965
+#, kde-kuit-format
+msgctxt "@info:tooltip"
+msgid "Open dialog to select a file"
+msgstr "Fayl tanlaş oynasini oçiş"
+
+#: kcm/backupplanwidget.cpp:967
+#, kde-format
+msgid "Select pattern file"
+msgstr "Şablon faylini tanlang"
+
+#: kcm/backupplanwidget.cpp:985
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude caches"
+msgstr "Keşlarni istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:986
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Temporary data that can be recreated"
+msgstr "Qayta yaratilişi mumkin bölgan vaqtinçalik maʼlumotlar"
+
+#: kcm/backupplanwidget.cpp:995
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude encrypted folders"
+msgstr "Şifrlangan jildlarni istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:996
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Contents of unlocked encrypted folders, such as those created with Plasma Vaul"
+"t"
+msgstr ""
+"Qulfdan çiqarilgan şifrlangan jildlarning, masalan, Plasma Vault bilan yaratil"
+"gan jildlarning tarkibi"
+
+#: kcm/backupplanwidget.cpp:1004
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude trash"
+msgstr "Çiqindini istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:1005
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Files in trash that have not been permanently deleted"
+msgstr "Çiqindidagi butunlay öçirilmagan fayllar"
+
+#: kcm/backupplanwidget.cpp:1014
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude app states"
+msgstr "Ilova holatlarini istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:1015
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"App-specific state data, such as window position, history, and open files"
+msgstr ""
+"Oyna joylaşuvi, tarix va oçiq fayllar kabi ilovaga xos holat maʼlumotlari"
+
+#: kcm/backupplanwidget.cpp:1024
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude containers and virtual machine images"
+msgstr "Konteynerlar va virtual maşina tasvirlarini istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:1025
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Containers or virtual machine images, such as those created by GNOME Boxes, Do"
+"cker, Podman, and Incus"
+msgstr ""
+"GNOME Boxes, Docker, Podman va Incus tomonidan yaratilgan kabi konteynerlar yo"
+"ki virtual maşina tasvirlari"
+
+#: kcm/backupplanwidget.cpp:1033
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude snapshots"
+msgstr "Onyuklamalar (snapshots) ni istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:1034
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Btrfs filesystem snapshots"
+msgstr "Btrfs fayl tizimi onyuklamalari (snapshots)"
+
+#: kcm/backupplanwidget.cpp:1044
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Exclude user-level Flatpaks"
+msgstr "Foydalanuvçi darajasidagi Flatpak’larni istisno qiliş"
+
+#: kcm/backupplanwidget.cpp:1045
+#, kde-kuit-format
+msgctxt "@info"
+msgid ""
+"Flatpak apps and runtimes that can be re-downloaded (will not prevent backing "
+"up settings and data for these apps)"
+msgstr ""
+"Qayta yuklab olinişi mumkin bölgan Flatpak ilovalari va işga tuşiriş muhitlari"
+" (bu ilovalar uçun sozlamalar va maʼlumotlarni zaxiralaşga tösqinlik qilmaydi)"
+
+#: kcm/backupplanwidget.cpp:1067
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Advanced"
+msgstr "Qöşimça"
+
+#: kcm/backupplanwidget.cpp:1068
+#, kde-kuit-format
+msgctxt "@label"
+msgid "Extra options for advanced users"
+msgstr "Ilğor foydalanuvçilar uçun qöşimça parametrlar"
+
+#: kcm/backupplanwidget.cpp:1098
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Create Folder"
+msgstr "Jild yaratiş"
+
+#: kcm/driveselection.cpp:267
+#, kde-kuit-format
+msgctxt "@label Only shown if no drives are detected"
+msgid ""
+"Plug in the external storage you wish to use, then select it in this list."
+msgstr ""
+"Foydalanmoqçi bölgan taşqi xotirani ulang, söng uni uşbu röyxatdan tanlang."
+
+#: kcm/driveselectiondelegate.cpp:69
+#, kde-kuit-format
+msgctxt "@item:inlistbox this text is added if selected drive is disconnected"
+msgid " (disconnected)"
+msgstr " (uzilgan)"
+
+#: kcm/driveselectiondelegate.cpp:73
+#, kde-kuit-format
+msgctxt "@label %1 is amount of free storage space of hard drive"
+msgid "%1 free"
+msgstr "%1 böş"
+
+#: kcm/driveselectiondelegate.cpp:89
+#, kde-kuit-format
+msgctxt ""
+"@item:inlistbox used for unnamed filesystems, more than one filesystem on devi"
+"ce. %1 is partition number, %2 is device description, %3 is either empty or th"
+"e \" (disconnected)\" text"
+msgid "Partition %1 on %2%3"
+msgstr "%2%3 dagi %1-bölim"
+
+#: kcm/driveselectiondelegate.cpp:97
+#, kde-kuit-format
+msgctxt ""
+"@item:inlistbox used when there is only one unnamed filesystem on device. %1 i"
+"s device description, %2 is either empty or the \" (disconnected)\" text"
+msgid "%1%2"
+msgstr "%1%2"
+
+#: kcm/driveselectiondelegate.cpp:103
+#, kde-kuit-format
+msgctxt ""
+"@item:inlistbox %1 is filesystem label, %2 is the device description, %3 is ei"
+"ther empty or the \" (disconnected)\" text"
+msgid "%1 on %2%3"
+msgstr "%2%3 dagi %1"
+
+#: kcm/driveselectiondelegate.cpp:113
+#, kde-kuit-format
+msgctxt "@item:inlistbox %1 is drive(partition) label, %2 is storage capacity"
+msgid "%1: %2 total capacity"
+msgstr "%1: jami %2 siğim"
+
+#: kcm/driveselectiondelegate.cpp:168
+#, kde-kuit-format
+msgctxt "@item:inlistbox"
+msgid ""
+"Warning: Symbolic links and file permissions can not be saved to this file sys"
+"tem. File permissions only matters if there is more than one user of this comp"
+"uter or if you are backing up executable program files."
+msgstr ""
+"Ogohlantiriş: Ramziy havolalar va fayl huquqlarini uşbu fayl tizimiga saqlab b"
+"ölmaydi. Fayl huquqlari faqat uşbu kompyuterda bir neçta foydalanuvçi bölsa yo"
+"ki bajariladigan dastur fayllarini zaxiralayotgan bölsangizgina muhimdir."
+
+#: kcm/driveselectiondelegate.cpp:174
+#, kde-kuit-format
+msgctxt "@item:inlistbox"
+msgid ""
+"Warning: File permissions can not be saved to this file system. File permissio"
+"ns only matters if there is more than one user of this computer or if you are "
+"backing up executable program files."
+msgstr ""
+"Ogohlantiriş: Fayl huquqlarini uşbu fayl tizimiga saqlab bölmaydi. Fayl huquql"
+"ari faqat uşbu kompyuterda bir neçta foydalanuvçi bölsa yoki bajariladigan das"
+"tur fayllarini zaxiralayotgan bölsangizgina muhimdir."
+
+#: kcm/folderselectionmodel.cpp:94
+#, kde-kuit-format
+msgctxt "@info:tooltip %1 is the path of the folder in a listview"
+msgid ""
+"<filename>%1</filename><nl/>will be included in the backup, except for uncheck"
+"ed subfolders"
+msgstr ""
+"<filename>%1</filename><nl/>belgilanmagan içki jildlardan taşqari zaxira nusxa"
+"ga kiritiladi"
+
+#: kcm/folderselectionmodel.cpp:99
+#, kde-kuit-format
+msgctxt "@info:tooltip %1 is the path of the folder in a listview"
+msgid "<filename>%1</filename><nl/>will be included in the backup"
+msgstr "<filename>%1</filename><nl/>zaxira nusxaga kiritiladi"
+
+#: kcm/folderselectionmodel.cpp:103
+#, kde-kuit-format
+msgctxt "@info:tooltip %1 is the path of the folder in a listview"
+msgid ""
+"<filename>%1</filename><nl/>is <emphasis>automatically excluded</emphasis> fro"
+"m the backup.<nl/>You can control this in the <interface>Advanced</interface> "
+"settings."
+msgstr ""
+"<filename>%1</filename><nl/>zaxira nusxadan <emphasis>avtomatik istisno qiling"
+"an</emphasis>.<nl/>Buni <interface>Kengaytirilgan</interface> sozlamalarda boş"
+"qarişingiz mumkin."
+
+#: kcm/folderselectionmodel.cpp:109
+#, kde-kuit-format
+msgctxt "@info:tooltip %1 is the path of the folder in a listview"
+msgid ""
+"<filename>%1</filename><nl/> will <emphasis>not</emphasis> be included in the "
+"backup but contains folders that will"
+msgstr ""
+"<filename>%1</filename><nl/> zaxira nusxaga <emphasis>kiritilmaydi</emphasis>,"
+" lekin kiritiladigan jildlarni öz içiga oladi"
+
+#: kcm/folderselectionmodel.cpp:114
+#, kde-kuit-format
+msgctxt "@info:tooltip %1 is the path of the folder in a listview"
+msgid ""
+"<filename>%1</filename><nl/> will <emphasis>not</emphasis> be included in the "
+"backup"
+msgstr ""
+"<filename>%1</filename><nl/> zaxira nusxaga <emphasis>kiritilmaydi</emphasis>"
+
+#: kcm/kupkcm.cpp:62
+#, kde-format
+msgid ""
+"<h2>Backup programs are missing</h2><p>Before you can activate any backup plan"
+" you need to install either of</p><ul><li>bup, for versioned backups</li><li>r"
+"sync, for synchronized backups</li></ul>"
+msgstr ""
+"<h2>Zaxiralaş dasturlari yetişmayapti</h2><p>Har qanday zaxira rejasini faolla"
+"ştirişdan oldin quyidagilardan birini örnatişingiz kerak</p><ul><li>versiyali "
+"zaxira nusxalar uçun bup</li><li>sinxronlangan zaxira nusxalar uçun rsync</li>"
+"</ul>"
+
+#: kcm/kupkcm.cpp:169
+#, kde-kuit-format
+msgctxt "@info %1 is the name of the backup plan"
+msgid ""
+"%1 does not have a destination!<nl/>No backups will be saved by this plan."
+msgstr ""
+"%1 ning manzili yöq!<nl/>Uşbu reja böyiça heç qanday zaxira nusxa saqlanmaydi."
+
+#: kcm/kupkcm.cpp:172 kcm/kupkcm.cpp:183
+#, kde-kuit-format
+msgctxt "@title:window"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: kcm/kupkcm.cpp:180
+#, kde-kuit-format
+msgctxt "@info %1 is the name of the backup plan"
+msgid "%1 does not include any files!<nl/>This plan will not be activated."
+msgstr ""
+"%1 heç qanday faylni öz içiga olmaydi!<nl/>Uşbu reja faollaştirilmaydi."
+
+#: kcm/kupkcm.cpp:232
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Add New Plan…"
+msgstr "Yangi reja qöşiş…"
+
+#: kcm/kupkcm.cpp:245
+#, kde-kuit-format
+msgctxt "@option:check"
+msgid "Backups enabled"
+msgstr "Zaxira nusxalar yoqilgan"
+
+#: kcm/kupkcm.cpp:256
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Open and restore from existing backups"
+msgstr "Mavjud zaxira nusxalarni oçiş va ulardan tiklaş"
+
+#: kcm/planstatuswidget.cpp:31
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Configure"
+msgstr "Sozlaş"
+
+#: kcm/planstatuswidget.cpp:33
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kcm/planstatuswidget.cpp:35
+#, kde-kuit-format
+msgctxt "@action:button"
+msgid "Duplicate"
+msgstr "Nusxasini yaratiş"
+
+#: kioworker/bupworker.cpp:77 kioworker/bupworker.cpp:132
+#: kioworker/bupworker.cpp:166 kioworker/bupworker.cpp:226
+#: kioworker/bupworker.cpp:247
+#, kde-format
+msgid ""
+"No bup repository found.\n"
+"%1"
+msgstr "bup ombori topilmadi.\n%1"
+
+#: plasmoid/qml/FullRepresentation.qml:34
+#: plasmoid/qml/main.qml:95
+#, kde-format
+msgid "Reload Backup Plans"
+msgstr "Zaxira rejalarini qayta yuklaş"
+
+#: plasmoid/qml/FullRepresentation.qml:43
+#, kde-format
+msgid "Configure Backup Plans"
+msgstr "Zaxira rejalarini sozlaş"
+
+#: plasmoid/qml/FullRepresentation.qml:80
+#, kde-format
+msgid "No backup plans configured"
+msgstr "Heç qanday zaxira rejasi sozlanmagan"
+
+#: plasmoid/qml/FullRepresentation.qml:83
+#: plasmoid/qml/main.qml:101
+#, kde-format
+msgid "Configure Backup Plans…"
+msgstr "Zaxira rejalarini sozlaş…"
+
+#: plasmoid/qml/main.qml:61
+#, kde-format
+msgctxt "status in tooltip"
+msgid "No plans configured"
+msgstr "Rejalar sozlanmagan"
+
+#: plasmoid/qml/main.qml:66
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Backup destination available"
+msgstr "Zaxira nusxa manzili mavjud"
+
+#: plasmoid/qml/main.qml:67
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Backup destination not available"
+msgstr "Zaxira nusxa manzili mavjud emas"
+
+#: plasmoid/qml/main.qml:74
+#, kde-format
+msgctxt "status in tooltip"
+msgid "Open to set up backup plans"
+msgstr "Zaxira rejalarini sozlaş uçun oçing"
+
+#: plasmoid/qml/PlanItem.qml:38
+#, kde-format
+msgctxt "%1 is formatted relative date"
+msgid "Last saved: %1"
+msgstr "Oxirgi saqlangan: %1"
+
+#: plasmoid/qml/PlanItem.qml:49
+#, kde-format
+msgid "Show Files"
+msgstr "Fayllarni körsatiş"
+
+#: plasmoid/qml/PlanItem.qml:57
+#, kde-format
+msgid "Save Backup"
+msgstr "Zaxira nusxani saqlaş"
+
+#: plasmoid/qml/PlanItem.qml:65
+#, kde-format
+msgid "Prune Old Backups"
+msgstr "Eski zaxira nusxalarni tozalaş"
+
+#: plasmoid/qml/PlanItem.qml:73
+#, kde-format
+msgid "View Log"
+msgstr "Jurnalni köriş"
+
+#: purger/main.cpp:23
+#, kde-kuit-format
+msgctxt "@title"
+msgid "Purger"
+msgstr "Purger"
+
+#: purger/main.cpp:25
+#, kde-format
+msgid "Purger for bup archives."
+msgstr "bup arxivlari uçun tozalovçi."
+
+#: purger/main.cpp:27
+#, kde-format
+msgid "© 2013–2021 Simon Persson"
+msgstr "© 2013–2021 Simon Persson"
+
+#: settings/backupplan.cpp:27
+#, kde-kuit-format
+msgctxt ""
+"@label Default name for a new backup plan, %1 is the number of the plan in ord"
+"er"
+msgid "Backup plan %1"
+msgstr "Zaxira rejasi %1"
+
+#: settings/backupplan.cpp:66
+#, kde-format
+msgid "Backups"
+msgstr "Zaxira nusxalar"
+
+#: settings/backupplan.cpp:97
+#, kde-format
+msgctxt "default description of newly duplicated backup plan"
+msgid "%1 (copy)"
+msgstr "%1 (nusxa)"
+
+#: settings/backupplan.cpp:229
+#, kde-format
+msgctxt "%1 is fancy formatted date"
+msgid "Last saved: %1"
+msgstr "Oxirgi saqlangan: %1"
+
+#: settings/backupplan.cpp:233
+#, kde-format
+msgctxt "%1 is storage size of archive"
+msgid "Size: %1"
+msgstr "Ölçami: %1"
+
+#: settings/backupplan.cpp:237
+#, kde-format
+msgctxt "%1 is free storage space"
+msgid "Free space: %1"
+msgstr "Böş joy: %1"
+
+#: settings/backupplan.cpp:240
+#, kde-kuit-format
+msgctxt "@label"
+msgid "This backup plan has never been run."
+msgstr "Uşbu zaxira rejasi heç qaçon işga tuşirilmagan."

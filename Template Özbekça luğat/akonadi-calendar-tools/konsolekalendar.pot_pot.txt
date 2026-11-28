@@ -1,0 +1,110 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+There are no calendars available. - Mavjud taqvimlar yöq.
+(Read only) - (Faqat öqiş uçun)
+Unable to create calendar %1: %2 - %1 taqvimini yaratib bölmadi: %2
+Make sure the akonadiserver is running properly. - akonadiserver töğri işlayotganligiga işonç hosil qiling.
+Unable to create calendar %1: DBus setDisplayName failed: %2 - %1 taqvimini yaratib bölmadi: DBus setDisplayName amalga oşmadi: %2
+Unable to create calendar %1: DBus setPath call failed: %2 - %1 taqvimini yaratib bölmadi: DBus setPath çağiruvi amalga oşmadi: %2
+Dry Run: Create Calendar: %1 - Sinov işga tuşirişi: Taqvim yaratış: %1
+Create Calendar: %1 - Taqvim yaratış: %1
+Dry Run: View Events: - Sinov işga tuşirişi: Tadbirlarni köriş:
+View Event: - Tadbirni köriş:
+  What:  %1 -   Nima:  %1
+  Begin: %1 -   Boşlanişi: %1
+  End:   %1 -   Tugaşi:   %1
+  No Time Associated with Event -   Tadbirga vaqt biriktirilmagan
+  Desc:  %1 -   Tavsif:  %1
+  Location:  %1 -   Joylaşuv:  %1
+Dry Run: Insert Event: - Sinov işga tuşirişi: Tadbir qöyiş:
+Insert Event: - Tadbir qöyiş:
+Calendar is invalid. Please specify one with --calendar - Taqvim yaroqsiz. Iltimos, --calendar bilan bittasini körsating
+Success: "%1" inserted - Muvaffaqiyat: «%1» qöyildi
+Failure: "%1" not inserted - Muvaffaqiyatsizlik: «%1» qöyilmadi
+Insert Event skipped, because UID "%1" is already known. - Tadbir qöyiş ötkazib yuborildi, çunki «%1» UID allaqaçon maʼlum.
+Add Event with UID "%1". - «%1» UID li tadbir qöşiş.
+Dry Run: Change Event: - Sinov işga tuşirişi: Tadbirni özgartiriş:
+Dry Run: To Event: - Sinov işga tuşirişi: Tadbirga:
+Change Event: - Tadbirni özgartiriş:
+To Event: - Tadbirga:
+Success: "%1" changed - Muvaffaqiyat: «%1» özgartirildi
+Failure: "%1" not changed - Muvaffaqiyatsizlik: «%1» özgartirilmadi
+  UID:   %1 -   UID:   %1
+Dry Run: Delete Event: - Sinov işga tuşirişi: Tadbirni öçiriş:
+Delete Event: - Tadbirni öçiriş:
+Success: "%1" deleted - Muvaffaqiyat: «%1» öçirildi
+Error deleting: "%1" - Öçirişda xatolik: «%1»
+Date: - Sana:
+Summary: - Qisqaça mazmun:
+(no summary available) - (qisqaça mazmun mavjud emas)
+Location: - Joylaşuv:
+(no location available) - (joylaşuv mavjud emas)
+Description: - Tavsif:
+(no description available) - (tavsif mavjud emas)
+UID: - UID:
+[all day]\t - [butun kun]\t
+, - ,
+\" - \"
+KonsoleKalendar - KonsoleKalendar
+A command line interface to KDE calendars - KDE taqvimlari uçun buyruq satri interfeysi
+(c) 2002-2009, Tuukka Pasanen and Allen Winter - (c) 2002-2009, Tuukka Pasanen va Allen Winter
+Laurent Montel - Laurent Montel
+Bug fixing - Xatolarni tuzatiş
+Allen Winter - Allen Winter
+Maintainer - Qöllab-quvvatlovçi
+Tuukka Pasanen - Tuukka Pasanen
+Author - Muallif
+Print helpful runtime messages - Foydali iş vaqti xabarlarini çop etiş
+Print what would have been done, but do not execute - Nima qilinişini çop etiş, lekin bajarmaslik
+Allow calendars which might need an interactive user interface - Interaktiv foydalanuvçi interfeysini talab qilişi mumkin bölgan taqvimlarga ruxsat beriş
+Operate for Events only (Default) - Faqat Tadbirlar uçun işlaş (Andoza)
+Operate for To-dos only [NOT WORKING YET] - Faqat Vazifalar uçun işlaş [HALI İŞLAMAYDI]
+Operate for Journals only [NOT WORKING YET] - Faqat Jurnallar uçun işlaş [HALI İŞLAMAYDI]
+Print incidences in specified export format - Hodisalarni belgilangan eksport formatida çop etiş
+Insert an incidence into the calendar - Taqvimqa hodisa qöyiş
+Modify an existing incidence - Mavjud hodisani özgartiriş
+Remove an existing incidence - Mavjud hodisani olib taşlaş
+Create new Akonadi Resource for file - Fayl uçun yangi Akonadi resursini yaratış
+Import this calendar to main calendar - Uşbu taqvimni asosiy taqvimga import qiliş
+List available calendars - Mavjud taqvimlarni röyxatlaş
+View all calendar entries, ignoring date/time options - Sana/vaqt parametrlarini eʼtiborsiz qoldirib, barça taqvim yozuvlarini köriş
+View next activity in calendar - Taqvimdagi keyingi faoliyatni köriş
+From start date show next # days' activities - Boşlaniş sanasidan keyingi # kunlik faoliyatlarni körsatiş
+Incidence Unique-string identifier - Hodisaning yagona satrli identifikatori
+Start from this day [YYYY-MM-DD] - Uşbu kundan boşlaş [YYYY-OO-KK]
+Start from this time [HH:MM:SS] - Uşbu vaqtdan boşlaş [SS:DD:SS]
+End at this day [YYYY-MM-DD] - Uşbu kunda tugatiş [YYYY-OO-KK]
+End at this time [HH:MM:SS] - Uşbu vaqtda tugatiş [SS:DD:SS]
+Start from this time [secs since epoch] - Uşbu vaqtdan boşlaş [davr boşidan beri soniyalar]
+End at this time [secs since epoch] - Uşbu vaqtda tugatiş [davr boşidan beri soniyalar]
+Add summary to incidence (for add/change modes) - Hodisaga qisqaça mazmun qöşiş (qöşiş/özgartiriş rejimlari uçun)
+Add description to incidence (for add/change modes) - Hodisaga tavsif qöşiş (qöşiş/özgartiriş rejimlari uçun)
+Add location to incidence (for add/change modes) - Hodisaga joylaşuv qöşiş (qöşiş/özgartiriş rejimlari uçun)
+Calendar to use when creating a new incidence - Yangi hodisa yaratışda işlatiladigan taqvim
+Export file type (Default: text) - Eksport fayli turi (Andoza: matn)
+Export to file (Default: stdout) - Faylga eksport qiliş (Andoza: stdout)
+Print list of export types supported and exit - Qöllab-quvvatlanadigan eksport turlari röyxatini çop etiş va çiqiş
+%1 supports these export formats: - %1 quyidagi eksport formatlarini qöllab-quvvatlaydi:
+  %1 [Default] -   %1 [Andoza]
+  %1 (like %2, but more compact) -   %1 (%2 kabi, lekin ixçamroq)
+  %1 (Comma-Separated Values) -   %1 (Vergul bilan ajratilgan qiymatlar)
+Sorry, To-dos are not working yet. - Keçirasiz, Vazifalar hali işlamayapti.
+Sorry, Journals are not working yet. - Keçirasiz, Jurnallar hali işlamayapti.
+Invalid Export Type Specified: %1 - Notöğri eksport turi körsatildi: %1
+Invalid Start Date Specified: %1 - Notöğri boşlaniş sanasi körsatildi: %1
+Invalid Start Time Specified: %1 - Notöğri boşlaniş vaqti körsatildi: %1
+Invalid End Date Specified: %1 - Notöğri tugaş sanasi körsatildi: %1
+Invalid Date Count Specified: %1 - Notöğri kunlar soni körsatildi: %1
+Invalid End Time Specified: %1 - Notöğri tugaş vaqti körsatildi: %1
+Only 1 operation mode (view, add, change, delete, create) permitted at any one time - Bir vaqtning özida faqat 1 ta amal rejimiga (view, add, change, delete, create) ruxsat beriladi
+Ending Date/Time occurs before the Starting Date/Time - Tugaş sanasi/vaqti boşlaniş sanasi/vaqtidan oldin kelmoqda
+Calendar %1 successfully imported - %1 taqvimi muvaffaqiyatli import qilindi
+Unable to import calendar: %1 - Taqvimni import qilib bölmadi: %1
+Attempting to insert an event that already exists - Allaqaçon mavjud bölgan tadbirni qöyişga urinilmoqda
+Missing event UID: use --uid command line option - Tadbir UID si yetişmayapti: --uid buyruq satri parametridan foydalaning
+No such event UID: change event failed - Bunday tadbir UID si yöq: tadbirni özgartiriş amalga oşmadi
+No such event UID: delete event failed - Bunday tadbir UID si yöq: tadbirni öçiriş amalga oşmadi
+Cannot open specified export file: %1 - Körsatilgan eksport faylini oçib bölmadi: %1
+Cannot create Akonadi resource from file: %1 - Fayldan Akonadi resursini yaratib bölmadi: %1
+Calendar %1 successfully created - %1 taqvimi muvaffaqiyatli yaratildi

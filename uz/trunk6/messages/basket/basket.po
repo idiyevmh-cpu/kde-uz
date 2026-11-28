@@ -1,0 +1,3723 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: basket\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-09-14 00:46+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: devtools/weaver/main.cpp:18
+#, kde-format
+msgid "basketweaver"
+msgstr "basketweaver"
+
+#: devtools/weaver/main.cpp:19
+#, kde-format
+msgid "Encodes and decodes .baskets files"
+msgstr ".baskets fayllarini kodlaydi va dekodlaydi"
+
+#: devtools/weaver/main.cpp:28
+#, kde-format
+msgid "Destination directory. Optional."
+msgstr "Manzil jildi. Ixtiyoriy."
+
+#: devtools/weaver/main.cpp:33
+#, kde-format
+msgid ""
+"Use the <image> as preview image for a .baskets file. Must be a .png file."
+msgstr ".baskets fayli uçun oldindan köriş tasviri sifatida <image> dan foydalaning. .png fayli bölişi kerak."
+
+#: devtools/weaver/main.cpp:38
+#, kde-format
+msgid "Decodes the <file>. Cannot be used together with --weave."
+msgstr "<file> faylini dekodlaydi. --weave bilan birga işlatib bölmaydi."
+
+#: devtools/weaver/main.cpp:43
+#, kde-format
+msgid "Encodes the <directory>. Cannot be used together with --unweave."
+msgstr "<directory> jildini kodlaydi. --unweave bilan birga işlatib bölmaydi."
+
+#: devtools/weaver/main.cpp:48
+#, kde-format
+msgid ""
+"This optional value will be used to label the new content within the optionall"
+"y given output directory"
+msgstr "Uşbu ixtiyoriy qiymat ixtiyoriy ravişda berilgan çiqiş jildi içidagi yangi tarkibni belgilaş uçun işlatiladi"
+
+#: devtools/weaver/main.cpp:52
+#, kde-format
+msgid "Overwrite existing files."
+msgstr "Mavjud fayllarning ustiga yoziş."
+
+#: devtools/weaver/weaver.cpp:44
+#, kde-format
+msgid "You need to provide at least one --weave/-w or --unweave/-u option"
+msgstr "Kamida bitta --weave/-w yoki --unweave/-u parametrini berişingiz kerak"
+
+#: devtools/weaver/weaver.cpp:49
+#, kde-format
+msgid "You cannot use --weave/-w and --unweave/-u options in conjunction."
+msgstr "--weave/-w va --unweave/-u parametrlarini birgalikda işlata olmaysiz."
+
+#: devtools/weaver/weaver.cpp:55
+#, kde-format
+msgid ""
+"Multiple --weave/-w or --unweave/-u input options found. All but the first inp"
+"ut are going to be ignored."
+msgstr "Bir neçta --weave/-w yoki --unweave/-u kiriş parametrlari topildi. Birinçi kirişdan taşqari barçasi eʼtiborsiz qoldiriladi."
+
+#: devtools/weaver/weaver.cpp:79
+#, kde-format
+msgid "The source seems to be an invalid .baskets file"
+msgstr "Manba notöğri .baskets fayliga öxşaydi"
+
+#: devtools/weaver/weaver.cpp:86 devtools/weaver/weaver.cpp:127
+#, kde-format
+msgid "Output directory does not exist."
+msgstr "Çiqiş jildi mavjud emas."
+
+#: devtools/weaver/weaver.cpp:113
+#, kde-format
+msgid "The source seems to be invalid."
+msgstr "Manba notöğriga öxşaydi."
+
+#: devtools/weaver/weaver.cpp:280
+#, kde-format
+msgid "Could not open file."
+msgstr "Faylni oçib bölmadi."
+
+#: devtools/weaver/weaver.cpp:304 src/archive.cpp:267
+#, kde-format
+msgid "Failed to open a file resource."
+msgstr "Fayl resursini oçib bölmadi."
+
+#: devtools/weaver/weaver.cpp:307 src/archive.cpp:270
+#, kde-format
+msgid "This file is not a basket archive."
+msgstr "Bu fayl savat arxivi emas."
+
+#: devtools/weaver/weaver.cpp:310 src/archive.cpp:273
+#, kde-format
+msgid "This file is corrupted. It can not be opened."
+msgstr "Bu fayl buzilgan. Uni oçib bölmaydi."
+
+#: devtools/weaver/weaver.cpp:313
+#, kde-format
+msgid "The destination path already exists."
+msgstr "Manzil yöli allaqaçon mavjud."
+
+#: devtools/weaver/weaver.cpp:316
+#, kde-format
+msgid "This file supplied file format is not supported"
+msgstr "Taqdim etilgan fayl formati qöllab-quvvatlanmaydi"
+
+#: devtools/weaver/weaver.cpp:319
+#, kde-format
+msgid ""
+"This file was created with a more recent version of BasKet Note Pads. It might"
+" not be fully supported"
+msgstr "Bu fayl BasKet Note Pads ning yangiroq versiyasida yaratilgan. U töliq qöllab-quvvatlanmasligi mumkin"
+
+#: src/aboutdata.cpp:16
+#, kde-format
+msgid ""
+"<p><b>Taking care of your ideas.</b></p><p>A note-taking application that make"
+"s it easy to record ideas as you think, and quickly find them later. Organizin"
+"g your notes has never been so easy.</p>"
+msgstr "<p><b>Ğoyalaringizga ğamxörlik qiling.</b></p><p>Ğoyalarni xayolingizga kelgan zahoti yozib olişni va keyinroq ularni tezda topişni osonlaştiradigan qaydlar oliş dasturi. Qaydlaringizni tartibga soliş heç qaçon bunday oson bölmagan.</p>"
+
+#: src/aboutdata.cpp:20
+#, kde-format
+msgid ""
+"Copyright © 2003–2007, Sébastien Laoût; Copyright © 2013–2019, Gleb Baryshev"
+msgstr "Mualliflik huquqi © 2003–2007, Sébastien Laoût; Mualliflik huquqi © 2013–2019, Gleb Baryshev"
+
+#: src/aboutdata.cpp:27
+#, kde-format
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: src/aboutdata.cpp:27 src/aboutdata.cpp:28
+#, kde-format
+msgid "Co-Maintainer"
+msgstr "Hammuallif-nazoratçi"
+
+#: src/aboutdata.cpp:28
+#, kde-format
+msgid "Niccolò Venerandi"
+msgstr "Niccolò Venerandi"
+
+#: src/aboutdata.cpp:29
+#, kde-format
+msgid "OmegaPhil"
+msgstr "OmegaPhil"
+
+#: src/aboutdata.cpp:29
+#, kde-format
+msgid "Paste as plaintext option"
+msgstr "Oddiy matn sifatida qöyiş parametri"
+
+#: src/aboutdata.cpp:30
+#, kde-format
+msgid "Kelvie Wong"
+msgstr "Kelvie Wong"
+
+#: src/aboutdata.cpp:30
+#, kde-format
+msgid "Ex-Maintainer"
+msgstr "Sobiq nazoratçi"
+
+#: src/aboutdata.cpp:31
+#, kde-format
+msgid "Sébastien Laoût"
+msgstr "Sébastien Laoût"
+
+#: src/aboutdata.cpp:31
+#, kde-format
+msgid "Original Author"
+msgstr "Birinçi muallif"
+
+#: src/aboutdata.cpp:32
+#, kde-format
+msgid "Petri Damstén"
+msgstr "Petri Damstén"
+
+#: src/aboutdata.cpp:32
+#, kde-format
+msgid "Basket encryption, Kontact integration, KnowIt importer"
+msgstr "Savatni şifirlaş, Kontact integratsiyasi, KnowIt importçisi"
+
+#: src/aboutdata.cpp:33
+#, kde-format
+msgid "Alex Gontmakher"
+msgstr "Alex Gontmakher"
+
+#: src/aboutdata.cpp:34
+#, kde-format
+msgid ""
+"Baskets auto lock, save-status icon, HTML copy/paste, basket name tooltip, dro"
+"p to basket name"
+msgstr "Savatlarni avtomatik qulflaş, saqlaş holati belgisi, HTML nusxa oliş/qöyiş, savat nomi maslahati, savat nomiga taşlaş"
+
+#: src/aboutdata.cpp:36
+#, kde-format
+msgid "Marco Martin"
+msgstr "Marco Martin"
+
+#: src/aboutdata.cpp:36
+#, kde-format
+msgid "Original icon"
+msgstr "Asl belgi"
+
+#: src/aboutdata.cpp:46
+#, kde-format
+msgid "BasKet Note Pads"
+msgstr "BasKet Note Pads"
+
+#: src/archive.cpp:53 src/bnpview.cpp:1984
+#, kde-format
+msgid "Save as Basket Archive"
+msgstr "Savat arxivi sifatida saqlaş"
+
+#: src/archive.cpp:54
+#, kde-format
+msgid "Saving as basket archive. Please wait..."
+msgstr "Savat arxivi sifatida saqlanmoqda. Iltimos, kuting..."
+
+#: src/archive.cpp:267 src/archive.cpp:270 src/archive.cpp:273
+#: src/archive.cpp:276 src/archive.cpp:283 src/archive.cpp:292
+#, kde-format
+msgid "Basket Archive Error"
+msgstr "Savat arxivi xatosi"
+
+#: src/archive.cpp:276
+#, kde-format
+msgid "Extraction path already exists."
+msgstr "Ajratib çiqariş yöli allaqaçon mavjud."
+
+#: src/archive.cpp:280
+#, kde-format
+msgid ""
+"This file was created with a recent version of %1.Please upgrade to a newer ve"
+"rsion to be able to open that file."
+msgstr "Bu fayl %1 ning yangiroq versiyasida yaratilgan. Uşbu faylni oçiş uçun yangiroq versiyaga yangilang."
+
+#: src/archive.cpp:287
+#, kde-format
+msgid ""
+"This file was created with a recent version of %1. It can be opened but not ev"
+"ery information will be available to you. For instance, some notes may be miss"
+"ing because they are of a type only available in new versions. When saving the"
+" file back, consider to save it to another file, to preserve the original one."
+msgstr "Bu fayl %1 ning yangiroq versiyasida yaratilgan. Uni oçiş mumkin, ammo barça maʼlumotlar mavjud bölmasligi mumkin. Masalan, ayrim qaydlar faqat yangi versiyalarda mavjud bölgan turda bölgani uçun yöqolişi mumkin. Faylni qayta saqlaşda asl faylni saqlab qoliş uçun uni boşqa faylga saqlaşni öylab köring."
+
+#: src/backup.cpp:53
+#, kde-format
+msgid "Backup & Restore"
+msgstr "Zaxira nusxa va tiklaş"
+
+#: src/backup.cpp:70
+#, kde-format
+msgid "Save Folder"
+msgstr "Saqlaş jildi"
+
+#: src/backup.cpp:76
+#, kde-format
+msgid "Your baskets are currently stored in that folder:<br><b>%1</b>"
+msgstr "Savatlaringiz hozirda uşbu jildda saqlanmoqda:<br><b>%1</b>"
+
+#: src/backup.cpp:83
+#, kde-format
+msgid "&Move to Another Folder..."
+msgstr "Boşqa jildga &köçiriş..."
+
+#: src/backup.cpp:84
+#, kde-format
+msgid "&Use Another Existing Folder..."
+msgstr "Boşqa mavjud jilddan &foydalaniş..."
+
+#: src/backup.cpp:86
+#, kde-format
+msgid "Why to do that?"
+msgstr "Buni nega qiliş kerak?"
+
+#: src/backup.cpp:87
+#, kde-format
+msgid ""
+"<p>You can move the folder where %1 store your baskets to:</p><ul><li>Store yo"
+"ur baskets in a visible place in your home folder, like ~/Notes or ~/Baskets, "
+"so you can manually backup them when you want.</li><li>Store your baskets on a"
+" server to share them between two computers.<br>In this case, mount the shared"
+"-folder to the local file system and ask %1 to use that mount point.<br>Warnin"
+"g: you should not run %1 at the same time on both computers, or you risk to lo"
+"ss data while the two applications are desynced.</li></ul><p>Please remember t"
+"hat you should not change the content of that folder manually (eg. adding a fi"
+"le in a basket folder will not add that file to the basket).</p>"
+msgstr "<p>%1 savatlaringizni saqlaydigan jildni quyidagi maqsadlarda köçirişingiz mumkin:</p><ul><li>Savatlaringizni uy jildingizdagi körinarli joyda, masalan ~/Notes yoki ~/Baskets da saqlaş, şunda istagan vaqtingizda ularni qölda zaxiralaşingiz mumkin.</li><li>Savatlaringizni ikki kompyuter örtasida almaşiş uçun serverda saqlaş.<br>Bu holda, umumiy jildni mahalliy fayl tizimiga ulang va %1 dan uşbu ulaniş nuqtasidan foydalanişni söraş.<br>Ogohlantiriş: bir vaqtning özida ikkala kompyuterda %1 ni işga tuşirmang, aks holda ikki dastur sinxronizatsiyadan çiqqanda maʼlumotlarni yöqotiş xavfi tugiladi.</li></ul><p>Iltimos, uşbu jild tarkibini qölda özgartirmasligingiz kerakligini unutmang (masalan, savat jildiga fayl qöşiş uşbu faylni savatga qöşmaydi).</p>"
+
+#: src/backup.cpp:103
+#, kde-format
+msgid "Backups"
+msgstr "Zaxira nusxalar"
+
+#: src/backup.cpp:114
+#, kde-format
+msgid "&Backup..."
+msgstr "&Zaxira nusxa oliş..."
+
+#: src/backup.cpp:115
+#, kde-format
+msgid "&Restore a Backup..."
+msgstr "Zaxira nusxadan &tiklaş..."
+
+#: src/backup.cpp:138
+#, kde-format
+msgid "Last backup: never"
+msgstr "Oxirgi zaxira nusxa: heç qaçon"
+
+#: src/backup.cpp:140
+#, kde-format
+msgid "Last backup: %1"
+msgstr "Oxirgi zaxira nusxa: %1"
+
+#: src/backup.cpp:148 src/backup.cpp:179
+#, kde-format
+msgid "Choose a Folder Where to Move Baskets"
+msgstr "Savatlarni köçiriş uçun jild tanlang"
+
+#: src/backup.cpp:160
+#, kde-format
+msgid "The folder <b>%1</b> is not empty. Do you want to overwrite it?"
+msgstr "<b>%1</b> jildi böş emas. Uning ustiga yozmoqçimisiz?"
+
+#: src/backup.cpp:161
+#, kde-format
+msgid "Overwrite Folder?"
+msgstr "Jild ustiga yozilsinmi?"
+
+#: src/backup.cpp:162 src/bnpview.cpp:1993 src/htmlexporter.cpp:70
+#, kde-format
+msgid "&Overwrite"
+msgstr "&Ustiga yoziş"
+
+#: src/backup.cpp:172
+#, kde-format
+msgid ""
+"Your baskets have been successfully moved to <b>%1</b>. %2 is going to be rest"
+"arted to take this change into account."
+msgstr "Savatlaringiz <b>%1</b> ga muvaffaqiyatli köçirildi. Uşbu özgarişni hisobga oliş uçun %2 qayta işga tuşiriladi."
+
+#: src/backup.cpp:184
+#, kde-format
+msgid ""
+"Your basket save folder has been successfully changed to <b>%1</b>. %2 is goin"
+"g to be restarted to take this change into account."
+msgstr "Savatlarni saqlaş jildingiz <b>%1</b> ga muvaffaqiyatli özgartirildi. Uşbu özgarişni hisobga oliş uçun %2 qayta işga tuşiriladi."
+
+#: src/backup.cpp:196
+#, kde-format
+msgctxt "Backup filename (without extension), %1 is the date"
+msgid "Baskets_%1"
+msgstr "Savatlar_%1"
+
+#: src/backup.cpp:201 src/backup.cpp:250
+#, kde-format
+msgid "Tar Archives Compressed by Gzip"
+msgstr "Gzip bilan siqilgan Tar arxivlari"
+
+#: src/backup.cpp:203 src/backup.cpp:252 src/bnpview.cpp:1981
+#: src/bnpview.cpp:2028 src/htmlexporter.cpp:55
+#, kde-format
+msgid "All Files"
+msgstr "Barça fayllar"
+
+#: src/backup.cpp:205 src/backup.cpp:213
+#, kde-format
+msgid "Backup Baskets"
+msgstr "Savatlarni zaxiralaş"
+
+#: src/backup.cpp:214
+#, kde-format
+msgid "Backing up baskets. Please wait..."
+msgstr "Savatlar zaxiralanmoqda. Iltimos, kuting..."
+
+#: src/backup.cpp:255 src/bnpview.cpp:2029
+#, kde-format
+msgid "Open Basket Archive"
+msgstr "Savat arxivini oçiş"
+
+#: src/backup.cpp:266
+#, kde-format
+msgid "README.txt"
+msgstr "README.txt"
+
+#: src/backup.cpp:270
+#, kde-format
+msgid ""
+"This is a safety copy of your baskets like they were before you started to res"
+"tore the backup %1."
+msgstr "Bu %1 zaxira nusxasini tiklaşni boşlaşingizdan oldingi savatlaringizning xavfsizlik nusxasidir."
+
+#: src/backup.cpp:273
+#, kde-format
+msgid ""
+"If the restoration was a success and you restored what you wanted to restore, "
+"you can remove this folder."
+msgstr "Agar tiklaş muvaffaqiyatli ötgan bölsa va kerakli narsalarni tiklagan bölsangiz, uşbu jildni öçirişingiz mumkin."
+
+#: src/backup.cpp:274
+#, kde-format
+msgid ""
+"If something went wrong during the restoration process, you can re-use this fo"
+"lder to store your baskets and nothing will be lost."
+msgstr "Agar tiklaş jarayonida biror narsa notöğri ketgan bölsa, savatlaringizni saqlaş uçun uşbu jilddan qayta foydalanişingiz mumkin va heç narsa yöqolmaydi."
+
+#: src/backup.cpp:276
+#, kde-format
+msgid ""
+"Choose \"Basket\" -> \"Backup & Restore...\" -> \"Use Another Existing Folder."
+"..\" and select that folder."
+msgstr "«Savat» -> «Zaxira nusxa va tiklaş...» -> «Boşqa mavjud jilddan foydalaniş...» ni tanlang va uşbu jildni belgilang."
+
+#: src/backup.cpp:280
+#, kde-format
+msgid "Restoring <b>%1</b>. Please wait..."
+msgstr "<b>%1</b> tiklanmoqda. Iltimos, kuting..."
+
+#: src/backup.cpp:281
+#, kde-format
+msgid ""
+"If something goes wrong during the restoration process, read the file <b>%1</b"
+">."
+msgstr "Agar tiklaş jarayonida biror narsa notöğri ketgan bölsa, <b>%1</b> faylini öqing."
+
+#: src/backup.cpp:284
+#, kde-format
+msgid "Restore Baskets"
+msgstr "Savatlarni tiklaş"
+
+#: src/backup.cpp:317
+#, kde-format
+msgid ""
+"This archive is either not a backup of baskets or is corrupted. It cannot be i"
+"mported. Your old baskets have been preserved instead."
+msgstr "Bu arxiv savatlarning zaxira nusxasi emas yoki u buzilgan. Uni import qilib bölmaydi. Buning örniga eski savatlaringiz saqlab qolindi."
+
+#: src/backup.cpp:318
+#, kde-format
+msgid "Restore Error"
+msgstr "Tiklaş xatosi"
+
+#: src/backup.cpp:327
+#, kde-format
+msgid ""
+"Your backup has been successfully restored to <b>%1</b>. %2 is going to be res"
+"tarted to take this change into account."
+msgstr "Zaxira nusxangiz <b>%1</b> ga muvaffaqiyatli tiklandi. Uşbu özgarişni hisobga oliş uçun %2 qayta işga tuşiriladi."
+
+#: src/backup.cpp:365
+#, kde-format
+msgid "Restart"
+msgstr "Qayta işga tuşiriş"
+
+#: src/backup.cpp:382
+#, kde-format
+msgctxt "Safety folder name before restoring a basket data archive"
+msgid "Baskets Before Restoration"
+msgstr "Tiklaşdan oldingi savatlar"
+
+#: src/backup.cpp:389
+#, kde-format
+msgctxt "Safety folder name before restoring a basket data archive"
+msgid "Baskets Before Restoration (%1)"
+msgstr "Tiklaşdan oldingi savatlar (%1)"
+
+#: src/basketfactory.cpp:53
+#, kde-format
+msgid "Sorry, but the folder creation for this new basket has failed."
+msgstr "Keçirasiz, ammo uşbu yangi savat uçun jild yaratiş amalga oşmadi."
+
+#: src/basketfactory.cpp:53 src/basketfactory.cpp:86 src/basketfactory.cpp:107
+#, kde-format
+msgid "Basket Creation Failed"
+msgstr "Savat yaratiş muvaffaqiyatsiz tugadi"
+
+#: src/basketfactory.cpp:86
+#, kde-format
+msgid "Sorry, but the template copying for this new basket has failed."
+msgstr "Keçirasiz, ammo uşbu yangi savat uçun andozadan nusxa oliş amalga oşmadi."
+
+#: src/basketfactory.cpp:107
+#, kde-format
+msgid "Sorry, but the template customization for this new basket has failed."
+msgstr "Keçirasiz, ammo uşbu yangi savat uçun andozani moslaştiriş amalga oşmadi."
+
+#: src/basketlistview.cpp:582
+#, kde-format
+msgid "%1+%2+"
+msgstr "%1+%2+"
+
+#: src/basketlistview.cpp:584
+#, kde-format
+msgid "%1+"
+msgstr "%1+"
+
+#: src/basketlistview.cpp:587
+#, kde-format
+msgid "%1+%2"
+msgstr "%1+%2"
+
+#: src/basketproperties.cpp:109
+#, kde-format
+msgid ""
+"<p><strong>Easily Remember your Shortcuts</strong>:<br>With the first option, "
+"giving the basket a shortcut of the form <strong>Alt+Letter</strong> will unde"
+"rline that letter in the basket tree.<br>For instance, if you are assigning th"
+"e shortcut <i>Alt+T</i> to a basket named <i>Tips</i>, the basket will be disp"
+"layed as <i><u>T</u>ips</i> in the tree. It helps you visualize the shortcuts "
+"to remember them more quickly.</p><p><strong>Local vs Global</strong>:<br>The "
+"first option allows you to show the basket while the main window is active. Gl"
+"obal shortcuts are valid from anywhere, even if the window is hidden.</p><p><s"
+"trong>Show vs Switch</strong>:<br>The last option makes this basket the curren"
+"t one without opening the main window. It is useful in addition to the configu"
+"rable global shortcuts, eg. to paste the clipboard or the selection into the c"
+"urrent basket from anywhere.</p>"
+msgstr "<p><strong>Tezkor tugmalaringizni oson eslab qoling</strong>:<br>Birinçi parametr bilan savatga <strong>Alt+Harf</strong> körinişidagi tezkor tugma beriş savat daraxtida öşa harfning ostiga çiziq çiqqan holda körsatiladi.<br>Masalan, <i>Maslahatlar</i> nomli savatga <i>Alt+M</i> tezkor tugmasini biriktirsangiz, savat daraxtda <i><u>M</u>aslahatlar</i> sifatida körsatiladi. Bu tezkor tugmalarni tezroq eslab qoliş uçun ularni vizual körinişda saqlaşga yordam beradi.</p><p><strong>Mahalliy va Global</strong>:<br>Birinçi parametr asosiy oyna faol bölganida savatni körsatişga imkon beradi. Global tezkor tugmalar oyna yaşirilgan bölsa ham har qanday joydan amal qiladi.</p><p><strong>Körsatiş va Ötiş</strong>:<br>Oxirgi parametr asosiy oynani oçmasdan uşbu savatni joriy savatga aylantiradi. U sozlanadigan global tezkor tugmalarga qöşimça sifatida, masalan, vaqtinça xotira yoki tanlangan matnni har qanday joydan joriy savatga qöyiş uçun foydalidir.</p>"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, BasketPropertiesUi)
+#: src/basketproperties.ui:14
+#, kde-format
+msgid "Basket Properties"
+msgstr "Savat xossalari"
+
+#. i18n: ectx: property (toolTip), widget (KIconButton, icon)
+#: src/basketproperties.ui:25 src/newbasketdialog.cpp:113
+#, kde-format
+msgid "Icon"
+msgstr "Belgi"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, name)
+#: src/basketproperties.ui:35 src/kgpgme.cpp:65 src/newbasketdialog.cpp:118
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, dispositionGroup)
+#: src/basketproperties.ui:44
+#, kde-format
+msgid "Disposition"
+msgstr "Joylaşuv"
+
+#. i18n: ectx: property (text), widget (QRadioButton, columnForm)
+#: src/basketproperties.ui:50
+#, kde-format
+msgid "Col&umns:"
+msgstr "&Ustunlar:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, freeForm)
+#: src/basketproperties.ui:57
+#, kde-format
+msgid "&Free-form"
+msgstr "&Erkin şakl"
+
+#. i18n: ectx: property (text), widget (QRadioButton, mindMap)
+#: src/basketproperties.ui:90
+#, kde-format
+msgid "&Mind map"
+msgstr "&Fikrlar xaritasi"
+
+#. i18n: ectx: property (title), widget (QGroupBox, appearanceGroup)
+#: src/basketproperties.ui:100 src/settings.cpp:505 src/tagsedit.cpp:901
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, backgroundImage)
+#: src/basketproperties.ui:125
+#, kde-format
+msgid "(None)"
+msgstr "(Yöq)"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: src/basketproperties.ui:133
+#, kde-format
+msgid "Background &image:"
+msgstr "Orqa fon &tasviri:"
+
+#. i18n: ectx: property (text), widget (QLabel, bgColorLbl)
+#: src/basketproperties.ui:143
+#, kde-format
+msgid "&Background color:"
+msgstr "Orqa &fon rangi:"
+
+#. i18n: ectx: property (text), widget (QLabel, txtColorLbl)
+#: src/basketproperties.ui:153
+#, kde-format
+msgid "&Text color:"
+msgstr "&Matn rangi:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, shortcutGroup)
+#: src/basketproperties.ui:172
+#, kde-format
+msgid "Keyboard Shortcut"
+msgstr "Klaviatura tezkor tugmasi"
+
+#. i18n: ectx: property (text), widget (HelpLabel, helpLabel)
+#: src/basketproperties.ui:195
+#, kde-format
+msgid "Learn some tips..."
+msgstr "Bir neçta maslahatlarni örganiş..."
+
+#. i18n: ectx: property (text), widget (QRadioButton, showBasket)
+#: src/basketproperties.ui:206
+#, kde-format
+msgid "S&how this basket"
+msgstr "Uşbu savatni &körsatiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, globalButton)
+#: src/basketproperties.ui:213
+#, kde-format
+msgid "Show this basket (&global shortcut)"
+msgstr "Uşbu savatni körsatiş (&global tezkor tugma)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, switchButton)
+#: src/basketproperties.ui:220
+#, kde-format
+msgid "S&witch to this basket (global shortcut)"
+msgstr "Uşbu savatga &ötiş (global tezkor tugma)"
+
+#: src/basketscene.cpp:310
+#, kde-format
+msgid "The new note does not match the filter and is hidden."
+msgstr "Yangi qayd filtrga mos kelmaydi va yaşirilgan."
+
+#: src/basketscene.cpp:312
+#, kde-format
+msgid "A new note does not match the filter and is hidden."
+msgstr "Yangi qayd filtrga mos kelmaydi va yaşirilgan."
+
+#: src/basketscene.cpp:314
+#, kde-format
+msgid "Some new notes do not match the filter and are hidden."
+msgstr "Ayrim yangi qaydlar filtrga mos kelmaydi va yaşirilgan."
+
+#: src/basketscene.cpp:316
+#, kde-format
+msgid "The new notes do not match the filter and are hidden."
+msgstr "Yangi qaydlar filtrga mos kelmaydi va yaşirilgan."
+
+#: src/basketscene.cpp:1472
+#, kde-format
+msgctxt "Verb (for the 'insert' menu)"
+msgid "Group"
+msgstr "Guruh"
+
+#: src/basketscene.cpp:1474
+#, kde-format
+msgctxt "Verb (for the 'insert' menu)"
+msgid "Insert"
+msgstr "Insert"
+
+#: src/basketscene.cpp:2327
+#, kde-format
+msgid ""
+"This message should never appear. If it does, this program is buggy! Please re"
+"port the bug to the developer."
+msgstr "Bu xabar heç qaçon paydo bölmasligi kerak. Agar paydo bölsa, dasturda xato bor! Iltimos, xatolik haqida dasturçiga xabar bering."
+
+#: src/basketscene.cpp:2778 src/basketscene.cpp:2831 src/basketscene.cpp:2840
+#, kde-format
+msgid ""
+"Insert note here\n"
+"Right click for more options"
+msgstr ""
+"Qaydni şu yerga qöşing\n"
+"Köproq parametrlar uçun öng tugmani bosing"
+
+#: src/basketscene.cpp:2797
+#, kde-format
+msgid "Resize those columns"
+msgstr "Uşbu ustunlar ölçamini özgartiriş"
+
+#: src/basketscene.cpp:2797
+#, kde-format
+msgid "Resize this group"
+msgstr "Uşbu guruh ölçamini özgartiriş"
+
+#: src/basketscene.cpp:2797
+#, kde-format
+msgid "Resize this note"
+msgstr "Uşbu qayd ölçamini özgartiriş"
+
+#: src/basketscene.cpp:2800
+#, kde-format
+msgid "Select or move this note"
+msgstr "Uşbu qaydni tanlaş yoki köçiriş"
+
+#: src/basketscene.cpp:2803
+#, kde-format
+msgid "Select or move this group"
+msgstr "Uşbu guruhni tanlaş yoki köçiriş"
+
+#: src/basketscene.cpp:2806
+#, kde-format
+msgid "Assign or remove tags from this note"
+msgstr "Uşbu qaydga teglarni biriktiriş yoki olib taşlaş"
+
+#: src/basketscene.cpp:2814
+#, kde-format
+msgid "%1, %2"
+msgstr "%1, %2"
+
+#: src/basketscene.cpp:2816
+#, kde-format
+msgid "<b>Assigned Tags</b>: %1"
+msgstr "<b>Biriktirilgan teglar</b>: %1"
+
+#: src/basketscene.cpp:2823
+#, kde-format
+msgid "Expand this group"
+msgstr "Uşbu guruhni yoyiş"
+
+#: src/basketscene.cpp:2823
+#, kde-format
+msgid "Collapse this group"
+msgstr "Uşbu guruhni yiğiş"
+
+#: src/basketscene.cpp:2834
+#, kde-format
+msgid ""
+"Group note with the one below\n"
+"Right click for more options"
+msgstr ""
+"Qaydni pastdagi bilan guruhlaş\n"
+"Köproq parametrlar uçun öng tugmani bosing"
+
+#: src/basketscene.cpp:2837
+#, kde-format
+msgid ""
+"Group note with the one above\n"
+"Right click for more options"
+msgstr ""
+"Qaydni yuqoridagi bilan guruhlaş\n"
+"Köproq parametrlar uçun öng tugmani bosing"
+
+#: src/basketscene.cpp:2855
+#, kde-format
+msgid "Added"
+msgstr "Qöşildi"
+
+#: src/basketscene.cpp:2855
+#, kde-format
+msgid "Last Modification"
+msgstr "Oxirgi özgartiriş"
+
+#: src/basketscene.cpp:2860
+#, kde-format
+msgctxt "of the form 'key: value'"
+msgid "<b>%1</b>: %2"
+msgstr "<b>%1</b>: %2"
+
+#: src/basketscene.cpp:2864
+#, kde-format
+msgid "Click on the right to group instead of insert"
+msgstr "Qöşiş örniga guruhlaş uçun öng tomonga bosing"
+
+#: src/basketscene.cpp:2866
+#, kde-format
+msgid "Click on the left to insert instead of group"
+msgstr "Guruhlaş örniga qöşiş uçun çap tomonga bosing"
+
+#: src/basketscene.cpp:3044
+#, kde-format
+msgid "&Unlock"
+msgstr "&Qulfdan çiqariş"
+
+#: src/basketscene.cpp:3049
+#, kde-format
+msgid "Password protected basket."
+msgstr "Parol bilan himoyalangan savat."
+
+#: src/basketscene.cpp:3051
+#, kde-format
+msgid "Press Unlock to access it."
+msgstr "Unga kiriş uçun «Qulfdan çiqariş» ni bosing."
+
+#: src/basketscene.cpp:3053
+#, kde-format
+msgid "Encryption is not supported by<br/>this version of %1."
+msgstr "%1 ning uşbu versiyasi<br/>şifirlaşni qöllab-quvvatlamaydi."
+
+#: src/basketscene.cpp:3065
+#, kde-format
+msgid ""
+"To make baskets stay unlocked, change the automatic<br>locking duration in the"
+" application settings."
+msgstr "Savatlar qulfdan çiqarilgan holda qolişi uçun dastur sozlamalarida<br>avtomatik qulflaş muddatini özgantiring."
+
+#: src/basketscene.cpp:3092 src/basketstatusbar.cpp:88
+#: src/bnpview.cpp:1576
+#, kde-format
+msgid "Loading..."
+msgstr "Yuklanmoqda..."
+
+#: src/basketscene.cpp:3260 src/basketscene.cpp:3302
+#, kde-format
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#: src/basketscene.cpp:3263 src/basketscene.cpp:3306 src/bnpview.cpp:2413
+#, kde-format
+msgid "&Customize..."
+msgstr "&Moslaştiriş..."
+
+#: src/basketscene.cpp:3269 src/basketscene.cpp:3312
+#, kde-format
+msgid "&Filter by this Tag"
+msgstr "Uşbu teg böyiça &filtrlaş"
+
+#: src/basketscene.cpp:3315
+#, kde-format
+msgid "Filter by this &State"
+msgstr "Uşbu &holat böyiça filtrlaş"
+
+#: src/basketscene.cpp:3400
+#, kde-format
+msgid "Tags"
+msgstr "Teglar"
+
+#: src/basketscene.cpp:3995
+#, kde-format
+msgid "<qt>Do you really want to delete this note?</qt>"
+msgid_plural "<qt>Do you really want to delete these <b>%1</b> notes?</qt>"
+msgstr[0] "<qt>Uşbu qaydni haqiqatan ham öçirmoqçimisiz?</qt>"
+msgstr[1] "<qt>Uşbu <b>%1</b> ta qaydni haqiqatan ham öçirmoqçimisiz?</qt>"
+
+#: src/basketscene.cpp:3996
+#, kde-format
+msgid "Delete Note"
+msgid_plural "Delete Notes"
+msgstr[0] "Qaydni öçiriş"
+msgstr[1] "Qaydlarni öçiriş"
+
+#: src/basketscene.cpp:4095
+#, kde-format
+msgid "Copied note to clipboard."
+msgid_plural "Copied notes to clipboard."
+msgstr[0] "Qayd vaqtinça xotiraga nusxalandi."
+msgstr[1] "Qaydlar vaqtinça xotiraga nusxalandi."
+
+#: src/basketscene.cpp:4098
+#, kde-format
+msgid "Cut note to clipboard."
+msgid_plural "Cut notes to clipboard."
+msgstr[0] "Qayd vaqtinça xotiraga qirqib olindi."
+msgstr[1] "Qaydlar vaqtinça xotiraga qirqib olindi."
+
+#: src/basketscene.cpp:4101
+#, kde-format
+msgid "Copied note to selection."
+msgid_plural "Copied notes to selection."
+msgstr[0] "Qayd tanlovga nusxalandi."
+msgstr[1] "Qaydlar tanlovga nusxalandi."
+
+#: src/basketscene.cpp:4165 src/basketscene.cpp:4240
+#, kde-format
+msgid "Unable to open this note."
+msgstr "Uşbu qaydni oçib bölmadi."
+
+#. i18n: ectx: Menu (edit)
+#: src/basketscene.cpp:4167 src/basketui.rc:40
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#: src/basketscene.cpp:4203
+#, kde-format
+msgid "You are not authorized to open this file."
+msgstr "Bu faylni oçiş uçun ruxsatingiz yöq."
+
+#: src/basketscene.cpp:4261
+#, kde-format
+msgid "Save to File"
+msgstr "Faylga saqlaş"
+
+#: src/basketstatusbar.cpp:105
+#, kde-format
+msgid "Shows if there are changes that have not yet been saved."
+msgstr "Hali saqlanmagan özgarişlar borligini körsatadi."
+
+#: src/basketstatusbar.cpp:136
+#, kde-format
+msgid "Ctrl+drop: copy, Shift+drop: move, Shift+Ctrl+drop: link."
+msgstr "Ctrl+taşlaş: nusxa oliş, Shift+taşlaş: köçiriş, Shift+Ctrl+taşlaş: havola qiliş."
+
+#: src/basketstatusbar.cpp:159
+#, kde-format
+msgid "<p>This basket is <b>locked</b>.<br>Click to unlock it.</p>"
+msgstr "<p>Bu savat <b>qulflangan</b>.<br>Qulfdan çiqariş uçun bosing.</p>"
+
+#: src/basketstatusbar.cpp:162
+#, kde-format
+msgid "<p>This basket is <b>unlocked</b>.<br>Click to lock it.</p>"
+msgstr "<p>Bu savat <b>qulfdan çiqarilgan</b>.<br>Qulflaş uçun bosing.</p>"
+
+#. i18n: ectx: Menu (basket)
+#: src/basketui.rc:6
+#, kde-format
+msgid "&Basket"
+msgstr "&Savat"
+
+#. i18n: ectx: Menu
+#: src/basketui.rc:11 src/basketui.rc:169
+#, kde-format
+msgid "&Export"
+msgstr "&Eksport qiliş"
+
+#. i18n: ectx: Menu
+#: src/basketui.rc:16 src/basketui.rc:174
+#, kde-format
+msgid "&Sort"
+msgstr "&Saralaş"
+
+#. i18n: ectx: Menu (fileimport)
+#. i18n: ectx: Menu
+#: src/basketui.rc:28 src/basketui.rc:186 src/basketui.rc:197
+#, kde-format
+msgid "&Import"
+msgstr "&Import qiliş"
+
+#. i18n: ectx: Menu (go)
+#: src/basketui.rc:55
+#, kde-format
+msgid "&Go"
+msgstr "&Ötiş"
+
+#. i18n: ectx: Menu (note)
+#: src/basketui.rc:62
+#, kde-format
+msgid "&Note"
+msgstr "&Qayd"
+
+#. i18n: ectx: Menu (tags)
+#: src/basketui.rc:78
+#, kde-format
+msgid "&Tags"
+msgstr "&Teglar"
+
+#. i18n: ectx: Menu (insert)
+#: src/basketui.rc:81
+#, kde-format
+msgid "&Insert"
+msgstr "&Qöşiş"
+
+#. i18n: ectx: Menu (settings)
+#: src/basketui.rc:97
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: Menu (help)
+#: src/basketui.rc:108
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: src/basketui.rc:122
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: ToolBar (richTextEditToolBar)
+#: src/basketui.rc:140
+#, kde-format
+msgid "Text Formatting Toolbar"
+msgstr "Matnni formatlaş asboblar paneli"
+
+#: src/bnpview.cpp:167 src/bnpview.cpp:1214
+#, kde-format
+msgid "General"
+msgstr "Umumiy"
+
+#: src/bnpview.cpp:217
+#, kde-format
+msgid "Paste clipboard contents in current basket"
+msgstr "Vaqtinça xotira tarkibini joriy savatga qöyiş"
+
+#: src/bnpview.cpp:219
+#, kde-format
+msgid ""
+"Allows you to paste clipboard contents in the current basket without having to"
+" open the main window."
+msgstr "Asosiy oynani oçmasdan vaqtinça xotira tarkibini joriy savatga qöyiş imkonini beradi."
+
+#: src/bnpview.cpp:224
+#, kde-format
+msgid "Paste selection in current basket"
+msgstr "Tanlovni joriy savatga qöyiş"
+
+#: src/bnpview.cpp:226
+#, kde-format
+msgid ""
+"Allows you to paste clipboard selection in the current basket without having t"
+"o open the main window."
+msgstr "Asosiy oynani oçmasdan vaqtinça xotira tanlovini joriy savatga qöyiş imkonini beradi."
+
+#: src/bnpview.cpp:231
+#, kde-format
+msgid "Create a new basket"
+msgstr "Yangi savat yaratiş"
+
+#: src/bnpview.cpp:233
+#, kde-format
+msgid ""
+"Allows you to create a new basket without having to open the main window (you "
+"then can use the other global shortcuts to add a note, paste clipboard or past"
+"e selection in this new basket)."
+msgstr "Asosiy oynani oçmasdan yangi savat yaratiş imkonini beradi (söngra uşbu yangi savatga qayd qöşiş, vaqtinça xotirani yoki tanlovni qöyiş uçun boşqa global tezkor tugmalardan foydalanişingiz mumkin)."
+
+#: src/bnpview.cpp:238
+#, kde-format
+msgid "Go to previous basket"
+msgstr "Oldingi savatga ötiş"
+
+#: src/bnpview.cpp:240
+#, kde-format
+msgid ""
+"Allows you to change current basket to the previous one without having to open"
+" the main window."
+msgstr "Asosiy oynani oçmasdan joriy savatni oldingisiga özgartiriş imkonini beradi."
+
+#: src/bnpview.cpp:244
+#, kde-format
+msgid "Go to next basket"
+msgstr "Keyingi savatga ötiş"
+
+#: src/bnpview.cpp:246
+#, kde-format
+msgid ""
+"Allows you to change current basket to the next one without having to open the"
+" main window."
+msgstr "Asosiy oynani oçmasdan joriy savatni keyingisiga özgartiriş imkonini beradi."
+
+#: src/bnpview.cpp:250
+#, kde-format
+msgid "Insert text note"
+msgstr "Matnli qayd qöşiş"
+
+#: src/bnpview.cpp:252
+#, kde-format
+msgid ""
+"Add a text note to the current basket without having to open the main window."
+msgstr "Asosiy oynani oçmasdan joriy savatga matnli qayd qöşiş."
+
+#: src/bnpview.cpp:257 src/settings.cpp:587
+#, kde-format
+msgid "Insert image note"
+msgstr "Tasvirli qayd qöşiş"
+
+#: src/bnpview.cpp:259
+#, kde-format
+msgid ""
+"Add an image note to the current basket without having to open the main window"
+"."
+msgstr "Asosiy oynani oçmasdan joriy savatga tasvirli qayd qöşiş."
+
+#: src/bnpview.cpp:263 src/settings.cpp:588
+#, kde-format
+msgid "Insert link note"
+msgstr "Havolali qayd qöşiş"
+
+#: src/bnpview.cpp:265
+#, kde-format
+msgid ""
+"Add a link note to the current basket without having to open the main window."
+msgstr "Asosiy oynani oçmasdan joriy savatga havolali qayd qöşiş."
+
+#: src/bnpview.cpp:269 src/settings.cpp:591
+#, kde-format
+msgid "Insert color note"
+msgstr "Rangli qayd qöşiş"
+
+#: src/bnpview.cpp:271
+#, kde-format
+msgid ""
+"Add a color note to the current basket without having to open the main window."
+msgstr "Asosiy oynani oçmasdan joriy savatga rangli qayd qöşiş."
+
+#: src/bnpview.cpp:275
+#, kde-format
+msgid "Pick color from screen"
+msgstr "Ekrandan rang oliş"
+
+#: src/bnpview.cpp:277
+#, kde-format
+msgid ""
+"Add a color note picked from one pixel on screen to the current basket without"
+" having to open the main window."
+msgstr "Asosiy oynani oçmasdan ekrandagi bir pikseldan olingan rangli qaydni joriy savatga qöşiş."
+
+#: src/bnpview.cpp:282 src/settings.cpp:592
+#, kde-format
+msgid "Grab screen zone"
+msgstr "Ekran sohasini oliş"
+
+#: src/bnpview.cpp:284
+#, kde-format
+msgid ""
+"Grab a screen zone as an image in the current basket without having to open th"
+"e main window."
+msgstr "Asosiy oynani oçmasdan ekran sohasini joriy savatga tasvir sifatida oliş."
+
+#: src/bnpview.cpp:290
+#, kde-format
+msgid "Insert plain text note"
+msgstr "Oddiy matnli qayd qöşiş"
+
+#: src/bnpview.cpp:292
+#, kde-format
+msgid ""
+"Add a plain text note to the current basket without having to open the main wi"
+"ndow."
+msgstr "Asosiy oynani oçmasdan joriy savatga oddiy matnli qayd qöşiş."
+
+#: src/bnpview.cpp:301
+#, kde-format
+msgid "Baskets"
+msgstr "Savatlar"
+
+#: src/bnpview.cpp:346
+#, kde-format
+msgid ""
+"<h2>Basket Tree</h2>Here is the list of your baskets. You can organize your da"
+"ta by putting them in different baskets. You can group baskets by subject by c"
+"reating new baskets inside others. You can browse between them by clicking a b"
+"asket to open it, or reorganize them using drag and drop."
+msgstr "<h2>Savatlar daraxti</h2>Bu yerda savatlaringiz röyxati keltirilgan. Maʼlumotlaringizni turli savatlarga joylaştiriş orqali tartibga solişingiz mumkin. Boşqa savatlar içida yangi savatlar yaratiş orqali ularni mavzular böyiça guruhlaşingiz mumkin. Savatni oçiş uçun ustiga bosiş orqali ular örtasida harakatlanişingiz yoki sudrab taşlaş yordamida qayta tartiblaşingiz mumkin."
+
+#: src/bnpview.cpp:361 src/bnpview.cpp:367
+#, kde-format
+msgid "&Basket Archive..."
+msgstr "&Savat arxivi..."
+
+#: src/bnpview.cpp:373
+#, kde-format
+msgid "&HTML Web Page..."
+msgstr "&HTML veb-sahifa..."
+
+#: src/bnpview.cpp:379
+#, kde-format
+msgid "Text &File..."
+msgstr "Matn &fayli..."
+
+#: src/bnpview.cpp:384
+#, kde-format
+msgid "&Backup && Restore..."
+msgstr "&Zaxira nusxa && tiklaş..."
+
+#: src/bnpview.cpp:388
+#, kde-format
+msgid "&Check && Cleanup..."
+msgstr "&Tekşiriş && tozalaş..."
+
+#: src/bnpview.cpp:395
+#, kde-format
+msgid "D&elete"
+msgstr "&Öçiriş"
+
+#: src/bnpview.cpp:404
+#, kde-format
+msgid "Selects all notes"
+msgstr "Barça qaydlarni tanlaydi"
+
+#: src/bnpview.cpp:407
+#, kde-format
+msgid "U&nselect All"
+msgstr "Tanlovni &bekor qiliş"
+
+#: src/bnpview.cpp:409
+#, kde-format
+msgid "Unselects all selected notes"
+msgstr "Tanlangan barça qaydlardan tanlovni bekor qiladi"
+
+#: src/bnpview.cpp:412
+#, kde-format
+msgid "&Invert Selection"
+msgstr "Tanlovni &almaştiriş"
+
+#: src/bnpview.cpp:416
+#, kde-format
+msgid "Inverts the current selection of notes"
+msgstr "Joriy qaydlar tanlovini teskarisiga özgantiradi"
+
+#: src/bnpview.cpp:419
+#, kde-format
+msgid "&Clear Formatting"
+msgstr "Formatlaşni &tozalaş"
+
+#: src/bnpview.cpp:423
+#, kde-format
+msgctxt "Verb; not Menu"
+msgid "&Edit..."
+msgstr "&Tahrirlaş"
+
+#: src/bnpview.cpp:430
+#, kde-format
+msgid "&Open"
+msgstr "&Oçiş"
+
+#: src/bnpview.cpp:434
+#, kde-format
+msgid "Open &With..."
+msgstr "Böşqasida &oçiş..."
+
+#: src/bnpview.cpp:439
+#, kde-format
+msgid "&Save to File..."
+msgstr "Faylga &saqlaş..."
+
+#: src/bnpview.cpp:443
+#, kde-format
+msgid "&Group"
+msgstr "&Guruhlaş"
+
+#: src/bnpview.cpp:449
+#, kde-format
+msgid "U&ngroup"
+msgstr "Guruhdan &çiqariş"
+
+#: src/bnpview.cpp:455
+#, kde-format
+msgid "Move on &Top"
+msgstr "&Yuqoriga köçiriş"
+
+#: src/bnpview.cpp:461
+#, kde-format
+msgid "Move &Up"
+msgstr "&Yuqoriga"
+
+#: src/bnpview.cpp:467
+#, kde-format
+msgid "Move &Down"
+msgstr "&Pastga"
+
+#: src/bnpview.cpp:473
+#, kde-format
+msgid "Move on &Bottom"
+msgstr "&Pastga köçiriş"
+
+#: src/bnpview.cpp:484
+#, kde-format
+msgid "Plai&n Text"
+msgstr "Oddiy &matn"
+
+#: src/bnpview.cpp:491
+#, kde-format
+msgid "&Text"
+msgstr "&Matn"
+
+#: src/bnpview.cpp:497
+#, kde-format
+msgid "&Link"
+msgstr "&Havola"
+
+#: src/bnpview.cpp:503
+#, kde-format
+msgid "Cross &Reference"
+msgstr "Kesişuvçi &havola"
+
+#: src/bnpview.cpp:508
+#, kde-format
+msgid "&Image"
+msgstr "&Tasvir"
+
+#: src/bnpview.cpp:513
+#, kde-format
+msgid "&Color"
+msgstr "&Rang"
+
+#: src/bnpview.cpp:518
+#, kde-format
+msgid "L&auncher"
+msgstr "&Işga tuşirgiç"
+
+#: src/bnpview.cpp:523
+#, kde-format
+msgid "Import Launcher for &desktop application..."
+msgstr "&Iş stoli dasturi uçun işga tuşirgiçni import qiliş..."
+
+#: src/bnpview.cpp:528
+#, kde-format
+msgid "Im&port Icon..."
+msgstr "Belgini &import qiliş..."
+
+#: src/bnpview.cpp:533 src/noteedit.cpp:546
+#, kde-format
+msgid "Load From &File..."
+msgstr "&Fayldan yuklaş..."
+
+#: src/bnpview.cpp:569
+#, kde-format
+msgid "C&olor from Screen"
+msgstr "Ekrandan &rang"
+
+#: src/bnpview.cpp:574
+#, kde-format
+msgid "Grab Screen &Zone"
+msgstr "Ekran &sohasini oliş"
+
+#: src/bnpview.cpp:595
+#, kde-format
+msgid "&New Basket..."
+msgstr "&Yangi savat..."
+
+#: src/bnpview.cpp:601
+#, kde-format
+msgid "New &Sub-Basket..."
+msgstr "Yangi &ostki savat..."
+
+#: src/bnpview.cpp:606
+#, kde-format
+msgid "New Si&bling Basket..."
+msgstr "Yangi &yondoş savat..."
+
+#: src/bnpview.cpp:609
+#, kde-format
+msgid "&New"
+msgstr "&Yangi"
+
+#: src/bnpview.cpp:619
+#, kde-format
+msgid "&Properties..."
+msgstr "&Xossalar..."
+
+#: src/bnpview.cpp:625
+#, kde-format
+msgid "Sort Children Ascending"
+msgstr "Bolalarni ösiş tartibida saralaş"
+
+#: src/bnpview.cpp:630
+#, kde-format
+msgid "Sort Children Descending"
+msgstr "Bolalarni kamayiş tartibida saralaş"
+
+#: src/bnpview.cpp:635
+#, kde-format
+msgid "Sort Siblings Ascending"
+msgstr "Yondoşlarni ösiş tartibida saralaş"
+
+#: src/bnpview.cpp:640
+#, kde-format
+msgid "Sort Siblings Descending"
+msgstr "Yondoşlarni kamayiş tartibida saralaş"
+
+#: src/bnpview.cpp:645
+#, kde-format
+msgctxt "Remove Basket"
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#: src/bnpview.cpp:652
+#, kde-format
+msgctxt "Password protection"
+msgid "Pass&word..."
+msgstr "&Parol..."
+
+#: src/bnpview.cpp:657
+#, kde-format
+msgctxt "Lock Basket"
+msgid "&Lock"
+msgstr "&Qulflaş"
+
+#: src/bnpview.cpp:671
+#, kde-format
+msgid "&Filter"
+msgstr "&Filtr"
+
+#: src/bnpview.cpp:683
+#, kde-format
+msgid "&Search All"
+msgstr "Barçasidan &qidiriş"
+
+#: src/bnpview.cpp:691
+#, kde-format
+msgid "&Reset Filter"
+msgstr "Filtrni &tiklaş"
+
+#: src/bnpview.cpp:699
+#, kde-format
+msgid "&Previous Basket"
+msgstr "&Oldingi savat"
+
+#: src/bnpview.cpp:705
+#, kde-format
+msgid "&Next Basket"
+msgstr "&Keyingi savat"
+
+#: src/bnpview.cpp:711
+#, kde-format
+msgid "&Fold Basket"
+msgstr "Savatni &yiğiş"
+
+#: src/bnpview.cpp:717
+#, kde-format
+msgid "&Expand Basket"
+msgstr "Savatni &yoyiş"
+
+#: src/bnpview.cpp:725
+#, kde-format
+msgid "Convert text notes to rich text notes"
+msgstr "Matnli qaydlarni boyitilgan matnli qaydlarga aylantiriş"
+
+#: src/bnpview.cpp:734
+#, kde-format
+msgid "&Welcome Baskets"
+msgstr "&Xuş kelibsiz savatlari"
+
+#: src/bnpview.cpp:999
+#, kde-format
+msgid "Plain Text Notes Conversion"
+msgstr "Oddiy matnli qaydlarni aylantiriş"
+
+#: src/bnpview.cpp:1000
+#, kde-format
+msgid "Converting plain text notes to rich text ones..."
+msgstr "Oddiy matnli qaydlar boyitilgan matnli qaydlarga aylantirilmoqda..."
+
+#: src/bnpview.cpp:1574
+#, kde-format
+msgid "Locked"
+msgstr "Qulflangan"
+
+#: src/bnpview.cpp:1578
+#, kde-format
+msgid "No notes"
+msgstr "Qaydlar yöq"
+
+#: src/bnpview.cpp:1580
+#, kde-format
+msgid "%1 note"
+msgid_plural "%1 notes"
+msgstr[0] "%1 ta qayd"
+msgstr[1] "%1 ta qayd"
+
+#: src/bnpview.cpp:1581
+#, kde-format
+msgid "%1 selected"
+msgid_plural "%1 selected"
+msgstr[0] "%1 ta tanlandi"
+msgstr[1] "%1 ta tanlandi"
+
+#: src/bnpview.cpp:1582
+#, kde-format
+msgid "all matches"
+msgstr "barça mosliklar"
+
+#: src/bnpview.cpp:1582
+#, kde-format
+msgid "no filter"
+msgstr "filtr yöq"
+
+#: src/bnpview.cpp:1584
+#, kde-format
+msgid "%1 match"
+msgid_plural "%1 matches"
+msgstr[0] "%1 ta moslik"
+msgstr[1] "%1 ta moslik"
+
+#: src/bnpview.cpp:1585
+#, kde-format
+msgctxt "e.g. '18 notes, 10 matches, 5 selected'"
+msgid "%1, %2, %3"
+msgstr "%1, %2, %3"
+
+#: src/bnpview.cpp:1718
+#, kde-format
+msgid "The plain text notes have been converted to rich text."
+msgstr "Oddiy matnli qaydlar boyitilgan matnga aylantirildi."
+
+#: src/bnpview.cpp:1718 src/bnpview.cpp:1720
+#, kde-format
+msgid "Conversion Finished"
+msgstr "Aylantiriş yakunlandi"
+
+#: src/bnpview.cpp:1720
+#, kde-format
+msgid "There are no plain text notes to convert."
+msgstr "Aylantiriş uçun oddiy matnli qaydlar yöq."
+
+#: src/bnpview.cpp:1737
+#, kde-format
+msgid ""
+"<p><b>The file basketui.rc seems to not exist or is too old.<br>%1 cannot run "
+"without it and will stop.</b></p><p>Please check your installation of %2.</p><"
+"p>If you do not have administrator access to install the application system wi"
+"de, you can copy the file basketui.rc from the installation archive to the fol"
+"der <a href='file://%3'>%4</a>.</p><p>As last resort, if you are sure the appl"
+"ication is correctly installed but you had a preview version of it, try to rem"
+"ove the file %5basketui.rc</p>"
+msgstr "<p><b>basketui.rc fayli mavjud emasga yoki juda eski bölganiga öxşaydi.<br>%1 usiz işlay olmaydi va töxtaydi.</b></p><p>Iltimos, %2 örnatilişini tekşiring.</p><p>Agar dasturni tizim miqyosida örnatiş uçun administrator huquqiga ega bölmasangiz, örnatiş arxividan basketui.rc faylini <a href='file://%3'>%4</a> jildiga nusxalaşingiz mumkin.</p><p>Oxirgi çora sifatida, agar dastur töğri örnatilganiga işonçingiz komil bölsa, lekin uning oldindan köriş versiyasi bölgan bölsa, %5basketui.rc faylini öçirişga harakat qiling</p>"
+
+#: src/bnpview.cpp:1751
+#, kde-format
+msgid "Resource not Found"
+msgstr "Resurs topilmadi"
+
+#: src/bnpview.cpp:1780
+#, kde-format
+msgid "Cannot add note."
+msgstr "Qayd qöşib bölmadi."
+
+#: src/bnpview.cpp:1896
+#, kde-format
+msgid ""
+"<qt>Do you really want to remove the basket <b>%1</b> and its contents?</qt>"
+msgstr "<qt><b>%1</b> savatini va uning tarkibini haqiqatan ham olib taşlamoqçimisiz?</qt>"
+
+#: src/bnpview.cpp:1897
+#, kde-format
+msgid "Remove Basket"
+msgstr "Savatni olib taşlaş"
+
+#: src/bnpview.cpp:1898
+#, kde-format
+msgid "&Remove Basket"
+msgstr "Savatni &olib taşlaş"
+
+#: src/bnpview.cpp:1908
+#, kde-format
+msgid ""
+"<qt><b>%1</b> has the following children baskets.<br>Do you want to remove the"
+"m too?</qt>"
+msgstr "<qt><b>%1</b> quyidagi ostki savatlarga ega.<br>Ularni ham olib taşlamoqçimisiz?</qt>"
+
+#: src/bnpview.cpp:1910
+#, kde-format
+msgid "Remove Children Baskets"
+msgstr "Ostki savatlarni olib taşlaş"
+
+#: src/bnpview.cpp:1911
+#, kde-format
+msgid "&Remove Children Baskets"
+msgstr "Ostki savatlarni &olib taşlaş"
+
+#: src/bnpview.cpp:1981 src/bnpview.cpp:2028
+#, kde-format
+msgid "Basket Archives"
+msgstr "Savat arxivlari"
+
+#: src/bnpview.cpp:1991 src/htmlexporter.cpp:68
+#, kde-format
+msgid "The file <b>%1</b> already exists. Do you really want to overwrite it?"
+msgstr "<b>%1</b> fayli allaqaçon mavjud. Haqiqatan ham uning ustiga yozmoqçimisiz?"
+
+#: src/bnpview.cpp:1992 src/htmlexporter.cpp:69
+#, kde-format
+msgid "Overwrite File?"
+msgstr "Fayl ustiga yozilsinmi?"
+
+#: src/bnpview.cpp:2402
+#, kde-format
+msgid "&Assign new Tag..."
+msgstr "Yangi &teg biriktiriş..."
+
+#: src/bnpview.cpp:2407
+#, kde-format
+msgid "&Remove All"
+msgstr "Barçasini &olib taşlaş"
+
+#: src/common.cpp:58
+#, kde-format
+msgid "Please enter the password for the following private key:"
+msgstr "Iltimos, quyidagi şaxsiy kalit uçun parolni kiriting:"
+
+#: src/common.cpp:60
+#, kde-format
+msgid "Please enter the password for the basket <b>%1</b>:"
+msgstr "Iltimos, <b>%1</b> savati uçun parolni kiriting:"
+
+#: src/common.cpp:96
+#, kde-format
+msgid "Please assign a password to the basket <b>%1</b>:"
+msgstr "Iltimos, <b>%1</b> savatiga parol biriktiring:"
+
+#: src/common.cpp:146
+#, kde-format
+msgid "Error while saving: "
+msgstr "Saqlaşda xatolik: "
+
+#: src/debugwindow.cpp:25
+#, kde-format
+msgid "Debug Window"
+msgstr "Nosozliklarni tuzatiş oynasi"
+
+#: src/filter.cpp:41
+#, kde-format
+msgid "Reset Filter"
+msgstr "Filtrni tiklaş"
+
+#: src/filter.cpp:46
+#, kde-format
+msgid "&Filter: "
+msgstr "&Filtr: "
+
+#: src/filter.cpp:50
+#, kde-format
+msgid "T&ag: "
+msgstr "&Teg: "
+
+#: src/filter.cpp:54
+#, kde-format
+msgid "Filter All Baskets"
+msgstr "Barça savatlarni filtrlaş"
+
+#: src/filter.cpp:131
+#, kde-format
+msgid "(Not tagged)"
+msgstr "(Teglanmagan)"
+
+#: src/filter.cpp:132
+#, kde-format
+msgid "(Tagged)"
+msgstr "(Teglangan)"
+
+#: src/formatimporter.cpp:108
+#, kde-format
+msgid ""
+"<p>Folder mirroring is not possible anymore (see <a href='https://basket-notep"
+"ads.github.io'>basket-notepads.github.io</a> for more information).</p><p>The "
+"folder <b>%1</b> has been copied for the basket needs. You can either delete t"
+"his folder or delete the basket, or use both. But remember that modifying one "
+"will not modify the other anymore as they are now separate entities.</p>"
+msgstr "<p>Jildni aks ettiriş endi imkonsiz (köproq maʼlumot uçun <a href='https://basket-notepads.github.io'>basket-notepads.github.io</a> ga qarang).</p><p><b>%1</b> jildi savat ehtiyojlari uçun nusxalandi. Siz uşbu jildni öçirişingiz, savatni öçirişingiz yoki ikkalasidan ham foydalanişingiz mumkin. Ammo unutmangki, birini özgantiriş endi ikkinçisini özgantirmaydi, çunki ular endi alohida obyektlardir.</p>"
+
+#: src/formatimporter.cpp:114
+#, kde-format
+msgid "Folder Mirror Import"
+msgstr "Jild aksini import qiliş"
+
+#: src/history.cpp:18
+#, kde-format
+msgid "Set current basket to %1"
+msgstr "Joriy savatni %1 ga sozlaş"
+
+#: src/htmlexporter.cpp:55
+#, kde-format
+msgid "HTML Documents"
+msgstr "HTML hujjatlar"
+
+#: src/htmlexporter.cpp:59 src/htmlexporter.cpp:81
+#, kde-format
+msgid "Export to HTML"
+msgstr "HTML ga eksport qiliş"
+
+#: src/htmlexporter.cpp:82
+#, kde-format
+msgid "Exporting to HTML. Please wait..."
+msgstr "HTML ga eksport qilinmoqda. Iltimos, kuting..."
+
+#: src/htmlexporter.cpp:117 src/htmlexporter.cpp:153 src/htmlexporter.cpp:163
+#, kde-format
+msgctxt "HTML export folder (files)"
+msgid "%1_files"
+msgstr "%1_fayllar"
+
+#: src/htmlexporter.cpp:123 src/htmlexporter.cpp:168
+#, kde-format
+msgctxt "HTML export folder (icons)"
+msgid "icons"
+msgstr "belgilar"
+
+#: src/htmlexporter.cpp:124 src/htmlexporter.cpp:170
+#, kde-format
+msgctxt "HTML export folder (images)"
+msgid "images"
+msgstr "tasvirlar"
+
+#: src/htmlexporter.cpp:125 src/htmlexporter.cpp:166
+#, kde-format
+msgctxt "HTML export folder (baskets)"
+msgid "baskets"
+msgstr "savatlar"
+
+#: src/htmlexporter.cpp:158 src/htmlexporter.cpp:164 src/htmlexporter.cpp:165
+#, kde-format
+msgctxt "HTML export folder (data)"
+msgid "data"
+msgstr "maʼlumotlar"
+
+#: src/htmlexporter.cpp:405
+#, kde-format
+msgid ""
+"Made with <a href=\"%1\">%2</a> %3, a tool to take notes and keep information "
+"at hand."
+msgstr "Qaydlar oliş va maʼlumotlarni qöl ostida saqlaş vositasi — <a href=\"%1\">%2</a> %3 yordamida yaratilgan."
+
+#: src/kcolorcombo2.cpp:111 src/kcolorcombo2.cpp:615 src/tagsedit.cpp:357
+#: src/variouswidgets.cpp:394
+#, kde-format
+msgid "(Default)"
+msgstr "(Andoza)"
+
+#: src/kcolorcombo2.cpp:123
+#, kde-format
+msgid "Other..."
+msgstr "Boşqa..."
+
+#. i18n("(Default)")).height() + 2
+#. TODO: isDefaultColorSelected()
+#. index=
+#. index=
+#: src/kcolorcombo2.cpp:639
+#, kde-format
+msgid "R:%1, G:%2, B:%3"
+msgstr "R:%1, G:%2, B:%3"
+
+#: src/kcolorcombo2.cpp:639
+#, kde-format
+msgctxt "color"
+msgid "(Default)"
+msgstr "(Andoza)"
+
+#: src/kgpgme.cpp:47
+#, kde-format
+msgid "Private Key List"
+msgstr "Şaxsiy kalitlar röyxati"
+
+#: src/kgpgme.cpp:65
+#, kde-format
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: src/kgpgme.cpp:65
+#, kde-format
+msgid "ID"
+msgstr "ID"
+
+#: src/kgpgme.cpp:69
+#, kde-format
+msgid "Choose a secret key:"
+msgstr "Maxfiy kalitni tanlang:"
+
+#: src/kgpgme.cpp:258
+#, kde-format
+msgid "Key listing unexpectedly truncated."
+msgstr "Kalitlar röyxati kutilmaganda kesilib qoldi."
+
+#: src/kgpgme.cpp:292
+#, kde-format
+msgid "That public key is not meant for encryption"
+msgstr "Uşbu ommaviy kalit şifrlaş uçun möljallanmagan"
+
+#: src/kgpgme.cpp:336
+#, kde-format
+msgid "Unsupported algorithm"
+msgstr "Qöllab-quvvatlanmaydigan algoritm"
+
+#: src/kgpgme.cpp:428
+#, kde-format
+msgid "Wrong password."
+msgstr "Parol notöğri."
+
+#: src/kgpgme.cpp:443
+#, kde-format
+msgid "Please enter a new password:"
+msgstr "Iltimos, yangi parolni kiriting:"
+
+#: src/linklabel.cpp:605
+#, kde-format
+msgid "I&talic"
+msgstr "&Qiyşiq"
+
+#: src/linklabel.cpp:608
+#, kde-format
+msgid "&Bold"
+msgstr "&Qalin"
+
+#: src/linklabel.cpp:616
+#, kde-format
+msgid "Always"
+msgstr "Har doim"
+
+#: src/linklabel.cpp:617
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: src/linklabel.cpp:618
+#, kde-format
+msgid "On mouse hovering"
+msgstr "Siçqonça ustiga kelganda"
+
+#: src/linklabel.cpp:619
+#, kde-format
+msgid "When mouse is outside"
+msgstr "Siçqonça taşqarida bölganida"
+
+#: src/linklabel.cpp:621
+#, kde-format
+msgid "&Underline:"
+msgstr "&Ostki çiziq:"
+
+#: src/linklabel.cpp:628
+#, kde-format
+msgid "Colo&r:"
+msgstr "&Rang:"
+
+#: src/linklabel.cpp:635
+#, kde-format
+msgid "&Mouse hover color:"
+msgstr "&Siçqonça ustiga kelgandagi rang:"
+
+#: src/linklabel.cpp:644
+#, kde-format
+msgid "&Icon size:"
+msgstr "&Belgi ölçami:"
+
+#: src/linklabel.cpp:650
+#, kde-format
+msgid "None"
+msgstr "Heç qanday"
+
+#: src/linklabel.cpp:651
+#, kde-format
+msgid "Icon size"
+msgstr "Nişonça ölçami"
+
+#: src/linklabel.cpp:652
+#, kde-format
+msgid "Twice the icon size"
+msgstr "Belgi ölçamidan ikki baravar"
+
+#: src/linklabel.cpp:653
+#, kde-format
+msgid "Three times the icon size"
+msgstr "Belgi ölçamidan uç baravar"
+
+#: src/linklabel.cpp:655
+#, kde-format
+msgid "&Preview:"
+msgstr "&Oldindan köriş:"
+
+#: src/linklabel.cpp:658
+#, kde-format
+msgid "You disabled preview but still see images?"
+msgstr "Oldindan körişni öçirib qöydingiz, lekin baribir tasvirlarni köryapsizmi?"
+
+#: src/linklabel.cpp:659
+#, kde-format
+msgid ""
+"<p>This is normal because there are several type of notes.<br>This setting onl"
+"y applies to file and local link notes.<br>The images you see are image notes,"
+" not file notes.<br>File notes are generic documents, whereas image notes are "
+"pictures you can draw in.</p><p>When dropping files to baskets, %1 detects the"
+"ir type and shows you the content of the files.<br>For instance, when dropping"
+" image or text files, image and text notes are created for them.<br>For type o"
+"f files %2 does not understand, they are shown as generic file notes with just"
+" an icon or file preview and a filename.</p><p>If you do not want the applicat"
+"ion to create notes depending on the content of the files you drop, go to the "
+"\"General\" page and uncheck \"Image or animation\" in the \"View Content of A"
+"dded Files for the Following Types\" group.</p>"
+msgstr "<p>Bu oddiy hol, çunki qaydlarni bir neçta turlari mavjud.<br>Uşbu sozlama faqat fayl va mahalliy havola qaydlariga tegişli.<br>Siz köradigan tasvirlar fayl qaydlari emas, balki tasvir qaydlaridir.<br>Fayl qaydlari umumiy hujjatlardir, tasvir qaydlari esa içida çiziş mumkin bölgan rasmlardir.</p><p>Savatlarga fayllarni taşlaganingizda, %1 ularning turini aniqlaydi va sizga fayllar tarkibini körsatadi.<br>Masalan, tasvir yoki matn fayllarini taşlaganingizda, ular uçun tasvir va matn qaydlari yaratiladi.<br>%2 tuşunmaydigan fayl turlari uçun ular faqat belgi yoki faylni oldindan köriş va fayl nomi bilan umumiy fayl qaydlari sifatida körsatiladi.</p><p>Agar dastur taşlagan fayllaringiz tarkibiga qarab qaydlar yaratişini istamasangiz, «Umumiy» sahifasiga öting va «Quyidagi turlar uçun qöşilgan fayllar tarkibini köriş» guruhidagi «Tasvir yoki animatsiya» belgisini olib taşlang.</p>"
+
+#: src/linklabel.cpp:676
+#, kde-format
+msgid "Example"
+msgstr "Misol"
+
+#: src/main.cpp:36
+#, kde-format
+msgid "Show the debug window"
+msgstr "Nosozliklarni tuzatiş oynasini körsatiş"
+
+#: src/main.cpp:38
+#, kde-format
+msgid "Custom folder to load and save baskets and other application data."
+msgstr "Savatlar va boşqa dastur maʼlumotlarini yuklaş va saqlaş uçun maxsus jild."
+
+#: src/main.cpp:39
+#, kde-format
+msgctxt "Command line help: --data-folder <FOLDER>"
+msgid "folder"
+msgstr "jild"
+
+#: src/main.cpp:41
+#, kde-format
+msgid "Automatically hide the main window in the system tray on startup."
+msgstr "Işga tuşganda asosiy oynani tizim patnisida avtomatik yaşiriş."
+
+#: src/main.cpp:43
+#, kde-format
+msgid "Open a basket archive or template."
+msgstr "Savat arxivi yoki andozasini oçiş."
+
+#: src/mainwindow.cpp:75
+#, kde-format
+msgid "Minimize"
+msgstr "Qayiriş"
+
+#: src/mainwindow.cpp:255
+#, kde-format
+msgid "<p>Do you really want to quit %1?</p>"
+msgstr "<p>Haqiqatan ham %1 dan çiqmoqçimisiz?</p>"
+
+#: src/mainwindow.cpp:259
+#, kde-format
+msgid "Quit Confirm"
+msgstr "Çiqişni tasdiqlaş"
+
+#: src/newbasketdialog.cpp:89
+#, kde-format
+msgid "New Basket"
+msgstr "Yangi savat"
+
+#: src/newbasketdialog.cpp:123
+#, kde-format
+msgid "Background color"
+msgstr "Fon rangi"
+
+#: src/newbasketdialog.cpp:131
+#, kde-format
+msgid "&Manage Templates..."
+msgstr "&Andozalarni boşqariş..."
+
+#: src/newbasketdialog.cpp:168
+#, kde-format
+msgid "One column"
+msgstr "Bir ustun"
+
+#: src/newbasketdialog.cpp:178
+#, kde-format
+msgid "Two columns"
+msgstr "Ikki ustun"
+
+#: src/newbasketdialog.cpp:189
+#, kde-format
+msgid "Three columns"
+msgstr "Uç ustun"
+
+#: src/newbasketdialog.cpp:200
+#, kde-format
+msgid "Free-form"
+msgstr "Erkin şakl"
+
+#: src/newbasketdialog.cpp:210
+#, kde-format
+msgid "&Template:"
+msgstr "&Andoza:"
+
+#: src/newbasketdialog.cpp:220
+#, kde-format
+msgid "(Baskets)"
+msgstr "(Savatlar)"
+
+#: src/newbasketdialog.cpp:222
+#, kde-format
+msgid "C&reate in:"
+msgstr "&Qayerda yaratiş:"
+
+#: src/newbasketdialog.cpp:224
+#, kde-format
+msgid "How is it useful?"
+msgstr "Bu qanday foydali?"
+
+#: src/newbasketdialog.cpp:225
+#, kde-format
+msgid ""
+"<p>Creating baskets inside of other baskets to form a hierarchy allows you to "
+"be more organized by eg.:</p><ul><li>Grouping baskets by themes or topics;</li"
+"><li>Grouping baskets in folders for different projects;</li><li>Making sectio"
+"ns with sub-baskets representing chapters or pages;</li><li>Making a group of "
+"baskets to export together (to eg. email them to people).</li></ul>"
+msgstr "<p>Ierarxiya hosil qiliş uçun boşqa savatlar içida savatlar yaratiş sizga tartibliroq böliş imkonini beradi, masalan:</p><ul><li>Savatlarni mavzular böyiça guruhlaş;</li><li>Turli loyihalar uçun savatlarni jildlarda guruhlaş;</li><li>Boblar yoki sahifalarni ifodalovçi ostki savatlar bilan bölimlar yaratiş;</li><li>Birgalikda eksport qiliş uçun savatlar guruhini yaratiş (masalan, ularni odamlarga elektron poçta orqali yuboriş uçun).</li></ul>"
+
+#: src/notecontent.cpp:98
+#, kde-format
+msgid "Group"
+msgstr "Guruh"
+
+#: src/notecontent.cpp:100
+#, kde-format
+msgid "Plain Text"
+msgstr "Oddiy matn"
+
+#: src/notecontent.cpp:102
+#, kde-format
+msgid "Text"
+msgstr "Matn"
+
+#: src/notecontent.cpp:104
+#, kde-format
+msgid "Image"
+msgstr "Rasm"
+
+#: src/notecontent.cpp:106
+#, kde-format
+msgid "Animation"
+msgstr "Animatsiya"
+
+#: src/notecontent.cpp:108
+#, kde-format
+msgid "Sound"
+msgstr "Tovuş"
+
+#: src/notecontent.cpp:110
+#, kde-format
+msgid "File"
+msgstr "Fayl"
+
+#: src/notecontent.cpp:112
+#, kde-format
+msgid "Link"
+msgstr "Havola"
+
+#: src/notecontent.cpp:114
+#, kde-format
+msgid "Cross Reference"
+msgstr "Kesişuvçi havola"
+
+#: src/notecontent.cpp:116
+#, kde-format
+msgid "Launcher"
+msgstr "Işga tuşirgiç"
+
+#: src/notecontent.cpp:118 src/noteedit.cpp:1092
+#, kde-format
+msgid "Color"
+msgstr "Rang"
+
+#: src/notecontent.cpp:120 src/notecontent.cpp:122
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: src/notecontent.cpp:599
+#, kde-format
+msgid "Edit this plain text"
+msgstr "Uşbu oddiy matnni tahrirlaş"
+
+#: src/notecontent.cpp:603
+#, kde-format
+msgid "Edit this text"
+msgstr "Uşbu matnni tahrirlaş"
+
+#: src/notecontent.cpp:607
+#, kde-format
+msgid "Edit this image"
+msgstr "Uşbu tasvirni tahrirlaş"
+
+#: src/notecontent.cpp:611
+#, kde-format
+msgid "Edit this animation"
+msgstr "Uşbu animatsiyani tahrirlaş"
+
+#: src/notecontent.cpp:615
+#, kde-format
+msgid "Edit the file name of this sound"
+msgstr "Uşbu tovuş fayl nomini tahrirlaş"
+
+#: src/notecontent.cpp:619
+#, kde-format
+msgid "Edit the name of this file"
+msgstr "Uşbu fayl nomini tahrirlaş"
+
+#: src/notecontent.cpp:623
+#, kde-format
+msgid "Edit this link"
+msgstr "Uşbu havolani tahrirlaş"
+
+#: src/notecontent.cpp:627
+#, kde-format
+msgid "Edit this cross reference"
+msgstr "Uşbu kesişuvçi havolani tahrirlaş"
+
+#: src/notecontent.cpp:631
+#, kde-format
+msgid "Edit this launcher"
+msgstr "Uşbu işga tuşirgiçni tahrirlaş"
+
+#: src/notecontent.cpp:635
+#, kde-format
+msgid "Edit this color"
+msgstr "Uşbu rangni tahrirlaş"
+
+#: src/notecontent.cpp:639
+#, kde-format
+msgid "Edit this unknown object"
+msgstr "Uşbu nomaʼlum obyektni tahrirlaş"
+
+#: src/notecontent.cpp:1001
+#, kde-format
+msgid "Opening plain text..."
+msgstr "Oddiy matn oçilmoqda..."
+
+#: src/notecontent.cpp:1003
+#, kde-format
+msgid "Opening plain texts..."
+msgstr "Oddiy matnlar oçilmoqda..."
+
+#: src/notecontent.cpp:1005
+#, kde-format
+msgid "Opening plain text with..."
+msgstr "Oddiy matn boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1007
+#, kde-format
+msgid "Opening plain texts with..."
+msgstr "Oddiy matnlar boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1009
+#, kde-format
+msgid "Open plain text with:"
+msgstr "Oddiy matnni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1011
+#, kde-format
+msgid "Open plain texts with:"
+msgstr "Oddiy matnlarni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1122
+#, kde-format
+msgid "Opening text..."
+msgstr "Matn oçilmoqda..."
+
+#: src/notecontent.cpp:1124
+#, kde-format
+msgid "Opening texts..."
+msgstr "Matnlar oçilmoqda..."
+
+#: src/notecontent.cpp:1126
+#, kde-format
+msgid "Opening text with..."
+msgstr "Matn boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1128
+#, kde-format
+msgid "Opening texts with..."
+msgstr "Matnlar boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1130
+#, kde-format
+msgid "Open text with:"
+msgstr "Matnni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1132
+#, kde-format
+msgid "Open texts with:"
+msgstr "Matnlarni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1255 src/notecontent.cpp:1473
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: src/notecontent.cpp:1255 src/variouswidgets.cpp:216
+#, kde-format
+msgid "%1 by %2 pixels"
+msgstr "%1 × %2 piksel"
+
+#: src/notecontent.cpp:1262
+#, kde-format
+msgid "Opening image..."
+msgstr "Tasvir oçilmoqda..."
+
+#: src/notecontent.cpp:1264
+#, kde-format
+msgid "Opening images..."
+msgstr "Tasvirlar oçilmoqda..."
+
+#: src/notecontent.cpp:1266
+#, kde-format
+msgid "Opening image with..."
+msgstr "Tasvir boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1268
+#, kde-format
+msgid "Opening images with..."
+msgstr "Tasvirlar boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1270
+#, kde-format
+msgid "Open image with:"
+msgstr "Tasvirni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1272
+#, kde-format
+msgid "Open images with:"
+msgstr "Tasvirlarni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1297
+#, kde-format
+msgid "Click for full size view"
+msgstr "Töliq ölçamda köriş uçun bosing"
+
+#: src/notecontent.cpp:1384
+#, kde-format
+msgid "Opening animation..."
+msgstr "Animatsiya oçilmoqda..."
+
+#: src/notecontent.cpp:1386
+#, kde-format
+msgid "Opening animations..."
+msgstr "Animatsiyalar oçilmoqda..."
+
+#: src/notecontent.cpp:1388
+#, kde-format
+msgid "Opening animation with..."
+msgstr "Animatsiya boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1390
+#, kde-format
+msgid "Opening animations with..."
+msgstr "Animatsiyalar boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1392
+#, kde-format
+msgid "Open animation with:"
+msgstr "Animatsiyani şu bilan oçiş:"
+
+#: src/notecontent.cpp:1394
+#, kde-format
+msgid "Open animations with:"
+msgstr "Animatsiyalarni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1478
+#, kde-format
+msgid "Type"
+msgstr "Turi"
+
+#: src/notecontent.cpp:1524
+#, kde-format
+msgid "Open this file"
+msgstr "Uşbu faylni oçiş"
+
+#: src/notecontent.cpp:1543
+#, kde-format
+msgid "Opening file..."
+msgstr "Fayl oçilmoqda..."
+
+#: src/notecontent.cpp:1545
+#, kde-format
+msgid "Opening files..."
+msgstr "Fayllar oçilmoqda..."
+
+#: src/notecontent.cpp:1547
+#, kde-format
+msgid "Opening file with..."
+msgstr "Fayl boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1549
+#, kde-format
+msgid "Opening files with..."
+msgstr "Fayllar boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1551
+#, kde-format
+msgid "Open file with:"
+msgstr "Faylni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1553
+#, kde-format
+msgid "Open files with:"
+msgstr "Fayllarni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1654
+#, kde-format
+msgid "Open this sound"
+msgstr "Uşbu tovuşni oçiş"
+
+#: src/notecontent.cpp:1680
+#, kde-format
+msgid "Opening sound..."
+msgstr "Tovuş oçilmoqda..."
+
+#: src/notecontent.cpp:1682
+#, kde-format
+msgid "Opening sounds..."
+msgstr "Tovuşlar oçilmoqda..."
+
+#: src/notecontent.cpp:1684
+#, kde-format
+msgid "Opening sound with..."
+msgstr "Tovuş boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1686
+#, kde-format
+msgid "Opening sounds with..."
+msgstr "Tovuşlar boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1688
+#, kde-format
+msgid "Open sound with:"
+msgstr "Tovuşni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1690
+#, kde-format
+msgid "Open sounds with:"
+msgstr "Tovuşlarni şu bilan oçiş:"
+
+#: src/notecontent.cpp:1753 src/notecontent.cpp:2026
+#, kde-format
+msgid "Target"
+msgstr "Maqsad"
+
+#: src/notecontent.cpp:1775 src/notecontent.cpp:2048
+#, kde-format
+msgid "Open this link"
+msgstr "Uşbu havolani oçiş"
+
+#: src/notecontent.cpp:1801
+#, kde-format
+msgid "Link have no URL to open."
+msgstr "Havolada oçiş uçun URL yöq."
+
+#: src/notecontent.cpp:1805
+#, kde-format
+msgid "Opening link target..."
+msgstr "Havola manzili oçilmoqda..."
+
+#: src/notecontent.cpp:1807
+#, kde-format
+msgid "Opening link targets..."
+msgstr "Havola manzillari oçilmoqda..."
+
+#: src/notecontent.cpp:1809
+#, kde-format
+msgid "Opening link target with..."
+msgstr "Havola manzili boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1811
+#, kde-format
+msgid "Opening link targets with..."
+msgstr "Havola manzillari boşqa dasturda oçilmoqda..."
+
+#: src/notecontent.cpp:1813
+#, kde-format
+msgid "Open link target with:"
+msgstr "Havola manzilini şu bilan oçiş:"
+
+#: src/notecontent.cpp:1815
+#, kde-format
+msgid "Open link targets with:"
+msgstr "Havola manzillarini şu bilan oçiş:"
+
+#: src/notecontent.cpp:2061
+#, kde-format
+msgid "Link to %1"
+msgstr "%1 ga havola"
+
+#: src/notecontent.cpp:2074
+#, kde-format
+msgid "Link has no basket to open."
+msgstr "Havolada oçiş uçun savat yöq."
+
+#: src/notecontent.cpp:2078
+#, kde-format
+msgid "Opening basket..."
+msgstr "Savat oçilmoqda..."
+
+#: src/notecontent.cpp:2183
+#, kde-format
+msgid "%1 <i>(run in terminal)</i>"
+msgstr "%1 <i>(terminalda işga tuşiriş)</i>"
+
+#: src/notecontent.cpp:2186
+#, kde-format
+msgid "Comment"
+msgstr "Izoh"
+
+#: src/notecontent.cpp:2188
+#, kde-format
+msgid "Command"
+msgstr "Buyruq"
+
+#: src/notecontent.cpp:2212
+#, kde-format
+msgid "Launch this application"
+msgstr "Uşbu dasturni işga tuşiriş"
+
+#: src/notecontent.cpp:2233
+#, kde-format
+msgid "The launcher have no command to run."
+msgstr "Işga tuşirgiçda bajariladigan buyruq yöq."
+
+#: src/notecontent.cpp:2237
+#, kde-format
+msgid "Launching application..."
+msgstr "Dastur işga tuşirilmoqda..."
+
+#: src/notecontent.cpp:2239
+#, kde-format
+msgid "Launching applications..."
+msgstr "Dasturlar işga tuşirilmoqda..."
+
+#: src/notecontent.cpp:2359
+#, kde-format
+msgctxt "RGB Colorspace: Red/Green/Blue"
+msgid "RGB"
+msgstr "RGB"
+
+#: src/notecontent.cpp:2360
+#, kde-format
+msgid "<i>Red</i>: %1, <i>Green</i>: %2, <i>Blue</i>: %3,"
+msgstr "<i>Qizil</i>: %1, <i>Yaşil</i>: %2, <i>Kök</i>: %3,"
+
+#: src/notecontent.cpp:2364
+#, kde-format
+msgctxt "HSV Colorspace: Hue/Saturation/Value"
+msgid "HSV"
+msgstr "HSV"
+
+#: src/notecontent.cpp:2365
+#, kde-format
+msgid "<i>Hue</i>: %1, <i>Saturation</i>: %2, <i>Value</i>: %3,"
+msgstr "<i>Tus</i>: %1, <i>Töyinganlik</i>: %2, <i>Qiymat</i>: %3,"
+
+#: src/notecontent.cpp:2369
+#, kde-format
+msgid "CSS Color Name"
+msgstr "CSS rang nomi"
+
+#: src/notecontent.cpp:2372
+#, kde-format
+msgid "Is Web Color"
+msgstr "Veb rangi"
+
+#: src/notecontent.cpp:2372
+#, kde-format
+msgid "Yes"
+msgstr "Ha"
+
+#: src/notecontent.cpp:2372
+#, kde-format
+msgid "No"
+msgstr "Yöq"
+
+#: src/noteedit.cpp:542
+#, kde-format
+msgid ""
+"Images can not be edited here at the moment (the next version of BasKet Note P"
+"ads will include an image editor).\n"
+"Do you want to open it with an application that understand it?"
+msgstr ""
+"Tasvirlarni hozirça bu yerda tahrirlab bölmaydi (BasKet Note Pads ning keyingi versiyasida tasvir tahrirlagiçi böladi).\n"
+"Uni tuşunadigan dastur bilan oçişni xohlaysizmi?"
+
+#: src/noteedit.cpp:544
+#, kde-format
+msgid "Edit Image Note"
+msgstr "Tasvirli qaydini tahrirlaş"
+
+#: src/noteedit.cpp:569
+#, kde-format
+msgid ""
+"This animated image can not be edited here.\n"
+"Do you want to open it with an application that understands it?"
+msgstr ""
+"Uşbu animatsiyali tasvirni bu yerda tahrirlab bölmaydi.\n"
+"Uni tuşunadigan dastur bilan oçişni xohlaysizmi?"
+
+#: src/noteedit.cpp:571
+#, kde-format
+msgid "Edit Animation Note"
+msgstr "Animatsiyali qaydini tahrirlaş"
+
+#: src/noteedit.cpp:660
+#, kde-format
+msgid "Edit Color Note"
+msgstr "Rangli qaydini tahrirlaş"
+
+#: src/noteedit.cpp:676
+#, kde-format
+msgid ""
+"The type of this note is unknown and can not be edited here.\n"
+"You however can drag or copy the note into an application that understands it."
+msgstr ""
+"Uşbu qaydning turi nomaʼlum va uni bu yerda tahrirlab bölmaydi.\n"
+"Ammo qaydni uni tuşunadigan dasturga sudrab taşlaşingiz yoki nusxalaşingiz mumkin."
+
+#: src/noteedit.cpp:678
+#, kde-format
+msgid "Edit Unknown Note"
+msgstr "Nomaʼlum qaydini tahrirlaş"
+
+#: src/noteedit.cpp:690
+#, kde-format
+msgid "Edit Link Note"
+msgstr "Havolali qaydini tahrirlaş"
+
+#: src/noteedit.cpp:703 src/noteedit.cpp:867
+#, kde-format
+msgid "Ta&rget:"
+msgstr "&Manzil:"
+
+#: src/noteedit.cpp:711 src/noteedit.cpp:722
+#, kde-format
+msgid "Auto"
+msgstr "Avto"
+
+#: src/noteedit.cpp:714
+#, kde-format
+msgid "&Title:"
+msgstr "&Sarlavha:"
+
+#: src/noteedit.cpp:732 src/noteedit.cpp:990
+#, kde-format
+msgid "&Icon:"
+msgstr "&Belgi:"
+
+#: src/noteedit.cpp:856
+#, kde-format
+msgid "Edit Cross Reference"
+msgstr "Kesişuvçi havolani tahrirlaş"
+
+#: src/noteedit.cpp:957
+#, kde-format
+msgid "Edit Launcher Note"
+msgstr "Işga tuşirgiçli qaydini tahrirlaş"
+
+#: src/noteedit.cpp:969
+#, kde-format
+msgid "Choose a command to run:"
+msgstr "Işga tuşiriş uçun buyruqni tanlang:"
+
+#: src/noteedit.cpp:970
+#, kde-format
+msgid "Comman&d:"
+msgstr "&Buyruq:"
+
+#. i18n: ectx: property (text), widget (QLabel, tagNameLabel)
+#: src/noteedit.cpp:973 src/tagsedit.ui:97
+#, kde-format
+msgid "&Name:"
+msgstr "&Nomi:"
+
+#: src/noteedit.cpp:981
+#, kde-format
+msgid "&Guess"
+msgstr "&Taxmin qiliş"
+
+#: src/noteedit.cpp:1074
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#: src/noteedit.cpp:1082
+#, kde-format
+msgid "Font Size"
+msgstr "Şrift ölçami"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, bold)
+#: src/noteedit.cpp:1097 src/tagsedit.ui:202
+#, kde-format
+msgid "Bold"
+msgstr "Qalin (Bold)"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, italic)
+#: src/noteedit.cpp:1104 src/tagsedit.ui:228
+#, kde-format
+msgid "Italic"
+msgstr "Kursiv (Italic)"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, underline)
+#: src/noteedit.cpp:1111 src/tagsedit.ui:215
+#, kde-format
+msgid "Underline"
+msgstr "Tagini çiziş"
+
+#: src/noteedit.cpp:1119
+#, kde-format
+msgid "Superscript"
+msgstr "Yuqori indeks"
+
+#: src/noteedit.cpp:1125
+#, kde-format
+msgid "Subscript"
+msgstr "Pastki indeks"
+
+#: src/noteedit.cpp:1132
+#, kde-format
+msgid "Align Left"
+msgstr "Çapga tekislaş"
+
+#: src/noteedit.cpp:1138
+#, kde-format
+msgid "Centered"
+msgstr "Markazda"
+
+#: src/noteedit.cpp:1144
+#, kde-format
+msgid "Align Right"
+msgstr "Öngga tekislaş"
+
+#: src/noteedit.cpp:1150
+#, kde-format
+msgid "Justified"
+msgstr "Eniga tekislangan"
+
+#: src/noteedit.cpp:1162
+#, kde-format
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: src/noteedit.cpp:1168
+#, kde-format
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: src/notefactory.cpp:423
+#, kde-format
+msgid ""
+"<p>%1 doesn't support the data you've dropped.<br>It however created a generic"
+" note, allowing you to drag or copy it to an application that understand it.</"
+"p><p>If you want the support of these data, please contact developer.</p>"
+msgstr "<p>%1 siz taşlagan maʼlumotlarni qöllab-quvvatlamaydi.<br>Biroq, u sizga qaydni tuşunadigan dasturga sudrab taşlaş yoki nusxalaş imkonini beruvçi umumiy qayd yaratdi.</p><p>Agar uşbu maʼlumotlar qöllab-quvvatlanişini istasangiz, dasturçi bilan boğlaning.</p>"
+
+#: src/notefactory.cpp:429
+#, kde-format
+msgid "Unsupported MIME Type(s)"
+msgstr "Qöllab-quvvatlanmaydigan MIME turlari"
+
+#: src/notefactory.cpp:485
+#, kde-format
+msgid "&Move Here\tShift"
+msgstr "Şu yerga &köçiriş\tShift"
+
+#: src/notefactory.cpp:486
+#, kde-format
+msgid "&Copy Here\tCtrl"
+msgstr "Şu yerga &nusxa oliş\tCtrl"
+
+#: src/notefactory.cpp:487
+#, kde-format
+msgid "&Link Here\tCtrl+Shift"
+msgstr "Şu yerga &havola qiliş\tCtrl+Shift"
+
+#: src/notefactory.cpp:493
+#, kde-format
+msgid "C&ancel\tEscape"
+msgstr "&Bekor qiliş\tEscape"
+
+#: src/notefactory.cpp:988
+#, kde-format
+msgid "Import Icon as Image"
+msgstr "Belgini tasvir sifatida import qiliş"
+
+#: src/notefactory.cpp:989
+#, kde-format
+msgid "Choose the size of the icon to import as an image:"
+msgstr "Tasvir sifatida import qilinadigan belgi ölçamini tanlang:"
+
+#: src/notefactory.cpp:1005
+#, kde-format
+msgid "Load File Content into a Note"
+msgstr "Fayl tarkibini qaydga yuklaş"
+
+#: src/passworddialog.cpp:53
+#, kde-format
+msgid "No private key selected."
+msgstr "Şaxsiy kalit tanlanmagan."
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, PasswordDialog)
+#: src/passworddialog.ui:14
+#, kde-format
+msgctxt "@title:window"
+msgid "Password Protection"
+msgstr "Parol bilan himoyalaş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, noPasswordRadioButton)
+#: src/passworddialog.ui:29
+#, kde-format
+msgid "&No protection"
+msgstr "Himoya &yöq"
+
+#. i18n: ectx: property (text), widget (QRadioButton, passwordRadioButton)
+#: src/passworddialog.ui:36
+#, kde-format
+msgid "Protect basket with a &password"
+msgstr "Savatni &parol bilan himoya qiliş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, publicPrivateRadioButton)
+#: src/passworddialog.ui:51
+#, kde-format
+msgid "Protect basket with private &key:"
+msgstr "Savatni şaxsiy &kalit bilan himoya qiliş:"
+
+#: src/settings.cpp:453
+#, kde-format
+msgid "On left"
+msgstr "Çapda"
+
+#: src/settings.cpp:454
+#, kde-format
+msgid "On right"
+msgstr "Öngda"
+
+#: src/settings.cpp:456
+#, kde-format
+msgid "&Basket tree position:"
+msgstr "&Savatlar daraxti joylaşuvi:"
+
+#: src/settings.cpp:461 src/settings.cpp:719
+#, kde-format
+msgid "On top"
+msgstr "Yuqorida"
+
+#: src/settings.cpp:462 src/settings.cpp:720
+#, kde-format
+msgid "On bottom"
+msgstr "Pastda"
+
+#: src/settings.cpp:464
+#, kde-format
+msgid "&Filter bar position:"
+msgstr "&Filtr paneli joylaşuvi:"
+
+#: src/settings.cpp:510
+#, kde-format
+msgid "&Show tooltips in baskets"
+msgstr "Savatlarda maslahatlarni &körsatiş"
+
+#: src/settings.cpp:514
+#, kde-format
+msgid "&Big notes"
+msgstr "&Katta qaydlar"
+
+#: src/settings.cpp:520
+#, kde-format
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#: src/settings.cpp:525
+#, kde-format
+msgid "&Transform lines starting with * or - to lists in text editors"
+msgstr "Matn tahrirlagiçlarida * yoki - bilan boşlanadigan satrlarni röyxatlarga &aylantiriş"
+
+#: src/settings.cpp:529
+#, kde-format
+msgid "Ask confirmation before &deleting notes"
+msgstr "Qaydlarni &öçirişdan oldin tasdiq söraş"
+
+#: src/settings.cpp:533
+#, kde-format
+msgid "Keep text formatting when pasting"
+msgstr "Qöyişda matn formatini saqlab qoliş"
+
+#: src/settings.cpp:537
+#, kde-format
+msgid "Automatically detect tags from note's content"
+msgstr "Qayd tarkibidan teglarni avtomatik aniqlaş"
+
+#: src/settings.cpp:544
+#, kde-format
+msgid "&Export tags in texts"
+msgstr "Matnlarda teglarni &eksport qiliş"
+
+#: src/settings.cpp:548
+#, kde-format
+msgid "When does this apply?"
+msgstr "Bu qaçon qöllaniladi?"
+
+#: src/settings.cpp:549
+#, kde-format
+msgid ""
+"It does apply when you copy and paste, or drag and drop notes to a text editor"
+"."
+msgstr "Bu qaydlarni matn tahrirlagiçiga nusxalab qöyganingizda yoki sudrab taşlaganingizda qöllaniladi."
+
+#: src/settings.cpp:550
+#, kde-format
+msgid ""
+"If enabled, this property lets you paste the tags as textual equivalents."
+msgstr "Agar yoqilgan bölsa, bu xossa teglarni matnli ekvivalentlar sifatida qöyiş imkonini beradi."
+
+#. i18n("If filled, this property lets you paste this tag or this state as textual equivalent.") + "<br>" +
+#: src/settings.cpp:551 src/tagsedit.cpp:375
+#, kde-format
+msgid ""
+"For instance, a list of notes with the <b>To Do</b> and <b>Done</b> tags are e"
+"xported as lines preceded by <b>[ ]</b> or <b>[x]</b>, representing an empty c"
+"heckbox and a checked box."
+msgstr "Masalan, <b>Bajariş</b> va <b>Bajarilgan</b> teglariga ega qaydlar röyxati böş belgilaş katakçasi va belgilangan katakçani ifodalovçi <b>[ ]</b> yoki <b>[x]</b> bilan boşlanadigan satrlar sifatida eksport qilinadi."
+
+#: src/settings.cpp:563
+#, kde-format
+msgid "&Group a new note when clicking on the right of the insertion line"
+msgstr "Qöşiş çiziğining öng tomoniga bosganda yangi qaydni &guruhlaş"
+
+#: src/settings.cpp:565
+#, kde-format
+msgid "How to group a new note?"
+msgstr "Yangi qaydni qanday guruhlaş mumkin?"
+
+#: src/settings.cpp:566
+#, kde-format
+msgid ""
+"<p>When this option is enabled, the insertion-line not only allows you to inse"
+"rt notes at the cursor position, but also allows you to group a new note with "
+"the one under the cursor:</p>"
+msgstr "<p>Uşbu parametr yoqilganda, qöşiş çiziği nafaqat kursor joyida qaydlarni qöşiş, balki yangi qaydni kursor ostidagi qayd bilan guruhlaş imkonini ham beradi:</p>"
+
+#: src/settings.cpp:569
+#, kde-format
+msgid ""
+"<p>Place your mouse between notes, where you want to add a new one.<br>Click o"
+"n the <b>left</b> of the insertion-line middle-mark to <b>insert</b> a note.<b"
+"r>Click on the <b>right</b> to <b>group</b> a note, with the one <b>below or a"
+"bove</b>, depending on where your mouse is.</p>"
+msgstr "<p>Siçqonçani yangi qayd qöşmoqçi bölgan joyingizda qaydlar orasiga qöying.<br>Qayd <b>qöşiş</b> uçun qöşiş çiziğining örta belgisidan <b>çapga</b> bosing.<br>Siçqonça qayerda joylaşganiga qarab, qaydni <b>pastdagi yoki yuqoridagi</b> qayd bilan <b>guruhlaş</b> uçun <b>öngga</b> bosing.</p>"
+
+#: src/settings.cpp:585
+#, kde-format
+msgid "Do nothing"
+msgstr "Heç narsa qilmaslik"
+
+#: src/settings.cpp:586
+#, kde-format
+msgid "Paste clipboard"
+msgstr "Vaqtinça xotiradan qöyiş"
+
+#: src/settings.cpp:589
+#, kde-format
+msgid "Insert cross reference"
+msgstr "Kesişuvçi havola qöşiş"
+
+#: src/settings.cpp:590
+#, kde-format
+msgid "Insert launcher note"
+msgstr "Işga tuşirgiçli qayd qöşiş"
+
+#: src/settings.cpp:593
+#, kde-format
+msgid "Insert color from screen"
+msgstr "Ekrandan rang qöşiş"
+
+#: src/settings.cpp:594
+#, kde-format
+msgid "Load note from file"
+msgstr "Fayldan qayd yuklaş"
+
+#: src/settings.cpp:595
+#, kde-format
+msgid "Import Launcher for desktop application"
+msgstr "Iş stoli dasturi uçun işga tuşirgiçni import qiliş"
+
+#: src/settings.cpp:596
+#, kde-format
+msgid "Import icon"
+msgstr "Belgini import qiliş"
+
+#: src/settings.cpp:599
+#, kde-format
+msgid "&Shift+middle-click anywhere:"
+msgstr "Istalgan joyda &Shift+örta tugma:"
+
+#: src/settings.cpp:604
+#, kde-format
+msgid "at cursor position"
+msgstr "kursor joyida"
+
+#: src/settings.cpp:610
+#, kde-format
+msgid "Password Protection"
+msgstr "Parol bilan himoyalaş"
+
+#: src/settings.cpp:619
+#, kde-format
+msgid "A&utomatically lock protected baskets when closed for"
+msgstr "Himoyalangan savatlar yopilganda &avtomatik qulflaş muddati:"
+
+#: src/settings.cpp:623
+#, kde-format
+msgid " minutes"
+msgstr " daqiqa"
+
+#: src/settings.cpp:634
+#, kde-format
+msgid "Use GnuPG agent for &private/public key protected baskets"
+msgstr "&Şaxsiy/ommaviy kalit bilan himoyalangan savatlar uçun GnuPG agentidan foydalaniş"
+
+#: src/settings.cpp:716
+#, kde-format
+msgid "&Place of new notes:"
+msgstr "Yangi qaydlar &joyi:"
+
+#: src/settings.cpp:721
+#, kde-format
+msgid "At current note"
+msgstr "Joriy qaydda"
+
+#: src/settings.cpp:740
+#, kde-format
+msgid "&New images size:"
+msgstr "&Yangi tasvirlar ölçami:"
+
+#: src/settings.cpp:753
+#, kde-format
+msgid "&by"
+msgstr "&×"
+
+#: src/settings.cpp:758
+#, kde-format
+msgid "pixels"
+msgstr "piksel"
+
+#: src/settings.cpp:760
+#, kde-format
+msgid "&Visualize..."
+msgstr "&Közdan keçiriş..."
+
+#: src/settings.cpp:768
+#, kde-format
+msgid "View Content of Added Files for the Following Types"
+msgstr "Quyidagi turlar uçun qöşilgan fayllar tarkibini köriş"
+
+#: src/settings.cpp:770
+#, kde-format
+msgid "&Plain text"
+msgstr "&Oddiy matn"
+
+#: src/settings.cpp:771
+#, kde-format
+msgid "&HTML page"
+msgstr "&HTML sahifa"
+
+#: src/settings.cpp:772
+#, kde-format
+msgid "&Image or animation"
+msgstr "&Tasvir yoki animatsiya"
+
+#: src/settings.cpp:773
+#, kde-format
+msgid "&Sound"
+msgstr "&Tovuş"
+
+#: src/settings.cpp:841
+#, kde-format
+msgid "Conference audio record"
+msgstr "Konferensiya audio yozuvi"
+
+#: src/settings.cpp:842
+#, kde-format
+msgid "Annual report"
+msgstr "Yillik hisobot"
+
+#: src/settings.cpp:843
+#, kde-format
+msgid "Home folder"
+msgstr "Uy jildi"
+
+#: src/settings.cpp:845
+#, kde-format
+msgid "Launch %1"
+msgstr "%1 ni işga tuşiriş"
+
+#: src/settings.cpp:846
+#, kde-format
+msgid "Another basket"
+msgstr "Boşqa savat"
+
+#: src/settings.cpp:848
+#, kde-format
+msgid "&Sounds"
+msgstr "&Tovuşlar"
+
+#: src/settings.cpp:849
+#, kde-format
+msgid "&Files"
+msgstr "&Fayllar"
+
+#: src/settings.cpp:850
+#, kde-format
+msgid "&Local Links"
+msgstr "&Mahalliy havolalar"
+
+#: src/settings.cpp:851
+#, kde-format
+msgid "&Network Links"
+msgstr "&Tarmoq havolalari"
+
+#: src/settings.cpp:852
+#, kde-format
+msgid "Launc&hers"
+msgstr "&Işga tuşirgiçlar"
+
+#: src/settings.cpp:853
+#, kde-format
+msgid "&Cross References"
+msgstr "&Kesişuvçi havolalar"
+
+#: src/settings.cpp:894
+#, kde-format
+msgid "General Launch Associations"
+msgstr "Umumiy işga tuşiriş biriktirişlari"
+
+#: src/settings.cpp:897
+#, kde-format
+msgid ""
+"<p>On modern desktop environments, launcher configurations provide information"
+" to the system about how to handle an application.These files are essential fo"
+"r integrating applications into the desktop environment, to list, lookup and l"
+"aunch apps with specific configurations</p><p>Here is how to do if you want to"
+" launch Falkon Browser with a specific profile.</p><ul><li>Open the KDE Menu E"
+"ditor, and type \"Falkon\" in the search filter;</li><li>Select \"Falkon\" des"
+"ktop launcher, right-click, copy and paste;</li><li>Edit the \"General\" prope"
+"rty fields like \"Name\", \"Description\" or \"Comment\".</li><li>Edit the \"C"
+"ommand-line arguments\" field to something like \"--profile 'Your-Extensive-Ho"
+"bby' %%u\".</li></ul><p>Now, when you choose your new launcher as basket link "
+"notes launcher, basket will open HTTP links with Falkon's \"Your-Extensive-Hob"
+"by\" profile</p><p>For more fine-grained configuration (like opening pdf docum"
+"ents preferably with Falkon), read the second button tooltip.</p>"
+msgstr "<p>Zamonaviy iş stoli muhitlarida işga tuşirgiç konfiguratsiyalari tizimga dasturni qanday boşqariş haqida maʼlumot beradi. Uşbu fayllar dasturlarni iş stoli muhitiga integratsiya qiliş, ularni röyxatga oliş, qidiriş va maxsus konfiguratsiyalar bilan işga tuşiriş uçun zarurdir</p><p>Agar Falkon brauzerini maʼlum bir profil bilan işga tuşirmoqçi bölsangiz, buni quyidagiça qilişingiz mumkin.</p><ul><li>KDE menyu tahrirlagiçini oçing va qidiruv filtriga «Falkon» deb yozing;</li><li>«Falkon» iş stoli işga tuşirgiçini tanlang, öng tugmani bosing, nusxa oling va qöying;</li><li>«Umumiy» xossa maydonlarini, masalan «Nomi», «Tavsifi» yoki «Izoh» ni tahrirlang.</li><li>«Buyruq satri argumentlari» maydonini «--profile 'Your-Extensive-Hobby' %%u» kabi qiymatga özgantiring.</li></ul><p>Endi yangi işga tuşirgiçingizni savat havola qaydlari işga tuşirgiçi sifatida tanlaganingizda, savat HTTP havolalarini Falkon ning «Your-Extensive-Hobby» profili bilan oçadi</p><p>Yanada nozik sozlaşlar uçun (masalan, PDF hujjatlarini afzalroq Falkon bilan oçiş kabi) ikkinçi tugma maslahatini öqing.</p>"
+
+#: src/settings.cpp:911
+#, kde-format
+msgid ""
+"<p>When opening Web links, they are opened in different applications, dependin"
+"g on the content of the link (a Web page, an image, a PDF document...), such a"
+"s if they were files on your computer.</p><p>Here is how to do if you want eve"
+"ry Web addresses to be opened in your Web browser. It is useful if you are not"
+" using Plasma (if you are using eg. GNOME, XFCE...).</p><ul><li>Open the KDE S"
+"ystem Settings (if it is not available, try to type \"systemsettings\" in a co"
+"mmand line terminal);</li><li>Go to the \"Applications\" and then \"Default Ap"
+"plications\" section;</li><li>Choose \"Web Browser\", check \"with the followi"
+"ng command:\" and enter the name of your Web browser (like \"firefox\" or \"ep"
+"iphany\").</li></ul><p>Now, when you click <i>any</i> link that start with \"h"
+"ttps://...\", it will be opened in your Web browser (eg. Mozilla Firefox or Ep"
+"iphany or...).</p><p>For more fine-grained configuration (like opening only We"
+"b pages in your Web browser), read the third button tooltip.</p>"
+msgstr "<p>Veb-havolalarni oçganda, ular havola tarkibiga qarab (veb-sahifa, tasvir, PDF hujjat...) xuddi kompyuteringizdagi fayllar kabi turli dasturlarda oçiladi.</p><p>Agar barça veb-manzillar veb-brauzeringizda oçilişini istasangiz, buni quyidagiça qilişingiz mumkin. Bu Plasma dan foydalanmayotgan bölsangiz (masalan, GNOME, XFCE... dan foydalanayotgan bölsangiz) foydalidir.</p><ul><li>KDE tizim sozlamalarini oçing (agar u mavjud bölmasa, buyruq satri terminalida «systemsettings» deb yozişga harakat qiling);</li><li>«Dasturlar» va söngra «Andoza dasturlar» bölimiga öting;</li><li>«Veb-brauzer» ni tanlang, «quyidagi buyruq bilan:» bandini belgilang va veb-brauzeringiz nomini kiriting (masalan, «firefox» yoki «epiphany»).</li></ul><p>Endi «https://...» bilan boşlanadigan <i>har qanday</i> havolani bosganingizda, u veb-brauzeringizda (masalan, Mozilla Firefox yoki Epiphany...) oçiladi.</p><p>Yanada nozik sozlaşlar uçun (masalan, veb-brauzeringizda faqat veb-sahifalarni oçiş kabi) uçinçi tugma maslahatini öqing.</p>"
+
+#: src/settings.cpp:925
+#, kde-format
+msgid ""
+"<p>Here is how to set the application to be used for each type of file. This a"
+"lso applies to Web links if you choose not to open them systematically in a We"
+"b browser (see the first help link). The default settings should be good enoug"
+"h for you, but this tip is useful if you are using GNOME, XFCE, or another env"
+"ironment than Plasma.</p><p>This is an example of how to open HTML pages in yo"
+"ur Web browser (and keep using the other applications for other addresses or f"
+"iles). Repeat these steps for each type of file you want to open in a specific"
+" application.</p><ul><li>Open the KDE System Settings (if it is not available,"
+" try to type \"systemsettings\" in a command line terminal);</li><li>Go to the"
+" \"Applications\" and then \"File Associations\" section;</li><li>In the tree,"
+" expand \"text\" and click \"html\";</li><li>In the applications list, add you"
+"r Web browser as the first entry;</li><li>Do the same for the type \"applicati"
+"on -> xhtml+xml\".</li></ul>"
+msgstr "<p>Har bir fayl turi uçun işlatiladigan dasturni quyidagiça sozlaş mumkin. Bu, agar veb-havolalarni tizimli ravişda veb-brauzerda oçmaslikni tanlasangiz, veb-havolalarga ham tegişli (birinçi yordam havolasiga qarang). Andoza sozlamalar siz uçun yetarli bölişi kerak, ammo bu maslahat GNOME, XFCE yoki Plasma dan boşqa muhitdan foydalanayotgan bölsangiz foydalidir.</p><p>Bu HTML sahifalarni veb-brauzeringizda oçiş (va boşqa manzillar yoki fayllar uçun boşqa dasturlardan foydalanişda davom etiş) namunasidir. Maʼlum bir dasturda oçmoqçi bölgan har bir fayl turi uçun uşbu qadamlarni takrorlang.</p><ul><li>KDE tizim sozlamalarini oçing (agar u mavjud bölmasa, buyruq satri terminalida «systemsettings» deb yozişga harakat qiling);</li><li>«Dasturlar» va söngra «Fayl biriktirişlari» bölimiga öting;</li><li>Daraxtda «text» ni yoying va «html» ni bosing;</li><li>Dasturlar röyxatida veb-brauzeringizni birinçi qatorga qöşing;</li><li>Huddi şunisi «application -> xhtml+xml» turi uçun ham bajaring.</li></ul>"
+
+#: src/settings.cpp:944
+#, kde-format
+msgid "Launch KDE Menu Editor"
+msgstr "KDE menyu tahrirlagiçini işga tuşiriş"
+
+#: src/settings.cpp:953
+#, kde-format
+msgid "Default Applications"
+msgstr "Standart ilovalar"
+
+#: src/settings.cpp:962
+#, kde-format
+msgid "File Associations"
+msgstr "Fayl boğlanişlari"
+
+#: src/settings.cpp:973
+#, kde-format
+msgid "Specific Basket Associations"
+msgstr "Muayyan savat biriktirişlari"
+
+#: src/settings.cpp:975
+#, kde-format
+msgid "Open &text notes with a custom application:"
+msgstr "&Matnli qaydlarni maxsus dastur bilan oçiş:"
+
+#: src/settings.cpp:976
+#, kde-format
+msgid "Open text notes with:"
+msgstr "Matnli qaydlarni şu bilan oçiş:"
+
+#: src/settings.cpp:983
+#, kde-format
+msgid "Open &image notes with a custom application:"
+msgstr "&Tasvirli qaydlarni maxsus dastur bilan oçiş:"
+
+#: src/settings.cpp:984
+#, kde-format
+msgid "Open image notes with:"
+msgstr "Tasvirli qaydlarni şu bilan oçiş:"
+
+#: src/settings.cpp:991
+#, kde-format
+msgid "Open a&nimation notes with a custom application:"
+msgstr "&Animatsiyali qaydlarni maxsus dastur bilan oçiş:"
+
+#: src/settings.cpp:992
+#, kde-format
+msgid "Open animation notes with:"
+msgstr "Animatsiyali qaydlarni şu bilan oçiş:"
+
+#: src/settings.cpp:999
+#, kde-format
+msgid "Open so&und notes with a custom application:"
+msgstr "&Tovuşli qaydlarni maxsus dastur bilan oçiş:"
+
+#: src/settings.cpp:1000
+#, kde-format
+msgid "Open sound notes with:"
+msgstr "Tovuşli qaydlarni şu bilan oçiş:"
+
+#: src/settings.cpp:1007
+#, kde-format
+msgid "Open http link notes with a custom application:"
+msgstr "HTTP havolali qaydlarni maxsus dastur bilan oçiş:"
+
+#: src/settings.cpp:1008
+#, kde-format
+msgid "Open http link notes with:"
+msgstr "HTTP havolali qaydlarni şu bilan oçiş:"
+
+#: src/settings.cpp:1016
+#, kde-format
+msgid ""
+"<p>If checked, the application defined below will be used when opening that ty"
+"pe of note.</p><p>Otherwise, the application you've configured in Konqueror wi"
+"ll be used.</p>"
+msgstr "<p>Agar belgilangan bölsa, uşbu turdagi qaydini oçişda quyida belgilangan dastur işlatiladi.</p><p>Aks holda, Konqueror da sozlangan dastur işlatiladi.</p>"
+
+#: src/settings.cpp:1026
+#, kde-format
+msgid ""
+"<p>Define the application to use for opening that type of note instead of the "
+"application configured in Konqueror.</p>"
+msgstr "<p>Konqueror da sozlangan dastur örniga uşbu turdagi qaydni oçiş uçun işlatiladigan dasturni belgilang.</p>"
+
+#: src/settings_versionsync.cpp:78
+#, kde-format
+msgid "Do you really want to remove old versions for all baskets?"
+msgstr "Barça savatlar uçun eski versiyalarni haqiqatan ham olib taşlamoqçimisiz?"
+
+#: src/settings_versionsync.cpp:79
+#, kde-format
+msgid "Remove old Baskets"
+msgstr "Eski savatlarni olib taşlaş"
+
+#: src/settings_versionsync.cpp:80
+#, kde-format
+msgid "Version Sync"
+msgstr "Versiya sinxronizatsiyasi"
+
+#: src/settings_versionsync.cpp:93
+#, kde-format
+msgid "This will free %1"
+msgstr "Bu %1 böşatadi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, checkBoxEnable)
+#: src/settings_versionsync.ui:17
+#, kde-format
+msgid "Enable distributed version control"
+msgstr "Taqsimlangan versiya nazoratini yoqiş"
+
+#. i18n: ectx: property (text), widget (QLabel, labelWithoutVersionControlSupport)
+#: src/settings_versionsync.ui:24
+#, kde-format
+msgid "BasKet is built without version control (libgit2) support"
+msgstr "BasKet versiya nazorati (libgit2) qöllab-quvvatlaşisiz yiğilgan"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBoxControl)
+#: src/settings_versionsync.ui:34
+#, kde-format
+msgid "Control"
+msgstr "Control"
+
+#. i18n: ectx: property (text), widget (QPushButton, buttonClearHistory)
+#: src/settings_versionsync.ui:45
+#, kde-format
+msgid "Clear version history"
+msgstr "Versiyalar tarixini tozalaş"
+
+#: src/softwareimporters.cpp:47
+#, kde-format
+msgid "Import Hierarchy"
+msgstr "Ierarxiyani import qiliş"
+
+#: src/softwareimporters.cpp:57
+#, kde-format
+msgid "How to Import the Notes?"
+msgstr "Qaydlarni qanday import qiliş kerak?"
+
+#: src/softwareimporters.cpp:61
+#, kde-format
+msgid "&Keep original hierarchy (all notes in separate baskets)"
+msgstr "Asl ierarxiyani &saqlab qoliş (barça qaydlar alohida savatlarda)"
+
+#: src/softwareimporters.cpp:62
+#, kde-format
+msgid "&First level notes in separate baskets"
+msgstr "&Birinçi darajali qaydlar alohida savatlarda"
+
+#: src/softwareimporters.cpp:63
+#, kde-format
+msgid "&All notes in one basket"
+msgstr "&Barça qaydlar bitta savatda"
+
+#: src/softwareimporters.cpp:107
+#, kde-format
+msgid "Import Text File"
+msgstr "Matn faylini import qiliş"
+
+#: src/softwareimporters.cpp:111
+#, kde-format
+msgid "Format of the Text File"
+msgstr "Matn faylining formati"
+
+#: src/softwareimporters.cpp:116
+#, kde-format
+msgid "Notes separated by an &empty line"
+msgstr "Qaydlar &böş satr bilan ajratilgan"
+
+#: src/softwareimporters.cpp:117
+#, kde-format
+msgid "One &note per line"
+msgstr "Har bir satrda &bitta qayd"
+
+#: src/softwareimporters.cpp:118
+#, kde-format
+msgid "Notes begin with a &dash (-)"
+msgstr "Qaydlar &tire (-) bilan boşlanadi"
+
+#: src/softwareimporters.cpp:119
+#, kde-format
+msgid "Notes begin with a &star (*)"
+msgstr "Qaydlar &yulduzça (*) bilan boşlanadi"
+
+#: src/softwareimporters.cpp:120
+#, kde-format
+msgid "&Use another separator:"
+msgstr "Boşqa ajratuvçidan &foydalaniş:"
+
+#: src/softwareimporters.cpp:136
+#, kde-format
+msgid "&All in one note"
+msgstr "&Barçasi bitta qaydda"
+
+#: src/softwareimporters.cpp:215
+#, kde-format
+msgctxt "From TextFile.txt"
+msgid "From %1"
+msgstr "Manba: %1"
+
+#: src/tag.cpp:79
+#, kde-format
+msgid "%1: %2"
+msgstr "%1: %2"
+
+#: src/tag.cpp:591
+#, kde-format
+msgid "To Do"
+msgstr "Bajariş"
+
+#: src/tag.cpp:591
+#, kde-format
+msgid "Unchecked"
+msgstr "Belgilanmagan"
+
+#: src/tag.cpp:591
+#, kde-format
+msgid "Done"
+msgstr "Tayyor"
+
+#: src/tag.cpp:592
+#, kde-format
+msgid "Progress"
+msgstr "Jarayon"
+
+#: src/tag.cpp:592
+#, kde-format
+msgid "0 %"
+msgstr "0 %"
+
+#: src/tag.cpp:592
+#, kde-format
+msgid "25 %"
+msgstr "25 %"
+
+#: src/tag.cpp:593
+#, kde-format
+msgid "50 %"
+msgstr "50 %"
+
+#: src/tag.cpp:593
+#, kde-format
+msgid "75 %"
+msgstr "75 %"
+
+#: src/tag.cpp:593
+#, kde-format
+msgid "100 %"
+msgstr "100 %"
+
+#: src/tag.cpp:646
+#, kde-format
+msgid "Priority"
+msgstr "Ustuvorlik"
+
+#: src/tag.cpp:646
+#, kde-format
+msgid "Low"
+msgstr "Past"
+
+#: src/tag.cpp:646
+#, kde-format
+msgid "Medium"
+msgstr "Örtaça (Medium)"
+
+#: src/tag.cpp:647
+#, kde-format
+msgid "High"
+msgstr "Yuqori"
+
+#: src/tag.cpp:647
+#, kde-format
+msgid "Preference"
+msgstr "Afzallik"
+
+#: src/tag.cpp:647
+#, kde-format
+msgid "Bad"
+msgstr "Yomon"
+
+#: src/tag.cpp:648
+#, kde-format
+msgid "Good"
+msgstr "Yaxşi"
+
+#: src/tag.cpp:648
+#, kde-format
+msgid "Excellent"
+msgstr "Aʼlo"
+
+#: src/tag.cpp:648
+#, kde-format
+msgid "Highlight"
+msgstr "Ajratib körsatiş"
+
+#: src/tag.cpp:717
+#, kde-format
+msgid "Important"
+msgstr "Muhim"
+
+#: src/tag.cpp:717
+#, kde-format
+msgid "Very Important"
+msgstr "Juda muhim"
+
+#: src/tag.cpp:717
+#, kde-format
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: src/tag.cpp:718
+#, kde-format
+msgid "Idea"
+msgstr "Ğoya"
+
+#: src/tag.cpp:718
+#, kde-format
+msgctxt "The initial of 'Idea'"
+msgid "I."
+msgstr "Ğ."
+
+#: src/tag.cpp:718
+#, kde-format
+msgid "Title"
+msgstr "Sarlavha"
+
+#: src/tag.cpp:719
+#, kde-format
+msgid "Code"
+msgstr "Kod"
+
+#: src/tag.cpp:719
+#, kde-format
+msgid "Work"
+msgstr "Iş"
+
+#: src/tag.cpp:719
+#, kde-format
+msgctxt "The initial of 'Work'"
+msgid "W."
+msgstr "I."
+
+#: src/tag.cpp:737
+#, kde-format
+msgid "Personal"
+msgstr "Şaxsiy"
+
+#: src/tag.cpp:737
+#, kde-format
+msgctxt "The initial of 'Personal'"
+msgid "P."
+msgstr "Ş."
+
+#: src/tag.cpp:737
+#, kde-format
+msgid "Funny"
+msgstr "Qiziqarli"
+
+#: src/tagsedit.cpp:330
+#, kde-format
+msgid ""
+"This option will enable you to type a cross reference link directly into a tex"
+"t note. Cross Reference links can have the following syntax:"
+msgstr "Uşbu parametr matnli qaydga töğridan-töğri kesişuvçi havola yoziş imkonini beradi. Kesişuvçi havolalar quyidagi sintaksisga ega bölişi mumkin:"
+
+#: src/tagsedit.cpp:331
+#, kde-format
+msgid "From the top of the tree (Absolute path):"
+msgstr "Daraxtning yuqorisidan (mutlaq yöl):"
+
+#: src/tagsedit.cpp:332
+#, kde-format
+msgid "[[/top level item/child|optional title]]"
+msgstr "[[/yuqori darajali band/bola|ixtiyoriy sarlavha]]"
+
+#: src/tagsedit.cpp:332
+#, kde-format
+msgid "Relative to the current basket:"
+msgstr "Joriy savatga nisbatan:"
+
+#: src/tagsedit.cpp:333
+#, kde-format
+msgid "[[../sibling|optional title]]"
+msgstr "[[../yondoş|ixtiyoriy sarlavha]]"
+
+#: src/tagsedit.cpp:333
+#, kde-format
+msgid "[[child|optional title]]"
+msgstr "[[bola|ixtiyoriy sarlavha]]"
+
+#: src/tagsedit.cpp:334
+#, kde-format
+msgid "[[./child|optional title]]"
+msgstr "[[./bola|ixtiyoriy sarlavha]]"
+
+#: src/tagsedit.cpp:335
+#, kde-format
+msgid "Baskets matching is cAse inSEnsItive."
+msgstr "Savatlarni moslaştiriş kAtTa-kIçIk hArFlArGa sEzGiR eMaS."
+
+#: src/tagsedit.cpp:372
+#, kde-format
+msgid ""
+"When you copy and paste or drag and drop notes to a text editor, this text wil"
+"l be inserted as a textual equivalent of the tag."
+msgstr "Qaydlarni matn tahrirlagiçiga nusxalab qöyganingizda yoki sudrab taşlaganingizda, uşbu matn tegning matnli ekvivalenti sifatida kiritiladi."
+
+#: src/tagsedit.cpp:381
+#, kde-format
+msgid ""
+"When a note has several lines, you can choose to export the tag or the state o"
+"n the first line or on every line of the note."
+msgstr "Qayd bir neçta satrga ega bölganida, teg yoki holatni qaydning birinçi satrida yoki har bir satrida eksport qilişni tanlaşingiz mumkin."
+
+#: src/tagsedit.cpp:383
+#, kde-format
+msgid ""
+"In the example above, the tag of the top note is only exported on the first li"
+"ne, while the tag of the bottom note is exported on every line of the note."
+msgstr "Yuqoridagi misolda yuqori qaydning tegi faqat birinçi satrda eksport qilinadi, pastki qaydning tegi esa qaydning har bir satrida eksport qilinadi."
+
+#: src/tagsedit.cpp:770
+#, kde-format
+msgid ""
+"Deleting the tag will remove it from every note it is currently assigned to."
+msgstr "Tegni öçiriş uni hozirda biriktirilgan har bir qayddan olib taşlaydi."
+
+#: src/tagsedit.cpp:771
+#, kde-format
+msgid "Confirm Delete Tag"
+msgstr "Tegni öçirişni tasdiqlaş"
+
+#: src/tagsedit.cpp:772
+#, kde-format
+msgid "Delete Tag"
+msgstr "Tegni öçiriş"
+
+#: src/tagsedit.cpp:775
+#, kde-format
+msgid ""
+"Deleting the state will remove the tag from every note the state is currently "
+"assigned to."
+msgstr "Holatni öçiriş tegni holat hozirda biriktirilgan har bir qayddan olib taşlaydi."
+
+#: src/tagsedit.cpp:776
+#, kde-format
+msgid "Confirm Delete State"
+msgstr "Holatni öçirişni tasdiqlaş"
+
+#: src/tagsedit.cpp:777
+#, kde-format
+msgid "Delete State"
+msgstr "Holatni öçiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, stateBox)
+#: src/tagsedit.cpp:894 src/tagsedit.cpp:910 src/tagsedit.ui:161
+#, kde-format
+msgid "State"
+msgstr "Viloyat / Ştat"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, TagsEditDialog)
+#: src/tagsedit.ui:14
+#, kde-format
+msgid "Customize Tags"
+msgstr "Teglarni moslaştiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, newTag)
+#: src/tagsedit.ui:24
+#, kde-format
+msgid "Ne&w Tag"
+msgstr "&Yangi teg"
+
+#. i18n: ectx: property (text), widget (QPushButton, newState)
+#: src/tagsedit.ui:31
+#, kde-format
+msgid "New St&ate"
+msgstr "Yangi &holat"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, moveUp)
+#: src/tagsedit.ui:55
+#, kde-format
+msgid "Move Up (Ctrl+Shift+Up)"
+msgstr "Yuqoriga köçiriş (Ctrl+Shift+Up)"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, moveDown)
+#: src/tagsedit.ui:65
+#, kde-format
+msgid "Move Down (Ctrl+Shift+Down)"
+msgstr "Pastga köçiriş (Ctrl+Shift+Down)"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteTag)
+#: src/tagsedit.ui:75
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, tagBox)
+#: src/tagsedit.ui:91
+#, kde-format
+msgid "Tag"
+msgstr "Teg"
+
+#. i18n: ectx: property (text), widget (QLabel, shortcutLabel)
+#: src/tagsedit.ui:110
+#, kde-format
+msgid "S&hortcut:"
+msgstr "&Tezkor tugma:"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeShortcut)
+#: src/tagsedit.ui:120
+#, kde-format
+msgctxt "Remove tag shortcut"
+msgid "&Remove"
+msgstr "&Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, inherit)
+#: src/tagsedit.ui:127
+#, kde-format
+msgid "&Inherited by new sibling notes"
+msgstr "Yangi yondoş qaydlar tomonidan &meros qilib olinişi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, allowCrossRefernce)
+#: src/tagsedit.ui:136
+#, kde-format
+msgid "Allow Cross Reference Links"
+msgstr "Kesişuvçi havolalarga ruxsat beriş"
+
+#. i18n: ectx: property (text), widget (HelpLabel, allowCrossReferenceHelp)
+#: src/tagsedit.ui:149
+#, kde-format
+msgid "What does this do?"
+msgstr "Bu nima qiladi?"
+
+#. i18n: ectx: property (text), widget (QLabel, fontLabel)
+#: src/tagsedit.ui:170
+#, kde-format
+msgid "&Font:"
+msgstr "&Şrift:"
+
+#. i18n: ectx: property (text), widget (QLabel, fontSizeLabel)
+#: src/tagsedit.ui:180
+#, kde-format
+msgid "&Size:"
+msgstr "&Ölçam:"
+
+#. i18n: ectx: property (text), widget (QLabel, stateNameLabel)
+#: src/tagsedit.ui:190
+#, kde-format
+msgid "Na&me:"
+msgstr "&Ismi:"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, strike)
+#: src/tagsedit.ui:241
+#, kde-format
+msgid "Strike Through"
+msgstr "Ustidan çiziş"
+
+#. i18n: ectx: property (text), widget (HelpLabel, textEquivalentHelp)
+#: src/tagsedit.ui:269
+#, kde-format
+msgid "What is this for?"
+msgstr "Bu nima uçun?"
+
+#. i18n: ectx: property (text), widget (QLabel, backgroundColorLabel)
+#: src/tagsedit.ui:276
+#, kde-format
+msgid "&Background:"
+msgstr "Orqa &fon:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, onEveryLines)
+#: src/tagsedit.ui:286
+#, kde-format
+msgid "On ever&y line"
+msgstr "&Har bir satrda"
+
+#. i18n: ectx: property (text), widget (QLabel, textColorLabel)
+#: src/tagsedit.ui:296
+#, kde-format
+msgid "Co&lor:"
+msgstr "&Rang:"
+
+#. i18n: ectx: property (text), widget (QLabel, textEquivalentLabel)
+#: src/tagsedit.ui:309
+#, kde-format
+msgid "Te&xt equivalent:"
+msgstr "&Matnli ekvivalent:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel)
+#: src/tagsedit.ui:322
+#, kde-format
+msgid "&Text:"
+msgstr "&Matn:"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeEmblem)
+#: src/tagsedit.ui:347
+#, kde-format
+msgctxt "Remove tag emblem"
+msgid "Remo&ve"
+msgstr "&Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (HelpLabel, onEveryLinesHelp)
+#: src/tagsedit.ui:379
+#, kde-format
+msgid "What does this mean?"
+msgstr "Bu nimani anglatadi?"
+
+#. i18n: ectx: property (text), widget (QLabel, emblemLabel)
+#: src/tagsedit.ui:386
+#, kde-format
+msgid "&Emblem:"
+msgstr "&Emblema:"
+
+#: src/tools.cpp:752
+#, kde-format
+msgctxt "Document/application separator in titlebar"
+msgid " – "
+msgstr " – "
+
+#: src/variouswidgets.cpp:112
+#, kde-format
+msgctxt "'<name> (<generic name>)' of application, e.g. 'KWrite (Text Editor)'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: src/variouswidgets.cpp:118
+#, kde-format
+msgid "Choose an Application Launcher ..."
+msgstr "Dastur işga tuşirgiçini tanlang..."
+
+#: src/variouswidgets.cpp:119
+#, kde-format
+msgid "Use KDE Plasma Application Launchers to open your Basket Notes"
+msgstr "Savat qaydlaringizni oçiş uçun KDE Plasma dastur işga tuşirgiçlaridan foydalaning"
+
+#: src/variouswidgets.cpp:139 src/variouswidgets.cpp:140
+#: src/variouswidgets.cpp:141 src/variouswidgets.cpp:142
+#: src/variouswidgets.cpp:143 src/variouswidgets.cpp:144
+#: src/variouswidgets.cpp:267 src/variouswidgets.cpp:268
+#: src/variouswidgets.cpp:269 src/variouswidgets.cpp:270
+#: src/variouswidgets.cpp:271 src/variouswidgets.cpp:272
+#, kde-format
+msgid "%1 by %1 pixels"
+msgstr "%1 × %1 piksel"
+
+#: src/variouswidgets.cpp:199
+#, kde-format
+msgid ""
+"Resize the window to select the image size\n"
+"and close it or press Escape to accept changes."
+msgstr ""
+"Tasvir ölçamini tanlaş uçun oynani özgantiring\n"
+"va özgartirişlarni qabul qiliş uçun uni yoping yoki Escape ni bosing."

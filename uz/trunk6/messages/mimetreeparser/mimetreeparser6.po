@@ -1,0 +1,737 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: mimetreeparser6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-06 00:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: core/attachmentmodel.cpp:202
+#, kde-format
+msgctxt "@title:column"
+msgid "Name"
+msgstr "Nomi"
+
+#: core/attachmentmodel.cpp:204
+#, kde-format
+msgctxt "@title:column"
+msgid "Size"
+msgstr "Ölçami"
+
+#: core/attachmentmodel.cpp:206
+#, kde-format
+msgctxt "@title:column"
+msgid "Encrypted"
+msgstr "Şifrlangan"
+
+#: core/attachmentmodel.cpp:208
+#, kde-format
+msgctxt "@title:column"
+msgid "Signed"
+msgstr "Imzolangan"
+
+#: core/attachmentmodel.cpp:300
+#, kde-format
+msgctxt "@info"
+msgid "Failed to save attachment."
+msgstr "Biriktirmani saqlab bölmadi."
+
+#: core/attachmentmodel.cpp:323
+#, kde-format
+msgid "attachment"
+msgstr "biriktirma"
+
+#: core/attachmentmodel.cpp:330
+#, kde-format
+msgctxt "@info"
+msgid "Failed to write attachment for opening."
+msgstr "Oçiş uçun biriktirmani yozib bölmadi."
+
+#: core/attachmentmodel.cpp:349 core/attachmentmodel.cpp:359
+#, kde-format
+msgctxt "@info"
+msgid "Failed to open attachment."
+msgstr "Biriktirmani oçib bölmadi."
+
+#: core/attachmentmodel.cpp:380
+#, kde-format
+msgctxt "@info"
+msgid "No certificates were found in this attachment"
+msgstr "Uşbu biriktirmada heç qanday sertifikat topilmadi"
+
+#: core/attachmentmodel.cpp:383
+#, kde-format
+msgctxt "@info"
+msgid "one certificate imported"
+msgid_plural "%1 certificates imported"
+msgstr[0] "bitta sertifikat import qilindi"
+msgstr[1] "%1 ta sertifikat import qilindi"
+
+#: core/attachmentmodel.cpp:388
+#, kde-format
+msgctxt "@info"
+msgid "one certificate was already imported"
+msgid_plural "%1 certificates were already imported"
+msgstr[0] "bitta sertifikat allaqaçon import qilingan"
+msgstr[1] "%1 ta sertifikat allaqaçon import qilingan"
+
+#: core/messageparser.cpp:49
+#, kde-format
+msgctxt "Displayed when a CC, FROM or TO field in an email is empty"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: core/messageparser.cpp:54
+#, kde-format
+msgctxt "list separator"
+msgid ", "
+msgstr ", "
+
+#: core/messagepart.cpp:99
+#, kde-format
+msgctxt "template for an unknown filename. %1 is an index, %2 is an extension"
+msgid "unnamed_%1.%2"
+msgstr "nomsiz_%1.%2"
+
+#: core/messagepart.cpp:613 core/messagepart.cpp:629 core/messagepart.cpp:731
+#, kde-format
+msgctxt "@info:status"
+msgid "Wrong Crypto Plug-In."
+msgstr "Notöğri kripto plagini."
+
+#: core/messagepart.cpp:872
+#, kde-format
+msgid "No appropriate crypto plug-in was found."
+msgstr "Mos keladigan kripto plagini topilmadi."
+
+#: core/messagepart.cpp:874
+#, kde-format
+msgctxt "@info:status"
+msgid "Decryption was canceled"
+msgstr "Şifrdan çiqariş bekor qilindi"
+
+#: core/messagepart.cpp:876
+#, kde-format
+msgctxt "@info:status"
+msgid "Wrong passphrase"
+msgstr "Notöğri parol iborasi"
+
+#: core/messagepart.cpp:878
+#, kde-format
+msgid "This message cannot be decrypted because you do not have a matching secret key."
+msgstr "Bu xabarni şifrdan çiqarib bölmaydi, çunki sizda mos keladigan maxfiy kalit yöq."
+
+#: core/messagepart.cpp:881
+#, kde-format
+msgid "Crypto plug-in \"%1\" could not decrypt the data."
+msgstr "«%1» kripto plagini maʼlumotlarni şifrdan çiqara olmadi."
+
+#: core/messagepart.cpp:882
+#, kde-format
+msgid "Error: %1"
+msgstr "Xato: %1"
+
+#: core/partmodel.cpp:350
+#, kde-format
+msgctxt "@info:status"
+msgid "Signature is broken"
+msgstr "Imzo buzilgan"
+
+#: core/partmodel.cpp:388
+#, kde-format
+msgctxt "@info What can be done: Some guidance"
+msgid "What can be done: %1"
+msgstr "Nima qiliş mumkin: %1"
+
+#: core/partmodel.cpp:533
+#, kde-format
+msgctxt "@info"
+msgid "This message is encrypted (%1)."
+msgstr "Bu xabar şifrlangan (%1)."
+
+#: core/partmodel.cpp:536
+#, kde-format
+msgctxt "@info %1 names the compliance in adjective form (e.g. 'VS-NfD compliant')"
+msgid "This message is encrypted, but the encryption is not %1."
+msgstr "Bu xabar şifrlangan, lekin şifrlaş %1 emas."
+
+#: core/partmodel.cpp:540
+#, kde-format
+msgctxt "@info"
+msgid "This message is encrypted."
+msgstr "Bu xabar şifrlangan."
+
+#: core/partmodel.cpp:547
+#, kde-format
+msgctxt "@info:status"
+msgid "The message is encrypted for the following recipient:"
+msgid_plural "The message is encrypted for the following recipients:"
+msgstr[0] "Xabar quyidagi qabul qiluvçi uçun şifrlangan:"
+msgstr[1] "Xabar quyidagi qabul qiluvçilar uçun şifrlangan:"
+
+#: core/urlhandler.cpp:56
+#, kde-format
+msgid "Could not start certificate manager. Please check your installation."
+msgstr "Sertifikat menejerini işga tuşirib bölmadi. Iltimos, örnatişingizni tekşiring."
+
+#: core/utils.cpp:49
+#, kde-format
+msgctxt "@info"
+msgid "Unknown Key"
+msgstr "Nomaʼlum kalit"
+
+#: core/utils.cpp:63
+#, kde-format
+msgctxt "Separator"
+msgid " - "
+msgstr " - "
+
+#: quick/itinerarymodel.cpp:142
+#, kde-format
+msgctxt "@title:group"
+msgid "Train"
+msgstr "Poyezd"
+
+#: quick/itinerarymodel.cpp:146
+#, kde-format
+msgctxt "@title:group"
+msgid "Bus"
+msgstr "Şina (Bus)"
+
+#: quick/itinerarymodel.cpp:150
+#, kde-format
+msgctxt "@title:group"
+msgid "Ferry"
+msgstr "Parom"
+
+#: quick/qml/itinerary/EventReservationComponent.qml:22
+#, kde-format
+msgctxt "@label"
+msgid "Starts"
+msgstr "Boşlanadi"
+
+#: quick/qml/itinerary/EventReservationComponent.qml:55
+#, kde-format
+msgctxt "@label"
+msgid "Ends"
+msgstr "Tugaydi"
+
+#: quick/qml/itinerary/EventReservationComponent.qml:83
+#: quick/qml/itinerary/HotelReservationComponent.qml:85
+#, kde-format
+msgctxt "@action:button"
+msgid "Open Map"
+msgstr "Xaritani oçiş"
+
+#: quick/qml/itinerary/EventReservationComponent.qml:95
+#, kde-format
+msgctxt "@label"
+msgid "Section %1"
+msgstr "Bölim %1"
+
+#: quick/qml/itinerary/EventReservationComponent.qml:99
+#: quick/qml/itinerary/JourneyReservationComponent.qml:157
+#, kde-format
+msgctxt "@label"
+msgid "Seat %1"
+msgstr "Örindiq %1"
+
+#: quick/qml/itinerary/FoodReservationComponent.qml:8
+#, kde-format
+msgctxt "@label"
+msgid "Reservation"
+msgstr "Band qiliş"
+
+#: quick/qml/itinerary/HotelReservationComponent.qml:26
+#: quick/qml/itinerary/HotelReservationComponent.qml:27
+#, kde-format
+msgid "%1 night"
+msgid_plural "%1 nights"
+msgstr[0] "%1 tun"
+msgstr[1] "%1 tun"
+
+#: quick/qml/itinerary/HotelReservationComponent.qml:26
+#, kde-format
+msgctxt "location and duration of a stay"
+msgid "%1 · %2"
+msgstr "%1 · %2"
+
+#: quick/qml/itinerary/HotelReservationComponent.qml:44
+#, kde-format
+msgctxt "@label"
+msgid "Check-in"
+msgstr "Röyxatdan ötiş"
+
+#: quick/qml/itinerary/HotelReservationComponent.qml:57
+#, kde-format
+msgctxt "@label"
+msgid "Check-out"
+msgstr "Çiqib ketiş"
+
+#: quick/qml/itinerary/ItineraryReservationComponent.qml:52
+#, kde-format
+msgctxt "@action:button"
+msgid "Import…"
+msgstr "Import qiliş…"
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:106
+#, kde-format
+msgctxt "@label"
+msgid "Platform %1"
+msgstr "Platforma %1"
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:107
+#, kde-format
+msgctxt "@label"
+msgid "Terminal %1"
+msgstr "Terminal %1"
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:119
+#, kde-format
+msgctxt "@label"
+msgid "Departure"
+msgstr "Jönaş"
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:132
+#, kde-format
+msgctxt "@label"
+msgid "Arrival"
+msgstr "Keliş"
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:143
+#, kde-format
+msgctxt "@label"
+msgid "Boarding: %1"
+msgstr "Miniş: %1"
+
+#: quick/qml/itinerary/JourneyReservationComponent.qml:153
+#, kde-format
+msgctxt "@label"
+msgid "Coach %1"
+msgstr "Vagon %1"
+
+#: quick/qml/itinerary/TripMenu.qml:34
+#, kde-format
+msgctxt "@action"
+msgid "Send to KDE Itinerary"
+msgstr "KDE Itinerary ga yuboriş"
+
+#: quick/qml/itinerary/TripMenu.qml:49
+#, kde-format
+msgctxt "@action"
+msgid "Send to %1"
+msgstr "%1 ga yuboriş"
+
+#: quick/qml/MailViewer.qml:43
+#, kde-format
+msgctxt "@title:window"
+msgid "Message viewer"
+msgstr "Xabar köruvçi"
+
+#: quick/qml/MailViewer.qml:80
+#, kde-format
+msgctxt "@label"
+msgid "Subject:"
+msgstr "Mavzu:"
+
+#: quick/qml/MailViewer.qml:101
+#, kde-format
+msgctxt "@label"
+msgid "From:"
+msgstr "Dan:"
+
+#: quick/qml/MailViewer.qml:117
+#, kde-format
+msgctxt "@label"
+msgid "Sender:"
+msgstr "Yuboruvçi:"
+
+#: quick/qml/MailViewer.qml:133
+#, kde-format
+msgctxt "@label"
+msgid "To:"
+msgstr "Gaça:"
+
+#: quick/qml/MailViewer.qml:149
+#, kde-format
+msgctxt "@label"
+msgid "CC:"
+msgstr "Nusxa:"
+
+#: quick/qml/MailViewer.qml:165
+#, kde-format
+msgctxt "@label"
+msgid "BCC:"
+msgstr "Yaşirin nusxa:"
+
+#: quick/qml/MailViewer.qml:215
+#, kde-format
+msgctxt "@action:button"
+msgid "Save attachment"
+msgstr "Biriktirmani saqlaş"
+
+#: quick/qml/MailViewer.qml:238
+#, kde-format
+msgctxt "@window:title"
+msgid "Save Attachment As"
+msgstr "Biriktirmani boşqa nom bilan saqlaş"
+
+#: quick/qml/private/AttachmentDelegate.qml:56
+#, kde-format
+msgctxt "@action:button"
+msgid "Import certificate"
+msgstr "Sertifikatni import qiliş"
+
+#: quick/qml/private/Banner.qml:188
+#, kde-format
+msgctxt "@action:button"
+msgid "Close"
+msgstr "Yopiş"
+
+#: quick/qml/private/ErrorPart.qml:26
+#, kde-format
+msgid "An error occurred: %1"
+msgstr "Xatolik yuz berdi: %1"
+
+#: quick/qml/private/ICalPart.qml:27
+#, kde-format
+msgid "This mail contains an invitation"
+msgstr "Bu xatda taklifnoma mavjud"
+
+#: quick/qml/private/MailPart.qml:42
+#, kde-format
+msgctxt "@info"
+msgid "sent by %1 on %2"
+msgstr "%1 tomonidan %2 da yuborilgan"
+
+#: widgets/messagecontainerwidget.cpp:166
+#, kde-format
+msgctxt "accessible name"
+msgid "Crypto errors"
+msgstr "Kripto xatolari"
+
+#: widgets/messagecontainerwidget.cpp:169
+#, kde-format
+msgctxt "accessible name"
+msgid "Crypto summary and warnings"
+msgstr "Kripto xulosasi va ogohlantirişlari"
+
+#: widgets/messagecontainerwidget.cpp:172
+#, kde-format
+msgctxt "accessible name"
+msgid "Crypto summary"
+msgstr "Kripto xulosasi"
+
+#: widgets/messagecontainerwidget.cpp:185
+#, kde-format
+msgctxt "@button"
+msgid "Show Details"
+msgstr "Tafsilotlarni körsatiş"
+
+#: widgets/messagecontainerwidget.cpp:188
+#, kde-format
+msgctxt "@button"
+msgid "Hide Details"
+msgstr "Tafsilotlarni yaşiriş"
+
+#: widgets/messageviewer.cpp:88
+#, kde-format
+msgid "Save Attachment As"
+msgstr "Biriktirmani boşqa nom bilan saqlaş"
+
+#: widgets/messageviewer.cpp:108
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import public key"
+msgstr "Oçiq kalitni import qiliş"
+
+#: widgets/messageviewer.cpp:116
+#, kde-format
+msgctxt "to open"
+msgid "Open"
+msgstr "Oçiş"
+
+#: widgets/messageviewer.cpp:122
+#, kde-format
+msgid "&Save Attachment As…"
+msgstr "Biriktirmani &boşqa nom bilan saqlaş…"
+
+#: widgets/messageviewer.cpp:293
+#, kde-format
+msgid "Invitation"
+msgstr "Taklifnoma"
+
+#: widgets/messageviewer.cpp:297
+#, kde-format
+msgid "&Summary:"
+msgstr "&Qisqaça mazmun:"
+
+#: widgets/messageviewer.cpp:298
+#, kde-format
+msgid "&Organizer:"
+msgstr "&Taşkilotçi:"
+
+#: widgets/messageviewer.cpp:300
+#, kde-format
+msgid "&Location:"
+msgstr "&Manzil:"
+
+#: widgets/messageviewer.cpp:302
+#, kde-format
+msgid "&Start date:"
+msgstr "&Boşlaniş sanasi:"
+
+#: widgets/messageviewer.cpp:304
+#, kde-format
+msgid "&End date:"
+msgstr "&Tugaş sanasi:"
+
+#: widgets/messageviewer.cpp:307
+#, kde-format
+msgid "&Details:"
+msgstr "&Tafsilotlar:"
+
+#: widgets/messageviewer.cpp:310
+#, kde-format
+msgctxt "@info:status"
+msgid "Invitation is broken"
+msgstr "Taklifnoma buzilgan"
+
+#: widgets/messageviewer.cpp:320
+#, kde-format
+msgid "Encapsulated email"
+msgstr "Joylaştirilgan e-poçta"
+
+#: widgets/messageviewer.cpp:329 widgets/messageviewer.cpp:331
+#, kde-format
+msgid "Subject:"
+msgstr "Mavzu:"
+
+#: widgets/messageviewer.cpp:329
+#, kde-format
+msgctxt "Email has no subject"
+msgid "No subject"
+msgstr "Mavzu yöq"
+
+#: widgets/messageviewer.cpp:336 widgets/messageviewer.cpp:339
+#, kde-format
+msgid "From:"
+msgstr "Dan:"
+
+#: widgets/messageviewer.cpp:337 widgets/messageviewer.cpp:399
+#, kde-format
+msgctxt "@info:status missing 'From:', i.e. an unknown author"
+msgid "Unknown"
+msgstr "Nomalum"
+
+#: widgets/messageviewer.cpp:341
+#, kde-format
+msgid "Date:"
+msgstr "Sana:"
+
+#: widgets/messageviewer.cpp:394
+#, kde-format
+msgid "&Subject:"
+msgstr "&Mavzu:"
+
+#: widgets/messageviewer.cpp:397 widgets/messageviewer.cpp:399
+#, kde-format
+msgid "&From:"
+msgstr "&Kimdan:"
+
+#: widgets/messageviewer.cpp:402
+#, kde-format
+msgid "&Sender:"
+msgstr "&Yuboruvçi:"
+
+#: widgets/messageviewer.cpp:405
+#, kde-format
+msgid "&To:"
+msgstr "&Kimga:"
+
+#: widgets/messageviewer.cpp:408
+#, kde-format
+msgid "&CC:"
+msgstr "&Nusxa:"
+
+#: widgets/messageviewer.cpp:411
+#, kde-format
+msgid "&BCC:"
+msgstr "&Yaşirin nusxa:"
+
+#: widgets/messageviewer.cpp:414
+#, kde-format
+msgid "&Date:"
+msgstr "&Sana:"
+
+#: widgets/messageviewerbase_p.cpp:65
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Save"
+msgstr "&Saqlaş"
+
+#: widgets/messageviewerbase_p.cpp:71
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save Decrypted"
+msgstr "Şifrdan çiqarilganini saqlaş"
+
+#: widgets/messageviewerbase_p.cpp:77
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Print Preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: widgets/messageviewerbase_p.cpp:83
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Print"
+msgstr "&Çop etiş"
+
+#: widgets/messageviewerbase_p.cpp:89
+#, kde-format
+msgctxt "@action:button Previous email"
+msgid "Previous Message"
+msgstr "Oldingi xabar"
+
+#: widgets/messageviewerbase_p.cpp:95
+#, kde-format
+msgctxt "@action:button Next email"
+msgid "Next Message"
+msgstr "Keyingi xabar"
+
+#: widgets/messageviewerbase_p.cpp:101
+#, kde-format
+msgctxt "@action:button"
+msgid "View Source"
+msgstr "Manbani köriş"
+
+#: widgets/messageviewerbase_p.cpp:107
+#, kde-format
+msgctxt "@action:button"
+msgid "Use Fixed Font"
+msgstr "Qözzalmas kenglikdagi şriftdan foydalaniş"
+
+#: widgets/messageviewerbase_p.cpp:155
+#, kde-format
+msgctxt "window title if email subject is empty"
+msgid "(No Subject)"
+msgstr "(Mavzusiz)"
+
+#: widgets/messageviewerbase_p.cpp:163
+#, kde-format
+msgctxt "@title:window if there's no email to display"
+msgid "(No Message)"
+msgstr "(Xabarsiz)"
+
+#: widgets/messageviewerbase_p.cpp:178
+#, kde-kuit-format
+msgctxt "@info"
+msgid "No messages to display."
+msgstr "Körsatiş uçun xabarlar yöq."
+
+#: widgets/messageviewerbase_p.cpp:180
+#, kde-kuit-format
+msgctxt "@info"
+msgid "Unable to read the file <filename>%1</filename>, or the file doesn't contain any messages."
+msgstr "<filename>%1</filename> faylini öqib bölmadi yoki faylda heç qanday xabar yöq."
+
+#: widgets/messageviewerbase_p.cpp:247
+#, kde-format
+msgctxt "@info"
+msgid "File %1 could not be created."
+msgstr "%1 faylini yaratib bölmadi."
+
+#: widgets/messageviewerbase_p.cpp:247 widgets/messageviewerbase_p.cpp:253
+#, kde-format
+msgctxt "@title:window"
+msgid "Error Saving Message"
+msgstr "Xabarni saqlaşda xatolik"
+
+#: widgets/messageviewerbase_p.cpp:253
+#, kde-format
+msgctxt "@info"
+msgid "File %1 could not be written."
+msgstr "%1 fayliga yozib bölmadi."
+
+#: widgets/messageviewerbase_p.cpp:267 widgets/messageviewerbase_p.cpp:301
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Message"
+msgstr "Xabarni saqlaş"
+
+#: widgets/messageviewerbase_p.cpp:269 widgets/messageviewerbase_p.cpp:303
+#, kde-format
+msgctxt "File dialog accepted files"
+msgid "Email files (*.eml *.mbox *.mime)"
+msgstr "E-poçta fayllari (*.eml *.mbox *.mime)"
+
+#: widgets/messageviewerbase_p.cpp:285
+#, kde-format
+msgctxt "@info"
+msgid "The message doesn't seem to be encrypted. Saving the original message."
+msgstr "Xabar şifrlanmaganga öxşaydi. Asl xabar saqlanmoqda."
+
+#: widgets/messageviewerbase_p.cpp:291
+#, kde-format
+msgctxt "@info"
+msgid "Some parts of the message could not be decrypted. Save partially decrypted message?"
+msgstr "Xabarning baʼzi qismlarini şifrdan çiqarib bölmadi. Qisman şifrdan çiqarilgan xabar saqlansinmi?"
+
+#: widgets/messageviewerbase_p.cpp:292
+#, kde-format
+msgctxt "@title:window"
+msgid "Decryption failed"
+msgstr "Şifrdan çiqariş amalga oşmadi"
+
+#: widgets/messageviewerbase_p.cpp:301
+#, kde-format
+msgctxt "@title:window"
+msgid "Save Decrypted Message"
+msgstr "Şifrdan çiqarilgan xabarni saqlaş"
+
+#: widgets/messageviewerbase_p.cpp:315
+#, kde-format
+msgctxt "@title:window"
+msgid "Print"
+msgstr "Bosib çiqariş"
+
+#: widgets/messageviewerbase_p.cpp:332
+#, kde-format
+msgctxt "@title:window"
+msgid "Print Preview"
+msgstr "Çop etişdan oldin köriş"
+
+#: widgets/messageviewerdialog.cpp:42 widgets/messageviewerwindow.cpp:35
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&File"
+msgstr "&Fayl"
+
+#: widgets/messageviewerdialog.cpp:49
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&View"
+msgstr "&Köriniş"
+
+#: widgets/messageviewerdialog.cpp:54
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Navigation"
+msgstr "&Navigatsiya"
+
+#: widgets/messageviewerwindow.cpp:42
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "&Message"
+msgstr "&Xabar"

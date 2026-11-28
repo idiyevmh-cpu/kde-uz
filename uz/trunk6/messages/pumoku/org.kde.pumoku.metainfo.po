@@ -1,0 +1,52 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.pumoku.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-12-09 00:40+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.pumoku.metainfo.xml:11
+msgid "PuMoKu"
+msgstr "PuMoKu"
+
+#. (itstool) path: component/summary
+#: org.kde.pumoku.metainfo.xml:12
+msgid "A classic 9 × 9 sudoku game"
+msgstr "Klassik 9 × 9 sudoku öyini"
+
+#. (itstool) path: description/p
+#: org.kde.pumoku.metainfo.xml:28
+msgid "PuMoKu is a classic, 9 × 9 Sudoku solving game aimed for Plasma Mobile. It comes with flexible highlighting options and (touch) input methods, full undo stack and more."
+msgstr "PuMoKu — Plasma Mobile uçun möljallangan klassik 9 × 9 Sudoku yeçiş öyini. U moslaşuvçan ajratib körsatiş parametrlari, (sensorli) kiritiş usullari, töliq bekor qiliş tarixi va boşqalar bilan birga keladi."
+
+#. (itstool) path: ul/li
+#: org.kde.pumoku.metainfo.xml:30
+msgid "Input methods: Cell first, Number first or Hybrid"
+msgstr "Kiritiş usullari: Avval katak, Avval raqam yoki Gibrid"
+
+#. (itstool) path: ul/li
+#: org.kde.pumoku.metainfo.xml:31
+msgid "Built in sudoku generator"
+msgstr "Örnatilgan sudoku generatori"
+
+#. (itstool) path: ul/li
+#: org.kde.pumoku.metainfo.xml:32
+msgid "Automatic undo when the same action is repeated"
+msgstr "Bir xil amal takrorlanganda avtomatik bekor qiliş"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.pumoku.metainfo.xml:37
+msgid "PuMoKu game"
+msgstr "PuMoKu öyini"

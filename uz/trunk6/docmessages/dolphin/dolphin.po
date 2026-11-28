@@ -1,0 +1,2783 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: dolphin\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-31 01:04+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. Tag: title
+#: index.docbook:10
+#, no-c-format
+msgid "The &dolphin; Handbook"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:13
+#, no-c-format
+msgid "<firstname>Peter</firstname> <othername></othername> <surname>Penz</surname>"
+msgstr ""
+
+#. Tag: email
+#: index.docbook:18
+#, no-c-format
+msgid "peter.penz@gmx.at"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:21
+#, no-c-format
+msgid "<firstname>Orville</firstname> <surname>Bennett</surname>"
+msgstr ""
+
+#. Tag: address
+#: index.docbook:25
+#, no-c-format
+msgid "&Orville.Bennett.mail;"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:28
+#, no-c-format
+msgid "<firstname>Michael</firstname> <surname>Austin</surname>"
+msgstr ""
+
+#. Tag: email
+#: index.docbook:32
+#, no-c-format
+msgid "tuxedup@users.sourceforge.net"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:35
+#, no-c-format
+msgid "<firstname>David</firstname> <surname>Edmundson</surname>"
+msgstr ""
+
+#. Tag: email
+#: index.docbook:39
+#, no-c-format
+msgid "kde@davidedmundson.co.uk"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:42
+#, no-c-format
+msgid "<firstname>Alan</firstname> <surname>Blanchflower</surname>"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:46
+#, no-c-format
+msgid "<firstname>Frank</firstname> <surname>Reininghaus</surname>"
+msgstr ""
+
+#. Tag: email
+#: index.docbook:50
+#, no-c-format
+msgid "frank78ac@googlemail.com"
+msgstr ""
+
+#. Tag: author
+#: index.docbook:53
+#, no-c-format
+msgid "<firstname>Yuma</firstname> <surname>Kakei</surname>"
+msgstr ""
+
+#. Tag: email
+#: index.docbook:57
+#, no-c-format
+msgid "yumasansansan@gmail.com"
+msgstr ""
+
+#. Tag: trans_comment
+#: index.docbook:61
+#, no-c-format
+msgid "ROLES_OF_TRANSLATORS"
+msgstr ""
+
+#. Tag: holder
+#: index.docbook:66
+#, no-c-format
+msgid "Peter Penz"
+msgstr "Peter Penz"
+
+#. Tag: holder
+#: index.docbook:70
+#, no-c-format
+msgid "&Orville.Bennett;"
+msgstr ""
+
+#. Tag: holder
+#: index.docbook:71
+#, no-c-format
+msgid "Michael Austin"
+msgstr "Michael Austin"
+
+#. Tag: holder
+#: index.docbook:75
+#, no-c-format
+msgid "Frank Reininghaus"
+msgstr "Frank Reininghaus"
+
+#. Tag: holder
+#: index.docbook:79
+#, no-c-format
+msgid "Yuma Kakei"
+msgstr "Yuma Kakei"
+
+#. Tag: date
+#: index.docbook:84
+#, no-c-format
+msgid "2026-10-24"
+msgstr ""
+
+#. Tag: releaseinfo
+#: index.docbook:85
+#, no-c-format
+msgid "KDE Gear 26.12"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:88
+#, no-c-format
+msgid "&dolphin; is the default file manager by &kde;, designed with usability as a primary focus."
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:94
+#, no-c-format
+msgid "<keyword>KDE</keyword>"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:95
+#, no-c-format
+msgid "Dolphin"
+msgstr "Dolphin"
+
+#. Tag: keyword
+#: index.docbook:96
+#, no-c-format
+msgid "Filemanager"
+msgstr ""
+
+#. Tag: keyword
+#: index.docbook:97
+#, no-c-format
+msgid "file"
+msgstr "fayl"
+
+#. Tag: keyword
+#: index.docbook:98
+#, no-c-format
+msgid "management"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:104
+#, no-c-format
+msgid "Introduction"
+msgstr "Kiriş"
+
+#. Tag: para
+#: index.docbook:106
+#, no-c-format
+msgid "&dolphin; is &plasma;'s default file manager. It aims to improve usability at the user interface level. &dolphin; focuses only on being a file manager whereas &konqueror;, which was &kde;'s default file manager in &kde; 3 and can still be used for file management, is a universal viewer for many file types."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:113
+#, no-c-format
+msgid "This design approach allows the developers to concentrate on optimizing the user interface for the specific task of file management."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:118
+#, no-c-format
+msgid "Please report any problems or feature requests to the &dolphin; author via the bug report dialog. This is accessible from <menuchoice><guibutton>Open Menu</guibutton><guisubmenu>Help</guisubmenu> <guimenuitem>Report Bug...</guimenuitem></menuchoice> (the button represented by three horizontal lines at the right end of the toolbar, which can also be opened with <keycap>F10</keycap>) in the default mode without menubar, or from <menuchoice><guimenu>Help</guimenu><guimenuitem>Report Bug...</guimenuitem></menuchoice> if the menubar is shown."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:133
+#, no-c-format
+msgid "Using &dolphin;"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:136
+#, no-c-format
+msgid "&dolphin; User Interface"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:138
+#, no-c-format
+msgid "The screenshot below shows &dolphin;'s default user interface:"
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:143
+#, no-c-format
+msgid "Screenshot of &dolphin;'s default user interface"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:149
+#, no-c-format
+msgid "<phrase>&dolphin;'s default user interface.</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:151
+#, no-c-format
+msgid "<para>&dolphin;'s default user interface.</para>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:155
+#, no-c-format
+msgid "The elements of the default user interface are:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:160
+#, no-c-format
+msgid "The toolbar, which can be used for quick access to frequently used actions. At its right end is the <guibutton>Open Menu</guibutton> button, represented by three horizontal lines, which can also be opened with <keycap>F10</keycap>. It provides access to all commands of the application when the menubar is hidden. The toolbar can be customized by clicking it with the &RMB; and choosing <guimenuitem>Configure Toolbars...</guimenuitem> from the context menu, via <menuchoice><guibutton>Open Menu</guibutton><guisubmenu>Configure</guisubmenu> <guimenuitem>Configure Toolbars...</guimenuitem></menuchoice>, or via <menuchoice><guimenu>Settings</guimenu> <guimenuitem>Configure Toolbars...</guimenuitem></menuchoice> from the menubar."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:174 index.docbook:288
+#, no-c-format
+msgid "Screenshot of &dolphin;'s toolbar"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:180
+#, no-c-format
+msgid "The default toolbar."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:183
+#, no-c-format
+msgid "Toolbar items where the icon is sufficient for knowing the command do not have text alongside the icons. This can be changed by a &RMB; click and selecting the item text below <guilabel>Show Text</guilabel>. The <guibutton>Open Menu</guibutton> button at the right end of the toolbar is only displayed if the menubar is hidden."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:194
+#, no-c-format
+msgid "The location bar, which always displays the path to the current folder. By default it is placed in the middle of the toolbar. It can be switched between two different modes, see the <link linkend=\"location-bar\">section on the location bar</link> for details."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:201
+#, no-c-format
+msgid "The <link linkend=\"dolphin-view\">view</link>, which shows all files and folders in the current folder."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:206
+#, no-c-format
+msgid "The <link linkend=\"places-panel\"><guilabel>Places</guilabel> panel</link>, which provides quick access to bookmarked locations and disks or other media."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:210
+#, no-c-format
+msgid "The panel also provides <guilabel>Recent Files</guilabel> and <guilabel>Recent Locations</guilabel> entries, which list the files and folders you have used recently."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:215
+#, no-c-format
+msgid "The status bar, which is shown at the bottom left of the view by default. It displays the name, size and type of the file which is currently hovered over with the mouse, or the number and size of the files which are selected. If the status bar is set to full width in the <link linkend=\"preferences-dialog-interface-bars\">settings</link>, a zoom slider that allows you to adjust the size of the icons in the view can be shown at its right end."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:224
+#, no-c-format
+msgid "The menubar (hidden by default), which provides access to all commands and configuration options. See the <link linkend=\"commands-menubar\">Command Reference</link> for a list of all menu commands. The menubar can be toggled with <guimenuitem>Show Menubar</guimenuitem> (<keycombo action=\"simul\">&Ctrl;<keycap>M</keycap></keycombo>) from the <guimenu>Settings</guimenu> menu or the <guibutton>Open Menu</guibutton> button on the toolbar."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:231
+#, no-c-format
+msgid "If the menubar is hidden, all its actions are available from the <guibutton>Open Menu</guibutton> button."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:235
+#, no-c-format
+msgid "The additional <guilabel>Information</guilabel>, <guilabel>Folders</guilabel> and <guilabel>Terminal</guilabel> panels are hidden by default, for more information see <link linkend=\"panels\"><guilabel>Panels</guilabel>.</link>"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:248
+#, no-c-format
+msgid "The &dolphin; View"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:251
+#, no-c-format
+msgid "Using the View"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:253
+#, no-c-format
+msgid "The view displays all files and folders in the current folder. These items can be accessed or manipulated in different ways:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:259
+#, no-c-format
+msgid "A file or folder can be opened by double-clicking it with the &LMB; (or clicking it once, if <guilabel>Clicking files or folders</guilabel> in the <guilabel>Clicking</guilabel> section is set to <guilabel>Opens them</guilabel> in the &systemsettings; in the <menuchoice><guimenu>Workspace</guimenu> <guimenuitem>General Behavior</guimenuitem></menuchoice> module)."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:267
+#, no-c-format
+msgid "Clicking any item or the white area around the items with the &RMB; opens a context menu which provides access to many frequently used actions for the item or the current folder, respectively."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:273
+#, no-c-format
+msgid "If the &LMB; is pressed on an item, but not immediately released, the item can be dragged and dropped in another folder in the current view or in another &dolphin; view (in another &dolphin; window or in the same window if the view is split, see below) to move or copy it or to create a symbolic link. Items can even be dropped in another application to open them in that application."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:282
+#, no-c-format
+msgid "&dolphin; remembers the history of visited folders. To navigate backward or forward in the history, the corresponding buttons in the toolbar can be used:"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:294
+#, no-c-format
+msgid "The Back and Forward buttons in the toolbar."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:297
+#, no-c-format
+msgid "The <guibutton>Back</guibutton> and <guibutton>Forward</guibutton> buttons in the toolbar can be used to navigate in the history."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:305
+#, no-c-format
+msgid "If you click with the &MMB; the item in the history is opened in a new tab thus keeping the current tab with its content."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:311
+#, no-c-format
+msgid "&dolphin; View Appearance"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:313
+#, no-c-format
+msgid "The <guibutton>View Settings</guibutton> button in the toolbar controls the appearance of the view. Clicking the button itself cycles through the view modes. Clicking the arrow next to it opens a menu which contains the view modes, <guilabel>Zoom</guilabel> buttons for changing the size of the icons, and the <guisubmenu>Sort By</guisubmenu>, <guisubmenu>Group By</guisubmenu>, <guisubmenu>Show Additional Information</guisubmenu>, <guimenuitem>Show Previews</guimenuitem>, <guimenuitem>Show Hidden Files</guimenuitem>, <guimenuitem>Restore to Defaults</guimenuitem> and <guimenuitem>Adjust View Display Style...</guimenuitem> items:"
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:325
+#, no-c-format
+msgid "Screenshot of &dolphin;'s View Settings menu"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:331
+#, no-c-format
+msgid "The View Settings button in the toolbar, which controls the appearance of the view."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:333
+#, no-c-format
+msgid "The <guibutton>View Settings</guibutton> button in the toolbar, which controls the appearance of the view."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:340
+#, no-c-format
+msgid "All the settings discussed below can also be modified in the <guimenu>View</guimenu> menu and in the <link linkend=\"view-properties-dialog\">View Display Style dialog</link>. By default, all folders share the same display style. If you want each folder to remember its own display style, change this in the <link linkend=\"preferences-dialog-view-general\"><guilabel>General</guilabel> tab of the <guilabel>View</guilabel> settings</link>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:351
+#, no-c-format
+msgid "View Modes"
+msgstr "Köriniş rejimlari"
+
+#. Tag: para
+#: index.docbook:353
+#, no-c-format
+msgid "&dolphin; has three view modes, which can be selected with the <guibutton>View Settings</guibutton> button or in <menuchoice><guimenu>View</guimenu><guisubmenu>Change View Mode</guisubmenu></menuchoice>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:360
+#, no-c-format
+msgid "In the <guibutton>Icons</guibutton> view, which is the default, files will be represented by an icon that visualizes the file type, and a folder icon will be shown for subfolders. The names of folders and files, and the items enabled in <menuchoice><guimenu>View</guimenu><guisubmenu>Show Additional Information</guisubmenu></menuchoice>, are displayed below the icons."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:368
+#, no-c-format
+msgid "The <guilabel>Compact</guilabel> view shows the folder contents as icons with the name beside it and the items enabled in <menuchoice><guimenu>View</guimenu><guisubmenu>Show Additional Information</guisubmenu></menuchoice> below the name. The items are grouped in columns similar to the <guilabel>Short View</guilabel> in the &kde; file dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:376
+#, no-c-format
+msgid "In the <guibutton>Details</guibutton> view, the folder contents are displayed as a detailed list which contains the name, size and last modification time of each item. Additional columns can be added by clicking a column header with the &RMB;."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:382
+#, no-c-format
+msgid "In the context menu of the header line, you can add or remove side padding by checking or unchecking the respective menu item and choose between a custom or automatic column width. Automatic width adjusts the width of all columns once to display the longest item in the column completely, except for the <guilabel>Name</guilabel> column where the extension is replaced by <quote>...</quote>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:388
+#, no-c-format
+msgid "The order of columns can be changed by drag and drop of column headers, except for the <guilabel>Name</guilabel> header, which is always the first column in this view."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:391
+#, no-c-format
+msgid "The details view allows you to view the current folder in a tree-like fashion if <link linkend=\"preferences-dialog-view-details\"> <guilabel>Expandable</guilabel> folders</link> are enabled: Each subfolder of the current folder can be <quote>expanded</quote> or <quote>collapsed</quote> by clicking on the <guiicon>></guiicon> or <guiicon>v</guiicon> icon next to it."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:402
+#, no-c-format
+msgid "<screeninfo>Grouped View</screeninfo>"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:408
+#, no-c-format
+msgid "<phrase>Grouped View</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:410
+#, no-c-format
+msgid "All view modes support grouping. The attribute used for grouping can be selected in <menuchoice><guimenu>View</guimenu><guisubmenu>Group By</guisubmenu></menuchoice>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:419
+#, no-c-format
+msgid "Information in the View"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:420
+#, no-c-format
+msgid "In all view modes &dolphin; shows at least an icon and a name for each item. Using <guisubmenu>Show Additional Information</guisubmenu> in the <guimenu>View</guimenu> menu or the context menu of the header in <guilabel>Details</guilabel> mode, you can select more information for each item to be shown:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:427
+#, no-c-format
+msgid "<guimenuitem>Size</guimenuitem>, <guimenuitem>Modified</guimenuitem>, <guimenuitem>Created</guimenuitem>, <guimenuitem>Accessed</guimenuitem>, <guimenuitem>Type</guimenuitem>, <guimenuitem>Rating</guimenuitem>, <guimenuitem>Tags</guimenuitem> or <guimenuitem>Comment</guimenuitem>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:434
+#, no-c-format
+msgid "If file indexing is enabled, additional information depending on the file type can be selected in the following submenus:"
+msgstr ""
+
+#. Tag: member
+#: index.docbook:437
+#, no-c-format
+msgid "<guisubmenu>Document</guisubmenu>: Title, author, publisher, page count, word count and line count"
+msgstr ""
+
+#. Tag: member
+#: index.docbook:438
+#, no-c-format
+msgid "<guisubmenu>Image</guisubmenu>: Date photographed, dimensions, height, width and orientation"
+msgstr ""
+
+#. Tag: member
+#: index.docbook:439
+#, no-c-format
+msgid "<guisubmenu>Audio</guisubmenu>: Album, artist, audio codec, bitrate, duration, genre, release year and track"
+msgstr ""
+
+#. Tag: member
+#: index.docbook:440
+#, no-c-format
+msgid "<guisubmenu>Video</guisubmenu>: Aspect ratio, audio codec, bitrate, color space, dimensions, duration, frame rate, height, width, pixel format and video codec"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:445
+#, no-c-format
+msgid "The <guisubmenu>Other</guisubmenu> submenu allows you to select <guimenuitem>Path</guimenuitem>, <guimenuitem>Folder Name</guimenuitem>, <guimenuitem>File Extension</guimenuitem>, <guimenuitem>Deletion Time</guimenuitem>, <guimenuitem>Link Destination</guimenuitem>, <guimenuitem>Downloaded From</guimenuitem>, <guimenuitem>Permissions</guimenuitem>, <guimenuitem>Owner</guimenuitem> or <guimenuitem>User Group</guimenuitem>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:456
+#, no-c-format
+msgid "Preview"
+msgstr "Oldindan köriş"
+
+#. Tag: para
+#: index.docbook:458
+#, no-c-format
+msgid "If <guimenuitem>Show Previews</guimenuitem> is enabled, the icons are based on the actual file or folder contents; &eg; for images a scaled down preview of the image is shown."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:467
+#, no-c-format
+msgid "Split"
+msgstr "Böliş"
+
+#. Tag: para
+#: index.docbook:469
+#, no-c-format
+msgid "If the <guibutton>Split</guibutton> button in the toolbar is clicked, two views are shown which can display the contents of different folders. This can be convenient for moving or copying files. While the view is split, the button is labeled <guibutton>Close</guibutton> and closes one of the two views."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:481
+#, no-c-format
+msgid "Selecting Items in the View"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:483
+#, no-c-format
+msgid "There are several ways to select items in the view. Once a group of items is selected, all actions, such as <menuchoice><guimenuitem>Cut</guimenuitem></menuchoice>, <menuchoice><guimenuitem>Copy</guimenuitem></menuchoice>, <menuchoice><guimenuitem>Move to Trash</guimenuitem></menuchoice>, and drag and drop operations, affect all selected items."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:493
+#, no-c-format
+msgid "Selecting Items Using the Mouse"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:497
+#, no-c-format
+msgid "You can press the &LMB; somewhere in the view and draw a rectangle around a group of items before releasing the button. This will select all items in the rectangle and clear the previous selection. If the &Shift; key is pressed during the selection process, the previous selection is kept."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:504
+#, no-c-format
+msgid "If the &Ctrl; key is pressed while an item is clicked with the &LMB;, the selection state of this item is toggled. If the &Ctrl; key is pressed while a rectangle is drawn around a group of items as described above, the selection state of all items in the rectangle will be toggled."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:511
+#, no-c-format
+msgid "If the &Shift; key is pressed while an item is clicked with the &LMB;, all items between the previous current item and the clicked item will be selected."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:516
+#, no-c-format
+msgid "If <guilabel>Show selection marker</guilabel> is enabled in the <link linkend=\"preferences-dialog-view-general\"><guilabel>General</guilabel> tab of the <guilabel>View</guilabel> settings</link>, a small <guiicon>+</guiicon> or <guiicon>-</guiicon> button appears in the top left corner of the item which is currently hovered over with the mouse. Clicking this sign selects or deselects the item, respectively."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:525
+#, no-c-format
+msgid "In selection mode, which can be turned on with <menuchoice><guimenu>Edit</guimenu><guimenuitem>Select Files and Folders</guimenuitem></menuchoice> or by pressing <keycap>Space</keycap>, clicking an item with the &LMB; selects or deselects it. A bar with actions for the selected items is shown at the bottom of the view. Click <guibutton>Exit Selection Mode</guibutton> or press &Esc; to leave this mode."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:538
+#, no-c-format
+msgid "Selecting Items Using the Keyboard"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:542
+#, no-c-format
+msgid "If an arrow key, <keycap>Page Up</keycap>, <keycap>Page Down</keycap>, <keycap>Home</keycap>, or <keycap>End</keycap> is pressed, the new current item is selected, and the previous selection is cleared."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:548
+#, no-c-format
+msgid "If the &Ctrl; key is held while one of the above keys is pressed, the selection remains unchanged."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:553
+#, no-c-format
+msgid "If the &Shift; key is held while one of the above keys is pressed, all items between the previous current item and the new current item will be selected."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:558
+#, no-c-format
+msgid "If <keycombo action=\"simul\">&Ctrl;<keysym>Space</keysym></keycombo> is pressed, the selection state of the current item is toggled."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:563
+#, no-c-format
+msgid "<keycombo action=\"simul\">&Ctrl;<keycap>A</keycap></keycombo> selects all items in the view."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:568
+#, no-c-format
+msgid "<keycombo action=\"simul\">&Ctrl;&Shift;<keycap>A</keycap></keycombo> toggles the selection state of all items in the view."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:573
+#, no-c-format
+msgid "Select a file or folder by typing the first few letters of its name and the first matching item is selected. To clear the selection and cancel the keyboard search press &Esc; or wait longer than the timeout of 1 second."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:591
+#, no-c-format
+msgid "Location Bar"
+msgstr "Manzil paneli"
+
+#. Tag: para
+#: index.docbook:593
+#, no-c-format
+msgid "The location bar displays the path to the current folder. By default it is part of the toolbar. If you remove the <guilabel>Location Bar</guilabel> item from the toolbar in the <guilabel>Configure Toolbars</guilabel> dialog, it is shown above &dolphin;'s view instead. If the view is split, each view has its own location bar. The location bar has two modes."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:602
+#, no-c-format
+msgid "Bread Crumb Mode"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:604
+#, no-c-format
+msgid "In the <quote>bread crumb</quote> mode, which is the default, each folder name in the path to the current folder is a button which can be clicked to quickly open that folder. Moreover, clicking the <quote>&gt;</quote> sign to the right of a folder opens a menu which allows you to quickly open a subfolder of that folder."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:612
+#, no-c-format
+msgid "Screenshot of the location bar in bread crumb mode"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:618
+#, no-c-format
+msgid "<phrase>Location bar in bread crumb mode.</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:620
+#, no-c-format
+msgid "<para>Location bar in bread crumb mode.</para>"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:627
+#, no-c-format
+msgid "Editable Mode"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:629
+#, no-c-format
+msgid "When in bread crumb mode, clicking in the gray area to the right of the path with the &LMB; switches the location bar to <quote>editable</quote> mode, in which the path can be edited using the keyboard. To switch back to bread crumb mode, click the check mark at the right of the location bar with the &LMB;."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:637
+#, no-c-format
+msgid "Screenshot of the location bar in editable mode"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:643
+#, no-c-format
+msgid "<phrase>Location bar in editable mode.</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:645
+#, no-c-format
+msgid "<para>Location bar in editable mode.</para>"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:650
+#, no-c-format
+msgid "Using KIO Workers"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:652
+#, no-c-format
+msgid "If the location bar is empty in editable mode, a drop down box appears in front of the bar listing all available KIO workers on your system. KIO workers are programs built into &kde; which add support for many different protocols to &dolphin; and other &kde; applications."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:657
+#, no-c-format
+msgid "For example with the <quote>fish</quote> KIO worker &dolphin; can be used to manage files and folders on a remote host that is accessible via <acronym>SSH</acronym>. To do this you would type <userinput>fish://username@remotehost</userinput> into the location bar. Similar remote file management can be done on remote hosts accessible via the &FTP;, &NFS;, SFTP, &SMB; (&CIFS;) or webdav protocols."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:663
+#, no-c-format
+msgid "It is also possible to use the KIO workers drop down box to access the desktop folder, fonts, installed programs, trash and devices attached to your computer. See the drop down box for the full list of capabilities available from KIO workers on your system."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:668
+#, no-c-format
+msgid "Screenshot of the list of KIO workers"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:674
+#, no-c-format
+msgid "Location bar showing list of available KIO workers."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:676
+#, no-c-format
+msgid "List of available KIO workers."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:684
+#, no-c-format
+msgid "Places and Context"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:686
+#, no-c-format
+msgid "If the <guilabel>Places</guilabel> panel is hidden; in both modes an additional icon in front of the path is displayed. This icon can be clicked with the &LMB; to open a menu which offers quick access to <quote>places</quote> and storage media. See the <link linkend=\"places-panel\">section about the Places Panel</link> for details."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:694
+#, no-c-format
+msgid "<screeninfo>Location bar with Places icon</screeninfo>"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:700
+#, no-c-format
+msgid "<phrase>Location bar with Places icon</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:705
+#, no-c-format
+msgid "The context menu of the location bar offers actions to copy and paste the path using the clipboard, to open the current folder in a new tab or window, and to switch between the modes (<guimenuitem>Edit</guimenuitem> and <guimenuitem>Navigate</guimenuitem>). Check <guimenuitem>Show Full Path</guimenuitem> to display the full path starting with the root folder of the file system instead of the path starting with the current places entry."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:713
+#, no-c-format
+msgid "<screeninfo>Location bar context menu</screeninfo>"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:719
+#, no-c-format
+msgid "<phrase>Location bar context menu</phrase>"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:729
+#, no-c-format
+msgid "Panels"
+msgstr "Panellar"
+
+#. Tag: para
+#: index.docbook:731
+#, no-c-format
+msgid "&dolphin; allows a number of panels to be placed next to the view. These can be enabled in <menuchoice><guimenu>View</guimenu><guisubmenu>Show Panels</guisubmenu></menuchoice>. By unlocking the panels and clicking and dragging a panel title, the panel can be moved to a different position, even outside the window."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:739
+#, no-c-format
+msgid "Places"
+msgstr "Joylar"
+
+#. Tag: para
+#: index.docbook:742
+#, no-c-format
+msgid "The <guilabel>Places</guilabel> panel is located at the left of the window by default. The <guilabel>Places</guilabel> panel shows any locations you have bookmarked. It also shows remote locations, recently accessed items and any disk or media attached to the computer. The order of these entries can be changed by drag and drop."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:749
+#, no-c-format
+msgid "The easiest way to add a folder to the <guilabel>Places</guilabel> panel is to drag it and drop it in the panel. Moreover, you can click inside the panel with the &RMB; and choose <menuchoice><guimenuitem>Add Entry...</guimenuitem></menuchoice> from the context menu. The first procedure creates a system wide bookmark, the second procedure can be used to add the current path of the location bar or any desired folder or device. A dialog opens where label, location and icon can be edited and the usage of this entry can be restricted to &dolphin;."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:759
+#, no-c-format
+msgid "A &RMB; click opens the context menu to edit, add, hide or remove entries and change the icon size to one of the predefined values or lock/unlock the panels."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:762
+#, no-c-format
+msgid "The context menu has an action to open the entry in a new tab. Devices can be unmounted using the context menu."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:768
+#, no-c-format
+msgid "Information"
+msgstr "Malumot"
+
+#. Tag: para
+#: index.docbook:770
+#, no-c-format
+msgid "The <guilabel>Information</guilabel> panel shows extended information about the selected items(s) or about the current folder or the file which is currently hovered over with the mouse, including size, type, and date of last modification. It also features a large preview of the selected item and allows you to assign a rating, tags, and comments to it."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:781
+#, no-c-format
+msgid "Folders"
+msgstr "Jildlar"
+
+#. Tag: para
+#: index.docbook:783
+#, no-c-format
+msgid "The <guilabel>Folders</guilabel> panel shows a tree view structure of the file system. It only shows folders. Clicking a folder with the &LMB; opens this folder in the &dolphin; view."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:788
+#, no-c-format
+msgid "Use <guimenuitem>Limit to Home Directory</guimenuitem> in the context menu of the panel to hide all folders from the tree view except your <guilabel>Home</guilabel> while you are inside it."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:795
+#, no-c-format
+msgid "Terminal"
+msgstr "Terminal"
+
+#. Tag: para
+#: index.docbook:797
+#, no-c-format
+msgid "This panel contains a terminal. The terminal will open at the folder currently shown in the &dolphin; view. Changing the folder in the active &dolphin; view will update the working folder of the terminal. Changing the directory in the terminal will update the working folder in the &dolphin; view. The terminal only works with local media."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:810
+#, no-c-format
+msgid "Quick Tips"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:812
+#, no-c-format
+msgid "The following are a number of tips to save time when using &dolphin;."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:817
+#, no-c-format
+msgid "Quick Bookmarking"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:819
+#, no-c-format
+msgid "To quickly create a bookmark in the <guilabel>Places</guilabel> panel for the current folder, &RMB; click in the work space and click <menuchoice><guimenuitem>Add to Places</guimenuitem></menuchoice> in the context menu."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:826
+#, no-c-format
+msgid "The corresponding menu item visibility can be toggled via the <link linkend=\"preferences-dialog-context-menu\">&dolphin; context menu settings</link>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:835
+#, no-c-format
+msgid "Filtering Files"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:837
+#, no-c-format
+msgid "&dolphin; is capable of filtering files, &ie; showing only those items in the view whose name contains a given text. For example, if you wish to show only the <acronym>MP3</acronym> files within a folder, you could filter for <quote>.mp3</quote>. This would then filter out all files whose name does not contain <quote>.mp3</quote>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:844
+#, no-c-format
+msgid "To filter files, first enable the filter bar, either by pressing <keycombo action=\"simul\">&Ctrl;<keycap>I</keycap></keycombo> or via the menu: <menuchoice> <guimenu>Edit</guimenu> <guimenuitem>Filter...</guimenuitem> </menuchoice>. You can then enter the text to be filtered for in the filter bar. The filter bar can be disabled either by pressing &Esc;, or with a &LMB; click on the <guiicon>Hide Filter Bar</guiicon> icon."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:852
+#, no-c-format
+msgid "The drop down box in the filter bar selects how the entered text is interpreted: <guilabel>Plain Text</guilabel>, <guilabel>Glob Pattern</guilabel> (&eg; <userinput>*.mp3</userinput>) or <guilabel>Regular Expression</guilabel>. The <guilabel>Match case</guilabel> button makes the filter case sensitive, and the <guilabel>Keep Filter When Changing Folders</guilabel> button keeps the filter active when you open another folder."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:864
+#, no-c-format
+msgid "Finding Files and Searching in Files"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:867
+#, no-c-format
+msgid "&dolphin; is capable of searching for files and for content in files. If <keycombo action=\"simul\"> &Ctrl;<keycap>F</keycap></keycombo> is pressed, <menuchoice> <guimenu>Edit</guimenu> <guimenuitem>Search...</guimenuitem> </menuchoice> is used, or the <guibutton>Search</guibutton> button in the toolbar is clicked, the search bar will open already set up to search for files within the current folder and any sub-folders. Start to type into the input box and the search starts immediately."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:875
+#, no-c-format
+msgid "<screeninfo>Search files and for content in files</screeninfo>"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:881
+#, no-c-format
+msgid "<phrase>Search files and for content in files</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:883
+#, no-c-format
+msgid "&dolphin; searching files and for content in files."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:888
+#, no-c-format
+msgid "With <guilabel>Simple search</guilabel>, the search is case insensitive, and the search term is interpreted as a regular expression, not as a wildcard pattern. For example, use <userinput>.*</userinput> instead of <userinput>*</userinput> to match any number of characters: <userinput>report.*2026</userinput> finds files whose names contain <quote>report</quote> followed by <quote>2026</quote>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:894
+#, no-c-format
+msgid "The buttons below the input box select where to search. <guibutton>Here</guibutton> searches in the folder which was open when the search was started and its sub-folders. <guibutton>Everywhere</guibutton> searches all indexed locations if file indexing is used, and all folders starting from the root folder otherwise."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:900
+#, no-c-format
+msgid "<screeninfo>Search with filter options</screeninfo>"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:906
+#, no-c-format
+msgid "<phrase>Search with filter options</phrase>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:908
+#, no-c-format
+msgid "&dolphin; searching with the <guibutton>Filter</guibutton> options."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:912
+#, no-c-format
+msgid "Use the <guibutton>Filter</guibutton> button next to the input box to refine the manner of searching:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:918
+#, no-c-format
+msgid "<guilabel>Search in</guilabel> selects whether only <guilabel>File names</guilabel> or also <guilabel>File contents</guilabel> are searched."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:923
+#, no-c-format
+msgid "<guilabel>Search using</guilabel> selects the search tool. <guilabel>Simple search</guilabel> searches the files directly and works without any preparation. <guilabel>File Indexing</guilabel> uses the database of the file indexer (Baloo), which provides results very quickly, but only finds files in indexed folders. Which folders are indexed can be configured in the &systemsettings;."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:931
+#, no-c-format
+msgid "If <guilabel>File Indexing</guilabel> is used, the results can be narrowed down further by <guilabel>File Type</guilabel>, <guilabel>Modified since</guilabel>, <guilabel>Rating</guilabel> and <guilabel>Tags</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:937
+#, no-c-format
+msgid "For more advanced searches, the button at the bottom installs or opens <application>KFind</application>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:943
+#, no-c-format
+msgid "Use the Save icon at the right end of the input box to save a search to the <guilabel>Places</guilabel> panel to quickly access it again in the future."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:949
+#, no-c-format
+msgid "Mounting Storage Media"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:951
+#, no-c-format
+msgid "A quick way to mount Storage Media is to click on the device in the <guilabel>Places</guilabel> panel. This will mount and open the device in &dolphin;."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:959
+#, no-c-format
+msgid "Undo Actions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:961
+#, no-c-format
+msgid "&dolphin; is capable of undoing changes you have made to files. For example if you moved a file to the Trash, &dolphin; can undo this and move it back to its original location. To undo an action, press <keycombo action=\"simul\">&Ctrl;<keycap>Z</keycap></keycombo> or select <menuchoice> <guimenu>Edit</guimenu> <guimenuitem>Undo: (action name)</guimenuitem> </menuchoice> in the menu, &eg; <guimenuitem>Undo: Rename</guimenuitem>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:972
+#, no-c-format
+msgid "Renaming A Batch Of Files"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:973
+#, no-c-format
+msgid "&dolphin; is capable of renaming a number of files at the same time. Each file will have the file name specified, including a number, &eg;, Image1.jpg, Image2.jpg, Image3.jpg. This can be useful, &eg;, for pictures taken with a digital camera."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:979
+#, no-c-format
+msgid "If you wish to rename a batch of files, first select the files to be renamed. This can be done by pressing the &LMB; and drawing a rectangle around the files to be renamed before releasing it, or by holding &Ctrl; and clicking each file to be renamed (see <link linkend=\"selection\">Selecting Items in the View</link> for more details on item selection). Then open the batch-rename dialog by pressing <keycap>F2</keycap> or via the File menu: <menuchoice> <guimenu>File</guimenu> <guimenuitem>Rename...</guimenuitem> </menuchoice>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:989
+#, no-c-format
+msgid "Then enter the name you wish to give the files. The # character must be present within the name. The files will then be renamed, where the <userinput>#</userinput> character is replaced by a different consecutive number for each file."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:995
+#, no-c-format
+msgid "If all file extensions in your selection are different, the name of all files can be changed without using a <userinput>#</userinput> placeholder while preserving the file extensions. This is &eg; useful to rename a video file and all associated subtitle files, which have the same filename, but different extensions."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1003
+#, no-c-format
+msgid "Comparing A Selection Of Files or Folders"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1005
+#, no-c-format
+msgid "If the &kompare; application is installed, you can use it to see the differences between two files or folders."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1010
+#, no-c-format
+msgid "First select the two files or folders to be compared. Then launch the &kompare; application via the Tools menu: <menuchoice> <guimenu>Tools</guimenu> <guimenuitem>Compare Files</guimenuitem> </menuchoice>. &kompare; will then open showing the differences between the files or folders."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1023
+#, no-c-format
+msgid "Configuring &dolphin;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1025
+#, no-c-format
+msgid "&dolphin; distinguishes two different kinds of settings:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1030
+#, no-c-format
+msgid "Settings which affect the general behavior of &dolphin;. These can be configured using the <link linkend=\"preferences-dialog\">Preferences Dialog</link>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1035
+#, no-c-format
+msgid "Settings which determine how the contents of a folder are displayed in &dolphin;. These settings are called <link linkend=\"view-properties\">View Display Styles</link> and can be controlled with toolbar buttons, via the <guimenu>View</guimenu> menu, and with the <link linkend=\"view-properties-dialog\">View Display Style dialog</link>. In the default configuration, all folders use the same display style, but &dolphin; can also be configured to remember each folder's display style separately in the <link linkend=\"preferences-dialog-view-general\"><guilabel>General</guilabel> tab of the <guilabel>View</guilabel> settings</link>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1051
+#, no-c-format
+msgid "The &dolphin; Preferences Dialog"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1052
+#, no-c-format
+msgid "The Preferences Dialog is opened via <menuchoice><guibutton>Open Menu</guibutton><guisubmenu>Configure</guisubmenu> <guimenuitem>Configure &dolphin;...</guimenuitem></menuchoice>, or via <menuchoice><guimenu>Settings</guimenu><guimenuitem>Configure &dolphin;...</guimenuitem></menuchoice> if the menubar is shown. The settings are divided into several groups which can be accessed by clicking the corresponding icon on the left of the dialog. The search field above the icons can be used to find a setting quickly."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1062
+#, no-c-format
+msgid "Parts of the <guilabel>Interface</guilabel> and <guilabel>View</guilabel> settings are shared with &konqueror; in filemanager mode."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1067
+#, no-c-format
+msgid "Interface"
+msgstr "Interfeys"
+
+#. Tag: para
+#: index.docbook:1069
+#, no-c-format
+msgid "This group contains settings which control the general behavior and appearance of &dolphin;'s window. The group is divided further into five subgroups which can be accessed using the tab bar at the top."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:1075
+#, no-c-format
+msgid "Screenshot of the Interface settings in &dolphin;'s preferences dialog"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:1081
+#, no-c-format
+msgid "Interface Settings."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1083
+#, no-c-format
+msgid "Interface Settings in &dolphin;'s Preferences Dialog."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1090
+#, no-c-format
+msgid "Folders &amp; Tabs Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1094
+#, no-c-format
+msgid "The <guilabel>Show on startup</guilabel> option allows choosing what is shown when &dolphin; is started."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1098
+#, no-c-format
+msgid "If the <guilabel>Folders, tabs, and window state from last time</guilabel> item is selected then"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1103
+#, no-c-format
+msgid "When launched from the &GUI; or CLI without any &URL;s, &dolphin; restores session"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1106
+#, no-c-format
+msgid "When rebooting with &dolphin; open, it restores session normally after the system comes back"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1109
+#, no-c-format
+msgid "When launched with &URL;s, &dolphin; window is opened showing those &URL;s instead of restoring session"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1112
+#, no-c-format
+msgid "When &dolphin; is already running and a new window is opened, that new window shows a single tab with the same &URL; as was visible in the previously-open &dolphin; instance"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1115
+#, no-c-format
+msgid "Otherwise, select the second item to always open a specific folder on startup. The location of the folder can be entered directly or chosen in a dialog which can be opened by clicking the button showing a <quote>folder</quote> icon. Moreover, the current location or the default location (which is the user's home folder) can be used as the startup folder by clicking the <guibutton>Use Current Location</guibutton> or <guibutton>Use Default Location</guibutton> button."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1124
+#, no-c-format
+msgid "<guilabel>Keep a single Dolphin window, opening new folders in tabs</guilabel> controls whether &dolphin; should open a new folder in a new tab of the current instance when called externally. If not enabled, the new folders will be opened in new instances of &dolphin;. By default this option is disabled."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1131
+#, no-c-format
+msgid "<guilabel>Show full path in title bar</guilabel> makes it easy to distinguish between files or folders with the same name in different folders."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1136
+#, no-c-format
+msgid "<guilabel>Show filter bar</guilabel> controls if the filter bar is shown in new windows or not. See the <link linkend=\"filter-files\">section on the filter bar</link> for details."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1142
+#, no-c-format
+msgid "<guilabel>Always show tab bar</guilabel> shows the tab bar even if only one tab is open, and <guilabel>Show close button on tabs</guilabel> adds a button to each tab for closing it."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1148
+#, no-c-format
+msgid "<guilabel>Tab style</guilabel> controls the width of the tabs: the width of each tab can adapt to the folder name, all tabs can have the same fixed width, or the tabs can span the available width."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1154
+#, no-c-format
+msgid "<guilabel>Open new tabs</guilabel> controls whether a new tab is opened <guilabel>After current tab</guilabel> or <guilabel>At end of tab bar</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1159
+#, no-c-format
+msgid "<guilabel>When closing a split view</guilabel> controls which view is closed when you turn off the split view mode, &eg; by pressing <keycap>F3</keycap>: <guilabel>Close the active pane</guilabel>, <guilabel>Close the inactive pane</guilabel> or <guilabel>Close the right pane</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1166
+#, no-c-format
+msgid "<guilabel>Open new windows in split view mode</guilabel> controls if the <link linkend=\"split-view\">&dolphin; view</link> is split in new windows or not."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1176
+#, no-c-format
+msgid "Previews Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1178
+#, no-c-format
+msgid "In this tab, you can configure for which file types previews are shown. Moreover, the maximum size of files on local and remote storage for which previews are generated can be chosen."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1183
+#, no-c-format
+msgid "If <guilabel>Show previews for folders</guilabel> is enabled, previews of some files in a folder on remote storage will be shown inside the folder's icon. This can be slow and use a lot of network resources, so you might want to disable it on slow or metered connections."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1192
+#, no-c-format
+msgid "Confirmations Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1193
+#, no-c-format
+msgid "In this tab, you can enable warning dialogs that are shown before potentially harmful actions, such as moving files or folders to the trash, deleting them, emptying the trash, or closing windows with multiple tabs."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1198
+#, no-c-format
+msgid "It is also possible to choose the default action <guilabel>When opening an executable file</guilabel>. There are three options, namely <guilabel>Always ask</guilabel>, <guilabel>Open in application</guilabel>, and <guilabel>Run script</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1201
+#, no-c-format
+msgid "The settings in the <guilabel>Ask for confirmation in KDE applications when</guilabel> section affect file operations in &dolphin;, &konqueror;, &gwenview; and all &kde; applications using the default &kde; file dialog, whereas the settings in the <guilabel>Ask for confirmation in Dolphin when</guilabel> section are &dolphin; specific settings."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1209
+#, no-c-format
+msgid "Panels Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1210
+#, no-c-format
+msgid "In this tab, you can configure the <link linkend=\"information-panel\"><guilabel>Information</guilabel></link> panel: whether it shows previews, plays media files automatically, shows the item which is hovered over with the mouse, and whether dates are shown in long or condensed format. You can also limit the <link linkend=\"folders-panel\"><guilabel>Folders</guilabel></link> panel to the home folder while you are inside it."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1217
+#, no-c-format
+msgid "These settings are also available in the context menu of each panel."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1223
+#, no-c-format
+msgid "Status &amp; Location bars Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1227
+#, no-c-format
+msgid "The <guilabel>Status Bar</guilabel> option controls the appearance of the status bar. The <guilabel>Small</guilabel> status bar, which is the default, is shown at the bottom left of the view. The <guilabel>Full width</guilabel> status bar spans the whole width of the view, and <guilabel>Show zoom slider</guilabel> adds a slider for changing the size of the icons to it. The status bar can also be <guilabel>Disabled</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1235
+#, no-c-format
+msgid "<guilabel>Make location bar editable</guilabel> controls if the location bar is in editable mode on startup. The bread crumb mode of the location bar is used otherwise. See the <link linkend=\"location-bar\">section about the location bar</link> for details about the two modes."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1242
+#, no-c-format
+msgid "If <guilabel>Show full path inside location bar</guilabel> is enabled, the full path of the current location is shown in the bread crumb mode of the location bar. Otherwise, a shortened version of the path is shown if it begins with the path of one of the places in the <guilabel>Places</guilabel> panel."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1256
+#, no-c-format
+msgid "View"
+msgstr "Köriniş"
+
+#. Tag: para
+#: index.docbook:1258
+#, no-c-format
+msgid "This group contains settings which control the behavior of &dolphin;'s view. The group is divided further into five subgroups which can be accessed using the tab bar at the top. The <guilabel>Icons</guilabel>, <guilabel>Compact</guilabel> and <guilabel>Details</guilabel> tabs contain the settings of the three view modes."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:1265
+#, no-c-format
+msgid "Screenshot of the View settings in &dolphin;'s preferences dialog"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:1271
+#, no-c-format
+msgid "View Settings."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1273
+#, no-c-format
+msgid "View Settings in &dolphin;'s Preferences Dialog."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1280
+#, no-c-format
+msgid "General Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1284
+#, no-c-format
+msgid "The <guilabel>Display style</guilabel> option controls whether the same <link linkend=\"view-properties\">view display style</link> is used for all folders (<guilabel>Use common display style for all folders</guilabel>, the default), or whether each folder remembers its own view display style (<guilabel>Remember display style for each folder</guilabel>). Some special views like search results, recent files, or trash always use their own display style."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1293
+#, no-c-format
+msgid "If <guilabel>Use icons view mode for locations which mostly contain media files</guilabel> is enabled, folders which mostly contain images or videos are shown in the <guilabel>Icons</guilabel> view mode."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1299
+#, no-c-format
+msgid "Compressed files (archives) will be opened inside &dolphin;, and not in an external application, if <guilabel>Browse compressed files as folders</guilabel> is enabled."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1304
+#, no-c-format
+msgid "If <guilabel>Open folders during drag operations</guilabel> is enabled, dragging an item with the mouse and hovering over a folder with it for a short time will open that folder. This allows you to move or copy items quickly to folders which are several levels deeper in the folder hierarchy."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1311
+#, no-c-format
+msgid "When hovering over a file or folder with the mouse, a small window with relevant information is shown if <guilabel>Show item information on hover</guilabel> is enabled."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1316
+#, no-c-format
+msgid "<guilabel>Show selection marker</guilabel> shows a small <guibutton>+</guibutton> or <guibutton>-</guibutton> button above an item's icon if the item is hovered over with the mouse. These can be used to select or deselect the item."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1322
+#, no-c-format
+msgid "Enable <guilabel>Rename single items inline</guilabel> to rename an item directly in the view if only one item is selected. If this option is disabled or several items are selected, a dialog will be displayed for renaming."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1328
+#, no-c-format
+msgid "If <guilabel>Also hide backup files while hiding hidden files</guilabel> is enabled, backup files (&eg; files whose names end with <literal>~</literal>) are hidden together with hidden files."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1334
+#, no-c-format
+msgid "<guilabel>Double-click triggers</guilabel> selects the action which is performed when you double-click the empty background of the view, &eg; <guilabel>Select All</guilabel>, <guilabel>Nothing</guilabel> or a <guilabel>Custom Command</guilabel>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1342
+#, no-c-format
+msgid "The option to open items with a single or double mouse click is a system wide setting and can be changed with <guilabel>Clicking files or folders</guilabel> in the &systemsettings; in the <menuchoice><guimenu>Workspace</guimenu><guimenuitem>General Behavior</guimenuitem></menuchoice> module."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1352
+#, no-c-format
+msgid "Content Display Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1356
+#, no-c-format
+msgid "<guilabel>Sorting mode</guilabel> controls how items are sorted in the view. If <guilabel>Natural</guilabel> is selected, the sort order of three example files will be <orderedlist> <listitem><para>File1,</para></listitem> <listitem><para>File2,</para></listitem> <listitem><para>File10.</para></listitem> </orderedlist> If <guilabel>Alphabetical, case insensitive</guilabel> or <guilabel>Alphabetical, case sensitive</guilabel> is selected, the normal alphabetical sorting will be used, which leads to the sort order"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1369
+#, no-c-format
+msgid "File1,"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1370
+#, no-c-format
+msgid "File10,"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1371
+#, no-c-format
+msgid "File2."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1375
+#, no-c-format
+msgid "<guilabel>Folder size</guilabel> allows defining the property to use for sorting folders by their size. It is possible to sort folders by number of items by choosing <guilabel>Show number of items</guilabel> or by the size of the contents by choosing <guilabel>Show size of contents</guilabel>. The recursion level can be limited, which can be useful to constrain unneeded iterations in deep folder structures or on slow file systems. It is also possible to disable displaying folder size by choosing <guilabel>Show no size</guilabel> (which might improve performance in rare cases, however impacts other features like sorting)."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1382
+#, no-c-format
+msgid "The <guilabel>Date style</guilabel> option can be used to configure the mode to display dates in &dolphin;. It is possible to choose between <guilabel>Relative</guilabel> (&eg;, <quote>Yesterday, 3:00pm</quote>) or <guilabel>Absolute</guilabel> (&eg;, <quote>2020-12-23 15:00</quote>)."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1386
+#, no-c-format
+msgid "The <guilabel>Permissions style</guilabel> option controls how permissions are displayed: <guilabel>Symbolic</guilabel> (&eg; <quote>drwxr-xr-x</quote>), <guilabel>Numeric (Octal)</guilabel> (&eg; <quote>755</quote>) or <guilabel>Combined</guilabel> (&eg; <quote>drwxr-xr-x (755)</quote>)."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1392
+#, no-c-format
+msgid "The <guilabel>Long file names</guilabel> option controls whether long file names are shortened in the middle or at the end."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1402
+#, no-c-format
+msgid "Common settings for all view modes"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1404
+#, no-c-format
+msgid "The <guilabel>Icons</guilabel>, <guilabel>Compact</guilabel> and <guilabel>Details</guilabel> tabs have some common settings:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1410
+#, no-c-format
+msgid "Sliders which control the size of the icons. The <guilabel>Default icon size</guilabel> or <guilabel>Preview icon size</guilabel> is used if previews are disabled or enabled, respectively. Note that the icon size can be changed easily with the <guilabel>Zoom</guilabel> buttons in the <guibutton>View Settings</guibutton> menu, or with the zoom slider in the status bar if the corresponding option is enabled in the <link linkend=\"preferences-dialog-interface-bars\"><guilabel>Status &amp; Location bars</guilabel> tab of the <guilabel>Interface</guilabel> settings</link>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1421
+#, no-c-format
+msgid "A setting for the <guilabel>Label font</guilabel> used in the view mode: either the system font or a custom font can be chosen."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1427
+#, no-c-format
+msgid "The other settings which apply to only one of the view modes are discussed below."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1434
+#, no-c-format
+msgid "Icons Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1437
+#, no-c-format
+msgid "<guilabel>Label width</guilabel> controls the minimum width that is reserved for the text of a file item."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1441
+#, no-c-format
+msgid "<guilabel>Maximum lines</guilabel> means maximum number of text lines below the icon."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1444
+#, no-c-format
+msgid "If <guilabel>Compact</guilabel> spacing is enabled, the items are placed closer together, so that more of them fit in a row."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1453
+#, no-c-format
+msgid "Compact Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1456
+#, no-c-format
+msgid "<guilabel>Maximum width</guilabel> controls the maximum width that is reserved for the text of a file item."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1465
+#, no-c-format
+msgid "Details Tab"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1468
+#, no-c-format
+msgid "<guilabel>Expandable</guilabel> folders determines whether any folders that have subfolders are displayed in a tree view, where the sub items can be expanded by &LMB; clicking the <guiicon>&gt;</guiicon> icon and collapsed by clicking the <guiicon>v</guiicon> icon."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1473
+#, no-c-format
+msgid "<guilabel>Open files and folders</guilabel> controls whether items are opened <guilabel>By clicking anywhere on the row</guilabel> or only <guilabel>By clicking on icon or name</guilabel>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1485
+#, no-c-format
+msgid "Context Menu"
+msgstr "Kontekst menyusi"
+
+#. Tag: para
+#: index.docbook:1487
+#, no-c-format
+msgid "This group offers a selection of services and built-in &dolphin; actions that can be shown in &dolphin;'s context menu which appears when clicking a file or folder with the &RMB;. Use the search field at the top to find an entry in the list."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:1494
+#, no-c-format
+msgid "Screenshot of the Context Menu settings in &dolphin;'s preferences dialog"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:1500
+#, no-c-format
+msgid "Context Menu Settings."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1502
+#, no-c-format
+msgid "Context Menu Settings in &dolphin;'s Preferences Dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1506
+#, no-c-format
+msgid "Using the <guibutton>Download Services...</guibutton> button you can fetch additional services for the context menu."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1510
+#, no-c-format
+msgid "If you have installed &dolphin;'s plugins for <guilabel>Bazaar</guilabel>, <guilabel>Mercurial</guilabel>, <guilabel>Git</guilabel> or <guilabel>Subversion</guilabel> from the dolphin-plugins package, these services are shown in the list. If these plugins are enabled and you enter a folder which is under version control, the version state (locally changed, up to date &etc;) is indicated by icons and you have additional entries in the context menu like commit, update, add, remove &etc;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1519
+#, no-c-format
+msgid "In the list you can also choose if the <guimenuitem>Delete</guimenuitem>, <guimenuitem>Copy To</guimenuitem> and <guimenuitem>Move To</guimenuitem>, <guimenuitem>Add to Places</guimenuitem>, <guimenuitem>Sort By</guimenuitem>, <guimenuitem>Change View Mode</guimenuitem>, <guimenuitem>Open in New Tab</guimenuitem>, <guimenuitem>Open in New Window</guimenuitem>, <guimenuitem>Open in Split View</guimenuitem>, <guimenuitem>Copy Location</guimenuitem>, <guimenuitem>Duplicate Here</guimenuitem>, <guimenuitem>Open Terminal Here</guimenuitem>, <guimenuitem>Copy to Other View</guimenuitem> and <guimenuitem>Move to Other View</guimenuitem> commands are shown in the context menu."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1529
+#, no-c-format
+msgid "&dolphin; has to be restarted to activate the changes for some of these settings."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1536
+#, no-c-format
+msgid "Trash"
+msgstr "Çiqindi qutisi"
+
+#. Tag: para
+#: index.docbook:1538
+#, no-c-format
+msgid "This group contains settings which control the behavior of the trash."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:1542
+#, no-c-format
+msgid "Screenshot of the Trash settings in &dolphin;'s preferences dialog"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:1548
+#, no-c-format
+msgid "Trash Settings."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1550
+#, no-c-format
+msgid "Trash Settings in &dolphin;'s Preferences Dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1556
+#, no-c-format
+msgid "Files which are older than a configurable number of days can be deleted automatically."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1560
+#, no-c-format
+msgid "The size of the trash can be limited to a configurable percentage of the disk size. If this limit is reached, a warning can be issued, or the oldest or largest files can be deleted automatically."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1573
+#, no-c-format
+msgid "User Feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi"
+
+#. Tag: para
+#: index.docbook:1575
+#, no-c-format
+msgid "This group contains settings which control your contributing information on the &dolphin; usage to its developers."
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:1579
+#, no-c-format
+msgid "Screenshot of the User Feedback settings in &dolphin;'s preferences dialog"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:1585
+#, no-c-format
+msgid "User Feedback Settings."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1587
+#, no-c-format
+msgid "User Feedback Settings in &dolphin;'s Preferences Dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1593
+#, no-c-format
+msgid "You can contribute some feedback on &dolphin; if you wish. Use sliders to configure your level of participation."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1606
+#, no-c-format
+msgid "Folder View Display Style"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1608
+#, no-c-format
+msgid "The following settings control how the contents of a folder are displayed in the &dolphin; view. By default they are shared by all folders, but they can also be stored on a per-folder basis if this is enabled in the <link linkend=\"preferences-dialog-view-general\"><guilabel>General</guilabel> tab of the <guilabel>View</guilabel> settings</link>:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1617
+#, no-c-format
+msgid "The view mode (Icons, Compact, Details)"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1621
+#, no-c-format
+msgid "The sorting of items, which is determined by the sort order (ascending, descending) and the attribute (such as name, size,...) that the items are sorted by"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1627
+#, no-c-format
+msgid "Sorting of folders and files &ndash; are folders shown first or not? Are hidden files shown last or not?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1632
+#, no-c-format
+msgid "Previews &ndash; are they shown instead of icons (based on the settings made in <link linkend=\"preferences-dialog-interface-previews\"><guilabel>Previews</guilabel> tab of &dolphin;'s Interface settings</link>) or not?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1638
+#, no-c-format
+msgid "Are items shown in groups in the views, and by which attribute are they grouped?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1642
+#, no-c-format
+msgid "Are hidden files shown?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1646
+#, no-c-format
+msgid "What additional information (besides the name) is shown in the Icons or Details view?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1651
+#, no-c-format
+msgid "The view display style can be configured in the <guimenu>View</guimenu> menu or with the <guibutton>View Settings</guibutton> button in the toolbar."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1658
+#, no-c-format
+msgid "The View Display Style dialog"
+msgstr ""
+
+#. Tag: screeninfo
+#: index.docbook:1663
+#, no-c-format
+msgid "Screenshot of the View Display Style dialog"
+msgstr ""
+
+#. Tag: phrase
+#: index.docbook:1669
+#, no-c-format
+msgid "The View Display Style dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1671
+#, no-c-format
+msgid "The View Display Style Dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1673
+#, no-c-format
+msgid "The <guilabel>View Display Style</guilabel> dialog, which is opened with <menuchoice><guimenu>View</guimenu><guimenuitem>Adjust View Display Style...</guimenuitem></menuchoice>, can be used to modify all the view display style settings listed above at once. The information shown for each item can be chosen in the <guilabel>Additional Information</guilabel> section at the bottom of the dialog."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1682
+#, no-c-format
+msgid "If each folder remembers its own display style (see the <link linkend=\"preferences-dialog-view-general\"><guilabel>General</guilabel> tab of the <guilabel>View</guilabel> settings</link>), the dialog also has an <guilabel>Apply to</guilabel> section. The changes are then applied to the current folder, to the current folder including all subfolders, or even to all folders, depending on the choice made in this section. If <guilabel>Use as default view settings</guilabel> is enabled, the chosen view properties will also be used for all folders which do not have customized view properties yet."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1701
+#, no-c-format
+msgid "Command Reference"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1702
+#, no-c-format
+msgid "By default the menubar is not shown. All actions described here can either be accessed with toolbar buttons or with items in the menu of the <guibutton>Open Menu</guibutton> button (represented by three horizontal lines at the right end of the <link linkend=\"toolbar\">toolbar</link>, or opened with <keycap>F10</keycap>)."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1709
+#, no-c-format
+msgid "The Menubar in &dolphin;'s Main Window"
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1712
+#, no-c-format
+msgid "The File Menu"
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1717
+#, no-c-format
+msgid "<guimenu>File</guimenu> <guisubmenu>Create New</guisubmenu>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1721
+#, no-c-format
+msgid "Creates a new object (such as a folder or a text file) in the current folder."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1723
+#, no-c-format
+msgid "You will find an explanation of all available objects in &konqueror;'s handbook in the chapter <ulink url=\"help:/konqueror/making.html\">Create New</ulink>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1726
+#, no-c-format
+msgid "It is possible to create your own <guisubmenu>Create New</guisubmenu> submenu items. Use files from <ulink url=\"https://invent.kde.org/frameworks/kio/-/tree/master/src/new_file_templates\">KIO source repository</ulink> as a reference and put the resulting <filename role=\"extension\">.desktop</filename> file into the <filename role=\"directory\">.local/share/templates</filename> folder in your home directory, then restart &dolphin;."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1734
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>N</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>New Window</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1741
+#, no-c-format
+msgid "Opens a new &dolphin; window."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1745
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>T</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>New Tab</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1752
+#, no-c-format
+msgid "Opens a new tab."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1756
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>W</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Close Tab</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1763
+#, no-c-format
+msgid "Closes the current tab."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1767
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;&Shift;<keycap>T</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Undo close tab</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1774
+#, no-c-format
+msgid "Reopens the last closed tab."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1778
+#, no-c-format
+msgid "<guimenu>File</guimenu> <guimenuitem>Add to Places</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1782
+#, no-c-format
+msgid "Adds the current folder to the <link linkend=\"places-panel\"><guilabel>Places</guilabel> panel</link>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1787
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\"><keycap>F2</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Rename...</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1794
+#, no-c-format
+msgid "Renames one currently selected item inline. Opens the <link linkend=\"batch-rename\">batch rename dialog</link> if several items are selected."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1800
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>D</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Duplicate Here</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1807
+#, no-c-format
+msgid "Creates duplicates of selected items appending <replaceable> copy</replaceable> to the end of their names."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1811
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\"><keycap>Del</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Move to Trash</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1818
+#, no-c-format
+msgid "Moves the currently selected item(s) to the trash."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1823
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Shift;<keycap>Del</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Delete</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1830
+#, no-c-format
+msgid "Permanently deletes the currently selected item(s). The items are not moved to the trash and cannot be restored."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1835
+#, no-c-format
+msgid "<guimenu>File</guimenu> <guimenuitem>Show Target</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1839
+#, no-c-format
+msgid "This action highlights the target of the selected link in the file manager."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1844
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Alt;<keycap>Return</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Properties</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1851
+#, no-c-format
+msgid "Shows the properties dialog for the currently selected item(s)."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1856
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>Q</keycap></keycombo> </shortcut> <guimenu>File</guimenu> <guimenuitem>Quit</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1863
+#, no-c-format
+msgid "Exits &dolphin;."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:1871
+#, no-c-format
+msgid "The Edit Menu"
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1876
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>Z</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Undo</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1883
+#, no-c-format
+msgid "Undoes the last action performed by &dolphin;."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1887
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;&Shift;<keycap>Z</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Redo</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1894
+#, no-c-format
+msgid "Redoes the last action which has been undone."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1898
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>X</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Cut</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1905
+#, no-c-format
+msgid "Cuts the currently selected item(s)."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1909
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>C</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Copy</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1916
+#, no-c-format
+msgid "Copies the currently selected item(s)."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1920
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;&Alt;<keycap>C</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Copy Location</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1927
+#, no-c-format
+msgid "Copies the path of the currently selected item(s) to the clipboard."
+msgstr ""
+
+#. Tag: term
+#: index.docbook:1931
+#, no-c-format
+msgid "<menuchoice> <shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>V</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Paste Clipboard Contents...</guimenuitem></menuchoice> or <menuchoice><guimenu>Edit</guimenu><guimenuitem>Paste one File</guimenuitem></menuchoice> or <menuchoice><guimenu>Edit</guimenu><guimenuitem>Paste one Folder</guimenuitem></menuchoice> or <menuchoice><guimenu>Edit</guimenu><guimenuitem>Paste x Items</guimenuitem> </menuchoice>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1941
+#, no-c-format
+msgid "Pastes the currently copied/cut items to the current folder. If the clipboard does not contain files or folders, the clipboard contents (such as text or image data) will be pasted into a new file. The name of this file has to be entered in a dialog."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1949
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>I</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Filter...</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:1956
+#, no-c-format
+msgid "<action>Opens the <link linkend=\"filter-files\">filter bar</link> and moves the keyboard focus to it.</action> You can also use the alternate shortcut <keycap>/</keycap> for this action."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1962
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>F</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Search...</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1969
+#, no-c-format
+msgid "Opens the <link linkend=\"finding-searching-in-file\">search bar</link>. Enter a search term into the edit box and select to search for file names or in contents of files starting from the current folder or everywhere."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1975
+#, no-c-format
+msgid "<shortcut> <keycap>Space</keycap> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Select Files and Folders</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1982
+#, no-c-format
+msgid "Enables and disables the <link linkend=\"selection-mouse\">selection mode</link>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1987
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Shift;<keycap>F5</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Copy to Other View</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:1994
+#, no-c-format
+msgid "Copies the currently selected item(s) from the active split view to the inactive split view."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:1998
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Shift;<keycap>F6</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Move to Other View</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2005
+#, no-c-format
+msgid "Moves the currently selected item(s) from the active split view to the inactive split view. Is disabled if the current user does not have write permission on the selected item(s)."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2010
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>A</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Select All</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2017
+#, no-c-format
+msgid "Selects all files and folders in the current folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2022
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;&Shift;<keycap>A</keycap></keycombo> </shortcut> <guimenu>Edit</guimenu> <guimenuitem>Invert Selection</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2029
+#, no-c-format
+msgid "Selects all unselected items and deselects all selected items in the current folder."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:2038
+#, no-c-format
+msgid "The View Menu"
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2043
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>+</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Zoom In</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2050
+#, no-c-format
+msgid "Increases the size of icons in the view."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2054
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>0</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Reset Zoom Level</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2061
+#, no-c-format
+msgid "Resets the size of icons in the view to default."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2065
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>-</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Zoom Out</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2072
+#, no-c-format
+msgid "Decreases the size of icons in the view."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2076
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guisubmenu>Sort By</guisubmenu>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2080
+#, no-c-format
+msgid "<action>Changes whether items are sorted</action> by <guimenuitem>Name</guimenuitem> or other criteria described in <link linkend=\"dolphin-view-information\">Information in the View</link>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2082
+#, no-c-format
+msgid "The two items below the criteria select the sort order. Their names depend on the selected criterion, &eg; <guimenuitem>A-Z</guimenuitem> and <guimenuitem>Z-A</guimenuitem> for <guimenuitem>Name</guimenuitem>, or <guimenuitem>Smallest First</guimenuitem> and <guimenuitem>Largest First</guimenuitem> for <guimenuitem>Size</guimenuitem>. <guimenuitem>Folders First</guimenuitem> sorts folders before files. <guimenuitem>Hidden Files Last</guimenuitem> sorts hidden files after the other items."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2092
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guisubmenu>Group By</guisubmenu>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2096
+#, no-c-format
+msgid "<action>Displays</action> the content of the current folder grouped by the selected criterion. <guimenuitem>None</guimenuitem> disables grouping, and <guimenuitem>Same as Sort</guimenuitem> groups the items by the criterion selected in <guisubmenu>Sort By</guisubmenu>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2104
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guisubmenu>Change View Mode</guisubmenu>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2108
+#, no-c-format
+msgid "Changes the view mode to <guimenuitem>Icons</guimenuitem> (<keycombo action=\"simul\">&Ctrl;<keycap>1</keycap></keycombo>), <guimenuitem>Compact</guimenuitem> (<keycombo action=\"simul\">&Ctrl;<keycap>2</keycap></keycombo>) or <guimenuitem>Details</guimenuitem> (<keycombo action=\"simul\">&Ctrl;<keycap>3</keycap></keycombo>)."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2115
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guisubmenu>Show Additional Information</guisubmenu>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2119
+#, no-c-format
+msgid "<action>Displays additional information</action> described in <link linkend=\"dolphin-view-information\">Information in the View</link>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2125
+#, no-c-format
+msgid "<shortcut> <keycap>F12</keycap> </shortcut> <guimenu>View</guimenu> <guimenuitem>Show Previews</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2132
+#, no-c-format
+msgid "<action>Displays a symbolic preview of the file contents </action> in the different view modes."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2137
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Alt;<keycap>.</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Show Hidden Files</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2144
+#, no-c-format
+msgid "<action>Shows all the hidden files and sub-folders within the current folder.</action> There is an alternate shortcut <keycombo action=\"simul\">&Ctrl;<keycap>H</keycap></keycombo> for this action."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2150
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guimenuitem>Act as Administrator</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2154
+#, no-c-format
+msgid "<action>Switches the current view to act with administrator privileges</action>, so that files and folders which belong to other users or to the system can be changed. A warning about the risks is shown first. This item is only available if <application>kio-admin</application> is installed."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2162
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guimenuitem>Restore to Defaults</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2166
+#, no-c-format
+msgid "Restores the <link linkend=\"view-properties\">view display style</link> of the current folder to the default values."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2171
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guimenuitem>Adjust View Display Style...</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2175
+#, no-c-format
+msgid "Opens the <link linkend=\"view-properties-dialog\">View Display Style Dialog</link>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2180
+#, no-c-format
+msgid "<shortcut> <keycap>F3</keycap> </shortcut> <guimenu>View</guimenu> <guimenuitem>Split</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2187
+#, no-c-format
+msgid "<action>Enables and disables the split view mode.</action> While the view is split, this item is labeled <guimenuitem>Close Left View</guimenuitem> or <guimenuitem>Close Right View</guimenuitem>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2193
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;&Shift;<keycap>F3</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Split View To Tabs</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2200
+#, no-c-format
+msgid "Moves the two views of the split view into separate tabs."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2204
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Shift;<keycap>F3</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Pop out</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2211
+#, no-c-format
+msgid "If the view has been split, moves the view in focus out into a new window."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2215
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>F3</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Focus Other View</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2222
+#, no-c-format
+msgid "Moves the keyboard focus to the other view of the split view."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2226
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>S</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guimenuitem>Stash</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2233
+#, no-c-format
+msgid "<action>Opens the stash virtual folder in a split view.</action> This item is only available if the stash service is running."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2238
+#, no-c-format
+msgid "<shortcut> <keycap>F5</keycap> </shortcut> <guimenu>View</guimenu> <guimenuitem>Reload</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2245
+#, no-c-format
+msgid "Reloads the current folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2249
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guimenuitem>Stop</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2253
+#, no-c-format
+msgid "Stops loading/reading the contents of the current folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2258
+#, no-c-format
+msgid "<guimenu>View</guimenu> <guisubmenu>Show Panels</guisubmenu>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2262
+#, no-c-format
+msgid "<action>Enables and disables</action> the different <link linkend=\"panels\">panels</link>: <guimenuitem>Places</guimenuitem> (<keycap>F9</keycap>), <guimenuitem>Information</guimenuitem> (<keycap>F11</keycap>), <guimenuitem>Folders</guimenuitem> (<keycap>F7</keycap>), <guimenuitem>Terminal</guimenuitem> (<keycap>F4</keycap>). With <guimenuitem>Lock Panels</guimenuitem> the panel header with caption and two buttons is hidden to save space and the panels are immutable, with <guimenuitem>Unlock Panels</guimenuitem> the header is visible and the panel can be moved to the right or left or even outside the main window."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2275
+#, no-c-format
+msgid "<shortcut> <keycap>F6</keycap> </shortcut> <guimenu>View</guimenu> <guisubmenu>Location Bar</guisubmenu> <guimenuitem>Editable Location</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2283
+#, no-c-format
+msgid "Changes the location bar between the two modes; the <link linkend=\"location-bar-bread-crumb\">bread crumb mode</link> and the <link linkend=\"location-bar-editable\">editable mode</link>."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2290
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;<keycap>L</keycap></keycombo> </shortcut> <guimenu>View</guimenu> <guisubmenu>Location Bar</guisubmenu> <guimenuitem>Replace Location</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2298
+#, no-c-format
+msgid "<action>Switches the location bar to <link linkend=\"location-bar-editable\">editable mode</link>, if necessary, and selects the location such that it can be replaced quickly. </action> There is an alternate shortcut <keycombo action=\"simul\">&Alt;<keycap>D</keycap></keycombo> for this action."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:2309
+#, no-c-format
+msgid "The Go Menu"
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2314
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Alt;<keycap>Up</keycap></keycombo> </shortcut> <guimenu>Go</guimenu> <guimenuitem>Up</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2321
+#, no-c-format
+msgid "Changes to the folder above the current folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2325
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Alt;<keycap>Left</keycap></keycombo> </shortcut> <guimenu>Go</guimenu> <guimenuitem>Back</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2332
+#, no-c-format
+msgid "Changes to the previously viewed folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2336
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Alt;<keycap>Right</keycap></keycombo> </shortcut> <guimenu>Go</guimenu> <guimenuitem>Forward</guimenuitem>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2343
+#, no-c-format
+msgid "<action>Undoes</action> a <quote>Go Back</quote> action."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2347
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Alt;<keycap>Home</keycap></keycombo> </shortcut> <guimenu>Go</guimenu> <guimenuitem>Home</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2354
+#, no-c-format
+msgid "Changes to the users home folder, &eg; /home/Peter/."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2359
+#, no-c-format
+msgid "<guimenu>Go</guimenu> <guisubmenu>Bookmarks</guisubmenu>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2363
+#, no-c-format
+msgid "Shows a menu which allows you to bookmark the current folder and to open or edit your bookmarks."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2368
+#, no-c-format
+msgid "<guimenu>Go</guimenu> <guisubmenu>Recently Closed Tabs</guisubmenu>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2372
+#, no-c-format
+msgid "Shows a list of recently closed tabs which can be reopened."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:2380
+#, no-c-format
+msgid "The Tools Menu"
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2385
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Ctrl;&Shift;<keycap>F</keycap></keycombo> </shortcut> <guimenu>Tools</guimenu> <guimenuitem>Open Preferred Search Tool</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2392
+#, no-c-format
+msgid "Opens preferred search tool in the current folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2396
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Shift;<keycap>F4</keycap></keycombo> </shortcut> <guimenu>Tools</guimenu> <guimenuitem>Open Terminal</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2403
+#, no-c-format
+msgid "Opens a terminal application such as &konsole; within the current folder."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2407
+#, no-c-format
+msgid "<shortcut> <keycombo action=\"simul\">&Shift;&Alt;<keycap>F4</keycap></keycombo> </shortcut> <guimenu>Tools</guimenu> <guimenuitem>Open Terminal Here</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2414
+#, no-c-format
+msgid "Opens a terminal application for the locations of the selected items, or for the current folder if nothing is selected."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2419
+#, no-c-format
+msgid "<guimenu>Tools</guimenu> <guisubmenu>Manage Disk Space Usage</guisubmenu>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2423
+#, no-c-format
+msgid "<action>Shows disk usage statistics of the current folder, the current device or all devices</action> with <application>Filelight</application>. If <application>Filelight</application> is not installed, it offers to install it."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2429
+#, no-c-format
+msgid "<guimenu>Tools</guimenu> <guimenuitem>Compare Files</guimenuitem>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2433
+#, no-c-format
+msgid "Compare the currently selected files or folders with &kompare;. This action is only enabled if two files or folders are selected."
+msgstr ""
+
+#. Tag: menuchoice
+#: index.docbook:2438
+#, no-c-format
+msgid "<guimenu>Tools</guimenu> <guisubmenu>Select Remote Charset</guisubmenu>"
+msgstr ""
+
+#. Tag: action
+#: index.docbook:2442
+#, no-c-format
+msgid "Allows you to choose the charset used by a remote connection manually."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:2450
+#, no-c-format
+msgid "The Settings and Help Menu"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2451
+#, no-c-format
+msgid "&dolphin; has the common &kde; <guimenu>Settings</guimenu> and <guimenu>Help</guimenu> menu items, for more information read the sections about the <ulink url=\"help:/fundamentals/menus.html#menus-settings\">Settings Menu</ulink> and <ulink url=\"help:/fundamentals/menus.html#menus-help\">Help Menu</ulink> of the &kde; Fundamentals."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:2462
+#, no-c-format
+msgid "Miscellaneous Questions"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2467
+#, no-c-format
+msgid "Has &dolphin; replaced &konqueror;?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2470
+#, no-c-format
+msgid "&dolphin; is not intended to be a competitor to &konqueror;: &konqueror; acts as a universal viewer being able to show &HTML; pages, text documents, folders and a lot more, whereas &dolphin; focuses on being only a file manager. This approach allows the optimization of the user interface for the task of file management."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2481
+#, no-c-format
+msgid "How can I get involved with the development of &dolphin;?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2484
+#, no-c-format
+msgid "The easiest way to get involved with &dolphin; is to subscribe to the developer mailing list <ulink url=\"https://mail.kde.org/mailman/listinfo/kfm-devel\">kfm-devel</ulink> and drop an email to the developer mailing list. Email what you can do, how much time you can devote &etc;, the developers will let you know what you can do in the project. If you wish to contribute to the documentation please email the <ulink url=\"mailto:kde-doc-english@kde.org\">&kde; Documentation Team</ulink> list."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2497
+#, no-c-format
+msgid "How can I submit bug reports?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2500
+#, no-c-format
+msgid "The official channel for submitting bug reports is via the &kde; bug tracking system. The &kde; bug tracker can be found at <ulink url=\"https://bugs.kde.org\">https://bugs.kde.org</ulink>."
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2510
+#, no-c-format
+msgid "How can I submit feature requests?"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2513
+#, no-c-format
+msgid "The official channel for submitting feature requests is via the &kde; bug tracking system. The &kde; bug tracker can be found at <ulink url=\"https://bugs.kde.org\">https://bugs.kde.org</ulink>."
+msgstr ""
+
+#. Tag: title
+#: index.docbook:2527
+#, no-c-format
+msgid "Credits and License"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2529
+#, no-c-format
+msgid "&dolphin;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2532
+#, no-c-format
+msgid "Program copyright 2006&ndash;2014 Peter Penz <email>peter.penz@gmx.at</email>, Frank Reininghaus <email>frank78ac@googlemail.com</email> and Emmanuel Pescosta <email>emmanuelpescosta099@gmail.com</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2536
+#, no-c-format
+msgid "Contributors:"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2539
+#, no-c-format
+msgid "Cvetoslav Ludmiloff <email>ludmiloff@gmail.com</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2540
+#, no-c-format
+msgid "Stefan Monov <email>logixoul@gmail.com</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2541
+#, no-c-format
+msgid "Michael Austin <email>tuxedup@users.sourceforge.net</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2542
+#, no-c-format
+msgid "&Orville.Bennett; &Orville.Bennett.mail;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2543
+#, no-c-format
+msgid "Yuma Kakei <email>yumasansansan@gmail.com</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2547
+#, no-c-format
+msgid "Documentation copyright 2005 Peter Penz <email>peter.penz@gmx.at</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2550
+#, no-c-format
+msgid "Documentation copyright 2006 &Orville.Bennett; &Orville.Bennett.mail;"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2553
+#, no-c-format
+msgid "Documentation copyright 2006 Michael Austin <email>tuxedup@users.sourceforge.net</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2556
+#, no-c-format
+msgid "Documentation copyright 2009 Frank Reininghaus <email>frank78ac@googlemail.com</email>"
+msgstr ""
+
+#. Tag: para
+#: index.docbook:2559
+#, no-c-format
+msgid "Documentation copyright 2026 Yuma Kakei <email>yumasansansan@gmail.com</email>"
+msgstr ""
+
+#. Tag: trans_comment
+#: index.docbook:2563
+#, no-c-format
+msgid "CREDIT_FOR_TRANSLATORS"
+msgstr ""
+
+#. Tag: chapter
+#: index.docbook:2563
+#, no-c-format
+msgid "&underFDL; &underGPL;"
+msgstr ""

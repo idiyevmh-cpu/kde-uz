@@ -1,0 +1,47 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdev-python._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 12:00+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: debugger/kdevpdb.json
+msgctxt "Name"
+msgid "Python Debugger support"
+msgstr "Python sozlagiçi qöllab-quvvatlaşi"
+
+#: kdevpythonsupport.json
+msgctxt "Name"
+msgid "Python Support"
+msgstr "Python qöllab-quvvatlaşi"
+
+#: debugger/kdevpdb.json
+msgctxt "Description"
+msgid "This plugin provides a graphical frontend for debugging python programs"
+msgstr "Uşbu plagin python dasturlarini sozlaş uçun grafik interfeysni taqdim etadi"
+
+#: kdevpythonsupport.json
+msgctxt "Description"
+msgid "Python Language Support"
+msgstr "Python tili qöllab-quvvatlaşi"
+
+#: debugger/kdevpdb.json kdevpythonsupport.json
+msgctxt "Authors Name"
+msgid "Sven Brauch"
+msgstr "Sven Brauch"
+
+#: debugger/kdevpdb.json
+msgctxt "Authors Name"
+msgid "Jarmo Tiitto"
+msgstr "Jarmo Tiitto"

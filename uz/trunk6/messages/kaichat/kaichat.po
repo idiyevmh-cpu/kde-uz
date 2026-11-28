@@ -1,0 +1,683 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-31 00:54+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: apps/main.cpp:75
+#, kde-format
+msgid "Copyright © 2025-2026 Laurent Montel"
+msgstr "Mualliflik huquqi © 2025-2026 Laurent Montel"
+
+#: apps/main.cpp:79
+#, kde-format
+msgctxt "@info:credit"
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: apps/main.cpp:79
+#, kde-format
+msgid "Maintainer"
+msgstr "Taʼminotçi"
+
+#: apps/main.cpp:106
+#, kde-format
+msgid "The following instances are available:"
+msgstr "Quyidagi nusxalar mavjud:"
+
+#: apps/main.cpp:119
+#, kde-format
+msgid "List of Chats:"
+msgstr "Suhbatlar röyxati:"
+
+#: apps/main.cpp:132
+#, kde-format
+msgid "Plugins:"
+msgstr "Plaginlar:"
+
+#: core/kaichatcommandlineparser.cpp:22
+#, kde-format
+msgctxt "@info:shell"
+msgid "Return lists of instances"
+msgstr "Nusxalar röyxatini qaytariş"
+
+#: core/kaichatcommandlineparser.cpp:24
+#, kde-format
+msgctxt "@info:shell"
+msgid "Create new chat"
+msgstr "Yangi suhbat yaratiş"
+
+#: core/kaichatcommandlineparser.cpp:24
+#, kde-format
+msgid "New Chat Title"
+msgstr "Yangi suhbat sarlavhasi"
+
+#: core/kaichatcommandlineparser.cpp:26
+#, kde-format
+msgctxt "@info:shell"
+msgid "Create new ephemeral chat"
+msgstr "Yangi vaqtinçalik suhbat yaratiş"
+
+#: core/kaichatcommandlineparser.cpp:27
+#, kde-format
+msgid "New Ephemeral Chat"
+msgstr "Yangi vaqtinçalik suhbat"
+
+#: core/kaichatcommandlineparser.cpp:28
+#, kde-format
+msgctxt "@info:shell"
+msgid "Open Quick Ask"
+msgstr "Tezkor sörovni oçiş"
+
+#: core/kaichatcommandlineparser.cpp:30
+#, kde-format
+msgctxt "@info:shell"
+msgid "Switch to Chat"
+msgstr "Suhbatga ötiş"
+
+#: core/kaichatcommandlineparser.cpp:30
+#, kde-format
+msgid "Chat Name"
+msgstr "Suhbat nomi"
+
+#: core/kaichatcommandlineparser.cpp:32
+#, kde-format
+msgctxt "@info:shell"
+msgid "Switch to Chat from identifier"
+msgstr "Identifikator böyiça suhbatga ötiş"
+
+#: core/kaichatcommandlineparser.cpp:33
+#, kde-format
+msgid "Chat Identifier"
+msgstr "Suhbat identifikatori"
+
+#: core/kaichatcommandlineparser.cpp:35
+#, kde-format
+msgctxt "@info:shell"
+msgid "Ask Message"
+msgstr "Xabar söraş"
+
+#: core/kaichatcommandlineparser.cpp:35
+#, kde-format
+msgid "Message"
+msgstr "Xabar"
+
+#: core/kaichatcommandlineparser.cpp:36
+#, kde-format
+msgctxt "@info:shell"
+msgid "Return lists of chats"
+msgstr "Suhbatlar röyxatini qaytariş"
+
+#: core/kaichatcommandlineparser.cpp:37
+#, kde-format
+msgctxt "@info:shell"
+msgid "Activate Debug Mode"
+msgstr "Sozlaş rejimini faollaştiriş"
+
+#: core/kaichatcommandlineparser.cpp:39
+#, kde-format
+msgctxt "@info:shell"
+msgid "Add an attachment. This can be repeated"
+msgstr "Biriktirma qöşiş. Buni takrorlaş mumkin"
+
+#: core/kaichatcommandlineparser.cpp:40
+#, kde-format
+msgid "Attachment Url"
+msgstr "Biriktirma URL manzili"
+
+#: core/kaichatcommandlineparser.cpp:42
+#, kde-format
+msgctxt "@info:shell"
+msgid "Define tool used. This can be repeated"
+msgstr "Işlatiladigan vositani belgilaş. Buni takrorlaş mumkin"
+
+#: core/kaichatcommandlineparser.cpp:43
+#, kde-format
+msgid "Tool Name"
+msgstr "Vosita nomi"
+
+#: core/kaichatcommandlineparser.cpp:44
+#, kde-format
+msgctxt "@info:shell"
+msgid "Return plugins info"
+msgstr "Plaginlar maʼlumotini qaytariş"
+
+#: core/kaichatcommandlineparser.cpp:46
+#, kde-format
+msgctxt "@info:shell"
+msgid "Lists the available options for user feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi uçun mavjud parametrlarni röyxatlaydi"
+
+#: core/kaichatcommandlineparser.cpp:48
+#, kde-format
+msgctxt "@info:shell"
+msgid "Import Chat"
+msgstr "Suhbatni import qiliş"
+
+#: core/kaichatcommandlineparser.cpp:48
+#, kde-format
+msgid "Import"
+msgstr "Import qiliş"
+
+#: core/kaichatcommandlineparser.cpp:50
+#, kde-format
+msgctxt "@info:shell"
+msgid "Start Ollama program"
+msgstr "Ollama dasturini işga tuşiriş"
+
+#: core/kaichatcommandlineparser.cpp:54
+#, kde-format
+msgctxt "@info:shell"
+msgid "Chat file to import"
+msgstr "Import qilinadigan suhbat fayli"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:22
+#, kde-format
+msgid "Markdown"
+msgstr "Markdown"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:37
+#: core/kaichatexportchataspdfjob.cpp:60 core/kaichatexportchatastextjob.cpp:37
+#, kde-format
+msgid "User"
+msgstr "Foydalanuvçi"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:40
+#: core/kaichatexportchataspdfjob.cpp:63 core/kaichatexportchatastextjob.cpp:40
+#, kde-format
+msgid "Assistant"
+msgstr "Yordamçi"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:43
+#: core/kaichatexportchataspdfjob.cpp:66 core/kaichatexportchatastextjob.cpp:43
+#, kde-format
+msgid "System"
+msgstr "Tizim"
+
+#: core/kaichatexportchatasmarkdownjob.cpp:46
+#: core/kaichatexportchataspdfjob.cpp:69 core/kaichatexportchatastextjob.cpp:46
+#, kde-format
+msgid "Tool"
+msgstr "Vosita"
+
+#: core/kaichatexportchataspdfjob.cpp:27
+#, kde-format
+msgid "Pdf"
+msgstr "Pdf"
+
+#: core/kaichatexportchatastextjob.cpp:23
+#, kde-format
+msgid "Text"
+msgstr "Matn"
+
+#: kcm/kcmautogeneratetext.cpp:27
+#, kde-format
+msgid "Instances"
+msgstr "Nusxalar"
+
+#: kcm/kcmautogeneratetext.cpp:32
+#, kde-format
+msgid "MCP Server"
+msgstr "MCP serveri"
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:19
+#, kde-format
+msgid "Share Text…"
+msgstr "Matnni ulaşiş…"
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:69
+#, kde-format
+msgid "There was a problem sharing the document: %1"
+msgstr "Hujjatni ulaşişda muammo yuz berdi: %1"
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:73
+#, kde-format
+msgid "File was shared."
+msgstr "Fayl ulaşildi."
+
+#: plugins/text/sharetext/purposemenuwidget.cpp:75
+#, kde-format
+msgid "<qt>You can find the new request at:<br /><a href='%1'>%1</a> </qt>"
+msgstr ""
+"<qt>Yangi sörovni quyidagi manzilda topişingiz mumkin:<br /><a href='%1'>%1</a"
+"> </qt>"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugin.cpp:22
+msgid "The Current Date Time"
+msgstr "Joriy sana va vaqt"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugin.cpp:36
+#, kde-format
+msgid "Get Current Date Time"
+msgstr "Joriy sana va vaqtni oliş"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugin.cpp:41
+#, kde-format
+msgid "Use this tool to get current date time"
+msgstr "Joriy sana va vaqtni oliş uçun uşbu vositadan foydalaning"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolplugindialog.cpp:16
+#, kde-format
+msgid "Configure Date Time Tool"
+msgstr "Sana va vaqt vositasini moslaş"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:29
+#, kde-format
+msgid "Get Current Date Time."
+msgstr "Joriy sana va vaqtni oliş."
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:38
+#, kde-format
+msgid "Current time is %1"
+msgstr "Joriy vaqt: %1"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:41
+#, kde-format
+msgid "Current date is %1"
+msgstr "Joriy sana: %1"
+
+#: plugins/tools/currentdatetime/currentdatetimetoolpluginjob.cpp:44
+#, kde-format
+msgid "Current date time is %1"
+msgstr "Joriy sana va vaqt: %1"
+
+#: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:24
+#, kde-format
+msgid "Text to Speech"
+msgstr "Matnni nutqqa aylantiriş"
+
+#: widgets/configure/kaichatconfigureaccessibilitytabwidget.cpp:27
+#, kde-format
+msgid "Speech to Text"
+msgstr "Nutqni matnga aylantiriş"
+
+#: widgets/configure/kaichatconfigureaccessibilitywidget.cpp:23
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Text To Speech"
+msgstr "Matnni nutqqa aylantirişni yoqiş"
+
+#: widgets/configure/kaichatconfigurefontwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "&Use custom fonts"
+msgstr "Maxsus şriftlardan &foydalaniş"
+
+#: widgets/configure/kaichatconfiguregeneralwidget.cpp:19
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable system tray icon"
+msgstr "Tizim patnisi belgisini yoqiş"
+
+#: widgets/configure/kaichatconfigureprivacywidget.cpp:27
+#, kde-format
+msgid "Database Repository:"
+msgstr "Maʼlumotlar bazasi ombori:"
+
+#: widgets/configure/kaichatconfigureprivacywidget.cpp:41
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Copy Path"
+msgstr "Yölni nusxalaş"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:24
+#, kde-format
+msgid "Never"
+msgstr "Heç qaçon"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:25
+#, kde-format
+msgctxt "Expire messages after %1"
+msgid "%v day"
+msgid_plural "%v days"
+msgstr[0] "%v kun"
+msgstr[1] "%v kun"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:26
+#, kde-format
+msgid "Exclude Favorite Chats:"
+msgstr "Sevimli suhbatlarni istisno qiliş:"
+
+#: widgets/configure/kaichatconfigureretentionwidget.cpp:27
+#, kde-format
+msgid "Retention Days:"
+msgstr "Saqlaş kunlari:"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:52
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure KAIChat"
+msgstr "KAIChat ni moslaş"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:55
+#, kde-format
+msgctxt "@title General page name"
+msgid "General"
+msgstr "Umumiy"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:60
+#, kde-format
+msgctxt "@title Font page name"
+msgid "Font"
+msgstr "Şrift"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:65
+#, kde-format
+msgctxt "@title Instances page name"
+msgid "Instances"
+msgstr "Nusxalar"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:71
+#, kde-format
+msgctxt "@title MCP page name"
+msgid "MCP Servers"
+msgstr "MCP serverlari"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:77
+#, kde-format
+msgctxt "@title Preferences page name"
+msgid "Spell Checking"
+msgstr "Imloni tekşiriş"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:81
+#, kde-format
+msgctxt "@title Text To Speech page name"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:86
+#, kde-format
+msgctxt "@title Plugins page name"
+msgid "Plugins"
+msgstr "Plaginlar"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:92
+#, kde-format
+msgctxt "@title Preferences other page name"
+msgid "User Feedback"
+msgstr "Foydalanuvçi fikr-mulohazasi"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:98
+#, kde-format
+msgctxt "@title Retention page name"
+msgid "Retention"
+msgstr "Saqlaş muddati"
+
+#: widgets/configure/kaichatconfiguresettingsdialog.cpp:103
+#, kde-format
+msgctxt "@title Privacy page name"
+msgid "Privacy"
+msgstr "Maxfiylik"
+
+#: widgets/configure/kaichatconfigurespeechtotextwidget.cpp:21
+#, kde-format
+msgctxt "@option:check"
+msgid "Enable Speech To Text"
+msgstr "Nutqni matnga aylantirişni yoqiş"
+
+#: widgets/databasedialog/exploredatabasebasestoragewidget.cpp:53
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Search…"
+msgstr "Qidiriş…"
+
+#: widgets/databasedialog/kaichatdatabasechatwidget.cpp:48
+#, kde-format
+msgctxt "@action"
+msgid "Select Chat"
+msgstr "Suhbatni tanlaş"
+
+#: widgets/databasedialog/kaichatdatabasedialog.cpp:25
+#, kde-format
+msgctxt "@title:window"
+msgid "Debug Database"
+msgstr "Maʼlumotlar bazasini sozlaş"
+
+#: widgets/databasedialog/kaichatdatabaseselectchatlineedit.cpp:20
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Select Chat Name"
+msgstr "Suhbat nomini tanlaş"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:36
+#, kde-format
+msgid "Chat"
+msgstr "Muloqot (Çat)"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:39
+#, kde-format
+msgid "Messages"
+msgstr "Xabarlar"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:42
+#, kde-format
+msgid "Messages in Database"
+msgstr "Maʼlumotlar bazasidagi xabarlar"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:45
+#, kde-format
+msgid "Messages JSON"
+msgstr "Xabarlar JSON"
+
+#: widgets/databasedialog/kaichatdatabasewidget.cpp:48
+#, kde-format
+msgid "Pending Typed Info"
+msgstr "Kutilayotgan terilgan maʼlumot"
+
+#: widgets/kaichatchangefontsizemenu.cpp:19
+#, kde-format
+msgid "Font Size"
+msgstr "Şrift ölçami"
+
+#: widgets/kaichatchangefontsizemenu.cpp:21
+#, kde-format
+msgctxt "@action"
+msgid "Increase Font"
+msgstr "Şriftni kattalaştiriş"
+
+#: widgets/kaichatchangefontsizemenu.cpp:27
+#, kde-format
+msgctxt "@action"
+msgid "Decrease Font"
+msgstr "Şriftni kiçraytiriş"
+
+#: widgets/kaichatexportmenu.cpp:18
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export…"
+msgstr "Eksport qiliş…"
+
+#: widgets/kaichatexportmenu.cpp:19
+#, kde-format
+msgctxt "@action"
+msgid "Export as JSON…"
+msgstr "JSON sifatida eksport qiliş…"
+
+#: widgets/kaichatexportmenu.cpp:22 widgets/kaichatimportmenu.cpp:19
+#, kde-format
+msgid "kaichat"
+msgstr "kaichat"
+
+#: widgets/kaichatexportmenu.cpp:27
+#, kde-format
+msgctxt "@action"
+msgid "Export as Markdown…"
+msgstr "Markdown sifatida eksport qiliş…"
+
+#: widgets/kaichatexportmenu.cpp:35
+#, kde-format
+msgctxt "@action"
+msgid "Export as Text…"
+msgstr "Matn sifatida eksport qiliş…"
+
+#: widgets/kaichatexportmenu.cpp:43
+#, kde-format
+msgctxt "@action"
+msgid "Export as Pdf…"
+msgstr "Pdf sifatida eksport qiliş…"
+
+#: widgets/kaichatimportmenu.cpp:15
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import…"
+msgstr "Import qiliş…"
+
+#: widgets/kaichatimportmenu.cpp:16
+#, kde-format
+msgctxt "@action"
+msgid "Import as JSON…"
+msgstr "JSON sifatida import qiliş…"
+
+#: widgets/kaichatmainwindow.cpp:91
+#, kde-format
+msgid "%1 string found."
+msgid_plural "%1 strings found."
+msgstr[0] "%1 ta satr topildi."
+msgstr[1] "%1 ta satr topildi."
+
+#: widgets/kaichatmainwindow.cpp:148
+#, kde-format
+msgid "What's new"
+msgstr "Yangiliklar"
+
+#: widgets/kaichatmainwindow.cpp:152
+#, kde-format
+msgctxt "@action"
+msgid "Show Archive"
+msgstr "Arxivni körsatiş"
+
+#: widgets/kaichatmainwindow.cpp:162
+#, kde-format
+msgctxt "@action"
+msgid "New Chat"
+msgstr "Yangi suhbat"
+
+#: widgets/kaichatmainwindow.cpp:164
+#, kde-format
+msgctxt "@action"
+msgid "New Ephemeral Chat"
+msgstr "Yangi vaqtinçalik suhbat"
+
+#: widgets/kaichatmainwindow.cpp:181
+#, kde-format
+msgctxt "@action"
+msgid "Search in Database…"
+msgstr "Maʼlumotlar bazasidan qidiriş…"
+
+#: widgets/kaichatmainwindow.cpp:219
+#, kde-format
+msgctxt "@action"
+msgid "Open Quick Ask…"
+msgstr "Tezkor sörovni oçiş…"
+
+#: widgets/kaichatmainwindow.cpp:333
+#, kde-format
+msgid ""
+"<qt>This will hide the menu bar completely. You can show it again by typing %1"
+".</qt>"
+msgstr ""
+"<qt>Bu menyu panelini butunlay yaşiradi. Uni %1 ni teriş orqali yana körsatişi"
+"ngiz mumkin.</qt>"
+
+#: widgets/kaichatmainwindow.cpp:336
+#, kde-format
+msgctxt "@title:window"
+msgid "Hide menu bar"
+msgstr "Menyu panelini yaşiriş"
+
+#: widgets/kaichatmainwindow.cpp:372
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Chats"
+msgstr "Suhbatlarni import qiliş"
+
+#: widgets/kaichatmainwindow.cpp:385
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Chats"
+msgstr "Suhbatlarni eksport qiliş"
+
+#: widgets/kaichatmainwindow.cpp:507
+#, kde-format
+msgid "Model Download Done"
+msgstr "Modelni yuklab oliş yakunlandi"
+
+#: widgets/kaichatmainwindow.cpp:508
+#, kde-format
+msgid "Model %1 was downloaded."
+msgstr "%1 modeli yuklab olindi."
+
+#: widgets/kaichatnotificatifieritem.cpp:21
+#, kde-format
+msgid "KAIChat"
+msgstr "KAIChat"
+
+#. i18n: ectx: Menu (settings)
+#: widgets/kaichatui.rc:18
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: Menu (edit)
+#: widgets/kaichatui.rc:22
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (view)
+#: widgets/kaichatui.rc:26
+#, kde-format
+msgid "View"
+msgstr "Köriniş"
+
+#. i18n: ectx: Menu (Tools)
+#: widgets/kaichatui.rc:32
+#, kde-format
+msgid "Tools"
+msgstr "Asboblar"
+
+#. i18n: ectx: Menu (help)
+#: widgets/kaichatui.rc:38
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: widgets/kaichatui.rc:45
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#: widgets/userfeedback/accountinfosource.cpp:24
+#, kde-format
+msgid "Account information"
+msgstr "Hisob maʼlumotlari"
+
+#: widgets/userfeedback/accountinfosource.cpp:29
+#, kde-format
+msgid "Return the number of account."
+msgstr "Hisoblar sonini qaytariş."

@@ -1,0 +1,1428 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: knights\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:50+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: board.cpp:579
+#, kde-format
+msgctxt "@title:window"
+msgid "Promotion"
+msgstr "Piyodani almaştiriş"
+
+#: board.cpp:583
+#, kde-format
+msgctxt "@action:button"
+msgid "Promote"
+msgstr "Almaştiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupB)
+#: clockwidget.ui:17
+#, kde-format
+msgid "Black"
+msgstr "Qora (Black)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, colorWhite)
+#. i18n: ectx: property (title), widget (QGroupBox, groupW)
+#: clockwidget.ui:44 gamedialog.ui:90
+#, kde-format
+msgid "White"
+msgstr "Oq"
+
+#. i18n: ectx: property (text), widget (QLabel, searchDepthLabel)
+#: customdifficultydialog.ui:26
+#, kde-format
+msgid "Search &depth:"
+msgstr "Qidiruv &çuqurligi:"
+
+#. i18n: ectx: property (specialValueText), widget (KPluralHandlingSpinBox, sbSearchDepth)
+#: customdifficultydialog.ui:36
+#, kde-format
+msgctxt "Let the engine determine the search depth"
+msgid "Engine default"
+msgstr "Dvigatel standarti"
+
+#. i18n: ectx: property (text), widget (QLabel, memorySizeLabel)
+#: customdifficultydialog.ui:43
+#, kde-format
+msgid "Memory &size:"
+msgstr "Xotira &hajmi:"
+
+#. i18n: ectx: property (suffix), widget (QSpinBox, sbMemorySize)
+#: customdifficultydialog.ui:53
+#, kde-format
+msgctxt "Megabytes"
+msgid " MB"
+msgstr " MB"
+
+#: difficultydialog.cpp:35
+#, kde-format
+msgctxt "Search depth suffix"
+msgid " move"
+msgid_plural " moves"
+msgstr[0] " yuriş"
+msgstr[1] " yuriş"
+
+#: difficultydialog.cpp:46
+#, kde-format
+msgctxt "@title:window"
+msgid "Difficulty Level"
+msgstr "Qiyinlik darajasi"
+
+#: enginesettings.cpp:111
+#, kde-format
+msgctxt "Protocol name"
+msgid "XBoard"
+msgstr "XBoard"
+
+#: enginesettings.cpp:112
+#, kde-format
+msgctxt "Protocol name"
+msgid "UCI"
+msgstr "UCI"
+
+#. i18n: ectx: property (text), widget (QPushButton, autoDetectButton)
+#: enginesettings.ui:19
+#, kde-format
+msgid "Auto detect"
+msgstr "Avtomatik aniqlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, addButton)
+#: enginesettings.ui:39
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, removeButton)
+#: enginesettings.ui:46
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#. i18n: ectx: property (text), widget (QTableWidget, tableWidget)
+#: enginesettings.ui:71
+#, kde-format
+msgid "Name"
+msgstr "Nomi"
+
+#. i18n: ectx: property (text), widget (QTableWidget, tableWidget)
+#: enginesettings.ui:76
+#, kde-format
+msgid "Command"
+msgstr "Buyruq"
+
+#. i18n: ectx: property (text), widget (QTableWidget, tableWidget)
+#: enginesettings.ui:81
+#, kde-format
+msgid "Protocol"
+msgstr "Protokol"
+
+#. i18n: ectx: property (text), widget (QTableWidget, tableWidget)
+#: enginesettings.ui:86
+#, kde-format
+msgid "Installed"
+msgstr "Örnatilgan"
+
+#: gamedialog.cpp:67
+#, kde-format
+msgctxt "@title:window"
+msgid "New Game"
+msgstr "Yangi öyin"
+
+#: gamedialog.cpp:266
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid " minute"
+msgid_plural " minutes"
+msgstr[0] " daqiqa"
+msgstr[1] " daqiqa"
+
+#: gamedialog.cpp:267
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid " second"
+msgid_plural " seconds"
+msgstr[0] " soniya"
+msgstr[1] " soniya"
+
+#: gamedialog.cpp:268
+#, kde-format
+msgctxt "@item:valuesuffix"
+msgid " move"
+msgid_plural " moves"
+msgstr[0] " yuriş"
+msgstr[1] " yuriş"
+
+#: gamedialog.cpp:307
+#, kde-format
+msgctxt "@title:window"
+msgid "Chess Engines"
+msgstr "Şaxmat dvigatellari"
+
+#: gamedialog.cpp:359
+#, kde-format
+msgid "Select a chess engine for the first player."
+msgstr "Birinçi öyinçi uçun şaxmat dvigatelini tanlang."
+
+#: gamedialog.cpp:365
+#, kde-format
+msgid "Select a chess engine for the second player."
+msgstr "Ikkinçi öyinçi uçun şaxmat dvigatelini tanlang."
+
+#: gamedialog.cpp:370
+#, kde-format
+msgid "Start the game."
+msgstr "Öyinni boşlaş."
+
+#. i18n: ectx: property (title), widget (QGroupBox, player1Box)
+#: gamedialog.ui:29
+#, kde-format
+msgid "Player 1"
+msgstr "1-öyinçi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPlayer1Human)
+#: gamedialog.ui:35
+#, kde-format
+msgid "Human (&You)"
+msgstr "Odam (&Siz)"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPlayer1Engine)
+#: gamedialog.ui:45
+#, kde-format
+msgid "&Computer engine:"
+msgstr "&Kompyuter dvigateli:"
+
+#. i18n: ectx: property (title), widget (QGroupBox, colorGroup)
+#: gamedialog.ui:78
+#, kde-format
+msgid "Player 1's Color"
+msgstr "1-öyinçi rangi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, colorBlack)
+#: gamedialog.ui:103
+#, kde-format
+msgid "B&lack"
+msgstr "&Qora"
+
+#. i18n: ectx: property (text), widget (QRadioButton, colorRandom)
+#: gamedialog.ui:116
+#, kde-format
+msgid "Choose r&andomly"
+msgstr "&Tasodifiy tanlaş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, player2Box)
+#: gamedialog.ui:129
+#, kde-format
+msgid "Player 2"
+msgstr "2-öyinçi"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPlayer2Human)
+#: gamedialog.ui:135
+#, kde-format
+msgid "H&uman"
+msgstr "&Odam"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPlayer2Engine)
+#: gamedialog.ui:145
+#, kde-format
+msgid "Co&mputer engine:"
+msgstr "&Kompyuter dvigateli:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, rbPlayer2Server)
+#: gamedialog.ui:175
+#, kde-format
+msgid "Chess server:"
+msgstr "Şaxmat serveri:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, cbTimeControl)
+#: gamedialog.ui:207
+#, kde-format
+msgid "&Use time control"
+msgstr "&Vaqt nazoratidan foydalaniş"
+
+#. i18n: ectx: property (text), widget (QLabel, lNumberOfMoves)
+#: gamedialog.ui:214
+#, kde-format
+msgid "&Time control period:"
+msgstr "&Vaqt nazorati davri:"
+
+#. i18n: ectx: property (specialValueText), widget (QSpinBox, sbNumberOfMoves)
+#: gamedialog.ui:230
+#, kde-format
+msgctxt "Time control mode"
+msgid "Timer Only"
+msgstr "Faqat taymer"
+
+#. i18n: ectx: property (text), widget (QLabel, timeLimitLabel)
+#: gamedialog.ui:243
+#, kde-format
+msgid "&Initial time limit:"
+msgstr "&Boşlanğiç vaqt çegarasi:"
+
+#. i18n: ectx: property (text), widget (QLabel, timeIncrementLabel)
+#: gamedialog.ui:269
+#, kde-format
+msgid "I&ncrement per move:"
+msgstr "Har yurişga &qöşimça:"
+
+#: gamemanager.cpp:417
+#, kde-format
+msgctxt "The player of this color"
+msgid "White"
+msgstr "Oq"
+
+#: gamemanager.cpp:418
+#, kde-format
+msgctxt "The player of this color"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#: gamemanager.cpp:523
+#, kde-format
+msgid "%1 offers you a draw"
+msgstr "%1 sizga durang taklif qilmoqda"
+
+#: gamemanager.cpp:526
+#, kde-format
+msgid "%2 would like to take back a half move"
+msgid_plural "%2 would like to take back %1 half moves"
+msgstr[0] "%2 yarim yurişni orqaga qaytarmoqçi"
+msgstr[1] "%2 %1 yarim yurişni orqaga qaytarmoqçi"
+
+#: gamemanager.cpp:529
+#, kde-format
+msgid "%1 would like to adjourn the game"
+msgstr "%1 öyinni keyinga qoldirmoqçi"
+
+#: gamemanager.cpp:532
+#, kde-format
+msgid "%1 would like to abort the game"
+msgstr "%1 öyinni bekor qilmoqçi"
+
+#: gamemanager.cpp:627
+#, kde-format
+msgctxt "string to be spoken when the opponent castles queenside"
+msgid "%1 castles queenside"
+msgstr "%1 farzin tomoniga rokirovka qildi"
+
+#: gamemanager.cpp:630
+#, kde-format
+msgctxt "string to be spoken when the opponent castles queenside"
+msgid "%1 castles kingside"
+msgstr "%1 şoh tomoniga rokirovka qildi"
+
+#: gamemanager.cpp:634
+#, kde-format
+msgctxt "string to be spoken when the opponent makes a normal  move"
+msgid "%1 to %2"
+msgstr "%1 dan %2 gaça"
+
+#: gamemanager.cpp:647
+#, kde-format
+msgctxt "Your king is under attack"
+msgid "Check"
+msgstr "Tekşiriş"
+
+#: gamemanager.cpp:649
+#, kde-format
+msgctxt "Your king is dead"
+msgid "Checkmate"
+msgstr "Mot"
+
+#: historywidget.cpp:26
+#, kde-format
+msgctxt "@title:column"
+msgid "White"
+msgstr "Oq"
+
+#: historywidget.cpp:27
+#, kde-format
+msgctxt "@title:column"
+msgid "Black"
+msgstr "Qora (Black)"
+
+#. i18n: ectx: property (text), widget (QTableWidget, twMoves)
+#: historywidget.ui:39 historywidget.ui:44
+#, kde-format
+msgid "New Column"
+msgstr "Yangi ustun"
+
+#. i18n: ectx: property (text), widget (QLabel, notationLabel)
+#: historywidget.ui:57
+#, kde-format
+msgid "&Notation:"
+msgstr "&Notatsiya:"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, notationComboBox)
+#: historywidget.ui:68
+#, kde-format
+msgid "Short Algebraic"
+msgstr "Qisqa algebraik"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, notationComboBox)
+#: historywidget.ui:73
+#, kde-format
+msgid "Long Algebraic"
+msgstr "Uzun algebraik"
+
+#. i18n: ectx: property (text), item, widget (QComboBox, notationComboBox)
+#: historywidget.ui:78
+#, kde-format
+msgid "Coordinate"
+msgstr "Koordinatali"
+
+#: knights.cpp:95
+#, kde-format
+msgctxt "@item difficulty"
+msgid "Custom"
+msgstr "Maxsus"
+
+#: knights.cpp:140
+#, kde-format
+msgid "%1 is thinking…"
+msgstr "%1 öylamoqda…"
+
+#: knights.cpp:147
+#, kde-format
+msgctxt "@title:window"
+msgid "Clock"
+msgstr "Soat"
+
+#: knights.cpp:178
+#, kde-format
+msgctxt "@title:window Title of the list of all the moves made in the game"
+msgid "Move History"
+msgstr "Yurişlar tarixi"
+
+#: knights.cpp:197
+#, kde-format
+msgctxt "@action"
+msgid "Resign"
+msgstr "Taslim böliş"
+
+#: knights.cpp:198
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Admit your inevitable defeat"
+msgstr "Muqarrar mağlubiyatni tan oliş"
+
+#: knights.cpp:203
+#, kde-format
+msgctxt "@action"
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: knights.cpp:204
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Take back your last move"
+msgstr "Oxirgi yurişni orqaga qaytariş"
+
+#: knights.cpp:210
+#, kde-format
+msgctxt "@action"
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: knights.cpp:211
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Repeat your last move"
+msgstr "Oxirgi yurişni takrorlaş"
+
+#: knights.cpp:218
+#, kde-format
+msgctxt "@action"
+msgid "Offer &Draw"
+msgstr "&Durang taklif qiliş"
+
+#: knights.cpp:219
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Offer a draw to your opponent"
+msgstr "Raqibga durang taklif qiliş"
+
+#: knights.cpp:224
+#, kde-format
+msgctxt "@action"
+msgid "Adjourn"
+msgstr "Keyinga qoldiriş"
+
+#: knights.cpp:225
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Continue this game at a later time"
+msgstr "Uşbu öyinni keyinroq davom ettiriş"
+
+#: knights.cpp:230
+#, kde-format
+msgctxt "@action"
+msgid "Abort"
+msgstr "Töxtatiş (Bekor qiliş)"
+
+#: knights.cpp:231
+#, kde-format
+msgid "End the game immediately"
+msgstr "Öyinni darhol yakunlaş"
+
+#: knights.cpp:235
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Clock"
+msgstr "Soatni körsatiş"
+
+#: knights.cpp:241
+#, kde-format
+msgctxt "@option:check"
+msgid "Show History"
+msgstr "Tarixni körsatiş"
+
+#: knights.cpp:248
+#, kde-format
+msgctxt "@option:check"
+msgid "Show White Console"
+msgstr "Oqlar konsolini körsatiş"
+
+#: knights.cpp:254
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Black Console"
+msgstr "Qoralar konsolini körsatiş"
+
+#: knights.cpp:260
+#, kde-format
+msgctxt "@option:check"
+msgid "Show Chat"
+msgstr "Çatni körsatiş"
+
+#: knights.cpp:299
+#, kde-format
+msgctxt "@title:window"
+msgid "Open File"
+msgstr "Faylni oçiş"
+
+#: knights.cpp:300 knights.cpp:668
+#, kde-format
+msgid "Portable game notation (*.pgn)"
+msgstr "Köçiriladigan öyin notatsiyasi (*.pgn)"
+
+#: knights.cpp:463
+#, kde-format
+msgctxt "@title:tab"
+msgid "General"
+msgstr "Umumiy"
+
+#: knights.cpp:467
+#, kde-format
+msgctxt "@title:tab"
+msgid "Computer Engines"
+msgstr "Kompyuter dvigatellari"
+
+#: knights.cpp:475
+#, kde-format
+msgctxt "@title:tab"
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: knights.cpp:480
+#, kde-format
+msgctxt "@title:tab"
+msgid "Theme"
+msgstr "Mavzu"
+
+#: knights.cpp:488
+#, kde-format
+msgid "Do you really want to resign?"
+msgstr "Haqiqatan ham taslim bölişni istaysizmi?"
+
+#: knights.cpp:489
+#, kde-format
+msgctxt "@title:window"
+msgid "Resign"
+msgstr "Taslim böliş"
+
+#: knights.cpp:490
+#, kde-format
+msgctxt "@action:button"
+msgid "Resign"
+msgstr "Taslim böliş"
+
+#: knights.cpp:537
+#, kde-format
+msgctxt "@title:window"
+msgid "Game Over"
+msgstr "Öyin tugadi"
+
+#: knights.cpp:561
+#, kde-format
+msgid "The game ended in a draw"
+msgstr "Öyin durang bilan yakunlandi"
+
+#: knights.cpp:567
+#, kde-format
+msgctxt "White as in the player with white pieces"
+msgid "The game ended with a victory for <em>White</em>"
+msgstr "Öyin <em>Oqlar</em> ğalabasi bilan yakunlandi"
+
+#: knights.cpp:570
+#, kde-format
+msgctxt "Black as in the player with black pieces"
+msgid "The game ended with a victory for <em>Black</em>"
+msgstr "Öyin <em>Qoralar</em> ğalabasi bilan yakunlandi"
+
+#: knights.cpp:575
+#, kde-format
+msgctxt "Player name, then <White as in the player with white pieces"
+msgid "The game ended with a victory for <em>%1</em>, playing White"
+msgstr "Öyin oq donalarda öynagan <em>%1</em> ğalabasi bilan yakunlandi"
+
+#: knights.cpp:578
+#, kde-format
+msgctxt "Player name, then Black as in the player with black pieces"
+msgid "The game ended with a victory for <em>%1</em>, playing Black"
+msgstr "Öyin qora donalarda öynagan <em>%1</em> ğalabasi bilan yakunlandi"
+
+#: knights.cpp:624
+#, kde-format
+msgctxt "@title:window"
+msgid "%1 vs. %2"
+msgstr "%1 — %2"
+
+#: knights.cpp:637
+#, kde-format
+msgid ""
+"This will end your game.\n"
+"Would you like to save the move history?"
+msgstr ""
+"Bu öyiningizni yakunlaydi.\n"
+"Yurişlar tarixini saqlaşni istaysizmi?"
+
+#: knights.cpp:667
+#, kde-format
+msgctxt "@title:window"
+msgid "Save As"
+msgstr "Boşqaça saqlaş"
+
+#. i18n: ectx: label, entry (Theme), group (KGameTheme)
+#: knights.kcfg:9
+#, kde-format
+msgid "Theme file for the board"
+msgstr "Taxta uçun mavzu fayli"
+
+#. i18n: ectx: label, entry (askDiscard), group (Notification Messages)
+#: knights.kcfg:15
+#, kde-format
+msgid "whether to show a confirmation dialog before discarding game history"
+msgstr "öyin tarixini bekor qilişdan oldin tasdiq oynasini körsatiş yoki yöqligi"
+
+#. i18n: ectx: label, entry (dontAskInternal), group (Notification Messages)
+#: knights.kcfg:19
+#, kde-format
+msgid "internal variable controlling the confirm dialog"
+msgstr "tasdiq oynasini boşqaruvçi içki özgaruvçi"
+
+#. i18n: ectx: label, entry (animationSpeed), group (Preferences)
+#: knights.kcfg:31
+#, kde-format
+msgid "Moves animation speed"
+msgstr "Yurişlar animatsiyasi tezligi"
+
+#. i18n: ectx: label, entry (animateBoard), group (Preferences)
+#: knights.kcfg:35
+#, kde-format
+msgid "whether the Board is animated during rotating and resizing"
+msgstr "aylantiriş va ölçamini özgartiriş vaqtida taxta animatsiya qilinişi yoki yöqligi"
+
+#. i18n: ectx: label, entry (flipBoard), group (Preferences)
+#: knights.kcfg:39
+#, kde-format
+msgid "whether to rotate the board when in local two-player mode"
+msgstr "mahalliy ikki öyinçili rejimda taxtani aylantiriş yoki yöqligi"
+
+#. i18n: ectx: label, entry (playSounds), group (Preferences)
+#: knights.kcfg:43
+#, kde-format
+msgid "whether to play move sounds"
+msgstr "yuriş tovuşlarini ijro etiş yoki yöqligi"
+
+#. i18n: ectx: label, entry (borderDisplayType), group (Preferences)
+#: knights.kcfg:52
+#, kde-format
+msgid "chessboard border type"
+msgstr "şaxmat taxtasi çegarasi turi"
+
+#. i18n: ectx: label, entry (showDanger), group (Preferences)
+#: knights.kcfg:56
+#, kde-format
+msgid "show check marker"
+msgstr "şoh belgisini körsatiş"
+
+#. i18n: ectx: label, entry (showMarker), group (Preferences)
+#: knights.kcfg:60
+#, kde-format
+msgid "show legal moves marker"
+msgstr "ruxsat etilgan yurişlar belgisini körsatiş"
+
+#. i18n: ectx: label, entry (showMotion), group (Preferences)
+#: knights.kcfg:64
+#, kde-format
+msgid "show opponents move marker"
+msgstr "raqib yurişi belgisini körsatiş"
+
+#. i18n: ectx: label, entry (showClock), group (Preferences)
+#: knights.kcfg:68
+#, kde-format
+msgid "show clocks when time control is in use"
+msgstr "vaqt nazorati işlatilganda soatlarni körsatiş"
+
+#. i18n: ectx: label, entry (showChat), group (Preferences)
+#: knights.kcfg:72
+#, kde-format
+msgid "show chat window, if supported by the protocol"
+msgstr "agar protokol qöllab-quvvatlasa, çat oynasini körsatiş"
+
+#. i18n: ectx: label, entry (showConsole), group (Preferences)
+#: knights.kcfg:76
+#, kde-format
+msgid "show the text console, if supported by the protocol"
+msgstr "agar protokol qöllab-quvvatlasa, matn konsolini körsatiş"
+
+#. i18n: ectx: label, entry (showHistory), group (Preferences)
+#: knights.kcfg:80
+#, kde-format
+msgid "show move history"
+msgstr "yurişlar tarixini körsatiş"
+
+#. i18n: ectx: label, entry (timeLimit), group (Time Control)
+#: knights.kcfg:86
+#, kde-format
+msgid "initial time limit for both players"
+msgstr "har ikkala öyinçi uçun boşlanğiç vaqt çegarasi"
+
+#. i18n: ectx: label, entry (timeIncrement), group (Time Control)
+#: knights.kcfg:90
+#, kde-format
+msgid "time increment per move (for Incremental time control)"
+msgstr "har bir yurişga qöşiladigan vaqt (oşib boruvçi vaqt nazorati uçun)"
+
+#. i18n: ectx: label, entry (numberOfMoves), group (Time Control)
+#: knights.kcfg:94
+#, kde-format
+msgid ""
+"the number of moves the player has to make in the specified time (for Conventi"
+"onal time control)"
+msgstr "öyinçi belgilangan vaqt içida qilişi kerak bölgan yurişlar soni (an’anaviy vaqt nazorati uçun)"
+
+#. i18n: ectx: label, entry (timeEnabled), group (Time Control)
+#: knights.kcfg:98
+#, kde-format
+msgid "whether time limits are enabled and displayed"
+msgstr "vaqt çegaralari yoqilgani va körsatilişi"
+
+#. i18n: ectx: label, entry (player1Protocol), group (Protocols)
+#. i18n: ectx: label, entry (player2Protocol), group (Protocols)
+#: knights.kcfg:108 knights.kcfg:117
+#, kde-format
+msgid "protocol to be used for player 1"
+msgstr "1-öyinçi uçun işlatiladigan protokol"
+
+#. i18n: ectx: label, entry (color), group (Protocols)
+#: knights.kcfg:126
+#, kde-format
+msgid ""
+"the local human player's color in a game against a computer or over the Intern"
+"et."
+msgstr "kompyuterga qarşi yoki Internet orqali öyinda mahalliy odam öyinçining rangi."
+
+#. i18n: ectx: label, entry (programs), group (Protocols)
+#: knights.kcfg:130
+#, kde-format
+msgid "list of programs to run for playing against the computer"
+msgstr "kompyuterga qarşi öynaş uçun işga tüşiriladigan dasturlar röyxati"
+
+#. i18n: ectx: label, entry (player1Program), group (Protocols)
+#: knights.kcfg:134
+#, kde-format
+msgid "the last selected program for player 1"
+msgstr "1-öyinçi uçun oxirgi tanlangan dastur"
+
+#. i18n: ectx: label, entry (player2Program), group (Protocols)
+#: knights.kcfg:138
+#, kde-format
+msgid "the last selected program for player 2"
+msgstr "2-öyinçi uçun oxirgi tanlangan dastur"
+
+#. i18n: ectx: label, entry (computerSearchDepth), group (Protocols)
+#: knights.kcfg:142
+#, kde-format
+msgid ""
+"the search depth of computer engines, when the difficulty is set to Configurab"
+"le"
+msgstr "qiyinlik «Moslanuvçan» qilib belgilanganda kompyuter dvigatellarining qidiruv çuqurligi"
+
+#. i18n: ectx: label, entry (computerMemorySize), group (Protocols)
+#: knights.kcfg:146
+#, kde-format
+msgid ""
+"the memory size used by computer engines, when the difficulty is set to Config"
+"urable"
+msgstr "qiyinlik «Moslanuvçan» qilib belgilanganda kompyuter dvigatellari işlatadigan xotira hajmi"
+
+#. i18n: ectx: label, entry (servers), group (Protocols)
+#: knights.kcfg:150
+#, kde-format
+msgid "list of servers for playing over the Internet"
+msgstr "Internet orqali öynaş uçun serverlar röyxati"
+
+#. i18n: ectx: label, entry (currentServer), group (Protocols)
+#: knights.kcfg:154
+#, kde-format
+msgid "the last selected server"
+msgstr "oxirgi tanlangan server"
+
+#. i18n: ectx: label, entry (ficsUsername), group (Protocols)
+#: knights.kcfg:158
+#, kde-format
+msgid "username for the Free Internet Chess Server"
+msgstr "Free Internet Chess Server uçun foydalanuvçi nomi"
+
+#. i18n: ectx: label, entry (guest), group (Protocols)
+#: knights.kcfg:162
+#, kde-format
+msgid "whether to log in as guest"
+msgstr "mehmon sifatida kiriş yoki yöqligi"
+
+#. i18n: ectx: label, entry (autoLogin), group (Protocols)
+#: knights.kcfg:166
+#, kde-format
+msgid "whether to log in to chess server automatically"
+msgstr "şaxmat serveriga avtomatik kiriş yoki yöqligi"
+
+#. i18n: ectx: label, entry (computerDelay), group (Protocols)
+#: knights.kcfg:170
+#, kde-format
+msgid "delay before a computer's move is reported, in milliseconds"
+msgstr "kompyuter yurişi xabar qilinişidan oldingi keçikiş, millisoniyalarda"
+
+#. i18n: ectx: label, entry (engineConfigurations), group (Protocols)
+#: knights.kcfg:174
+#, kde-format
+msgid "stored configurations of engine-specific settings"
+msgstr "dvigatelga xos sozlamalarning saqlangan moslamalari"
+
+#. i18n: ectx: label, entry (speakOpponentsMoves), group (Accessibility)
+#: knights.kcfg:180
+#, kde-format
+msgid "whether opponent's moves are spoken"
+msgstr "raqib yurişlari ovozli öqilişi yoki yöqligi"
+
+#. i18n: ectx: label, entry (allowExternalControl), group (Accessibility)
+#: knights.kcfg:184
+#, kde-format
+msgid "whether commands over D-Bus are accepted"
+msgstr "D-Bus orqali buyruqlar qabul qilinişi yoki yöqligi"
+
+#. i18n: ectx: Menu (move)
+#: knightsui.rc:22
+#, kde-format
+msgid "Move"
+msgstr "Köçiriş"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: knightsui.rc:38
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: ToolBar (actionsToolbar)
+#: knightsui.rc:45
+#, kde-format
+msgid "Game Actions Toolbar"
+msgstr "Öyin amallari asboblar paneli"
+
+#. i18n: ectx: ToolBar (dockToolBar)
+#: knightsui.rc:58
+#, kde-format
+msgid "Dockable Windows Toolbar"
+msgstr "Biriktiriladigan oynalar asboblar paneli"
+
+#: knightsview.cpp:91
+#, kde-format
+msgid "Settings changed"
+msgstr "Sozlamalar özgartirildi"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, KnightsView)
+#: knightsview_base.ui:14 main.cpp:45
+#, kde-format
+msgid "Knights"
+msgstr "Knights"
+
+#: main.cpp:47
+#, kde-format
+msgid "KDE Chess Board"
+msgstr "KDE şaxmat taxtasi"
+
+#: main.cpp:48
+#, kde-format
+msgid "(C) 2016-2017 Alexander Semke, 2009-2011 Miha Čančula"
+msgstr "© 2016-2017 Alexander Semke, 2009-2011 Miha Čančula"
+
+#: main.cpp:51
+#, kde-format
+msgid "Alexander Semke"
+msgstr "Alexander Semke"
+
+#: main.cpp:52
+#, kde-format
+msgid "Miha Čančula"
+msgstr "Miha Čančula"
+
+#: main.cpp:54
+#, kde-format
+msgid "Troy Corbin"
+msgstr "Troy Corbin"
+
+#: main.cpp:54
+#, kde-format
+msgid "Original Knights for KDE3 and theme author"
+msgstr "KDE3 uçun asl Knights va mavzu muallifi"
+
+#: main.cpp:56
+#, kde-format
+msgid "Dave Kaye"
+msgstr "Dave Kaye"
+
+#: main.cpp:56
+#, kde-format
+msgid "Help with new theme features and rendering without KGameRenderer"
+msgstr "Yangi mavzu imkoniyatlari va KGameRenderer siz tasvirlaşda yordam"
+
+#: main.cpp:57
+#, kde-format
+msgid "Thomas Kamps"
+msgstr "Thomas Kamps"
+
+#: main.cpp:57
+#, kde-format
+msgid "Clock displaying the remaining time"
+msgstr "Qolgan vaqtni körsatuvçi soat"
+
+#: main.cpp:66
+#, kde-format
+msgid "Document to open"
+msgstr "Oçiladigan hujjat"
+
+#: offerwidget.cpp:21
+#, kde-format
+msgctxt "@action"
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#: offerwidget.cpp:24
+#, kde-format
+msgctxt "@action"
+msgid "Decline"
+msgstr "Rad etiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, acceptButton)
+#: popup.ui:37 proto/ficsprotocol.cpp:118 proto/ficsprotocol.cpp:195
+#, kde-format
+msgid "Accept"
+msgstr "Qabul qiliş"
+
+#. i18n: ectx: property (text), widget (QPushButton, declineButton)
+#: popup.ui:44 proto/ficsprotocol.cpp:199
+#, kde-format
+msgid "Decline"
+msgstr "Rad etiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, closeButton)
+#: popup.ui:51
+#, kde-format
+msgid "Close"
+msgstr "Yopiş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, external_box)
+#: prefs_access.ui:17
+#, kde-format
+msgid "External Programs"
+msgstr "Taşqi dasturlar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_speakOpponentsMoves)
+#: prefs_access.ui:23
+#, kde-format
+msgid "Speak opponent's moves"
+msgstr "Raqib yurişlarini ovozli öqiş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_allowExternalControl)
+#: prefs_access.ui:30
+#, kde-format
+msgid "Allow other programs to control Knights"
+msgstr "Boşqa dasturlarga Knights ni boşqarişga ruxsat beriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, animationGroup)
+#: prefs_base.ui:17
+#, kde-format
+msgid "Animations"
+msgstr "Animatsiyalar"
+
+#. i18n: ectx: property (text), widget (QLabel, animationSpeedLabel)
+#: prefs_base.ui:23
+#, kde-format
+msgid "&Animation speed:"
+msgstr "&Animatsiya tezligi:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_animationSpeed)
+#: prefs_base.ui:34
+#, kde-format
+msgid "Instant (no animation)"
+msgstr "Darhol (animatsiyasiz)"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_animationSpeed)
+#: prefs_base.ui:39
+#, kde-format
+msgid "Fast"
+msgstr "Tez"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_animationSpeed)
+#: prefs_base.ui:44
+#, kde-format
+msgid "Normal"
+msgstr "Oddiy (Normal)"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_animationSpeed)
+#: prefs_base.ui:49
+#, kde-format
+msgid "Slow"
+msgstr "Sekin"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_animateBoard)
+#: prefs_base.ui:57
+#, kde-format
+msgid "Animate the board as well"
+msgstr "Taxtani ham animatsiya qiliş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, appearanceGroup)
+#: prefs_base.ui:67
+#, kde-format
+msgid "Appearance"
+msgstr "Taşqi köriniş"
+
+#. i18n: ectx: property (text), widget (QLabel, showMarkersForLabel)
+#: prefs_base.ui:76
+#, kde-format
+msgid "Show &markers for:"
+msgstr "&Belgilarni körsatiş:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showMarker)
+#: prefs_base.ui:86
+#, kde-format
+msgctxt "Option to show markers for"
+msgid "Legal moves"
+msgstr "Ruxsat etilgan yurişlar"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showMotion)
+#: prefs_base.ui:99
+#, kde-format
+msgctxt "Option to show markers for"
+msgid "Opponent's move"
+msgstr "Raqib yurişi"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_showDanger)
+#: prefs_base.ui:109
+#, kde-format
+msgctxt "Option to show markers for"
+msgid "Check"
+msgstr "Tekşiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: prefs_base.ui:119
+#, kde-format
+msgid "Border display:"
+msgstr "Çegarani körsatiş:"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_borderDisplayType)
+#: prefs_base.ui:127
+#, kde-format
+msgid "No borders"
+msgstr "Çegarasiz"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_borderDisplayType)
+#: prefs_base.ui:132
+#, kde-format
+msgid "Only borders"
+msgstr "Faqat çegaralar"
+
+#. i18n: ectx: property (text), item, widget (KComboBox, kcfg_borderDisplayType)
+#: prefs_base.ui:137
+#, kde-format
+msgid "Borders and notation"
+msgstr "Çegaralar va notatsiya"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: prefs_base.ui:148
+#, kde-format
+msgid "Behavior"
+msgstr "Xulq-atvor"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_playSounds)
+#: prefs_base.ui:154
+#, kde-format
+msgid "Play sounds"
+msgstr "Tovuşlarni çaliş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_flipBoard)
+#: prefs_base.ui:161
+#, kde-format
+msgid "Flip the board in local matches between humans"
+msgstr "Odamlar örtasidagi mahalliy öyinlarda taxtani ögiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, kcfg_askDiscard)
+#: prefs_base.ui:168
+#, kde-format
+msgid "Show confirmation dialog before closing"
+msgstr "Yopişdan oldin tasdiq oynasini körsatiş"
+
+#. i18n: ectx: property (windowTitle), widget (QWidget, PromotionWidget)
+#: promotiondialog.ui:14
+#, kde-format
+msgid "Pawn Promotion"
+msgstr "Piyodani almaştiriş"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: promotiondialog.ui:26
+#, kde-format
+msgid "Promote pawn to:"
+msgstr "Piyodani quyidagiga almaştiriş:"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButtonQueen)
+#: promotiondialog.ui:40
+#, kde-format
+msgid "&Queen"
+msgstr "&Farzin"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButtonRook)
+#: promotiondialog.ui:56
+#, kde-format
+msgid "Roo&k"
+msgstr "&Ruh"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButtonBishop)
+#: promotiondialog.ui:69
+#, kde-format
+msgid "B&ishop"
+msgstr "&Fil"
+
+#. i18n: ectx: property (text), widget (QRadioButton, radioButtonKnight)
+#: promotiondialog.ui:82
+#, kde-format
+msgid "&Knight"
+msgstr "&Ot"
+
+#: proto/chatwidget.cpp:62
+#, kde-format
+msgid " says: "
+msgstr " deydi: "
+
+#: proto/chatwidget.cpp:95
+#, kde-format
+msgid "You: "
+msgstr "Siz: "
+
+#. i18n: ectx: property (text), widget (QPushButton, sendButton)
+#: proto/chatwidget.ui:20
+#, kde-format
+msgid "Send"
+msgstr "Yuboriş"
+
+#. i18n: ectx: property (text), widget (QToolButton, toolButton)
+#: proto/chatwidget.ui:51
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#: proto/computerprotocol.cpp:36
+#, kde-format
+msgid ""
+"Program <code>%1</code> could not be started, please check that it is installe"
+"d."
+msgstr "<code>%1</code> dasturini işga tüşirib bölmadi, iltimos, u örnatilganini tekşiring."
+
+#: proto/computerprotocol.cpp:51
+#, kde-format
+msgid "Console for %1 (%2)"
+msgstr "%1 (%2) uçun konsol"
+
+#: proto/ficsdialog.cpp:62
+#, kde-format
+msgid "Session started"
+msgstr "Seans boşlandi"
+
+#: proto/ficsdialog.cpp:73
+#, kde-format
+msgid "Logging in…"
+msgstr "Kirilmoqda…"
+
+#: proto/ficsdialog.cpp:114
+#, kde-format
+msgctxt "PlayerName (rating)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: proto/ficsdialog.cpp:172
+#, kde-format
+msgid "<font color='red'>Error: %1</font>"
+msgstr "<font color='red'>Xato: %1</font>"
+
+#. i18n: ectx: attribute (title), widget (QWidget, accountTab)
+#: proto/ficsdialog.ui:33
+#, kde-format
+msgid "Account"
+msgstr "Hisob"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, accountTab)
+#: proto/ficsdialog.ui:36
+#, kde-format
+msgid "Log in to the chess server"
+msgstr "Şaxmat serveriga kiriş"
+
+#. i18n: ectx: property (text), widget (QLabel, usernameLabel)
+#: proto/ficsdialog.ui:55
+#, kde-format
+msgid "&Username:"
+msgstr "F&oydalanuvçi:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, registeredCheckBox)
+#: proto/ficsdialog.ui:72
+#, kde-format
+msgid "This is a registered account"
+msgstr "Bu röyxatdan ötgan hisob"
+
+#. i18n: ectx: property (text), widget (QLabel, passwordLabel)
+#: proto/ficsdialog.ui:82
+#, kde-format
+msgid "&Password:"
+msgstr "&Parol:"
+
+#. i18n: ectx: property (text), widget (QCheckBox, rememberCheckBox)
+#: proto/ficsdialog.ui:102
+#, kde-format
+msgid "Log me in automatically"
+msgstr "Meni avtomatik kiritiş"
+
+#. i18n: ectx: property (text), widget (QPushButton, logInButton)
+#: proto/ficsdialog.ui:109
+#, kde-format
+msgid "Log in"
+msgstr "Kiriş"
+
+#. i18n: ectx: property (text), widget (QPushButton, registerButton)
+#: proto/ficsdialog.ui:129
+#, kde-format
+msgid "Create an account"
+msgstr "Hisob yaratiş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, joinTab)
+#: proto/ficsdialog.ui:153
+#, kde-format
+msgid "Seek List"
+msgstr "Qidiruv röyxati"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, joinTab)
+#: proto/ficsdialog.ui:156
+#, kde-format
+msgid "Current ads arranged in a list"
+msgstr "Röyxat tarzida joylaştirilgan joriy e’lonlar"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:199
+#, kde-format
+msgid "Player"
+msgstr "Pleyer"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:204
+#, kde-format
+msgid "Rating"
+msgstr "Baho böyiça"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:209
+#, kde-format
+msgid "Time"
+msgstr "Vaqt"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:214
+#, kde-format
+msgid "Increment"
+msgstr "Oşiriş"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:219
+#, kde-format
+msgid "Rated"
+msgstr "Reytingli"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:224
+#, kde-format
+msgid "Variant"
+msgstr "Variant"
+
+#. i18n: ectx: property (text), widget (QTableWidget, offerTable)
+#: proto/ficsdialog.ui:229
+#, kde-format
+msgid "Your color"
+msgstr "Sizning rangingiz"
+
+#. i18n: ectx: attribute (title), widget (QWidget, graphTab)
+#: proto/ficsdialog.ui:238
+#, kde-format
+msgid "Seek Graph"
+msgstr "Qidiruv grafigi"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, graphTab)
+#: proto/ficsdialog.ui:241
+#, kde-format
+msgid "Current ads arranged by rating and duration"
+msgstr "Reyting va davomiylik böyiça joylaştirilgan joriy e’lonlar"
+
+#. i18n: ectx: attribute (title), widget (QWidget, challengeTab)
+#: proto/ficsdialog.ui:258
+#, kde-format
+msgid "Challenges"
+msgstr "Çaqiriqlar"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, challengeTab)
+#: proto/ficsdialog.ui:261
+#, kde-format
+msgid "Post an ad for other players"
+msgstr "Boşqa öyinçilar uçun e’lon joylaştiriş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, ratedCheckBox)
+#: proto/ficsdialog.ui:267
+#, kde-format
+msgid "Rated match"
+msgstr "Reytingli öyin"
+
+#. i18n: ectx: property (text), widget (QCheckBox, autoCheckBox)
+#: proto/ficsdialog.ui:274
+#, kde-format
+msgid "Automatically start the game"
+msgstr "Öyinni avtomatik boşlaş"
+
+#. i18n: ectx: property (text), widget (QPushButton, seekButton)
+#: proto/ficsdialog.ui:281 proto/ficsprotocol.cpp:116
+#, kde-format
+msgctxt "Start searching for opponents"
+msgid "Seek"
+msgstr "Izlaş"
+
+#. i18n: ectx: attribute (title), widget (QWidget, consoleTab)
+#: proto/ficsdialog.ui:295
+#, kde-format
+msgid "Console"
+msgstr "Konsol"
+
+#. i18n: ectx: attribute (toolTip), widget (QWidget, consoleTab)
+#: proto/ficsdialog.ui:298
+#, kde-format
+msgid "Use custom commands"
+msgstr "Ixtiyoriy buyruqlardan foydalaniş"
+
+#: proto/ficsprotocol.cpp:117
+#, kde-format
+msgctxt "Stop searching for opponents"
+msgid "Unseek"
+msgstr "Qidiruvni töxtatiş"
+
+#: proto/ficsprotocol.cpp:119
+#, kde-format
+msgid "Help"
+msgstr "Yordam"
+
+#: proto/ficsprotocol.cpp:140
+#, kde-format
+msgid "Server Console"
+msgstr "Server konsoli"
+
+#: proto/ficsprotocol.cpp:152
+#, kde-format
+msgid "Chat with %1"
+msgstr "%1 bilan çat"
+
+#: proto/ficsprotocol.cpp:184
+#, kde-format
+msgid "Login failed"
+msgstr "Kiriş amalga oşmadi"
+
+#: proto/ficsprotocol.cpp:190
+#, kde-format
+msgctxt "@title:window"
+msgid "Chess server"
+msgstr "Şaxmat serveri"
+
+#: proto/ficsprotocol.cpp:281
+#, kde-format
+msgid "Invalid Password"
+msgstr "Notöğri parol"
+
+#: proto/protocol.cpp:54
+#, kde-format
+msgid "No Error"
+msgstr "Xato yöq"
+
+#: proto/protocol.cpp:57
+#, kde-format
+msgid "User Canceled"
+msgstr "Foydalanuvçi bekor qildi"
+
+#: proto/protocol.cpp:60
+#, kde-format
+msgid "Network Error"
+msgstr "Tarmoq xatosi"
+
+#: proto/protocol.cpp:63
+#, kde-format
+msgid "Unknown Error"
+msgstr "Nomalum xato"
+
+#: proto/protocol.cpp:66
+#, kde-format
+msgid "Program Error"
+msgstr "Dastur xatosi"
+
+#: proto/seekgraph.cpp:26
+#, kde-format
+msgid "Time limit [minutes]"
+msgstr "Vaqt çegarasi [daqiqa]"
+
+#: proto/seekgraph.cpp:27
+#, kde-format
+msgid "Opponent's rating"
+msgstr "Raqib reytingi"

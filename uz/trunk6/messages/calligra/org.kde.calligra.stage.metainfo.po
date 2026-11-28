@@ -1,0 +1,102 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.calligra.stage.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.calligra.stage.metainfo.xml:6
+msgid "Calligra Stage"
+msgstr "Calligra Stage"
+
+#. (itstool) path: component/summary
+#: org.kde.calligra.stage.metainfo.xml:7
+msgid "Presentation"
+msgstr "Taqdimot"
+
+#. (itstool) path: description/p
+#: org.kde.calligra.stage.metainfo.xml:9
+msgid "Calligra Stage is an easy to use yet still flexible presentation application. You can easily create presentations containing a rich variety of elements, from graphics to text, from charts to images. Calligra Stage is extensible through a plugin system, so it is easy to add new effects, new content elements or even new ways of managing your presentation. Because of the integration with Calligra, all the power and flexibility of the Calligra content elements are available to Stage."
+msgstr "Calligra Stage — foydalanişga qulay va moslaşuvçan taqdimot ilovasi. Grafika, matn, diagramma va rasmlar kabi turli elementlardan iborat taqdimotlarni osongina yaratişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.stage.metainfo.xml:15
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:17
+msgid "Multiple master slides"
+msgstr "Bir neçta asosiy slaydlar"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:18
+msgid "Easily switch between slides during a presentation"
+msgstr "Taqdimot vaqtida slaydlar örtasida osongina almaşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:19
+msgid "Add notes for your slide"
+msgstr "Slaydingiz uçun qaydlar qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:20
+msgid "Supports most ODF file transitions"
+msgstr "Köpçilik ODF fayl ötişlarini qöllab-quvvatlaydi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.calligra.stage.metainfo.xml:33
+msgid "Calligra Stage main window"
+msgstr "Calligra Stage asosiy oynasi"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:53
+msgid "Improve compatibility with the OpenDocument 1.4 standard."
+msgstr "OpenDocument 1.4 standarti bilan moslik yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:54
+msgid "Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files."
+msgstr "Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:55
+msgid "Fix font selection and preserve font families when loading styles and formatting text."
+msgstr "Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:56
+msgid "Improve undo and redo when moving path points and control points."
+msgstr "Yöl nuqtalari va boşqaruv nuqtalarini siljitişda bekor qiliş va qaytariş yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.stage.metainfo.xml:57
+msgid "Fix memory leaks in slide animations and document editing."
+msgstr "Slayd animatsiyalari va hujjatni tahrirlaşdagi xotira sizib çiqişlari tuzatildi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.stage.metainfo.xml:88
+msgid "This release add flatpak support to the Calligra Office suite. This also contains some small graphical changes to the slides list and fix the automatic preview of the animations."
+msgstr "Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi va slaydlar röyxatiga kiçik grafik yaxşilanişlar kiritadi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.stage.metainfo.xml:94
+msgid "The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface."
+msgstr "Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.stage.metainfo.xml:95
+msgid "Stage didn’t really change aside of the sidebar redesign. The tooltip for the slides are also now compatible with Wayland."
+msgstr "Yon panelning qayta dizaynidan taşqari Stage deyarli özgarmadi. Slaydlar uçun maslahatlar endi Wayland bilan ham mos."

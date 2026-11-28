@@ -1,0 +1,768 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: licentia\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:54+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: src/license.cpp:89
+#, kde-format
+msgid "Commercial use"
+msgstr "Tijorat maqsadida foydalaniş"
+
+#: src/license.cpp:90 src/license.cpp:124
+#, kde-format
+msgid ""
+"The licensed material and derivatives may be used for commercial purposes."
+msgstr ""
+"Litsenziyalangan material va uning hosilalari tijorat maqsadlarida işlatilişi "
+"mumkin."
+
+#: src/license.cpp:94
+#, kde-format
+msgid "Modification"
+msgstr "Özgartiriş"
+
+#: src/license.cpp:95
+#, kde-format
+msgid "The licensed material may be modified."
+msgstr "Litsenziyalangan material özgartirilişi mumkin."
+
+#: src/license.cpp:99
+#, kde-format
+msgid "Distribution"
+msgstr "Tarqatiş"
+
+#: src/license.cpp:100
+#, kde-format
+msgid "The licensed material may be distributed."
+msgstr "Litsenziyalangan material tarqatilişi mumkin."
+
+#: src/license.cpp:104
+#, kde-format
+msgid "Private use"
+msgstr "Şaxsiy foydalaniş"
+
+#: src/license.cpp:105
+#, kde-format
+msgid "The licensed material may be used and modified in private."
+msgstr ""
+"Litsenziyalangan materialdan şaxsiy maqsadda foydalaniş va uni özgartiriş mumk"
+"in."
+
+#: src/license.cpp:109 src/license.cpp:182
+#, kde-format
+msgid "Patent use"
+msgstr "Patentdan foydalaniş"
+
+#: src/license.cpp:110
+#, kde-format
+msgid ""
+"The licensed provides and express grant of patent rights from contributors."
+msgstr ""
+"Litsenziya hissa qöşuvçilar tomonidan patent huquqlarining aniq berilişini taʼ"
+"minlaydi."
+
+#: src/license.cpp:123
+#, kde-format
+msgid "License and copyright notice"
+msgstr "Litsenziya va mualliflik huquqi bildirişnomasi"
+
+#: src/license.cpp:128
+#, kde-format
+msgid "State changes"
+msgstr "Özgarişlarni körsatiş"
+
+#: src/license.cpp:129
+#, kde-format
+msgid "Changes made to the licensed material must be documented."
+msgstr ""
+"Litsenziyalangan materialga kiritilgan özgartirişlar hujjatlaştirilişi kerak."
+
+#: src/license.cpp:133
+#, kde-format
+msgid "Disclose source"
+msgstr "Manbani oşkor qiliş"
+
+#: src/license.cpp:134
+#, kde-format
+msgid ""
+"Source code must be made available when the licensed material is distributed."
+msgstr ""
+"Litsenziyalangan material tarqatilganda manba kodi taqdim etilişi kerak."
+
+#: src/license.cpp:138
+#, kde-format
+msgid "Network use is distribution"
+msgstr "Tarmoq orqali foydalaniş tarqatiş hisoblanadi"
+
+#: src/license.cpp:139
+#, kde-format
+msgid ""
+"Users who interact with the licensed material via network are given the right "
+"to receive a copy of the source code."
+msgstr ""
+"Litsenziyalangan material bilan tarmoq orqali özaro aloqada bölgan foydalanuvç"
+"ilarga manba kodining nusxasini oliş huquqi beriladi."
+
+#: src/license.cpp:143
+#, kde-format
+msgid "Same license"
+msgstr "Xuddi şu litsenziya"
+
+#: src/license.cpp:144
+#, kde-format
+msgid ""
+"Modifications must be released under the same license when distributing the li"
+"censed material. In some cases a similar or related license may be used."
+msgstr ""
+"Litsenziyalangan materialni tarqatişda özgartirişlar xuddi şu litsenziya ostid"
+"a çiqarilişi kerak. Baʼzi hollarda öxşaş yoki turdoş litsenziyadan foydalaniş "
+"mumkin."
+
+#: src/license.cpp:148
+#, kde-format
+msgid "Same license (library)"
+msgstr "Xuddi şu litsenziya (kutubxona)"
+
+#: src/license.cpp:149
+#, kde-format
+msgid ""
+"Modifications must be released under the same license when distributing the li"
+"censed material. In some cases a similar or related license may be used, or th"
+"is condition may not apply to works that use the licensed material as a librar"
+"y."
+msgstr ""
+"Litsenziyalangan materialni tarqatişda özgartirişlar xuddi şu litsenziya ostid"
+"a çiqarilişi kerak. Baʼzi hollarda öxşaş yoki turdoş litsenziyadan foydalaniş "
+"mumkin, yoki bu şart litsenziyalangan materialdan kutubxona sifatida foydalana"
+"digan işlarga nisbatan qöllanilmasliği mumkin."
+
+#: src/license.cpp:153
+#, kde-format
+msgid "Same license (file)"
+msgstr "Xuddi şu litsenziya (fayl)"
+
+#: src/license.cpp:154
+#, kde-format
+msgid ""
+"Modifications of existing files must be released under the same license when d"
+"istributing the licensed material. In some cases a similar or related license "
+"may be used."
+msgstr ""
+"Litsenziyalangan materialni tarqatişda mavjud fayllardagi özgartirişlar xuddi "
+"şu litsenziya ostida çiqarilişi kerak. Baʼzi hollarda öxşaş yoki turdoş litsen"
+"ziyadan foydalaniş mumkin."
+
+#: src/license.cpp:167
+#, kde-format
+msgid "Liability"
+msgstr "Javobgarlik"
+
+#: src/license.cpp:168
+#, kde-format
+msgid "This license includes a limitation of liability."
+msgstr "Uşbu litsenziya javobgarlikni çeklaşni öz içiga oladi."
+
+#: src/license.cpp:172
+#, kde-format
+msgid "Warranty"
+msgstr "Kafolat"
+
+#: src/license.cpp:173
+#, kde-format
+msgid "This license explicitly states that it does NOT provide any warranty."
+msgstr "Uşbu litsenziya heç qanday kafolat BERMASLIGINI aniq bayon qiladi."
+
+#: src/license.cpp:177
+#, kde-format
+msgid "Trademark use"
+msgstr "Savdo belgisidan foydalaniş"
+
+#: src/license.cpp:178
+#, kde-format
+msgid ""
+"This license explicitly states that it does NOT grant trademark rights, even t"
+"hough licenses without such a statement probably do not grant any implicit tra"
+"demark rights."
+msgstr ""
+"Uşbu litsenziya savdo belgisi huquqlarini BERMASLIGINI aniq bayon qiladi, garç"
+"i bunday bayonotsiz litsenziyalar ham ehtimol heç qanday yaşirin savdo belgisi"
+" huquqlarini bermasa-da."
+
+#: src/license.cpp:183
+#, kde-format
+msgid ""
+"This license explicitly states that it does NOT grant any rights in the patent"
+"s of contributors."
+msgstr ""
+"Uşbu litsenziya hissa qöşuvçilarning patentlariga heç qanday huquq BERMASLIGIN"
+"I aniq bayon qiladi."
+
+#: src/license.cpp:193
+#, kde-format
+msgid ""
+"For REUSE compliance, copy the text of the license into a file named %1.txt, i"
+"t must be placed in the LICENSES/ directory in the root of your source code."
+msgstr ""
+"REUSE talablariga muvofiqligi uçun litsenziya matnini %1.txt nomli faylga nusx"
+"alang, u manba kodingizning ildiz katalogidagi LICENSES/ jildiga joylaştiriliş"
+"i kerak."
+
+#: src/license.cpp:196
+#, kde-format
+msgid ""
+"The Academic Free License is a variant of the Open Software License that does "
+"not require that the source code of derivative works be disclosed. It contains"
+" explicit copyright and patent grants and reserves trademark rights in the aut"
+"hor."
+msgstr ""
+"Academic Free License — Open Software License ning hosila işlarning manba kodi"
+"ni oşkor qilişni talab qilmaydigan varianti. U aniq mualliflik huquqi va paten"
+"t ruxsatlarini öz içiga oladi hamda savdo belgisi huquqlarini muallifda saqlab"
+" qoladi."
+
+#: src/license.cpp:197
+#, kde-format
+msgid ""
+"Create a text file (typically named LICENSE or LICENSE.txt) in the root of you"
+"r source code and copy the text of the license into the file. Files licensed u"
+"nder AFL 3.0 must also include the notice \"Licensed under the Academic Free L"
+"icense version 3.0\" adjacent to the copyright notice."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda LICENSE yoki LICENSE.tx"
+"t deb nomlanadi) yarating va litsenziya matnini uşbu faylga nusxalang. AFL 3.0"
+" ostida litsenziyalangan fayllarda mualliflik huquqi bildirişnomasi yonida «Li"
+"censed under the Academic Free License version 3.0» bildirişnomasi ham bölişi "
+"kerak."
+
+#: src/license.cpp:199
+#, kde-format
+msgid ""
+"A permissive license whose main conditions require preservation of copyright a"
+"nd license notices. Contributors provide an express grant of patent rights. Li"
+"censed works, modifications, and larger works may be distributed under differe"
+"nt terms and without source code."
+msgstr ""
+"Asosiy şartlari mualliflik huquqi va litsenziya bildirişnomalarini saqlaşni ta"
+"lab qiladigan ruxsat beruvçi litsenziya. Hissa qöşuvçilar patent huquqlarining"
+" aniq berilişini taʼminlaydi. Litsenziyalangan işlar, özgartirişlar va kattaro"
+"q işlar boşqa şartlar ostida va manba kodisiz tarqatilişi mumkin."
+
+#: src/license.cpp:200 src/license.cpp:218 src/license.cpp:221
+#: src/license.cpp:230 src/license.cpp:233 src/license.cpp:239
+#: src/license.cpp:245 src/license.cpp:251 src/license.cpp:254
+#, kde-format
+msgid ""
+"Create a text file (typically named LICENSE or LICENSE.txt) in the root of you"
+"r source code and copy the text of the license into the file."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda LICENSE yoki LICENSE.tx"
+"t deb nomlanadi) yarating va litsenziya matnini uşbu faylga nusxalang."
+
+#: src/license.cpp:202
+#, kde-format
+msgid ""
+"The BSD Zero Clause license goes further than the BSD 2-Clause license to allo"
+"w you unlimited freedom with the software without requirements to include the "
+"copyright notice, license text, or disclaimer in either source or binary forms"
+"."
+msgstr ""
+"BSD Zero Clause litsenziyasi BSD 2-Clause litsenziyasidan ham uzoqroqqa borib,"
+" dasturiy taʼminotning manba yoki ikkilik şaklida mualliflik huquqi bildirişno"
+"masi, litsenziya matni yoki rad etişni kiritiş talabisiz çeklanmagan erkinlik "
+"beradi."
+
+#: src/license.cpp:203
+#, kde-format
+msgctxt ""
+"do not translate the placeholders e.g [year], [fullname] as they refer to the "
+"untranslated original license"
+msgid ""
+"Create a text file (typically named LICENSE or LICENSE.txt) in the root of you"
+"r source code and copy the text of the license into the file.  Replace [year] "
+"with the current year and [fullname] with the name (or names) of the copyright"
+" holders. You may take the additional step of removing the copyright notice."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda LICENSE yoki LICENSE.tx"
+"t deb nomlanadi) yarating va litsenziya matnini faylga nusxalang.  [year] örrn"
+"iga joriy yilni va [fullname] örniga mualliflik huquqi egalarining ismini (yok"
+"i ismlarini) yozing. Qöşimça qadam sifatida mualliflik huquqi bildirişnomasini"
+" olib taşlaşingiz mumkin."
+
+#: src/license.cpp:205
+#, kde-format
+msgid ""
+"A permissive license that comes in two variants, the BSD 2-Clause and BSD 3-Cl"
+"ause. Both have very minute differences to the MIT license."
+msgstr ""
+"BSD 2-Clause va BSD 3-Clause kabi ikki variantda keladigan ruxsat beruvçi lits"
+"enziya. Ikkalasi ham MIT litsenziyasidan juda kiçik farqlarga ega."
+
+#: src/license.cpp:206 src/license.cpp:209 src/license.cpp:212
+#: src/license.cpp:248
+#, kde-format
+msgctxt ""
+"do not translate the placeholders e.g [year], [fullname] as they refer to the "
+"untranslated original license"
+msgid ""
+"Create a text file (typically named LICENSE or LICENSE.txt) in the root of you"
+"r source code and copy the text of the license into the file. Replace [year] w"
+"ith the current year and [fullname] with the name (or names) of the copyright "
+"holders."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda LICENSE yoki LICENSE.tx"
+"t deb nomlanadi) yarating va litsenziya matnini faylga nusxalang. [year] örnig"
+"a joriy yilni va [fullname] örniga mualliflik huquqi egalarining ismini (yoki "
+"ismlarini) yozing."
+
+#: src/license.cpp:208
+#, kde-format
+msgid ""
+"A permissive license similar to the BSD 2-Clause License, but with a 3rd claus"
+"e that prohibits others from using the name of the project or its contributors"
+" to promote derived products without written consent."
+msgstr ""
+"BSD 2-Clause litsenziyasiga öxşaş ruxsat beruvçi litsenziya, lekin boşqalarga "
+"yozma roziliksiz hosila mahsulotlarni tarğib qiliş uçun loyiha yoki uning hiss"
+"a qöşuvçilari nomidan foydalanişni taqiqlovçi 3-bandga ega."
+
+#: src/license.cpp:211
+#, kde-format
+msgid ""
+"A variant of the BSD 3-Clause License that explicitly does not grant any paten"
+"t rights."
+msgstr ""
+"BSD 3-Clause litsenziyasining heç qanday patent huquqlarini aniq bermaydigan v"
+"arianti."
+
+#: src/license.cpp:214
+#, kde-format
+msgid ""
+"A permissive license similar to the BSD 3-Clause License, but with an \"advert"
+"ising clause\" that requires an acknowledgment of the original source in all a"
+"dvertising material."
+msgstr ""
+"BSD 3-Clause litsenziyasiga öxşaş ruxsat beruvçi litsenziya, lekin barça rekla"
+"ma materiallarida asl manbani eʼtirof etişni talab qiladigan «reklama bandi»ga"
+" ega."
+
+#: src/license.cpp:215
+#, kde-format
+msgctxt ""
+"do not translate the placeholders e.g [year], [fullname] as they refer to the "
+"untranslated original license"
+msgid ""
+"Create a text file (typically named LICENSE or LICENSE.txt) in the root of you"
+"r source code and copy the text of the license into the file. Replace [year] w"
+"ith the current year and [fullname] with the name (or names) of the copyright "
+"holders. Replace [project] with the project organization, if any, that sponsor"
+"s this work."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda LICENSE yoki LICENSE.tx"
+"t deb nomlanadi) yarating va litsenziya matnini faylga nusxalang. [year] örnig"
+"a joriy yilni va [fullname] örniga mualliflik huquqi egalarining ismini (yoki "
+"ismlarini) yozing. Agar mavjud bölsa, [project] örniga uşbu işga homiylik qilu"
+"vçi loyiha taşkilotini yozing."
+
+#: src/license.cpp:217
+#, kde-format
+msgid ""
+"A simple permissive license only requiring preservation of copyright and licen"
+"se notices for source (and not binary) distribution. Licensed works, modificat"
+"ions, and larger works may be distributed under different terms and without so"
+"urce code."
+msgstr ""
+"Faqat manba (ikkilik emas) tarqatişda mualliflik huquqi va litsenziya bildiriş"
+"nomalarini saqlaşni talab qiladigan oddiy ruxsat beruvçi litsenziya. Litsenziy"
+"alangan işlar, özgartirişlar va kattaroq işlar boşqa şartlar ostida va manba k"
+"odisiz tarqatilişi mumkin."
+
+#: src/license.cpp:220
+#, kde-format
+msgid ""
+"The Creative Commons CC0 Public Domain Dedication waives copyright interest in"
+" a work you've created and dedicates it to the world-wide public domain. Use C"
+"C0 to opt out of copyright entirely and ensure your work has the widest reach."
+" As with the Unlicense and typical software licenses, CC0 disclaims warranties"
+". CC0 is very similar to the Unlicense."
+msgstr ""
+"Creative Commons CC0 Public Domain Dedication siz yaratgan işga bölgan muallif"
+"lik huquqi manfaatlaridan voz keçadi va uni umumjahon ijtimoiy mulkiga bağişla"
+"ydi. Mualliflik huquqidan butunlay voz keçiş va işingiz eng keng tarqalişini t"
+"aʼminlaş uçun CC0 dan foydalaning. Unlicense va odatiy dasturiy taʼminot litse"
+"nziyalari singari, CC0 kafolatlardan voz keçadi. CC0 Unlicense ga juda öxşaşdi"
+"r."
+
+#: src/license.cpp:223
+#, kde-format
+msgid ""
+"Permits almost any use subject to providing credit and license notice. Frequen"
+"tly used for media assets and educational materials. The most common license f"
+"or Open Access scientific publications. Not recommended for software."
+msgstr ""
+"Muallifni körsatiş va litsenziya bildirişnomasini taqdim etiş şarti bilan deya"
+"rli har qanday foydalanişga ruxsat beradi. Media resurslari va taʼlim material"
+"lari uçun tez-tez işlatiladi. Oçiq kirimli ilmiy naşrlar uçun eng keng tarqalg"
+"an litsenziya. Dasturiy taʼminot uçun tavsiya etilmaydi."
+
+#: src/license.cpp:224 src/license.cpp:227
+#, kde-format
+msgid ""
+"Create a text file (typically named LICENSE or LICENSE.txt) in the root of you"
+"r source code and copy the text of the license into the file. It is also accep"
+"table to solely supply a link to a copy of the license, usually to the canonic"
+"al URL for the license."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda LICENSE yoki LICENSE.tx"
+"t deb nomlanadi) yarating va litsenziya matnini faylga nusxalang. Faqat litsen"
+"ziya nusxasiga (odatda litsenziyaning kanonik URL manziliga) havola beriş ham "
+"maqbuldir."
+
+#: src/license.cpp:226
+#, kde-format
+msgid ""
+"Similar to CC-BY-4.0 but requires derivatives be distributed under the same or"
+" a similar, compatible license. Frequently used for media assets and education"
+"al materials. A previous version is the default license for Wikipedia and othe"
+"r Wikimedia projects. Not recommended for software."
+msgstr ""
+"CC-BY-4.0 ga öxşaş, lekin hosila işlarning xuddi şu yoki öxşaş, mos keladigan "
+"litsenziya ostida tarqatilişini talab qiladi. Media resurslari va taʼlim mater"
+"iallari uçun tez-tez işlatiladi. Oldingi versiyasi Vikipediya va boşqa Vikimed"
+"ia loyihalari uçun andoza litsenziya hisoblanadi. Dasturiy taʼminot uçun tavsi"
+"ya etilmaydi."
+
+#: src/license.cpp:229
+#, kde-format
+msgid ""
+"This commercially-friendly copyleft license provides the ability to commercial"
+"ly license binaries; a modern royalty-free patent license grant; and the abili"
+"ty for linked works to use other licenses, including commercial ones."
+msgstr ""
+"Tijoratga qulay bölgan uşbu kopileft litsenziya ikkilik fayllarni tijorat maqs"
+"adida litsenziyalaş imkoniyatini, zamonaviy royaltisiz patent litsenziyasini b"
+"erişni va boğlangan işlarning boşqa litsenziyalardan, jumladan tijorat litsenz"
+"iyalaridan foydalaniş imkoniyatini beradi."
+
+#: src/license.cpp:232
+#, kde-format
+msgid ""
+"The GNU GPL is the most widely used free software license and has a strong cop"
+"yleft requirement. When distributing derived works, the source code of the wor"
+"k must be made available under the same license. There are multiple variants o"
+"f the GNU GPL, each with different requirements."
+msgstr ""
+"GNU GPL eng keng tarqalgan erkin dasturiy taʼminot litsenziyasi bölib, kuçli k"
+"opileft talabiga ega. Hosila işlarni tarqatişda işning manba kodi xuddi şu lit"
+"senziya ostida taqdim etilişi kerak. GNU GPL ning bir neça variantlari mavjud "
+"bölib, ularning har biri turliça talablarga ega."
+
+#: src/license.cpp:235
+#, kde-format
+msgid ""
+"Permissions of this strong copyleft license are conditioned on making availabl"
+"e complete source code of licensed works and modifications, which include larg"
+"er works using a licensed work, under the same license. Copyright and license "
+"notices must be preserved. Contributors provide an express grant of patent rig"
+"hts."
+msgstr ""
+"Uşbu kuçli kopileft litsenziyasining ruxsatlari litsenziyalangan işlar va özga"
+"rtirişlarning (jumladan litsenziyalangan işdan foydalanuvçi kattaroq işlarning"
+") töliq manba kodini xuddi şu litsenziya ostida taqdim etiş bilan şartlanadi. "
+"Mualliflik huquqi va litsenziya bildirişnomalari saqlanişi kerak. Hissa qöşuvç"
+"ilar patent huquqlarining aniq berilişini taʼminlaydi."
+
+#: src/license.cpp:236
+#, kde-format
+msgid ""
+"Create a text file (typically named COPYING, as per GNU conventions) in the ro"
+"ot of your source code and copy the text of the license into the file."
+msgstr ""
+"Manba kodingizning ildiz katalogida (GNU qoidalariga köra, odatda COPYING deb "
+"nomlangan) matn fayli yarating va litsenziya matnini faylga nusxalang."
+
+#: src/license.cpp:238
+#, kde-format
+msgid ""
+"Primarily used for software libraries, the GNU LGPL requires that derived work"
+"s be licensed under the same license, but works that only link to it do not fa"
+"ll under this restriction. There are two commonly used versions of the GNU LGP"
+"L."
+msgstr ""
+"Asosan dasturiy kutubxonalar uçun işlatiladigan GNU LGPL hosila işlarning xudd"
+"i şu litsenziya ostida litsenziyalanişini talab qiladi, ammo unga faqat ulanad"
+"igan işlar bu çeklovga tuşmaydi. GNU LGPL ning ikkita keng tarqalgan versiyasi"
+" mavjud."
+
+#: src/license.cpp:241
+#, kde-format
+msgid ""
+"Permissions of this copyleft license are conditioned on making available compl"
+"ete source code of licensed works and modifications under the same license or "
+"the GNU GPLv3. Copyright and license notices must be preserved. Contributors p"
+"rovide an express grant of patent rights. However, a larger work using the lic"
+"ensed work through interfaces provided by the licensed work may be distributed"
+" under different terms and without source code for the larger work."
+msgstr ""
+"Uşbu kopileft litsenziyasining ruxsatlari litsenziyalangan işlar va özgartiriş"
+"larning töliq manba kodini xuddi şu litsenziya yoki GNU GPLv3 ostida taqdim et"
+"iş bilan şartlanadi. Mualliflik huquqi va litsenziya bildirişnomalari saqlaniş"
+"i kerak. Hissa qöşuvçilar patent huquqlarining aniq berilişini taʼminlaydi. Bi"
+"roq, litsenziyalangan iş tomonidan taqdim etilgan interfeyslar orqali litsenzi"
+"yalangan işdan foydalanadigan kattaroq iş boşqa şartlar ostida va kattaroq iş "
+"uçun manba kodisiz tarqatilişi mumkin."
+
+#: src/license.cpp:242
+#, kde-format
+msgid ""
+"This license is an additional set of permissions to the GNU GPLv3 license. Fol"
+"low the instructions to apply the GNU GPLv3, in the root of your source code. "
+"Then add another file named COPYING.LESSER and copy the text."
+msgstr ""
+"Uşbu litsenziya GNU GPLv3 litsenziyasiga qöşimça ruxsatlar töplamidir. Manba k"
+"odingizning ildiz katalogida GNU GPLv3 ni qöllaş böyiça körsatmalarga amal qil"
+"ing. Söngra COPYING.LESSER nomli yana bir fayl qöşing va matnni nusxalang."
+
+#: src/license.cpp:244
+#, kde-format
+msgid ""
+"Permissions of this strongest copyleft license are conditioned on making avail"
+"able complete source code of licensed works and modifications, which include l"
+"arger works using a licensed work, under the same license. Copyright and licen"
+"se notices must be preserved. Contributors provide an express grant of patent "
+"rights. When a modified version is used to provide a service over a network, t"
+"he complete source code of the modified version must be made available."
+msgstr ""
+"Uşbu eng kuçli kopileft litsenziyasining ruxsatlari litsenziyalangan işlar va "
+"özgartirişlarning (jumladan litsenziyalangan işdan foydalanuvçi kattaroq işlar"
+"ning) töliq manba kodini xuddi şu litsenziya ostida taqdim etiş bilan şartlana"
+"di. Mualliflik huquqi va litsenziya bildirişnomalari saqlanişi kerak. Hissa qö"
+"şuvçilar patent huquqlarining aniq berilişini taʼminlaydi. Özgartirilgan versi"
+"ya tarmoq orqali xizmat körsatiş uçun işlatilganda, özgartirilgan versiyaning "
+"töliq manba kodi taqdim etilişi kerak."
+
+#: src/license.cpp:247
+#, kde-format
+msgid ""
+"A short and simple permissive license with conditions only requiring preservat"
+"ion of copyright and license notices. Licensed works, modifications, and large"
+"r works may be distributed under different terms and without source code."
+msgstr ""
+"Şartlari faqat mualliflik huquqi va litsenziya bildirişnomalarini saqlaşni tal"
+"ab qiladigan qisqa va oddiy ruxsat beruvçi litsenziya. Litsenziyalangan işlar,"
+" özgartirişlar va kattaroq işlar boşqa şartlar ostida va manba kodisiz tarqati"
+"lişi mumkin."
+
+#: src/license.cpp:250
+#, kde-format
+msgid ""
+"Permissions of this weak copyleft license are conditioned on making available "
+"source code of licensed files and modifications of those files under the same "
+"license (or in certain cases, one of the GNU licenses). Copyright and license "
+"notices must be preserved. Contributors provide an express grant of patent rig"
+"hts. However, a larger work using the licensed work may be distributed under d"
+"ifferent terms and without source code for files added in the larger work."
+msgstr ""
+"Uşbu zaif kopileft litsenziyasining ruxsatlari litsenziyalangan fayllar va uşb"
+"u fayllardagi özgartirişlarning manba kodini xuddi şu litsenziya (yoki maʼlum "
+"hollarda GNU litsenziyalaridan biri) ostida taqdim etiş bilan şartlanadi. Mual"
+"liflik huquqi va litsenziya bildirişnomalari saqlanişi kerak. Hissa qöşuvçilar"
+" patent huquqlarining aniq berilişini taʼminlaydi. Biroq, litsenziyalangan işd"
+"an foydalanadigan kattaroq iş boşqa şartlar ostida va kattaroq işga qöşilgan f"
+"ayllar uçun manba kodisiz tarqatilişi mumkin."
+
+#: src/license.cpp:253
+#, kde-format
+msgid ""
+"The easiest license out there. It gives the user permissions to do whatever th"
+"ey want with your code."
+msgstr ""
+"Mavjud bölgan eng oson litsenziya. U foydalanuvçiga kodingiz bilan xohlagan iş"
+"ini qilişga ruxsat beradi."
+
+#: src/license.cpp:256
+#, kde-format
+msgid ""
+"A license with no conditions whatsoever which dedicates works to the public do"
+"main. Unlicensed works, modifications, and larger works may be distributed und"
+"er different terms and without source code."
+msgstr ""
+"Işlarni ijtimoiy mulkka bağişlaydigan, heç qanday şartlarsiz litsenziya. Litse"
+"nziyasiz işlar, özgartirişlar va kattaroq işlar boşqa şartlar ostida va manba "
+"kodisiz tarqatilişi mumkin."
+
+#: src/license.cpp:257
+#, kde-format
+msgid ""
+"Create a text file (typically named UNLICENSE or UNLICENSE.txt) in the root of"
+" your source code and copy the text of the license disclaimer into the file."
+msgstr ""
+"Manba kodingizning ildiz katalogida matn fayli (odatda UNLICENSE yoki UNLICENS"
+"E.txt deb nomlanadi) yarating va litsenziya rad etiş matnini faylga nusxalang."
+
+#: src/main.cpp:43
+#, kde-format
+msgctxt "@title"
+msgid "Licentia"
+msgstr "Licentia"
+
+#: src/main.cpp:47
+#, kde-format
+msgid "Choose a license for your project"
+msgstr "Loyihangiz uçun litsenziya tanlang"
+
+#: src/main.cpp:51
+#, kde-format
+msgid "© Felipe 2022"
+msgstr "© Felipe 2022"
+
+#: src/main.cpp:52
+#, kde-format
+msgctxt "@info:credit"
+msgid "Felipe Kinoshita"
+msgstr "Felipe Kinoshita"
+
+#: src/main.cpp:52
+#, kde-format
+msgctxt "@info:credit"
+msgid "Author"
+msgstr "Muallif"
+
+#: src/main.cpp:54
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#: src/main.cpp:54
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: src/ui/GlobalMenu.qml:15
+#, kde-format
+msgctxt "@menu"
+msgid "File"
+msgstr "Fayl"
+
+#: src/ui/GlobalMenu.qml:18
+#, kde-format
+msgctxt "@menu-action"
+msgid "Quit"
+msgstr "Çiqiş"
+
+#: src/ui/GlobalMenu.qml:26
+#, kde-format
+msgctxt "@menu"
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: src/ui/GlobalMenu.qml:29
+#, kde-format
+msgctxt "@menu-action"
+msgid "Copy license to clipboard"
+msgstr "Litsenziyani vaqtinçalik xotiraga nusxalaş"
+
+#: src/ui/GlobalMenu.qml:42
+#, kde-format
+msgctxt "@menu"
+msgid "Help"
+msgstr "Yordam"
+
+#: src/ui/GlobalMenu.qml:45
+#, kde-format
+msgctxt "@menu-action"
+msgid "Report Bug…"
+msgstr "Xato haqida xabar beriş…"
+
+#: src/ui/GlobalMenu.qml:51 src/ui/Main.qml:82
+#, kde-format
+msgctxt "@menu-action"
+msgid "About Licentia"
+msgstr "Licentia haqida"
+
+#: src/ui/GlobalMenu.qml:55 src/ui/Main.qml:86
+#, kde-format
+msgid "About Licentia"
+msgstr "Licentia haqida"
+
+#: src/ui/LicensePanel.qml:68
+#, kde-format
+msgctxt "About [License SPDX identifier]"
+msgid "About %1"
+msgstr "%1 haqida"
+
+#: src/ui/LicensePanel.qml:74
+#, kde-format
+msgid "License Source"
+msgstr "Litsenziya manbasi"
+
+#: src/ui/LicensePanel.qml:115
+#, kde-format
+msgid "How to:"
+msgstr "Qanday qilinadi:"
+
+#: src/ui/LicensePanel.qml:138
+#, kde-format
+msgid "Permissions:"
+msgstr "Ruxsatlar:"
+
+#: src/ui/LicensePanel.qml:169
+#, kde-format
+msgid "Conditions:"
+msgstr "Şartlar:"
+
+#: src/ui/LicensePanel.qml:177
+#, kde-format
+msgid "(no conditions)"
+msgstr "(şartlar yöq)"
+
+#: src/ui/LicensePanel.qml:210
+#, kde-format
+msgid "Limitations:"
+msgstr "Çeklovlar:"
+
+#: src/ui/LicensePanel.qml:218
+#, kde-format
+msgid "(no limitations)"
+msgstr "(çeklovlar yöq)"
+
+#: src/ui/LicensePanel.qml:253
+#, kde-format
+msgid "Projects using:"
+msgstr "Foydalanuvçi loyihalar:"
+
+#: src/ui/Main.qml:17
+#, kde-format
+msgid "Licentia"
+msgstr "Licentia"
+
+#: src/ui/PageHeader.qml:22
+#, kde-format
+msgid "Original License"
+msgstr "Asl litsenziya"
+
+#: src/ui/PageHeader.qml:35
+#, kde-format
+msgid "Copy License to Clipboard (Ctrl+C)"
+msgstr "Litsenziyani vaqtinçalik xotiraga nusxalaş (Ctrl+C)"
+
+#: src/ui/PageHeader.qml:58
+#, kde-format
+msgid "About License"
+msgstr "Litsenziya haqida"

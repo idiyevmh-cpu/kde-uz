@@ -1,0 +1,222 @@
+Source text - Tarjima text
+xaxaxaxaxa - xaxaxaxaxa
+cosa - cosa
+Cannot calculate an empty expression - Böş ifodani hisoblab bölmaydi
+Must specify a correct operation - Töğri amalni körsatiş kerak
+Unknown identifier: '%1' - Nomaʼlum identifikator: '%1'
+', ' - ', '
+Could not find a proper choice for a condition statement. - Şart operatori uçun mos tanlov topilmadi.
+Type not supported for bounding. - Tur çeklaş uçun qöllab-quvvatlanmaydi.
+The downlimit is greater than the uplimit - Quyi çegara yuqori çegaradan katta
+Incorrect uplimit or downlimit. - Notöğri yuqori yoki quyi çegara.
+Invalid type for parameter '%1' - '%1' parametri uçun yaroqsiz tur
+Defined a variable cycle - Özgaruvçilar sikli aniqlandi
+The result is not a number - Natija son emas
+Invalid parameter count for '%1' - '%1' uçun parametrlar soni notöğri
+Blocks must have consistent size between each and other - Bloklar örtasida ölçamlar bir-biriga mos bölişi kerak
+Do not want empty blocks - Böş bloklar bölişi mumkin emas
+Blocks must be matrices - Bloklar matritsa bölişi kerak
+Number of blocks must be consistent - Bloklar soni mos bölişi kerak
+Do not want empty vectors/matrixrow elements - Böş vektor/matritsa qatori elementlari bölişi mumkin emas
+Matrix constructor needs vectors or matrixrow elements - Matritsa konstruktori vektorlar yoki matritsa qatori elementlarini talab qiladi
+the arg %1 is invalid or is error - %1 argumenti yaroqsiz yoki xato
+Invalid parameter count for '%1'. Should have 1 parameter - '%1' uçun parametrlar soni notöğri. 1 ta parametr bölişi kerak
+To use '%1' command the input matrix must be square - '%1' buyruğini işlatiş uçun kiriş matritsasi kvadrat bölişi kerak
+Invalid parameter type in matrix entry (%1,%2) for '%3', it must be a number value - '%3' uçun (%1,%2) matritsa elementida yaroqsiz parametr turi, u sonli qiymat bölişi kerak
+Returned eigenvalue is NaN - Qaytarilgan xos qiymat NaN
+Returned eigenvalue is too big - Qaytarilgan xos qiymat juda katta
+Matrix dimensions must be greater than zero - Matritsa ölçamlari noldan katta bölişi kerak
+All matrixrow elements must have the same size - Barça matritsa qatori elementlari bir xil ölçamga ega bölişi kerak
+Not all are rows or vectors - Hammasi qator yoki vektor emas
+Every argument must be a matrixrow element - Har bir argument matritsa qatori elementi bölişi kerak
+The nth diagonal index must be less than the row count - n-diagonal indeksi qatorlar sonidan kiçik bölişi kerak
+The nth diagonal index must be less than the column count - n-diagonal indeksi ustunlar sonidan kiçik bölişi kerak
+nth diagonal index must be integer number - n-diagonal indeksi butun son bölişi kerak
+nth diagonal index must be a positive integer number - n-diagonal indeksi musbat butun son bölişi kerak
+Invalid parameter type for '%1', was expected a list - '%1' uçun yaroqsiz parametr turi, röyxat kutilgan edi
+Vector size must be some integer value greater to zero - Vektor ölçami noldan katta butun son bölişi kerak
+Unexpectedly arrived to the end of the input - Kutilmaganda kiriş oxiriga yetib kelindi
+Unknown token %1 - Nomaʼlum token %1
+<em>%1</em> needs at least 2 parameters - <em>%1</em> kamida 2 ta parametr talab qiladi
+<em>%1</em> requires %2 parameters - <em>%1</em> %2 ta parametr talab qiladi
+Missing boundary for '%1' - '%1' uçun çegara yetişmayapti
+Unexpected bounding for '%1' - '%1' uçun kutilmagan çeklaş
+<em>%1</em> missing bounds on '%2' - <em>%1</em> da '%2' böyiça çegaralar yetişmayapti
+Wrong declare - Notöğri eʼlon qiliş
+Empty container: %1 - Böş konteyner: %1
+We can only have conditionals inside piecewise structures. - Şartlar faqat bölakli tuzilmalar içida bölişi mumkin.
+Cannot have two parameters with the same name like '%1'. - '%1' kabi bir xil nomli ikkita parametr bölişi mumkin emas.
+The <em>otherwise</em> parameter should be the last one - <em>otherwise</em> parametri oxirgisi bölişi kerak
+%1 is not a proper condition inside the piecewise - %1 bölakli tuzilma içidagi töğri şart emas
+We can only declare variables - Biz faqat özgaruvçilarni eʼlon qila olamiz
+We can only have bounded variables - Faqat çegaralangan özgaruvçilar bölişi mumkin
+Do not want empty matrixrow elements - Böş matritsa qatori elementlari bölişi mumkin emas
+The matrix must contain only matrixrow elements - Matritsa faqat matritsa qatori elementlaridan iborat bölişi kerak
+Error while parsing: %1 - Tahlil qilişda xato: %1
+Container unknown: %1 - Nomaʼlum konteyner: %1
+Cannot codify the %1 value. - %1 qiymatini kodlab bölmaydi.
+The %1 operator cannot have child contexts. - %1 operatorida quyi kontekstlar bölişi mumkin emas.
+The element '%1' is not an operator. - '%1' elementi operator emas.
+Do not want empty vectors - Böş vektorlar bölişi mumkin emas
+Do not want empty matrices - Böş matritsalar bölişi mumkin emas
+Not supported/unknown: %1 - Qöllab-quvvatlanmaydi/nomaʼlum: %1
+,  - , 
+Expected %1 instead of '%2' - '%2' örniga %1 kutilgan edi
+Missing right parenthesis - Öng qavs yetişmayapti
+Unbalanced right parenthesis - Muvozanatsiz öng qavs
+Unexpected token identifier: %1 - Kutilmagan token identifikatori: %1
+Unexpected token %1 - Kutilmagan token %1
+Could not find a type that unifies '%1' - '%1' ni birlaştiradigan tur topilmadi
+The domain should be either a vector or a list - Aniqlaniş sohasi vektor yoki röyxat bölişi kerak
+Cannot call '%1' - '%1' ni çaqirib bölmadi
+Cannot reduce '%1' to '%2'. Invalid type of parameter '%3' for '%4' - '%1' ni '%2' ga keltirib bölmadi. '%4' uçun '%3' parametrining turi yaroqsiz
+Invalid parameter count for '%2'. Should have %1 parameters. - '%2' uçun parametrlar soni notöğri. %1 ta parametr bölişi kerak.
+Cannot compare '%1' to '%2'. Invalid type of parameter '%3' for '%4' - '%1' ni '%2' bilan soliştiş mumkin emas. '%4' uçun '%3' parametrining turi yaroqsiz
+Could not call '%1' - '%1' ni çaqirib bölmadi
+Could not solve '%1' - '%1' ni yeçib bölmadi
+Incoherent type for the variable '%1' - '%1' özgaruvçisi uçun nomuvofiq tur
+Could not determine the type for piecewise - Bölakli tuzilma turini aniqlab bölmadi
+Unexpected type - Kutilmagan tur
+Cannot convert '%1' to '%2' - '%1' ni '%2' ga aylantirib bölmaydi
+<span class='op'>%1</span> - <span class='op'>%1</span>
+<span class='keyword'>%1</span> - <span class='keyword'>%1</span>
+Unknown token '%1' - Nomaʼlum token '%1'
+Cannot divide by 0. - 0 ga bölib bölmaydi.
+Cannot calculate the remainder on 0. - 0 ga bölgandagi qoldiqni hisoblab bölmaydi.
+Cannot calculate the factor on 0. - 0 ning köpaytuvçisini hisoblab bölmaydi.
+Cannot calculate the lcm of 0. - 0 ning EKUK ini hisoblab bölmaydi.
+Boolean operations on complex numbers not available - Kompleks sonlarda mantiqiy amallar mavjud emas
+Only square root implemented for complex numbers - Kompleks sonlar uçun faqat kvadrat ildiz amalga oşirilgan
+Could not calculate a value %1 - %1 qiymatini hisoblab bölmadi
+Cannot calculate %1 between a value and an error type - Qiymat va xato turi örtasida %1 ni hisoblab bölmaydi
+Invalid index for a container - Konteyner uçun yaroqsiz indeks
+Cannot operate '%1' on different sized vectors. - Turli ölçamdagi vektorlarda '%1' amalini bajarib bölmaydi.
+Multiplication between a matrix and a vector is allowed provided that the number of columns of the matrix equals the size of the vector - Matritsa va vektor örtasidagi köpaytirişga faqat matritsa ustunlari soni vektor ölçamiga teng bölganda ruxsat etiladi
+Matrix and vector entries must be numbers - Matritsa va vektor elementlari sonlar bölişi kerak
+Could not calculate a vector's %1 - Vektorning %1 ini hisoblab bölmadi
+Could not calculate a list's %1 - Röyxatning %1 ini hisoblab bölmadi
+Multiplication between a vector and a matrix is allowed provided that the matrix has only one matrixrow element - Vektor va matritsa örtasidagi köpaytirişga faqat matritsada bitta matritsa qatori elementi bölganda ruxsat etiladi
+Addition of two matrices is allowed provided that both matrices have the same number of rows and the same number of columns - İkkita matritsani qöşişga faqat ikkala matritsaning qatorlar soni va ustunlar soni bir xil bölganda ruxsat etiladi
+Multiplication of two matrices is allowed provided that the number of columns of the first matrix equals the number of rows of the second matrix - İkkita matritsani köpaytirişga faqat birinçi matritsaning ustunlar soni ikkinçi matritsaning qatorlar soniga teng bölganda ruxsat etiladi
+Matrix entries must be numbers - Matritsa elementlari sonlar bölişi kerak
+The exponent of 'power' must be some integer number - 'power' darajasi butun son bölişi kerak
+Cannot compute 'power' for non square matrix - Kvadrat bölmagan matritsa uçun 'power' ni hisoblab bölmaydi
+Cannot calculate %1 between a matrix and an error type - Matritsa va xato turi örtasida %1 ni hisoblab bölmaydi
+Could not calculate the derivative for '%1' - '%1' uçun hosilani hisoblab bölmadi
+Name - Nomi
+Description - Tavsif
+Parameters - Parametrlar
+Example - Misol
+ : var -  : özgaruvçi
+=from..to - =dan..gaça
+%1( - %1(
+%1... parameters, ...%2) - %1... parametrlar, ...%2)
+par%1 - par%1
+Addition - Qöşiş
+Multiplication - Köpaytiriş
+Division - Böliş
+Subtraction. Will remove all values from the first one. - Ayiriş. Birinçisidan barça qiymatlarni olib taşlaydi.
+Power - Daraja
+Remainder - Qoldiq
+Quotient - Bölinma
+The factor of - Köpaytuvçisi
+Factorial. factorial(n)=n! - Faktorial. factorial(n)=n!
+Function to calculate the sine of a given angle - Berilgan burçakning sinusini hisoblaş funksiyasi
+Function to calculate the cosine of a given angle - Berilgan burçakning kosinusini hisoblaş funksiyasi
+Function to calculate the tangent of a given angle - Berilgan burçakning tangensini hisoblaş funksiyasi
+Secant - Sekans
+Cosecant - Kosekans
+Cotangent - Kotangens
+Hyperbolic sine - Giperbolik sinus
+Hyperbolic cosine - Giperbolik kosinus
+Hyperbolic tangent - Giperbolik tangens
+Hyperbolic secant - Giperbolik sekans
+Hyperbolic cosecant - Giperbolik kosekans
+Hyperbolic cotangent - Giperbolik kotangens
+Arc sine - Arksinus
+Arc cosine - Arkkosinus
+Arc tangent - Arktangens
+Arc cotangent - Arkkotangens
+Hyperbolic arc tangent - Giperbolik arktangens
+Summatory - Yiğindi
+Productory - Köpaytma
+For all - Barçasi uçun
+Exists - Mavjud
+Differentiation - Differensiallaş
+Hyperbolic arc sine - Giperbolik arksinus
+Hyperbolic arc cosine - Giperbolik arkkosinus
+Arc cosecant - Arkkosekans
+Hyperbolic arc cosecant - Giperbolik arkkosekans
+Arc secant - Arksekans
+Hyperbolic arc secant - Giperbolik arksekans
+Exponent (e^x) - Eksponenta (e^x)
+Base-e logarithm - e asosli logarifm
+Base-10 logarithm - 10 asosli logarifm
+Absolute value. abs(n)=|n| - Mutlaq qiymat. abs(n)=|n|
+Conjugate - Qöşma
+Arg - Arg
+Real - Haqiqiy
+Imaginary - Mavhum
+Floor value. floor(n)=⌊n⌋ - Pastga yaxlitlangan qiymat. floor(n)=⌊n⌋
+Ceil value. ceil(n)=⌈n⌉ - Yuqoriga yaxlitlangan qiymat. ceil(n)=⌈n⌉
+Minimum - Minimum
+Maximum - Maksimum
+Greater than. gt(a,b)=a>b - Katta. gt(a,b)=a>b
+Less than. lt(a,b)=a<b - Kiçik. lt(a,b)=a<b
+Equal. eq(a,b) = a=b - Teng. eq(a,b) = a=b
+Approximation. approx(a)=a±n - Taqribiy. approx(a)=a±n
+Not equal. neq(a,b)=a≠b - Teng emas. neq(a,b)=a≠b
+Greater or equal. geq(a,b)=a≥b - Katta yoki teng. geq(a,b)=a≥b
+Less or equal. leq(a,b)=a≤b - Kiçik yoki teng. leq(a,b)=a≤b
+Boolean and - Mantiqiy VA
+Boolean not - Mantiqiy EMAS
+Boolean or - Mantiqiy YOKI
+Boolean xor - Mantiqiy istisnoli YOKI
+Boolean implication - Mantiqiy implikatsiya
+Greatest common divisor - Eng katta umumiy böluvçi (EKUB)
+Least common multiple - Eng kiçik umumiy karrali (EKUK)
+Root - İldiz
+Cardinal - Kardinallik
+Scalar product - Skalyar köpaytma
+Select the par1-th element of par2 list or vector - par2 röyxat yoki vektorining par1-elementini tanlaydi
+Joins several items of the same type - Bir xil turdagi bir neçta elementlarni birlaştiradi
+Applies a function to every element in a list - Röyxatdagi har bir elementga funksiyani qöllaydi
+Removes all elements that don't fit a condition - Şartga mos kelmaydigan barça elementlarni olib taşlaydi
+Transpose - Transponirlaş
+<em>%1</em>(..., <b>par%2</b>, ...) - <em>%1</em>(..., <b>par%2</b>, ...)
+<em>%1</em>( - <em>%1</em>(
+<em style='color:red'><b>%1</b></em>( - <em style='color:red'><b>%1</b></em>(
+<b>%1</b> - <b>%1</b>
+ : bounds -  : çegaralar
+Value - Qiymat
+The expression is not correct - İfoda töğri emas
+Function type '%1' not recognized - '%1' funksiya turi tanilmadi
+Function '%1' not recognized - '%1' funksiyasi tanilmadi
+Plot - Grafik
+PNG Image (*.png) - PNG tasviri (*.png)
+PDF Document (*.pdf) - PDF hujjati (*.pdf)
+X3D Document (*.x3d) - X3D hujjati (*.x3d)
+STL Document (*.stl) - STL hujjati (*.stl)
+Plane Curve F(y) - Tekislik egri çiziği F(y)
+Plane Curve F(x) - Tekislik egri çiziği F(x)
+We can only draw Real results. - Faqat haqiqiy natijalarni çiza olamiz.
+x=%1 y=%2 - x=%1 y=%2
+Surface z=F(x,y) - Sirt z=F(x,y)
+Surface y=F(x,z) - Sirt y=F(x,z)
+Surface x=F(y,z) - Sirt x=F(y,z)
+Cylindrical Surface z=F(r: Radial, p: Polar) - Silindrik sirt z=F(r: Radial, p: Qutb)
+Implicit Curve - Oşkormas egri çiziq
+Polar implicit Curve 0=F(r: Radial, p: Polar) - Qutb oşkormas egri çiziği 0=F(r: Radial, p: Qutb)
+Implicit Surface - Oşkormas sirt
+Parametric Curve 2D - Parametrik egri çiziq 2D
+Parametric Curve 3D - Parametrik egri çiziq 3D
+Parametric Surface - Parametrik sirt
+Polar Curve r=F(p: Polar) - Qutb egri çiziği r=F(p: Qutb)
+Spherical Surface Radial=F(t:Azimuth, p: Polar) - Sferik sirt Radial=F(t:Azimut, p: Qutb)
+Result: %1 - Natija: %1
+To Expression - İfodaga
+To MathML - MathML ga
+Simplify - Soddalaştiriş
+Examples - Misollar
+Selected viewport too small - Tanlangan köriş oynasi juda kiçik
+Have %1 bounded variables needed, got %2 - %1 ta çegaralangan özgaruvçi kerak, %2 ta olindi

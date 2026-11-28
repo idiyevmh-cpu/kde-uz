@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kaichat-addons._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-20 00:53+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: weather/textautogeneratetext_weatherplugin.json
+msgctxt "Name"
+msgid "Tool Weather Plugin"
+msgstr "Ob-havo vositasi plagini"
+
+#: wikipedia/textautogeneratetext_wikipediatoolplugin.json
+msgctxt "Name"
+msgid "Tool Wikipedia Plugin"
+msgstr "Wikipedia vositasi plagini"
+
+#: weather/textautogeneratetext_weatherplugin.json
+msgctxt "Description"
+msgid "This tool plugin allows to get weather."
+msgstr "Uşbu vosita plagini ob-havo maʼlumotlarini oliş imkonini beradi."
+
+#: wikipedia/textautogeneratetext_wikipediatoolplugin.json
+msgctxt "Description"
+msgid "This tool plugin allows to extract wikipedia content from title."
+msgstr "Uşbu vosita plagini sarlavha böyiça Wikipedia tarkibini ajratib oliş imkonini beradi."

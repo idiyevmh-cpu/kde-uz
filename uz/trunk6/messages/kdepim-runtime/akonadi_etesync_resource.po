@@ -1,0 +1,224 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: akonadi_etesync_resource\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: etesyncclientstate.cpp:33
+#, kde-format
+msgctxt "@info:status"
+msgid "Empty account configuration"
+msgstr "Hisob konfiguratsiyasi böş"
+
+#: etesyncclientstate.cpp:42
+#, kde-format
+msgctxt "@info:status"
+msgid "Etebase error when initializing client: %1"
+msgstr "Mijozni initsializatsiya qilişda Etebase xatoligi: %1"
+
+#: etesyncclientstate.cpp:139
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to store encryption key: %1"
+msgstr "Şifrlaş kalitini saqlab bölmadi: %1"
+
+#: etesyncclientstate.cpp:148
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to save account to cache: %1"
+msgstr "Hisobni keşga saqlab bölmadi: %1"
+
+#: etesyncclientstate.cpp:178
+#, kde-format
+msgctxt "@info:status"
+msgid "Unable to read password: %1"
+msgstr "Parolni öqib bölmadi: %1"
+
+#: etesyncclientstate.cpp:187
+#, kde-format
+msgctxt "@info:status"
+msgid "Could not get etebase account from cache"
+msgstr "Keşdan Etebase hisobini olib bölmadi"
+
+#: etesyncresource.cpp:59
+#, kde-format
+msgid "EteSync Resource"
+msgstr "EteSync resursi"
+
+#: etesyncresource.cpp:131
+#, kde-format
+msgid "EteSync Account"
+msgstr "EteSync hisobi"
+
+#: etesyncresource.cpp:173
+#, kde-format
+msgid "Temporary server error"
+msgstr "Vaqtinçalik server xatoligi"
+
+#: etesyncresource.cpp:177
+#, kde-format
+msgid "You do not have permission to perform this action."
+msgstr "Sizda uşbu amalni bajariş uçun ruxsat yöq."
+
+#: etesyncresource.cpp:180
+#, kde-format
+msgid "Permission denied"
+msgstr "Ruxsat yöq."
+
+#: etesyncresource.cpp:184
+#, kde-format
+msgid "A server error occurred."
+msgstr "Server xatoligi yuz berdi."
+
+#: etesyncresource.cpp:187
+#, kde-format
+msgid "Server error"
+msgstr "Server xatoligi"
+
+#: etesyncresource.cpp:206
+#, kde-format
+msgid "Your EteSync credentials were changed. Please click OK to re-enter your credentials."
+msgstr "EteSync hisob maʼlumotlaringiz özgardi. Qayta kiritiş uçun OK tugmasini bosing."
+
+#: etesyncresource.cpp:208
+#, kde-format
+msgid "Credentials Changed"
+msgstr "Hisob maʼlumotlari özgardi"
+
+#: etesyncresource.cpp:209
+#, kde-format
+msgid "Your EteSync credentials were changed or are missing."
+msgstr "EteSync hisob maʼlumotlaringiz özgargan yoki yetişmayapti."
+
+#: etesyncresource.cpp:259
+#, kde-format
+msgid "Cannot retrieve items - account is null"
+msgstr "Elementlarni olib bölmadi — hisob böş (null)"
+
+#: etesyncresource.cpp:266 etesyncresource.cpp:401 etesyncresource.cpp:474
+#: etesyncresource.cpp:532 etesyncresource.cpp:662 etesyncresource.cpp:720
+#, kde-format
+msgid "Could not get etesyncCollection from cache '%1'"
+msgstr "Keşdan '%1' etesyncCollection ni olib bölmadi"
+
+#: etesyncresource.cpp:429
+#, kde-format
+msgid "Could not create new etesyncItem '%1'"
+msgstr "Yangi '%1' etesyncItem ni yaratib bölmadi"
+
+#: etesyncresource.cpp:481 etesyncresource.cpp:539
+#, kde-format
+msgid "Could not get etesyncItem from cache '%1'"
+msgstr "Keşdan '%1' etesyncItem ni olib bölmadi"
+
+#: etesyncresource.cpp:601
+#, kde-format
+msgid "Could not create new etesyncCollection"
+msgstr "Yangi etesyncCollection yaratib bölmadi"
+
+#: etesyncresource.h:57
+#, kde-format
+msgid "Something went wrong"
+msgstr "Nimadir xato ketdi"
+
+#. i18n: ectx: label, entry (BaseUrl), group (General)
+#: etesyncresource.kcfg:14
+#, kde-format
+msgid "Server URL"
+msgstr "Server URL manzili"
+
+#. i18n: ectx: tooltip, entry (BaseUrl), group (General)
+#. i18n: ectx: whatsthis, entry (BaseUrl), group (General)
+#: etesyncresource.kcfg:15 etesyncresource.kcfg:16
+#, kde-format
+msgid "The URL of the EteSync server, should be something like https://myserver.org/"
+msgstr "EteSync serveri URL manzili, masalan https://myserver.org/ körinişida bölişi kerak"
+
+#. i18n: ectx: label, entry (Username), group (General)
+#: etesyncresource.kcfg:19
+#, kde-format
+msgctxt "the username to login on server"
+msgid "Username"
+msgstr "Foydalanuvçi nomi"
+
+#. i18n: ectx: tooltip, entry (Username), group (General)
+#. i18n: ectx: whatsthis, entry (Username), group (General)
+#: etesyncresource.kcfg:20 etesyncresource.kcfg:21
+#, kde-format
+msgid "The username that is used to log into the EteSync server"
+msgstr "EteSync serveriga kiriş uçun işlatiladigan foydalanuvçi nomi"
+
+#. i18n: ectx: label, entry (BasePath), group (General)
+#: etesyncresource.kcfg:24
+#, kde-format
+msgid "Path to base directory"
+msgstr "Asosiy jildga yöl"
+
+#: setupwizard.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "EteSync configuration wizard"
+msgstr "EteSync sozlaş ustasi"
+
+#: setupwizard.cpp:88
+#, kde-format
+msgid "Login Credentials"
+msgstr "Kiriş maʼlumotlari"
+
+#: setupwizard.cpp:89
+#, kde-format
+msgid "Enter your credentials to login to the EteSync server"
+msgstr "EteSync serveriga kiriş uçun maʼlumotlaringizni kiriting"
+
+#: setupwizard.cpp:98
+#, kde-format
+msgid "Username:"
+msgstr "Foydalanuvçi nomi:"
+
+#: setupwizard.cpp:104
+#, kde-format
+msgid "Password:"
+msgstr "Parol:"
+
+#: setupwizard.cpp:107
+#, kde-format
+msgctxt "@option:check"
+msgid "Advanced settings"
+msgstr "Qöşimça sozlamalar"
+
+#: setupwizard.cpp:112
+#, kde-format
+msgid "Server:"
+msgstr "Server:"
+
+#: setupwizard.cpp:125
+#, kde-format
+msgid "🛈 The password field is empty because EteSync does not store it for security reasons."
+msgstr "🛈 EteSync xavfsizlik sababli parolni saqlamagani uçun parol maydoni böş."
+
+#: setupwizard.cpp:157
+#, kde-format
+msgid "Please ensure that the server URL is correct. The URL should start with http:// or https://."
+msgstr "Iltimos, server URL manzili töğriligiga işonç hosil qiling. URL http:// yoki https:// bilan boşlanişi kerak."
+
+#: setupwizard.cpp:159
+#, kde-format
+msgid "Could not connect to the server. Please ensure that the server URL is correct."
+msgstr "Serverga ulanib bölmadi. Iltimos, server URL manzili töğriligiga işonç hosil qiling."
+
+#: setupwizard.cpp:161
+#, kde-format
+msgid "EteSync server not found. Please ensure that the server URL is correct."
+msgstr "EteSync serveri topilmadi. Iltimos, server URL manzili töğriligiga işonç hosil qiling."

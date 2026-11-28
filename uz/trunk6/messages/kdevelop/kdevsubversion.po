@@ -1,0 +1,481 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevsubversion\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: kdevsvnplugin.cpp:334
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Copy..."
+msgstr "Nusxa oliş..."
+
+#: kdevsvnplugin.cpp:341
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Move..."
+msgstr "Köçiriş..."
+
+#: kdevsvnplugin.cpp:356 kdevsvnplugin.cpp:392
+#, kde-format
+msgid "Please select only one item for this operation"
+msgstr "Uşbu amal uçun faqat bitta elementni tanlang"
+
+#: kdevsvnplugin.cpp:370
+#, kde-format
+msgctxt "@label"
+msgid "Destination file/directory"
+msgstr "Manzil fayl/jild"
+
+#: kdevsvnplugin.cpp:382
+#, kde-format
+msgid "Copying only works on local files"
+msgstr "Nusxa oliş faqat mahalliy fayllarda işlaydi"
+
+#: kdevsvnplugin.cpp:406
+#, kde-format
+msgid "Destination file/directory"
+msgstr "Manzil fayl/jild"
+
+#: kdevsvnplugin.cpp:418
+#, kde-format
+msgid "Moving only works on local files/dirs"
+msgstr "Köçiriş faqat mahalliy fayllar/jildlarda işlaydi"
+
+#: kdevsvnplugin.cpp:425
+#, kde-format
+msgid "Subversion"
+msgstr "Subversion"
+
+#: svnaddjob.cpp:73
+#, kde-format
+msgid "Subversion Add"
+msgstr "Subversion qöşiş"
+
+#: svnaddjob.cpp:84
+#, kde-format
+msgid "Not enough information to add file"
+msgstr "Faylni qöşiş uçun maʼlumot yetarli emas"
+
+#: svnblamejob.cpp:130
+#, kde-format
+msgid "Subversion Annotate"
+msgstr "Subversion izohlaş"
+
+#: svnblamejob.cpp:143
+#, kde-format
+msgid "Not enough information to blame location"
+msgstr "Joylaşuv muallifini aniqlaş uçun maʼlumot yetarli emas"
+
+#: svncheckoutjob.cpp:84
+#, kde-format
+msgid "Subversion Checkout"
+msgstr "Subversion yuklab oliş"
+
+#: svncheckoutjob.cpp:95
+#, kde-format
+msgid "Not enough information to checkout"
+msgstr "Yuklab oliş uçun maʼlumot yetarli emas"
+
+#: svncommitjob.cpp:108
+#, kde-format
+msgid "Subversion Commit"
+msgstr "Subversion topşiriş"
+
+#: svncommitjob.cpp:119
+#, kde-format
+msgid "Not enough information to execute commit"
+msgstr "Topşirişni bajariş uçun maʼlumot yetarli emas"
+
+#: svncommitjob.cpp:121
+#, kde-format
+msgid "Committing..."
+msgstr "Topşirilmoqda..."
+
+#: svncopyjob.cpp:71
+#, kde-format
+msgid "Subversion Copy"
+msgstr "Subversion nusxa oliş"
+
+#: svncopyjob.cpp:82
+#, kde-format
+msgid "Not enough information to copy file"
+msgstr "Fayldan nusxa oliş uçun maʼlumot yetarli emas"
+
+#: svndiffjob.cpp:255
+#, kde-format
+msgid "Subversion Diff"
+msgstr "Subversion farq"
+
+#: svndiffjob.cpp:271
+#, kde-format
+msgid "Not enough information given to execute diff"
+msgstr "Farqni bajariş uçun yetarli maʼlumot berilmagan"
+
+#: svnimportjob.cpp:86
+#, kde-format
+msgid "Subversion Import"
+msgstr "Subversion import"
+
+#: svnimportjob.cpp:98
+#, kde-format
+msgid "Not enough information to import"
+msgstr "Import qiliş uçun maʼlumot yetarli emas"
+
+#: svninfojob.cpp:82
+#, kde-format
+msgid "Subversion Info"
+msgstr "Subversion maʼlumoti"
+
+#: svninfojob.cpp:113
+#, kde-format
+msgid "Not enough information to execute info job"
+msgstr "Maʼlumot vazifasini bajariş uçun maʼlumot yetarli emas"
+
+#: svninternaljobbase.cpp:87
+#, kde-format
+msgctxt "A file was marked to be added to svn"
+msgid "Added %1"
+msgstr "%1 qöşildi"
+
+#: svninternaljobbase.cpp:90
+#, kde-format
+msgctxt "A file was marked for deletion from svn"
+msgid "Deleted %1"
+msgstr "%1 öçirildi"
+
+#: svninternaljobbase.cpp:94
+#, kde-format
+msgctxt "A file was deleted during an svn update operation"
+msgid "Deleted %1"
+msgstr "%1 öçirildi"
+
+#: svninternaljobbase.cpp:97
+#, kde-format
+msgctxt "A file was added during an svn update operation"
+msgid "Added %1"
+msgstr "%1 qöşildi"
+
+#: svninternaljobbase.cpp:137
+#, kde-format
+msgid "Revision %1"
+msgstr "Versiya %1"
+
+#: svninternaljobbase.cpp:140
+#, kde-format
+msgid "Updating externals: %1"
+msgstr "Taşqi manbalar yangilanmoqda: %1"
+
+#: svninternaljobbase.cpp:148
+#, kde-format
+msgid "Sending %1"
+msgstr "%1 yuborilmoqda"
+
+#: svninternaljobbase.cpp:152
+#, kde-format
+msgid "Adding %1 using mimetype %2."
+msgstr "%1 (%2 MIME-turi bilan) qöşilmoqda."
+
+#: svninternaljobbase.cpp:154
+#, kde-format
+msgid "Adding %1."
+msgstr "%1 qöşilmoqda."
+
+#: svninternaljobbase.cpp:158
+#, kde-format
+msgid "Deleting %1."
+msgstr "%1 öçirilmoqda."
+
+#: svninternaljobbase.cpp:161
+#, kde-format
+msgid "Replacing %1."
+msgstr "%1 almaştirilmoqda."
+
+#: svninternaljobbase.cpp:166
+#, kde-format
+msgid "Transmitting file data "
+msgstr "Fayl maʼlumotlari uzatilmoqda "
+
+#: svninternaljobbase.cpp:172
+#, kde-format
+msgid "Blame finished for revision %1, path %2"
+msgstr "%1 versiyasi, %2 yöli uçun mualliflikni aniqlaş tugadi"
+
+#: svninternaljobbase.cpp:175
+#, kde-format
+msgid "Reverted working copy %1"
+msgstr "%1 işçi nusxasi qaytarildi"
+
+#: svninternaljobbase.cpp:178
+#, kde-format
+msgid "Reverting failed on working copy %1"
+msgstr "%1 işçi nusxasini qaytarib bölmadi"
+
+#: svninternaljobbase.cpp:181
+#, kde-format
+msgid "Copied %1"
+msgstr "%1 nusxalandi"
+
+#: svninternaljobbase.cpp:236
+#, kde-format
+msgid "Certificate is not yet valid."
+msgstr "Sertifikat hali haqiqiy emas."
+
+#: svninternaljobbase.cpp:240
+#, kde-format
+msgid "Certificate has expired."
+msgstr "Sertifikatning amal qiliş muddati tugagan."
+
+#: svninternaljobbase.cpp:244
+#, kde-format
+msgid "Certificate's CN (hostname) doesn't match the remote hostname."
+msgstr "Sertifikatning CN (xost nomi) masofaviy xost nomiga mos kelmaydi."
+
+#: svninternaljobbase.cpp:248
+#, kde-format
+msgid "Certificate authority is unknown."
+msgstr "Sertifikat markazi nomaʼlum."
+
+#: svninternaljobbase.cpp:252
+#, kde-format
+msgid "Other unknown error."
+msgstr "Başqa nomaʼlum xatolik."
+
+#: svnjobbase.cpp:114
+#, kde-format
+msgid "Enter Login for: %1"
+msgstr "Uşbu uçun kiriş maʼlumotlarini kiriting: %1"
+
+#: svnjobbase.cpp:188
+#, kde-format
+msgid "Completed"
+msgstr "Bajarilgan"
+
+#: svnjobbase.cpp:203
+#, kde-format
+msgid ""
+"Error executing Job:\n"
+"%1"
+msgstr ""
+"Vazifani bajarişda xatolik:\n"
+"%1"
+
+#: svnlogjob.cpp:105
+#, kde-format
+msgid "Subversion Log"
+msgstr "Subversion jurnali"
+
+#: svnlogjob.cpp:119
+#, kde-format
+msgid "Not enough information to log location"
+msgstr "Joylaşuv jurnalini oliş uçun maʼlumot yetarli emas"
+
+#: svnmovejob.cpp:83
+#, kde-format
+msgid "Subversion Move"
+msgstr "Subversion köçiriş"
+
+#: svnmovejob.cpp:94
+#, kde-format
+msgid "Not enough information to move file"
+msgstr "Faylni köçiriş uçun maʼlumot yetarli emas"
+
+#: svnremovejob.cpp:76
+#, kde-format
+msgid "Subversion Remove"
+msgstr "Subversion olib taşlaş"
+
+#: svnremovejob.cpp:87
+#, kde-format
+msgid "Not enough information to execute remove job"
+msgstr "Olib taşlaş vazifasini bajariş uçun maʼlumot yetarli emas"
+
+#: svnrevertjob.cpp:74
+#, kde-format
+msgid "Subversion Revert"
+msgstr "Subversion qaytariş"
+
+#: svnrevertjob.cpp:85
+#, kde-format
+msgid "Not enough information to execute revert"
+msgstr "Qaytarişni bajariş uçun maʼlumot yetarli emas"
+
+#: svnssldialog.cpp:28
+#, kde-format
+msgctxt "@title:window"
+msgid "SSL Server Certificate"
+msgstr "SSL server sertifikati"
+
+#: svnssldialog.cpp:30
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust Permanently"
+msgstr "Doimiy işoniş"
+
+#: svnssldialog.cpp:31
+#, kde-format
+msgctxt "@action:button"
+msgid "Trust Temporarily"
+msgstr "Vaqtinça işoniş"
+
+#: svnssldialog.cpp:62
+#, kde-format
+msgctxt "@title:window"
+msgid "SSL Server Certificate: %1"
+msgstr "SSL server sertifikati: %1"
+
+#: svnstatusjob.cpp:117
+#, kde-format
+msgid "Subversion Status"
+msgstr "Subversion holati"
+
+#: svnstatusjob.cpp:130
+#, kde-format
+msgid "Not enough information to execute status job"
+msgstr "Holat vazifasini bajariş uçun maʼlumot yetarli emas"
+
+#: svnupdatejob.cpp:107
+#, kde-format
+msgid "Subversion Update"
+msgstr "Subversion yangilaş"
+
+#: svnupdatejob.cpp:119
+#, kde-format
+msgid "Not enough Information to execute update"
+msgstr "Yangilaşni bajariş uçun maʼlumot yetarli emas"
+
+#. i18n: ectx: property (text), widget (QLabel, labelForSrc)
+#: ui/importmetadatawidget.ui:20
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Source directory:"
+msgstr "Manba jildi:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/importmetadatawidget.ui:27
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Repository:"
+msgstr "Repozitoriy:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, dest)
+#: ui/importmetadatawidget.ui:34
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Repository location"
+msgstr "Repozitoriy joylaşuvi"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, dest)
+#: ui/importmetadatawidget.ui:37
+#, kde-format
+msgctxt "@info:whatsthis"
+msgid "Choose the repository into which the source directory is imported"
+msgstr "Manba jildi import qilinadigan repozitoriyni tanlang"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/importmetadatawidget.ui:57
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Commit message:"
+msgstr "Topşiriş xabari:"
+
+#. i18n: ectx: property (text), widget (QLabel, msgLabel)
+#: ui/ssltrustdialog.ui:17
+#, kde-format
+msgid ""
+"There were errors validating the server certificate.\n"
+"Do you want to trust this certificate?"
+msgstr ""
+"Server sertifikatini tekşirişda xatoliklar yuz berdi.\n"
+"Uşbu sertifikatga işonişni xohlaysizmi?"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: ui/ssltrustdialog.ui:30
+#, kde-format
+msgid "Reasons why the validation failed"
+msgstr "Tekşiruv muvaffaqiyatsiz tugaşi sabablari"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
+#: ui/ssltrustdialog.ui:52
+#, kde-format
+msgctxt "@title:group"
+msgid "Certificate Information"
+msgstr "Sertifikat maʼlumoti"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ui/ssltrustdialog.ui:64
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Hostname:"
+msgstr "Xost nomi:"
+
+#. i18n: ectx: property (text), widget (QLabel, hostname)
+#: ui/ssltrustdialog.ui:77
+#, kde-format
+msgid "someserver"
+msgstr "biror_server"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ui/ssltrustdialog.ui:84
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Issuer:"
+msgstr "Beruvçi:"
+
+#. i18n: ectx: property (text), widget (QLabel, issuer)
+#: ui/ssltrustdialog.ui:97
+#, kde-format
+msgid "someissuer"
+msgstr "biror_beruvçi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ui/ssltrustdialog.ui:104
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Valid from:"
+msgstr "Amal qiliş boşlanişi:"
+
+#. i18n: ectx: property (text), widget (QLabel, validFrom)
+#: ui/ssltrustdialog.ui:117
+#, kde-format
+msgid "validfrom"
+msgstr "boşlaniş_sanasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ui/ssltrustdialog.ui:124
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Valid until:"
+msgstr "Amal qiliş tugaşi:"
+
+#. i18n: ectx: property (text), widget (QLabel, validUntil)
+#: ui/ssltrustdialog.ui:137
+#, kde-format
+msgid "validuntil"
+msgstr "tugaş_sanasi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ui/ssltrustdialog.ui:144
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Fingerprint:"
+msgstr "Barmoq izi:"
+
+#. i18n: ectx: property (text), widget (QLabel, fingerprint)
+#: ui/ssltrustdialog.ui:157
+#, kde-format
+msgid "fingerprint"
+msgstr "barmoq_izi"
+

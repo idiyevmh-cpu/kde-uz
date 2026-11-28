@@ -1,0 +1,106 @@
+Source text - Tarjima text
+Illegal token: %1 - Notöğri token: %1
+Decode error - Dekodlaş xatosi
+Unexpected end of input - Kiritişning kutilmagan yakuni
+Cannot convert %1 to an int - %1 ni butun songa aylantirib bölmadi
+Torrent is incomplete. - Torrent töliq emas.
+Waiting for other data checks to finish - Boşqa maʼlumot tekşiruvlari tugallanişi kutilmoqda
+Checking data - Maʼlumotlar tekşirilmoqda
+Checking Data - Maʼlumotlarni tekşiriş
+Cannot open file %1: %2 - %1 faylini oçib bölmadi: %2
+Failed to create %1: %2 - %1 ni yaratib bölmadi: %2
+Cannot open %1: %2 - %1 ni oçib bölmadi: %2
+Cannot open %1 for writing: readonly filesystem - %1 ni yoziş uçun oçib bölmadi: faqat öqiş uçun fayl tizimi
+Attempting to write beyond the maximum size of %1 - %1 maksimal hajmidan taşqariga yozişga urinilmoqda
+Cannot expand file %1: attempting to grow the file beyond the maximum size - %1 faylini kengaytirib bölmadi: faylni maksimal hajmdan oşirib östirişga urinilmoqda
+Cannot expand file %1: %2 - %1 faylini kengaytirib bölmadi: %2
+Error: Reading past the end of the file %1 - Xato: %1 faylining oxiridan taşqarini öqiş
+Failed to seek file %1: %2 - %1 faylida qidiriş amalga oşmadi: %2
+Error reading from %1 - %1 dan öqişda xatolik
+Failed to write to file %1: %2 - %1 fayliga yozib bölmadi: %2
+Cannot preallocate diskspace: %1 - Disk joyini oldindan ajratib bölmadi: %1
+Cannot open index file %1: %2 - %1 indeks faylini oçib bölmadi: %2
+Cannot create file %1: %2 - %1 faylini yaratib bölmadi: %2
+Failed to write first chunk to DND file: %1 - DND fayliga birinçi bölakni yozib bölmadi: %1
+Failed to write last chunk to DND file: %1 - DND fayliga oxirgi bölakni yozib bölmadi: %1
+Waiting for other move jobs to finish - Boşqa köçiriş vazifalari tugallanişi kutilmoqda
+Source - Manba
+Destination - Manzil
+Moving - Köçirilmoqda
+Failed to open %1: %2 - %1 ni oçib bölmadi: %2
+Unable to write to a piece mapped read only - Faqat öqiş uçun xaritaga tuşirilgan qismga yozib bölmaydi
+1 peer - 1 ta pir
+Disabled because webseed does not match torrent - Öçirilgan, çunki veb-sid torrentga mos kelmaydi
+Not connected - Ulanmagan
+Resolving proxy %1:%2 - %1:%2 proksisi aniqlanmoqda
+Not enough system resources available - Tizim resurslari yetarli emas
+Resolving hostname %1 - %1 xost nomi aniqlanmoqda
+Connection closed - Ulaniş yopildi
+Error: request failed: %1 - Xato: söröv amalga oşmadi: %1
+Connected - Ulangan
+Error: Failed to connect to webseed - Xato: Veb-sidga ulanib bölmadi
+Connecting - Ulanmoqda
+Failed to connect to webseed - Veb-sidga ulanib bölmadi
+Failed to resolve hostname of webseed - Veb-sid xost nomini aniqlab bölmadi
+Error: failed to connect, server not responding - Xato: ulanib bölmadi, server javob bermayapti
+Error: request timed out - Xato: söröv vaqti tugadi
+Redirected without a new location. - Yangi manzilsiz yönaltirildi.
+Unused for %1 second (Too many connection failures) - %1 soniya davomida işlatilmadi (Ulaniş xatolari juda köp)
+OK - OK
+Warning: %1 - Ogohlantiriş: %1
+Announcing - Eʼlon qilinmoqda
+Error: %1 - Xato: %1
+Unknown client - Nomaʼlum mijoz
+Corrupted torrent. - Buzilgan torrent.
+Error writing to disk, do you have enough diskspace? - Diskka yozişda xatolik, diskda yetarli joy bormi?
+An error occurred while loading <b>%1</b>:<br/><b>%2</b> - <b>%1</b> ni yuklaşda xatolik yuz berdi:<br/><b>%2</b>
+Unable to create %1: %2 - %1 ni yaratib bölmadi: %2
+You are already downloading the torrent <b>%1</b>. The tracker lists from both torrents have been merged. - Siz allaqaçon <b>%1</b> torrentini yuklab olmoqdasiz. Ikkala torrentning treker röyxatlari birlaştirildi.
+You are already downloading the torrent <b>%1</b>. - Siz allaqaçon <b>%1</b> torrentini yuklab olmoqdasiz.
+Cannot create index file: %1 - Indeks faylini yaratib bölmadi: %1
+Not started - Boşlanmagan
+Download completed - Yuklab oliş tugallandi
+Seeding completed - Tarqatiş tugallandi
+Seeding - Tarqatilmoqda
+Downloading - Yuklab olinmoqda
+Stalled - Töxtab qoldi
+Stopped - Töxtatildi
+Allocating diskspace - Disk joyi ajratilmoqda
+Queued for seeding - Tarqatiş uçun navbatga qöyildi
+Queued for downloading - Yuklab oliş uçun navbatga qöyildi
+Stopped. No space left on device. - Töxtatildi. Qurilmada böş joy qolmadi.
+Paused - Pauza qilingan
+Superseeding - Supertarqatiş
+Invalid response from tracker - Trekerdan notöğri javob
+Invalid data from tracker - Trekerdan notöğri maʼlumot
+Invalid tracker URL - Notöğri treker URL manzili
+Timeout contacting tracker %1 - %1 trekeriga boğlaniş vaqti tugadi
+Unable to resolve hostname %1 - %1 xost nomini aniqlab bölmadi
+Operation timed out - Amal vaqti tugadi
+Failed to download %1: %2 - %1 ni yuklab olib bölmadi: %2
+Error parsing router description. - Router tavsifini tahlil qilişda xatolik.
+Forwarding failed:\nDevice does not have a WANIPConnection or WANPPPConnection. - Yönaltiriş amalga oşmadi:\nQurilmada WANIPConnection yoki WANPPPConnection mavjud emas.
+Cannot find port forwarding service in the device's description. - Qurilma tavsifida portni yönaltiriş xizmati topilmadi.
+Cannot write to %1: %2 - %1 ga yozib bölmadi: %2
+Cannot read from %1 - %1 dan öqib bölmadi
+Cannot create directory %1 - %1 katalogini yaratib bölmadi
+Cannot symlink %1 to %2: %3 - %1 dan %2 ga ramziy havola yaratib bölmadi: %3
+Cannot move %1 to %2: %3 - %1 ni %2 ga köçirib bölmadi: %3
+Cannot copy %1 to %2: %3 - %1 ni %2 ga nusxalab bölmadi: %3
+Cannot delete %1: %2 - %1 ni öçirib bölmadi: %2
+Cannot create %1: %2 - %1 ni yaratib bölmadi: %2
+Cannot calculate the filesize of %1: %2 - %1 fayl hajmini hisoblab bölmadi: %2
+Cannot calculate the filesize: %1 - Fayl hajmini hisoblab bölmadi: %1
+Cannot expand file: %1 - Faylni kengaytirib bölmadi: %1
+Cannot seek in file: %1 - Faylda qidirib bölmadi: %1
+Unable to open file %1: %2 - %1 faylini oçib bölmadi: %2
+%1/s - %1/s
+1 day  - 1 kun 
+General - Umumiy
+Connections - Ulanişlar
+Tracker - Treker
+DHT - DHT
+Disk Input/Output - Diskga kiritiş/çiqariş
+µTP - µTP
+Error when writing to disk - Diskka yozişda xatolik
+Error when reading from disk - Diskdan öqişda xatolik

@@ -1,0 +1,117 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.calligra.words.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-10 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.calligra.words.metainfo.xml:6
+msgid "Calligra Words"
+msgstr "Calligra Words"
+
+#. (itstool) path: component/summary
+#: org.kde.calligra.words.metainfo.xml:7
+msgid "Word Processor"
+msgstr "Matn protsessori"
+
+#. (itstool) path: description/p
+#: org.kde.calligra.words.metainfo.xml:9
+msgid "Words is an intuitive word processor and desktop publisher application. With it, you can create informative and attractive documents with pleasure and ease."
+msgstr "Words — tuşunarli matn protsessori va sahifalaş ilovasi. Uning yordamida mazmunli va çiroyli hujjatlarni zavq va osonlik bilan yaratişingiz mumkin."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.words.metainfo.xml:13
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:15
+msgid "Frame-based editing"
+msgstr "Ramkaga asoslangan tahrirlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:16
+msgid "Allows embedding of Documents"
+msgstr "Hujjatlarni joylaştirişga imkon beradi"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:17
+msgid "Customization of user interface"
+msgstr "Foydalanuvçi interfeysini moslaştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:18
+msgid "Includes all features expected from a modern word processor"
+msgstr "Zamonaviy matn protsessoridan kutiladigan barça imkoniyatlarni öz içiga oladi"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:19
+msgid "ODT (Open Document Text) support"
+msgstr "ODT (Open Document Text) qöllab-quvvatlovi"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.calligra.words.metainfo.xml:28
+msgid "Calligra Words main window"
+msgstr "Calligra Words asosiy oynasi"
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:48
+msgid "Improve compatibility with the OpenDocument 1.4 standard."
+msgstr "OpenDocument 1.4 standarti bilan moslik yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:49
+msgid "Restore password protection in Document Properties and support AES-256 encryption for OpenDocument files."
+msgstr "Hujjat xususiyatlarida parol himoyasi tiklandi va OpenDocument fayllari uçun AES-256 şifrlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:50
+msgid "Fix font selection and preserve font families when loading styles and formatting text."
+msgstr "Uslublarni yuklaş va matnni formatlaşda şrift tanlaş va şrift oilalarini saqlaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:51
+msgid "Update RTF document import to use QRtfReader."
+msgstr "QRtfReader'dan foydalaniş uçun RTF hujjat importi yangilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:52
+msgid "Improve mathematical formula editing experience."
+msgstr "Matematik formulalarni tahrirlaş qulayligi oşirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:53
+msgid "Improve undo handling for section names and list numbering."
+msgstr "Bölim nomlari va röyxat raqamlari uçun bekor qiliş işi yaxşilandi."
+
+#. (itstool) path: ul/li
+#: org.kde.calligra.words.metainfo.xml:54
+msgid "Fix memory leaks when editing documents and working with shapes."
+msgstr "Hujjatlarni tahrirlaş va şakllar bilan işlaşdagi xotira sizib çiqişlari tuzatildi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.words.metainfo.xml:85
+msgid "This release add flatpak support to the Calligra Office suite."
+msgstr "Uşbu reliz Calligra Office töplamiga Flatpak qöllab-quvvatlovini qöşadi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.words.metainfo.xml:91
+msgid "The most significant changes are that Calligra has been fully transitioned to Qt6 and KF6, along with a major overhaul of its user interface."
+msgstr "Eng muhim özgarişlar: Calligra töliq Qt6 va KF6 ga ötkazildi hamda foydalanuvçi interfeysi tubdan yangilandi."
+
+#. (itstool) path: description/p
+#: org.kde.calligra.words.metainfo.xml:92
+msgid "Word now features the new sidebar design, and the main view uses a shadow to define the document borders. The Style Manager and Page Layout dialog were also updated with a new design."
+msgstr "Words endi yangi yon panel dizayniga ega, asosiy körinişda esa hujjat çegaralarini ajratiş uçun soya işlatiladi. Uslublar boşqaruvçisi va Sahifa maketi oynalari ham yangilandi."

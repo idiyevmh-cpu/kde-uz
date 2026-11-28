@@ -1,0 +1,83 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.qmlkonsole.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:57+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#. (itstool) path: screenshot/caption
+#: org.kde.qmlkonsole.appdata.xml:11 org.kde.qmlkonsole.appdata.xml:24
+msgid "QMLKonsole"
+msgstr "QMLKonsole"
+
+#. (itstool) path: component/summary
+#: org.kde.qmlkonsole.appdata.xml:12
+msgid "Mobile terminal application"
+msgstr "Mobil terminal ilovasi"
+
+#. (itstool) path: description/p
+#: org.kde.qmlkonsole.appdata.xml:20
+msgid "Terminal application offering additional keyboard buttons useful on touch devices."
+msgstr "Sensor qurilmalarda foydali bölgan qöşimça klaviatura tugmalarini taklif etuvçi terminal ilovasi."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.qmlkonsole.appdata.xml:28
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:91
+msgid "Fix bar and tilde toolbar buttons not working"
+msgstr "Asboblar panelidagi tayaqça va tilda tugmalari işlamasligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:92
+msgid "General user interface improvements"
+msgstr "Foydalanuvçi interfeysining umumiy yaxşilaşlari"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:103
+msgid "Fix support for modifier keys like Alt and Ctrl"
+msgstr "Alt va Ctrl kabi modifikator tugmalari qöllab-quvvatlovi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:104
+msgid "Code refactoring and general user interface improvements"
+msgstr "Kodni qayta işlaş va foydalanuvçi interfeysining umumiy yaxşilaşlari"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:112
+msgid "Fit more action buttons in toolbar"
+msgstr "Asboblar paneliga köproq amal tugmalarini siğdiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:113
+msgid "Rework toolbar layouts and add tab support"
+msgstr "Asboblar paneli joylaşuvini qayta işlaş va varaqlar qöllab-quvvatlovini qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:114
+msgid "Add confirmation dialog for closing tab"
+msgstr "Varaqni yopiş uçun tasdiqlaş muloqot oynasini qöşiş"
+
+#. (itstool) path: description/p
+#: org.kde.qmlkonsole.appdata.xml:126
+msgid "Plasma Mobile Gear 21.06"
+msgstr "Plasma Mobile Gear 21.06"
+
+#. (itstool) path: ul/li
+#: org.kde.qmlkonsole.appdata.xml:128
+msgid "buildsystem: search for qmltermwidget"
+msgstr "yiğiş tizimi: qmltermwidgetʼni qidiriş"

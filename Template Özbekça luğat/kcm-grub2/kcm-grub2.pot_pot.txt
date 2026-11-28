@@ -1,0 +1,175 @@
+Source text - Tarjima text
+ImageMagick supported image formats - ImageMagick qöllab-quvvatlaydigan tasvir formatlari
+Please fill in both <interface>Image</interface> and <interface>Convert To</interface> fields. - Iltimos, <interface>Tasvir</interface> va <interface>Quyidagiga aylantiriş</interface> maydonlarining ikkalasini ham töldiring.
+Please fill in both <interface>Width</interface> and <interface>Height</interface> fields. - Iltimos, <interface>Eni</interface> va <interface>Böyi</interface> maydonlarining ikkalasini ham töldiring.
+You do not have write permissions in this directory, please select another destination. - Uşbu katalogda yoziş ruxsatingiz yöq, iltimos bošqa manzilni tanlang.
+The process could not be started. - Jarayonni işga tuşirib bölmadi.
+The process crashed. - Jarayon işdan çiqdi.
+Command: <command>%1</command><nl/> - Buyruq: <command>%1</command><nl/>
+Original configuration file <filename>%1</filename> does not exist. - Asl moslama fayli <filename>%1</filename> mavjud emas.
+Cannot remove current configuration file <filename>%1</filename>. - Joriy moslama fayli <filename>%1</filename> ni olib taşlab bölmadi.
+Cannot copy original configuration file <filename>%1</filename> to <filename>%2</filename>. - Asl moslama fayli <filename>%1</filename> ni <filename>%2</filename> ga nusxalab bölmadi.
+Failed to create temporary mount point. - Vaqtinçalık ulaş nuqtasini yaratib bölmadi.
+Error code: <numid>%1</numid><nl/>Error message: <message>%2</message> - Xato kodi: <numid>%1</numid><nl/>Xato xabari: <message>%2</message>
+Install/Recover Bootloader - Yuklovçini örnatiş/tiklaş
+Sorry, you have to select a partition with a proper name! - Uzr, töğri nomli bölimni tanlaşingiz kerak!
+Installing - Örnatilmoqda
+Installing GRUB... - GRUB örnatilmoqda...
+Information - Maʼlumot
+Successfully installed GRUB. - GRUB muvaffaqiyatli örnatildi.
+Failed to install GRUB. - GRUB ni örnatiş amalga oşmadi.
+Successfully restored the default values. - Standart qiymatlar muvaffaqiyatli tiklandi.
+Failed to restore the default values. - Standart qiymatlarni tiklaş amalga oşmadi.
+Saving - Saqlanmoqda
+Saving GRUB settings... - GRUB moslamalari saqlanmoqda...
+Successfully saved GRUB settings. - GRUB moslamalari muvaffaqiyatli saqlandi.
+Failed to save GRUB settings. - GRUB moslamalarini saqlaş amalga oşmadi.
+Enter screen resolution - Ekran ölçamini kiriting
+Please enter a GRUB resolution: - Iltimos, GRUB ölçamini kiriting:
+Please enter a Linux boot resolution: - Iltimos, Linux yuklaniş ölçamini kiriting:
+Press <shortcut>Escape</shortcut> to exit fullscreen mode. - Töliq ekran rejimidan çiqiş uçun <shortcut>Escape</shortcut> tugmasini bosing.
+Black - Qora
+Transparent - Şaffof
+Blue - Kök
+Cyan - Havorang
+Dark Gray - Töq kulrang
+Green - Yaşıl
+Light Cyan - Oç havorang
+Light Blue - Oç kök
+Light Green - Oç yaşıl
+Light Gray - Oç kulrang
+Light Magenta - Oç puşti
+Light Red - Oç qizil
+Magenta - Puşti
+Red - Qizil
+White - Oq
+Yellow - Sariq
+Quiet Boot - Sokin yuklaniş
+Show Splash Screen - Kiriş ekranini körsatiş
+Disable Plymouth - Plymouth ni öçiriş
+Turn Off ACPI - ACPI ni öçiriş
+Turn Off APIC - APIC ni öçiriş
+Turn Off Local APIC - Mahalliy APIC ni öçiriş
+Single User Mode - Yagona foydalanuvçi rejimi
+PC BIOS && EFI Console - PC BIOS && EFI konsoli
+Serial Terminal - Ketma-ket terminal
+Open Firmware Console - Oçiq mikrodastur konsoli
+PC AT Keyboard (Coreboot) - PC AT klaviaturasi (Coreboot)
+USB Keyboard (HID Boot Protocol) - USB klaviaturasi (HID Boot Protocol)
+Graphics Mode Output - Grafik rejim çiqişi
+VGA Text Output (Coreboot) - VGA matn çiqişi (Coreboot)
+No translation - Tarjima yöq
+Custom... - Maxsus...
+Auto - Avto
+Unspecified - Körsatilmagan
+Boot in Text Mode - Matn rejimida yuklaş
+Keep GRUB's Resolution - GRUB ölçamini saqlaş
+Waiting for service to start - Xizmat işga tuşişi kutilmoqda
+Waiting for other tasks - Bošqa vazifalar kutilmoqda
+Running task - Vazifa bajarilmoqda
+Querying - Sörov yuborilmoqda
+Getting information - Maʼlumot olinmoqda
+Removing packages - Paketlar olib taşlanmoqda
+Downloading packages - Paketlar yuklab olinmoqda
+Installing packages - Paketlar örnatilmoqda
+Refreshing software list - Dasturiy taʼminot röyxati yangilanmoqda
+Updating packages - Paketlar yangilanmoqda
+Cleaning up packages - Paketlar tozalanmoqda
+Obsoleting packages - Paketlar eskirgan deb belgilanmoqda
+Resolving dependencies - Boğliqliklar hal qilinmoqda
+Checking signatures - İmzolar tekşirilmoqda
+Testing changes - Özgarişlar sinovdan ötkazilmoqda
+Committing changes - Özgarişlar tasdiqlanmoqda
+Requesting data - Maʼlumot söralmoqda
+Finished - Yakunlandi
+Cancelling - Bekor qilinmoqda
+Downloading repository information - Repozitoriy maʼlumotlari yuklab olinmoqda
+Downloading list of packages - Paketlar röyxati yuklab olinmoqda
+Downloading file lists - Fayllar röyxatlari yuklab olinmoqda
+Downloading lists of changes - Özgarişlar röyxatlari yuklab olinmoqda
+Downloading groups - Guruhlar yuklab olinmoqda
+Downloading update information - Yangilaniş maʼlumotlari yuklab olinmoqda
+Repackaging files - Fayllar qayta qadoqlanmoqda
+Loading cache - Keş yuklanmoqda
+Scanning installed applications - Örnatilgan ilovalar skanerlanmoqda
+Generating package lists - Paketlar röyxatlari yaratilmoqda
+Waiting for package manager lock - Paket boşqaruvçisi qulfi kutilmoqda
+Waiting for authentication - Autentifikatsiya kutilmoqda
+Updating the list of running applications - İşlayotgan ilovalar röyxati yangilanmoqda
+Checking for applications currently in use - Hozirda işlatilayotgan ilovalar tekşirilmoqda
+Checking for libraries currently in use - Hozirda işlatilayotgan kutubxonalar tekşirilmoqda
+Copying files - Fayllar nusxalanmoqda
+Running install hooks - Örnatiş ilgaklari işga tuşirilmoqda
+Unknown status - Nomaʼlum holat
+Remove Old Entries - Eski yozuvlarni olib taşlaş
+Finding Old Entries - Eski yozuvlarni topiş
+Finding Old Entries... - Eski yozuvlar topilmoqda...
+Kernel %1 - Yadro %1
+No removable entries were found. - Olib taşlanadigan yozuvlar topilmadi.
+Are you sure you want to remove the following packages? - Haqiqatan ham quyidagi paketlarni olib taşlaşni istaysizmi?
+Removing Old Entries - Eski yozuvlar olib taşlanmoqda
+Package removal failed. - Paketni olib taşlaş amalga oşmadi.
+Image: - Tasvir:
+Convert To: - Quyidagiga aylantiriş:
+Conversion Options - Aylantiriş parametrlari
+Width: - Eni:
+Height: - Böyi:
+Force resolution: - Ölçamni majburiy belgilaş:
+Set As GRUB Wallpaper: - GRUB fon rasmi sifatida örnatiş:
+Select partition to install/recover GRUB: - GRUB ni örnatiş/tiklaş uçun bölimni tanlang:
+Partition - Bölim
+Mountpoint - Ulaş nuqtasi
+Label - Yorliq
+File System - Fayl tizimi
+Size - Ölçami
+Install the bootloader on the boot sector of the selected partition instead of the MBR(=Master Boot Sector). Not recommended. - Yuklovçini MBR (=Asosiy yuklaniş sektori) örniga tanlangan bölimning yuklaniş sektoriga örnatiş. Tavsiya etilmaydi.
+Install on partition instead of MBR (Advanced) - MBR örniga bölimga örnatiş (Kengaytirilgan)
+General - Umumiy
+Default Entry - Standart yozuv
+Default Entry: - Standart yozuv:
+The next booted entry will become default - Keyingi yuklangan yozuv standart böladi
+Timeout - Kutiş vaqti
+Hide the menu for: - Menyuni şu vaqtga yaşiriş:
+s - s
+Show countdown timer - Teskari sanoq taymerini körsatiş
+Automatically boot the default entry after showing the menu - Menyuni körsatgandan söng standart yozuvni avtomatik yuklaş
+Immediately - Darhol
+After: - Şundan söng:
+Generated Entries - Yaratilgan yozuvlar
+Language: - Til:
+Generate recovery entries - Tiklaş yozuvlarini yaratiş
+Generate memtest entries - Memtest yozuvlarini yaratiş
+Probe for operating systems - Operatsion tizimlarni qidiriş
+Appearance - Taşqi köriniş
+Resolutions - Ölçamlar
+GRUB: - GRUB:
+Probe for supported VBE resolutions. - Qöllab-quvvatlanadigan VBE ölçamlarini tekşiriş.
+Linux Kernel: - Linux yadrosi:
+Colors - Ranglar
+Normal Foreground (Text): - Oddiy oldingi rang (Matn):
+Highlight Foreground (Text): - Ajratilgan oldingi rang (Matn):
+Normal Background: - Oddiy orqa fon:
+Highlight Background: - Ajratilgan orqa fon:
+Background - Orqa fon
+Wallpaper: - Fon rasmi:
+Preview - Oldindan köriş
+Create - Yaratiş
+Theme: - Mavzu:
+Advanced - Kengaytirilgan
+Linux Kernel Arguments - Linux yadrosi argumentlari
+Normal Entries: - Oddiy yozuvlar:
+Suggestions - Takliflar
+All Entries: - Barça yozuvlar:
+Terminal - Terminal
+Terminal: - Terminal:
+Input Terminal: - Kiriş terminali:
+Output Terminal: - Çiqiş terminali:
+Other - Bošqa
+Distributor: - Tarqatuvçi:
+Serial Command: - Ketma-ket buyruq:
+Init Tune: - Boşlanğiç ohang:
+Enable UUIDs: - UUID larni yoqiş:
+Tools - Vositalar
+Select entries to remove: - Olib taşlanadigan yozuvlarni tanlang:
+Remove associated kernel header files. - Boğliq yadro sarlavha fayllarini olib taşlaş.
+Also remove associated old packages - Boğliq eski paketlarni ham olib taşlaş

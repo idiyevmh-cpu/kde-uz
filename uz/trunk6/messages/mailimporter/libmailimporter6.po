@@ -1,0 +1,807 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: libmailimporter6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-11 01:03+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: mailimporter/filters/filterbalsa.cpp:23
+#, kde-format
+msgid "Import Balsa Local Mails and Folder Structure"
+msgstr "Balsa mahalliy xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterbalsa.cpp:25
+#, kde-format
+msgid "<p><b>Balsa import filter</b></p><p>Select the base directory of your local Balsa mailfolder (usually ~/mail/).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Balsa-Import\".</p>"
+msgstr "<p><b>Balsa import filtri</b></p><p>Mahalliy Balsa poçta jildining asosiy katalogini tanlang (odatda ~/mail/).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Balsa-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterbalsa.cpp:40
+#, kde-format
+msgctxt "name of balsa application"
+msgid "Balsa"
+msgstr "Balsa"
+
+#: mailimporter/filters/filterbalsa.cpp:90
+#: mailimporter/filters/filterevolution.cpp:61
+#: mailimporter/filters/filterevolution_v2.cpp:86
+#: mailimporter/filters/filterevolution_v3.cpp:87
+#: mailimporter/filters/filterkmail_maildir.cpp:77
+#: mailimporter/filters/filteroe.cpp:61 mailimporter/filters/filteropera.cpp:178
+#: mailimporter/filters/filterplain.cpp:42
+#: mailimporter/filters/filterpmail.cpp:47
+#: mailimporter/filters/filtersylpheed.cpp:123
+#: mailimporter/filters/filterthebat.cpp:74
+#: mailimporter/filters/filterthunderbird.cpp:171
+#, kde-format
+msgid "No directory selected."
+msgstr "Katalog tanlanmagan."
+
+#: mailimporter/filters/filterbalsa.cpp:99
+#: mailimporter/filters/filterevolution.cpp:70
+#: mailimporter/filters/filterevolution_v2.cpp:95
+#: mailimporter/filters/filterevolution_v3.cpp:96
+#: mailimporter/filters/filterkmail_maildir.cpp:86
+#: mailimporter/filters/filteropera.cpp:186
+#: mailimporter/filters/filterplain.cpp:51
+#: mailimporter/filters/filtersylpheed.cpp:132
+#: mailimporter/filters/filterthebat.cpp:83
+#: mailimporter/filters/filterthunderbird.cpp:180
+#, kde-format
+msgid "No files found for import."
+msgstr "Import qiliş uçun fayllar topilmadi."
+
+#: mailimporter/filters/filterbalsa.cpp:110
+#: mailimporter/filters/filterevolution.cpp:84
+#: mailimporter/filters/filterevolution_v2.cpp:128
+#: mailimporter/filters/filterevolution_v3.cpp:107
+#: mailimporter/filters/filterkmail_maildir.cpp:96
+#: mailimporter/filters/filtermailapp.cpp:128
+#: mailimporter/filters/filtermailmangzip.cpp:143
+#: mailimporter/filters/filtermbox.cpp:138
+#: mailimporter/filters/filteropera.cpp:145
+#: mailimporter/filters/filterplain.cpp:73
+#: mailimporter/filters/filterpmail.cpp:71
+#: mailimporter/filters/filtersylpheed.cpp:144
+#: mailimporter/filters/filterthebat.cpp:94
+#: mailimporter/filters/filterthunderbird.cpp:212
+#, kde-format
+msgid "Finished importing emails from %1"
+msgstr "%1 dan e-poçtalarni import qiliş yakunlandi"
+
+#: mailimporter/filters/filterbalsa.cpp:113
+#: mailimporter/filters/filterevolution.cpp:209
+#: mailimporter/filters/filterevolution_v2.cpp:130
+#: mailimporter/filters/filterevolution_v3.cpp:110
+#: mailimporter/filters/filterkmail_maildir.cpp:98
+#: mailimporter/filters/filteropera.cpp:147
+#: mailimporter/filters/filterplain.cpp:75
+#: mailimporter/filters/filtersylpheed.cpp:146
+#: mailimporter/filters/filterthebat.cpp:96
+#: mailimporter/filters/filterthunderbird.cpp:214
+#, kde-format
+msgid "1 duplicate message not imported"
+msgid_plural "%1 duplicate messages not imported"
+msgstr[0] "1 ta dublikat xabar import qilinmadi"
+msgstr[1] "%1 ta dublikat xabar import qilinmadi"
+
+#: mailimporter/filters/filterbalsa.cpp:117
+#: mailimporter/filters/filterevolution_v2.cpp:133
+#: mailimporter/filters/filterevolution_v3.cpp:114
+#: mailimporter/filters/filterkmail_maildir.cpp:102
+#: mailimporter/filters/filtermailapp.cpp:140
+#: mailimporter/filters/filtermailmangzip.cpp:151
+#: mailimporter/filters/filtermbox.cpp:146
+#: mailimporter/filters/filteroe.cpp:111 mailimporter/filters/filteropera.cpp:204
+#: mailimporter/filters/filterplain.cpp:78
+#: mailimporter/filters/filtersylpheed.cpp:150
+#: mailimporter/filters/filterthebat.cpp:100
+#: mailimporter/filters/filterthunderbird.cpp:218
+#, kde-format
+msgid "Finished import, canceled by user."
+msgstr "Import yakunlandi, foydalanuvçi tomonidan bekor qilindi."
+
+#: mailimporter/filters/filterbalsa.cpp:164
+#: mailimporter/filters/filterevolution_v3.cpp:161
+#, kde-format
+msgctxt "define folder name where we import evolution mails"
+msgid "Evolution-Import"
+msgstr "Evolution-Import"
+
+#: mailimporter/filters/filterbalsa.cpp:188
+#: mailimporter/filters/filterevolution_v3.cpp:185
+#: mailimporter/filters/filterkmail_maildir.cpp:170
+#: mailimporter/filters/filtersylpheed.cpp:229
+#: mailimporter/filters/filterthebat.cpp:209
+#, kde-format
+msgid "Import folder %1..."
+msgstr "%1 jildi import qilinmoqda..."
+
+#: mailimporter/filters/filterbalsa.cpp:196
+#: mailimporter/filters/filterevolution.cpp:198
+#: mailimporter/filters/filterevolution_v2.cpp:264
+#: mailimporter/filters/filterevolution_v3.cpp:193
+#: mailimporter/filters/filterlnotes.cpp:131
+#: mailimporter/filters/filterlnotes.cpp:162
+#: mailimporter/filters/filtermailapp.cpp:111
+#: mailimporter/filters/filtermailmangzip.cpp:123
+#: mailimporter/filters/filtermbox.cpp:118
+#: mailimporter/filters/filteroe.cpp:218 mailimporter/filters/filteroe.cpp:397
+#: mailimporter/filters/filteropera.cpp:128
+#: mailimporter/filters/filterplain.cpp:63
+#: mailimporter/filters/filterpmail.cpp:114
+#: mailimporter/filters/filterpmail.cpp:196
+#: mailimporter/filters/filterpmail.cpp:268
+#: mailimporter/filters/filtersylpheed.cpp:243
+#: mailimporter/filters/filterthebat.cpp:232
+#: mailimporter/filters/filterthunderbird.cpp:349
+#, kde-format
+msgid "Could not import %1"
+msgstr "%1 ni import qilib bölmadi"
+
+#: mailimporter/filters/filterclawsmail.cpp:23
+#, kde-format
+msgid "Import Claws-mail Maildirs and Folder Structure"
+msgstr "Claws-mail Maildir lari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterclawsmail.cpp:26
+#, kde-format
+msgid "<p><b>Claws-mail import filter</b></p><p>Select the base directory of the Claws-mail mailfolder you want to import (usually: ~/Mail ).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"ClawsMail-Import\" in your local folder.</p><p>This filter also recreates the status of message, e.g. new or forwarded.</p>"
+msgstr "<p><b>Claws-mail import filtri</b></p><p>Import qilmoqçi bölgan Claws-mail poçta jildining asosiy katalogini tanlang (odatda: ~/Mail ).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy jildingizdagi «ClawsMail-Import» ostida saqlanadi.</p><p>Uşbu filtr xabar holatini ham qayta yaratadi, masalan, yangi yoki yuborilgan.</p>"
+
+#: mailimporter/filters/filterclawsmail.cpp:43
+#, kde-format
+msgctxt "name of clawsMail application"
+msgid "ClawsMail"
+msgstr "ClawsMail"
+
+#: mailimporter/filters/filterclawsmail.cpp:97
+#, kde-format
+msgctxt "define folder name where we will import clawsmail mails"
+msgid "ClawsMail-Import"
+msgstr "ClawsMail-Import"
+
+#: mailimporter/filters/filterevolution.cpp:18
+#, kde-format
+msgid "Import Evolution 1.x Local Mails and Folder Structure"
+msgstr "Evolution 1.x mahalliy xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterevolution.cpp:19
+#, kde-format
+msgid "Simon MARTIN<br /><br />( Filter accelerated by Danny Kukawka )"
+msgstr "Simon MARTIN<br /><br />( Filtr Danny Kukawka tomonidan tezlaştirilgan )"
+
+#: mailimporter/filters/filterevolution.cpp:20
+#, kde-format
+msgid "<p><b>Evolution 1.x import filter</b></p><p>Select the base directory of Evolution's mails (usually ~/evolution/local).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Evolution-Import\".</p>"
+msgstr "<p><b>Evolution 1.x import filtri</b></p><p>Evolution xatlarining asosiy katalogini tanlang (odatda ~/evolution/local).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Evolution-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterevolution.cpp:36
+#, kde-format
+msgctxt "name of evolution application"
+msgid "Evolution"
+msgstr "Evolution"
+
+#: mailimporter/filters/filterevolution.cpp:132
+#: mailimporter/filters/filterevolution_v2.cpp:193
+#: mailimporter/filters/filterlnotes.cpp:92
+#: mailimporter/filters/filtermailapp.cpp:68
+#: mailimporter/filters/filtermbox.cpp:60
+#: mailimporter/filters/filteropera.cpp:79
+#: mailimporter/filters/filterpmail.cpp:154
+#: mailimporter/filters/filterpmail.cpp:226
+#: mailimporter/filters/filterpmail.cpp:245
+#: mailimporter/filters/filterpmail.cpp:287
+#: mailimporter/filters/filterthebat.cpp:161
+#: mailimporter/filters/filterthunderbird.cpp:280
+#, kde-format
+msgid "Unable to open %1, skipping"
+msgstr "%1 ni oçib bölmadi, ötkazib yuborilmoqda"
+
+#: mailimporter/filters/filterevolution.cpp:158
+#: mailimporter/filters/filtermailapp.cpp:76
+#: mailimporter/filters/filtermailmangzip.cpp:70
+#: mailimporter/filters/filtermbox.cpp:66
+#: mailimporter/filters/filteropera.cpp:81
+#, kde-format
+msgid "Importing emails from %1..."
+msgstr "%1 dan e-poçtalar import qilinmoqda..."
+
+#: mailimporter/filters/filterevolution.cpp:166
+#: mailimporter/filters/filterevolution_v2.cpp:224
+#: mailimporter/filters/filterlnotes.cpp:119
+#: mailimporter/filters/filtermailapp.cpp:86
+#: mailimporter/filters/filtermailmangzip.cpp:81
+#: mailimporter/filters/filtermbox.cpp:77
+#: mailimporter/filters/filteroe.cpp:200 mailimporter/filters/filteroe.cpp:373
+#: mailimporter/filters/filteropera.cpp:100
+#: mailimporter/filters/filterpmail.cpp:173
+#: mailimporter/filters/filterpmail.cpp:252
+#: mailimporter/filters/filterthebat.cpp:225
+#: mailimporter/filters/filterthunderbird.cpp:310
+#, kde-format
+msgid "Unable to create temporary file."
+msgstr "Vaqtinçalik fayl yaratib bölmadi."
+
+#: mailimporter/filters/filterevolution_v2.cpp:23
+#, kde-format
+msgid "Import Evolution 2.x Local Mails and Folder Structure"
+msgstr "Evolution 2.x mahalliy xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterevolution_v2.cpp:25
+#, kde-format
+msgid "<p><b>Evolution 2.x import filter</b></p><p>Select the base directory of your local Evolution mailfolder (usually ~/.evolution/mail/local/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Evolution-Import\".</p>"
+msgstr "<p><b>Evolution 2.x import filtri</b></p><p>Mahalliy Evolution poçta jildining asosiy katalogini tanlang (odatda ~/.evolution/mail/local/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Evolution-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterevolution_v2.cpp:43
+#, kde-format
+msgctxt "name of evolution application"
+msgid "Evolution (v2)"
+msgstr "Evolution (v2)"
+
+#: mailimporter/filters/filterevolution_v2.cpp:123
+#: mailimporter/filters/filterevolution_v2.cpp:162
+#: mailimporter/filters/filterthunderbird.cpp:207
+#: mailimporter/filters/filterthunderbird.cpp:246
+#, kde-format
+msgid "Start import file %1..."
+msgstr "%1 faylini import qiliş boşlanmoqda..."
+
+#: mailimporter/filters/filterevolution_v3.cpp:23
+#, kde-format
+msgid "Import Evolution 3.x Local Mails and Folder Structure"
+msgstr "Evolution 3.x mahalliy xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterevolution_v3.cpp:25
+#, kde-format
+msgid "<p><b>Evolution 3.x import filter</b></p><p>Select the base directory of your local Evolution mailfolder (usually ~/.local/share/evolution/mail/local/).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Evolution-Import\".</p>"
+msgstr "<p><b>Evolution 3.x import filtri</b></p><p>Mahalliy Evolution poçta jildining asosiy katalogini tanlang (odatda ~/.local/share/evolution/mail/local/).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Evolution-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterevolution_v3.cpp:40
+#, kde-format
+msgctxt "name of evolution application"
+msgid "Evolution (v3)"
+msgstr "Evolution (v3)"
+
+#: mailimporter/filters/filtericedove.cpp:16
+#, kde-format
+msgid "Import Icedove Mails and Folder Structure"
+msgstr "Icedove xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filtericedove.cpp:19
+#, kde-format
+msgid "<p><b>Icedove import filter</b></p><p>Select your base Icedove mailfolder (usually ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example, a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Icedove-Import\".</p>"
+msgstr "<p><b>Icedove import filtri</b></p><p>Asosiy Icedove poçta jildingizni tanlang (odatda ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Icedove-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filtericedove.cpp:36
+#, kde-format
+msgctxt "name of icedove application"
+msgid "Icedove"
+msgstr "Icedove"
+
+#: mailimporter/filters/filterkmail_maildir.cpp:27
+#, kde-format
+msgid "Import KMail Maildirs and Folder Structure"
+msgstr "KMail Maildir lari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterkmail_maildir.cpp:29
+#, kde-format
+msgid "<p><b>KMail import filter</b></p><p>Select the base directory of the KMail mailfolder you want to import.</p><p><b>Note:</b> Never select your current local KMail maildir (usually ~/Mail or ~/.kde/share/apps/kmail/mail ): in this case, ImportWizard may become stuck in a continuous loop. </p><p>This filter does not import KMail mailfolders with mbox files.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"KMail-Import\" in your local folder.</p>"
+msgstr "<p><b>KMail import filtri</b></p><p>Import qilmoqçi bölgan KMail poçta jildining asosiy katalogini tanlang.</p><p><b>Eslatma:</b> Heç qaçon joriy mahalliy KMail maildir ini (odatda ~/Mail yoki ~/.kde/share/apps/kmail/mail ) tanlamang: bunday holda ImportWizard uzluksiz siklga tuşib qolişi mumkin. </p><p>Uşbu filtr mbox faylli KMail poçta jildlarini import qilmaydi.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy jildingizdagi «KMail-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterkmail_maildir.cpp:177
+#, kde-format
+msgid "Could not import %1, duplicated message"
+msgstr "%1 ni import qilib bölmadi, takroriy xabar"
+
+#: mailimporter/filters/filterkmailarchive.cpp:32
+#, kde-format
+msgid "Import KMail Archive File"
+msgstr "KMail arxiv faylini import qiliş"
+
+#: mailimporter/filters/filterkmailarchive.cpp:34
+#, kde-format
+msgid "<p><b>KMail Archive File Import Filter</b></p><p>This filter will import archives files previously exported by KMail.</p><p>Archive files contain a complete folder subtree compressed into a single file.</p>"
+msgstr "<p><b>KMail arxiv faylini import qiliş filtri</b></p><p>Uşbu filtr avval KMail tomonidan eksport qilingan arxiv fayllarini import qiladi.</p><p>Arxiv fayllari bitta faylga siqilgan töliq jild daraxtini öz içiga oladi.</p>"
+
+#: mailimporter/filters/filterkmailarchive.cpp:72
+#, kde-format
+msgid "Importing folder '%1'..."
+msgstr "«%1» jildi import qilinmoqda..."
+
+#: mailimporter/filters/filterkmailarchive.cpp:98
+#, kde-format
+msgid "Unexpected subfolder %1 in folder %2."
+msgstr "%2 jildida kutilmagan %1 quyi jildi."
+
+#: mailimporter/filters/filterkmailarchive.cpp:102
+#, kde-format
+msgid "No subfolder named 'cur' in folder %1."
+msgstr "%1 jildida «cur» nomli quyi jild yöq."
+
+#: mailimporter/filters/filterkmailarchive.cpp:126
+#, kde-format
+msgid "Unexpected subdirectory named '%1'."
+msgstr "«%1» nomli kutilmagan quyi katalog."
+
+#: mailimporter/filters/filterkmailarchive.cpp:157
+#, kde-format
+msgid "Select KMail Archive File to Import"
+msgstr "Import qiliş uçun KMail arxiv faylini tanlang"
+
+#: mailimporter/filters/filterkmailarchive.cpp:159
+#, kde-format
+msgid "KMail Archive Files "
+msgstr "KMail arxiv fayllari "
+
+#: mailimporter/filters/filterkmailarchive.cpp:161
+#, kde-format
+msgid "Please select an archive file that should be imported."
+msgstr "Iltimos, import qilinişi kerak bölgan arxiv faylini tanlang."
+
+#: mailimporter/filters/filterkmailarchive.cpp:170
+#, kde-format
+msgid "No archive selected."
+msgstr "Arxiv tanlanmagan."
+
+#: mailimporter/filters/filterkmailarchive.cpp:184
+#, kde-format
+msgid "The file '%1' does not appear to be a valid archive."
+msgstr "«%1» fayli yaroqli arxivga öxşamaydi."
+
+#: mailimporter/filters/filterkmailarchive.cpp:189
+#, kde-format
+msgid "Unable to open archive file '%1'"
+msgstr "«%1» arxiv faylini oçib bölmadi"
+
+#: mailimporter/filters/filterkmailarchive.cpp:194
+#, kde-format
+msgid "Counting files in archive..."
+msgstr "Arxivdagi fayllar sanalmoqda..."
+
+#: mailimporter/filters/filterkmailarchive.cpp:200
+#, kde-format
+msgid "Importing the archive file '%1' into the folder '%2' succeeded."
+msgstr "«%1» arxiv faylini «%2» jildiga import qiliş muvaffaqiyatli yakunlandi."
+
+#: mailimporter/filters/filterkmailarchive.cpp:201
+#, kde-format
+msgid "1 message was imported."
+msgid_plural "%1 messages were imported."
+msgstr[0] "1 ta xabar import qilindi."
+msgstr[1] "%1 ta xabar import qilindi."
+
+#: mailimporter/filters/filterkmailarchive.cpp:203
+#, kde-format
+msgid "Importing the archive failed."
+msgstr "Arxivni import qiliş amalga oşmadi."
+
+#: mailimporter/filters/filterlnotes.cpp:31
+#, kde-format
+msgid "Import Lotus Notes Emails"
+msgstr "Lotus Notes e-poçtalarini import qiliş"
+
+#: mailimporter/filters/filterlnotes.cpp:33
+#, kde-format
+msgid "<p><b>Lotus Notes Structured Text mail import filter</b></p><p>This filter will import Structure Text files from an exported Lotus Notes email client into KMail. Use this filter if you want to import mails from Lotus or other mailers that use Lotus Notes' Structured Text format.</p><p><b>Note:</b> Since it is possible to recreate the folder structure, the imported messages will be stored in subfolders named by the files they came from under: \"LNotes-Import\" in your local folder.</p>"
+msgstr "<p><b>Lotus Notes Tuzilgan Matn poçta import filtri</b></p><p>Uşbu filtr eksport qilingan Lotus Notes e-poçta mijozidan Structure Text fayllarini KMail ga import qiladi. Agar Lotus yoki Lotus Notes ning Structured Text formatidan foydalanadigan boşqa poçta dasturlaridan xatlarni import qilmoqçi bölsangiz, uşbu filtrdan foydalaning.</p><p><b>Eslatma:</b> Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, import qilingan xabarlar mahalliy jildingizdagi «LNotes-Import» ostida ular kelgan fayllar nomi bilan atalgan quyi jildlarda saqlanadi.</p>"
+
+#: mailimporter/filters/filterlnotes.cpp:53
+#, kde-format
+msgid "All Files (*)"
+msgstr "Barça fayllar (*)"
+
+#: mailimporter/filters/filterlnotes.cpp:55
+#: mailimporter/filters/filtermailapp.cpp:48
+#: mailimporter/filters/filtermailmangzip.cpp:44
+#: mailimporter/filters/filtermbox.cpp:47
+#, kde-format
+msgid "No files selected."
+msgstr "Fayllar tanlanmagan."
+
+#: mailimporter/filters/filterlnotes.cpp:67
+#, kde-format
+msgid "Importing emails from %1"
+msgstr "%1 dan e-poçtalar import qilinmoqda"
+
+#: mailimporter/filters/filterlnotes.cpp:101
+#, kde-format
+msgctxt "Define folder name where we import lotus note mails"
+msgid "LNotes-Import"
+msgstr "LNotes-Import"
+
+#: mailimporter/filters/filterlnotes.cpp:111
+#: mailimporter/filters/filterpmail.cpp:272
+#, kde-format
+msgid "Message %1"
+msgstr "%1-xabar"
+
+#: mailimporter/filters/filtermailapp.cpp:29
+#, kde-format
+msgid "Import From OS X Mail"
+msgstr "OS X Mail dan import qiliş"
+
+#: mailimporter/filters/filtermailapp.cpp:30
+#, kde-format
+msgid "Chris Howells<br /><br />Filter accelerated by Danny Kukawka )"
+msgstr "Chris Howells<br /><br />Filtr Danny Kukawka tomonidan tezlaştirilgan )"
+
+#: mailimporter/filters/filtermailapp.cpp:31
+#, kde-format
+msgid "<p><b>OS X Mail Import Filter</b></p><p>This filter imports e-mails from the Mail client in Apple Mac OS X.</p>"
+msgstr "<p><b>OS X Mail import filtri</b></p><p>Uşbu filtr Apple Mac OS X dagi Mail mijozidan e-poçtalarni import qiladi.</p>"
+
+#: mailimporter/filters/filtermailapp.cpp:130
+#: mailimporter/filters/filtermailmangzip.cpp:145
+#: mailimporter/filters/filtermbox.cpp:140
+#, kde-format
+msgid "1 duplicate message not imported to folder %2 in KMail"
+msgid_plural "%1 duplicate messages not imported to folder %2 in KMail"
+msgstr[0] "KMail-dagi %2 jildiga 1 ta dublikat xabar import qilinmadi"
+msgstr[1] "KMail-dagi %2 jildiga %1 ta dublikat xabar import qilinmadi"
+
+#: mailimporter/filters/filtermailmangzip.cpp:21
+#, kde-format
+msgid "Import mailman gzip Files"
+msgstr "mailman gzip fayllarini import qiliş"
+
+#: mailimporter/filters/filtermailmangzip.cpp:23
+#, kde-format
+msgid "<p><b>mailman gzip import filter</b></p><p>This filter will import mailman gzipped files into KMail.</p><p><b>Note:</b> Emails will be imported into folders named after the file they came from, prefixed with MAILMAN-</p>"
+msgstr "<p><b>mailman gzip import filtri</b></p><p>Uşbu filtr mailman gzip fayllarini KMail ga import qiladi.</p><p><b>Eslatma:</b> E-poçtalar ular kelgan fayl nomi bilan atalgan, MAILMAN- prefiksli jildlarga import qilinadi</p>"
+
+#: mailimporter/filters/filtermailmangzip.cpp:37
+#, kde-format
+msgid "gzip Files"
+msgstr "gzip fayllari"
+
+#: mailimporter/filters/filtermailmangzip.cpp:57
+#: mailimporter/filters/filtermailmangzip.cpp:62
+#, kde-format
+msgid "Unable to open archive file '%1', skipping"
+msgstr "«%1» arxiv faylini oçib bölmadi, ötkazib yuborilmoqda"
+
+#: mailimporter/filters/filtermbox.cpp:22
+#, kde-format
+msgid "Import mbox Files (UNIX, Evolution)"
+msgstr "mbox fayllarini import qiliş (UNIX, Evolution)"
+
+#: mailimporter/filters/filtermbox.cpp:23
+#: mailimporter/filters/filterplain.cpp:20
+#, kde-format
+msgid "Laurence Anderson <p>( Filter accelerated by Danny Kukawka )</p>"
+msgstr "Laurence Anderson <p>( Filtr Danny Kukawka tomonidan tezlaştirilgan )</p>"
+
+#: mailimporter/filters/filtermbox.cpp:24
+#, kde-format
+msgid "<p><b>mbox import filter</b></p><p>This filter will import mbox files into KMail. Use this filter if you want to import mails from Ximian Evolution or other mailers that use this traditional UNIX format.</p><p><b>Note:</b> Emails will be imported into folders named after the file they came from, prefixed with MBOX-</p>"
+msgstr "<p><b>mbox import filtri</b></p><p>Uşbu filtr mbox fayllarini KMail ga import qiladi. Agar Ximian Evolution yoki uşbu anʼanaviy UNIX formatidan foydalanadigan boşqa poçta dasturlaridan xatlarni import qilmoqçi bölsangiz, uşbu filtrdan foydalaning.</p><p><b>Eslatma:</b> E-poçtalar ular kelgan fayl nomi bilan atalgan, MBOX- prefiksli jildlarga import qilinadi</p>"
+
+#: mailimporter/filters/filtermbox.cpp:40
+#, kde-format
+msgid "mbox Files"
+msgstr "mbox fayllari"
+
+#: mailimporter/filters/filteroe.cpp:35
+#, kde-format
+msgid "Import Outlook Express Emails"
+msgstr "Outlook Express e-poçtalarini import qiliş"
+
+#: mailimporter/filters/filteroe.cpp:36
+#, kde-format
+msgid "Laurence Anderson <br>( Filter enhanced by Danny Kukawka )</p>"
+msgstr "Laurence Anderson <br>( Filtr Danny Kukawka tomonidan takomillaştirilgan )</p>"
+
+#: mailimporter/filters/filteroe.cpp:37
+#, kde-format
+msgid "<p><b>Outlook Express 4/5/6 import filter</b></p><p>You will need to locate the folder where the mailbox has been stored by searching for .dbx or .mbx files under <ul><li><i>C:\\Windows\\Application Data</i> in Windows 9x</li><li><i>Documents and Settings</i> in Windows 2000 or later</li></ul></p><p><b>Note:</b> Since it is possible to recreate the folder structure, the folders from Outlook Express 5 and 6 will be stored under: \"OE-Import\" in your local folder.</p>"
+msgstr "<p><b>Outlook Express 4/5/6 import filtri</b></p><p>Quyidagi joylardan .dbx yoki .mbx fayllarini qidiriş orqali poçta qutisi saqlangan jildni topişingiz kerak böladi: <ul><li>Windows 9x da <i>C:\\Windows\\Application Data</i></li><li>Windows 2000 yoki undan keyingi versiyalarda <i>Documents and Settings</i></li></ul></p><p><b>Eslatma:</b> Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, Outlook Express 5 va 6 jildlari mahalliy jildingizdagi «OE-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filteroe.cpp:69
+#, kde-format
+msgid "No Outlook Express mailboxes found in directory %1."
+msgstr "%1 katalogida Outlook Express poçta qutilari topilmadi."
+
+#: mailimporter/filters/filteroe.cpp:85
+#, kde-format
+msgid "Import folder structure..."
+msgstr "Jild tuzilmasi import qilinmoqda..."
+
+#: mailimporter/filters/filteroe.cpp:109
+#, kde-format
+msgid "Finished importing Outlook Express emails"
+msgstr "Outlook Express e-poçtalarini import qiliş yakunlandi"
+
+#: mailimporter/filters/filteroe.cpp:129
+#, kde-format
+msgid "Unable to open mailbox %1"
+msgstr "%1 poçta qutisini oçib bölmadi"
+
+#: mailimporter/filters/filteroe.cpp:141
+#, kde-format
+msgid "Importing OE4 Mailbox %1"
+msgstr "OE4 poçta qutisi %1 import qilinmoqda"
+
+#: mailimporter/filters/filteroe.cpp:158
+#, kde-format
+msgid "Importing OE5+ Mailbox %1"
+msgstr "OE5+ poçta qutisi %1 import qilinmoqda"
+
+#: mailimporter/filters/filteroe.cpp:164
+#, kde-format
+msgid "Importing OE5+ Folder file %1"
+msgstr "OE5+ jild fayli %1 import qilinmoqda"
+
+#: mailimporter/filters/filteropera.cpp:20
+#, kde-format
+msgid "Import Opera Emails"
+msgstr "Opera e-poçtalarini import qiliş"
+
+#: mailimporter/filters/filteropera.cpp:22
+#, kde-format
+msgid "<p><b>Opera email import filter</b></p><p>This filter will import mails from Opera mail folder. Use this filter if you want to import all mails within a account in the Opera maildir.</p><p>Select the directory of the account (usually ~/.opera/mail/store/account*).</p><p><b>Note:</b> Emails will be imported into a folder named after the account they came from, prefixed with OPERA-</p>"
+msgstr "<p><b>Opera e-poçta import filtri</b></p><p>Uşbu filtr Opera poçta jildidan xatlarni import qiladi. Agar Opera maildir dagi hisob içidagi barça xatlarni import qilmoqçi bölsangiz, uşbu filtrdan foydalaning.</p><p>Hisob katalogini tanlang (odatda ~/.opera/mail/store/account*).</p><p><b>Eslatma:</b> E-poçtalar ular kelgan hisob nomi bilan atalgan, OPERA- prefiksli jildga import qilinadi</p>"
+
+#: mailimporter/filters/filteropera.cpp:39
+#, kde-format
+msgctxt "name of opera application"
+msgid "Opera"
+msgstr "Opera"
+
+#: mailimporter/filters/filteropera.cpp:73
+#: mailimporter/filters/filterplain.cpp:53
+#, kde-format
+msgid "Importing new mail files..."
+msgstr "Yangi poçta fayllari import qilinmoqda..."
+
+#: mailimporter/filters/filteropera.cpp:194
+#: mailimporter/filters/filterplain.cpp:48
+#: mailimporter/filters/filterpmail.cpp:53
+#, kde-format
+msgid "Counting files..."
+msgstr "Fayllar sanalmoqda..."
+
+#: mailimporter/filters/filterplain.cpp:19
+#, kde-format
+msgid "Import Plain Text Emails"
+msgstr "Oddiy matnli e-poçtalarni import qiliş"
+
+#: mailimporter/filters/filterplain.cpp:21
+#, kde-format
+msgid "<p>Select the directory containing the emails on your system. The emails are placed in a folder with the same name as the directory they were in, prefixed by PLAIN-</p><p>This filter will import all .msg, .eml and .txt emails.</p>"
+msgstr "<p>Tizimingizdagi e-poçtalarni öz içiga olgan katalogni tanlang. E-poçtalar ular joylaşgan katalog bilan bir xil nomdagi, PLAIN- prefiksli jildga joylaştiriladi</p><p>Uşbu filtr barça .msg, .eml va .txt e-poçtalarini import qiladi.</p>"
+
+#: mailimporter/filters/filterpmail.cpp:24
+#, kde-format
+msgid "Import Folders From Pegasus-Mail"
+msgstr "Pegasus-Mail dan jildlarni import qiliş"
+
+#: mailimporter/filters/filterpmail.cpp:25
+#, kde-format
+msgid "Holger Schurig <br>( rewritten by Danny Kukawka )"
+msgstr "Holger Schurig <br>( Danny Kukawka tomonidan qayta yozilgan )"
+
+#: mailimporter/filters/filterpmail.cpp:26
+#, kde-format
+msgid "<p>Select the Pegasus-Mail directory on your system (containing *.CNM, *.PMM and *.MBX files). On many systems this is stored in C:\\pmail\\mail or C:\\pmail\\mail\\admin</p><p><b>Note:</b> Since it is possible to recreate the folder structure, the folders will be stored under: \"PegasusMail-Import\".</p>"
+msgstr "<p>Tizimingizdagi Pegasus-Mail katalogini tanlang (*.CNM, *.PMM va *.MBX fayllarini öz içiga oladi). Köplab tizimlarda bu C:\\pmail\\mail yoki C:\\pmail\\mail\\admin da saqlanadi</p><p><b>Eslatma:</b> Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «PegasusMail-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterpmail.cpp:61
+#, kde-format
+msgid "Cannot parse the folder structure; continuing import without subfolder support."
+msgstr "Jild tuzilmasini tahlil qilib bölmadi; quyi jildlarni qöllab-quvvatlamasdan import davom ettirilmoqda."
+
+#: mailimporter/filters/filterpmail.cpp:64
+#, kde-format
+msgid "Importing new mail files ('.cnm')..."
+msgstr "Yangi poçta fayllari («.cnm») import qilinmoqda..."
+
+#: mailimporter/filters/filterpmail.cpp:66
+#, kde-format
+msgid "Importing mail folders ('.pmm')..."
+msgstr "Poçta jildlari («.pmm») import qilinmoqda..."
+
+#: mailimporter/filters/filterpmail.cpp:68
+#, kde-format
+msgid "Importing 'UNIX' mail folders ('.mbx')..."
+msgstr "«UNIX» poçta jildlari («.mbx») import qilinmoqda..."
+
+#: mailimporter/filters/filterpmail.cpp:158
+#, kde-format
+msgctxt "define folder name when we will import pegasus mail"
+msgid "PegasusMail-Import"
+msgstr "PegasusMail-Import"
+
+#: mailimporter/filters/filterpmail.cpp:165
+#: mailimporter/filters/filterpmail.cpp:247
+#, kde-format
+msgid "Importing %1"
+msgstr "%1 import qilinmoqda"
+
+#: mailimporter/filters/filterpmail.cpp:283
+#, kde-format
+msgid "Parsing the folder structure..."
+msgstr "Jild tuzilmasi tahlil qilinmoqda..."
+
+#: mailimporter/filters/filterseamonkey.cpp:16
+#, kde-format
+msgid "Import SeaMonkey Mails and Folder Structure"
+msgstr "SeaMonkey xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterseamonkey.cpp:19
+#, kde-format
+msgid "<p><b>SeaMonkey import filter</b></p><p>Select your base SeaMonkey mailfolder (usually ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example, a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"SeaMonkey-Import\".</p>"
+msgstr "<p><b>SeaMonkey import filtri</b></p><p>Asosiy SeaMonkey poçta jildingizni tanlang (odatda ~/.icedove/*.default/Mail/Local Folders/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «SeaMonkey-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filtersylpheed.cpp:29
+#, kde-format
+msgid "Import Sylpheed Maildirs and Folder Structure"
+msgstr "Sylpheed Maildir lari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filtersylpheed.cpp:31
+#, kde-format
+msgid "<p><b>Sylpheed import filter</b></p><p>Select the base directory of the Sylpheed mailfolder you want to import (usually: ~/Mail ).</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Sylpheed-Import\" in your local folder.</p><p>This filter also recreates the status of message, e.g. new or forwarded.</p>"
+msgstr "<p><b>Sylpheed import filtri</b></p><p>Import qilmoqçi bölgan Sylpheed poçta jildining asosiy katalogini tanlang (odatda: ~/Mail ).</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy jildingizdagi «Sylpheed-Import» ostida saqlanadi.</p><p>Uşbu filtr xabar holatini ham qayta yaratadi, masalan, yangi yoki yuborilgan.</p>"
+
+#: mailimporter/filters/filtersylpheed.cpp:48
+#, kde-format
+msgctxt "name of sylpheed application"
+msgid "Sylpheed"
+msgstr "Sylpheed"
+
+#: mailimporter/filters/filtersylpheed.cpp:186
+#, kde-format
+msgctxt "define folder name where we will import sylpheed mails"
+msgid "Sylpheed-Import"
+msgstr "Sylpheed-Import"
+
+#: mailimporter/filters/filterthebat.cpp:29
+#, kde-format
+msgid "Import The Bat! Mails and Folder Structure"
+msgstr "The Bat! xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterthebat.cpp:31
+#, kde-format
+msgid "<p><b>The Bat! import filter</b></p><p>Select the base directory of the 'The Bat!' local mailfolder you want to import.</p><p><b>Note:</b> This filter imports the *.tbb-files from 'The Bat!' local folder, e.g. from POP accounts, and not from IMAP/DIMAP accounts.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"TheBat-Import\" in your local account.</p>"
+msgstr "<p><b>The Bat! import filtri</b></p><p>Import qilmoqçi bölgan «The Bat!» mahalliy poçta jildining asosiy katalogini tanlang.</p><p><b>Eslatma:</b> Uşbu filtr «The Bat!» mahalliy jildidan (masalan, POP hisoblaridan) *.tbb fayllarini import qiladi, IMAP/DIMAP hisoblaridan emas.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar mahalliy hisobingizdagi «TheBat-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterthebat.cpp:204
+#, kde-format
+msgctxt "Define folder where we will import thebat mails"
+msgid "TheBat-Import"
+msgstr "TheBat-Import"
+
+#: mailimporter/filters/filterthunderbird.cpp:26
+#, kde-format
+msgid "Import Thunderbird/Mozilla Local Mails and Folder Structure"
+msgstr "Thunderbird/Mozilla mahalliy xatlari va jild tuzilmasini import qiliş"
+
+#: mailimporter/filters/filterthunderbird.cpp:28
+#, kde-format
+msgid "<p><b>Thunderbird/Mozilla import filter</b></p><p>Select your base Thunderbird/Mozilla mailfolder (usually ~/.thunderbird/*.default/Mail/Local Folders/).</p><p><b>Note:</b> Never choose a Folder which <u>does not</u> contain mbox-files (for example, a maildir): if you do, you will get many new folders.</p><p>Since it is possible to recreate the folder structure, the folders will be stored under: \"Thunderbird-Import\".</p>"
+msgstr "<p><b>Thunderbird/Mozilla import filtri</b></p><p>Asosiy Thunderbird/Mozilla poçta jildingizni tanlang (odatda ~/.thunderbird/*.default/Mail/Local Folders/).</p><p><b>Eslatma:</b> Heç qaçon mbox-fayllarini <u>öz içiga olmaydigan</u> jildni tanlamang (masalan, maildir): aks holda, köplab yangi jildlarga ega bölasiz.</p><p>Jild tuzilmasini qayta yaratiş mumkin bölganliği sababli, jildlar «Thunderbird-Import» ostida saqlanadi.</p>"
+
+#: mailimporter/filters/filterthunderbird.cpp:60
+#, kde-format
+msgctxt "name of thunderbird application"
+msgid "Thunderbird"
+msgstr "Thunderbird"
+
+#: mailimporter/othermailerutil.cpp:18
+#, kde-format
+msgctxt "name of trojira application"
+msgid "Trojita"
+msgstr "Trojita"
+
+#: mailimporter/othermailerutil.cpp:22
+#, kde-format
+msgctxt "name of geary application"
+msgid "Geary"
+msgstr "Geary"
+
+#: mailimporter/othermailerutil.cpp:26
+#, kde-format
+msgctxt "name of nylas application"
+msgid "Nylas"
+msgstr "Nylas"
+
+#: mailimporter/selectthunderbirdprofilewidget.cpp:22
+#, kde-format
+msgctxt "@title:window"
+msgid "Select thunderbird profile"
+msgstr "thunderbird profilini tanlaş"
+
+#: mailimporter/selectthunderbirdprofilewidget.cpp:71
+#, kde-format
+msgid " (default)"
+msgstr " (andoza)"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel1_3)
+#: mailimporter/ui/importmailswidget.ui:27
+#, kde-format
+msgid "From:"
+msgstr "Dan:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel2)
+#: mailimporter/ui/importmailswidget.ui:37
+#, kde-format
+msgid "To:"
+msgstr "Gaça:"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel3)
+#: mailimporter/ui/importmailswidget.ui:47
+#, kde-format
+msgid "Current:"
+msgstr "Joriy:"
+
+#. i18n: ectx: property (text), widget (QLabel, current)
+#. i18n: ectx: property (text), widget (QLabel, to)
+#. i18n: ectx: property (text), widget (QLabel, from)
+#: mailimporter/ui/importmailswidget.ui:73
+#: mailimporter/ui/importmailswidget.ui:89
+#: mailimporter/ui/importmailswidget.ui:115
+#, kde-format
+msgid "..."
+msgstr "Tanlaş"
+
+#. i18n: ectx: property (text), widget (QLabel, textLabel4)
+#: mailimporter/ui/importmailswidget.ui:99
+#, kde-format
+msgid "Total:"
+msgstr "Jami:"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: mailimporter/ui/selectthunderbirdprofilewidget.ui:17
+#, kde-format
+msgid "Select Profile:"
+msgstr "Profilni tanlang:"
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:95
+#, kde-format
+msgid "Error: failed to read temporary file at %1"
+msgstr "Xato: %1 dagi vaqtinçalik faylni öqib bölmadi"
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:125
+#, kde-format
+msgid "<b>Warning:</b> Got a bad message folder, adding to root folder."
+msgstr "<b>Ogohlantiriş:</b> Yaroqsiz xabar jildi olindi, ildiz jildiga qöşilmoqda."
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:170
+#, kde-format
+msgid "<b>Warning:</b> Could not check that the folder already exists. Reason: %1"
+msgstr "<b>Ogohlantiriş:</b> Jild allaqaçon mavjudligini tekşirib bölmadi. Sabab: %1"
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:187
+#, kde-format
+msgid "<b>Error:</b> Could not create folder. Reason: %1"
+msgstr "<b>Xato:</b> Jild yaratib bölmadi. Sabab: %1"
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:215
+#, kde-format
+msgid "<b>Warning:</b> Could not fetch mail in folder %1. Reason: %2 You may have duplicate messages."
+msgstr "<b>Ogohlantiriş:</b> %1 jildidagi xatni olib bölmadi. Sabab: %2 Sizda takroriy xabarlar bölişi mumkin."
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:223
+#, kde-format
+msgid "<b>Warning:</b> Got an invalid message in folder %1."
+msgstr "<b>Ogohlantiriş:</b> %1 jildida yaroqsiz xabar olindi."
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:279
+#, kde-format
+msgid "<b>Error:</b> Could not add message to folder %1. Reason: %2"
+msgstr "<b>Xato:</b> %1 jildiga xabar qöşib bölmadi. Sabab: %2"
+
+#: mailimporterakonadi/filterimporterakonadi.cpp:299
+#, kde-format
+msgid "Unable to retrieve folder for folder path %1."
+msgstr "%1 jild yöli uçun jildni olib bölmadi."

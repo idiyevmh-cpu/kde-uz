@@ -1,0 +1,156 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-systemmonitor._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-07 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: org.kde.plasma-systemmonitor.desktop:2
+msgctxt "Name"
+msgid "System Monitor"
+msgstr "Tizim monitori"
+
+#: org.kde.plasma-systemmonitor.desktop:57
+msgctxt "GenericName"
+msgid "System Monitor"
+msgstr "Tizim monitori"
+
+#: org.kde.plasma-systemmonitor.desktop:111
+msgctxt "Comment"
+msgid "Monitor app and system resource usage"
+msgstr "Ilovalar va tizim resurslaridan foydalanişni kuzatiş"
+
+#: org.kde.plasma-systemmonitor.desktop:159
+msgctxt "Keywords"
+msgid "task;manager;process;cpu;memory;"
+msgstr "vazifalar;menejer;jarayon;protsessor;xotira;ram;cpu;"
+
+#: org.kde.plasma-systemmonitor.desktop:220
+msgctxt "Name"
+msgid "Open Overview Page"
+msgstr "Umumiy köriniş sahifasini oçiş"
+
+#: org.kde.plasma-systemmonitor.desktop:266
+msgctxt "Name"
+msgid "Open History Page"
+msgstr "Tarix sahifasini oçiş"
+
+#: org.kde.plasma-systemmonitor.desktop:312
+msgctxt "Name"
+msgid "Open Processes Page"
+msgstr "Jarayonlar sahifasini oçiş"
+
+#: org.kde.plasma-systemmonitor.desktop:358
+msgctxt "Name"
+msgid "Open Applications Page"
+msgstr "Ilovalar sahifasini oçiş"
+
+#: src/pages/applications.page:12 src/pages/old-overview.page:583
+#: src/pages/overview.page:304
+msgctxt "Title"
+msgid "Applications"
+msgstr "Ilovalar"
+
+#: src/pages/history.page:51
+msgctxt "Title"
+msgid "History"
+msgstr "Tarix"
+
+#: src/pages/history.page:111 src/pages/old-history.page:81
+#: src/pages/old-overview.page:204 src/pages/overview.page:71
+msgctxt "Title"
+msgid "CPU"
+msgstr "Protsessor"
+
+#: src/pages/history.page:203 src/pages/overview.page:136
+msgctxt "Title"
+msgid "GPU"
+msgstr "GPU"
+
+#: src/pages/history.page:267 src/pages/old-history.page:208
+#: src/pages/old-overview.page:6 src/pages/overview.page:189
+msgctxt "Title"
+msgid "Memory"
+msgstr "Xotira"
+
+#: src/pages/history.page:343 src/pages/old-history.page:335
+msgctxt "Title"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: src/pages/old-history.page:34
+msgctxt "Title"
+msgid "History (Old Version)"
+msgstr "Tarix (eski versiya)"
+
+#: src/pages/old-history.page:141 src/pages/old-history.page:268
+#: src/pages/old-history.page:395
+msgctxt "Title"
+msgid "false"
+msgstr "notöğri (false)"
+
+#: src/pages/old-overview.page:71 src/pages/overview.page:6
+msgctxt "Title"
+msgid "Networks"
+msgstr "Tarmoqlar"
+
+#: src/pages/old-overview.page:139
+msgctxt "Title"
+msgid "Disk"
+msgstr "Disk"
+
+#: src/pages/old-overview.page:272
+msgctxt "Title"
+msgid "System"
+msgstr "Tizim"
+
+#: src/pages/old-overview.page:333
+msgctxt "Title"
+msgid "Network Rates"
+msgstr "Tarmoq tezliklari"
+
+#: src/pages/old-overview.page:404
+msgctxt "Title"
+msgid "Overview (Old Version)"
+msgstr "Umumiy köriniş (eski versiya)"
+
+#: src/pages/old-overview.page:487
+msgctxt "Title"
+msgid "Network & System"
+msgstr "Tarmoq va tizim"
+
+#: src/pages/overview.page:254
+msgctxt "Title"
+msgid "Disks"
+msgstr "Disklar"
+
+#: src/pages/overview.page:365
+msgctxt "Title"
+msgid "Swap"
+msgstr "Svop (Swap)"
+
+#: src/pages/overview.page:422
+msgctxt "Title"
+msgid "Overview"
+msgstr "Umumiy köriniş"
+
+#: src/pages/processes.page:12
+msgctxt "Title"
+msgid "Processes"
+msgstr "Jarayonlar"
+
+#: src/plasma-systemmonitor.knsrc:4
+msgctxt "Name"
+msgid "Pages"
+msgstr "Sahifalar"

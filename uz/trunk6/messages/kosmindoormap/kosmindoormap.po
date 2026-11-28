@@ -1,0 +1,2270 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kosmindoormap\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-26 00:45+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/main.cpp:70
+#, kde-format
+msgid "KDE OSM Indoor Map"
+msgstr "KDE OSM Bino içki xaritasi"
+
+#: map-quick/amenitymodel.cpp:89
+#, kde-format
+msgctxt "amenity category"
+msgid "Food & Drinks"
+msgstr "Oziq-ovqat va içimliklar"
+
+#: map-quick/amenitymodel.cpp:91
+#, kde-format
+msgctxt "amenity category"
+msgid "Shops"
+msgstr "Dökonlar"
+
+#: map-quick/amenitymodel.cpp:93
+#, kde-format
+msgctxt "amenity category"
+msgid "Toilets"
+msgstr "Hojatxonalar"
+
+#: map-quick/amenitymodel.cpp:95
+#, kde-format
+msgctxt "amenity category"
+msgid "Healthcare"
+msgstr "Soğliqni saqlaş"
+
+#: map-quick/amenitymodel.cpp:97
+#, kde-format
+msgctxt "amenity category"
+msgid "Amenities"
+msgstr "Qulayliklar"
+
+#: map-quick/amenitymodel.cpp:99
+#, kde-format
+msgctxt "amenity category"
+msgid "Accommodations"
+msgstr "Turar joylar"
+
+#: map-quick/floorlevelchangemodel.cpp:225
+#, kde-format
+msgid "Elevator"
+msgstr "Lift"
+
+#: map-quick/floorlevelchangemodel.cpp:232
+#, kde-format
+msgid "Staircase"
+msgstr "Zina"
+
+#: map-quick/localization_data.cpp:20
+msgctxt "OSM::amenity/shop"
+msgid "Alcohol"
+msgstr "Spirtli içimliklar"
+
+#: map-quick/localization_data.cpp:21
+msgctxt "OSM::shop"
+msgid "Antiques"
+msgstr "Antikvar buyumlar"
+
+#: map-quick/localization_data.cpp:22
+msgctxt "OSM::amenity/shop"
+msgid "Apartment"
+msgstr "Kvartira"
+
+#: map-quick/localization_data.cpp:23
+msgctxt "OSM::tourism"
+msgid "Aquarium"
+msgstr "Akvarium"
+
+#: map-quick/localization_data.cpp:24
+msgctxt "OSM::historic"
+msgid "Archaeological Site"
+msgstr "Arxeologik yodgorlik"
+
+#: map-quick/localization_data.cpp:25
+msgctxt "OSM::shop"
+msgid "Art"
+msgstr "San’at buyumlari"
+
+#: map-quick/localization_data.cpp:26
+msgctxt "OSM::amenity/shop"
+msgid "Arts Center"
+msgstr "San’at markazi"
+
+#: map-quick/localization_data.cpp:27
+msgctxt "OSM::amenity/shop"
+msgid "Artwork"
+msgstr "Bezaklar"
+
+#: map-quick/localization_data.cpp:28
+msgctxt "OSM::amenity/shop"
+msgid "ATM"
+msgstr "Bankomat"
+
+#: map-quick/localization_data.cpp:29
+msgctxt "OSM::amenity/shop"
+msgid "Attraction"
+msgstr "Diqqatga sazovor joy"
+
+#: map-quick/localization_data.cpp:30
+msgctxt "OSM::room"
+msgid "Auditorium"
+msgstr "Auditoriya"
+
+#: map-quick/localization_data.cpp:31
+msgctxt "OSM::shop"
+msgid "Baby Goods"
+msgstr "Bolalar mollari"
+
+#: map-quick/localization_data.cpp:32
+msgctxt "OSM::amenity/shop"
+msgid "Bag"
+msgstr "Sumkalar"
+
+#: map-quick/localization_data.cpp:33
+msgctxt "OSM::amenity"
+msgid "Baggage Claim"
+msgstr "Yuk oliş joyi"
+
+#: map-quick/localization_data.cpp:34
+msgctxt "OSM::amenity/shop"
+msgid "Bakery"
+msgstr "Nonvoyxona"
+
+#: map-quick/localization_data.cpp:35
+msgctxt "OSM::amenity/shop"
+msgid "Bank"
+msgstr "Bank"
+
+#: map-quick/localization_data.cpp:36
+msgctxt "OSM::amenity/shop"
+msgid "Bar"
+msgstr "Bar"
+
+#: map-quick/localization_data.cpp:37
+msgctxt "OSM::amenity/shop"
+msgid "Beauty"
+msgstr "Gözallik saloni"
+
+#: map-quick/localization_data.cpp:38
+msgctxt "OSM::amenity/shop"
+msgid "Bed"
+msgstr "Stol"
+
+#: map-quick/localization_data.cpp:39
+msgctxt "OSM::amenity"
+msgid "Bench"
+msgstr "Örindiq"
+
+#: map-quick/localization_data.cpp:40
+msgctxt "OSM::amenity/shop"
+msgid "Beverages"
+msgstr "Içimliklar"
+
+#: map-quick/localization_data.cpp:41
+msgctxt "OSM::amenity/shop"
+msgid "Bicycle"
+msgstr "Velosiped"
+
+#: map-quick/localization_data.cpp:42
+msgctxt "OSM::amenity/shop"
+msgid "Bicycle Parking"
+msgstr "Velosiped turargohi"
+
+#: map-quick/localization_data.cpp:43
+msgctxt "OSM::amenity/shop"
+msgid "Bicycle Rental"
+msgstr "Velosiped ijarasi"
+
+#: map-quick/localization_data.cpp:44
+msgctxt "OSM::amenity"
+msgid "Bicycle Repair Station"
+msgstr "Velosiped ta’mirlaş şoxobçasi"
+
+#: map-quick/localization_data.cpp:45
+msgctxt "OSM::amenity"
+msgid "Beer Garden"
+msgstr "Pivo boği"
+
+#: map-quick/localization_data.cpp:46
+msgctxt "OSM::amenity/shop"
+msgid "Books"
+msgstr "Kitoblar"
+
+#: map-quick/localization_data.cpp:47
+msgctxt "OSM::amenity/shop"
+msgid "Boutique"
+msgstr "Butik"
+
+#: map-quick/localization_data.cpp:48
+msgctxt "OSM::leisure"
+msgid "Bowling Alley"
+msgstr "Bouling zali"
+
+#: map-quick/localization_data.cpp:49
+msgctxt "OSM::amenity/shop"
+msgid "Bureau de Change"
+msgstr "Valyuta ayirboşlaş"
+
+#: map-quick/localization_data.cpp:50
+msgctxt "OSM::amenity/shop"
+msgid "Butcher"
+msgstr "Qassobxona"
+
+#: map-quick/localization_data.cpp:51
+msgctxt "OSM::amenity/shop"
+msgid "Cafe"
+msgstr "Kafe"
+
+#: map-quick/localization_data.cpp:52
+msgctxt "OSM::amenity/shop"
+msgid "Car"
+msgstr "Avtomobil"
+
+#: map-quick/localization_data.cpp:53
+msgctxt "OSM::amenity/shop"
+msgid "Car Rental"
+msgstr "Avtomobil ijarasi"
+
+#: map-quick/localization_data.cpp:54
+msgctxt "OSM::shop"
+msgid "Car Repair"
+msgstr "Avtota’mir"
+
+#: map-quick/localization_data.cpp:55
+msgctxt "OSM::amenity/shop"
+msgid "Car Sharing"
+msgstr "Karşering"
+
+#: map-quick/localization_data.cpp:56
+msgctxt "OSM::amenity"
+msgid "Car Wash"
+msgstr "Avtoyuviş"
+
+#: map-quick/localization_data.cpp:57
+msgctxt "OSM::historic"
+msgid "Castle"
+msgstr "Qal’a"
+
+#: map-quick/localization_data.cpp:58
+msgctxt "OSM::amenity/shop"
+msgid "Charging Station"
+msgstr "Quvvatlaş şoxobçasi"
+
+#: map-quick/localization_data.cpp:59
+msgctxt "OSM::shop"
+msgid "Charity Shop"
+msgstr "Xayriya dökoni"
+
+#: map-quick/localization_data.cpp:60
+msgctxt "OSM::shop"
+msgid "Cheese"
+msgstr "Pişloq"
+
+#: map-quick/localization_data.cpp:61
+msgctxt "OSM::amenity/shop"
+msgid "Chemist"
+msgstr "Dorixona / Maişiy kimyo"
+
+#: map-quick/localization_data.cpp:62
+msgctxt "OSM::amenity/shop"
+msgid "Chocolate"
+msgstr "Şokolad"
+
+#: map-quick/localization_data.cpp:63
+msgctxt "OSM::amenity/shop"
+msgid "Cinema"
+msgstr "Kinoteatr"
+
+#: map-quick/localization_data.cpp:64
+msgctxt "OSM::historic"
+msgid "Citywall"
+msgstr "Şahar devori"
+
+#: map-quick/localization_data.cpp:65 map-quick/localization_data.cpp:66
+msgctxt "OSM::room"
+msgid "Classroom"
+msgstr "Sinf xonasi"
+
+#: map-quick/localization_data.cpp:67
+msgctxt "OSM::healthcare"
+msgid "Clinic"
+msgstr "Klinika"
+
+#: map-quick/localization_data.cpp:68
+msgctxt "OSM::amenity/shop"
+msgid "Clothes"
+msgstr "Kiyim-keçak"
+
+#: map-quick/localization_data.cpp:69
+msgctxt "OSM::amenity/shop"
+msgid "Coffee"
+msgstr "Qahva"
+
+#: map-quick/localization_data.cpp:70
+msgctxt "OSM::amenity"
+msgid "Community Center"
+msgstr "Jamoat markazi"
+
+#: map-quick/localization_data.cpp:71
+msgctxt "OSM::amenity/shop"
+msgid "Computer"
+msgstr "Kompyuter"
+
+#: map-quick/localization_data.cpp:72
+msgctxt "OSM::room"
+msgid "Computer Lab"
+msgstr "Kompyuter laboratoriyasi"
+
+#: map-quick/localization_data.cpp:73
+msgctxt "OSM::amenity/shop"
+msgid "Confectionery"
+msgstr "Qandolatçilik"
+
+#: map-quick/localization_data.cpp:74
+msgctxt "OSM::room"
+msgid "Conference Room"
+msgstr "Anjuman xonasi"
+
+#: map-quick/localization_data.cpp:75
+msgctxt "OSM::amenity"
+msgid "Conference Center"
+msgstr "Anjumanlar markazi"
+
+#: map-quick/localization_data.cpp:76
+msgctxt "OSM::diplomatic"
+msgid "Consulate"
+msgstr "Konsullik"
+
+#: map-quick/localization_data.cpp:77
+msgctxt "OSM::amenity/shop"
+msgid "Convenience Store"
+msgstr "Oziq-ovqat dökoni"
+
+#: map-quick/localization_data.cpp:78
+msgctxt "OSM::amenity/shop"
+msgid "Copy Shop"
+msgstr "Nusxa köçiriş şoxobçasi"
+
+#: map-quick/localization_data.cpp:79
+msgctxt "OSM::amenity/shop"
+msgid "Cosmetics"
+msgstr "Kosmetika"
+
+#: map-quick/localization_data.cpp:80
+msgctxt "OSM::amenity/shop"
+msgid "Court House"
+msgstr "Sud binosi"
+
+#: map-quick/localization_data.cpp:81 map-quick/localization_data.cpp:82
+msgctxt "OSM::amenity"
+msgid "Coworking Space"
+msgstr "Kovorking maydoni"
+
+#: map-quick/localization_data.cpp:83
+msgctxt "OSM::shop"
+msgid "Art and Craft Supplies"
+msgstr "San’at va hunarmandçilik buyumlari"
+
+#: map-quick/localization_data.cpp:84
+msgctxt "OSM::shop"
+msgid "Curtains"
+msgstr "Pardalar"
+
+#: map-quick/localization_data.cpp:85
+msgctxt "OSM::amenity/shop"
+msgid "Deli"
+msgstr "Delikateslar"
+
+#: map-quick/localization_data.cpp:86
+msgctxt "OSM::healthcare"
+msgid "Dentist"
+msgstr "Stomatolog"
+
+#: map-quick/localization_data.cpp:87
+msgctxt "OSM::amenity/shop"
+msgid "Department Store"
+msgstr "Univermag"
+
+#: map-quick/localization_data.cpp:88 map-quick/localization_data.cpp:89
+msgctxt "OSM::healthcare"
+msgid "Doctor"
+msgstr "Şifokor / Doktor"
+
+#: map-quick/localization_data.cpp:90
+msgctxt "OSM::amenity/shop"
+msgid "Hardware Store"
+msgstr "Xöjalik mollari dökoni"
+
+#: map-quick/localization_data.cpp:91
+msgctxt "OSM::amenity/shop"
+msgid "Drinking Water"
+msgstr "Içimlik suvi"
+
+#: map-quick/localization_data.cpp:92
+msgctxt "OSM::vending"
+msgid "Drinks"
+msgstr "Içimliklar"
+
+#: map-quick/localization_data.cpp:93
+msgctxt "OSM::amenity/shop"
+msgid "Dry Cleaning"
+msgstr "Kimyoviy tozalaş"
+
+#: map-quick/localization_data.cpp:94
+msgctxt "OSM::shop"
+msgid "Electrical"
+msgstr "Elektr jihozlari"
+
+#: map-quick/localization_data.cpp:95
+msgctxt "OSM::amenity/shop"
+msgid "Electronics"
+msgstr "Elektronika"
+
+#: map-quick/localization_data.cpp:96
+msgctxt "OSM::diplomatic"
+msgid "Embassy"
+msgstr "Elçixona"
+
+#: map-quick/localization_data.cpp:97
+msgctxt "OSM::amenity"
+msgid "Events Venue"
+msgstr "Tadbirlar maydoni"
+
+#: map-quick/localization_data.cpp:98
+msgctxt "OSM::amenity"
+msgid "Exhibition Hall"
+msgstr "Körgazma zali"
+
+#: map-quick/localization_data.cpp:99
+msgctxt "OSM::shop"
+msgid "Fabric"
+msgstr "Gazlamalar"
+
+#: map-quick/localization_data.cpp:100
+msgctxt "OSM::amenity/shop"
+msgid "Fashion"
+msgstr "Moda"
+
+#: map-quick/localization_data.cpp:101
+msgctxt "OSM::shop"
+msgid "Fashion Accessories"
+msgstr "Moda aksessuarlari"
+
+#: map-quick/localization_data.cpp:102
+msgctxt "OSM::amenity/shop"
+msgid "Fast Food"
+msgstr "Tez tayyorlanadigan taomlar"
+
+#: map-quick/localization_data.cpp:103
+msgctxt "OSM::amenity/shop"
+msgid "Ferry Terminal"
+msgstr "Parom terminali"
+
+#: map-quick/localization_data.cpp:104
+msgctxt "OSM::amenity"
+msgid "Fire Station"
+msgstr "Öt öçiriş qismi"
+
+#: map-quick/localization_data.cpp:105
+msgctxt "OSM::leisure"
+msgid "Fitness Center"
+msgstr "Fitnes markazi"
+
+#: map-quick/localization_data.cpp:106
+msgctxt "OSM::leisure"
+msgid "Fitness Station"
+msgstr "Fitnes maydonçasi"
+
+#: map-quick/localization_data.cpp:107
+msgctxt "OSM::amenity/shop"
+msgid "Florist"
+msgstr "Gul dökoni"
+
+#: map-quick/localization_data.cpp:108
+msgctxt "OSM::shop"
+msgid "Food"
+msgstr "Oziq-ovqat"
+
+#: map-quick/localization_data.cpp:109
+msgctxt "OSM::amenity/shop"
+msgid "Food Court"
+msgstr "Fud-kort"
+
+#: map-quick/localization_data.cpp:110
+msgctxt "OSM::amenity/shop"
+msgid "Fountain"
+msgstr "Favvora"
+
+#: map-quick/localization_data.cpp:111
+msgctxt "OSM::amenity"
+msgid "Gas Station"
+msgstr "Yoqilği quyiş şoxobçasi"
+
+#: map-quick/localization_data.cpp:112
+msgctxt "OSM::amenity/shop"
+msgid "Furniture"
+msgstr "Mebel"
+
+#: map-quick/localization_data.cpp:113
+msgctxt "OSM::amenity/shop"
+msgid "Gallery"
+msgstr "Galereya"
+
+#: map-quick/localization_data.cpp:114
+msgctxt "OSM::shop"
+msgid "Games"
+msgstr "Öyinlar"
+
+#: map-quick/localization_data.cpp:115
+msgctxt "OSM::amenity/shop"
+msgid "Garden"
+msgstr "Boğ"
+
+#: map-quick/localization_data.cpp:116
+msgctxt "OSM::amenity/shop"
+msgid "Garden Center"
+msgstr "Boğdorçilik markazi"
+
+#: map-quick/localization_data.cpp:117
+msgctxt "OSM::amenity/shop"
+msgid "Gift Shop"
+msgstr "Sovğalar dökoni"
+
+#: map-quick/localization_data.cpp:118
+msgctxt "OSM::leisure"
+msgid "Golf Course"
+msgstr "Golf maydoni"
+
+#: map-quick/localization_data.cpp:119
+msgctxt "OSM::office"
+msgid "Government"
+msgstr "Hukumat"
+
+#: map-quick/localization_data.cpp:120
+msgctxt "OSM::amenity/shop"
+msgid "Greengrocer"
+msgstr "Sabzavot va mevalar"
+
+#: map-quick/localization_data.cpp:121
+msgctxt "OSM::amenity/shop"
+msgid "Guest House"
+msgstr "Mehmon uyi"
+
+#: map-quick/localization_data.cpp:122
+msgctxt "OSM::amenity/shop"
+msgid "Hairdresser"
+msgstr "Sartaroşxona"
+
+#: map-quick/localization_data.cpp:123
+msgctxt "OSM::shop"
+msgid "Hardware"
+msgstr "Apparat taʼminoti"
+
+#: map-quick/localization_data.cpp:124
+msgctxt "OSM::shop"
+msgid "Health Food"
+msgstr "Soğlom ovqatlar"
+
+#: map-quick/localization_data.cpp:125
+msgctxt "OSM::amenity/shop"
+msgid "Hearing Aids"
+msgstr "Eşitiş moslamalari"
+
+#: map-quick/localization_data.cpp:126
+msgctxt "OSM::shop"
+msgid "Hi-fi"
+msgstr "Hi-Fi audio"
+
+#: map-quick/localization_data.cpp:127
+msgctxt "OSM::amenity/shop"
+msgid "Hospital"
+msgstr "Şifoxona"
+
+#: map-quick/localization_data.cpp:128
+msgctxt "OSM::amenity/shop"
+msgid "Hostel"
+msgstr "Xostel"
+
+#: map-quick/localization_data.cpp:129
+msgctxt "OSM::amenity/shop"
+msgid "Hotel"
+msgstr "Mehmonxona"
+
+#: map-quick/localization_data.cpp:130
+msgctxt "OSM::amenity/shop"
+msgid "Houseware"
+msgstr "Uy-rözğor buyumlari"
+
+#: map-quick/localization_data.cpp:131
+msgctxt "OSM::amenity/shop"
+msgid "Ice Cream"
+msgstr "Muzqaymoq"
+
+#: map-quick/localization_data.cpp:132
+msgctxt "OSM::amenity/shop"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: map-quick/localization_data.cpp:133
+msgctxt "OSM::amenity/shop"
+msgid "Interior Decoration"
+msgstr "Interyer bezaklari"
+
+#: map-quick/localization_data.cpp:134
+msgctxt "OSM::amenity/shop"
+msgid "Internet Cafe"
+msgstr "Internet-kafe"
+
+#: map-quick/localization_data.cpp:135
+msgctxt "OSM::amenity/shop"
+msgid "Jewelry"
+msgstr "Zargarlik buyumlari"
+
+#: map-quick/localization_data.cpp:136
+msgctxt "OSM::amenity/shop"
+msgid "Kiosk"
+msgstr "Kiosk"
+
+#: map-quick/localization_data.cpp:137
+msgctxt "OSM::room"
+msgid "Kitchen"
+msgstr "Oşxona"
+
+#: map-quick/localization_data.cpp:138
+msgctxt "OSM::room"
+msgid "Laboratory"
+msgstr "Laboratoriya"
+
+#: map-quick/localization_data.cpp:139
+msgctxt "OSM::amenity/shop"
+msgid "Laundry"
+msgstr "Kir yuviş xonasi"
+
+#: map-quick/localization_data.cpp:140 map-quick/localization_data.cpp:141
+msgctxt "OSM::room"
+msgid "Lecture Hall"
+msgstr "Ma’ruza zali"
+
+#: map-quick/localization_data.cpp:142
+msgctxt "OSM::amenity/shop"
+msgid "Library"
+msgstr "Kutubxona"
+
+#: map-quick/localization_data.cpp:143 map-quick/localization_data.cpp:144
+#: map-quick/localization_data.cpp:149
+msgctxt "OSM::amenity"
+msgid "Locker"
+msgstr "Saqlaş kamerasi"
+
+#: map-quick/localization_data.cpp:145
+msgctxt "OSM::amenity/shop"
+msgid "Locksmith"
+msgstr "Kalit ustasi"
+
+#: map-quick/localization_data.cpp:146 map-quick/localization_data.cpp:147
+#: map-quick/localization_data.cpp:148
+msgctxt "OSM::amenity"
+msgid "Lost & Found"
+msgstr "Yöqolgan va topilganlar"
+
+#: map-quick/localization_data.cpp:150
+msgctxt "OSM::amenity/shop"
+msgid "Mall"
+msgstr "Savdo markazi"
+
+#: map-quick/localization_data.cpp:151
+msgctxt "OSM::amenity"
+msgid "Marketplace"
+msgstr "Bozor"
+
+#: map-quick/localization_data.cpp:152
+msgctxt "OSM::amenity/shop"
+msgid "Medical Supply"
+msgstr "Tibbiy buyumlar"
+
+#: map-quick/localization_data.cpp:153
+msgctxt "OSM::room"
+msgid "Meeting Room"
+msgstr "Majlislar xonasi"
+
+#: map-quick/localization_data.cpp:154
+msgctxt "OSM::historic"
+msgid "Memorial"
+msgstr "Yodgorlik"
+
+#: map-quick/localization_data.cpp:155
+msgctxt "OSM::amenity/shop"
+msgid "Mobile Phone"
+msgstr "Mobil telefon"
+
+#: map-quick/localization_data.cpp:156
+msgctxt "OSM::amenity/shop"
+msgid "Money Transfer"
+msgstr "Pul ötkazmalari"
+
+#: map-quick/localization_data.cpp:157
+msgctxt "OSM::historic"
+msgid "Monument"
+msgstr "Haykal"
+
+#: map-quick/localization_data.cpp:158
+msgctxt "OSM::shop"
+msgid "Motorcycle"
+msgstr "Mototsikllar"
+
+#: map-quick/localization_data.cpp:159
+msgctxt "OSM::amenity/shop"
+msgid "Motorcycle Parking"
+msgstr "Mototsikl turargohi"
+
+#: map-quick/localization_data.cpp:160
+msgctxt "OSM::amenity/shop"
+msgid "Motorcycle Rental"
+msgstr "Mototsikl ijarasi"
+
+#: map-quick/localization_data.cpp:161
+msgctxt "OSM::amenity/shop"
+msgid "Museum"
+msgstr "Muzey"
+
+#: map-quick/localization_data.cpp:162
+msgctxt "OSM::amenity/shop"
+msgid "Music"
+msgstr "Musiqa"
+
+#: map-quick/localization_data.cpp:163
+msgctxt "OSM::amenity/shop"
+msgid "Musical Instruments"
+msgstr "Musiqa asboblari"
+
+#: map-quick/localization_data.cpp:164
+msgctxt "OSM::amenity/shop"
+msgid "Newsagent"
+msgstr "Matbuot dökoni"
+
+#: map-quick/localization_data.cpp:165
+msgctxt "OSM::amenity"
+msgid "Nightclub"
+msgstr "Tungi klub"
+
+#: map-quick/localization_data.cpp:166
+msgctxt "OSM::shop"
+msgid "Nutrition Supplements"
+msgstr "Ozuqaviy qöşimçalar"
+
+#: map-quick/localization_data.cpp:167
+msgctxt "OSM::amenity/shop"
+msgid "Office"
+msgstr "Ofis"
+
+#: map-quick/localization_data.cpp:168
+msgctxt "OSM::amenity/shop"
+msgid "Optician"
+msgstr "Optika"
+
+#: map-quick/localization_data.cpp:169
+msgctxt "OSM::healthcare"
+msgid "Optometrist"
+msgstr "Optometrist"
+
+#: map-quick/localization_data.cpp:170
+msgctxt "OSM::amenity/shop"
+msgid "Outdoor"
+msgstr "Sayr va turizm anjomlari"
+
+#: map-quick/localization_data.cpp:171
+msgctxt "OSM::amenity/shop"
+msgid "Paint"
+msgstr "Çiziş"
+
+#: map-quick/localization_data.cpp:172
+msgctxt "outdoor recreational area"
+msgid "Park"
+msgstr "Boğ (Park)"
+
+#: map-quick/localization_data.cpp:173
+msgctxt "OSM::amenity/shop"
+msgid "Parking"
+msgstr "Avtoturargoh"
+
+#: map-quick/localization_data.cpp:174
+msgctxt "OSM::amenity/shop"
+msgid "Parking Tickets"
+msgstr "Turargoh çiptalari"
+
+#: map-quick/localization_data.cpp:175
+msgctxt "OSM::amenity/shop"
+msgid "Pastry"
+msgstr "Pişiriqlar"
+
+#: map-quick/localization_data.cpp:176
+msgctxt "OSM::amenity/shop"
+msgid "Perfumery"
+msgstr "Atir-upa"
+
+#: map-quick/localization_data.cpp:177
+msgctxt "OSM::amenity/shop"
+msgid "Pet"
+msgstr "Uy hayvonlari dökoni"
+
+#: map-quick/localization_data.cpp:178
+msgctxt "OSM::amenity/shop"
+msgid "Pharmacy"
+msgstr "Dorixona"
+
+#: map-quick/localization_data.cpp:179
+msgctxt "OSM::amenity/shop"
+msgid "Photo"
+msgstr "Photo"
+
+#: map-quick/localization_data.cpp:180
+msgctxt "OSM::healthcare"
+msgid "Physiotherapist"
+msgstr "Fizioterapevt"
+
+#: map-quick/localization_data.cpp:181
+msgctxt "OSM::amenity/shop"
+msgid "Place of Worship"
+msgstr "Ibodatxona"
+
+#: map-quick/localization_data.cpp:182
+msgid "Playground"
+msgstr "Öyin maydonçasi"
+
+#: map-quick/localization_data.cpp:183
+msgctxt "OSM::amenity/shop"
+msgid "Police"
+msgstr "Politsiya"
+
+#: map-quick/localization_data.cpp:184
+msgctxt "OSM::amenity/shop"
+msgid "Post Box"
+msgstr "Poçta qutisi"
+
+#: map-quick/localization_data.cpp:185
+msgctxt "OSM::amenity/shop"
+msgid "Post Office"
+msgstr "Poçta bölimi"
+
+#: map-quick/localization_data.cpp:186
+msgctxt "OSM::shop"
+msgid "Potery"
+msgstr "Kulolçilik"
+
+#: map-quick/localization_data.cpp:187
+msgctxt "OSM::healthcare"
+msgid "Psychotherapist"
+msgstr "Psixoterapevt"
+
+#: map-quick/localization_data.cpp:188
+msgctxt "OSM::amenity/shop"
+msgid "Pub"
+msgstr "Pab"
+
+#: map-quick/localization_data.cpp:189
+msgctxt "OSM::amenity/shop"
+msgid "Public Transport Tickets"
+msgstr "Jamoat transporti çiptalari"
+
+#: map-quick/localization_data.cpp:190 map-quick/localization_data.cpp:227
+msgctxt "OSM::building"
+msgid "Train Station"
+msgstr "Temir yöl vokzali"
+
+#: map-quick/localization_data.cpp:191
+msgctxt "place to welcome guests, e.g. in a hotel"
+msgid "Reception"
+msgstr "Qabulxona"
+
+#: map-quick/localization_data.cpp:192
+msgctxt "OSM::amenity/shop"
+msgid "Recycling"
+msgstr "Qayta işlaş"
+
+#: map-quick/localization_data.cpp:193
+msgctxt "OSM::amenity"
+msgid "Research Institute"
+msgstr "Tadqiqot instituti"
+
+#: map-quick/localization_data.cpp:194
+msgctxt "OSM::amenity/shop"
+msgid "Restaurant"
+msgstr "Restoran"
+
+#: map-quick/localization_data.cpp:195
+msgctxt "OSM::amenity"
+msgid "Sauna"
+msgstr "Sauna"
+
+#: map-quick/localization_data.cpp:196
+msgctxt "OSM::amenity/shop"
+msgid "School"
+msgstr "Maktab"
+
+#: map-quick/localization_data.cpp:197
+msgctxt "OSM::amenity/shop"
+msgid "Kick Scooter Rental"
+msgstr "Samokat ijarasi"
+
+#: map-quick/localization_data.cpp:198
+msgctxt "OSM::amenity/shop"
+msgid "Seafood"
+msgstr "Dengiz mahsulotlari"
+
+#: map-quick/localization_data.cpp:199
+msgctxt "OSM::shop"
+msgid "Second Hand"
+msgstr "Işlatilgan kiyimlar"
+
+#: map-quick/localization_data.cpp:200
+msgctxt "OSM::room"
+msgid "Seminar Room"
+msgstr "Seminar xonasi"
+
+#: map-quick/localization_data.cpp:201
+msgctxt "OSM::shop"
+msgid "Shoe Repair"
+msgstr "Poyabzal ta’mirlaş"
+
+#: map-quick/localization_data.cpp:202
+msgctxt "OSM::shop"
+msgid "Shoes"
+msgstr "Poyabzallar"
+
+#: map-quick/localization_data.cpp:203
+msgctxt "OSM::amenity/shop"
+msgid "Shop"
+msgstr "Dökon"
+
+#: map-quick/localization_data.cpp:204
+msgctxt "OSM::amenity"
+msgid "Shower"
+msgstr "Duş"
+
+#: map-quick/localization_data.cpp:205
+msgctxt "OSM::amenity/shop"
+msgid "Social Facility"
+msgstr "Ijtimoiy muassasa"
+
+#: map-quick/localization_data.cpp:206
+msgctxt "OSM::amenity/shop"
+msgid "Souvenirs"
+msgstr "Suvenirlar"
+
+#: map-quick/localization_data.cpp:207
+msgctxt "OSM::amenity/shop"
+msgid "Sports"
+msgstr "Sport öyinlari"
+
+#: map-quick/localization_data.cpp:208
+msgctxt "OSM::amenity"
+msgid "Sports Center"
+msgstr "Sport markazi"
+
+#: map-quick/localization_data.cpp:209
+msgctxt "OSM::amenity"
+msgid "Sports Hall"
+msgstr "Sport zali"
+
+#: map-quick/localization_data.cpp:210
+msgctxt "OSM::amenity/shop"
+msgid "Stationery"
+msgstr "Kanselyariya mollari"
+
+#: map-quick/localization_data.cpp:211
+msgctxt "OSM::amenity/shop"
+msgid "Supermarket"
+msgstr "Supermarket"
+
+#: map-quick/localization_data.cpp:212
+msgctxt "OSM::vending"
+msgid "Sweets"
+msgstr "Şirinliklar"
+
+#: map-quick/localization_data.cpp:213
+msgctxt "OSM::amenity/shop"
+msgid "Tailor"
+msgstr "Tikuvçi"
+
+#: map-quick/localization_data.cpp:214
+msgctxt "OSM::amenity/shop"
+msgid "Tattoo"
+msgstr "Tatu saloni"
+
+#: map-quick/localization_data.cpp:215
+msgctxt "OSM::amenity/shop"
+msgid "Taxi"
+msgstr "Taksi"
+
+#: map-quick/localization_data.cpp:216
+msgctxt "OSM::amenity/shop"
+msgid "Tea"
+msgstr "Çoy"
+
+#: map-quick/localization_data.cpp:217
+msgctxt "OSM::shop"
+msgid "Telecommunication"
+msgstr "Telekommunikatsiya"
+
+#: map-quick/localization_data.cpp:218
+msgctxt "OSM::room"
+msgid "Terrace"
+msgstr "Terrasa"
+
+#: map-quick/localization_data.cpp:219
+msgctxt "OSM::amenity/shop"
+msgid "Theatre"
+msgstr "Teatr"
+
+#: map-quick/localization_data.cpp:220
+msgctxt "OSM::tourism"
+msgid "Theme Park"
+msgstr "Istirohat boği"
+
+#: map-quick/localization_data.cpp:221
+msgctxt "OSM::amenity/shop"
+msgid "Tickets"
+msgstr "Çiptalar"
+
+#: map-quick/localization_data.cpp:222
+msgctxt "OSM::amenity/shop"
+msgid "Tobacco"
+msgstr "Tamaki"
+
+#: map-quick/localization_data.cpp:223 map-quick/localization_data.cpp:224
+msgctxt "OSM::amenity/shop"
+msgid "Toilets"
+msgstr "Hojatxona"
+
+#: map-quick/localization_data.cpp:225
+msgctxt "OSM::amenity/shop"
+msgid "Town Hall"
+msgstr "Şahar hokimiyati"
+
+#: map-quick/localization_data.cpp:226
+msgctxt "OSM::amenity/shop"
+msgid "Toys"
+msgstr "Köngiloçar vositalar"
+
+#: map-quick/localization_data.cpp:228 map-quick/localization_data.cpp:229
+msgctxt "OSM::amenity/shop"
+msgid "Travel Agency"
+msgstr "Sayyohlik agentligi"
+
+#: map-quick/localization_data.cpp:230
+msgctxt "OSM::amenity/shop"
+msgid "University"
+msgstr "Universitet"
+
+#: map-quick/localization_data.cpp:231
+msgctxt "OSM::amenity/shop"
+msgid "Variety Store"
+msgstr "Aralaş mollar dökoni"
+
+#: map-quick/localization_data.cpp:232
+msgctxt "OSM::amenity"
+msgid "Vending Machine"
+msgstr "Savdo avtomati"
+
+#: map-quick/localization_data.cpp:233
+msgctxt "OSM::amenity"
+msgid "Veterinary"
+msgstr "Veterinariya"
+
+#: map-quick/localization_data.cpp:234
+msgctxt "OSM::amenity/shop"
+msgid "Video Games"
+msgstr "Videoöyinlar"
+
+#: map-quick/localization_data.cpp:235
+msgctxt "OSM::tourism"
+msgid "Viewpoint"
+msgstr "Manzara maydonçasi"
+
+#: map-quick/localization_data.cpp:236 map-quick/localization_data.cpp:237
+#: map-quick/localization_data.cpp:238
+msgctxt "OSM::amenity/shop"
+msgid "Waiting Area"
+msgstr "Kutiş zali"
+
+#: map-quick/localization_data.cpp:239
+msgctxt "OSM::amenity"
+msgid "Waste Basket"
+msgstr "Çiqindi qutisi"
+
+#: map-quick/localization_data.cpp:240
+msgctxt "OSM::shop"
+msgid "Watches"
+msgstr "Soatlar"
+
+#: map-quick/localization_data.cpp:241
+msgctxt "OSM::vending"
+msgid "Water"
+msgstr "Suv"
+
+#: map-quick/localization_data.cpp:242
+msgctxt "OSM::amenity/shop"
+msgid "Wine"
+msgstr "Şarob"
+
+#: map-quick/localization_data.cpp:243
+msgctxt "OSM::tourism"
+msgid "Zoo"
+msgstr "Hayvonot boği"
+
+#: map-quick/localization_data.cpp:249
+msgctxt "OSM::cuisine"
+msgid "African"
+msgstr "Afrika oşxonasi"
+
+#: map-quick/localization_data.cpp:250
+msgctxt "OSM::cuisine"
+msgid "American"
+msgstr "Amerika oşxonasi"
+
+#: map-quick/localization_data.cpp:251
+msgctxt "OSM::cuisine"
+msgid "Arab"
+msgstr "Arab oşxonasi"
+
+#: map-quick/localization_data.cpp:252
+msgctxt "OSM::cuisine"
+msgid "Argentinian"
+msgstr "Argentina oşxonasi"
+
+#: map-quick/localization_data.cpp:253
+msgctxt "OSM::cuisine"
+msgid "Asian"
+msgstr "Osiyo oşxonasi"
+
+#: map-quick/localization_data.cpp:254
+msgctxt "OSM::cuisine"
+msgid "Austrian"
+msgstr "Avstriya oşxonasi"
+
+#: map-quick/localization_data.cpp:255
+msgctxt "OSM::cuisine"
+msgid "Bagel"
+msgstr "Beygl"
+
+#: map-quick/localization_data.cpp:256
+msgctxt "OSM::cuisine"
+msgid "Balkan"
+msgstr "Bolqon oşxonasi"
+
+#: map-quick/localization_data.cpp:257 map-quick/localization_data.cpp:258
+#: map-quick/localization_data.cpp:260
+msgctxt "OSM::cuisine"
+msgid "Barbecue"
+msgstr "Barbekyu"
+
+#: map-quick/localization_data.cpp:259
+msgctxt "OSM::cuisine"
+msgid "Bavarian"
+msgstr "Bavariya oşxonasi"
+
+#: map-quick/localization_data.cpp:261
+msgctxt "OSM::cuisine"
+msgid "Beef Bowl"
+msgstr "Gyu-don (mol göştli kosa)"
+
+#: map-quick/localization_data.cpp:262
+msgctxt "OSM::cuisine"
+msgid "Bolivian"
+msgstr "Boliviya oşxonasi"
+
+#: map-quick/localization_data.cpp:263
+msgctxt "OSM::cuisine"
+msgid "Brazilian"
+msgstr "Braziliya oşxonasi"
+
+#: map-quick/localization_data.cpp:264
+msgctxt "OSM::cuisine"
+msgid "Breakfast"
+msgstr "Nonuşta"
+
+#: map-quick/localization_data.cpp:265
+msgctxt "OSM::cuisine"
+msgid "British"
+msgstr "Britaniya oşxonasi"
+
+#: map-quick/localization_data.cpp:266
+msgctxt "OSM::cuisine"
+msgid "Brunch"
+msgstr "Branç"
+
+#: map-quick/localization_data.cpp:267
+msgctxt "OSM::cuisine"
+msgid "Bubble Tea"
+msgstr "Babl-ti"
+
+#: map-quick/localization_data.cpp:268
+msgctxt "OSM::cuisine"
+msgid "Buffet"
+msgstr "Şved stoli"
+
+#: map-quick/localization_data.cpp:269
+msgctxt "OSM::cuisine"
+msgid "Burger"
+msgstr "Burger"
+
+#: map-quick/localization_data.cpp:270
+msgctxt "OSM::cuisine"
+msgid "Cake"
+msgstr "Tort"
+
+#: map-quick/localization_data.cpp:271
+msgctxt "OSM::cuisine"
+msgid "Caribbean"
+msgstr "Karib oşxonasi"
+
+#: map-quick/localization_data.cpp:272
+msgctxt "OSM::cuisine"
+msgid "Chicken"
+msgstr "Tovuq taomlari"
+
+#: map-quick/localization_data.cpp:273
+msgctxt "OSM::cuisine"
+msgid "Chinese"
+msgstr "Xitoy"
+
+#: map-quick/localization_data.cpp:274
+msgctxt "OSM::cuisine"
+msgid "Coffee"
+msgstr "Qahva"
+
+#: map-quick/localization_data.cpp:275
+msgctxt "OSM::cuisine"
+msgid "Coffee Shop"
+msgstr "Qahvaxona"
+
+#: map-quick/localization_data.cpp:276
+msgctxt "OSM::cuisine"
+msgid "Cookies"
+msgstr "Kuki-fayllar"
+
+#: map-quick/localization_data.cpp:277
+msgctxt "OSM::cuisine"
+msgid "Crêpe"
+msgstr "Blinçik (Krep)"
+
+#: map-quick/localization_data.cpp:278
+msgctxt "OSM::cuisine"
+msgid "Curry"
+msgstr "Karri"
+
+#: map-quick/localization_data.cpp:279
+msgctxt "OSM::cuisine"
+msgid "Czech"
+msgstr "Çexça"
+
+#: map-quick/localization_data.cpp:280
+msgctxt "OSM::cuisine"
+msgid "Dessert"
+msgstr "Desert"
+
+#: map-quick/localization_data.cpp:281
+msgctxt "OSM::cuisine"
+msgid "Donut"
+msgstr "Ponçik"
+
+#: map-quick/localization_data.cpp:282 map-quick/localization_data.cpp:283
+msgctxt "OSM::cuisine"
+msgid "Dumplings"
+msgstr "Çuçvara"
+
+#: map-quick/localization_data.cpp:284
+msgctxt "OSM::cuisine"
+msgid "Ethiopian"
+msgstr "Efiopiya oşxonasi"
+
+#: map-quick/localization_data.cpp:285
+msgctxt "OSM::cuisine"
+msgid "Falafel"
+msgstr "Falafel"
+
+#: map-quick/localization_data.cpp:286
+msgctxt "OSM::cuisine"
+msgid "Fast Food"
+msgstr "Tez tayyorlanadigan taomlar"
+
+#: map-quick/localization_data.cpp:287
+msgctxt "OSM::cuisine"
+msgid "Filipino"
+msgstr "Filippin oşxonasi"
+
+#: map-quick/localization_data.cpp:288
+msgctxt "OSM::cuisine"
+msgid "Fish"
+msgstr "Baliq taomlari"
+
+#: map-quick/localization_data.cpp:289
+msgctxt "OSM::cuisine"
+msgid "Fish & Chips"
+msgstr "Baliq va kartofel fri"
+
+#: map-quick/localization_data.cpp:290
+msgctxt "OSM::cuisine"
+msgid "French"
+msgstr "Fransuzça"
+
+#: map-quick/localization_data.cpp:291
+msgctxt "OSM::cuisine"
+msgid "Fries"
+msgstr "Kartofel fri"
+
+#: map-quick/localization_data.cpp:292
+msgctxt "OSM::cuisine"
+msgid "Georigan"
+msgstr "Gruzin oşxonasi"
+
+#: map-quick/localization_data.cpp:293
+msgctxt "OSM::cuisine"
+msgid "German"
+msgstr "Nemisça"
+
+#: map-quick/localization_data.cpp:294
+msgctxt "OSM::cuisine"
+msgid "Greek"
+msgstr "Yunon yozuvi"
+
+#: map-quick/localization_data.cpp:295
+msgctxt "OSM::cuisine"
+msgid "Grill"
+msgstr "Gril"
+
+#: map-quick/localization_data.cpp:296
+msgctxt "OSM::cuisine"
+msgid "Gyros"
+msgstr "Giros"
+
+#: map-quick/localization_data.cpp:297
+msgctxt "OSM::cuisine"
+msgid "Hawaiian"
+msgstr "Gavayi"
+
+#: map-quick/localization_data.cpp:298 map-quick/localization_data.cpp:299
+msgctxt "OSM::cuisine"
+msgid "Hot Dog"
+msgstr "Xot-dog"
+
+#: map-quick/localization_data.cpp:300
+msgctxt "OSM::cuisine"
+msgid "Ice Cream"
+msgstr "Muzqaymoq"
+
+#: map-quick/localization_data.cpp:301
+msgctxt "OSM::cuisine"
+msgid "Indian"
+msgstr "Hind okeani"
+
+#: map-quick/localization_data.cpp:302
+msgctxt "OSM::cuisine"
+msgid "Indonesian"
+msgstr "Indonezça"
+
+#: map-quick/localization_data.cpp:303
+msgctxt "OSM::cuisine"
+msgid "International"
+msgstr "Xalqaro"
+
+#: map-quick/localization_data.cpp:304
+msgctxt "OSM::cuisine"
+msgid "Irish"
+msgstr "Irlandça"
+
+#: map-quick/localization_data.cpp:305
+msgctxt "OSM::cuisine"
+msgid "Italian"
+msgstr "Italyança"
+
+#: map-quick/localization_data.cpp:306 map-quick/localization_data.cpp:327
+msgctxt "OSM::cuisine"
+msgid "Pizza"
+msgstr "Pitsa"
+
+#: map-quick/localization_data.cpp:307
+msgctxt "OSM::cuisine"
+msgid "Japanese"
+msgstr "Yaponça"
+
+#: map-quick/localization_data.cpp:308
+msgctxt "OSM::cuisine"
+msgid "Juice"
+msgstr "Şarbat"
+
+#: map-quick/localization_data.cpp:309
+msgctxt "OSM::cuisine"
+msgid "Kebab"
+msgstr "Kabob"
+
+#: map-quick/localization_data.cpp:310
+msgctxt "OSM::cuisine"
+msgid "Korean"
+msgstr "Koreysça"
+
+#: map-quick/localization_data.cpp:311
+msgctxt "OSM::cuisine"
+msgid "Lebanese"
+msgstr "Livan oşxonasi"
+
+#: map-quick/localization_data.cpp:312
+msgctxt "OSM::cuisine"
+msgid "Local"
+msgstr "Mahalliy"
+
+#: map-quick/localization_data.cpp:313
+msgctxt "OSM::cuisine"
+msgid "Malaysian"
+msgstr "Malayziya oşxonasi"
+
+#: map-quick/localization_data.cpp:314
+msgctxt "OSM::cuisine"
+msgid "Meat"
+msgstr "Göşt taomlari"
+
+#: map-quick/localization_data.cpp:315
+msgctxt "OSM::cuisine"
+msgid "Mediterranean"
+msgstr "Örta yer dengizi oşxonasi"
+
+#: map-quick/localization_data.cpp:316
+msgctxt "OSM::cuisine"
+msgid "Mexican"
+msgstr "Meksika oşxonasi"
+
+#: map-quick/localization_data.cpp:317
+msgctxt "OSM::cuisine"
+msgid "Moroccan"
+msgstr "Marokaş oşxonasi"
+
+#: map-quick/localization_data.cpp:318
+msgctxt "OSM::cuisine"
+msgid "Nepalese"
+msgstr "Nepal oşxonasi"
+
+#: map-quick/localization_data.cpp:319 map-quick/localization_data.cpp:320
+msgctxt "OSM::cuisine"
+msgid "Noodle"
+msgstr "Uğra"
+
+#: map-quick/localization_data.cpp:321
+msgctxt "OSM::cuisine"
+msgid "Pakistani"
+msgstr "Pokiston oşxonasi"
+
+#: map-quick/localization_data.cpp:322
+msgctxt "OSM::cuisine"
+msgid "Pancake"
+msgstr "Quymoq"
+
+#: map-quick/localization_data.cpp:323
+msgctxt "OSM::cuisine"
+msgid "Pasta"
+msgstr "Pasta"
+
+#: map-quick/localization_data.cpp:324
+msgctxt "OSM::cuisine"
+msgid "Pastry"
+msgstr "Pişiriqlar"
+
+#: map-quick/localization_data.cpp:325
+msgctxt "OSM::cuisine"
+msgid "Persian"
+msgstr "Fors"
+
+#: map-quick/localization_data.cpp:326
+msgctxt "OSM::cuisine"
+msgid "Peruvian"
+msgstr "Peru oşxonasi"
+
+#: map-quick/localization_data.cpp:328
+msgctxt "OSM::cuisine"
+msgid "Poke"
+msgstr "Poke"
+
+#: map-quick/localization_data.cpp:329
+msgctxt "OSM::cuisine"
+msgid "Polish"
+msgstr "Polşaça"
+
+#: map-quick/localization_data.cpp:330
+msgctxt "OSM::cuisine"
+msgid "Portuguese"
+msgstr "Portugalça"
+
+#: map-quick/localization_data.cpp:331
+msgctxt "OSM::cuisine"
+msgid "Pretzel"
+msgstr "Pretsel"
+
+#: map-quick/localization_data.cpp:332
+msgctxt "OSM::cuisine"
+msgid "Ramen"
+msgstr "Ramen"
+
+#: map-quick/localization_data.cpp:333
+msgctxt "OSM::cuisine"
+msgid "Regional"
+msgstr "Mahalliy oşxona"
+
+#: map-quick/localization_data.cpp:334
+msgctxt "OSM::cuisine"
+msgid "Russian"
+msgstr "Rusça"
+
+#: map-quick/localization_data.cpp:335
+msgctxt "OSM::cuisine"
+msgid "Salad"
+msgstr "Salat"
+
+#: map-quick/localization_data.cpp:336
+msgctxt "OSM::cuisine"
+msgid "Sandwich"
+msgstr "Sendviç"
+
+#: map-quick/localization_data.cpp:337
+msgctxt "OSM::cuisine"
+msgid "Sausage"
+msgstr "Kolbasa / Sosiska"
+
+#: map-quick/localization_data.cpp:338
+msgctxt "OSM::cuisine"
+msgid "Seafood"
+msgstr "Dengiz mahsulotlari"
+
+#: map-quick/localization_data.cpp:339
+msgctxt "OSM::cuisine"
+msgid "Shawarma"
+msgstr "Şaurma"
+
+#: map-quick/localization_data.cpp:340
+msgctxt "OSM::cuisine"
+msgid "Soup"
+msgstr "Şörva"
+
+#: map-quick/localization_data.cpp:341
+msgctxt "OSM::cuisine"
+msgid "Spanish"
+msgstr "Ispança"
+
+#: map-quick/localization_data.cpp:342 map-quick/localization_data.cpp:343
+msgctxt "OSM::cuisine"
+msgid "Steak"
+msgstr "Steyk"
+
+#: map-quick/localization_data.cpp:344
+msgctxt "OSM::cuisine"
+msgid "Sushi"
+msgstr "Suşi"
+
+#: map-quick/localization_data.cpp:345
+msgctxt "OSM::cuisine"
+msgid "Syrian"
+msgstr "Suriya oşxonasi"
+
+#: map-quick/localization_data.cpp:346
+msgctxt "OSM::cuisine"
+msgid "Tacos"
+msgstr "Takos"
+
+#: map-quick/localization_data.cpp:347
+msgctxt "OSM::cuisine"
+msgid "Taiwanese"
+msgstr "Tayvan oşxonasi"
+
+#: map-quick/localization_data.cpp:348
+msgctxt "OSM::cuisine"
+msgid "Tapas"
+msgstr "Tapas"
+
+#: map-quick/localization_data.cpp:349
+msgctxt "OSM::cuisine"
+msgid "Tea"
+msgstr "Çoy"
+
+#: map-quick/localization_data.cpp:350
+msgctxt "OSM::cuisine"
+msgid "Teahouse"
+msgstr "Çoyxona"
+
+#: map-quick/localization_data.cpp:351
+msgctxt "OSM::cuisine"
+msgid "Tex-Mex"
+msgstr "Teks-Meks"
+
+#: map-quick/localization_data.cpp:352
+msgctxt "OSM::cuisine"
+msgid "Thai"
+msgstr "Tay"
+
+#: map-quick/localization_data.cpp:353
+msgctxt "OSM::cuisine"
+msgid "Turkish"
+msgstr "Turkça"
+
+#: map-quick/localization_data.cpp:354
+msgctxt "OSM::cuisine"
+msgid "Vegetarian"
+msgstr "Vegetarian"
+
+#: map-quick/localization_data.cpp:355
+msgctxt "OSM::cuisine"
+msgid "Vietnamese"
+msgstr "Vyetnamça"
+
+#: map-quick/localization_data.cpp:356
+msgctxt "OSM::cuisine"
+msgid "Waffles"
+msgstr "Vafli"
+
+#: map-quick/localization_data.cpp:357
+msgctxt "OSM::cuisine"
+msgid "Chicken Wings"
+msgstr "Tovuq qanotçalari"
+
+#: map-quick/localization_data.cpp:363
+msgctxt "OSM::gender_segregation"
+msgid "female"
+msgstr "ayollar"
+
+#: map-quick/localization_data.cpp:364
+msgctxt "OSM::gender_segregation"
+msgid "male"
+msgstr "erkaklar"
+
+#: map-quick/localization_data.cpp:365
+msgctxt "OSM::gender_segregation"
+msgid "unisex"
+msgstr "umumiy"
+
+#: map-quick/osmelementinformationmodel.cpp:27
+#, kde-format
+msgid "%1m"
+msgstr "%1d"
+
+#: map-quick/osmelementinformationmodel.cpp:30
+#: map-quick/osmelementinformationmodel.cpp:32
+#, kde-format
+msgid "%1km"
+msgstr "%1 km"
+
+#: map-quick/osmelementinformationmodel.cpp:148
+#, kde-format
+msgid "Wikipedia"
+msgstr "Vikipediya"
+
+#: map-quick/osmelementinformationmodel.cpp:540
+#, kde-format
+msgid "Opening Hours"
+msgstr "Iş vaqti"
+
+#: map-quick/osmelementinformationmodel.cpp:541
+#, kde-format
+msgid "Contact"
+msgstr "Aloqa"
+
+#: map-quick/osmelementinformationmodel.cpp:542
+#, kde-format
+msgid "Payment"
+msgstr "Tölov"
+
+#: map-quick/osmelementinformationmodel.cpp:543
+#, kde-format
+msgid "Toilets"
+msgstr "Hojatxonalar"
+
+#: map-quick/osmelementinformationmodel.cpp:544
+#, kde-format
+msgid "Accessibility"
+msgstr "Maxsus imkoniyatlar"
+
+#: map-quick/osmelementinformationmodel.cpp:545
+#, kde-format
+msgid "Parking"
+msgstr "Avtoturargoh"
+
+#: map-quick/osmelementinformationmodel.cpp:546
+#, kde-format
+msgid "Operator"
+msgstr "Operator"
+
+#: map-quick/osmelementinformationmodel.cpp:594
+#, kde-format
+msgid "Formerly"
+msgstr "Avvalgi nomi"
+
+#: map-quick/osmelementinformationmodel.cpp:595
+#, kde-format
+msgid "Description"
+msgstr "Tavsif"
+
+#: map-quick/osmelementinformationmodel.cpp:596
+#, kde-format
+msgid "Routes"
+msgstr "Yönalişlar"
+
+#: map-quick/osmelementinformationmodel.cpp:597
+#, kde-format
+msgid "Cuisine"
+msgstr "Oşxona"
+
+#: map-quick/osmelementinformationmodel.cpp:598
+#, kde-format
+msgid "Diet"
+msgstr "Parhez"
+
+#: map-quick/osmelementinformationmodel.cpp:599
+#, kde-format
+msgid "Takeaway"
+msgstr "Olib ketiş"
+
+#: map-quick/osmelementinformationmodel.cpp:600
+#, kde-format
+msgctxt "electrical power socket"
+msgid "Socket"
+msgstr "Soket"
+
+#: map-quick/osmelementinformationmodel.cpp:602
+#, kde-format
+msgid "Available vehicles"
+msgstr "Mavjud transport vositalari"
+
+#: map-quick/osmelementinformationmodel.cpp:603
+#, kde-format
+msgid "Fee"
+msgstr "Tölov"
+
+#: map-quick/osmelementinformationmodel.cpp:604
+#, kde-format
+msgid "Authentication"
+msgstr "Autentifikatsiya"
+
+#: map-quick/osmelementinformationmodel.cpp:605
+#, kde-format
+msgid "Bicycle parking"
+msgstr "Velosiped turargohi"
+
+#: map-quick/osmelementinformationmodel.cpp:606
+#, kde-format
+msgid "Capacity"
+msgstr "Siğim"
+
+#: map-quick/osmelementinformationmodel.cpp:607
+#, kde-format
+msgid "Disabled parking spaces"
+msgstr "Nogironlar uçun turargoh joylari"
+
+#: map-quick/osmelementinformationmodel.cpp:608
+#, kde-format
+msgid "Women parking spaces"
+msgstr "Ayollar uçun turargoh joylari"
+
+#: map-quick/osmelementinformationmodel.cpp:609
+#, kde-format
+msgid "Parent parking spaces"
+msgstr "Ota-onalar uçun turargoh joylari"
+
+#: map-quick/osmelementinformationmodel.cpp:610
+#, kde-format
+msgid "Parking spaces for charging"
+msgstr "Quvvatlaş uçun turargoh joylari"
+
+#: map-quick/osmelementinformationmodel.cpp:611
+#, kde-format
+msgid "Maximum stay"
+msgstr "Maksimal qoliş vaqti"
+
+#: map-quick/osmelementinformationmodel.cpp:612
+#, kde-format
+msgid "Diaper changing table"
+msgstr "Taglik almaştiriş stoli"
+
+#: map-quick/osmelementinformationmodel.cpp:613
+#, kde-format
+msgid "Gender"
+msgstr "Jinsi"
+
+#: map-quick/osmelementinformationmodel.cpp:615
+#, kde-format
+msgid "Address"
+msgstr "Manzil"
+
+#: map-quick/osmelementinformationmodel.cpp:616
+#, kde-format
+msgid "Phone"
+msgstr "Telefon"
+
+#: map-quick/osmelementinformationmodel.cpp:617
+#, kde-format
+msgid "Email"
+msgstr "Elektron poçta"
+
+#: map-quick/osmelementinformationmodel.cpp:618
+#, kde-format
+msgid "Website"
+msgstr "Veb-sayt"
+
+#: map-quick/osmelementinformationmodel.cpp:619
+#, kde-format
+msgid "Cash"
+msgstr "Naqd pul"
+
+#: map-quick/osmelementinformationmodel.cpp:620
+#, kde-format
+msgid "Digital"
+msgstr "Raqamli"
+
+#: map-quick/osmelementinformationmodel.cpp:621
+#, kde-format
+msgid "Debit cards"
+msgstr "Debet kartalar"
+
+#: map-quick/osmelementinformationmodel.cpp:622
+#, kde-format
+msgid "Credit cards"
+msgstr "Kredit kartalar"
+
+#: map-quick/osmelementinformationmodel.cpp:623
+#, kde-format
+msgid "Stored value cards"
+msgstr "Oldindan tölov kartalari"
+
+#: map-quick/osmelementinformationmodel.cpp:624
+#, kde-format
+msgid "Wheelchair access"
+msgstr "Nogironlar aravaçasi kirişi"
+
+#: map-quick/osmelementinformationmodel.cpp:625
+#, kde-format
+msgid "Wheelchair lift"
+msgstr "Nogironlar aravaçasi lifti"
+
+#: map-quick/osmelementinformationmodel.cpp:626
+#, kde-format
+msgid "Central key"
+msgstr "Markaziy kalit"
+
+#: map-quick/osmelementinformationmodel.cpp:627
+#, kde-format
+msgid "Speech output"
+msgstr "Ovozli çiqiş"
+
+#: map-quick/osmelementinformationmodel.cpp:628
+#, kde-format
+msgid "Tactile writing"
+msgstr "Brayl / relyef yozuvi"
+
+#: map-quick/osmelementinformationmodel.cpp:630
+#, kde-format
+msgctxt "transport network"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: map-quick/osmelementinformationmodel.cpp:632
+#, kde-format
+msgctxt "remaining travel range of a battery powered vehicle"
+msgid "Remaining range"
+msgstr "Qolgan masofa"
+
+#: map-quick/osmelementinformationmodel.cpp:702
+#, kde-format
+msgctxt "local name (transliterated name)"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: map-quick/osmelementinformationmodel.cpp:802
+#, kde-format
+msgid "only %1"
+msgstr "faqat %1"
+
+#: map-quick/osmelementinformationmodel.cpp:804
+#, kde-format
+msgid "no %1"
+msgstr "%1 yöq"
+
+#: map-quick/osmelementinformationmodel.cpp:829
+#, kde-format
+msgctxt "electrical current/Ampere value"
+msgid "%1 A"
+msgstr "%1 A"
+
+#: map-quick/osmelementinformationmodel.cpp:837
+#, kde-format
+msgctxt "electrical power/kilowatt value"
+msgid "%1 kW"
+msgstr "%1 kVt"
+
+#: map-quick/osmelementinformationmodel.cpp:868
+#, kde-format
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: map-quick/osmelementinformationmodel.cpp:927
+#: map-quick/osmelementinformationmodel.cpp:1122
+#, kde-format
+msgid "yes"
+msgstr "ha"
+
+#: map-quick/osmelementinformationmodel.cpp:930
+#, kde-format
+msgctxt "payment option"
+msgid "coins only"
+msgstr "faqat tangalar"
+
+#: map-quick/osmelementinformationmodel.cpp:933
+#, kde-format
+msgctxt "payment option"
+msgid "notes only"
+msgstr "faqat qoğoz pullar"
+
+#: map-quick/osmelementinformationmodel.cpp:935
+#: map-quick/osmelementinformationmodel.cpp:986
+#: map-quick/osmelementinformationmodel.cpp:1125
+#, kde-format
+msgid "no"
+msgstr "yöq"
+
+#: map-quick/osmelementinformationmodel_data.cpp:19
+msgctxt "OSM::diet_type"
+msgid "gluten free"
+msgstr "glyutensiz"
+
+#: map-quick/osmelementinformationmodel_data.cpp:20
+msgctxt "OSM::diet_type"
+msgid "halal"
+msgstr "halol"
+
+#: map-quick/osmelementinformationmodel_data.cpp:21
+msgctxt "OSM::diet_type"
+msgid "kosher"
+msgstr "koşer"
+
+#: map-quick/osmelementinformationmodel_data.cpp:22
+msgctxt "OSM::diet_type"
+msgid "lactose free"
+msgstr "laktozasiz"
+
+#: map-quick/osmelementinformationmodel_data.cpp:23
+msgctxt "OSM::diet_type"
+msgid "vegan"
+msgstr "vegan"
+
+#: map-quick/osmelementinformationmodel_data.cpp:24
+msgctxt "OSM::diet_type"
+msgid "vegetarian"
+msgstr "vegetarian"
+
+#: map-quick/osmelementinformationmodel_data.cpp:52
+msgctxt "OSM::payment_method"
+msgid "American Express"
+msgstr "American Express"
+
+#: map-quick/osmelementinformationmodel_data.cpp:53
+msgctxt "OSM::payment_method"
+msgid "Apple Pay"
+msgstr "Apple Pay"
+
+#: map-quick/osmelementinformationmodel_data.cpp:54
+msgctxt "OSM::payment_method"
+msgid "Diners Club"
+msgstr "Diners Club"
+
+#: map-quick/osmelementinformationmodel_data.cpp:55
+msgctxt "OSM::payment_method"
+msgid "Discover Card"
+msgstr "Discover Card"
+
+#: map-quick/osmelementinformationmodel_data.cpp:56
+msgctxt "OSM::payment_method"
+msgid "Girocard"
+msgstr "Girocard"
+
+#: map-quick/osmelementinformationmodel_data.cpp:57
+msgctxt "OSM::payment_method"
+msgid "Google Pay"
+msgstr "Google Pay"
+
+#: map-quick/osmelementinformationmodel_data.cpp:58
+msgctxt "OSM::payment_method"
+msgid "JCB"
+msgstr "JCB"
+
+#: map-quick/osmelementinformationmodel_data.cpp:59
+msgctxt "OSM::payment_method"
+msgid "Maestro"
+msgstr "Maestro"
+
+#: map-quick/osmelementinformationmodel_data.cpp:60
+msgctxt "OSM::payment_method"
+msgid "Mastercard"
+msgstr "Mastercard"
+
+#: map-quick/osmelementinformationmodel_data.cpp:61
+msgctxt "OSM::payment_method"
+msgid "UnionPay"
+msgstr "UnionPay"
+
+#: map-quick/osmelementinformationmodel_data.cpp:62
+#: map-quick/osmelementinformationmodel_data.cpp:64
+msgctxt "OSM::payment_method"
+msgid "V Pay"
+msgstr "V Pay"
+
+#: map-quick/osmelementinformationmodel_data.cpp:63
+msgctxt "OSM::payment_method"
+msgid "Visa"
+msgstr "Visa"
+
+#: map-quick/osmelementinformationmodel_data.cpp:69
+msgctxt "OSM::wheelchair_access"
+msgid "limited"
+msgstr "çeklangan"
+
+#: map-quick/osmelementinformationmodel_data.cpp:70
+msgctxt "OSM::wheelchair_access"
+msgid "no"
+msgstr "yöq"
+
+#: map-quick/osmelementinformationmodel_data.cpp:71
+msgctxt "OSM::wheelchair_access"
+msgid "yes"
+msgstr "ha"
+
+#: map-quick/osmelementinformationmodel_data.cpp:80
+msgctxt "OSM::charging_station_socket"
+msgid "Chademo"
+msgstr "CHAdeMO"
+
+#: map-quick/osmelementinformationmodel_data.cpp:81
+msgctxt "OSM::charging_station_socket"
+msgid "Schuko"
+msgstr "Schuko"
+
+#: map-quick/osmelementinformationmodel_data.cpp:82
+msgctxt "OSM::charging_station_socket"
+msgid "Tesla"
+msgstr "Tesla"
+
+#: map-quick/osmelementinformationmodel_data.cpp:83
+msgctxt "OSM::charging_station_socket"
+msgid "Tesla Supercharger"
+msgstr "Tesla Supercharger"
+
+#: map-quick/osmelementinformationmodel_data.cpp:84
+msgctxt "OSM::charging_station_socket"
+msgid "Tesla Supercharger CCS"
+msgstr "Tesla Supercharger CCS"
+
+#: map-quick/osmelementinformationmodel_data.cpp:85
+msgctxt "OSM::charging_station_socket"
+msgid "Type 2"
+msgstr "2-tur (Type 2)"
+
+#: map-quick/osmelementinformationmodel_data.cpp:86
+msgctxt "OSM::charging_station_socket"
+msgid "Type 2 cable"
+msgstr "2-tur kabel"
+
+#: map-quick/osmelementinformationmodel_data.cpp:87
+msgctxt "OSM::charging_station_socket"
+msgid "Type 2 CCS"
+msgstr "2-tur CCS"
+
+#: map-quick/osmelementinformationmodel_data.cpp:88
+msgctxt "OSM::charging_station_socket"
+msgid "Type E"
+msgstr "E-tur (Type E)"
+
+#: map-quick/osmelementinformationmodel_data.cpp:97
+msgctxt "OSM::charging_station_authentication"
+msgid "app"
+msgstr "ilova"
+
+#: map-quick/osmelementinformationmodel_data.cpp:98
+msgctxt "OSM::charging_station_authentication"
+msgid "membership card"
+msgstr "a’zolik kartasi"
+
+#: map-quick/osmelementinformationmodel_data.cpp:99
+msgctxt "OSM::charging_station_authentication"
+msgid "NFC"
+msgstr "NFC"
+
+#: map-quick/osmelementinformationmodel_data.cpp:100
+msgctxt "OSM::charging_station_authentication"
+msgid "none"
+msgstr "yöq"
+
+#: map-quick/osmelementinformationmodel_data.cpp:101
+msgctxt "OSM::charging_station_authentication"
+msgid "phone call"
+msgstr "telefon qönğiroği"
+
+#: map-quick/osmelementinformationmodel_data.cpp:102
+msgctxt "OSM::charging_station_authentication"
+msgid "SMS"
+msgstr "SMS"
+
+#: map-quick/osmelementinformationmodel_data.cpp:109
+msgctxt "OSM::bicycle_parking"
+msgid "anchors"
+msgstr "langarlar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:110
+msgctxt "OSM::bicycle_parking"
+msgid "bollard"
+msgstr "ustunlar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:111
+msgctxt "OSM::bicycle_parking"
+msgid "building"
+msgstr "bino"
+
+#: map-quick/osmelementinformationmodel_data.cpp:112
+msgctxt "OSM::bicycle_parking"
+msgid "ground slots"
+msgstr "yerdagi uyalar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:113
+msgctxt "OSM::bicycle_parking"
+msgid "lockers"
+msgstr "qulflanadigan şkaflar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:114
+msgctxt "OSM::bicycle_parking"
+msgid "racks"
+msgstr "tayoqçali tirgaklar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:115
+msgctxt "OSM::bicycle_parking"
+msgid "shed"
+msgstr "yopiq ayvon"
+
+#: map-quick/osmelementinformationmodel_data.cpp:116
+msgctxt "OSM::bicycle_parking"
+msgid "stands"
+msgstr "tirgaklar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:117
+msgctxt "OSM::bicycle_parking"
+msgid "wall loops"
+msgstr "devor halqalari"
+
+#: map-quick/osmelementinformationmodel_data.cpp:118
+msgctxt "OSM::bicycle_parking"
+msgid "wide stands"
+msgstr "keng tirgaklar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:125
+#, kde-format
+msgctxt "available rental vehicles"
+msgid "%1 bike"
+msgid_plural "%1 bikes"
+msgstr[0] "%1 ta velosiped"
+msgstr[1] "%1 ta velosiped"
+
+#: map-quick/osmelementinformationmodel_data.cpp:126
+#, kde-format
+msgctxt "available rental vehicles"
+msgid "%1 pedelec"
+msgid_plural "%1 pedelecs"
+msgstr[0] "%1 ta elektrovelosiped"
+msgstr[1] "%1 ta elektrovelosiped"
+
+#: map-quick/osmelementinformationmodel_data.cpp:127
+#, kde-format
+msgctxt "available rental vehicles"
+msgid "%1 kick scooter"
+msgid_plural "%1 kick scooters"
+msgstr[0] "%1 ta samokat"
+msgstr[1] "%1 ta samokat"
+
+#: map-quick/osmelementinformationmodel_data.cpp:128
+#, kde-format
+msgctxt "available rental vehicles"
+msgid "%1 moped"
+msgid_plural "%1 mopeds"
+msgstr[0] "%1 ta moped"
+msgstr[1] "%1 ta moped"
+
+#: map-quick/osmelementinformationmodel_data.cpp:129
+#, kde-format
+msgctxt "available rental vehicles"
+msgid "%1 car"
+msgid_plural "%1 cars"
+msgstr[0] "%1 ta avtomobil"
+msgstr[1] "%1 ta avtomobil"
+
+#: map-quick/osmelementinformationmodel_data.cpp:137
+msgctxt "tactile writing"
+msgid "braille"
+msgstr "Brayl yozuvi"
+
+#: map-quick/osmelementinformationmodel_data.cpp:138
+msgctxt "tactile writing"
+msgid "embossed printed letters"
+msgstr "börtma bosma harflar"
+
+#: map-quick/osmelementinformationmodel_data.cpp:139
+msgctxt "tactile writing"
+msgid "engraved printed letters"
+msgstr "öyma bosma harflar"
+
+#: map-quick/platformutil.cpp:15
+#, kde-format
+msgctxt "mode of transport"
+msgid "Railway"
+msgstr "Temir yöl"
+
+#: map-quick/platformutil.cpp:16
+#, kde-format
+msgctxt "mode of transport"
+msgid "Light Rail"
+msgstr "Yengil relsli transport"
+
+#: map-quick/platformutil.cpp:17
+#, kde-format
+msgctxt "mode of transport"
+msgid "Subway"
+msgstr "Metro"
+
+#: map-quick/platformutil.cpp:18
+#, kde-format
+msgctxt "mode of transport"
+msgid "Tram"
+msgstr "Tramvay"
+
+#: map-quick/platformutil.cpp:19
+#, kde-format
+msgctxt "mode of transport"
+msgid "Monorail"
+msgstr "Monorels"
+
+#: map-quick/platformutil.cpp:20
+#, kde-format
+msgctxt "mode of transport"
+msgid "Bus"
+msgstr "Şina (Bus)"
+
+#: map-quick/roommodel.cpp:129
+#, kde-format
+msgid "Ground floor"
+msgstr "1-qavat"
+
+#: map-quick/roommodel.cpp:131
+#, kde-format
+msgid "Floor %1"
+msgstr "%1-qavat"

@@ -1,0 +1,615 @@
+# translation of desktop_kdevelop.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevelop._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-13 01:07+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: app/kdevelop.notifyrc:4
+msgctxt "Comment"
+msgid "KDevelop"
+msgstr "KDevelop"
+
+#: app/kdevelop.notifyrc:58
+msgctxt "Name"
+msgid "Debugger"
+msgstr "Sozlagiç (Debugger)"
+
+#: app/kdevelop.notifyrc:106
+msgctxt "Name"
+msgid "Breakpoint Hit"
+msgstr "Töxtatiş nuqtasiga yetildi"
+
+#: app/kdevelop.notifyrc:149
+msgctxt "Comment"
+msgid "A Breakpoint has been hit by the debugger"
+msgstr "Sozlagiç töxtatiş nuqtasiga yetib keldi"
+
+#: app/kdevelop.notifyrc:196
+msgctxt "Name"
+msgid "Breakpoint Error"
+msgstr "Töxtatiş nuqtasi xatosi"
+
+#: app/kdevelop.notifyrc:228
+msgctxt "Comment"
+msgid "An error was reported by the debugger"
+msgstr "Sozlagiç tomonidan xatolik haqida xabar berildi"
+
+#: app/kdevelop.notifyrc:264
+msgctxt "Name"
+msgid "Watchpoint Hit"
+msgstr "Kuzatuvi nuqtasiga yetildi"
+
+#: app/kdevelop.notifyrc:307
+msgctxt "Comment"
+msgid "A Watchpoint has been hit by the debugger"
+msgstr "Sozlagiç kuzatuv nuqtasiga yetib keldi"
+
+#: app/org.kde.kdevelop.desktop:10 app/org.kde.kdevelop_kdev4.desktop:7
+msgctxt "Name"
+msgid "KDevelop"
+msgstr "KDevelop"
+
+#: app/org.kde.kdevelop.desktop:45 app/org.kde.kdevelop_kdev4.desktop:42
+#: plugins/bazaar/org.kde.kdevelop_bzr.desktop:40
+#: plugins/git/org.kde.kdevelop_git.desktop:40
+#: plugins/subversion/org.kde.kdevelop_svn.desktop:40
+msgctxt "GenericName"
+msgid "Integrated Development Environment"
+msgstr "Integrallaşgan işlab çiqiş muhiti"
+
+#: app/org.kde.kdevelop.desktop:94
+msgctxt "Name"
+msgid "Open a Session"
+msgstr "Seansni oçiş"
+
+#: app/org.kde.kdevelop_ps.desktop:7
+msgctxt "Name"
+msgid "KDevelop (Pick Session)"
+msgstr "KDevelop (Seansni tanlaş)"
+
+#: app/org.kde.kdevelop_ps.desktop:41
+msgctxt "GenericName"
+msgid "Integrated Development Environment (Pick Session to start with)"
+msgstr "Integrallaşgan işlab çiqiş muhiti (boşlaş uçun seansni tanlang)"
+
+#: app_templates/c/CMake/cmake_plainc/cmake_plainc.kdevtemplate:3
+msgctxt "Name"
+msgid "CMake C"
+msgstr "CMake C"
+
+#: app_templates/c/CMake/cmake_plainc/cmake_plainc.kdevtemplate:36
+msgctxt "Comment"
+msgid "Simple CMake-based C application"
+msgstr "CMake asosidagi oddiy C ilovasi"
+
+#: app_templates/c/meson/meson_plainc/meson_plainc.kdevtemplate:3
+msgctxt "Name"
+msgid "Meson C"
+msgstr "Meson C"
+
+#: app_templates/c/meson/meson_plainc/meson_plainc.kdevtemplate:34
+msgctxt "Comment"
+msgid "Simple Meson-based C application"
+msgstr "Meson asosidagi oddiy C ilovasi"
+
+#: app_templates/cpp/CMake/cmake_kdevplugin/cmake_kdevplugin.kdevtemplate:3
+msgctxt "Name"
+msgid "Simple KDevelop Plugin"
+msgstr "Oddiy KDevelop plagini"
+
+#: app_templates/cpp/CMake/cmake_kdevplugin/cmake_kdevplugin.kdevtemplate:37
+msgctxt "Comment"
+msgid "Generate a general KDevelop plugin, using CMake and C++"
+msgstr "CMake va C++ yordamida umumiy KDevelop plaginini yaratiş"
+
+#: app_templates/cpp/CMake/cmake_plaincpp/cmake_plaincpp.kdevtemplate:3
+msgctxt "Name"
+msgid "CMake C++"
+msgstr "CMake C++"
+
+#: app_templates/cpp/CMake/cmake_plaincpp/cmake_plaincpp.kdevtemplate:43
+msgctxt "Comment"
+msgid "Simple CMake-based C++ application"
+msgstr "CMake asosidagi oddiy C++ ilovasi"
+
+#: app_templates/cpp/CMake/cmake_qt6quick_app/cmake_qt6quick_app.kdevtemplate:2
+msgctxt "Name"
+msgid "CMake Qt6 Quick Application"
+msgstr "CMake Qt6 Quick ilovasi"
+
+#: app_templates/cpp/CMake/cmake_qt6quick_app/cmake_qt6quick_app.kdevtemplate:30
+msgctxt "Comment"
+msgid "Generate a CMake & Qt6 Quick based application (crossplatform compatible)"
+msgstr "CMake va Qt6 Quick asosidagi ilovani yaratiş (kross-platforma mos)"
+
+#: app_templates/cpp/CMake/cmake_qt6widgetsapp/cmake_qt6widgetsapp.kdevtemplate:2
+msgctxt "Name"
+msgid "CMake Qt6 Widgets Application"
+msgstr "CMake Qt6 Widgets ilovasi"
+
+#: app_templates/cpp/CMake/cmake_qt6widgetsapp/cmake_qt6widgetsapp.kdevtemplate:29
+msgctxt "Comment"
+msgid "Generate a CMake & Qt6 Widgets based application (crossplatform compatible)"
+msgstr "CMake va Qt6 Widgets asosidagi ilovani yaratiş (kross-platforma mos)"
+
+#: app_templates/cpp/meson/meson_plaincpp/meson_plaincpp.kdevtemplate:3
+msgctxt "Name"
+msgid "Meson C++"
+msgstr "Meson C++"
+
+#: app_templates/cpp/meson/meson_plaincpp/meson_plaincpp.kdevtemplate:34
+msgctxt "Comment"
+msgid "Simple Meson-based C++ application"
+msgstr "Meson asosidagi oddiy C++ ilovasi"
+
+#: app_templates/cpp/QMake/qmake_qt5guiapp/qmake_qt5guiapp.kdevtemplate:2
+msgctxt "Name"
+msgid "QMake Qt5 QWidgets GUI Application"
+msgstr "QMake Qt5 QWidgets GUI ilovasi"
+
+#: app_templates/cpp/QMake/qmake_qt5guiapp/qmake_qt5guiapp.kdevtemplate:34
+msgctxt "Comment"
+msgid "Generate a QMake/Qt5 based GUI application (crossplatform compatible)"
+msgstr "QMake/Qt5 asosidagi GUI ilovasini yaratiş (kross-platforma mos)"
+
+#: app_templates/cpp/QMake/qt5-qml2/qt5-qml2.kdevtemplate:3
+msgctxt "Name"
+msgid "QtQuick 2 Application"
+msgstr "QtQuick 2 ilovasi"
+
+#: app_templates/cpp/QMake/qt5-qml2/qt5-qml2.kdevtemplate:37
+msgctxt "Comment"
+msgid "A Qt5 and QML2 basic application using QMake"
+msgstr "QMake yordamidagi asosiy Qt5 va QML2 ilovasi"
+
+#: app_templates/empty/empty.kdevtemplate:2
+msgctxt "Name"
+msgid "Empty"
+msgstr "Böş"
+
+#: app_templates/empty/empty.kdevtemplate:40
+msgctxt "Comment"
+msgid "A project to fill with your ideas"
+msgstr "Ğoyalaringiz bilan töldiriladigan loyiha"
+
+#: app_templates/kdevelop/file_template_template/kdevelop_file_template_template.kdevtemplate:2
+msgctxt "Name"
+msgid "KDevelop File Template"
+msgstr "KDevelop fayl andozasi"
+
+#: app_templates/kdevelop/file_template_template/kdevelop_file_template_template.kdevtemplate:34
+msgctxt "Comment"
+msgid "Setup for KDevelop File Template which is packaged using CMake"
+msgstr "CMake yordamida paketlanadigan KDevelop fayl andozasi uçun sozlama"
+
+#: file_templates/classes/c_gobject/c_gobject.desktop:2
+msgctxt "Name"
+msgid "GObject"
+msgstr "GObject"
+
+#: file_templates/classes/c_gobject/c_gobject.desktop:42
+msgctxt "Comment"
+msgid "A simple GObject subclass"
+msgstr "Oddiy GObject quyi sinfi"
+
+#: file_templates/classes/c_gobject/c_gobject.desktop:81
+#: file_templates/classes/c_gobject_private/c_gobject_private.desktop:79
+#: file_templates/classes/c_gobject_properties/c_gobject_properties.desktop:79
+msgctxt "Language"
+msgid "C"
+msgstr "C"
+
+#: file_templates/classes/c_gobject/c_gobject.desktop:130
+#: file_templates/classes/c_gobject_private/c_gobject_private.desktop:128
+#: file_templates/classes/c_gobject_properties/c_gobject_properties.desktop:128
+#: file_templates/classes/cpp_basic/cpp_basic.desktop:132
+#: file_templates/classes/qabstractitemmodel_pimpl/qabstractitemmodel_pimpl.desktop:121
+#: file_templates/classes/qobject_pimpl/qobject_pimpl.desktop:120
+#: file_templates/testing/cpp_qtestlib/cpp_qtestlib.desktop:130
+#: file_templates/testing/cpp_qtestlib_kdevelop/cpp_qtestlib_kdevelop.desktop:129
+msgctxt "Name"
+msgid "Header"
+msgstr "Sarlavha"
+
+#: file_templates/classes/c_gobject/c_gobject.desktop:175
+#: file_templates/classes/c_gobject_private/c_gobject_private.desktop:173
+#: file_templates/classes/c_gobject_properties/c_gobject_properties.desktop:173
+#: file_templates/classes/cpp_basic/cpp_basic.desktop:177
+#: file_templates/classes/private_pointer/private_pointer.desktop:213
+#: file_templates/classes/qabstractitemmodel_pimpl/qabstractitemmodel_pimpl.desktop:208
+#: file_templates/classes/qabstractitemmodel/qabstractitemmodel.desktop:162
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:204
+#: file_templates/classes/qdialog/qdialog.desktop:162
+#: file_templates/classes/qobject_pimpl/qobject_pimpl.desktop:207
+#: file_templates/classes/qobject/qobject.desktop:173
+#: file_templates/classes/qt_interface/qt_interface.desktop:161
+#: file_templates/classes/qt_shared/qt_shared.desktop:170
+#: file_templates/classes/qt_widget/qt_widget.desktop:171
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:203
+#: file_templates/testing/cpp_cpputest/cpp_cpputest.desktop:119
+#: file_templates/testing/cpp_gtest/cpp_gtest.desktop:119
+#: file_templates/testing/cpp_qtestlib/cpp_qtestlib.desktop:175
+#: file_templates/testing/cpp_qtestlib_kdevelop/cpp_qtestlib_kdevelop.desktop:174
+#: file_templates/testing/php_phpunit/php_phpunit.desktop:127
+#: file_templates/testing/python_pyunit/python_pyunit.desktop:131
+#: plugins/docker/dockerfile-template/dockerfile-template.desktop:112
+#: plugins/flatpak/flatpak-template/flatpak-builder-manifest.desktop:111
+msgctxt "Name"
+msgid "Implementation"
+msgstr "Amalga oşiriş"
+
+#: file_templates/classes/c_gobject_private/c_gobject_private.desktop:2
+msgctxt "Name"
+msgid "GObject with private pointer"
+msgstr "Xususiy körsatkiçli GObject"
+
+#: file_templates/classes/c_gobject_private/c_gobject_private.desktop:40
+msgctxt "Comment"
+msgid "A GObject subclass with a private pointer"
+msgstr "Xususiy körsatkiçga ega GObject quyi sinfi"
+
+#: file_templates/classes/c_gobject_properties/c_gobject_properties.desktop:2
+msgctxt "Name"
+msgid "GObject with properties"
+msgstr "Xossali GObject"
+
+#: file_templates/classes/c_gobject_properties/c_gobject_properties.desktop:40
+msgctxt "Comment"
+msgid "A GObject subclass with a private pointer and properties"
+msgstr "Xususiy körsatkiç va xossalarga ega GObject quyi sinfi"
+
+#: file_templates/classes/cpp_basic/cpp_basic.desktop:2
+#: file_templates/classes/python_basic/python_basic.desktop:2
+msgctxt "Name"
+msgid "Basic"
+msgstr "Asosiy"
+
+#: file_templates/classes/cpp_basic/cpp_basic.desktop:44
+msgctxt "Comment"
+msgid "Basic C++ Class"
+msgstr "Asosiy C++ sinfi"
+
+#: file_templates/classes/cpp_basic/cpp_basic.desktop:83
+#: file_templates/classes/private_pointer/private_pointer.desktop:79
+#: file_templates/classes/qabstractitemmodel_pimpl/qabstractitemmodel_pimpl.desktop:70
+#: file_templates/classes/qabstractitemmodel/qabstractitemmodel.desktop:69
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:69
+#: file_templates/classes/qdialog/qdialog.desktop:69
+#: file_templates/classes/qobject_pimpl/qobject_pimpl.desktop:70
+#: file_templates/classes/qobject/qobject.desktop:81
+#: file_templates/classes/qt_interface/qt_interface.desktop:69
+#: file_templates/classes/qt_shared/qt_shared.desktop:79
+#: file_templates/classes/qt_widget/qt_widget.desktop:79
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:69
+#: file_templates/other/qt_qrc_file/qt_qrc_file.desktop:59
+#: file_templates/testing/cpp_cpputest/cpp_cpputest.desktop:70
+#: file_templates/testing/cpp_gtest/cpp_gtest.desktop:70
+#: file_templates/testing/cpp_qtestlib/cpp_qtestlib.desktop:80
+#: file_templates/testing/cpp_qtestlib_kdevelop/cpp_qtestlib_kdevelop.desktop:79
+msgctxt "Language"
+msgid "C++"
+msgstr "C++"
+
+#: file_templates/classes/private_pointer/private_pointer.desktop:2
+msgctxt "Name"
+msgid "Private Pointer"
+msgstr "Xususiy körsatkiç"
+
+#: file_templates/classes/private_pointer/private_pointer.desktop:40
+msgctxt "Comment"
+msgid "C++ Class with a private D-pointer"
+msgstr "Xususiy D-körsatkiçga ega C++ sinfi"
+
+#: file_templates/classes/private_pointer/private_pointer.desktop:129
+#: file_templates/classes/qabstractitemmodel/qabstractitemmodel.desktop:120
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:120
+#: file_templates/classes/qdialog/qdialog.desktop:120
+#: file_templates/classes/qobject/qobject.desktop:131
+#: file_templates/classes/qt_interface/qt_interface.desktop:119
+#: file_templates/classes/qt_shared/qt_shared.desktop:128
+#: file_templates/classes/qt_widget/qt_widget.desktop:129
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:119
+msgctxt "Name"
+msgid "Public Header"
+msgstr "Ommaviy sarlavha fayli"
+
+#: file_templates/classes/private_pointer/private_pointer.desktop:171
+#: file_templates/classes/qabstractitemmodel_pimpl/qabstractitemmodel_pimpl.desktop:166
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:162
+#: file_templates/classes/qobject_pimpl/qobject_pimpl.desktop:165
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:161
+msgctxt "Name"
+msgid "Private Header"
+msgstr "Xususiy sarlavha fayli"
+
+#: file_templates/classes/python_basic/python_basic.desktop:44
+msgctxt "Comment"
+msgid "Basic Python Class"
+msgstr "Asosiy Python sinfi"
+
+#: file_templates/classes/python_basic/python_basic.desktop:83
+#: file_templates/testing/python_pyunit/python_pyunit.desktop:82
+msgctxt "Language"
+msgid "Python"
+msgstr "Python"
+
+#: file_templates/classes/python_basic/python_basic.desktop:132
+msgctxt "Name"
+msgid "Definition"
+msgstr "Taʼrif"
+
+#: file_templates/classes/qabstractitemmodel_pimpl/qabstractitemmodel_pimpl.desktop:2
+msgctxt "Name"
+msgid "QAbstractItemModel pimpl subclass"
+msgstr "QAbstractItemModel pimpl quyi sinfi"
+
+#: file_templates/classes/qabstractitemmodel_pimpl/qabstractitemmodel_pimpl.desktop:36
+msgctxt "Comment"
+msgid "QAbstractItemModel subclass with private implementation"
+msgstr "Xususiy amalga oşirişga ega QAbstractItemModel quyi sinfi"
+
+#: file_templates/classes/qabstractitemmodel/qabstractitemmodel.desktop:2
+msgctxt "Name"
+msgid "QAbstractItemModel subclass"
+msgstr "QAbstractItemModel quyi sinfi"
+
+#: file_templates/classes/qabstractitemmodel/qabstractitemmodel.desktop:35
+msgctxt "Comment"
+msgid "QAbstractItemModel subclass with properties"
+msgstr "Xossalarga ega QAbstractItemModel quyi sinfi"
+
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:2
+msgctxt "Name"
+msgid "Dialog (pimpl) with a UI File"
+msgstr "UI faylli muloqot oynasi (pimpl)"
+
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:35
+msgctxt "Comment"
+msgid "QDialog subclass with a separate Qt Designer file and private implementation"
+msgstr "Alohida Qt Designer fayli va xususiy amalga oşirişga ega QDialog quyi sinfi"
+
+#: file_templates/classes/qdialog_pimpl/qdialog_pimpl.desktop:249
+#: file_templates/classes/qdialog/qdialog.desktop:207
+#: file_templates/classes/qt_widget/qt_widget.desktop:216
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:248
+msgctxt "Name"
+msgid "User Interface"
+msgstr "Foydalanuvçi interfeysi"
+
+#: file_templates/classes/qdialog/qdialog.desktop:2
+msgctxt "Name"
+msgid "Dialog with a UI File"
+msgstr "UI faylli muloqot oynasi"
+
+#: file_templates/classes/qdialog/qdialog.desktop:35
+msgctxt "Comment"
+msgid "QDialog subclass with a separate Qt Designer file"
+msgstr "Alohida Qt Designer fayliga ega QDialog quyi sinfi"
+
+#: file_templates/classes/qobject_pimpl/qobject_pimpl.desktop:2
+msgctxt "Name"
+msgid "QObject pimpl subclass"
+msgstr "QObject pimpl quyi sinfi"
+
+#: file_templates/classes/qobject_pimpl/qobject_pimpl.desktop:36
+msgctxt "Comment"
+msgid "QObject subclass with private implementation"
+msgstr "Xususiy amalga oşirişga ega QObject quyi sinfi"
+
+#: file_templates/classes/qobject/qobject.desktop:2
+msgctxt "Name"
+msgid "QObject subclass"
+msgstr "QObject quyi sinfi"
+
+#: file_templates/classes/qobject/qobject.desktop:41
+msgctxt "Comment"
+msgid "QObject subclass with properties"
+msgstr "Xossalarga ega QObject quyi sinfi"
+
+#: file_templates/classes/qt_interface/qt_interface.desktop:2
+msgctxt "Name"
+msgid "QObject interface class"
+msgstr "QObject interfeys sinfi"
+
+#: file_templates/classes/qt_interface/qt_interface.desktop:35
+msgctxt "Comment"
+msgid "QObject interface class with properties"
+msgstr "Xossalarga ega QObject interfeys sinfi"
+
+#: file_templates/classes/qt_shared/qt_shared.desktop:2
+msgctxt "Name"
+msgid "Implicitly shared class"
+msgstr "Yaşirin umumiy sinf"
+
+#: file_templates/classes/qt_shared/qt_shared.desktop:40
+msgctxt "Comment"
+msgid "Class with a private QSharedData member"
+msgstr "Xususiy QSharedData aʼzosiga ega sinf"
+
+#: file_templates/classes/qt_widget/qt_widget.desktop:2
+msgctxt "Name"
+msgid "Widget with a UI File"
+msgstr "UI faylli vidjet"
+
+#: file_templates/classes/qt_widget/qt_widget.desktop:40
+msgctxt "Comment"
+msgid "QWidget subclass with a separate Qt Designer file"
+msgstr "Alohida Qt Designer fayliga ega QWidget quyi sinfi"
+
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:2
+msgctxt "Name"
+msgid "Widget (pimpl) with a UI File"
+msgstr "UI faylli vidjet (pimpl)"
+
+#: file_templates/classes/qwidget_pimpl/qwidget_pimpl.desktop:35
+msgctxt "Comment"
+msgid "QWidget subclass with a separate Qt Designer file and private implementation"
+msgstr "Alohida Qt Designer fayli va xususiy amalga oşirişga ega QWidget quyi sinfi"
+
+#: file_templates/other/cmake_module/cmake_module.desktop:2
+msgctxt "Name"
+msgid "CMake Module with pkg-config"
+msgstr "pkg-config bilan CMake moduli"
+
+#: file_templates/other/cmake_module/cmake_module.desktop:40
+msgctxt "Comment"
+msgid "CMake module for finding a library using pkg-config"
+msgstr "pkg-config yordamida kutubxonani topiş uçun CMake moduli"
+
+#: file_templates/other/cmake_module/cmake_module.desktop:79
+msgctxt "Language"
+msgid "CMake"
+msgstr "CMake"
+
+#: file_templates/other/cmake_module/cmake_module.desktop:128
+msgctxt "Name"
+msgid "Module"
+msgstr "Modul"
+
+#: file_templates/other/qt_qrc_file/qt_qrc_file.desktop:2
+#: file_templates/other/qt_qrc_file/qt_qrc_file.desktop:109
+msgctxt "Name"
+msgid "Qt Resource Collection File"
+msgstr "Qt resurslar töplami fayli"
+
+#: file_templates/other/qt_qrc_file/qt_qrc_file.desktop:30
+msgctxt "Comment"
+msgid "A simple version with one prefix and one file."
+msgstr "Bitta prefiks va bitta fayldan iborat oddiy versiya."
+
+#: file_templates/testing/cpp_cpputest/cpp_cpputest.desktop:2
+msgctxt "Name"
+msgid "CppUTest"
+msgstr "CppUTest"
+
+#: file_templates/testing/cpp_cpputest/cpp_cpputest.desktop:36
+msgctxt "Comment"
+msgid "A unit test using the CppUTest library"
+msgstr "CppUTest kutubxonasidan foydalanuvçi birlik testi"
+
+#: file_templates/testing/cpp_gtest/cpp_gtest.desktop:2
+msgctxt "Name"
+msgid "Google Test"
+msgstr "Google Test"
+
+#: file_templates/testing/cpp_gtest/cpp_gtest.desktop:36
+msgctxt "Comment"
+msgid "A unit test using the Google Test library"
+msgstr "Google Test kutubxonasidan foydalanuvçi birlik testi"
+
+#: file_templates/testing/cpp_qtestlib/cpp_qtestlib.desktop:2
+msgctxt "Name"
+msgid "Test Suite"
+msgstr "Testlar töplami"
+
+#: file_templates/testing/cpp_qtestlib/cpp_qtestlib.desktop:41
+msgctxt "Comment"
+msgid "A unit test suite using the QTest library without a graphical user interface"
+msgstr "Grafik foydalanuvçi interfeysisiz QTest kutubxonasidan foydalanuvçi birlik testlari töplami"
+
+#: file_templates/testing/cpp_qtestlib_kdevelop/cpp_qtestlib_kdevelop.desktop:2
+msgctxt "Name"
+msgid "A test for KDevPlatform"
+msgstr "KDevPlatform uçun test"
+
+#: file_templates/testing/cpp_qtestlib_kdevelop/cpp_qtestlib_kdevelop.desktop:40
+msgctxt "Comment"
+msgid "A unit test using the QTest library with KDevPlatform test helpers"
+msgstr "KDevPlatform test yordamçilari bilan QTest kutubxonasidan foydalanuvçi birlik testi"
+
+#: file_templates/testing/php_phpunit/php_phpunit.desktop:2
+msgctxt "Name"
+msgid "PHPUnit"
+msgstr "PHPUnit"
+
+#: file_templates/testing/php_phpunit/php_phpunit.desktop:42
+msgctxt "Comment"
+msgid "A unit test using the PHPUnit framework"
+msgstr "PHPUnit freymvorkidan foydalanuvçi birlik testi"
+
+#: file_templates/testing/php_phpunit/php_phpunit.desktop:81
+msgctxt "Language"
+msgid "Php"
+msgstr "Php"
+
+#: file_templates/testing/python_pyunit/python_pyunit.desktop:2
+msgctxt "Name"
+msgid "PyUnit"
+msgstr "PyUnit"
+
+#: file_templates/testing/python_pyunit/python_pyunit.desktop:43
+msgctxt "Comment"
+msgid "A unit test using the PyUnit framework"
+msgstr "PyUnit freymvorkidan foydalanuvçi birlik testi"
+
+#: kdevplatform/interfaces/kdevelopplugin.desktop:5
+msgctxt "Name"
+msgid "KDevelop Plugin"
+msgstr "KDevelop plagini"
+
+#: plugins/appwizard/kdevappwizard.knsrc:2
+msgctxt "Name"
+msgid "Application Templates (SDK)"
+msgstr "Ilova şablonlari (SDK)"
+
+#: plugins/bazaar/org.kde.kdevelop_bzr.desktop:7
+msgctxt "Name"
+msgid "KDevelop (Fetch Bazaar Project)"
+msgstr "KDevelop (Bazaar loyihasini oliş)"
+
+#: plugins/docker/dockerfile-template/dockerfile-template.desktop:2
+msgctxt "Name"
+msgid "Dockerfile"
+msgstr "Dockerfile"
+
+#: plugins/docker/dockerfile-template/dockerfile-template.desktop:36
+msgctxt "Comment"
+msgid "A Dockerfile is a text document that contains all the commands a user could call on the command line to assemble an image"
+msgstr "Dockerfile — bu foydalanuvçi tasvirni yiğiş uçun buyruq satrida çaqirişi mumkin bölgan barça buyruqlarni öz içiga olgan matnli hujjat"
+
+#: plugins/docker/dockerfile-template/dockerfile-template.desktop:70
+#: plugins/flatpak/flatpak-template/flatpak-builder-manifest.desktop:69
+msgctxt "Language"
+msgid "JSON"
+msgstr "JSON"
+
+#: plugins/filetemplates/kdevfiletemplates.knsrc:2
+msgctxt "Name"
+msgid "File Templates (SDK)"
+msgstr "Fayl andozalari (SDK)"
+
+#: plugins/flatpak/flatpak-template/flatpak-builder-manifest.desktop:2
+msgctxt "Name"
+msgid "Flatpak Builder Manifest"
+msgstr "Flatpak Builder manifesti"
+
+#: plugins/flatpak/flatpak-template/flatpak-builder-manifest.desktop:35
+msgctxt "Comment"
+msgid "A file to configure how a project is built by flatpak"
+msgstr "Loyihaning flatpak tomonidan qanday yiğilişini sozlaydigan fayl"
+
+#: plugins/git/org.kde.kdevelop_git.desktop:7
+msgctxt "Name"
+msgid "KDevelop (Fetch git Project)"
+msgstr "KDevelop (git loyihasini oliş)"
+
+#: plugins/qthelp/kdevelop-qthelp.knsrc:2
+msgctxt "Name"
+msgid "API Documentation (QtHelp)"
+msgstr "API hujjatlari (QtHelp)"
+
+#: plugins/subversion/org.kde.kdevelop_svn.desktop:7
+msgctxt "Name"
+msgid "KDevelop (Fetch Subversion Project)"
+msgstr "KDevelop (Subversion loyihasini oliş)"

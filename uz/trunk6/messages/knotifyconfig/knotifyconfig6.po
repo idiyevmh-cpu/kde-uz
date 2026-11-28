@@ -1,0 +1,59 @@
+# translation of kdelibs4.po to Uzbek
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# translation of kdelibs4.po to
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: knotifyconfig6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. i18n: ectx: property (toolTip), widget (KUrlRequester, Sound_select)
+#: knotifyconfigactionswidgetbase.ui:48
+#, kde-format
+msgid "Select the sound to play"
+msgstr "Ijro etiladigan tovuşni tanlang"
+
+#. i18n: ectx: property (text), widget (QCheckBox, Sound_check)
+#: knotifyconfigactionswidgetbase.ui:55
+#, kde-format
+msgid "Play a &sound"
+msgstr "&Tovuş çiqariş"
+
+#. i18n: ectx: property (text), widget (QCheckBox, Popup_check)
+#: knotifyconfigactionswidgetbase.ui:62
+#, kde-format
+msgid "Show a message in a &popup"
+msgstr "Xabarni &qalqib çiquvçi oynada körsatiş"
+
+#: knotifyconfigwidget.cpp:117
+#, kde-format
+msgid "Configure Notifications"
+msgstr "Bildirişnomalarni sozlaş"
+
+#: knotifyeventlist.cpp:76
+#, kde-format
+msgctxt "State of the notified event"
+msgid "State"
+msgstr "Viloyat / Ştat"
+
+#: knotifyeventlist.cpp:76
+#, kde-format
+msgctxt "Title of the notified event"
+msgid "Title"
+msgstr "Sarlavha"
+
+#: knotifyeventlist.cpp:77
+#, kde-format
+msgctxt "Description of the notified event"
+msgid "Description"
+msgstr "Tavsif"

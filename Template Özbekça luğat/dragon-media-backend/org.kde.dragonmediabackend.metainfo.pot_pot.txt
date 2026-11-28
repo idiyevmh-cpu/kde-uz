@@ -1,0 +1,5 @@
+Source text - Tarjima text
+Dragon Media Backend - Dragon Media Backend
+Audio playback library for music players - Musiqa pleyerlari uçun audio ijro kutubxonasi
+Dragon Media Backend is a Qt C++ library intended for desktop music players. It can play any audio format that FFmpeg decodes and outputs it through a plugin system of audio sinks with support for PipeWire, PulseAudio, and SDL. - Dragon Media Backend — iş stoli musiqa pleyerlari uçun möljallangan Qt C++ kutubxonasi. U FFmpeg dekodlaydigan har qanday audio formatni ijro eta oladi va PipeWire, PulseAudio hamda SDL qöllab-quvvatloviga ega audio çiqiş plaginlari tizimi orqali çiqaradi.
+It also calculates FFTs for audio visualizations, can play music over KDE's KIO system, plays audio CDs and provides basic audio CD track information, and supports ICY metadata for radio streams. - Şuningdek, u audio vizualizatsiyalar uçun FFT hisoblaydi, KDEʼning KIO tizimi orqali musiqa ijro etadi, audio CD larni öqiydi va asosiy CD trek maʼlumotlarini taqdim etadi hamda radio oqimlari uçun ICY metamaʼlumotlarini qöllab-quvvatlaydi.

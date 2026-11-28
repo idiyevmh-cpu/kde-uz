@@ -1,0 +1,3243 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: gcompris_teachers_qt\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-13 00:52+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Qt-Contexts: true\n"
+
+#: server/activities/adjacent_numbers/ActivityEditor.qml:13
+#: server/activities/binary_bulb/ActivityEditor.qml:12
+#: server/activities/fractions_create/ActivityEditor.qml:12
+#: server/activities/learn_additions/ActivityEditor.qml:14
+#: server/activities/learn_digits/ActivityEditor.qml:13
+#: server/activities/learn_subtractions/ActivityEditor.qml:14
+#: server/activities/multiple_choice_questions/ActivityEditor.qml:13
+#: server/activities/target/ActivityEditor.qml:12
+#: server/activities/tens_complement_find/ActivityEditor.qml:13
+#: server/activities/tens_complement_use/ActivityEditor.qml:13
+msgctxt "ActivityEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/adjacent_numbers/ActivityEditor.qml:15
+msgctxt "ActivityEditor|"
+msgid "If \"Random start number\" is selected, the number of sublevels will be the minimum between the \"Sublevels\" value and the result of: (\"Maximum start number\" - \"Minimum start number\") / \"Step between numbers\" + 1."
+msgstr "Agar \"Tasodifiy boşlanğiç son\" tanlangan bölsa, quyi bosqiçlar soni \"Quyi bosqiçlar\" qiymati va (\"Eng katta boşlanğiç son\" - \"Eng kiçik boşlanğiç son\") / \"Sonlar orasidagi qadam\" + 1 natijasi orasidagi eng kiçik qiymatga teng böladi."
+
+#: server/activities/adjacent_numbers/ActivityEditor.qml:17
+msgctxt "ActivityEditor|"
+msgid "If \"Random start number\" is not selected, the \"Start numbers\" list must contain only numbers, and each of them will be used as start number for a sublevel."
+msgstr "Agar \"Tasodifiy boşlanğiç son\" tanlanmagan bölsa, \"Boşlanğiç sonlar\" röyxatida faqat sonlar bölişi kerak va ularning har biri quyi bosqiç uçun boşlanğiç son sifatida işlatiladi."
+
+#: server/activities/adjacent_numbers/ActivityEditor.qml:19
+msgctxt "ActivityEditor|"
+msgid "\"Position of missing numbers\" must contain a list of numbers corresponding to the index of numbers to find. Index numbers start from 0 (the first number of the sequence), and must not be greater than \"Sequence length\" - 1. Also, the length of the list can not be greater than \"Sequence length\" - 2, to always have at least 2 visible numbers in the sequence."
+msgstr "\"Yetişmayotgan sonlar örni\" topilişi kerak bölgan sonlar indeksiga mos keluvçi sonlar röyxatini öz içiga olişi kerak. Indeks raqamlari 0 dan (ketma-ketlikdagi birinçi sondan) boşlanadi va \"Ketma-ketlik uzunligi\" - 1 dan katta bölmasligi kerak. Şuningdek, ketma-ketlikda doimo kamida 2 ta körinadigan son bölişi uçun röyxat uzunligi \"Ketma-ketlik uzunligi\" - 2 dan katta bölmasligi kerak."
+
+#: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:36
+msgctxt "AdjacentNumbersDataDisplay|"
+msgid "Tiles:"
+msgstr "Kataklar:"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersDataDisplay.qml:60
+msgctxt "AdjacentNumbersDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:28
+msgctxt "AdjacentNumbersEditor|"
+msgid "Random start numbers"
+msgstr "Tasodifiy boşlanğiç sonlar"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:29
+msgctxt "AdjacentNumbersEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:30
+msgctxt "AdjacentNumbersEditor|"
+msgid "Start numbers"
+msgstr "Boşlanğiç sonlar"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:31
+msgctxt "AdjacentNumbersEditor|"
+msgid "Minimum start number"
+msgstr "Eng kiçik boşlanğiç son"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:32
+msgctxt "AdjacentNumbersEditor|"
+msgid "Maximum start number"
+msgstr "Eng katta boşlanğiç son"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:33
+msgctxt "AdjacentNumbersEditor|"
+msgid "Step between numbers"
+msgstr "Sonlar orasidagi qadam"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:34
+msgctxt "AdjacentNumbersEditor|"
+msgid "Sequence length"
+msgstr "Ketma-ketlik uzunligi"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:35
+msgctxt "AdjacentNumbersEditor|"
+msgid "Position of missing numbers"
+msgstr "Yetişmayotgan sonlar örni"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:36
+msgctxt "AdjacentNumbersEditor|"
+msgid "Proposed numbers"
+msgstr "Taklif etilgan sonlar"
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:98
+msgctxt "AdjacentNumbersEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:100
+msgctxt "AdjacentNumbersEditor|"
+msgid "\"Start numbers\" must contain only numbers, and not be empty."
+msgstr "\"Boşlanğiç sonlar\" faqat sonlardan iborat bölişi va boş bölmasligi kerak."
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:102
+msgctxt "AdjacentNumbersEditor|"
+msgid "\"Position of missing numbers\" must contain only numbers, and not be empty."
+msgstr "\"Yetişmayotgan sonlar örni\" faqat sonlardan iborat bölişi va boş bölmasligi kerak."
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:104
+msgctxt "AdjacentNumbersEditor|"
+msgid "\"Position of missing numbers\" contains too much numbers."
+msgstr "\"Yetişmayotgan sonlar örni\"da juda köp sonlar mavjud."
+
+#: server/activities/adjacent_numbers/AdjacentNumbersEditor.qml:106
+msgctxt "AdjacentNumbersEditor|"
+msgid "\"Position of missing numbers\" contains invalid numbers."
+msgstr "\"Yetişmayotgan sonlar örni\"da notoğri sonlar mavjud."
+
+#: server/activities/algebra_by/AlgebraDataDisplay.qml:19
+msgctxt "AlgebraDataDisplay|"
+msgid "timeout"
+msgstr "vaqt tugadi"
+
+#. %1 is an operation, %2 the result. Example: "2 x 5 = 10"
+#: server/activities/algebra_by/AlgebraDataDisplay.qml:22
+#, qt-format
+msgctxt "AlgebraDataDisplay|"
+msgid "%1 = %2"
+msgstr "%1 = %2"
+
+#. %1 is the answer. Example: "Answer: 10"
+#: server/activities/algebra_by/AlgebraDataDisplay.qml:24
+#, qt-format
+msgctxt "AlgebraDataDisplay|"
+msgid "Answer: %1"
+msgstr "Javob: %1"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:25
+msgctxt "AlgebraEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:27
+msgctxt "AlgebraEditor|"
+msgid "When \"Random operands\" is selected, if \"Result value limit\" is more than 0 it defines the maximum allowed for the result of each operation. It must be large enough to generate enough questions for the given number of sublevels using the minimum and maximum operand values."
+msgstr "\"Tasodifiy operandlar\" tanlanganda, agar \"Natija qiymati çeklovi\" 0 dan katta bölsa, u har bir amal natijasi uçun ruxsat etilgan eng katta qiymatni belgilaydi. U eng kiçik va eng katta operand qiymatlaridan foydalangan holda berilgan quyi bosqiçlar soni uçun yetarli savollar yaratişga yetarli darajada katta bölişi kerak."
+
+#: server/activities/algebra_by/AlgebraEditor.qml:29
+msgctxt "AlgebraEditor|"
+msgid "If \"Random operands\" is not selected, the sublevel list on the right side must not be empty."
+msgstr "Agar \"Tasodifiy operandlar\" tanlanmagan bölsa, öng tomondagi quyi bosqiçlar röyxati boş bölmasligi kerak."
+
+#: server/activities/algebra_by/AlgebraEditor.qml:33
+msgctxt "AlgebraEditor|"
+msgid "Random operands"
+msgstr "Tasodifiy operandlar"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:34
+#: server/activities/algebra_by/AlgebraEditor.qml:39
+msgctxt "AlgebraEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:35
+msgctxt "AlgebraEditor|"
+msgid "Minimum operand value"
+msgstr "Eng kiçik operand qiymati"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:36
+msgctxt "AlgebraEditor|"
+msgid "Maximum operand value"
+msgstr "Eng katta operand qiymati"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:37
+msgctxt "AlgebraEditor|"
+msgid "Result value limit"
+msgstr "Natija qiymati çeklovi"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:38
+msgctxt "AlgebraEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:44
+msgctxt "AlgebraEditor|"
+msgid "First operand"
+msgstr "Birinçi operand"
+
+#: server/activities/algebra_by/AlgebraEditor.qml:45
+msgctxt "AlgebraEditor|"
+msgid "Second operand"
+msgstr "Ikkinçi operand"
+
+#: server/activities/algebra_div/ActivityEditor.qml:16
+msgctxt "ActivityEditor|"
+msgid "When \"Random operands\" is selected, the right side operand is always between minimum and maximum values. The left side operand is generated by multiplying the right side operand by another number between minimum and maximum values."
+msgstr "\"Tasodifiy operandlar\" tanlanganda öng tomon operandi har doim eng kiçik va eng katta qiymatlar orasida böladi. Çap tomon operandi öng tomon operandini eng kiçik va eng katta qiymatlar orasidagi boşqa songa köpaytiriş orqali yaratiladi."
+
+#: server/activities/algebra_div/ActivityEditor.qml:18
+msgctxt "ActivityEditor|"
+msgid "If \"Random operands\" is not selected, for each sublevel you must make sure that the \"First operand\" is a multiple of the \"Second operand\"."
+msgstr "Agar \"Tasodifiy operandlar\" tanlanmagan bölsa, har bir quyi bosqiç uçun \"Birinçi operand\" \"Ikkinçi operand\"ga karrali ekanligiga işonç hosil qilişingiz kerak."
+
+#: server/activities/algebra_div/ActivityEditor.qml:23
+msgctxt "ActivityEditor|"
+msgid "Random operands"
+msgstr "Tasodifiy operandlar"
+
+#: server/activities/algebra_div/ActivityEditor.qml:24
+#: server/activities/algebra_div/ActivityEditor.qml:29
+msgctxt "ActivityEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/algebra_div/ActivityEditor.qml:25
+msgctxt "ActivityEditor|"
+msgid "Minimum operand value"
+msgstr "Eng kiçik operand qiymati"
+
+#: server/activities/algebra_div/ActivityEditor.qml:26
+msgctxt "ActivityEditor|"
+msgid "Maximum operand value"
+msgstr "Eng katta operand qiymati"
+
+#: server/activities/algebra_div/ActivityEditor.qml:27
+msgctxt "ActivityEditor|"
+msgid "Result value limit"
+msgstr "Natija qiymati çeklovi"
+
+#: server/activities/algebra_div/ActivityEditor.qml:28
+msgctxt "ActivityEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/algebra_div/ActivityEditor.qml:34
+msgctxt "ActivityEditor|"
+msgid "First operand"
+msgstr "Birinçi operand"
+
+#: server/activities/algebra_div/ActivityEditor.qml:35
+msgctxt "ActivityEditor|"
+msgid "Second operand"
+msgstr "Ikkinçi operand"
+
+#: server/activities/algebra_minus/ActivityEditor.qml:16
+msgctxt "ActivityEditor|"
+msgid "If \"Random operands\" is not selected, for each sublevel you must make sure that the \"First operand\" is greater than the \"Second operand\"."
+msgstr "Agar \"Tasodifiy operandlar\" tanlanmagan bölsa, har bir quyi bosqiç uçun \"Birinçi operand\" \"Ikkinçi operand\"dan katta ekanligiga işonç hosil qilişingiz kerak."
+
+#: server/activities/binary_bulb/ActivityEditor.qml:14
+msgctxt "ActivityEditor|"
+msgid "If \"Random numbers\" is not selected, \"Numbers to find\" must contain a list of integer numbers. Each number must be between 0 and the maximum number which can be represented with the given \"Bulb count\"."
+msgstr "Agar \"Tasodifiy sonlar\" tanlanmagan bölsa, \"Topiladigan sonlar\" butun sonlar röyxatini öz içiga olişi kerak. Har bir son 0 va berilgan \"Lampoçkalar soni\" bilan ifodalanadigan eng katta son orasida bölişi kerak."
+
+#: server/activities/binary_bulb/BinaryBulbDataDisplay.qml:28
+msgctxt "BinaryBulbDataDisplay|"
+msgid "Expected:"
+msgstr "Kutilgan:"
+
+#: server/activities/binary_bulb/BinaryBulbDataDisplay.qml:34
+msgctxt "BinaryBulbDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#. %1 is the numerical value, %2 is the binary value. Example: "5 (101)"
+#: server/activities/binary_bulb/BinaryBulbDataDisplay.qml:46
+#: server/activities/binary_bulb/BinaryBulbDataDisplay.qml:55
+#, qt-format
+msgctxt "BinaryBulbDataDisplay|"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:28
+msgctxt "BinaryBulbEditor|"
+msgid "Random numbers"
+msgstr "Tasodifiy sonlar"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:29
+msgctxt "BinaryBulbEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:30
+msgctxt "BinaryBulbEditor|"
+msgid "Numbers to find"
+msgstr "Topiladigan sonlar"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:31
+msgctxt "BinaryBulbEditor|"
+msgid "Shuffle questions"
+msgstr "Savollarni aralaştiriş"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:32
+msgctxt "BinaryBulbEditor|"
+msgid "Bulb count"
+msgstr "Lampoçkalar soni"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:33
+msgctxt "BinaryBulbEditor|"
+msgid "Display the current result"
+msgstr "Joriy natijani körsatiş"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:34
+msgctxt "BinaryBulbEditor|"
+msgid "Display the bulb values"
+msgstr "Lampoçka qiymatlarini körsatiş"
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:87
+msgctxt "BinaryBulbEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:101
+#, qt-format
+msgctxt "BinaryBulbEditor|"
+msgid "\"Numbers to find\" for level %1 must not be empty."
+msgstr "%1-bosqiç uçun \"Topiladigan sonlar\" boş bölmasligi kerak."
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:115
+#, qt-format
+msgctxt "BinaryBulbEditor|"
+msgid "These values are invalid for level %1: %2. The values must be integer numbers between 0 and %3."
+msgstr "%1-bosqiç uçun uşbu qiymatlar notoğri: %2. Qiymatlar 0 dan %3 gaça bölgan butun sonlar bölişi kerak."
+
+#: server/activities/binary_bulb/BinaryBulbEditor.qml:119
+#, qt-format
+msgctxt "BinaryBulbEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/clockgame/ClockGameDataDisplay.qml:30
+msgctxt "ClockGameDataDisplay|"
+msgid "Expected:"
+msgstr "Kutilgan:"
+
+#: server/activities/clockgame/ClockGameDataDisplay.qml:36
+msgctxt "ClockGameDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/clockgame/ClockgameEditor.qml:27
+msgctxt "ClockgameEditor|"
+msgid "Exercise count"
+msgstr "Maşqlar soni"
+
+#: server/activities/clockgame/ClockgameEditor.qml:28
+msgctxt "ClockgameEditor|"
+msgid "Find minutes"
+msgstr "Daqiqalarni topiş"
+
+#: server/activities/clockgame/ClockgameEditor.qml:29
+msgctxt "ClockgameEditor|"
+msgid "Find seconds"
+msgstr "Soniyalarni topiş"
+
+#: server/activities/clockgame/ClockgameEditor.qml:30
+msgctxt "ClockgameEditor|"
+msgid "Display hours numbers"
+msgstr "Soat raqamlarini körsatiş"
+
+#: server/activities/clockgame/ClockgameEditor.qml:31
+msgctxt "ClockgameEditor|"
+msgid "Display hours marks"
+msgstr "Soat belgilarini körsatiş"
+
+#: server/activities/clockgame/ClockgameEditor.qml:32
+msgctxt "ClockgameEditor|"
+msgid "Grey/white background between each hour"
+msgstr "Har bir soat orasida kulrang/oq fon"
+
+#: server/activities/clockgame/ClockgameEditor.qml:33
+msgctxt "ClockgameEditor|"
+msgid "Display minutes numbers"
+msgstr "Daqiqa raqamlarini körsatiş"
+
+#: server/activities/clockgame/ClockgameEditor.qml:34
+msgctxt "ClockgameEditor|"
+msgid "Hide the Hint button in the bar (which gives the current time)"
+msgstr "Paneldagi Maslahat tugmasini yaşiriş (joriy vaqtni körsatadigan)"
+
+#: server/activities/clockgame/ClockgameEditor.qml:35
+msgctxt "ClockgameEditor|"
+msgid "Fixed hour"
+msgstr "Qatʼiy belgilangan soat"
+
+#: server/activities/clockgame/ClockgameEditor.qml:36
+#: server/activities/clockgame/ClockgameEditor.qml:38
+#: server/activities/clockgame/ClockgameEditor.qml:40
+msgctxt "ClockgameEditor|"
+msgid "Value"
+msgstr "Qiymat"
+
+#: server/activities/clockgame/ClockgameEditor.qml:37
+msgctxt "ClockgameEditor|"
+msgid "Fixed minutes"
+msgstr "Qatʼiy belgilangan daqiqa"
+
+#: server/activities/clockgame/ClockgameEditor.qml:39
+msgctxt "ClockgameEditor|"
+msgid "Fixed seconds"
+msgstr "Qatʼiy belgilangan soniya"
+
+#: server/activities/comparator/ComparatorDataDisplay.qml:30
+msgctxt "ComparatorDataDisplay|"
+msgid "Result:"
+msgstr "Natija:"
+
+#: server/activities/comparator/ComparatorEditor.qml:29
+msgctxt "ComparatorEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/comparator/ComparatorEditor.qml:30
+msgctxt "ComparatorEditor|"
+msgid "Questions"
+msgstr "Savollar"
+
+#: server/activities/comparator/ComparatorEditor.qml:36
+msgctxt "ComparatorEditor|"
+msgid "Left number"
+msgstr "Çap son"
+
+#: server/activities/comparator/ComparatorEditor.qml:37
+msgctxt "ComparatorEditor|"
+msgid "Right number"
+msgstr "Öng son"
+
+#: server/activities/comparator/ComparatorEditor.qml:109
+msgctxt "ComparatorEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/comparator/ComparatorEditor.qml:119
+#, qt-format
+msgctxt "ComparatorEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/comparator/ComparatorEditor.qml:126
+#, qt-format
+msgctxt "ComparatorEditor|"
+msgid "\"Left number\" in Question %1 of Level %2 must contain a number."
+msgstr "%2-bosqiçning %1-savolidagi \"Çap son\"da son bölişi kerak."
+
+#: server/activities/comparator/ComparatorEditor.qml:130
+#, qt-format
+msgctxt "ComparatorEditor|"
+msgid "\"Right number\" in Question %1 of Level %2 must contain a number."
+msgstr "%2-bosqiçning %1-savolidagi \"Öng son\"da son bölişi kerak."
+
+#: server/activities/comparator/ComparatorEditor.qml:136
+#, qt-format
+msgctxt "ComparatorEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/DailyReport.qml:33
+msgctxt "DailyReport|"
+msgid "All groups"
+msgstr "Barça guruhlar"
+
+#. Group name first, then Date range, with a space between them. Example: "Group Name 01/07/2025-08/07/2025"
+#: server/activities/DailyReport.qml:129
+#, qt-format
+msgctxt "DailyReport|"
+msgid "%1 %2"
+msgstr "%1 %2"
+
+#: server/activities/DailyReport.qml:133
+msgctxt "DailyReport|"
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: server/activities/DailyReport.qml:184
+msgctxt "DailyReport|"
+msgid "Count"
+msgstr "Soni"
+
+#: server/activities/DailyReport.qml:193
+msgctxt "DailyReport|"
+msgid "Time"
+msgstr "Vaqt"
+
+#: server/activities/DailyReport.qml:202
+msgctxt "DailyReport|"
+msgid "Ratio"
+msgstr "Nisbat"
+
+#. Number of result lines
+#: server/activities/DailyReport.qml:213
+#, qt-format
+msgctxt "DailyReport|"
+msgid "Lines: %1"
+msgstr "Qatorlar: %1"
+
+#. Success ratio, example: "50 %"
+#: server/activities/DailyReport.qml:314
+#, qt-format
+msgctxt "DailyReport|"
+msgid "%1 %"
+msgstr "%1 %"
+
+#: server/activities/enumerate/EnumerateDataDisplay.qml:59
+msgctxt "EnumerateDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/enumerate/EnumerateEditor.qml:27
+msgctxt "EnumerateEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/enumerate/EnumerateEditor.qml:28
+msgctxt "EnumerateEditor|"
+msgid "Number of item types"
+msgstr "Element turlari soni"
+
+#: server/activities/enumerate/EnumerateEditor.qml:29
+msgctxt "EnumerateEditor|"
+msgid "Maximum number per item type"
+msgstr "Har bir element turi uçun eng köp miqdor"
+
+#: server/activities/enumerate/EnumerateEditor.qml:70
+msgctxt "EnumerateEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/fractions_create/ActivityEditor.qml:14
+msgctxt "ActivityEditor|"
+msgid "\"Instruction\" must contain some text telling the fraction to represent."
+msgstr "\"Körsatma\"da ifodalanadigan kasrni aytuvçi matn bölişi kerak."
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:29
+msgctxt "FractionsCreateEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:30
+msgctxt "FractionsCreateEditor|"
+msgid "Questions"
+msgstr "Savollar"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:36
+msgctxt "FractionsCreateEditor|"
+msgid "Numerator"
+msgstr "Surat"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:37
+msgctxt "FractionsCreateEditor|"
+msgid "Denominator"
+msgstr "Maxraj"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:38
+msgctxt "FractionsCreateEditor|"
+msgid "Instruction"
+msgstr "Körsatma"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:130
+msgctxt "FractionsCreateEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:140
+#, qt-format
+msgctxt "FractionsCreateEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:146
+#, qt-format
+msgctxt "FractionsCreateEditor|"
+msgid "\"Instruction\" of Question %1 from Level %2 must not be empty."
+msgstr "%2-bosqiçning %1-savolidagi \"Körsatma\" boş bölmasligi kerak."
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:152
+#, qt-format
+msgctxt "FractionsCreateEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:160
+msgctxt "FractionsCreateEditor|"
+msgid "Rectangle"
+msgstr "Töğri törtburçak"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:161
+msgctxt "FractionsCreateEditor|"
+msgid "Circle"
+msgstr "Aylana"
+
+#: server/activities/fractions_create/FractionsCreateEditor.qml:164
+msgctxt "FractionsCreateEditor|"
+msgid "Chart Type"
+msgstr "Diagramma turi"
+
+#: server/activities/fractions_find/FractionsFindDataDisplay.qml:26
+msgctxt "FractionsFindDataDisplay|"
+msgid "Expected:"
+msgstr "Kutilgan:"
+
+#: server/activities/fractions_find/FractionsFindDataDisplay.qml:60
+msgctxt "FractionsFindDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:29
+msgctxt "FractionsFindEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:30
+msgctxt "FractionsFindEditor|"
+msgid "Questions"
+msgstr "Savollar"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:36
+msgctxt "FractionsFindEditor|"
+msgid "Static numerator"
+msgstr "Özgarmas surat"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:37
+msgctxt "FractionsFindEditor|"
+msgid "Static denominator"
+msgstr "Özgarmas maxraj"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:38
+msgctxt "FractionsFindEditor|"
+msgid "Numerator"
+msgstr "Surat"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:39
+msgctxt "FractionsFindEditor|"
+msgid "Denominator"
+msgstr "Maxraj"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:40
+msgctxt "FractionsFindEditor|"
+msgid "Maximum of units"
+msgstr "Birliklarning eng köpi"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:41
+msgctxt "FractionsFindEditor|"
+msgid "Random fraction"
+msgstr "Tasodifiy kasr"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:159
+msgctxt "FractionsFindEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:169
+#, qt-format
+msgctxt "FractionsFindEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:173
+#, qt-format
+msgctxt "FractionsFindEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:181
+msgctxt "FractionsFindEditor|"
+msgid "Rectangle"
+msgstr "Töğri törtburçak"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:182
+msgctxt "FractionsFindEditor|"
+msgid "Circle"
+msgstr "Aylana"
+
+#: server/activities/fractions_find/FractionsFindEditor.qml:185
+msgctxt "FractionsFindEditor|"
+msgid "Chart Type"
+msgstr "Diagramma turi"
+
+#: server/activities/gletters/GlettersDataDisplay.qml:36
+msgctxt "GlettersDataDisplay|"
+msgid "Domino mode:"
+msgstr "Domino rejimi:"
+
+#: server/activities/gletters/GlettersDataDisplay.qml:66
+msgctxt "GlettersDataDisplay|"
+msgid "Visible items:"
+msgstr "Körinadigan elementlar:"
+
+#: server/activities/gletters/GlettersDataDisplay.qml:95
+msgctxt "GlettersDataDisplay|"
+msgid "Typed answer:"
+msgstr "Terilgan javob:"
+
+#: server/activities/gletters/GlettersDataDisplay.qml:121
+msgctxt "GlettersDataDisplay|"
+msgid "Missed item:"
+msgstr "Ötkazib yuborilgan element:"
+
+#. %1 is number of hints displayed. Example: "Hints: 1"
+#: server/activities/guess24/Guess24DataDisplay.qml:79
+#, qt-format
+msgctxt "Guess24DataDisplay|"
+msgid "Hints: %1"
+msgstr "Maslahatlar: %1"
+
+#: server/activities/guessnumber/GuessnumberDataDisplay.qml:31
+#, qt-format
+msgctxt "GuessnumberDataDisplay|"
+msgid "Number between %1 and %2."
+msgstr "%1 va %2 orasidagi son."
+
+#: server/activities/guessnumber/GuessnumberDataDisplay.qml:50
+msgctxt "GuessnumberDataDisplay|"
+msgid "Number to guess:"
+msgstr "Topiladigan son:"
+
+#: server/activities/guessnumber/GuessnumberDataDisplay.qml:77
+msgctxt "GuessnumberDataDisplay|"
+msgid "Steps:"
+msgstr "Qadamlar:"
+
+#: server/activities/guessnumber/GuessnumberEditor.qml:27
+msgctxt "GuessnumberEditor|"
+msgid "Minimum number"
+msgstr "Eng kiçik son"
+
+#: server/activities/guessnumber/GuessnumberEditor.qml:28
+msgctxt "GuessnumberEditor|"
+msgid "Maximum number"
+msgstr "Eng katta son"
+
+#: server/activities/guessnumber/GuessnumberEditor.qml:90
+msgctxt "GuessnumberEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/keyboard_training/KeyboardTrainingDataDisplay.qml:26
+msgctxt "KeyboardTrainingDataDisplay|"
+msgid "Expected:"
+msgstr "Kutilgan:"
+
+#: server/activities/keyboard_training/KeyboardTrainingDataDisplay.qml:32
+msgctxt "KeyboardTrainingDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/learn_additions/ActivityEditor.qml:16
+msgctxt "ActivityEditor|"
+msgid "\"Additions\" must contain a list of additions which results are between 0 and 9."
+msgstr "\"Qöşişlar\" natijalari 0 va 9 orasida bölgan qöşişlar röyxatini öz içiga olişi kerak."
+
+#: server/activities/learn_additions/ActivityEditor.qml:18
+#: server/activities/learn_subtractions/ActivityEditor.qml:18
+msgctxt "ActivityEditor|"
+msgid "\"Number of circles\" can not be smaller than the largest result to find."
+msgstr "\"Doiralar soni\" topiladigan eng katta natijadan kiçik bölmasligi kerak."
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:28
+msgctxt "LearnDecimalsEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:29
+msgctxt "LearnDecimalsEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:39
+msgctxt "LearnDecimalsEditor|"
+msgid "Fixed Number"
+msgstr "Qatʼiy belgilangan son"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:40
+msgctxt "LearnDecimalsEditor|"
+msgid "Minimum Value"
+msgstr "Eng kiçik qiymat"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:41
+msgctxt "LearnDecimalsEditor|"
+msgid "Maximum Value"
+msgstr "Eng katta qiymat"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:140
+msgctxt "LearnDecimalsEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:150
+#, qt-format
+msgctxt "LearnDecimalsEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:154
+#, qt-format
+msgctxt "LearnDecimalsEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:162
+msgctxt "LearnDecimalsEditor|"
+msgid "Random"
+msgstr "Tasodifiy"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:163
+msgctxt "LearnDecimalsEditor|"
+msgid "Fixed"
+msgstr "Qatʼiy belgilangan"
+
+#: server/activities/learn_decimals/LearnDecimalsEditor.qml:168
+msgctxt "LearnDecimalsEditor|"
+msgid "Mode"
+msgstr "Rejim"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:29
+msgctxt "DecimalAdditionEditor|"
+msgid "Shuffle"
+msgstr "Tasodifiy"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:30
+msgctxt "DecimalAdditionEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:41
+msgctxt "DecimalAdditionEditor|"
+msgid "First Number"
+msgstr "Birinçi son"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:42
+msgctxt "DecimalAdditionEditor|"
+msgid "Second Number"
+msgstr "Ikkinçi son"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:43
+msgctxt "DecimalAdditionEditor|"
+msgid "Minimum Value"
+msgstr "Eng kiçik qiymat"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:44
+msgctxt "DecimalAdditionEditor|"
+msgid "Maximum Value"
+msgstr "Eng katta qiymat"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:182
+msgctxt "DecimalAdditionEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:192
+#, qt-format
+msgctxt "DecimalAdditionEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:196
+#, qt-format
+msgctxt "DecimalAdditionEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:204
+msgctxt "DecimalAdditionEditor|"
+msgid "Random"
+msgstr "Tasodifiy"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:205
+msgctxt "DecimalAdditionEditor|"
+msgid "Fixed"
+msgstr "Qatʼiy belgilangan"
+
+#: server/activities/learn_decimals_additions/DecimalAdditionEditor.qml:210
+msgctxt "DecimalAdditionEditor|"
+msgid "Mode"
+msgstr "Rejim"
+
+#: server/activities/learn_digits/ActivityEditor.qml:15
+msgctxt "ActivityEditor|"
+msgid "\"Numbers\" must contain a list of numbers between 0 and 9."
+msgstr "\"Sonlar\" 0 va 9 orasidagi sonlar röyxatini öz içiga olişi kerak."
+
+#: server/activities/learn_digits/ActivityEditor.qml:17
+msgctxt "ActivityEditor|"
+msgid "\"Number of circles\" can not be smaller than the largest number to find."
+msgstr "\"Doiralar soni\" topiladigan eng katta sondan kiçik bölmasligi kerak."
+
+#. %1 is an operation, %2 the result. Example: "2 x 5 = 10"
+#: server/activities/learn_digits/LearnDigitsDataDisplay.qml:24
+#, qt-format
+msgctxt "LearnDigitsDataDisplay|"
+msgid "%1 = %2"
+msgstr "%1 = %2"
+
+#. %1 is the answer. Example: "Answer: 10"
+#: server/activities/learn_digits/LearnDigitsDataDisplay.qml:27
+#, qt-format
+msgctxt "LearnDigitsDataDisplay|"
+msgid "Answer: %1"
+msgstr "Javob: %1"
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:32
+msgctxt "LearnDigitsEditor|"
+msgid "Number of circles"
+msgstr "Doiralar soni"
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:33
+msgctxt "LearnDigitsEditor|"
+msgid "Random order"
+msgstr "Tasodifiy tartib"
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:99
+msgctxt "LearnDigitsEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:101
+msgctxt "LearnDigitsEditor|"
+msgid "\"Numbers\" must only contain integer numbers between 0 and 9, and must not be empty."
+msgstr "\"Sonlar\" faqat 0 va 9 orasidagi butun sonlardan iborat bölişi va boş bölmasligi kerak."
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:103
+msgctxt "LearnDigitsEditor|"
+msgid "\"Additions\" must only contain additions which results are integer numbers between 0 and 9, and must not be empty."
+msgstr "\"Qöşişlar\" faqat natijalari 0 va 9 orasidagi butun sonlar bölgan qöşişlardan iborat bölişi va boş bölmasligi kerak."
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:105
+msgctxt "LearnDigitsEditor|"
+msgid "\"Subtractions\" must only contain subtractions which results are integer numbers between 0 and 9, and must not be empty."
+msgstr "\"Ayirişlar\" faqat natijalari 0 va 9 orasidagi butun sonlar bölgan ayirişlardan iborat bölişi va boş bölmasligi kerak."
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:161
+msgctxt "LearnDigitsEditor|"
+msgid "Numbers"
+msgstr "Sonlar"
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:163
+msgctxt "LearnDigitsEditor|"
+msgid "Additions"
+msgstr "Qöşişlar"
+
+#: server/activities/learn_digits/LearnDigitsEditor.qml:165
+msgctxt "LearnDigitsEditor|"
+msgid "Subtractions"
+msgstr "Ayirişlar"
+
+#: server/activities/learn_quantities/ActivityEditor.qml:24
+msgctxt "ActivityEditor|"
+msgid "Fixed Number"
+msgstr "Qatʼiy belgilangan son"
+
+#: server/activities/learn_quantities/ActivityEditor.qml:25
+msgctxt "ActivityEditor|"
+msgid "Minimum Value"
+msgstr "Eng kiçik qiymat"
+
+#: server/activities/learn_quantities/ActivityEditor.qml:26
+msgctxt "ActivityEditor|"
+msgid "Maximum Value"
+msgstr "Eng katta qiymat"
+
+#: server/activities/learn_subtractions/ActivityEditor.qml:16
+msgctxt "ActivityEditor|"
+msgid "\"Subtractions\" must contain a list of subtractions which results are between 0 and 9."
+msgstr "\"Ayirişlar\" natijalari 0 va 9 orasida bölgan ayirişlar röyxatini öz içiga olişi kerak."
+
+#: server/activities/LineReport.qml:65
+msgctxt "LineReport|"
+msgid "Back"
+msgstr "Orqaga"
+
+#: server/activities/LineReport.qml:71
+msgctxt "LineReport|"
+msgid "Refresh"
+msgstr "Yangilaş"
+
+#: server/activities/LineReport.qml:77
+#, qt-format
+msgctxt "LineReport|"
+msgid "Lines: %1"
+msgstr "Qatorlar: %1"
+
+#: server/activities/LineReport.qml:230
+#, qt-format
+msgctxt "LineReport|"
+msgid "Level: <b>%1</b>"
+msgstr "Bosqiç: <b>%1</b>"
+
+#. Result duration in seconds. Example: "Duration: 25s"
+#: server/activities/LineReport.qml:246 server/activities/LineReport.qml:256
+#, qt-format
+msgctxt "LineReport|"
+msgid "Duration: %1s"
+msgstr "Davomiyligi: %1 s"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:29
+msgctxt "MagicHatEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:31
+msgctxt "MagicHatEditor|"
+msgid "If \"Use coefficients\" is not checked:"
+msgstr "Agar \"Koeffitsiyentlardan foydalaniş\" belgilanmagan bölsa:"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:33
+#, qt-format
+msgctxt "MagicHatEditor|"
+msgid "\"Maximum number of stars\" and \"Minimum number of stars\" limit the number of stars for each of the 3 rows of the first operand (the top one). They must contain exactly 3 integer numbers, one for each row. The first entry must be between %1 and %2, the others between 0 and %2. Also the minimum numbers must not be larger than the corresponding maximum numbers."
+msgstr "\"Eng köp yulduzlar soni\" va \"Eng kam yulduzlar soni\" birinçi operandning (yuqoridagisining) 3 ta qatorining har biri uçun yulduzlar sonini çeklaydi. Ularda har bir qator uçun bittadan, aynan 3 ta butun son bölişi kerak. Birinçi qiymat %1 va %2 orasida, qolganlari 0 va %2 orasida bölişi kerak. Şuningdek, eng kam sonlar tegişli eng köp sonlardan katta bölmasligi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:36
+msgctxt "MagicHatEditor|"
+msgid "Each row of the second operand (the bottom one) will contain a number of stars generated in such a way that when subtracted from the number of stars of the corresponding row of the first operand, the result will not be more than the \"Maximum result per row\" value."
+msgstr "Ikkinçi operandning (pastdagisining) har bir qatori şunday yulduzlar sonini öz içiga oladiki, u birinçi operandning tegişli qatoridagi yulduzlar sonidan ayirilganda natija \"Har bir qator uçun eng katta natija\" qiymatidan oşmaydi."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:37
+msgctxt "MagicHatEditor|"
+msgid "Each row of the second operand (the bottom one) will contain a number of stars generated in such a way that when added to the number of stars of the corresponding row of the first operand, the result will not be more than the \"Maximum result per row\" value."
+msgstr "Ikkinçi operandning (pastdagisining) har bir qatori şunday yulduzlar sonini öz içiga oladiki, u birinçi operandning tegişli qatoridagi yulduzlar soniga qöşilganda natija \"Har bir qator uçun eng katta natija\" qiymatidan oşmaydi."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:41
+msgctxt "MagicHatEditor|"
+msgid "If \"Maximum number of stars\" for a row is 0, this row will be empty and hidden for both operands."
+msgstr "Agar biror qator uçun \"Eng köp yulduzlar soni\" 0 bölsa, bu qator ikkala operand uçun ham boş va yaşirin böladi."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:44
+msgctxt "MagicHatEditor|"
+msgid "\"Maximum result per row\" must be larger than any value in \"Maximum number of stars\"."
+msgstr "\"Har bir qator uçun eng katta natija\" \"Eng köp yulduzlar soni\"dagi har qanday qiymatdan katta bölişi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:46
+msgctxt "MagicHatEditor|"
+msgid "If \"Use coefficients\" is checked:"
+msgstr "Agar \"Koeffitsiyentlardan foydalaniş\" belgilangan bölsa:"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:48
+msgctxt "MagicHatEditor|"
+msgid "\"Row coefficients\" must contain exactly 3 integer numbers. The first entry must be between 1 and 10, the others between 0 and 10, and the sum of the 3 entries must not be larger than 10."
+msgstr "\"Qator koeffitsiyentlari\"da aynan 3 ta butun son bölişi kerak. Birinçi qiymat 1 va 10 orasida, qolganlari 0 va 10 orasida bölişi kerak hamda 3 ta qiymatning yiğindisi 10 dan oşmasligi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:52
+msgctxt "MagicHatEditor|"
+msgid "Use coefficients"
+msgstr "Koeffitsiyentlardan foydalaniş"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:53
+msgctxt "MagicHatEditor|"
+msgid "Maximum result per row"
+msgstr "Har bir qator uçun eng katta natija"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:54
+msgctxt "MagicHatEditor|"
+msgid "Use different star sets per row"
+msgstr "Har bir qatorda turli yulduz töplamlaridan foydalaniş"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:55
+msgctxt "MagicHatEditor|"
+msgid "Maximum number of stars"
+msgstr "Eng köp yulduzlar soni"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:56
+msgctxt "MagicHatEditor|"
+msgid "Minimum number of stars"
+msgstr "Eng kam yulduzlar soni"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:57
+msgctxt "MagicHatEditor|"
+msgid "Coefficient multiplier"
+msgstr "Koeffitsiyent köpaytuvçisi"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:58
+msgctxt "MagicHatEditor|"
+msgid "Row coefficients"
+msgstr "Qator koeffitsiyentlari"
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:120
+msgctxt "MagicHatEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:149
+#, qt-format
+msgctxt "MagicHatEditor|"
+msgid "Level %1 must contain exactly 3 integer numbers in \"Maximum number of stars\". The first entry must be between %2 and %3, the others between 0 and %3."
+msgstr "%1-bosqiçda \"Eng köp yulduzlar soni\"da aynan 3 ta butun son bölişi kerak. Birinçi qiymat %2 va %3 orasida, qolganlari 0 va %3 orasida bölişi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:169
+#, qt-format
+msgctxt "MagicHatEditor|"
+msgid "Level %1 must contain exactly 3 integer numbers in \"Minimum number of stars\". The first entry must be between %2 and %3, the others between 0 and %3, and each number must not be larger than the corresponding number in \"Maximum number of stars\"."
+msgstr "%1-bosqiçda \"Eng kam yulduzlar soni\"da aynan 3 ta butun son bölişi kerak. Birinçi qiymat %2 va %3 orasida, qolganlari 0 va %3 orasida bölişi va har bir son \"Eng köp yulduzlar soni\"dagi mos sondan katta bölmasligi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:183
+#, qt-format
+msgctxt "MagicHatEditor|"
+msgid "In Level %1, \"Maximum result per row\" must be larger than any value in \"Maximum number of stars\"."
+msgstr "%1-bosqiçda \"Har bir qator uçun eng katta natija\" \"Eng köp yulduzlar soni\"dagi har qanday qiymatdan katta bölişi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:213
+#, qt-format
+msgctxt "MagicHatEditor|"
+msgid "Level %1 must contain exactly 3 integer numbers in \"Row coefficients\". The first entry must be between 1 and 10, the others between 0 and 10, and the sum of the 3 entries must not be larger than 10."
+msgstr "%1-bosqiçda \"Qator koeffitsiyentlari\"da aynan 3 ta butun son bölişi kerak. Birinçi qiymat 1 va 10 orasida, qolganlari 0 va 10 orasida bölişi hamda 3 ta qiymatning yiğindisi 10 dan oşmasligi kerak."
+
+#: server/activities/magic-hat-minus/MagicHatEditor.qml:219
+#, qt-format
+msgctxt "MagicHatEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#. text displaying coefficient with which the set of stars is to be multiplied along with multiplication symbol.
+#: server/activities/magic-hat-minus/StarsBar.qml:53
+#, qt-format
+msgctxt "StarsBar|"
+msgid "%1x"
+msgstr "%1x"
+
+#: server/activities/multiple_choice_questions/ActivityEditor.qml:15
+msgctxt "ActivityEditor|"
+msgid "In \"Single answer\" mode, users can select only one answer. In \"Multiple answers\" mode, they can select multiple answers."
+msgstr "\"Yagona javob\" rejimida foydalanuvçilar faqat bitta javobni tanlaşlari mumkin. \"Köp javobli\" rejimida esa bir neçta javobni tanlaşlari mumkin."
+
+#: server/activities/multiple_choice_questions/ActivityEditor.qml:17
+msgctxt "ActivityEditor|"
+msgid "All entries in the \"Correct answers\" list must also be present in the \"Answers\" list."
+msgstr "\"Töğri javoblar\" röyxatidagi barça yozuvlar \"Javoblar\" röyxatida ham mavjud bölişi kerak."
+
+#: server/activities/multiple_choice_questions/ActivityEditor.qml:19
+msgctxt "ActivityEditor|"
+msgid "\"Correct answer text\" and \"Wrong answer text\" are optional messages displayed after users validate their answer. You can leave those empty if you want."
+msgstr "\"Töğri javob matni\" va \"Notoğri javob matni\" foydalanuvçilar javoblarini taşdiqlaganlaridan söng körsatiladigan ixtiyoriy xabarlardir. Xohlasangiz, ularni boş qoldirişingiz mumkin."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceDataDisplay.qml:27
+msgctxt "MultipleChoiceDataDisplay|"
+msgid "Question:"
+msgstr "Savol:"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceDataDisplay.qml:33
+msgctxt "MultipleChoiceDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceDataDisplay.qml:39
+msgctxt "MultipleChoiceDataDisplay|"
+msgid "Expected:"
+msgstr "Kutilgan:"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceDataDisplay.qml:45
+msgctxt "MultipleChoiceDataDisplay|"
+msgid "Proposed:"
+msgstr "Taklif etilgan:"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:29
+msgctxt "MultipleChoiceEditor|"
+msgid "Shuffle"
+msgstr "Tasodifiy"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:30
+msgctxt "MultipleChoiceEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:36
+msgctxt "MultipleChoiceEditor|"
+msgid "Shuffle answers"
+msgstr "Javoblarni aralaştiriş"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:37
+msgctxt "MultipleChoiceEditor|"
+msgid "Question"
+msgstr "Breeze Settings - Savol - Breeze sozlamalari"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:38
+msgctxt "MultipleChoiceEditor|"
+msgid "Answers"
+msgstr "Javoblar"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:39
+msgctxt "MultipleChoiceEditor|"
+msgid "Correct answers"
+msgstr "Töğri javoblar"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:40
+msgctxt "MultipleChoiceEditor|"
+msgid "Correct answer text"
+msgstr "Töğri javob matni"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:41
+msgctxt "MultipleChoiceEditor|"
+msgid "Wrong answer text"
+msgstr "Notoğri javob matni"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:121
+msgctxt "MultipleChoiceEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:131
+#, qt-format
+msgctxt "MultipleChoiceEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:138
+#, qt-format
+msgctxt "MultipleChoiceEditor|"
+msgid "\"Question\" in Sublevel %1 of Level %2 must not be empty."
+msgstr "%2-bosqiçning %1-quyi bosqiçidagi \"Savol\" boş bölmasligi kerak."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:143
+#, qt-format
+msgctxt "MultipleChoiceEditor|"
+msgid "\"Answers\" in Sublevel %1 of Level %2 must not be empty."
+msgstr "%2-bosqiçning %1-quyi bosqiçidagi \"Javoblar\" boş bölmasligi kerak."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:148
+#, qt-format
+msgctxt "MultipleChoiceEditor|"
+msgid "\"Correct answers\" in Sublevel %1 of Level %2 must not be empty."
+msgstr "%2-bosqiçning %1-quyi bosqiçidagi \"Töğri javoblar\" boş bölmasligi kerak."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:155
+#, qt-format
+msgctxt "MultipleChoiceEditor|"
+msgid "In Sublevel %1 of Level %2, the correct answer \"%3\" is not in the \"Answers\" list."
+msgstr "%2-bosqiçning %1-quyi bosqiçida töğri javob \"%3\" \"Javoblar\" röyxatida yöq."
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:163
+#, qt-format
+msgctxt "MultipleChoiceEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:171
+msgctxt "MultipleChoiceEditor|"
+msgid "Single answer"
+msgstr "Yagona javob"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:172
+msgctxt "MultipleChoiceEditor|"
+msgid "Multiple answers"
+msgstr "Köp javobli"
+
+#: server/activities/multiple_choice_questions/MultipleChoiceEditor.qml:177
+msgctxt "MultipleChoiceEditor|"
+msgid "Mode"
+msgstr "Rejim"
+
+#: server/activities/reversecount/ReversecountDataDisplay.qml:38
+msgctxt "ReversecountDataDisplay|"
+msgid "Domino mode:"
+msgstr "Domino rejimi:"
+
+#: server/activities/reversecount/ReversecountDataDisplay.qml:67
+msgctxt "ReversecountDataDisplay|"
+msgid "Tux position:"
+msgstr "Tuxning örni:"
+
+#: server/activities/reversecount/ReversecountDataDisplay.qml:92
+msgctxt "ReversecountDataDisplay|"
+msgid "Interval:"
+msgstr "Oraliq:"
+
+#: server/activities/reversecount/ReversecountDataDisplay.qml:119
+msgctxt "ReversecountDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/reversecount/ReversecountDataDisplay.qml:130
+#, qt-format
+msgctxt "ReversecountDataDisplay|"
+msgid "(%1 + %2) = %3"
+msgstr "(%1 + %2) = %3"
+
+#: server/activities/reversecount/ReversecountEditor.qml:25
+msgctxt "ReversecountEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/reversecount/ReversecountEditor.qml:27
+msgctxt "ReversecountEditor|"
+msgid "\"Maximum number\" is the maximum number which can be entered on each side of the domino."
+msgstr "\"Eng katta son\" — dominoning har bir tomoniga kiritilişi mumkin bölgan eng katta sondir."
+
+#: server/activities/reversecount/ReversecountEditor.qml:29
+msgctxt "ReversecountEditor|"
+msgid "The maximum interval is the smaller of 15 and 2 × \"Domino maximum number\"."
+msgstr "Eng katta oraliq — 15 va 2 × \"Domino eng katta soni\" dan kiçigiga teng."
+
+#: server/activities/reversecount/ReversecountEditor.qml:31
+msgctxt "ReversecountEditor|"
+msgid "\"Intervals\" must contain integer numbers between 1 and the maximum interval. These numbers will be selected randomly for each question. You can enter several times the same number to increase the probability that it will be selected."
+msgstr "\"Oraliqlar\" 1 va eng katta oraliq orasidagi butun sonlarni öz içiga olişi kerak. Bu sonlar har bir savol uçun tasodifiy tanlanadi. Bir xil sonning tanlaniş ehtimolini oşiriş uçun uni bir neça marta kiritişingiz mumkin."
+
+#: server/activities/reversecount/ReversecountEditor.qml:35
+msgctxt "ReversecountEditor|"
+msgid "Maximum number"
+msgstr "Eng katta son"
+
+#: server/activities/reversecount/ReversecountEditor.qml:36
+msgctxt "ReversecountEditor|"
+msgid "Intervals"
+msgstr "Oraliqlar"
+
+#: server/activities/reversecount/ReversecountEditor.qml:37
+msgctxt "ReversecountEditor|"
+msgid "Number of fishes"
+msgstr "Baliqlar soni"
+
+#: server/activities/reversecount/ReversecountEditor.qml:86
+msgctxt "ReversecountEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/reversecount/ReversecountEditor.qml:99
+#, qt-format
+msgctxt "ReversecountEditor|"
+msgid "\"Intervals\" for level %1 must not be empty."
+msgstr "%1-bosqiç uçun \"Oraliqlar\" boş bölmasligi kerak."
+
+#: server/activities/reversecount/ReversecountEditor.qml:112
+#, qt-format
+msgctxt "ReversecountEditor|"
+msgid "These intervals are invalid for level %1: %2. Read the instructions for more details."
+msgstr "%1-bosqiç uçun uşbu oraliqlar notoğri: %2. Batafsil maʼlumot uçun körsatmalarni öqing."
+
+#: server/activities/reversecount/ReversecountEditor.qml:116
+#, qt-format
+msgctxt "ReversecountEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/share/ShareDataDisplay.qml:49
+msgctxt "ShareDataDisplay|"
+msgid "Number of candies:"
+msgstr "Konfetlar soni:"
+
+#: server/activities/share/ShareDataDisplay.qml:76
+msgctxt "ShareDataDisplay|"
+msgid "Placed girls:"
+msgstr "Joylaştirilgan qizlar:"
+
+#. Display a fraction
+#: server/activities/share/ShareDataDisplay.qml:87
+#: server/activities/share/ShareDataDisplay.qml:118
+#: server/activities/share/ShareDataDisplay.qml:262
+#, qt-format
+msgctxt "ShareDataDisplay|"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: server/activities/share/ShareDataDisplay.qml:107
+msgctxt "ShareDataDisplay|"
+msgid "Placed boys:"
+msgstr "Joylaştirilgan öğil bolalar:"
+
+#: server/activities/share/ShareDataDisplay.qml:137
+msgctxt "ShareDataDisplay|"
+msgid "Expected candies per child:"
+msgstr "Har bir bolaga kutilgan konfetlar:"
+
+#: server/activities/share/ShareDataDisplay.qml:164
+msgctxt "ShareDataDisplay|"
+msgid "Candies for girls:"
+msgstr "Qizlar uçun konfetlar:"
+
+#: server/activities/share/ShareDataDisplay.qml:195
+msgctxt "ShareDataDisplay|"
+msgid "Candies for boys:"
+msgstr "Öğil bolalar uçun konfetlar:"
+
+#: server/activities/share/ShareDataDisplay.qml:224
+msgctxt "ShareDataDisplay|"
+msgid "Jar placed:"
+msgstr "Idiş joylaştirilgan:"
+
+#: server/activities/share/ShareDataDisplay.qml:234
+msgctxt "ShareDataDisplay|"
+msgid "Yes"
+msgstr "Ha"
+
+#: server/activities/share/ShareDataDisplay.qml:234
+msgctxt "ShareDataDisplay|"
+msgid "No"
+msgstr "Yöq"
+
+#: server/activities/share/ShareDataDisplay.qml:251
+msgctxt "ShareDataDisplay|"
+msgid "Candies in the jar:"
+msgstr "Idişdagi konfetlar:"
+
+#: server/activities/share/ShareEditor.qml:22
+msgctxt "ShareEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/share/ShareEditor.qml:24
+msgctxt "ShareEditor|"
+msgid "In general, there can not be more than 6 children, and 6 candies per child."
+msgstr "Umuman olganda, 6 tadan köp bola va har bir bolaga 6 tadan köp konfet bölişi mumkin emas."
+
+#: server/activities/share/ShareEditor.qml:26
+msgctxt "ShareEditor|"
+msgid "If \"Random numbers\" is selected, the number of already placed candies per child must be defined such that not all candies are already placed."
+msgstr "Agar \"Tasodifiy sonlar\" tanlangan bölsa, har bir bolaga allaqaçon joylaştirilgan konfetlar soni barça konfetlar allaqaçon joylaştirilmaydigan tarzda belgilanişi kerak."
+
+#: server/activities/share/ShareEditor.qml:28
+msgctxt "ShareEditor|"
+msgid "The \"Instruction\" field allows to give a specific instruction for each sublevel. If it is empty, a default instruction text is used."
+msgstr "\"Körsatma\" maydoni har bir quyi bosqiç uçun maxsus körsatma beriş imkonini beradi. Agar u boş bölsa, standart körsatma matni işlatiladi."
+
+#: server/activities/share/ShareEditor.qml:33
+msgctxt "ShareEditor|"
+msgid "Shuffle"
+msgstr "Tasodifiy"
+
+#: server/activities/share/ShareEditor.qml:34
+msgctxt "ShareEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/share/ShareEditor.qml:40
+msgctxt "ShareEditor|"
+msgid "Random numbers"
+msgstr "Tasodifiy sonlar"
+
+#: server/activities/share/ShareEditor.qml:44
+msgctxt "ShareEditor|"
+msgid "Number of girls"
+msgstr "Qizlar soni"
+
+#: server/activities/share/ShareEditor.qml:45
+msgctxt "ShareEditor|"
+msgid "Number of boys"
+msgstr "Öğil bolalar soni"
+
+#: server/activities/share/ShareEditor.qml:46
+msgctxt "ShareEditor|"
+msgid "Number of candies"
+msgstr "Konfetlar soni"
+
+#: server/activities/share/ShareEditor.qml:47
+msgctxt "ShareEditor|"
+msgid "Candies already placed per girl"
+msgstr "Har bir qizga allaqaçon joylaştirilgan konfetlar"
+
+#: server/activities/share/ShareEditor.qml:48
+msgctxt "ShareEditor|"
+msgid "Candies already placed per boy"
+msgstr "Har bir öğil bolaga allaqaçon joylaştirilgan konfetlar"
+
+#: server/activities/share/ShareEditor.qml:49
+msgctxt "ShareEditor|"
+msgid "Force showing the jar"
+msgstr "Idişni majburiy körsatiş"
+
+#: server/activities/share/ShareEditor.qml:52
+msgctxt "ShareEditor|"
+msgid "Maximum number of girls"
+msgstr "Eng köp qizlar soni"
+
+#: server/activities/share/ShareEditor.qml:53
+msgctxt "ShareEditor|"
+msgid "Maximum number of boys"
+msgstr "Eng köp öğil bolalar soni"
+
+#: server/activities/share/ShareEditor.qml:54
+msgctxt "ShareEditor|"
+msgid "Maximum number of candies"
+msgstr "Eng köp konfetlar soni"
+
+#: server/activities/share/ShareEditor.qml:55
+msgctxt "ShareEditor|"
+msgid "Already place some candies"
+msgstr "Allaqaçon bir neçta konfet joylaştiriş"
+
+#: server/activities/share/ShareEditor.qml:58
+msgctxt "ShareEditor|"
+msgid "Instruction"
+msgstr "Körsatma"
+
+#: server/activities/share/ShareEditor.qml:289
+msgctxt "ShareEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/share/ShareEditor.qml:299
+#, qt-format
+msgctxt "ShareEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/share/ShareEditor.qml:309
+#, qt-format
+msgctxt "ShareEditor|"
+msgid "In Sublevel %2 of Level %1, the total number of children is 0."
+msgstr "%1-bosqiçning %2-quyi bosqiçida bolalar umumiy soni 0 ga teng."
+
+#: server/activities/share/ShareEditor.qml:317
+#, qt-format
+msgctxt "ShareEditor|"
+msgid "In Sublevel %2 of Level %1, the number of already placed candies is too high."
+msgstr "%1-bosqiçning %2-quyi bosqiçida allaqaçon joylaştirilgan konfetlar soni juda köp."
+
+#: server/activities/share/ShareEditor.qml:324
+#, qt-format
+msgctxt "ShareEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:25
+msgctxt "SmallnumbersEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:27
+msgctxt "SmallnumbersEditor|"
+msgid "\"Sublevels\" defines the amount of numbers which will appear in the level. Numbers will be randomly selected from the \"Numbers\" list."
+msgstr "\"Quyi bosqiçlar\" bosqiçda paydo böladigan sonlar miqdorini belgilaydi. Sonlar \"Sonlar\" röyxatidan tasodifiy tanlanadi."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:29
+msgctxt "SmallnumbersEditor|"
+msgid "\"Numbers\" must contain a list of integer numbers between 0 and 9, and it must contain at least two numbers. You can enter the same number several times to increase the probability that it will appear."
+msgstr "\"Sonlar\" 0 va 9 orasidagi butun sonlar röyxatini öz içiga olişi va kamida ikkita sondan iborat bölişi kerak. Bir xil sonning paydo böliş ehtimolini oşiriş uçun uni bir neça marta kiritişingiz mumkin."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:31
+msgctxt "SmallnumbersEditor|"
+msgid "You can enter an optional instruction sentence in the \"Instruction\" field, or leave it empty."
+msgstr "\"Körsatma\" maydoniga ixtiyoriy körsatma gapini kiritişingiz yoki uni boş qoldirişingiz mumkin."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:36
+msgctxt "SmallnumbersEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:37
+msgctxt "SmallnumbersEditor|"
+msgid "Numbers"
+msgstr "Raqamlar"
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:38
+msgctxt "SmallnumbersEditor|"
+msgid "Instruction"
+msgstr "Körsatma"
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:79
+msgctxt "SmallnumbersEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:92
+#, qt-format
+msgctxt "SmallnumbersEditor|"
+msgid "\"Numbers\" for level %1 must not be empty."
+msgstr "%1-bosqiç uçun \"Sonlar\" boş bölmasligi kerak."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:95
+#, qt-format
+msgctxt "SmallnumbersEditor|"
+msgid "\"Numbers\" for level %1 must contain at least two entries."
+msgstr "%1-bosqiç uçun \"Sonlar\"da kamida ikkita yozuv bölişi kerak."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:114
+#, qt-format
+msgctxt "SmallnumbersEditor|"
+msgid "These values are invalid for level %1: %2. The values must be integer numbers between 0 and %3."
+msgstr "%1-bosqiç uçun uşbu qiymatlar notoğri: %2. Qiymatlar 0 dan %3 gaça bölgan butun sonlar bölişi kerak."
+
+#: server/activities/smallnumbers/SmallnumbersEditor.qml:118
+#, qt-format
+msgctxt "SmallnumbersEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/target/ActivityEditor.qml:14
+msgctxt "ActivityEditor|"
+msgid "\"Target values\" defines the score for each circle of the target, from the center outward. It must contain only integer numbers. Typically all values should be in descending order."
+msgstr "\"Nişon qiymatlari\" markazdan taşqariga qarab nişonning har bir doirasi uçun ballni belgilaydi. U faqat butun sonlardan iborat bölişi kerak. Odatda barça qiymatlar kamayiş tartibida bölişi lozim."
+
+#: server/activities/target/TargetDataDisplay.qml:34
+msgctxt "TargetDataDisplay|"
+msgid "Target values:"
+msgstr "Nişon qiymatlari:"
+
+#: server/activities/target/TargetDataDisplay.qml:64
+msgctxt "TargetDataDisplay|"
+msgid "Addition:"
+msgstr "Qöşiş:"
+
+#: server/activities/target/TargetDataDisplay.qml:92
+msgctxt "TargetDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/target/TargetDataDisplay.qml:118
+msgctxt "TargetDataDisplay|"
+msgid "Expected answer:"
+msgstr "Kutilgan javob:"
+
+#: server/activities/target/TargetEditor.qml:27
+msgctxt "TargetEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/target/TargetEditor.qml:28
+msgctxt "TargetEditor|"
+msgid "Number of darts"
+msgstr "Nayzalar soni"
+
+#: server/activities/target/TargetEditor.qml:29
+msgctxt "TargetEditor|"
+msgid "Target values"
+msgstr "Nişon qiymatlari"
+
+#: server/activities/target/TargetEditor.qml:73
+msgctxt "TargetEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/target/TargetEditor.qml:84
+#, qt-format
+msgctxt "TargetEditor|"
+msgid "\"Target values\" for level %1 must not be empty."
+msgstr "%1-bosqiç uçun \"Nişon qiymatlari\" boş bölmasligi kerak."
+
+#: server/activities/target/TargetEditor.qml:90
+#, qt-format
+msgctxt "TargetEditor|"
+msgid "\"Target values\" for level %1 contains invalid entries."
+msgstr "%1-bosqiç uçun \"Nişon qiymatlari\"da notoğri yozuvlar mavjud."
+
+#: server/activities/target/TargetEditor.qml:97
+#, qt-format
+msgctxt "TargetEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/tens_complement_find/ActivityEditor.qml:15
+#: server/activities/tens_complement_use/ActivityEditor.qml:15
+msgctxt "ActivityEditor|"
+msgid "All numbers must be positive integers"
+msgstr "Barça sonlar musbat butun sonlar bölişi kerak"
+
+#: server/activities/tens_complement_find/ActivityEditor.qml:17
+msgctxt "ActivityEditor|"
+msgid "Do not add too many \"Extra cards\"! Each sublevel must not have more than 6 cards, and there is already 1 card per addition, or 2 cards per addition if \"Find both numbers\" is selected."
+msgstr "\"Qöşimça kartalar\"ni juda köp qöşmang! Har bir quyi bosqiçda 6 tadan köp karta bölmasligi kerak va har bir qöşiş uçun allaqaçon 1 ta karta (yoki agar \"Ikkala sonni ham topiş\" tanlangan bölsa, 2 ta karta) mavjud."
+
+#: server/activities/tens_complement_find/ActivityEditor.qml:19
+msgctxt "ActivityEditor|"
+msgid "If \"Random questions\" is not selected, \"First operands\" of each sublevel must contain 1, 2 or 3 numbers between 1 and 9. There is one addition for each \"First operand\" number."
+msgstr "Agar \"Tasodifiy savollar\" tanlanmagan bölsa, har bir quyi bosqiçning \"Birinçi operandlar\"ida 1 va 9 orasidagi 1, 2 yoki 3 ta son bölişi kerak. Har bir \"Birinçi operand\" soni uçun bitta qöşiş mavjud."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:27
+msgctxt "TensComplementFindEditor|"
+msgid "Random questions"
+msgstr "Tasodifiy savollar"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:28
+msgctxt "TensComplementFindEditor|"
+msgid "Find both numbers"
+msgstr "Ikkala sonni ham topiş"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:29
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:35
+msgctxt "TensComplementFindEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:30
+msgctxt "TensComplementFindEditor|"
+msgid "Additions per sublevel"
+msgstr "Har bir quyi bosqiçdagi qöşişlar"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:31
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:41
+msgctxt "TensComplementFindEditor|"
+msgid "Extra cards"
+msgstr "Qöşimça kartalar"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:32
+msgctxt "TensComplementFindEditor|"
+msgid "Minimum first operand"
+msgstr "Eng kiçik birinçi operand"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:33
+msgctxt "TensComplementFindEditor|"
+msgid "Maximum first operand"
+msgstr "Eng katta birinçi operand"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:34
+msgctxt "TensComplementFindEditor|"
+msgid "Shuffle operands"
+msgstr "Operandlarni aralaştiriş"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:40
+msgctxt "TensComplementFindEditor|"
+msgid "First operands"
+msgstr "Birinçi operandlar"
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:163
+msgctxt "TensComplementFindEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:178
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "Level %1 contains too many extra cards."
+msgstr "%1-bosqiçda juda köp qöşimça kartalar mavjud."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:184
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:193
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "Sublevel %2 of Level %1 must not be empty."
+msgstr "%1-bosqiçning %2-quyi bosqiçi boş bölmasligi kerak."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:200
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "Sublevel %2 of Level %1 contains invalid First operands."
+msgstr "%1-bosqiçning %2-quyi bosqiçida notoğri Birinçi operandlar mavjud."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:210
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "Sublevel %2 of Level %1 contains invalid extra cards."
+msgstr "%1-bosqiçning %2-quyi bosqiçida notoğri qöşimça kartalar mavjud."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:218
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "Sublevel %2 of Level %1 contains too many extra cards."
+msgstr "%1-bosqiçning %2-quyi bosqiçida juda köp qöşimça kartalar mavjud."
+
+#: server/activities/tens_complement_find/TensComplementFindEditor.qml:226
+#, qt-format
+msgctxt "TensComplementFindEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:25
+msgctxt "TensComplementSwapEditor|"
+msgid "Rules to create a valid dataset:"
+msgstr "Töğri maʼlumotlar töplamini yaratiş qoidalari:"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:27
+msgctxt "TensComplementSwapEditor|"
+msgid "All numbers must be positive integers"
+msgstr "Barça sonlar musbat butun sonlar bölişi kerak"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:29
+msgctxt "TensComplementSwapEditor|"
+msgid "If \"Random operands\" is not selected, \"Operands\" must contain 1, 2 or 3 entries. Each entry must be a number between 1 and 9. The resulting addition will contain the given entries and their complement to 10."
+msgstr "Agar \"Tasodifiy operandlar\" tanlanmagan bölsa, \"Operandlar\"da 1, 2 yoki 3 ta yozuv bölişi kerak. Har bir yozuv 1 va 9 orasidagi son bölişi kerak. Hosil bölgan qöşiş berilgan yozuvlarni va ularning 10 ga töldiruvçisini öz içiga oladi."
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:31
+msgctxt "TensComplementSwapEditor|"
+msgid "\"Extra operand\" can contain 1 number between 1 and 9 which will be added to the addition. It is mandatory if \"Operands\" contains 1 number, optional if \"Operands\" contains 2 numbers, and not used if \"Operands\" contains 3 numbers."
+msgstr "\"Qöşimça operand\" qöşişga qöşiladigan 1 va 9 orasidagi 1 ta sonni öz içiga olişi mumkin. Agar \"Operandlar\"da 1 ta son bölsa u majburiy, 2 ta son bölsa ixtiyoriy, 3 ta son bölsa işlatilmaydi."
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:35
+msgctxt "TensComplementSwapEditor|"
+msgid "Shuffle"
+msgstr "Aralaştiriş"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:36
+msgctxt "TensComplementSwapEditor|"
+msgid "Additions"
+msgstr "Qöşişlar"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:41
+msgctxt "TensComplementSwapEditor|"
+msgid "Random operands"
+msgstr "Tasodifiy operandlar"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:42
+msgctxt "TensComplementSwapEditor|"
+msgid "Number of operands"
+msgstr "Operandlar soni"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:43
+msgctxt "TensComplementSwapEditor|"
+msgid "Operands"
+msgstr "Operandlar"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:44
+msgctxt "TensComplementSwapEditor|"
+msgid "Extra operand"
+msgstr "Qöşimça operand"
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:144
+msgctxt "TensComplementSwapEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:154
+#, qt-format
+msgctxt "TensComplementSwapEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:192
+#, qt-format
+msgctxt "TensComplementSwapEditor|"
+msgid "Content of Addition %2 of Level %1 is not valid. Please check the instructions."
+msgstr "%1-bosqiçning %2-qöşişi mazmuni töğri emas. Iltimos, körsatmalarni tekşiring."
+
+#: server/activities/tens_complement_swap/TensComplementSwapEditor.qml:198
+#, qt-format
+msgctxt "TensComplementSwapEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/tens_complement_use/ActivityEditor.qml:17
+msgctxt "ActivityEditor|"
+msgid "Do not add too many \"Extra cards\"! Each sublevel must not have more than 6 cards, and there are already 2 cards per addition."
+msgstr "\"Qöşimça kartalar\"ni juda köp qöşmang! Har bir quyi bosqiçda 6 tadan köp karta bölmasligi kerak va har bir qöşiş uçun allaqaçon 2 ta karta mavjud."
+
+#: server/activities/tens_complement_use/ActivityEditor.qml:19
+msgctxt "ActivityEditor|"
+msgid "In \"Additions\", each entry must be an addition which first number is between 1 and 9, and which result is between 11 and 99."
+msgstr "\"Qöşişlar\"da har bir yozuv birinçi soni 1 va 9 orasida, natijasi esa 11 va 99 orasida bölgan qöşiş bölişi kerak."
+
+#: server/activities/tens_complement_use/TensComplementUseDataDisplay.qml:36
+msgctxt "TensComplementUseDataDisplay|"
+msgid "Proposed numbers:"
+msgstr "Taklif etilgan sonlar:"
+
+#: server/activities/tens_complement_use/TensComplementUseDataDisplay.qml:71
+msgctxt "TensComplementUseDataDisplay|"
+msgid "Question:"
+msgstr "Savol:"
+
+#: server/activities/tens_complement_use/TensComplementUseDataDisplay.qml:97
+msgctxt "TensComplementUseDataDisplay|"
+msgid "Answer:"
+msgstr "Javob:"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:27
+msgctxt "TensComplementUseEditor|"
+msgid "Random questions"
+msgstr "Tasodifiy savollar"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:28
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:34
+msgctxt "TensComplementUseEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:29
+msgctxt "TensComplementUseEditor|"
+msgid "Additions per sublevel"
+msgstr "Har bir quyi bosqiçdagi qöşişlar"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:30
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:40
+msgctxt "TensComplementUseEditor|"
+msgid "Extra cards"
+msgstr "Qöşimça kartalar"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:31
+msgctxt "TensComplementUseEditor|"
+msgid "Minimum result"
+msgstr "Eng kiçik natija"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:32
+msgctxt "TensComplementUseEditor|"
+msgid "Maximum result"
+msgstr "Eng katta natija"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:33
+msgctxt "TensComplementUseEditor|"
+msgid "Shuffle"
+msgstr "Tasodifiy"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:39
+msgctxt "TensComplementUseEditor|"
+msgid "Additions"
+msgstr "Qöşişlar"
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:156
+msgctxt "TensComplementUseEditor|"
+msgid "Dataset is empty."
+msgstr "Maʼlumotlar töplami boş."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:169
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "Level %1 contains too many extra cards."
+msgstr "%1-bosqiçda juda köp qöşimça kartalar mavjud."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:175
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "Level %1 must not be empty."
+msgstr "%1-bosqiç boş bölmasligi kerak."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:184
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "Sublevel %2 of Level %1 must not be empty."
+msgstr "%1-bosqiçning %2-quyi bosqiçi boş bölmasligi kerak."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:194
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "Addition %3 of Sublevel %2 of Level %1 is not correct."
+msgstr "%1-bosqiçning %2-quyi bosqiçidagi %3-qöşiş töğri emas."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:204
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "Sublevel %2 of Level %1 contains invalid extra cards."
+msgstr "%1-bosqiçning %2-quyi bosqiçida notoğri qöşimça kartalar mavjud."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:212
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "Sublevel %2 of Level %1 contains too many extra cards."
+msgstr "%1-bosqiçning %2-quyi bosqiçida juda köp qöşimça kartalar mavjud."
+
+#: server/activities/tens_complement_use/TensComplementUseEditor.qml:220
+#, qt-format
+msgctxt "TensComplementUseEditor|"
+msgid "The following errors need to be fixed:<ul>%1</ul>"
+msgstr "Quyidagi xatoliklarni tuzatiş kerak:<ul>%1</ul>"
+
+#: server/activities/vertical_subtraction/VerticalEditor.qml:29
+msgctxt "VerticalEditor|"
+msgid "Sublevels"
+msgstr "Quyi bosqiçlar"
+
+#: server/activities/vertical_subtraction/VerticalEditor.qml:31
+msgctxt "VerticalEditor|"
+msgid "Number of digits"
+msgstr "Raqamlar soni"
+
+#: server/activities/vertical_subtraction/VerticalEditor.qml:33
+msgctxt "VerticalEditor|"
+msgid "Number of lines"
+msgstr "Qatorlar soni"
+
+#: server/activities/vertical_subtraction/VerticalEditor.qml:34
+msgctxt "VerticalEditor|"
+msgid "With carry"
+msgstr "Dildagi son bilan"
+
+#: server/activities/vertical_subtraction/VerticalEditor.qml:35
+msgctxt "VerticalEditor|"
+msgid "Already laid"
+msgstr "Allaqaçon terilgan"
+
+#: server/activities/vertical_subtraction/VerticalEditor.qml:36
+msgctxt "VerticalEditor|"
+msgid "Write your operation"
+msgstr "Amalingizni yozing"
+
+#: server/components/CalendarPane.qml:77
+msgctxt "CalendarPane|"
+msgid "Calendar"
+msgstr "Taqvim"
+
+#: server/components/CheckUserEditDelegate.qml:34
+msgctxt "CheckUserEditDelegate|"
+msgid "Edit pupil"
+msgstr "Öquvçini tahrirlaş"
+
+#: server/components/EditorBox.qml:84
+msgctxt "EditorBox|"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: server/components/EditorBox.qml:95
+msgctxt "EditorBox|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: server/components/EditorBox.qml:107
+msgctxt "EditorBox|"
+msgid "Move up"
+msgstr "Yuqoriga köçiriş"
+
+#: server/components/EditorBox.qml:119
+msgctxt "EditorBox|"
+msgid "Move down"
+msgstr "Pastga tuşiriş"
+
+#: server/components/FieldEdit.qml:329
+msgctxt "FieldEdit|"
+msgid "Add an entry"
+msgstr "Yozuv qöşiş"
+
+#: server/components/FieldEdit.qml:341
+msgctxt "FieldEdit|"
+msgid "Remove last entry"
+msgstr "Oxirgi yozuvni olib taşlaş"
+
+#: server/components/FoldDown.qml:156
+msgctxt "FoldDown|@action"
+msgid "Filter list"
+msgstr "Röyxatni filtrlaş"
+
+#: server/components/OkCancelButtons.qml:21
+msgctxt "OkCancelButtons|"
+msgid "OK"
+msgstr "OK"
+
+#: server/components/OkCancelButtons.qml:22
+msgctxt "OkCancelButtons|"
+msgid "Cancel"
+msgstr "Bekor qiliş"
+
+#: server/components/RadioGroupEditDelegate.qml:59
+msgctxt "RadioGroupEditDelegate|"
+msgid "Edit group"
+msgstr "Guruhni tahrirlaş"
+
+#: server/components/RadioGroupEditDelegate.qml:71
+msgctxt "RadioGroupEditDelegate|"
+msgid "Delete group"
+msgstr "Guruhni öçiriş"
+
+#. Argument is dataset name
+#: server/components/SequenceElement.qml:72
+#, qt-format
+msgctxt "SequenceElement|"
+msgid "Dataset: %1"
+msgstr "Maʼlumotlar töplami: %1"
+
+#: server/components/ServerLanguageList.qml:32
+msgctxt "ServerLanguageList|"
+msgid "Your system default"
+msgstr "Tizimning standart tili"
+
+#: server/controllers/database-controller.cpp:79
+#: server/controllers/database-controller.cpp:85
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid ""
+"File %1\n"
+"Error SQL: %2"
+msgstr ""
+"%1 fayli\n"
+"SQL xatosi: %2"
+
+#: server/controllers/database-controller.cpp:121
+msgctxt "controllers::DatabaseController|"
+msgid "Table teacher_ could not be updated to current version."
+msgstr "teacher_ jadvalini joriy versiyaga yangilab bölmadi."
+
+#: server/controllers/database-controller.cpp:351
+msgctxt "controllers::DatabaseController|"
+msgid "Error creating teacher."
+msgstr "Öqituvçini yaratişda xatolik."
+
+#: server/controllers/database-controller.cpp:373
+msgctxt "controllers::DatabaseController|"
+msgid "Wrong password."
+msgstr "Parol notöğri."
+
+#: server/controllers/database-controller.cpp:417
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Group <b>%1</b> already exists."
+msgstr "<b>%1</b> guruhi allaqaçon mavjud."
+
+#: server/controllers/database-controller.cpp:438
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Group <b>%1</b> could not be updated to <b>%2</b>."
+msgstr "<b>%1</b> guruhini <b>%2</b> ga yangilab bölmadi."
+
+#: server/controllers/database-controller.cpp:456
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Group <b>%1</b> could not be deleted from table group_."
+msgstr "<b>%1</b> guruhini group_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:459
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Group <b>%1</b> could not be deleted from table group_user_."
+msgstr "<b>%1</b> guruhini group_user_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:481
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Pupil login <b>%1</b> already exists."
+msgstr "<b>%1</b> öquvçi logini allaqaçon mavjud."
+
+#: server/controllers/database-controller.cpp:500
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "<b>%1</b> could not be updated to <b>%2</b>."
+msgstr "<b>%1</b> ni <b>%2</b> ga yangilab bölmadi."
+
+#: server/controllers/database-controller.cpp:520
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "User <b>%1</b> could not be deleted from table user_."
+msgstr "<b>%1</b> foydalanuvçisini user_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:525
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "User <b>%1</b> could not be deleted from table result_."
+msgstr "<b>%1</b> foydalanuvçisini result_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:540
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "User <b>%1</b> could not be deleted from table group_user_."
+msgstr "<b>%1</b> foydalanuvçisini group_user_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:555
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "User <b>%1</b> already exists in group <b>%2</b>."
+msgstr "<b>%1</b> foydalanuvçisi <b>%2</b> guruhida allaqaçon mavjud."
+
+#: server/controllers/database-controller.cpp:570
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "User <b>%1</b> group <b>%2</b> couldn't be deleted."
+msgstr "<b>%1</b> foydalanuvçisining <b>%2</b> guruhini öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:605
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Result could not be added for user <b>%1</b>"
+msgstr "<b>%1</b> foydalanuvçisi uçun natijani qöşib bölmadi"
+
+#: server/controllers/database-controller.cpp:617
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Error inserting activity: %1"
+msgstr "Maşğulotni kiritişda xatolik: %1"
+
+#: server/controllers/database-controller.cpp:664
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Dataset <b>%1</b> already exists."
+msgstr "<b>%1</b> maʼlumotlar töplami allaqaçon mavjud."
+
+#: server/controllers/database-controller.cpp:683
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Dataset <b>%1</b> could not be updated to <b>%2</b>."
+msgstr "<b>%1</b> maʼlumotlar töplamini <b>%2</b> ga yangilab bölmadi."
+
+#: server/controllers/database-controller.cpp:698
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Dataset <b>%1</b> couldn't be deleted."
+msgstr "<b>%1</b> maʼlumotlar töplamini öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:714
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Error inserting sequence in table sequence_: <b>%1</b>."
+msgstr "sequence_ jadvaliga ketma-ketlikni kiritişda xatolik: <b>%1</b>."
+
+#: server/controllers/database-controller.cpp:746
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Error updating sequence in table sequence_: <b>%1</b>."
+msgstr "sequence_ jadvalini yangilaşda xatolik: <b>%1</b>."
+
+#: server/controllers/database-controller.cpp:754
+#: server/controllers/database-controller.cpp:802
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Sequence <b>%1</b> couldn't be deleted from table sequence_with_activity_."
+msgstr "<b>%1</b> ketma-ketligini sequence_with_activity_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:759
+#: server/controllers/database-controller.cpp:806
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Sequence <b>%1</b> couldn't be deleted from table activity_with_datasets_."
+msgstr "<b>%1</b> ketma-ketligini activity_with_datasets_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/database-controller.cpp:798
+#, qt-format
+msgctxt "controllers::DatabaseController|"
+msgid "Sequence <b>%1</b> could not be deleted from table sequence_."
+msgstr "<b>%1</b> ketma-ketligini sequence_ jadvalidan öçirib bölmadi."
+
+#: server/controllers/network-controller.cpp:46
+#, qt-format
+msgctxt "controllers::NetworkController|"
+msgid "Unable to start the server: %1."
+msgstr "Serverni işga tuşirib bölmadi: %1."
+
+#: server/dialogs/CreateDbDialog.qml:19
+msgctxt "CreateDbDialog|"
+msgid "You are about to create a new GCompris database."
+msgstr "Siz yangi GCompris maʼlumotlar bazasini yaratmoqçisiz."
+
+#: server/dialogs/CreateDbDialog.qml:38
+msgctxt "CreateDbDialog|"
+msgid "Database file"
+msgstr "Maʼlumotlar bazasi fayli"
+
+#: server/dialogs/CreateDbDialog.qml:40
+msgctxt "CreateDbDialog|"
+msgid "created in:"
+msgstr "yaratilgan joy:"
+
+#: server/dialogs/CreateDbDialog.qml:64
+msgctxt "CreateDbDialog|"
+msgid "New database creation"
+msgstr "Yangi maʼlumotlar bazasini yaratiş"
+
+#: server/dialogs/CreateDbDialog.qml:92
+msgctxt "CreateDbDialog|"
+msgid "Teacher login"
+msgstr "Öqituvçi logini"
+
+#: server/dialogs/CreateDbDialog.qml:108
+msgctxt "CreateDbDialog|"
+msgid "Password"
+msgstr "Parol"
+
+#: server/dialogs/CreateDbDialog.qml:124
+msgctxt "CreateDbDialog|"
+msgid "Encrypted database (enabled by default)"
+msgstr "Şifrlangan maʼlumotlar bazasi (standart tarzda yoqilgan)"
+
+#: server/dialogs/DatasetEditorDialog.qml:56
+msgctxt "DatasetEditorDialog|"
+msgid "Create dataset"
+msgstr "Maʼlumotlar töplamini yaratiş"
+
+#: server/dialogs/DatasetEditorDialog.qml:66
+msgctxt "DatasetEditorDialog|"
+msgid "Update dataset"
+msgstr "Maʼlumotlar töplamini yangilaş"
+
+#: server/dialogs/DatasetEditorDialog.qml:81
+msgctxt "DatasetEditorDialog|"
+msgid "Dataset name is empty"
+msgstr "Maʼlumotlar töplami nomi boş"
+
+#: server/dialogs/DatasetEditorDialog.qml:88
+msgctxt "DatasetEditorDialog|"
+msgid "Difficulty should be between 1 and 6"
+msgstr "Qiyinlik darajasi 1 va 6 orasida bölişi kerak"
+
+#: server/dialogs/DatasetEditorDialog.qml:242
+msgctxt "DatasetEditorDialog|"
+msgid "INVALID DATASET"
+msgstr "NOTÖĞRI MAʼLUMOTLAR TÖPLAMI"
+
+#: server/dialogs/DatasetEditorDialog.qml:345
+msgctxt "DatasetEditorDialog|"
+msgid "Editor"
+msgstr "Tahrirlovçi"
+
+#: server/dialogs/DatasetEditorDialog.qml:349
+msgctxt "DatasetEditorDialog|"
+msgid "Raw JSON"
+msgstr "Xom JSON"
+
+#: server/dialogs/DatasetEditorDialog.qml:379
+msgctxt "DatasetEditorDialog|"
+msgid "Activity name"
+msgstr "Faoliyat nomi"
+
+#: server/dialogs/DatasetEditorDialog.qml:393
+msgctxt "DatasetEditorDialog|"
+msgid "Dataset name"
+msgstr "Maʼlumotlar töplami nomi"
+
+#: server/dialogs/DatasetEditorDialog.qml:407
+msgctxt "DatasetEditorDialog|"
+msgid "Goal"
+msgstr "Maqsad"
+
+#: server/dialogs/DatasetEditorDialog.qml:421
+msgctxt "DatasetEditorDialog|"
+msgid "Difficulty"
+msgstr "Qiyinlik"
+
+#: server/dialogs/DatasetEditorDialog.qml:519
+msgctxt "DatasetEditorDialog|"
+msgid "Instructions"
+msgstr "Körsatmalar"
+
+#: server/dialogs/DatasetEditorDialog.qml:525
+msgctxt "DatasetEditorDialog|"
+msgid "No specific instructions for this editor."
+msgstr "Uşbu muharrir uçun maxsus körsatmalar yöq."
+
+#: server/dialogs/ErrorDialog.qml:46
+msgctxt "ErrorDialog|"
+msgid "Information"
+msgstr "Maʼlumot"
+
+#: server/dialogs/ExportPupilsDialog.qml:79
+msgctxt "ExportPupilsDialog|"
+msgid "Export pupils to CSV file"
+msgstr "Öquvçilarni CSV faylga eksport qiliş"
+
+#: server/dialogs/ExportPupilsDialog.qml:121
+msgctxt "ExportPupilsDialog|"
+msgid "Save file"
+msgstr "Faylni saqlaş"
+
+#: server/dialogs/ExportPupilsDialog.qml:131
+msgctxt "ExportPupilsDialog|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/dialogs/GroupDialog.qml:114
+msgctxt "GroupDialog|"
+msgid "Name"
+msgstr "Nomi"
+
+#: server/dialogs/GroupDialog.qml:128
+msgctxt "GroupDialog|"
+msgid "Description"
+msgstr "Tavsif"
+
+#: server/dialogs/ImportPupilsDialog.qml:70
+msgctxt "ImportPupilsDialog|"
+msgid "Import pupils from CSV file"
+msgstr "Öquvçilarni CSV fayldan import qiliş"
+
+#: server/dialogs/ImportPupilsDialog.qml:88
+#, qt-format
+msgctxt "ImportPupilsDialog|"
+msgid ""
+"Format: name;groups;password\n"
+"Example:\n"
+"Patrick Dummy;group 1;%1\n"
+"Patricia Brown;group 1,group 2;%2\n"
+msgstr ""
+"Format: name;groups;password\n"
+"Misol:\n"
+"Patrick Dummy;group 1;%1\n"
+"Patricia Brown;group 1,group 2;%2\n"
+
+#: server/dialogs/ImportPupilsDialog.qml:94
+msgctxt "ImportPupilsDialog|"
+msgid "Add CSV file"
+msgstr "CSV fayl qöşiş"
+
+#: server/dialogs/ImportPupilsDialog.qml:141
+msgctxt "ImportPupilsDialog|"
+msgid "Import pupils"
+msgstr "Öquvçilarni import qiliş"
+
+#: server/dialogs/PupilDialog.qml:59
+msgctxt "PupilDialog|"
+msgid "Pupil's name is empty"
+msgstr "Öquvçining ismi boş"
+
+#: server/dialogs/PupilDialog.qml:153
+msgctxt "PupilDialog|"
+msgid "Pupil's name"
+msgstr "Öquvçining ismi"
+
+#: server/dialogs/PupilDialog.qml:166
+msgctxt "PupilDialog|"
+msgid "Password"
+msgstr "Parol"
+
+#: server/dialogs/PupilDialog.qml:218
+msgctxt "PupilDialog|"
+msgid "Password images:"
+msgstr "Parol rasmlari:"
+
+#: server/dialogs/PupilDialog.qml:254
+msgctxt "PupilDialog|"
+msgid "Groups"
+msgstr "Guruhlar"
+
+#: server/dialogs/PupilsToGroupsDialog.qml:87
+msgctxt "PupilsToGroupsDialog|"
+msgid "Select the groups to add these pupils to:"
+msgstr "Uşbu öquvçilarni qöşiş uçun guruhlarni tanlang:"
+
+#: server/dialogs/PupilsToGroupsDialog.qml:88
+msgctxt "PupilsToGroupsDialog|"
+msgid "Select the groups from which to remove these pupils:"
+msgstr "Uşbu öquvçilarni olib taşlaş uçun guruhlarni tanlang:"
+
+#: server/dialogs/RemoveDatasetDialog.qml:70
+msgctxt "RemoveDatasetDialog|"
+msgid "Are you sure you want to delete the following dataset from the database?"
+msgstr "Quyidagi maʼlumotlar töplamini maʼlumotlar bazasidan öçirişga işonçingiz komilmi?"
+
+#: server/dialogs/RemovePupilsDialog.qml:76
+msgctxt "RemovePupilsDialog|"
+msgid "Are you sure you want to remove the following pupils from the database ?"
+msgstr "Quyidagi öquvçilarni maʼlumotlar bazasidan olib taşlaşga işonçingiz komilmi?"
+
+#: server/dialogs/RemoveSequenceDialog.qml:64
+msgctxt "RemoveSequenceDialog|"
+msgid "Are you sure you want to delete the following sequence from the database?"
+msgstr "Quyidagi ketma-ketlikni maʼlumotlar bazasidan öçirişga işonçingiz komilmi?"
+
+#: server/dialogs/SendDatasetDialog.qml:93
+msgctxt "SendDatasetDialog|"
+msgid "Do you want to send the dataset to selected pupils?"
+msgstr "Maʼlumotlar töplamini tanlangan öquvçilarga yuborişni xohlaysizmi?"
+
+#: server/dialogs/SendDatasetDialog.qml:94
+msgctxt "SendDatasetDialog|"
+msgid "Are you sure you want to remove the dataset from selected pupils?"
+msgstr "Maʼlumotlar töplamini tanlangan öquvçilardan olib taşlaşga işonçingiz komilmi?"
+
+#: server/dialogs/SendDatasetDialog.qml:95
+msgctxt "SendDatasetDialog|"
+msgid "Are you sure you want to remove all the existing datasets from selected pupils?"
+msgstr "Tanlangan öquvçilardan barça mavjud maʼlumotlar töplamlarini olib taşlaşga işonçingiz komilmi?"
+
+#: server/dialogs/SendDatasetDialog.qml:129
+msgctxt "SendDatasetDialog|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/dialogs/SendSequenceDialog.qml:104
+msgctxt "SendSequenceDialog|"
+msgid "Do you want to send the sequence to selected pupils?"
+msgstr "Ketma-ketlikni tanlangan öquvçilarga yuborişni xohlaysizmi?"
+
+#: server/dialogs/SendSequenceDialog.qml:105
+msgctxt "SendSequenceDialog|"
+msgid "Are you sure you want to remove the sequence from selected pupils?"
+msgstr "Ketma-ketlikni tanlangan öquvçilardan olib taşlaşga işonçingiz komilmi?"
+
+#: server/dialogs/SendSequenceDialog.qml:106
+msgctxt "SendSequenceDialog|"
+msgid "Are you sure you want to remove all the existing sequences from selected pupils?"
+msgstr "Tanlangan öquvçilardan barça mavjud ketma-ketliklarni olib taşlaşga işonçingiz komilmi?"
+
+#: server/dialogs/SendSequenceDialog.qml:140
+msgctxt "SendSequenceDialog|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/dialogs/SequenceEditorDialog.qml:50
+msgctxt "SequenceEditorDialog|"
+msgid "Create sequence"
+msgstr "Ketma-ketlik yaratiş"
+
+#: server/dialogs/SequenceEditorDialog.qml:56
+msgctxt "SequenceEditorDialog|"
+msgid "Update sequence"
+msgstr "Ketma-ketlikni yangilaş"
+
+#: server/dialogs/SequenceEditorDialog.qml:81
+msgctxt "SequenceEditorDialog|"
+msgid "Sequence name is empty"
+msgstr "Ketma-ketlik nomi boş"
+
+#: server/dialogs/SequenceEditorDialog.qml:163
+msgctxt "SequenceEditorDialog|"
+msgid "Sequence name"
+msgstr "Ketma-ketlik nomi"
+
+#: server/dialogs/SequenceEditorDialog.qml:177
+msgctxt "SequenceEditorDialog|"
+msgid "Goal"
+msgstr "Maqsad"
+
+#: server/dialogs/SequenceEditorDialog.qml:245
+msgctxt "SequenceEditorDialog|"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: server/dialogs/SequenceEditorDialog.qml:272
+msgctxt "SequenceEditorDialog|"
+msgid "Datasets"
+msgstr "Maʼlumotlar töplamlari"
+
+#: server/dialogs/SequenceEditorDialog.qml:323
+msgctxt "SequenceEditorDialog|"
+msgid "Add"
+msgstr "Qöşiş"
+
+#: server/dialogs/SequenceEditorDialog.qml:343
+msgctxt "SequenceEditorDialog|"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: server/dialogs/SequenceEditorDialog.qml:355
+msgctxt "SequenceEditorDialog|"
+msgid "Move up"
+msgstr "Yuqoriga köçiriş"
+
+#: server/dialogs/SequenceEditorDialog.qml:367
+msgctxt "SequenceEditorDialog|"
+msgid "Move down"
+msgstr "Pastga köçiriş"
+
+#: server/dialogs/SqlLineDialog.qml:19
+msgctxt "SqlLineDialog|"
+msgid "Line details"
+msgstr "Qator tafsilotlari"
+
+#: server/dialogs/SqlLineDialog.qml:194
+msgctxt "SqlLineDialog|"
+msgid "Close"
+msgstr "Yopiş"
+
+#: server/Main.qml:48
+msgctxt "Main|"
+msgid "GCompris Teachers Tool"
+msgstr "GCompris Öqituvçilar Vositasi"
+
+#: server/panels/NavigationPanel.qml:71
+msgctxt "NavigationPanel|"
+msgid "Login"
+msgstr "Kiriş"
+
+#: server/panels/NavigationPanel.qml:79
+msgctxt "NavigationPanel|"
+msgid "Pupils and Groups"
+msgstr "Öquvçilar va Guruhlar"
+
+#: server/panels/NavigationPanel.qml:87
+msgctxt "NavigationPanel|"
+msgid "Connect devices"
+msgstr "Qurilmalarni ulaş"
+
+#: server/panels/NavigationPanel.qml:95
+msgctxt "NavigationPanel|"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: server/panels/NavigationPanel.qml:103
+msgctxt "NavigationPanel|"
+msgid "Datasets"
+msgstr "Maʼlumotlar töplamlari"
+
+#: server/panels/NavigationPanel.qml:111
+msgctxt "NavigationPanel|"
+msgid "Sequences"
+msgstr "Ketma-ketliklar"
+
+#: server/panels/NavigationPanel.qml:119
+msgctxt "NavigationPanel|"
+msgid "Charts"
+msgstr "Diagrammalar"
+
+#: server/panels/NavigationPanel.qml:127
+msgctxt "NavigationPanel|"
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#: server/panels/SelectorPanel.qml:50
+msgctxt "SelectorPanel|"
+msgid "Groups"
+msgstr "Guruhlar"
+
+#: server/panels/SelectorPanel.qml:69
+msgctxt "SelectorPanel|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/panels/SelectorPanel.qml:85
+msgctxt "SelectorPanel|"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: server/singletons/Master.qml:48
+msgctxt "Master|"
+msgid "User ID"
+msgstr "Foydalanuvçi ID si"
+
+#: server/singletons/Master.qml:49
+msgctxt "Master|"
+msgid "Name"
+msgstr "Nomi"
+
+#: server/singletons/Master.qml:50
+msgctxt "Master|"
+msgid "Names"
+msgstr "Ismlar"
+
+#: server/singletons/Master.qml:51
+msgctxt "Master|"
+msgid "Password"
+msgstr "Parol"
+
+#: server/singletons/Master.qml:52
+msgctxt "Master|"
+msgid "Users IDs"
+msgstr "Foydalanuvçi ID lari"
+
+#: server/singletons/Master.qml:53
+msgctxt "Master|"
+msgid "Activity ID"
+msgstr "Maşğulot ID si"
+
+#: server/singletons/Master.qml:54
+msgctxt "Master|"
+msgid "Activity"
+msgstr "Faoliyat turi (komnata)"
+
+#: server/singletons/Master.qml:55
+msgctxt "Master|"
+msgid "Group"
+msgstr "Guruh"
+
+#: server/singletons/Master.qml:56
+msgctxt "Master|"
+msgid "Description"
+msgstr "Tavsif"
+
+#: server/singletons/Master.qml:57
+msgctxt "Master|"
+msgid "Groups"
+msgstr "Guruhlar"
+
+#: server/singletons/Master.qml:58
+msgctxt "Master|"
+msgid "Groups IDs"
+msgstr "Guruh ID lari"
+
+#: server/singletons/Master.qml:59 server/singletons/Master.qml:63
+msgctxt "Master|"
+msgid "Date"
+msgstr "Sana"
+
+#: server/singletons/Master.qml:60 server/singletons/Master.qml:65
+msgctxt "Master|"
+msgid "Success"
+msgstr "Muvaffaqiyat"
+
+#: server/singletons/Master.qml:61
+msgctxt "Master|"
+msgid "Duration"
+msgstr "Davomiyligi"
+
+#: server/singletons/Master.qml:62
+msgctxt "Master|"
+msgid "Data"
+msgstr "Maʼlumotlar"
+
+#: server/singletons/Master.qml:64
+msgctxt "Master|"
+msgid "Count"
+msgstr "Soni"
+
+#: server/singletons/Master.qml:66
+msgctxt "Master|"
+msgid "Failed"
+msgstr "Xatolik yuz berdi"
+
+#: server/singletons/Master.qml:67
+msgctxt "Master|"
+msgid "Success ratio"
+msgstr "Muvaffaqiyat nisbati"
+
+#: server/views/charts/ActivitiesChart.qml:104
+msgctxt "ActivitiesChart|"
+msgid "Daily activities chart"
+msgstr "Kunlik maşğulotlar diagrammasi"
+
+#: server/views/charts/PupilsChart.qml:101
+msgctxt "PupilsChart|"
+msgid "User activities chart"
+msgstr "Foydalanuvçi maşğulotlari diagrammasi"
+
+#: server/views/ChartsView.qml:136
+msgctxt "ChartsView|"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: server/views/ChartsView.qml:143
+msgctxt "ChartsView|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/views/datas/AllData.qml:69
+msgctxt "AllData|"
+msgid "Available requests"
+msgstr "Mavjud sörovlar"
+
+#: server/views/datas/AllData.qml:77
+msgctxt "AllData|"
+msgid "All users activities"
+msgstr "Barça foydalanuvçilar maşğulotlari"
+
+#: server/views/datas/AllData.qml:77
+msgctxt "AllData|"
+msgid "Pupils activities"
+msgstr "Öquvçilar maşğulotlari"
+
+#: server/views/datas/AllData.qml:77
+msgctxt "AllData|"
+msgid "All groups"
+msgstr "Barça guruhlar"
+
+#: server/views/datas/AllData.qml:77
+msgctxt "AllData|"
+msgid "Failed activities"
+msgstr "Muvaffaqiyatsiz maşğulotlar"
+
+#: server/views/datas/AllData.qml:78
+msgctxt "AllData|"
+msgid "User's groups"
+msgstr "Foydalanuvçi guruhlari"
+
+#: server/views/datas/AllData.qml:78
+msgctxt "AllData|"
+msgid "Group's users"
+msgstr "Guruh foydalanuvçilari"
+
+#: server/views/datas/AllData.qml:78
+msgctxt "AllData|"
+msgid "Daily activities"
+msgstr "Kunlik maşğulotlar"
+
+#: server/views/datas/AllData.qml:78
+msgctxt "AllData|"
+msgid "Daily ratios"
+msgstr "Kunlik nisbatlar"
+
+#. Number of lines
+#: server/views/datas/AllData.qml:90
+#, qt-format
+msgctxt "AllData|"
+msgid "%1 lines"
+msgstr "%1 qator"
+
+#: server/views/datas/DuplicateData.qml:175
+msgctxt "DuplicateData|"
+msgid "Commands"
+msgstr "Buyruqlar"
+
+#: server/views/datas/DuplicateData.qml:188
+msgctxt "DuplicateData|"
+msgid "Random date"
+msgstr "Tasodifiy sana"
+
+#: server/views/datas/DuplicateData.qml:195
+msgctxt "DuplicateData|"
+msgid "Duplicate"
+msgstr "Nusxasini yaratiş"
+
+#: server/views/datas/DuplicateData.qml:199
+msgctxt "DuplicateData|"
+msgid "You are about to duplicate datas"
+msgstr "Siz maʼlumotlardan nusxa olmoqçisiz"
+
+#: server/views/datas/DuplicateData.qml:199
+#: server/views/datas/DuplicateData.qml:212
+msgctxt "DuplicateData|"
+msgid "No action now"
+msgstr "Hozir heç qanday amal yöq"
+
+#: server/views/datas/DuplicateData.qml:208
+msgctxt "DuplicateData|"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: server/views/datas/DuplicateData.qml:212
+msgctxt "DuplicateData|"
+msgid "You are about to delete data"
+msgstr "Siz maʼlumotlarni öçirmoqçisiz"
+
+#: server/views/datas/DuplicateData.qml:230
+msgctxt "DuplicateData|"
+msgid "Copy to"
+msgstr "Nusxa oliş joyi"
+
+#: server/views/DatasetsView.qml:44
+msgctxt "DatasetsView|"
+msgid "Activities"
+msgstr "Faoliyatlar"
+
+#: server/views/DatasetsView.qml:63
+msgctxt "DatasetsView|"
+msgid "Datasets"
+msgstr "Maʼlumotlar töplamlari"
+
+#: server/views/DatasetsView.qml:95
+msgctxt "DatasetsView|"
+msgid "Datasets management"
+msgstr "Maʼlumotlar töplamlarini boşqariş"
+
+#: server/views/DatasetsView.qml:113
+msgctxt "DatasetsView|"
+msgid "Create dataset"
+msgstr "Maʼlumotlar töplamini yaratiş"
+
+#: server/views/DatasetsView.qml:124
+msgctxt "DatasetsView|"
+msgid "Update dataset"
+msgstr "Maʼlumotlar töplamini yangilaş"
+
+#: server/views/DatasetsView.qml:135
+msgctxt "DatasetsView|"
+msgid "Send dataset to clients"
+msgstr "Maʼlumotlar töplamini mijozlarga yuboriş"
+
+#: server/views/DatasetsView.qml:154
+msgctxt "DatasetsView|"
+msgid "Remove dataset from clients"
+msgstr "Maʼlumotlar töplamini mijozlardan olib taşlaş"
+
+#: server/views/DatasetsView.qml:179
+msgctxt "DatasetsView|"
+msgid "Remove all datasets from clients"
+msgstr "Barça maʼlumotlar töplamlarini mijozlardan olib taşlaş"
+
+#: server/views/DatasetsView.qml:189
+msgctxt "DatasetsView|"
+msgid "Delete dataset"
+msgstr "Maʼlumotlar töplamini öçiriş"
+
+#: server/views/DevelopmentView.qml:43
+msgctxt "DevelopmentView|"
+msgid "Edit data"
+msgstr "Maʼlumotlarni tahrirlaş"
+
+#: server/views/DevelopmentView.qml:47
+msgctxt "DevelopmentView|"
+msgid "All requests"
+msgstr "Barça sörovlar"
+
+#: server/views/DevicesView.qml:52
+msgctxt "DevicesView|"
+msgid "Not connected"
+msgstr "Ulanmagan"
+
+#: server/views/DevicesView.qml:54
+msgctxt "DevicesView|"
+msgid "Incorrect password"
+msgstr "Notoğri parol"
+
+#: server/views/DevicesView.qml:56
+msgctxt "DevicesView|"
+msgid "Logged in"
+msgstr "Tizimga kirgan"
+
+#: server/views/DevicesView.qml:58
+msgctxt "DevicesView|"
+msgid "Connection lost"
+msgstr "Aloqa uzildi"
+
+#: server/views/DevicesView.qml:60
+msgctxt "DevicesView|"
+msgid "Disconnected"
+msgstr "Uzilgan"
+
+#: server/views/DevicesView.qml:62
+msgctxt "DevicesView|"
+msgid "Unknown connection status"
+msgstr "Nomaʼlum ulaniş holati"
+
+#: server/views/DevicesView.qml:84
+msgctxt "DevicesView|"
+msgid "Groups"
+msgstr "Guruhlar"
+
+#: server/views/DevicesView.qml:101
+msgctxt "DevicesView|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/views/DevicesView.qml:135
+msgctxt "DevicesView|"
+msgid "Network"
+msgstr "Tarmoq"
+
+#: server/views/DevicesView.qml:158
+msgctxt "DevicesView|"
+msgid "Connect devices"
+msgstr "Qurilmalarni ulaş"
+
+#: server/views/DevicesView.qml:171
+msgctxt "DevicesView|"
+msgid "Send login list"
+msgstr "Login röyxatini yuboriş"
+
+#: server/views/DevicesView.qml:195
+msgctxt "DevicesView|"
+msgid "Disconnect selected pupils"
+msgstr "Tanlangan öquvçilarni uziş"
+
+#: server/views/DevicesView.qml:213
+msgctxt "DevicesView|"
+msgid "Disconnect everybody"
+msgstr "Hammani uziş"
+
+#: server/views/DevicesView.qml:229
+msgctxt "DevicesView|"
+msgid "Server ID:"
+msgstr "Server ID:"
+
+#: server/views/DevicesView.qml:236
+msgctxt "DevicesView|"
+msgid "Teacher port:"
+msgstr "Öqituvçi porti:"
+
+#: server/views/DevicesView.qml:243
+msgctxt "DevicesView|"
+msgid "Connected:"
+msgstr "Ulangan:"
+
+#: server/views/DevicesView.qml:250
+msgctxt "DevicesView|"
+msgid "Logged in:"
+msgstr "Tizimga kirgan:"
+
+#: server/views/DevicesView.qml:257
+msgctxt "DevicesView|"
+msgid "Data received:"
+msgstr "Qabul qilingan maʼlumot:"
+
+#: server/views/DevicesView.qml:285
+msgctxt "DevicesView|"
+msgid "Network logs"
+msgstr "Tarmoq jurnallari"
+
+#: server/views/DevicesView.qml:297
+msgctxt "DevicesView|"
+msgid "Clear logs"
+msgstr "Jurnallarni tozalaş"
+
+#: server/views/DevicesView.qml:317
+#, qt-format
+msgctxt "DevicesView|"
+msgid "Server already running on port %1"
+msgstr "Server %1 portida allaqaçon işlab turibdi"
+
+#: server/views/LoginView.qml:43
+msgctxt "LoginView|"
+msgid "Incorrect password"
+msgstr "Notoğri parol"
+
+#: server/views/LoginView.qml:47
+msgctxt "LoginView|"
+msgid "GCompris-teachers is already running on this computer"
+msgstr "GCompris-teachers bu kompyuterda allaqaçon işlab turibdi"
+
+#: server/views/LoginView.qml:48
+msgctxt "LoginView|"
+msgid "Only data browsing is permitted"
+msgstr "Faqat maʼlumotlarni körişga ruxsat berilgan"
+
+#: server/views/LoginView.qml:89
+msgctxt "LoginView|"
+msgid "Teacher login"
+msgstr "Öqituvçi logini"
+
+#: server/views/LoginView.qml:110
+msgctxt "LoginView|"
+msgid "Password"
+msgstr "Parol"
+
+#: server/views/LoginView.qml:128
+msgctxt "LoginView|"
+msgid "Login"
+msgstr "Kiriş"
+
+#: server/views/LoginView.qml:137
+msgctxt "LoginView|"
+msgid "Create teacher database"
+msgstr "Öqituvçi maʼlumotlar bazasini yaratiş"
+
+#: server/views/LoginView.qml:158
+msgctxt "LoginView|"
+msgid "Database file:"
+msgstr "Maʼlumotlar bazasi fayli:"
+
+#: server/views/ManagePupilsView.qml:34 server/views/ManagePupilsView.qml:149
+msgctxt "ManagePupilsView|"
+msgid "Add a group"
+msgstr "Guruh qöşiş"
+
+#: server/views/ManagePupilsView.qml:44
+msgctxt "ManagePupilsView|"
+msgid "Are you sure you want to remove this group?"
+msgstr "Bu guruhni olib taşlaşga işonçingiz komilmi?"
+
+#: server/views/ManagePupilsView.qml:45
+msgctxt "ManagePupilsView|"
+msgid "Pupils will not be removed."
+msgstr "Öquvçilar olib taşlanmaydi."
+
+#: server/views/ManagePupilsView.qml:52
+msgctxt "ManagePupilsView|"
+msgid "Edit group"
+msgstr "Guruhni tahrirlaş"
+
+#: server/views/ManagePupilsView.qml:68 server/views/ManagePupilsView.qml:207
+msgctxt "ManagePupilsView|"
+msgid "Add a pupil"
+msgstr "Öquvçi qöşiş"
+
+#: server/views/ManagePupilsView.qml:74
+msgctxt "ManagePupilsView|"
+msgid "Edit pupil's name and groups"
+msgstr "Öquvçining ismi va guruhlarini tahrirlaş"
+
+#: server/views/ManagePupilsView.qml:122
+msgctxt "ManagePupilsView|"
+msgid "Groups"
+msgstr "Guruhlar"
+
+#: server/views/ManagePupilsView.qml:159
+msgctxt "ManagePupilsView|"
+msgid "Pupils and groups"
+msgstr "Öquvçilar va guruhlar"
+
+#: server/views/ManagePupilsView.qml:188
+msgctxt "ManagePupilsView|"
+msgid "Pupils management"
+msgstr "Öquvçilarni boşqariş"
+
+#: server/views/ManagePupilsView.qml:216
+msgctxt "ManagePupilsView|"
+msgid "Add to groups"
+msgstr "Guruhlarga qöşiş"
+
+#: server/views/ManagePupilsView.qml:225
+msgctxt "ManagePupilsView|"
+msgid "Remove from groups"
+msgstr "Guruhlardan olib taşlaş"
+
+#: server/views/ManagePupilsView.qml:234
+msgctxt "ManagePupilsView|"
+msgid "Export pupils"
+msgstr "Öquvçilarni eksport qiliş"
+
+#: server/views/ManagePupilsView.qml:242
+msgctxt "ManagePupilsView|"
+msgid "Import pupils"
+msgstr "Öquvçilarni import qiliş"
+
+#: server/views/ManagePupilsView.qml:251
+msgctxt "ManagePupilsView|"
+msgid "Remove pupils"
+msgstr "Öquvçilarni olib taşlaş"
+
+#: server/views/SequencesView.qml:67
+msgctxt "SequencesView|"
+msgid "Sequences"
+msgstr "Ketma-ketliklar"
+
+#: server/views/SequencesView.qml:102
+msgctxt "SequencesView|"
+msgid "Details"
+msgstr "Tafsilotlar"
+
+#: server/views/SequencesView.qml:169
+msgctxt "SequencesView|"
+msgid "Sequences management"
+msgstr "Ketma-ketliklarni boşqariş"
+
+#: server/views/SequencesView.qml:187
+msgctxt "SequencesView|"
+msgid "Create sequence"
+msgstr "Ketma-ketlik yaratiş"
+
+#: server/views/SequencesView.qml:195
+msgctxt "SequencesView|"
+msgid "Update sequence"
+msgstr "Ketma-ketlikni yangilaş"
+
+#: server/views/SequencesView.qml:204
+msgctxt "SequencesView|"
+msgid "Send sequence to clients"
+msgstr "Ketma-ketlikni mijozlarga yuboriş"
+
+#: server/views/SequencesView.qml:247
+msgctxt "SequencesView|"
+msgid "Delete sequence"
+msgstr "Ketma-ketlikni öçiriş"
+
+#: server/views/SettingsView.qml:65
+msgctxt "SettingsView|"
+msgid "Menu panel"
+msgstr "Menyu paneli"
+
+#: server/views/SettingsView.qml:66
+msgctxt "SettingsView|"
+msgid "Left"
+msgstr "Çapga"
+
+#: server/views/SettingsView.qml:66
+msgctxt "SettingsView|"
+msgid "Right"
+msgstr "Öngga"
+
+#: server/views/SettingsView.qml:77
+msgctxt "SettingsView|"
+msgid "Font size"
+msgstr "Şrift ölçami"
+
+#: server/views/SettingsView.qml:87
+msgctxt "SettingsView|"
+msgid "Theme"
+msgstr "Mavzu"
+
+#: server/views/SettingsView.qml:88
+msgctxt "SettingsView|"
+msgid "Dark"
+msgstr "Qoronği"
+
+#: server/views/SettingsView.qml:88
+msgctxt "SettingsView|"
+msgid "Light"
+msgstr "Oç"
+
+#: server/views/SettingsView.qml:103
+msgctxt "SettingsView|"
+msgid "Language selector"
+msgstr "Til tanlagiç"
+
+#: server/views/SettingsView.qml:149
+msgctxt "SettingsView|"
+msgid "Server ID"
+msgstr "Server ID"
+
+#: server/views/SettingsView.qml:171
+msgctxt "SettingsView|"
+msgid "Port"
+msgstr "Port"
+
+#: server/views/SettingsView.qml:188
+msgctxt "SettingsView|"
+msgid "Server status"
+msgstr "Server holati"
+
+#: server/views/SettingsView.qml:189
+msgctxt "SettingsView|As in 'The server is running'"
+msgid "Running"
+msgstr "Işlayapti"
+
+#: server/views/SettingsView.qml:189
+#, qt-format
+msgctxt "SettingsView|As in 'The Server is already running on port %1'"
+msgid "Already running on port %1"
+msgstr "%1 portida allaqaçon işlab turibdi"
+
+#: server/views/SettingsView.qml:197
+msgctxt "SettingsView|"
+msgid "Host name"
+msgstr "Xost nomi"
+
+#: server/views/SettingsView.qml:204
+msgctxt "SettingsView|"
+msgid "Server IP"
+msgstr "Server IP manzili"
+
+#: server/views/SettingsView.qml:211
+msgctxt "SettingsView|"
+msgid "Broadcast IPs"
+msgstr "Tarqatiş IP manzillari"
+
+#: server/views/SettingsView.qml:218
+msgctxt "SettingsView|"
+msgid "Netmask"
+msgstr "Tarmoq niqobi"
+
+#: server/views/SettingsView.qml:223
+msgctxt "SettingsView|"
+msgid "MAC address"
+msgstr "MAC manzil"
+
+#: server/views/SettingsView.qml:230
+msgctxt "SettingsView|"
+msgid "GCompris version"
+msgstr "GCompris versiyasi"
+
+#: server/views/SettingsView.qml:237
+msgctxt "SettingsView|"
+msgid "Qt version"
+msgstr "Qt versiyasi"
+
+#: server/views/SettingsView.qml:250
+msgctxt "SettingsView|"
+msgid "Teacher login"
+msgstr "Öqituvçi logini"
+
+#: server/views/SettingsView.qml:258
+msgctxt "SettingsView|"
+msgid "Database file"
+msgstr "Maʼlumotlar bazasi fayli"
+
+#: server/views/SettingsView.qml:265
+msgctxt "SettingsView|"
+msgid "Encrypted database"
+msgstr "Şifrlangan maʼlumotlar bazasi"
+
+#: server/views/SettingsView.qml:266
+msgctxt "SettingsView|"
+msgid "Yes"
+msgstr "Ha"
+
+#: server/views/SettingsView.qml:266
+msgctxt "SettingsView|"
+msgid "No"
+msgstr "Yöq"
+
+#: server/views/SettingsView.qml:271
+msgctxt "SettingsView|"
+msgid "Pupils"
+msgstr "Öquvçilar"
+
+#: server/views/SettingsView.qml:277
+msgctxt "SettingsView|"
+msgid "Groups"
+msgstr "Guruhlar"
+
+#: server/views/SettingsView.qml:290
+msgctxt "SettingsView|"
+msgid "Pupils connected"
+msgstr "Ulangan öquvçilar"
+
+#: server/views/SettingsView.qml:297
+msgctxt "SettingsView|"
+msgid "Pupils logged in"
+msgstr "Tizimga kirgan öquvçilar"
+
+#: server/views/SettingsView.qml:304
+msgctxt "SettingsView|"
+msgid "Activities data received"
+msgstr "Maşğulotlar maʼlumotlari qabul qilindi"

@@ -1,0 +1,77 @@
+Source text - Tarjima text
+Error: %1\n - Xatolik: %1\n
+Warning: %1\n - Ogohlantiriş: %1\n
+# %1\nDetails:[%3 (%2)]\n - # %1\nTafsilotlar:[%3 (%2)]\n
+Result: %4%1%5 - details:[%3 (%2)] - Natija: %4%1%5 - tafsilotlar:[%3 (%2)]
+Result: %1 - details:[%3 (%2)] - Natija: %1 - tafsilotlar:[%3 (%2)]
+Nothing was understood. To roll dice: !1d6 - full documentation: <a href="https://github.com/Rolisteam/DiceParser/blob/master/HelpMe.md">https://github.com/Rolisteam/DiceParser/blob/master/HelpMe.md</a> - Heç narsa tuşunilmadi. Zar taşlaş uçun: !1d6 - töliq hujjatlar: <a href="https://github.com/Rolisteam/DiceParser/blob/master/HelpMe.md">https://github.com/Rolisteam/DiceParser/blob/master/HelpMe.md</a>
+Unexpected character at %1 - end of command was ignored "%2" - %1 da kutilmagan belgi - buyruqning oxiri eʼtiborsiz qoldirildi "%2"
+Error:\n%1\nWarnings:\n%2 - Xatolik:\n%1\nOgohlantirişlar:\n%2
+No valid previous node - Yaroqli oldingi tugun yöq
+No dice result - Zar natijasi yöq
+No Previous node - Oldingi tugun yöq
+No result from previous node - Oldingi tugundan natija yöq
+No dice to roll - Taşlaş uçun zar yöq
+More unique values asked than possible values (D operator) - Mumkin bölgan qiymatlardan köproq noyob qiymat söraldi (D operatori)
+Condition (%1) cause an endless loop with this dice: %2 - (%1) şarti uşbu zar bilan çeksiz siklga sabab bölmoqda: %2
+Condition (%1) cause an endless loop with dice: %2 - (%1) şarti zar bilan çeksiz siklga sabab bölmoqda: %2
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No Valid Dice result - Yaroqli zar natijasi yöq
+Rolisteam Dice Parser:\n\nExample (with ! as prefix):\n!2d6\n!1d20\n!6d10e10k3 (L5R)\n\nFull documentation at: %1 - Rolisteam Dice Parser:\n\nMisol (prefiks sifatida ! bilan):\n!2d6\n!1d20\n!6d10e10k3 (L5R)\n\nTöliq hujjatlar: %1
+Rolisteam Dice Parser:\nFull documentation at - Rolisteam Dice Parser:\nTöliq hujjatlar:
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No Valid copy of result - Natijaning yaroqli nusxasi yöq
+No validator list - Tekşiruvçi röyxati yöq
+ The @ operator expects dice result. Please check the documentation to fix your command. -  @ operatori zar natijasini kutmoqda. Buyruğingizni tuzatiş uçun hujjatlarni tekşiring.
+No Valid result - Yaroqli natija yöq
+ You ask to keep %1 dice but the result only has %2 -  Siz %1 ta zarni saqlab qolişni sörayapsiz, ammo natijada faqat %2 ta bor
+List of Alias:\n - Taxalluslar röyxati:\n
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+More unique values asked than possible values (L operator) - Mumkin bölgan qiymatlardan köproq noyob qiymat söraldi (L operatori)
+No previous node before Merge operator - Birlaştiriş (Merge) operatoridan oldin tugun yöq
+No several instruction - Bir neçta körsatma yöq
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No matching result - Mos keluvçi natija yöq
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No Valid Dice result - Yaroqli zar natijasi yöq
+No previous node before Switch/Case operator - Switch/Case operatoridan oldin tugun yöq
+No scalar or dice result before Switch/Case operator - Switch/Case operatoridan oldin skalyar yoki zar natijasi yöq
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+ The a operator expects dice result. Please check the documentation and fix your command. -  a operatori zar natijasini kutmoqda. Hujjatlarni tekşiring va buyruğingizni tuzating.
+No Previous node - Oldingi tugun yöq
+No internal node to run - İşga tuşiriş uçun içki tugun yöq
+No valid result - Yaroqli natija yöq
+No Valid result in arithmetic operation: %1 - Arifmetik amalda yaroqli natija yöq: %1
+Division by zero - Nolga böliş
+No Previous node - Oldingi tugun yöq
+No Valid dice result - Yaroqli zar natijasi yöq
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No Valid dice result - Yaroqli zar natijasi yöq
+No previous node before Switch/Case operator - Switch/Case operatoridan oldin tugun yöq
+No scalar or dice result before Switch/Case operator - Switch/Case operatoridan oldin skalyar yoki zar natijasi yöq
+No value fits the Switch/Case operator - Switch/Case operatoriga heç qanday qiymat mos kelmaydi
+No Previous node - Oldingi tugun yöq
+No Valid result - Yaroqli natija yöq
+No Valid dice result - Yaroqli zar natijasi yöq
+No variable at index:%1 - %1 indeksda özgaruvçi yöq
+No Valid dice result - Yaroqli zar natijasi yöq
+Can read the parameter for Round Function. - Yaxlitlaş (Round) funksiyasi parametrini öqib bölmadi.
+Expected closing parenthesis - can't validate the inside. - Yopuvçi qavs kutilgan edi - içki qismni tekşirib bölmadi.
+Validator is missing after the c operator. Please, change it - c operatoridan keyin tekşiruvçi yöq. Iltimos, uni özgartiring
+Validator is always true for the %1 operator. Please, change it - %1 operatori uçun tekşiruvçi doimo rost. Iltimos, uni özgartiring
+Condition can't be reached, causing endless loop. Please, change the %1 option condition - Şartga erişib bölmaydi, bu çeksiz siklga olib keladi. Iltimos, %1 parametri şartini özgartiring
+Validator is missing after the %1 operator. Please, change it - %1 operatoridan keyin tekşiruvçi yöq. Iltimos, uni özgartiring
+This condition %1 introduces an endless loop. Please, change it - Bu %1 şarti çeksiz siklga olib keladi. Iltimos, uni özgartiring
+Validator is missing after the e operator. Please, change it - e operatoridan keyin tekşiruvçi yöq. Iltimos, uni özgartiring
+Missing parameter for Painter node (p) - Painter tuguni (p) uçun parametr yetişmayapti
+Dice with %1 face(s) does not exist. Please, put a value higher than 0 - %1 qirrali zar mavjud emas. Iltimos, 0 dan katta qiymat kiriting
+List is missing after the L operator. Please, add it (e.g : 1L[sword,spear,gun,arrow]) - L operatoridan keyin röyxat yöq. Iltimos, uni qöşing (masalan: 1L[sword,spear,gun,arrow])

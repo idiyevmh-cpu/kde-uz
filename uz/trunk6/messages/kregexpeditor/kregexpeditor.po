@@ -1,0 +1,1115 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: kregexpeditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 03:01+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: altnwidget.cpp:25 altnwidget.cpp:34 regexpbuttons.cpp:82
+#, kde-format
+msgid "Alternatives"
+msgstr "Muqobil variantlar"
+
+#: altnwidget.cpp:206
+#, kde-format
+msgid "Selecting several alternatives is currently not supported."
+msgstr "Bir neçta muqobil variantni tanlaş hozirça qöllab-quvvatlanmaydi."
+
+#: altnwidget.cpp:208
+#, kde-format
+msgid "Selection Invalid"
+msgstr "Tanlov notöğri"
+
+#: characterswidget.cpp:102
+#, kde-format
+msgid "- A word character\n"
+msgstr "- Söz belgisi\n"
+
+#: characterswidget.cpp:106
+#, kde-format
+msgid "- A non-word character\n"
+msgstr "- Söz bölmagan belgi\n"
+
+#: characterswidget.cpp:110
+#, kde-format
+msgid "- A digit character\n"
+msgstr "- Raqam belgisi\n"
+
+#: characterswidget.cpp:114
+#, kde-format
+msgid "- A non-digit character\n"
+msgstr "- Raqam bölmagan belgi\n"
+
+#: characterswidget.cpp:118
+#, kde-format
+msgid "- A space character\n"
+msgstr "- Böşliq belgisi\n"
+
+#: characterswidget.cpp:122
+#, kde-format
+msgid "- A non-space character\n"
+msgstr "- Böşliq bölmagan belgi\n"
+
+#: characterswidget.cpp:137
+#, kde-format
+msgctxt "a range of characters"
+msgid "- from %1 to %2\n"
+msgstr "- %1 dan %2 gaça\n"
+
+#: characterswidget.cpp:145
+#, kde-format
+msgid "Any Character Except"
+msgstr "Şulardan taşqari istalgan belgi"
+
+#: characterswidget.cpp:147
+#, kde-format
+msgid "One of Following Characters"
+msgstr "Quyidagi belgilardan biri"
+
+#: characterswidget.cpp:265
+#, kde-format
+msgid "Specify Characters"
+msgstr "Belgilarni körsating"
+
+#: characterswidget.cpp:275
+#, kde-format
+msgctxt "@option:check"
+msgid "Do not match the characters specified here"
+msgstr "Bu yerda körsatilgan belgilarga mos kelmasin"
+
+#: characterswidget.cpp:279
+#, kde-format
+msgid "Predefined Character Ranges"
+msgstr "Oldindan belgilangan belgilar oraliqlari"
+
+#: characterswidget.cpp:283
+#, kde-format
+msgctxt "@option:check"
+msgid "A word character"
+msgstr "Söz belgisi"
+
+#: characterswidget.cpp:285
+#, kde-format
+msgctxt "@option:check"
+msgid "A digit character"
+msgstr "Raqam belgisi"
+
+#: characterswidget.cpp:287
+#, kde-format
+msgctxt "@option:check"
+msgid "A space character"
+msgstr "Böşliq belgisi"
+
+#: characterswidget.cpp:290
+#, kde-format
+msgctxt "@option:check"
+msgid "A non-word character"
+msgstr "Söz bölmagan belgi"
+
+#: characterswidget.cpp:292
+#, kde-format
+msgctxt "@option:check"
+msgid "A non-digit character"
+msgstr "Raqam bölmagan belgi"
+
+#: characterswidget.cpp:294
+#, kde-format
+msgctxt "@option:check"
+msgid "A non-space character"
+msgstr "Böşliq bölmagan belgi"
+
+#: characterswidget.cpp:298
+#, kde-format
+msgid "Single Characters"
+msgstr "Yakka belgilar"
+
+#: characterswidget.cpp:310 characterswidget.cpp:331
+#, kde-format
+msgid "More Entries"
+msgstr "Köproq yozuvlar"
+
+#: characterswidget.cpp:318
+#, kde-format
+msgid "Character Ranges"
+msgstr "Belgilar oraliqlari"
+
+#: characterswidget.cpp:412
+#, kde-format
+msgid "From:"
+msgstr "Dan:"
+
+#: characterswidget.cpp:419
+#, kde-format
+msgctxt "end of range"
+msgid "To:"
+msgstr "Gaça:"
+
+#: charselector.cpp:49
+#, kde-format
+msgid "Normal Character"
+msgstr "Oddiy belgi"
+
+#: charselector.cpp:49
+#, kde-format
+msgid "Unicode Char in Hex."
+msgstr "Oltilik sanoqdagi Unicode belgisi"
+
+#: charselector.cpp:49
+#, kde-format
+msgid "Unicode Char in Oct."
+msgstr "Sakkizlik sanoqdagi Unicode belgisi"
+
+#: charselector.cpp:50
+#, kde-format
+msgid "The Bell Character (\\a)"
+msgstr "Qönğiroq belgisi (\\a)"
+
+#: charselector.cpp:50
+#, kde-format
+msgid "The Form Feed Character (\\f)"
+msgstr "Sahifani uzatiş belgisi (\\f)"
+
+#: charselector.cpp:50
+#, kde-format
+msgid "The Line Feed Character (\\n)"
+msgstr "Satrga ötiş belgisi (\\n)"
+
+#: charselector.cpp:51
+#, kde-format
+msgid "The Carriage Return Character (\\r)"
+msgstr "Karetkani qaytariş belgisi (\\r)"
+
+#: charselector.cpp:51
+#, kde-format
+msgid "The Horizontal Tab Character (\\t)"
+msgstr "Gorizontal tabulyatsiya belgisi (\\t)"
+
+#: charselector.cpp:51
+#, kde-format
+msgid "The Vertical Tab Character (\\v)"
+msgstr "Vertikal tabulyatsiya belgisi (\\v)"
+
+#: compoundwidget.cpp:35
+#, kde-format
+msgid "&Title:"
+msgstr "&Sarlavha:"
+
+#: compoundwidget.cpp:41
+#, kde-format
+msgid "&Description:"
+msgstr "&Tavsif:"
+
+#: compoundwidget.cpp:47
+#, kde-format
+msgctxt "@option:check"
+msgid "&Automatically replace using this item"
+msgstr "Uşbu element yordamida &avtomatik almaştiriş"
+
+#: compoundwidget.cpp:50
+#, kde-format
+msgid ""
+"When the content of this box is typed in to the ASCII line,<br />this box will"
+" automatically be added around it,<br />if this check box is selected."
+msgstr ""
+"Agar uşbu belgilaş katakçasi tanlangan bölsa, bu quti tarkibi ASCII satriga t"
+"erilganda,<br />uşbu quti avtomatik ravişda uning atrofiga qöşiladi."
+
+#: compoundwidget.cpp:115
+#, kde-format
+msgid "Configure Compound"
+msgstr "Tarkibli ifodani sozlaş"
+
+#: emacsregexpconverter.cpp:66
+#, kde-format
+msgid "Look ahead regular expressions not supported in Emacs style"
+msgstr "Oldinga qarovçi muntazam ifodalar Emacs uslubida qöllab-quvvatlanmaydi"
+
+#: emacsregexpconverter.cpp:171
+#, kde-format
+msgid "Word boundary and non word boundary is not supported in Emacs syntax"
+msgstr ""
+"Söz çegarasi va söz bölmagan çegara Emacs sintaksisida qöllab-quvvatlanmaydi"
+
+#: errormap.cpp:37
+#, kde-format
+msgid ""
+"Your regular expression is invalid, due to something preceding a 'line start'."
+msgstr ""
+"'Satr boşi'dan oldin nimadir kelganligi sababli muntazam ifodangiz notöğri."
+
+#: errormap.cpp:38 errormap.cpp:49 errormap.cpp:60
+#, kde-format
+msgid "Regular Expression Error"
+msgstr "Muntazam ifoda xatosi"
+
+#: errormap.cpp:48
+#, kde-format
+msgid ""
+"Your regular expression is invalid, due to something following a 'line end'."
+msgstr ""
+"'Satr oxiri'dan keyin nimadir kelganligi sababli muntazam ifodangiz notöğri."
+
+#: errormap.cpp:59
+#, kde-format
+msgid ""
+"Your regular expression is invalid. 'Look Ahead' regular expression must be th"
+"e last sub expression."
+msgstr ""
+"Muntazam ifodangiz notöğri. 'Oldinga qarovçi' muntazam ifoda oxirgi quyi ifod"
+"a bölişi kerak."
+
+#: infopage.cpp:22
+#, kde-format
+msgctxt ""
+"Translators, feel free to add yourself in the text below, asking for a postcar"
+"d ;-), also feel free to add a section saying <h2>Translators</h2>. Kind regar"
+"ds, and thanks for your work - Jesper."
+msgid ""
+"<h1>Regular Expression Editor</h1><p>What you are currently looking at is an e"
+"ditor for <i>Regular Expressions</i>.</p><p>The upper part in the middle is th"
+"e editing area, the lower part is a verification window where you can try your"
+" regular expressions right away. The row of buttons is the editing actions. Th"
+"is is actually very similar to common drawing programs. Select an editing tool"
+" to start editing your regular expression, and press the mouse button in the e"
+"diting area where you want this item inserted.</p><p>For a more detailed descr"
+"iption of this editor see the <a href=\"doc://\">info pages</a></p><h2>What is"
+" a regular expression?</h2>If you do not know what a regular expression is, th"
+"en it might be a good idea to read <a href=\"doc://whatIsARegExp\">the introdu"
+"ction to regular expressions</a>.<br />"
+msgstr ""
+"<h1>Muntazam ifodalar muharriri</h1><p>Siz hozir körib turgan narsa <i>Muntaza"
+"m ifodalar</i> muharriridir.</p><p>Örtadagi yuqori qism — tahrirlaş maydoni, p"
+"astki qism esa muntazam ifodalaringizni darhol sinab körişingiz mumkin bölgan "
+"tekşiriş oynasidir. Tugmalar qatori — tahrirlaş amallari. Bu aslida oddiy rasm"
+" çiziş dasturlariga juda öxşaydi. Muntazam ifodangizni tahrirlaşni boşlaş uçu"
+"n tahrirlaş vositasini tanlang va uşbu elementni kiritmoqçi bölgan joyda tahri"
+"rlaş maydonida siçqonça tugmasini bosing.</p><p>Uşbu muharrirning batafsilroq "
+"tavsifi uçun <a href=\"doc://\">maʼlumot sahifalariga</a> qarang</p><h2>Muntaz"
+"am ifoda nima?</h2>Agar muntazam ifoda nima ekanligini bilmasangiz, <a href=\""
+"doc://whatIsARegExp\">muntazam ifodalarga kiriş</a>ni öqib çiqiş foydali böliş"
+"i mumkin.<br />"
+
+#: KMultiFormListBox/ccp.cpp:58
+#, kde-format
+msgid "Cut"
+msgstr "Kesiş"
+
+#: KMultiFormListBox/ccp.cpp:59 KMultiFormListBox/kmultiformlistbox-windowed.cpp:59
+#, kde-format
+msgid "Copy"
+msgstr "Nusxalaş"
+
+#: KMultiFormListBox/ccp.cpp:60
+#, kde-format
+msgid "Paste"
+msgstr "Qöyiş"
+
+#: KMultiFormListBox/ccp.cpp:61
+#, kde-format
+msgid "Insert Blank"
+msgstr "Böş joy kiritiş"
+
+#: KMultiFormListBox/kmultiformlistbox-multivisible.cpp:244
+#, kde-format
+msgid "Due to a bug, it is not possible to remove the last element."
+msgstr "Dastur xatosi tufayli oxirgi elementni olib taşlaş mumkin emas."
+
+#: KMultiFormListBox/kmultiformlistbox-multivisible.cpp:244
+#, kde-format
+msgid "Internal Error"
+msgstr "Içki xato"
+
+#: KMultiFormListBox/kmultiformlistbox-multivisible.cpp:266
+#, kde-format
+msgid "There is no element on the clipboard to paste in."
+msgstr "Joylaş uçun almaşinuv buferida heç qanday element yöq."
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:46
+#, kde-format
+msgid "Edit"
+msgstr "Tahrirlaş"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:53
+#: userdefinedregexps.cpp:142
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:66
+#, kde-format
+msgid "Up"
+msgstr "Yuqoriga"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:72
+#, kde-format
+msgid "Down"
+msgstr "Pastga"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:152
+#, kde-format
+msgid "Delete item \"%1\"?"
+msgstr "\"%1\" elementini öçirasizmi?"
+
+#: KMultiFormListBox/kmultiformlistbox-windowed.cpp:152
+#, kde-format
+msgid "Delete Item"
+msgstr "Elementni öçiriş"
+
+#: KMultiFormListBox/kmultiformlistbox.h:63
+#, kde-format
+msgid "Add"
+msgstr "Qöşiş"
+
+#: KMultiFormListBox/widgetwindow.cpp:35
+#, kde-format
+msgid "Widget Configuration"
+msgstr "Vidjet moslamasi"
+
+#: kregexpeditorprivate.cpp:47
+#, kde-format
+msgid "Compound regular expression:"
+msgstr "Tarkibli muntazam ifoda:"
+
+#: kregexpeditorprivate.cpp:49
+#, kde-format
+msgid ""
+"In this window you will find predefined regular expressions. Both regular expr"
+"essions you have developed and saved, and regular expressions shipped with the"
+" system."
+msgstr ""
+"Uşbu oynada siz oldindan belgilangan muntazam ifodalarni topasiz: ham özingiz "
+"işlab çiqib saqlagan muntazam ifodalar, ham tizim bilan birga keladigan muntaz"
+"am ifodalar."
+
+#: kregexpeditorprivate.cpp:59
+#, kde-format
+msgid ""
+"In this window you will develop your regular expressions. Select one of the ac"
+"tions from the action buttons above, and click the mouse in this window to ins"
+"ert the given action."
+msgstr ""
+"Uşbu oynada siz öz muntazam ifodalaringizni yaratasiz. Yuqoridagi amallar tugm"
+"alaridan birini tanlang va berilgan amalni kiritiş uçun uşbu oynada siçqonçani"
+" bosing."
+
+#: kregexpeditorprivate.cpp:68
+#, kde-format
+msgid ""
+"<p>Type in some text in this window, and see what the regular expression you h"
+"ave developed matches.</p><p>Each second match will be colored in red and each"
+" other match will be colored blue, simply so you can distinguish them from eac"
+"h other.</p><p>If you select part of the regular expression in the editor wind"
+"ow, then this part will be highlighted - This allows you to <i>debug</i> your "
+"regular expressions</p>"
+msgstr ""
+"<p>Uşbu oynaga biror matn kiriting va siz yaratgan muntazam ifoda nimaga mos k"
+"elişini köring.</p><p>Har ikkinçi moslik qizil rangga, qolgan har bir moslik e"
+"sa kök rangga böyaladi, bu ularni bir-biridan oson ajratiş imkonini beradi.</p"
+"><p>Agar muharrir oynasida muntazam ifodaning bir qismini tanlasangiz, uşbu qi"
+"sm ajratib körsatiladi — bu sizga muntazam ifodalaringizni <i>sozlaş</i> imkon"
+"ini beradi</p>"
+
+#: kregexpeditorprivate.cpp:109
+#, kde-format
+msgid "ASCII syntax:"
+msgstr "ASCII sintaksisi:"
+
+#: kregexpeditorprivate.cpp:123
+#, kde-format
+msgid ""
+"<p>This is the regular expression in ASCII syntax. You are likely only to be i"
+"nterested in this if you are a programmer, and need to develop a regular expre"
+"ssion using QRegExp.</p><p>You may develop your regular expression both by usi"
+"ng the graphical editor, and by typing the regular expression in this line edi"
+"t.</p>"
+msgstr ""
+"<p>Bu ASCII sintaksisidagi muntazam ifodadir. Agar siz dasturçi bölsangiz va Q"
+"RegExp yordamida muntazam ifoda yaratişingiz kerak bölsa, bu sizni qiziqtiriş"
+"i mumkin.</p><p>Muntazam ifodangizni ham grafik muharrir yordamida, ham uşbu k"
+"iritiş satriga muntazam ifodani teriş orqali yaratişingiz mumkin.</p>"
+
+#: kregexpeditorprivate.cpp:347
+#, kde-format
+msgid "Could not open file '%1' for reading"
+msgstr "'%1' faylini öqiş uçun oçib bölmadi"
+
+#: kregexpeditorwindow.cpp:35
+#, kde-format
+msgctxt "@title:window"
+msgid "Regular Expression Editor"
+msgstr "Muntazam ifodalar muharriri"
+
+#: kregexpeditorwindow.cpp:84
+#, kde-format
+msgid "Verify regular expression"
+msgstr "Muntazam ifodani tekşiriş"
+
+#: kregexpeditorwindow.cpp:90
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Load text"
+msgstr "Matnni yuklaş"
+
+#: kregexpeditorwindow.cpp:91
+#, kde-format
+msgid "Load text in the verifier window"
+msgstr "Tekşiruvçi oynasiga matnni yuklaş"
+
+#: kregexpeditorwindow.cpp:101
+#, kde-format
+msgid "Verify on the Fly"
+msgstr "Yöl-yölakay tekşiriş"
+
+#: kregexpeditorwindow.cpp:108
+#, kde-format
+msgid "Toggle on-the-fly verification of regular expression"
+msgstr "Muntazam ifodani yöl-yölakay tekşirişni yoqiş/öçiriş"
+
+#: kregexpeditorwindow.cpp:110
+#, kde-format
+msgid ""
+"Enabling this option will make the verifier update for each edit. If the verif"
+"y window contains much text, or if the regular expression is either complex or"
+" matches a lot of time, this may be very slow."
+msgstr ""
+"Uşbu parametrni yoqiş tekşiruvçini har bir tahrirdan söng yangilanişiga olib "
+"keladi. Agar tekşiriş oynasida köp matn bölsa yoki muntazam ifoda murakkab böl"
+"sa yoxud köp marta mos kelsa, bu juda sekin işlaşi mumkin."
+
+#: kregexpeditorwindow.cpp:115
+#, kde-format
+msgid "Match Greedy"
+msgstr "Oçköslik bilan moslaş (Greedy)"
+
+#: kregexpeditorwindow.cpp:122
+#, kde-format
+msgid "Toggle greedy matching when verifying the regular expression."
+msgstr "Muntazam ifodani tekşirişda oçköslik bilan moslaşni yoqiş/öçiriş."
+
+#: kregexpeditorwindow.cpp:123
+#, kde-format
+msgid ""
+"When this option is enabled, the regular expression will be evaluated on a so-"
+"called greedy way."
+msgstr ""
+"Uşbu parametr yoqilganida, muntazam ifoda 'oçköz' (greedy) usulda baholanadi."
+
+#: kregexpeditorwindow.cpp:126
+#, kde-format
+msgctxt "@title:menu"
+msgid "RegExp Languages"
+msgstr "RegExp tillari"
+
+#: lookaheadwidget.cpp:39
+#, kde-format
+msgid "Pos. Look Ahead"
+msgstr "Musbat oldinga qaraş"
+
+#: lookaheadwidget.cpp:41
+#, kde-format
+msgid "Neg. Look Ahead"
+msgstr "Manfiy oldinga qaraş"
+
+#: main.cpp:26
+#, kde-format
+msgid "RegExp Editor"
+msgstr "RegExp muharriri"
+
+#: main.cpp:28
+#, kde-format
+msgid "Editor for Regular Expressions"
+msgstr "Muntazam ifodalar uçun muharrir"
+
+#: main.cpp:30
+#, kde-format
+msgid "(c) 2002-2003 Jesper K. Pedersen"
+msgstr "(c) 2002-2003 Jesper K. Pedersen"
+
+#: main.cpp:31
+#, kde-format
+msgid "Laurent Montel"
+msgstr "Laurent Montel"
+
+#: main.cpp:31
+#, kde-format
+msgid "Developer"
+msgstr "Dasturçi"
+
+#: main.cpp:32
+#, kde-format
+msgctxt "@info:credit"
+msgid "Carl Schwan"
+msgstr "Carl Schwan"
+
+#: main.cpp:33
+#, kde-format
+msgctxt "@info:credit"
+msgid "Port to Qt6"
+msgstr "Qt6 ga ötkaziş"
+
+#: predefined/General/anything.regexp:5
+#, kde-format
+msgid "anything"
+msgstr "istalgan narsa"
+
+#: predefined/General/anything.regexp:6
+#, kde-format
+msgid "This regular expression matches anything."
+msgstr "Uşbu muntazam ifoda istalgan narsaga mos keladi."
+
+#: predefined/General/spaces.regexp:5
+#, kde-format
+msgid "spaces"
+msgstr "böşliqlar"
+
+#: predefined/General/spaces.regexp:6
+#, kde-format
+msgid "Matches an arbitrary amount of whitespace."
+msgstr "Istalgan miqdordagi böşliqlarga mos keladi."
+
+#: qregexpparser.y:205
+#, kde-format
+msgid ""
+"<p>Back reference regular expressions are not supported.</p><p><tt>\\1</tt>, <"
+"tt>\\2</tt>, ... are <i>back references</i>, meaning they refer to previous ma"
+"tches. Unfortunately this is not supported in the current version of this edit"
+"or.</p><p>In the graphical area the text <b>%1</b> has been inserted. This is "
+"however just a workaround to ensure that the application handles the regexp at"
+" all. Therefore, as soon as you edit the regular expression in the graphical a"
+"rea, the back reference will be replaced by matching the text <b>%2</b> litera"
+"lly.</p>"
+msgstr ""
+"<p>Orqaga havolali muntazam ifodalar qöllab-quvvatlanmaydi.</p><p><tt>\\1</tt>"
+", <tt>\\2</tt>, ... — bular <i>orqaga havolalar</i> bölib, oldingi mosliklarga"
+" işora qiladi. Afsuski, uşbu muharrirning joriy versiyasida bu qöllab-quvvatla"
+"nmaydi.</p><p>Grafik maydonga <b>%1</b> matni kiritildi. Biroq, bu ilova munta"
+"zam ifodani umuman qayta işlaşini taʼminlaş uçun vaqtinçalik yeçimdir. Şuning"
+" uçun, grafik maydonda muntazam ifodani tahrirlaşingiz bilanoq, orqaga havola "
+"<b>%2</b> matnini aynan moslaş bilan almaştiriladi.</p>"
+
+#: qregexpparser.y:214
+#, kde-format
+msgid "Back reference regular expressions not supported"
+msgstr "Orqaga havolali muntazam ifodalar qöllab-quvvatlanmaydi"
+
+#: regexpbuttons.cpp:36
+#, kde-format
+msgid "Selection tool"
+msgstr "Tanlaş vositasi"
+
+#: regexpbuttons.cpp:38
+#, kde-format
+msgid ""
+"<p>This will change the state of the editor to <i>selection state</i>.</p><p>I"
+"n this state you will not be inserting <i>regexp items</i>, but instead select"
+" them. To select a number of items, press down the left mouse button and drag "
+"it over the items.</p><p>When you have selected a number of items, you may use"
+" cut/copy/paste. These functions are found in the right mouse button menu.</p>"
+msgstr ""
+"<p>Bu muharrir holatini <i>tanlaş holati</i>ga özgartiradi.</p><p>Uşbu holatda"
+" siz <i>regexp elementlari</i>ni kiritmaysiz, balki ularni tanlaysiz. Bir neçt"
+"a elementlarni tanlaş uçun siçqonçaning çap tugmasini bosib turing va elementl"
+"ar ustidan sudrang.</p><p>Bir neçta elementlarni tanlaganingizdan söng, kesib "
+"oliş/nusxalaş/joylaş amallaridan foydalanişingiz mumkin. Uşbu funksiyalar siç"
+"qonçaning öng tugmasi menyusida joylaşgan.</p>"
+
+#: regexpbuttons.cpp:49
+#, kde-format
+msgid "Text"
+msgstr "Matn"
+
+#: regexpbuttons.cpp:50
+#, kde-format
+msgid ""
+"<qt>This will insert a text field, where you may write text. The text you writ"
+"e will be matched literally. (i.e. you do not need to escape any characters)</"
+"qt>"
+msgstr ""
+"<qt>Bu matn yozişingiz mumkin bölgan matn maydonini kiritadi. Siz yozgan matn"
+" aynan mos keladi (yaʼni heç qanday belgilarni ekranlaşingiz şarti yöq)</qt>"
+
+#: regexpbuttons.cpp:56
+#, kde-format
+msgid "A single character specified in a range"
+msgstr "Oraliqda körsatilgan bitta belgi"
+
+#: regexpbuttons.cpp:57
+#, kde-format
+msgid ""
+"<p>This will match a single character from a predefined range.</p><p>When you "
+"insert this widget a dialog box will appear, which lets you specify which char"
+"acters this <i>regexp item</i> will match.</p>"
+msgstr ""
+"<p>Bu oldindan belgilangan oraliqdagi bitta belgiga mos keladi.</p><p>Uşbu vid"
+"jetni kiritganingizda muloqot oynasi paydo böladi, u uşbu <i>regexp elementi</"
+"i> qaysi belgilarga mos kelişini körsatiş imkonini beradi.</p>"
+
+#: regexpbuttons.cpp:62
+#, kde-format
+msgid "Any character"
+msgstr "Istalgan belgi"
+
+#: regexpbuttons.cpp:62
+#, kde-format
+msgid "<qt>This will match any single character</qt>"
+msgstr "<qt>Bu istalgan bitta belgiga mos keladi</qt>"
+
+#: regexpbuttons.cpp:67
+#, kde-format
+msgid "Repeated content"
+msgstr "Takrorlanuvçi tarkib"
+
+#: regexpbuttons.cpp:68
+#, kde-format
+msgid ""
+"<qt>This <i>regexp item</i> will repeat the <i>regexp items</i> it surrounds a"
+" specified number of times.<br />The number of times to repeat may be specifie"
+"d using ranges; e.g. it could be specified that it should match from 2 to 4 ti"
+"mes, that it should match exactly 5 times, or that it should match at least on"
+"e time.<br />Examples:<br />If you specify that it should match <i>any</i> tim"
+"e, and the content it surrounds is <tt>abc</tt>, then this <i>regexp item</i> "
+"will match the empty string, the string <tt>abc</tt>, the string <tt>abcabc</t"
+"t>, the string <tt>abcabcabcabc</tt>, etc.</qt>"
+msgstr ""
+"<qt>Uşbu <i>regexp elementi</i> özi örab turgan <i>regexp elementlari</i>ni kö"
+"rsatilgan marta takrorlaydi.<br />Takrorlaşlar soni oraliqlar yordamida körsat"
+"ilişi mumkin; masalan, u 2 martadan 4 martagaça mos kelişi, aynan 5 marta mos "
+"kelişi yoki kamida bir marta mos kelişi kerakligini körsatiş mumkin.<br />Miso"
+"llar:<br />Agar siz u <i>istalgan</i> marta mos kelişi kerakligini körsatsangi"
+"z va u örab turgan tarkib <tt>abc</tt> bölsa, u holda uşbu <i>regexp elementi<"
+"/i> böş satrga, <tt>abc</tt> satriga, <tt>abcabc</tt> satriga, <tt>abcabcabcab"
+"c</tt> satriga va hokazolarga mos keladi.</qt>"
+
+#: regexpbuttons.cpp:83
+#, kde-format
+msgid ""
+"<p>This <i>regexp item</i> will match any of its alternatives.</p><p>Alternati"
+"ves are specified by placing <i>regexp items</i> on top of each other inside t"
+"his widget.</p>"
+msgstr ""
+"<p>Uşbu <i>regexp elementi</i> öz muqobil variantlaridan istalgan biriga mos k"
+"eladi.</p><p>Muqobil variantlar uşbu vidjet içida <i>regexp elementlari</i>ni "
+"bir-birining ustiga joylaştiriş orqali körsatiladi.</p>"
+
+#: regexpbuttons.cpp:90
+#, kde-format
+msgid "Compound regexp"
+msgstr "Tarkibli regexp"
+
+#: regexpbuttons.cpp:91
+#, kde-format
+msgid ""
+"<qt>This <i>regexp item</i> serves two purposes:<ul><li>It makes it possible f"
+"or you to collapse a huge <i>regexp item</i> into a small box. This makes it e"
+"asier for you to get an overview of large <i>regexp items</i>. This is especia"
+"lly useful if you load a predefined <i>regexp item</i> that you perhaps do not"
+" care about the inner workings of.</qt>"
+msgstr ""
+"<qt>Uşbu <i>regexp elementi</i> ikkita maqsadga xizmat qiladi:<ul><li>Bu sizga"
+" katta <i>regexp elementi</i>ni kiçik qutiga yiğiş imkonini beradi. Bu katta "
+"<i>regexp elementlari</i>ni umumiy közdan keçirişni osonlaştiradi. Bu, ayniqs"
+"a, içki tuzilişi bilan qiziqmaydigan oldindan belgilangan <i>regexp elementi</"
+"i>ni yuklaganingizda foydalidir.</qt>"
+
+#: regexpbuttons.cpp:98
+#, kde-format
+msgid "Beginning of line"
+msgstr "Satrning boşi"
+
+#: regexpbuttons.cpp:98
+#, kde-format
+msgid "<qt>This will match the beginning of a line.</qt>"
+msgstr "<qt>Bu satrning boşiga mos keladi.</qt>"
+
+#: regexpbuttons.cpp:101
+#, kde-format
+msgid "End of line"
+msgstr "Satrning oxiri"
+
+#: regexpbuttons.cpp:101
+#, kde-format
+msgid "<qt>This will match the end of a line.</qt>"
+msgstr "<qt>Bu satrning oxiriga mos keladi.</qt>"
+
+#: regexpbuttons.cpp:106
+#, kde-format
+msgid "Word boundary"
+msgstr "Söz çegarasi"
+
+#: regexpbuttons.cpp:107
+#, kde-format
+msgid ""
+"<qt>This asserts a word boundary (This part does not actually match any charac"
+"ters)</qt>"
+msgstr ""
+"<qt>Bu söz çegarasini tekşiradi (Bu qism aslida heç qanday belgilarga mos kelm"
+"aydi)</qt>"
+
+#: regexpbuttons.cpp:112
+#, kde-format
+msgid "Non Word boundary"
+msgstr "Söz bölmagan çegara"
+
+#: regexpbuttons.cpp:113
+#, kde-format
+msgid ""
+"<qt>This asserts a non-word boundary (This part does not actually match any ch"
+"aracters)</qt>"
+msgstr ""
+"<qt>Bu söz bölmagan çegarani tekşiradi (Bu qism aslida heç qanday belgilarga m"
+"os kelmaydi)</qt>"
+
+#: regexpbuttons.cpp:119
+#, kde-format
+msgid "Positive Look Ahead"
+msgstr "Musbat oldinga qaraş"
+
+#: regexpbuttons.cpp:120
+#, kde-format
+msgid ""
+"<qt>This asserts a regular expression (This part does not actually match any c"
+"haracters). You can only use this at the end of a regular expression.</qt>"
+msgstr ""
+"<qt>Bu muntazam ifodani tekşiradi (Bu qism aslida heç qanday belgilarga mos ke"
+"lmaydi). Bundan faqat muntazam ifodaning oxirida foydalanişingiz mumkin.</qt>"
+
+#: regexpbuttons.cpp:126
+#, kde-format
+msgid "Negative Look Ahead"
+msgstr "Manfiy oldinga qaraş"
+
+#: regexpbuttons.cpp:127
+#, kde-format
+msgid ""
+"<qt>This asserts a regular expression that must not match (This part does not "
+"actually match any characters). You can only use this at the end of a regular "
+"expression.</qt>"
+msgstr ""
+"<qt>Bu mos kelmasligi kerak bölgan muntazam ifodani tekşiradi (Bu qism aslida "
+"heç qanday belgilarga mos kelmaydi). Bundan faqat muntazam ifodaning oxirida f"
+"oydalanişingiz mumkin.</qt>"
+
+#: regexpeditorwindow.cpp:203
+#, kde-format
+msgid "There is no selection."
+msgstr "Tanlov yöq."
+
+#: regexpeditorwindow.cpp:203
+#, kde-format
+msgid "Missing Selection"
+msgstr "Tanlov yetişmayapti"
+
+#: regexpeditorwindow.cpp:268
+#, kde-format
+msgid "There is no widget under cursor."
+msgstr "Kursor ostida heç qanday vidjet yöq."
+
+#: regexpeditorwindow.cpp:268
+#, kde-format
+msgid "Invalid Operation"
+msgstr "Notöğri amal"
+
+#: regexpeditorwindow.cpp:322
+#, kde-format
+msgid "C&ut"
+msgstr "&Kesib oliş"
+
+#: regexpeditorwindow.cpp:325
+#, kde-format
+msgid "&Copy"
+msgstr "&Nusxalaş"
+
+#: regexpeditorwindow.cpp:328
+#, kde-format
+msgid "&Paste"
+msgstr "&Qöyiş"
+
+#: regexpeditorwindow.cpp:333
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#: regexpeditorwindow.cpp:336
+#, kde-format
+msgid "&Save Regular Expression..."
+msgstr "Muntazam ifodani &saqlaş..."
+
+#: regexpeditorwindow.cpp:376
+#, kde-format
+msgid "Name for Regular Expression"
+msgstr "Muntazam ifoda nomi"
+
+#: regexpeditorwindow.cpp:376
+#, kde-format
+msgid "Enter name:"
+msgstr "Nomini kiriting:"
+
+#: regexpeditorwindow.cpp:381
+#, kde-format
+msgid "Empty name is not supported"
+msgstr "Böş nom qöllab-quvvatlanmaydi"
+
+#: regexpeditorwindow.cpp:381
+#, kde-format
+msgid "Save Regular Expression"
+msgstr "Muntazam ifodani saqlaş"
+
+#: regexpeditorwindow.cpp:390
+#, kde-format
+msgid "<p>Overwrite named regular expression <b>%1</b></p>"
+msgstr "<p><b>%1</b> nomli muntazam ifoda almaştirilsinmi</p>"
+
+#: regexpeditorwindow.cpp:400
+#, kde-format
+msgid "Could not open file for writing: %1"
+msgstr "Faylni yoziş uçun oçib bölmadi: %1"
+
+#: repeatregexp.cpp:47 repeatregexp.cpp:58
+#, kde-format
+msgid ""
+"<p>Value for attribute <b>%1</b> was not an integer for element <b>%2</b></p><"
+"p>It contained the value <b>%3</b></p>"
+msgstr ""
+"<p><b>%2</b> elementi uçun <b>%1</b> atributining qiymati butun son emas edi</"
+"p><p>Unda <b>%3</b> qiymati mavjud edi</p>"
+
+#: repeatregexp.cpp:52 repeatregexp.cpp:63 textrangeregexp.cpp:136
+#: textregexp.cpp:42 widgetfactory.cpp:152 widgetfactory.cpp:183
+#: widgetfactory.cpp:192
+#, kde-format
+msgid "Error While Loading From XML File"
+msgstr "XML faylidan yuklaşda xatolik"
+
+#: repeatwidget.cpp:62
+#, kde-format
+msgid "Number of Times to Repeat Content"
+msgstr "Tarkibni takrorlaşlar soni"
+
+#: repeatwidget.cpp:170
+#, kde-format
+msgid "Times to Match"
+msgstr "Mos kelişlar soni"
+
+#: repeatwidget.cpp:177
+#, kde-format
+msgctxt "@option:radio"
+msgid "Any number of times (including zero times)"
+msgstr "Istalgan marta (nol marta ham)"
+
+#: repeatwidget.cpp:184
+#, kde-format
+msgid "At least"
+msgstr "Kamida"
+
+#: repeatwidget.cpp:185
+#, kde-format
+msgid "At most"
+msgstr "Köpida"
+
+#: repeatwidget.cpp:186
+#, kde-format
+msgid "Exactly"
+msgstr "Aynan"
+
+#: repeatwidget.cpp:189
+#, kde-format
+msgctxt "@option:radio"
+msgid "From"
+msgstr "Qayerdan"
+
+#: repeatwidget.cpp:201
+#, kde-format
+msgid "to"
+msgstr "dan"
+
+#: repeatwidget.cpp:209 repeatwidget.cpp:235
+#, kde-format
+msgid "time(s)"
+msgstr "marta"
+
+#: repeatwidget.cpp:285
+#, kde-format
+msgid "Repeated Any Number of Times"
+msgstr "Istalgan marta takrorlangan"
+
+#: repeatwidget.cpp:287
+#, kde-format
+msgid "Repeated at Least 1 Time"
+msgid_plural "Repeated at Least %1 Times"
+msgstr[0] "Kamida 1 marta takrorlangan"
+msgstr[1] "Kamida %1 marta takrorlangan"
+
+#: repeatwidget.cpp:289
+#, kde-format
+msgid "Repeated at Most 1 Time"
+msgid_plural "Repeated at Most %1 Times"
+msgstr[0] "Köpida 1 marta takrorlangan"
+msgstr[1] "Köpida %1 marta takrorlangan"
+
+#: repeatwidget.cpp:291
+#, kde-format
+msgid "Repeated Exactly 1 Time"
+msgid_plural "Repeated Exactly %1 Times"
+msgstr[0] "Aynan 1 marta takrorlangan"
+msgstr[1] "Aynan %1 marta takrorlangan"
+
+#: repeatwidget.cpp:293
+#, kde-format
+msgid "Repeated From %1 to %2 Times"
+msgstr "%1 martadan %2 martagaça takrorlangan"
+
+#: textrangeregexp.cpp:135
+#, kde-format
+msgid ""
+"<p>Invalid sub element to element <b>TextRange</b>. Tag was <b>%1</b></p>"
+msgstr ""
+"<p><b>TextRange</b> elementi uçun notöğri quyi element. Teg <b>%1</b> edi</p>"
+
+#: textregexp.cpp:42
+#, kde-format
+msgid "<p>Element <b>Text</b> did not contain any textual data.</p>"
+msgstr "<p><b>Text</b> elementida heç qanday matnli maʼlumot yöq edi.</p>"
+
+#: userdefinedregexps.cpp:55
+#, kde-format
+msgid "User Defined"
+msgstr "Foydalanuvçi tomonidan belgilangan"
+
+#: userdefinedregexps.cpp:76
+#, kde-format
+msgid "general"
+msgstr "umumiy"
+
+#: userdefinedregexps.cpp:90
+#, kde-format
+msgid "Could not open file for reading: %1"
+msgstr "Faylni öqiş uçun oçib bölmadi: %1"
+
+#: userdefinedregexps.cpp:100
+#, kde-format
+msgid "File %1 containing user defined regular expression contained an error"
+msgstr ""
+"Foydalanuvçi tomonidan belgilangan muntazam ifodani öz içiga olgan %1 faylida "
+"xatolik mavjud"
+
+#: userdefinedregexps.cpp:143
+#, kde-format
+msgid "Rename"
+msgstr "Qayta nomlaş"
+
+#: userdefinedregexps.cpp:184
+#, kde-format
+msgid "Rename Item"
+msgstr "Elementni qayta nomlaş"
+
+#: userdefinedregexps.cpp:184
+#, kde-format
+msgid "New name:"
+msgstr "Yangi nomi:"
+
+#: userdefinedregexps.cpp:191
+#, kde-format
+msgid "<p>Overwrite named regular expression <b>%1</b>?</p>"
+msgstr "<p><b>%1</b> nomli muntazam ifodani almaştirasizmi?</p>"
+
+#: userdefinedregexps.cpp:194
+#, kde-format
+msgid "Do Not Overwrite"
+msgstr "Almaştirilmasin"
+
+#: widgetfactory.cpp:152
+#, kde-format
+msgid "<p>Unknown tag while reading XML. Tag was <b>%1</b></p>"
+msgstr "<p>XML'ni öqiş vaqtida nomaʼlum teg. Teg <b>%1</b> edi</p>"
+
+#: widgetfactory.cpp:174
+#, kde-format
+msgid "Error while loading regular expression from XML."
+msgstr "XML'dan muntazam ifodani yuklaşda xatolik."
+
+#: widgetfactory.cpp:175
+#, kde-format
+msgid "Error While Loading Regular Expression From XML"
+msgstr "XML'dan muntazam ifodani yuklaşda xatolik"
+
+#: widgetfactory.cpp:182
+#, kde-format
+msgid "<p>XML file did not contain a <b>%1</b> tag.</p>"
+msgstr "<p>XML faylida <b>%1</b> tegi mavjud emas edi.</p>"
+
+#: widgetfactory.cpp:189
+#, kde-format
+msgid ""
+"<p>Error while reading XML file. The element just below the tag <b>%1</b> was "
+"not an element.</p>"
+msgstr ""
+"<p>XML faylini öqişda xatolik. <b>%1</b> tegining darhol ostidagi element elem"
+"ent emas edi.</p>"
+
+#: zerowidgets.cpp:60
+#, kde-format
+msgid ""
+"Any\n"
+"Character"
+msgstr ""
+"Istalgan\n"
+"belgi"
+
+#: zerowidgets.cpp:73
+#, kde-format
+msgid ""
+"Line\n"
+"Start"
+msgstr ""
+"Satr\n"
+"boşi"
+
+#: zerowidgets.cpp:86
+#, kde-format
+msgid ""
+"Line\n"
+"End"
+msgstr ""
+"Satr\n"
+"oxiri"
+
+#: zerowidgets.cpp:99
+#, kde-format
+msgid ""
+"Word\n"
+"Boundary"
+msgstr ""
+"Söz\n"
+"çegarasi"
+
+#: zerowidgets.cpp:112
+#, kde-format
+msgid ""
+"Non-word\n"
+"Boundary"
+msgstr ""
+"Söz bölmagan\n"
+"çegara"

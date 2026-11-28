@@ -1,0 +1,552 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek İdiyev <info@idiyev.uz>
+msgid ""
+msgstr ""
+"Project-Id-Version: klettres\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-03 00:39+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: klettres.cpp:91
+#, kde-format
+msgid ""
+"The file sounds.xml was not found in\n"
+"$KDEDIR/share/apps/klettres/\n"
+"\n"
+"Please install this file and start KLettres again.\n"
+"\n"
+msgstr ""
+"sounds.xml fayli\n"
+"$KDEDIR/share/apps/klettres/ katalogida topilmadi\n"
+"\n"
+"Iltimos, uşbu faylni örnating va KLettresʼni qayta işga tuşiring.\n"
+"\n"
+
+#: klettres.cpp:94
+#, kde-format
+msgid "KLettres - Error"
+msgstr "KLettres - Xato"
+
+#: klettres.cpp:116
+#, kde-format
+msgid "New Sound"
+msgstr "Yangi tovuş"
+
+#: klettres.cpp:120
+#, kde-format
+msgid "Play a new sound"
+msgstr "Yangi tovuşni çaliş"
+
+#: klettres.cpp:121
+#, kde-format
+msgid ""
+"You can play a new sound by clicking this button or using the File menu, New S"
+"ound."
+msgstr ""
+"Yangi tovuşni uşbu tugmani bosib yoki Fayl menyusidan Yangi tovuş bandini tanl"
+"ab çalişingiz mumkin."
+
+#: klettres.cpp:124
+#, kde-format
+msgid "Get Alphabet in New Language..."
+msgstr "Yangi tilda alifboni oliş..."
+
+#: klettres.cpp:129
+#, kde-format
+msgid "Replay Sound"
+msgstr "Tovuşni qayta çaliş"
+
+#: klettres.cpp:132
+#, kde-format
+msgid "Play the same sound again"
+msgstr "Xuddi şu tovuşni yana çaliş"
+
+#: klettres.cpp:134
+#, kde-format
+msgid ""
+"You can replay the same sound again by clicking this button or using the File "
+"menu, Replay Sound."
+msgstr ""
+"Xuddi şu tovuşni uşbu tugmani bosib yoki Fayl menyusidan Tovuşni qayta çaliş b"
+"andini tanlab qayta çalişingiz mumkin."
+
+#: klettres.cpp:140
+#, kde-format
+msgctxt "@label:listbox which difficulty level to use"
+msgid "L&evel"
+msgstr "&Bosqiç"
+
+#: klettres.cpp:141
+#, kde-format
+msgid "Select the level"
+msgstr "Bosqiçni tanlang"
+
+#: klettres.cpp:142
+#, kde-format
+msgid ""
+"You can select the level: level 1 displays a letter and you hear it; level 2 d"
+"oes not display the letter, you only hear it; level 3 displays a syllable and "
+"you hear it; level 4 does not display the syllable, you only hear it."
+msgstr ""
+"Bosqiçni tanlaşingiz mumkin: 1-bosqiçda harf körsatiladi va uni eşitasiz; 2-bo"
+"sqiçda harf körsatilmaydi, faqat eşitasiz; 3-bosqiçda böğin körsatiladi va uni"
+" eşitasiz; 4-bosqiçda böğin körsatilmaydi, faqat eşitasiz."
+
+#: klettres.cpp:145
+#, kde-format
+msgctxt "@label:listbox"
+msgid "&Language"
+msgstr "&Til"
+
+#: klettres.cpp:148 klettres.cpp:149 klettres.cpp:150 klettres.cpp:151
+#, kde-format
+msgctxt "@item:inlistbox choose level"
+msgid "Level %1"
+msgid_plural "Level %1"
+msgstr[0] "%1-daraja"
+msgstr[1] "%1-daraja"
+
+#: klettres.cpp:156
+#, kde-format
+msgid "Themes"
+msgstr "Mavzular"
+
+#: klettres.cpp:159
+#, kde-format
+msgid "Select the theme"
+msgstr "Mavzuni tanlang"
+
+#: klettres.cpp:160
+#, kde-format
+msgid ""
+"Here you can change the theme for KLettres. A theme consists in the background"
+" picture and the font color for the letter displayed."
+msgstr ""
+"Bu yerda KLettres uçun mavzuni özgartirişingiz mumkin. Mavzu fon rasmi va körs"
+"atiladigan harf şrifti rangidan iborat."
+
+#: klettres.cpp:163
+#, kde-format
+msgid "Mode Kid"
+msgstr "Bolalar rejimi"
+
+#: klettres.cpp:167
+#, kde-format
+msgid ""
+"If you are in the Grown-up mode, clicking on this button will set up the Kid m"
+"ode. The Kid mode has no menubar and the font is bigger in the statusbar."
+msgstr ""
+"Agar Kattalar rejimida bölsangiz, uşbu tugmani bosiş Bolalar rejimini yoqadi. "
+"Bolalar rejimida menyu satri yöq va holat satridagi şrift kattaroq böladi."
+
+#: klettres.cpp:170
+#, kde-format
+msgid "Mode Grown-up"
+msgstr "Kattalar rejimi"
+
+#: klettres.cpp:174
+#, kde-format
+msgid "The Grownup mode is the normal mode where you can see the menubar."
+msgstr "Kattalar rejimi — menyu satrini körişingiz mumkin bölgan oddiy rejim."
+
+#. i18n: ectx: label, entry (Font), group (mFont)
+#: klettres.cpp:210 klettres.kcfg:51
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#: klettres.cpp:210
+#, kde-format
+msgid "Font Settings"
+msgstr "Şrift sozlamalari"
+
+#: klettres.cpp:212
+#, kde-format
+msgid "Timer"
+msgstr "Taymer"
+
+#: klettres.cpp:212
+#, kde-format
+msgid "Timer Settings"
+msgstr "Taymer sozlamalari"
+
+#: klettres.cpp:230 klettres.cpp:298
+#, kde-format
+msgctxt "@info:status the current level chosen"
+msgid "(Level %1)"
+msgstr "(%1-bosqiç)"
+
+#: klettres.cpp:341
+#, kde-format
+msgid "Grown-up mode is currently active"
+msgstr "Hozirda Kattalar rejimi faol"
+
+#: klettres.cpp:342
+#, kde-format
+msgid "Switch to Kid mode"
+msgstr "Bolalar rejimiga ötiş"
+
+#: klettres.cpp:360
+#, kde-format
+msgid "Kid mode is currently active"
+msgstr "Hozirda Bolalar rejimi faol"
+
+#: klettres.cpp:361
+#, kde-format
+msgid "Switch to Grown-up mode"
+msgstr "Kattalar rejimiga ötiş"
+
+#: klettres.cpp:382
+#, kde-format
+msgid ""
+"File $KDEDIR/share/apps/klettres/%1.txt not found;\n"
+"please check your installation."
+msgstr ""
+"$KDEDIR/share/apps/klettres/%1.txt fayli topilmadi;\n"
+"iltimos, örnatilişni tekşiring."
+
+#: klettres.cpp:385
+#, kde-format
+msgid "Error"
+msgstr "Xato"
+
+#. i18n: ectx: label, entry (Language), group (General)
+#: klettres.kcfg:10
+#, kde-format
+msgid "Language"
+msgstr "Til"
+
+#. i18n: ectx: label, entry (Theme), group (General)
+#: klettres.kcfg:14
+#, kde-format
+msgid "Theme"
+msgstr "Mavzu"
+
+#. i18n: ectx: label, entry (MenuBarBool), group (General)
+#: klettres.kcfg:23
+#, kde-format
+msgid "Whether the menubar is shown or hidden"
+msgstr "Menyu satri körsatilişi yoki yaşirilganligi"
+
+#. i18n: ectx: label, entry (Mode), group (General)
+#: klettres.kcfg:27
+#, kde-format
+msgid "Mode"
+msgstr "Rejim"
+
+#. i18n: ectx: label, entry (Level), group (General)
+#: klettres.kcfg:35
+#, kde-format
+msgid "Difficulty level."
+msgstr "Qiyinlik darajasi."
+
+#. i18n: ectx: label, entry (KidTimer), group (General)
+#: klettres.kcfg:41
+#, kde-format
+msgid "Kid Timer"
+msgstr "Bolalar taymeri"
+
+#. i18n: ectx: label, entry (GrownTimer), group (General)
+#: klettres.kcfg:45
+#, kde-format
+msgid "Grown-up Timer"
+msgstr "Kattalar taymeri"
+
+#. i18n: ectx: Menu (file)
+#: klettresui.rc:4
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (look_mode)
+#: klettresui.rc:15
+#, kde-format
+msgid "L&ook"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (settings)
+#: klettresui.rc:23
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolbar)
+#: klettresui.rc:33
+#, kde-format
+msgid "Main"
+msgstr "Asosiy"
+
+#. i18n: ectx: ToolBar (specialCharToolbar)
+#: klettresui.rc:47
+#, kde-format
+msgid "Special Characters"
+msgstr "Maxsus belgilar"
+
+#: klettresview.cpp:32
+#, kde-format
+msgid "Type the letter or syllable that you just heard"
+msgstr "Hozirgina eşitgan harf yoki böğinni tering"
+
+#: klettresview.cpp:131
+#, kde-format
+msgctxt "%1 is uppercase letter, %2 is the same in lowercase"
+msgid "%1 / %2"
+msgstr "%1 / %2"
+
+#: kltheme.cpp:36
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Kid"
+msgstr "Bolalar"
+
+#: kltheme.cpp:86
+#, kde-format
+msgctxt "@item:inlistbox desert theme for the interface"
+msgid "Desert"
+msgstr "Sahro"
+
+#: kltheme.cpp:136
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Savannah"
+msgstr "Savanna"
+
+#: kltheme.cpp:187
+#, kde-format
+msgctxt "@item:inlistbox"
+msgid "Aqua"
+msgstr "Akva"
+
+#: langutils.cpp:86
+#, kde-format
+msgid "Romanized Hindi"
+msgstr "Lotinlaşgan hindça"
+
+#: langutils.cpp:88
+#, kde-format
+msgid "Luganda"
+msgstr "Luganda"
+
+#: langutils.cpp:90
+#, kde-format
+msgid "English Phonics"
+msgstr "Inglizça fonetika"
+
+#: langutils.cpp:92
+#, kde-format
+msgid "Tswana"
+msgstr "Tsvana"
+
+#: langutils.cpp:97
+#, kde-format
+msgctxt "@item:inlistbox no language for that locale"
+msgid "None"
+msgstr "Yöq"
+
+#: main.cpp:24
+#, kde-format
+msgid "KLettres"
+msgstr "KLettres"
+
+#: main.cpp:24
+#, kde-format
+msgid ""
+"KLettres helps a very young child or an adult learning \n"
+"a new language by associating sounds and \n"
+"letters in this language.\n"
+"\n"
+"25 languages are available."
+msgstr ""
+"KLettres juda yoş bolaga yoki kattalarga yangi tilni \n"
+"uşbu tildagi tovuşlar va harflarni boğlaş orqali \n"
+"örganişga yordam beradi.\n"
+"\n"
+"25 ta til mavjud."
+
+#: main.cpp:28
+#, kde-format
+msgid "(C) 2001-2011 Anne-Marie Mahfouf"
+msgstr "(C) 2001-2011 Anne-Marie Mahfouf"
+
+#: main.cpp:29
+#, kde-format
+msgid "Anne-Marie Mahfouf"
+msgstr "Anne-Marie Mahfouf"
+
+#: main.cpp:30
+#, kde-format
+msgid "Marc Cheng"
+msgstr "Marc Cheng"
+
+#: main.cpp:31
+#, kde-format
+msgid "Kids and grown-up oxygen icons"
+msgstr "Bolalar va kattalar uçun oxygen nişonçalari"
+
+#: main.cpp:32
+#, kde-format
+msgid "Danny Allen"
+msgstr "Danny Allen"
+
+#: main.cpp:33
+#, kde-format
+msgid "SVG background pictures"
+msgstr "SVG fon rasmlari"
+
+#: main.cpp:34
+#, kde-format
+msgid "Robert Gogolok"
+msgstr "Robert Gogolok"
+
+#: main.cpp:35
+#, kde-format
+msgid "Support and coding guidance"
+msgstr "Qöllab-quvvatlaş va dasturlaş böyiça yöl-yöriq"
+
+#: main.cpp:36
+#, kde-format
+msgid "Peter Hedlund"
+msgstr "Peter Hedlund"
+
+#: main.cpp:37
+#, kde-format
+msgid "Code for generating special characters' icons"
+msgstr "Maxsus belgilar nişonçalarini yaratiş kodi"
+
+#: main.cpp:38
+#, kde-format
+msgid "Waldo Bastian"
+msgstr "Waldo Bastian"
+
+#: main.cpp:39
+#, kde-format
+msgid "Port to KConfig XT, coding help"
+msgstr "KConfig XTʼga ötkaziş, dasturlaşda yordam"
+
+#: main.cpp:40
+#, kde-format
+msgid "Pino Toscano"
+msgstr "Pino Toscano"
+
+#: main.cpp:41
+#, kde-format
+msgid "Code cleaning, Theme class"
+msgstr "Kodni tozalaş, Mavzu sinfi"
+
+#: main.cpp:42
+#, kde-format
+msgid "Michael Goettsche"
+msgstr "Michael Goettsche"
+
+#: main.cpp:43
+#, kde-format
+msgid "Timer setting widgets"
+msgstr "Taymer sozlamalari vidjetlari"
+
+#: main.cpp:44
+#, kde-format
+msgid "Laurent Navet"
+msgstr "Laurent Navet"
+
+#: main.cpp:45
+#, kde-format
+msgid "Port to KDE Frameworks 5"
+msgstr "KDE Frameworks 5 ga ötkaziş"
+
+#: soundfactory.cpp:89
+#, kde-format
+msgid "Error while loading the sound names."
+msgstr "Tovuş nomlarini yuklaşda xatolik yuz berdi."
+
+#: timer.cpp:19 timer.cpp:20 timer.cpp:28 timer.cpp:29
+#, kde-format
+msgid "1 tenth of second"
+msgid_plural "%1 tenths of second"
+msgstr[0] "0.1 soniya"
+msgstr[1] "soniyaning %1/10 qismi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: timerui.ui:51
+#, kde-format
+msgid "Set the time between 2 letters."
+msgstr "2 ta harf orasidagi vaqtni belgilang."
+
+#. i18n: ectx: property (toolTip), widget (QSlider, kcfg_KidTimer)
+#. i18n: ectx: property (toolTip), widget (QSlider, kcfg_GrownTimer)
+#: timerui.ui:91 timerui.ui:184
+#, kde-format
+msgid "Set the timer (in tenths of seconds)"
+msgstr "Taymerni belgilang (soniyaning öndan bir qismlarida)"
+
+#. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_KidTimer)
+#: timerui.ui:94
+#, kde-format
+msgid ""
+"You can set the time between two letters in Kid mode. Default is 4 tenths of s"
+"econds but younger children might need longer time."
+msgstr ""
+"Bolalar rejimida ikkita harf orasidagi vaqtni belgilaşingiz mumkin. Standart q"
+"iymat — 0.4 soniya, biroq kiçikroq bolalarga köproq vaqt kerak bölişi mumkin."
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: timerui.ui:122
+#, kde-format
+msgid ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" whi"
+"te-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; fo"
+"nt-style:normal; text-decoration:none;\"><p style=\" margin-top:0px; margin-bo"
+"ttom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0"
+"px;\">Kid Mode</p></body></html>"
+msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" whi"
+"te-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; fo"
+"nt-style:normal; text-decoration:none;\"><p style=\" margin-top:0px; margin-bo"
+"ttom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0"
+"px;\">Bolalar rejimi</p></body></html>"
+
+#. i18n: ectx: property (whatsThis), widget (QSlider, kcfg_GrownTimer)
+#: timerui.ui:187
+#, kde-format
+msgid ""
+"You can set the time between two letters in Grown-up mode. Default is 2 tenths"
+" of seconds."
+msgstr ""
+"Kattalar rejimida ikkita harf orasidagi vaqtni belgilaşingiz mumkin. Standart "
+"qiymat — 0.2 soniya."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: timerui.ui:215
+#, kde-format
+msgid ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" whi"
+"te-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; fo"
+"nt-style:normal; text-decoration:none;\"><p style=\" margin-top:0px; margin-bo"
+"ttom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0"
+"px;\">Grown-up Mode</p></body></html>"
+msgstr ""
+"<html><head><meta name=\"qrichtext\" content=\"1\" /></head><body style=\" whi"
+"te-space: pre-wrap; font-family:Sans Serif; font-size:9pt; font-weight:400; fo"
+"nt-style:normal; text-decoration:none;\"><p style=\" margin-top:0px; margin-bo"
+"ttom:0px; margin-left:0px; margin-right:0px; -qt-block-indent:0; text-indent:0"
+"px;\">Kattalar rejimi</p></body></html>"

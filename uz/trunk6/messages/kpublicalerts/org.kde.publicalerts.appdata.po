@@ -1,0 +1,32 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.publicalerts.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.publicalerts.appdata.xml:12
+msgid "Public Alerts"
+msgstr "Ommaviy ogohlantirişlar"
+
+#. (itstool) path: component/summary
+#: org.kde.publicalerts.appdata.xml:13
+msgid "Emergency and weather alerts"
+msgstr "Favqulodda vaziyatlar va ob-havo ogohlantirişlari"
+
+#. (itstool) path: description/p
+#: org.kde.publicalerts.appdata.xml:15
+msgid "Receive emergency and weather alert notifications in about 100 countries."
+msgstr "Taxminan 100 ta mamlakatda favqulodda vaziyatlar va ob-havo ogohlantiriş bildirişnomalarini oling."

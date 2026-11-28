@@ -1,0 +1,2022 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: ksirkskineditor\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-22 00:47+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "idiyevmh@gmail.com"
+
+#: goal.cpp:100
+#, kde-format
+msgid "Error: no player to destroy"
+msgstr "Xato: yöq qiladigan öyinçi yöq"
+
+#: goal.cpp:213
+#, kde-format
+msgctxt "@title:window"
+msgid "Goal Display"
+msgstr "Maqsadni körsatiş"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, KsirkContinentDefinition)
+#: ksirkcontinentdefinition.ui:13
+#, kde-format
+msgid "Continent"
+msgstr "Qit’a"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksirkcontinentdefinition.ui:22
+#, kde-format
+msgid "Bonus:"
+msgstr "Bonus:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, bonus)
+#: ksirkcontinentdefinition.ui:29
+#, kde-format
+msgid "Number of bonus points when owning the full continent"
+msgstr "Butun qit’aga egalik qilgandagi bonus ballari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, bonus)
+#: ksirkcontinentdefinition.ui:36
+#, kde-format
+msgid ""
+"Number of bonus points when owning the full continent.\n"
+"\n"
+"At the end of each turn a number of armies is distributed to each player. If o"
+"ne player owns all the countries of this continent, he/she gains this bonus.\n"
+"\n"
+"The bonus should be proportional to the continent's size and to the difficulty"
+" to conquer it or to keep it."
+msgstr ""
+"Butun qit’aga egalik qilgandagi bonus ballari soni.\n"
+"\n"
+"Har bir yuriş oxirida har bir öyinçiga ma’lum miqdorda qöşin taqsimlanadi. Agar bir öyinçi uşbu qit’aning barça davlatlariga ega bölsa, u bu bonusni oladi.\n"
+"\n"
+"Bonus qit’aning hajmiga hamda uni egallaş yoki saqlab qoliş qiyinligiga mutanosib bölişi kerak."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, selectcountriesbutton)
+#: ksirkcontinentdefinition.ui:48
+#, kde-format
+msgid "Select the countries contained in this continent"
+msgstr "Uşbu qit’aga kiruvçi davlatlarni tanlaş"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, selectcountriesbutton)
+#: ksirkcontinentdefinition.ui:53
+#, kde-format
+msgid ""
+"Click here to select the countries contained in this continent.\n"
+"\n"
+"A list of all the world's countries will be shown and you will be able to sele"
+"ct the countries using the mouse and the Ctrl and Shift keys."
+msgstr ""
+"Uşbu qit’aga kiruvçi davlatlarni tanlaş uçun şu yerni bosing.\n"
+"\n"
+"Dunyodagi barça davlatlar röyxati körsatiladi va siz siçqonça hamda Ctrl va Shift tugmalari yordamida davlatlarni tanlaşingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QPushButton, selectcountriesbutton)
+#: ksirkcontinentdefinition.ui:56
+#, kde-format
+msgid "Countries:"
+msgstr "Davlatlar:"
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, countrieslist)
+#: ksirkcontinentdefinition.ui:63
+#, kde-format
+msgid "Continent's countries"
+msgstr "Qit’a davlatlari"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, countrieslist)
+#: ksirkcontinentdefinition.ui:66
+#, kde-format
+msgid "This is the list of countries currently forming this continent."
+msgstr "Bu hozirda uşbu qit’ani taşkil etuvçi davlatlar röyxati."
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, KsirkCountryDefinition)
+#: ksirkcountrydefinition.ui:13
+#, kde-format
+msgid "Country"
+msgstr "Mamlakat"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksirkcountrydefinition.ui:22
+#, kde-format
+msgid "Flag:"
+msgstr "Bayroq:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#: ksirkcountrydefinition.ui:29 ksirkcountrydefinition.ui:46
+#: ksirkcountrydefinition.ui:63 ksirkcountrydefinition.ui:97
+#: ksirkcountrydefinition.ui:148 ksirkcountrydefinition.ui:182
+#: ksirkskindefinition.ui:64
+#, kde-format
+msgid "x"
+msgstr "x"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ksirkcountrydefinition.ui:39
+#, kde-format
+msgid "Anchor:"
+msgstr "Langar:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ksirkcountrydefinition.ui:56
+#, kde-format
+msgid "Center:"
+msgstr "Markaz:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: ksirkcountrydefinition.ui:73
+#, kde-format
+msgid "Infantry:"
+msgstr "Piyodalar:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, infantryx)
+#: ksirkcountrydefinition.ui:80
+#, kde-format
+msgid "Infantry's sprite top left point x-coordinate"
+msgstr "Piyodalar spraytining yuqori çap nuqtasi x-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, infantryx)
+#: ksirkcountrydefinition.ui:87
+#, kde-format
+msgid ""
+"Infantry's sprite top left point x-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the infantry."
+msgstr ""
+"Piyodalar spraytining yuqori çap nuqtasi x-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar piyodalarni siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, infantryy)
+#: ksirkcountrydefinition.ui:107
+#, kde-format
+msgid "Infantry's sprite top left point y-coordinate"
+msgstr "Piyodalar spraytining yuqori çap nuqtasi y-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, infantryy)
+#: ksirkcountrydefinition.ui:114
+#, kde-format
+msgid ""
+"Infantry's sprite top left point y-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the infantry by drag and "
+"drop."
+msgstr ""
+"Piyodalar spraytining yuqori çap nuqtasi y-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar piyodalarni sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#: ksirkcountrydefinition.ui:124
+#, kde-format
+msgid "Cavalry:"
+msgstr "Otliqlar:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cavalryx)
+#: ksirkcountrydefinition.ui:131
+#, kde-format
+msgid "Cavalry's sprite top left point x-coordinate"
+msgstr "Otliqlar spraytining yuqori çap nuqtasi x-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cavalryx)
+#: ksirkcountrydefinition.ui:138
+#, kde-format
+msgid ""
+"Cavalry's sprite top left point x-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the cavalry."
+msgstr ""
+"Otliqlar spraytining yuqori çap nuqtasi x-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar otliqlarni siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cavalryy)
+#: ksirkcountrydefinition.ui:158
+#, kde-format
+msgid "Cavalry's sprite top left point y-coordinate"
+msgstr "Otliqlar spraytining yuqori çap nuqtasi y-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cavalryy)
+#: ksirkcountrydefinition.ui:165
+#, kde-format
+msgid ""
+"Cavalry's sprite top left point y-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the cavalry by drag and d"
+"rop."
+msgstr ""
+"Otliqlar spraytining yuqori çap nuqtasi y-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar otliqlarni sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#: ksirkcountrydefinition.ui:175
+#, kde-format
+msgid "Cannon:"
+msgstr "Töp:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cannony)
+#: ksirkcountrydefinition.ui:192
+#, kde-format
+msgid "Cannon's sprite top left point y-coordinate"
+msgstr "Töp spraytining yuqori çap nuqtasi y-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cannony)
+#: ksirkcountrydefinition.ui:199
+#, kde-format
+msgid ""
+"Cannon's sprite top left point y-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the cannon by drag and dr"
+"op."
+msgstr ""
+"Töp spraytining yuqori çap nuqtasi y-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar töpni sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cannonx)
+#: ksirkcountrydefinition.ui:209
+#, kde-format
+msgid "Cannon's sprite top left point x-coordinate"
+msgstr "Töp spraytining yuqori çap nuqtasi x-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cannonx)
+#: ksirkcountrydefinition.ui:216
+#, kde-format
+msgid ""
+"Cannon's sprite top left point x-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the cannon."
+msgstr ""
+"Töp spraytining yuqori çap nuqtasi x-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar töpni siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, centery)
+#: ksirkcountrydefinition.ui:226
+#, kde-format
+msgid "Point around which the country name is drawn y-coordinate"
+msgstr "Davlat nomi çiziladigan nuqtaning y-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, centery)
+#: ksirkcountrydefinition.ui:236
+#, kde-format
+msgid ""
+"Point around which the country name is drawn y-coordinate.\n"
+"\n"
+"Note that this point should be located inside the limits of the country on the"
+" map mask.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the country name by dragg"
+"ing and dropping its target icon.\n"
+msgstr ""
+"Davlat nomi çiziladigan nuqtaning y-koordinatasi.\n"
+"\n"
+"E’tibor bering, bu nuqta xarita niqobida davlat çegaralari içida joylaşgan bölişi kerak.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar davlat nomini nişon belgisi orqali sudrab siljitsangiz, bu qiymat avtomatik yangilanadi.\n"
+""
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, centerx)
+#: ksirkcountrydefinition.ui:246
+#, kde-format
+msgid "Point around which the country name is drawn x-coordinate"
+msgstr "Davlat nomi çiziladigan nuqtaning x-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, centerx)
+#: ksirkcountrydefinition.ui:255
+#, kde-format
+msgid ""
+"Point around which the country name is drawn x-coordinate.\n"
+"\n"
+"Note that this point should be located inside the limits of the country on the"
+" map mask.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the country name by dragg"
+"ing and dropping its target icon."
+msgstr ""
+"Davlat nomi çiziladigan nuqtaning x-koordinatasi.\n"
+"\n"
+"E’tibor bering, bu nuqta xarita niqobida davlat çegaralari içida joylaşgan bölişi kerak.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar davlat nomini nişon belgisi orqali sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, anchory)
+#: ksirkcountrydefinition.ui:265
+#, kde-format
+msgid "Center of the highlighting y-coordinate"
+msgstr "Ajratib körsatiş markazining y-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, anchory)
+#: ksirkcountrydefinition.ui:272
+#, kde-format
+msgid ""
+"Center of the highlighting y-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the highlighting by dragg"
+"ing and dropping its cross icon."
+msgstr ""
+"Ajratib körsatiş markazining y-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar ajratib körsatişni xoç belgisi orqali sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, anchorx)
+#: ksirkcountrydefinition.ui:282
+#, kde-format
+msgid "Center of the highlighting x-coordinate"
+msgstr "Ajratib körsatiş markazining x-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, anchorx)
+#: ksirkcountrydefinition.ui:289
+#, kde-format
+msgid ""
+"Center of the highlighting x-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the highlighting by dragg"
+"ing and dropping its cross icon."
+msgstr ""
+"Ajratib körsatiş markazining x-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar ajratib körsatişni xoç belgisi orqali sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, flagy)
+#: ksirkcountrydefinition.ui:299
+#, kde-format
+msgid "Flag's sprite top left point y-coordinate"
+msgstr "Bayroq spraytining yuqori çap nuqtasi y-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, flagy)
+#: ksirkcountrydefinition.ui:306
+#, kde-format
+msgid ""
+"Flag's sprite top left point y-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the flag by drag and drop"
+"."
+msgstr ""
+"Bayroq spraytining yuqori çap nuqtasi y-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar bayroqni sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, flagx)
+#: ksirkcountrydefinition.ui:316
+#, kde-format
+msgid "Flag's sprite top left point x-coordinate"
+msgstr "Bayroq spraytining yuqori çap nuqtasi x-koordinatasi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, flagx)
+#: ksirkcountrydefinition.ui:323
+#, kde-format
+msgid ""
+"Flag's sprite top left point x-coordinate.\n"
+"\n"
+"This is given relatively to the top left of the map, sized as defined in the m"
+"ain skin definition widget.\n"
+"\n"
+"This value will be automatically updated if you move the flag by drag and drop"
+"."
+msgstr ""
+"Bayroq spraytining yuqori çap nuqtasi x-koordinatasi.\n"
+"\n"
+"Bu asosiy qobiq (skin) ta’rifi vidjetida belgilangan ölçamdagi xaritaning yuqori çap burçagiga nisbatan beriladi.\n"
+"\n"
+"Agar bayroqni sudrab siljitsangiz, bu qiymat avtomatik yangilanadi."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, neighboursbutton)
+#: ksirkcountrydefinition.ui:335
+#, kde-format
+msgid "Select this country's neighbors"
+msgstr "Uşbu davlatning qöşnilarini tanlaş"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, neighboursbutton)
+#: ksirkcountrydefinition.ui:340
+#, kde-format
+msgid ""
+"Click here to select this country's neighbors.\n"
+"\n"
+"A list of all the world's countries will be shown and you will be able to sele"
+"ct the countries using the mouse and the Ctrl and Shift keys."
+msgstr ""
+"Uşbu davlatning qöşnilarini tanlaş uçun şu yerni bosing.\n"
+"\n"
+"Dunyodagi barça davlatlar röyxati körsatiladi va siz siçqonça hamda Ctrl va Shift tugmalari yordamida davlatlarni tanlaşingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QPushButton, neighboursbutton)
+#: ksirkcountrydefinition.ui:343
+#, kde-format
+msgid "Neighbors:"
+msgstr "Qöşnilar:"
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, neighbourslist)
+#: ksirkcountrydefinition.ui:350
+#, kde-format
+msgid "This country's neighbors"
+msgstr "Uşbu davlatning qöşnilari"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, neighbourslist)
+#: ksirkcountrydefinition.ui:353
+#, kde-format
+msgid ""
+"This is the list of countries currently considered as neighbors of this countr"
+"y."
+msgstr "Bu hozirda uşbu davlatning qöşnilari deb hisoblanadigan davlatlar röyxati."
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, KsirkGoalDefinition)
+#: ksirkgoaldefinition.ui:13
+#, kde-format
+msgid "Goal"
+msgstr "Maqsad"
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: ksirkgoaldefinition.ui:26
+#, kde-format
+msgid "Goal Type"
+msgstr "Maqsad turi"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, worldtype)
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, worldtype)
+#: ksirkgoaldefinition.ui:41 ksirkgoaldefinition.ui:44
+#, kde-format
+msgid "Conquer all the world"
+msgstr "Butun dunyoni zabt etiş"
+
+#. i18n: ectx: property (text), widget (QRadioButton, worldtype)
+#: ksirkgoaldefinition.ui:47
+#, kde-format
+msgid "World conquest"
+msgstr "Dunyoni zabt etiş"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, playertype)
+#: ksirkgoaldefinition.ui:54
+#, kde-format
+msgid "Eliminate a given player"
+msgstr "Berilgan öyinçini yöq qiliş"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, playertype)
+#: ksirkgoaldefinition.ui:57
+#, kde-format
+msgid ""
+"<p>Eliminate a given player. If it is eliminated by another one, you will fall"
+" back to a <emphasis>Countries</emphasis> type of goal.</p>"
+msgstr "<p>Berilgan öyinçini yöq qiliş. Agar u boşqa öyinçi tomonidan yöq qilinsa, siz <emphasis>Davlatlar</emphasis> turidagi maqsadga ötasiz.</p>"
+
+#. i18n: ectx: property (text), widget (QRadioButton, playertype)
+#: ksirkgoaldefinition.ui:60
+#, kde-format
+msgid "Player"
+msgstr "Pleyer"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, countriestype)
+#: ksirkgoaldefinition.ui:67
+#, kde-format
+msgid "Conquer a given number of countries"
+msgstr "Berilgan miqdordagi davlatlarni zabt etiş"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, countriestype)
+#: ksirkgoaldefinition.ui:72
+#, kde-format
+msgid ""
+"Conquer a given number of countries.\n"
+"\n"
+"You can also make the player to have to put a given number of armies on each c"
+"ountry."
+msgstr ""
+"Berilgan miqdordagi davlatlarni zabt etiş.\n"
+"\n"
+"Şuningdek, öyinçiga har bir davlatga ma’lum miqdorda qöşin joylaştiriş şartini ham qöyişingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QRadioButton, countriestype)
+#. i18n: ectx: attribute (title), widget (QWidget, tabCountries)
+#: ksirkgoaldefinition.ui:75 ksirkskindefinition.ui:256
+#, kde-format
+msgid "Countries"
+msgstr "Davlatlar"
+
+#. i18n: ectx: property (toolTip), widget (QRadioButton, continentstype)
+#: ksirkgoaldefinition.ui:82
+#, kde-format
+msgid "Conquer a given list of continents"
+msgstr "Berilgan qit’alar röyxatini zabt etiş"
+
+#. i18n: ectx: property (whatsThis), widget (QRadioButton, continentstype)
+#: ksirkgoaldefinition.ui:85
+#, kde-format
+msgid ""
+"Conquer a given list of continents. You can also let the player choose one of "
+"their target continents."
+msgstr "Berilgan qit’alar röyxatini zabt etiş. Şuningdek, öyinçiga maqsadli qit’alardan birini tanlaş imkonini ham berişingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QRadioButton, continentstype)
+#. i18n: ectx: attribute (title), widget (QWidget, tabContinents)
+#: ksirkgoaldefinition.ui:88 ksirkskindefinition.ui:318
+#, kde-format
+msgid "Continents"
+msgstr "Qit’alar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#: ksirkgoaldefinition.ui:99 ksirkskindefinition.ui:147
+#, kde-format
+msgid "Description:"
+msgstr "Tavsifi:"
+
+#. i18n: ectx: property (toolTip), widget (QTextEdit, description)
+#: ksirkgoaldefinition.ui:106
+#, kde-format
+msgid "Text describing the goal"
+msgstr "Maqsadni tavsiflovçi matn"
+
+#. i18n: ectx: property (whatsThis), widget (QTextEdit, description)
+#: ksirkgoaldefinition.ui:109
+#, kde-format
+msgid ""
+"<p>Text describing the goal. It should include several placeholders for variou"
+"s data depending on the goal type:</p><ul><li><i>World Conquest</i>: none</li>"
+"<li><i>Player</i>: one for the player name and one for the number of countries"
+" fallback</li><li><i>Countries</i>: one for the number of countries and possib"
+"ly a second one for the number of armies to put on each country</li><li><i>Con"
+"tinents</i>: one for each continent to conquer</li></ul>"
+msgstr "<p>Maqsadni tavsiflovçi matn. U maqsad turiga qarab turli ma’lumotlar uçun bir neçta örin egallovçilarni öz içiga olişi kerak:</p><ul><li><i>Dunyoni zabt etiş</i>: yöq</li><li><i>Öyinçi</i>: bittasi öyinçi nomi uçun va bittasi zaxira davlatlar soni uçun</li><li><i>Davlatlar</i>: bittasi davlatlar soni uçun va ehtimol ikkinçisi har bir davlatga qöyiladigan qöşinlar soni uçun</li><li><i>Qit’alar</i>: zabt etiladigan har bir qit’a uçun bittadan</li></ul>"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksirkgoaldefinition.ui:125
+#, kde-format
+msgid "Countries nb:"
+msgstr "Davlatlar soni:"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ksirkgoaldefinition.ui:132
+#, kde-format
+msgid "Armies by country:"
+msgstr "Davlatga qöşinlar:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, nbcountries)
+#: ksirkgoaldefinition.ui:139
+#, kde-format
+msgid "Number of countries to conquer"
+msgstr "Zabt etiladigan davlatlar soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, nbcountries)
+#: ksirkgoaldefinition.ui:142
+#, kde-format
+msgid ""
+"<p>Number of countries to conquer in a <i>Countries</i> goal or as a fallback "
+"in a <i>Player</i> goal.</p>"
+msgstr "<p><i>Davlatlar</i> maqsadida yoki <i>Öyinçi</i> maqsadida zaxira sifatida zabt etiladigan davlatlar soni.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, armiesbycountry)
+#: ksirkgoaldefinition.ui:149
+#, kde-format
+msgid "Number of armies to put on each country"
+msgstr "Har bir davlatga qöyiladigan qöşinlar soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, armiesbycountry)
+#: ksirkgoaldefinition.ui:152
+#, kde-format
+msgid ""
+"<p>Number of armies to put on each country in a <i>Countries</i> goal.</p>"
+msgstr "<p><i>Davlatlar</i> maqsadida har bir davlatga qöyiladigan qöşinlar soni.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, selectcontinentsbutton)
+#: ksirkgoaldefinition.ui:170
+#, kde-format
+msgid "Select the continents to conquer"
+msgstr "Zabt etiladigan qit’alarni tanlaş"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, selectcontinentsbutton)
+#: ksirkgoaldefinition.ui:173
+#, kde-format
+msgid ""
+"<p>Click this button to select the continents to conquer in a <i>Continents</i"
+"> goal.</p><p>You will be prompted with a list of this world's continents. Sel"
+"ect those to conquer with the mouse and the Ctrl and Shift keys.</p>"
+msgstr "<p><i>Qit’alar</i> maqsadida zabt etiladigan qit’alarni tanlaş uçun uşbu tugmani bosing.</p><p>Sizga uşbu dunyo qit’alari röyxati körsatiladi. Siçqonça hamda Ctrl va Shift tugmalari yordamida zabt etiladiganlarini tanlang.</p>"
+
+#. i18n: ectx: property (text), widget (QPushButton, selectcontinentsbutton)
+#: ksirkgoaldefinition.ui:176
+#, kde-format
+msgid "Select Continents"
+msgstr "Qit’alarni tanlaş"
+
+#. i18n: ectx: property (toolTip), widget (QCheckBox, anycontinent)
+#. i18n: ectx: property (whatsThis), widget (QCheckBox, anycontinent)
+#: ksirkgoaldefinition.ui:183 ksirkgoaldefinition.ui:186
+#, kde-format
+msgid "Check to let the player choose one of the continents to conquer"
+msgstr "Öyinçiga zabt etiladigan qit’alardan birini tanlaş imkonini beriş uçun belgilang"
+
+#. i18n: ectx: property (text), widget (QCheckBox, anycontinent)
+#: ksirkgoaldefinition.ui:189
+#, kde-format
+msgid "Any"
+msgstr "Har qanday"
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, continentslist)
+#: ksirkgoaldefinition.ui:198
+#, kde-format
+msgid "List of the continents to conquer"
+msgstr "Zabt etiladigan qit’alar röyxati"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, continentslist)
+#: ksirkgoaldefinition.ui:201
+#, kde-format
+msgid ""
+"<p>List of the continents to conquer in a <i>Continents</i> goal.</p><p>You ca"
+"n change this list by clicking on the \"Select continents\" button above.</p>"
+msgstr "<p><i>Qit’alar</i> maqsadida zabt etiladigan qit’alar röyxati.</p><p>Yuqoridagi \"Qit’alarni tanlaş\" tugmasini bosiş orqali bu röyxatni özgartirişingiz mumkin.</p>"
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, KsirkNationalityDefinition)
+#: ksirknationalitydefinition.ui:13
+#, kde-format
+msgid "Nationality"
+msgstr "Millat"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksirknationalitydefinition.ui:20
+#, kde-format
+msgid "Name:"
+msgstr "Ismi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, name)
+#: ksirknationalitydefinition.ui:27
+#, kde-format
+msgid "Nationality name"
+msgstr "Millat nomi"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, name)
+#: ksirknationalitydefinition.ui:30
+#, kde-format
+msgid ""
+"<p>Nationality name. The name of the player country. Can be the name of an exi"
+"sting country in case of a <i>realistic</i> world.</p><p>This string should be"
+" unique in the skin.</p>"
+msgstr "<p>Millat nomi. Öyinçi davlatining nomi. <i>Realistik</i> dunyo holatida mavjud davlat nomi bölişi mumkin.</p><p>Uşbu satr qobiqda noyob bölişi kerak.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#: ksirknationalitydefinition.ui:43
+#, kde-format
+msgid "Leader name:"
+msgstr "Yetakçi nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, leader)
+#: ksirknationalitydefinition.ui:50
+#, kde-format
+msgid "Leader name"
+msgstr "Yetakçi nomi"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, leader)
+#: ksirknationalitydefinition.ui:53
+#, kde-format
+msgid ""
+"<p>Name of this nationality leader. In the case of a <i>realistic</i> skin, th"
+"is could be the name of a well known king, president, etc.</p>"
+msgstr "<p>Uşbu millat yetakçisining nomi. <i>Realistik</i> qobiq holatida bu maşhur qirol, prezident va h.k. ismi bölişi mumkin.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ksirknationalitydefinition.ui:60
+#, kde-format
+msgid "Flag ID in pool:"
+msgstr "Töplamdagi bayroq ID:"
+
+#. i18n: ectx: property (toolTip), widget (KComboBox, flag)
+#: ksirknationalitydefinition.ui:67
+#, kde-format
+msgid "Flag sprite id in the pool SVG"
+msgstr "SVG töplamidagi bayroq sprayti ID si"
+
+#. i18n: ectx: property (whatsThis), widget (KComboBox, flag)
+#: ksirknationalitydefinition.ui:70
+#, kde-format
+msgid "Flag sprite id in the pool SVG (pool.svg)."
+msgstr "SVG töplamidagi (pool.svg) bayroq sprayti ID si."
+
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, skindefinition)
+#: ksirkskindefinition.ui:13
+#, kde-format
+msgid "Skin Definition"
+msgstr "Qobiq ta’rifi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#: ksirkskindefinition.ui:22
+#, kde-format
+msgid "Skin name:"
+msgstr "Qobiq nomi:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, skinNameLineEdit)
+#: ksirkskindefinition.ui:29
+#, kde-format
+msgid "The skin's short name"
+msgstr "Qobiqning qisqa nomi"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, skinNameLineEdit)
+#: ksirkskindefinition.ui:35
+#, kde-format
+msgid ""
+"Type here the skin's short name. This should be an identifier-like string"
+msgstr "Bu yerga qobiqning qisqa nomini kiriting. Bu identifikatorga öxşaş satr bölişi kerak"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#: ksirkskindefinition.ui:46
+#, kde-format
+msgid "Width x height:"
+msgstr "Kenglik x balandlik:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, widthLineEdit)
+#: ksirkskindefinition.ui:53
+#, kde-format
+msgid "Map's width"
+msgstr "Xarita kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, widthLineEdit)
+#: ksirkskindefinition.ui:57
+#, kde-format
+msgid ""
+"This is the map's width. The map SVG element will be by default drawn on an im"
+"age of this width. All positions on the map are expressed relatively to this d"
+"imension.\n"
+msgstr ""
+"Bu xaritaning kengligi. Xarita SVG elementi standart holatda şu kenglikdagi rasmda çiziladi. Xaritadagi barça joylaşuvlar uşbu ölçamga nisbatan ifodalanadi.\n"
+""
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, heightLineEdit)
+#: ksirkskindefinition.ui:71
+#, kde-format
+msgid "Map's height"
+msgstr "Xarita balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, heightLineEdit)
+#: ksirkskindefinition.ui:75
+#, kde-format
+msgid ""
+"This is the map's height. The map SVG element will be by default drawn on an i"
+"mage of this height All positions on the map are expressed relatively to this "
+"dimension.\n"
+msgstr ""
+"Bu xaritaning balandligi. Xarita SVG elementi standart holatda şu balandlikdagi rasmda çiziladi. Xaritadagi barça joylaşuvlar uşbu ölçamga nisbatan ifodalanadi.\n"
+""
+
+#. i18n: ectx: property (title), widget (QGroupBox, groupBox)
+#: ksirkskindefinition.ui:90
+#, kde-format
+msgid "Map Font"
+msgstr "Xarita şrifti"
+
+#. i18n: ectx: property (toolTip), widget (KFontRequester, fontrequester)
+#: ksirkskindefinition.ui:96
+#, kde-format
+msgid "Font used to draw country names"
+msgstr "Davlat nomlarini çiziş uçun işlatiladigan şrift"
+
+#. i18n: ectx: property (whatsThis), widget (KFontRequester, fontrequester)
+#: ksirkskindefinition.ui:99
+#, kde-format
+msgid "This font will be used to draw the country names on the map"
+msgstr "Bu şrift xaritada davlat nomlarini çiziş uçun işlatiladi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#: ksirkskindefinition.ui:108
+#, kde-format
+msgid "Fg:"
+msgstr "Old:"
+
+#. i18n: ectx: property (toolTip), widget (KColorButton, fgcolorbutton)
+#: ksirkskindefinition.ui:115
+#, kde-format
+msgid "Foreground color for country names"
+msgstr "Davlat nomlari uçun old plan rangi"
+
+#. i18n: ectx: property (whatsThis), widget (KColorButton, fgcolorbutton)
+#: ksirkskindefinition.ui:118
+#, kde-format
+msgid ""
+"This color will be used to draw the foreground of the country names on the map"
+msgstr "Bu rang xaritada davlat nomlarining old planini çiziş uçun işlatiladi"
+
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#: ksirkskindefinition.ui:125
+#, kde-format
+msgid "Bg:"
+msgstr "Orqa:"
+
+#. i18n: ectx: property (toolTip), widget (KColorButton, bgcolorbutton)
+#: ksirkskindefinition.ui:132
+#, kde-format
+msgid "Background color for country names"
+msgstr "Davlat nomlari uçun orqa fon rangi"
+
+#. i18n: ectx: property (whatsThis), widget (KColorButton, bgcolorbutton)
+#: ksirkskindefinition.ui:135
+#, kde-format
+msgid ""
+"This color will be used to draw the background of the country names on the map"
+msgstr "Bu rang xaritada davlat nomlarining orqa fonini çiziş uçun işlatiladi"
+
+#. i18n: ectx: property (toolTip), widget (QTextEdit, descriptionTextEdit)
+#: ksirkskindefinition.ui:160
+#, kde-format
+msgid "Human readable description of the skin"
+msgstr "Qobiqning odam öqiy oladigan tavsifi"
+
+#. i18n: ectx: property (whatsThis), widget (QTextEdit, descriptionTextEdit)
+#: ksirkskindefinition.ui:163
+#, kde-format
+msgid ""
+"Describe here the skin, its style, its story, the intent of its author(s), etc"
+"."
+msgstr "Bu yerda qobiqni, uning uslubini, hikoyasini, muallif(lar)ining maqsadini va h.k. larni tavsiflang."
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabSprites)
+#. i18n: ectx: property (windowTitle), widget (QDockWidget, KsirkSpritesDefinition)
+#: ksirkskindefinition.ui:177 ksirkspritesdefinition.ui:13
+#, kde-format
+msgid "Sprites"
+msgstr "Spraytlar"
+
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#: ksirkskindefinition.ui:184
+#, kde-format
+msgid ""
+"Edit the sprite definitions\n"
+"in the right dock."
+msgstr ""
+"Sprayt ta’riflarini öng\n"
+"panelda tahrirlang."
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabNationalities)
+#: ksirkskindefinition.ui:192
+#, kde-format
+msgid "Nationalities"
+msgstr "Millatlar"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newNationalityButton)
+#: ksirkskindefinition.ui:200
+#, kde-format
+msgid "Creates a new Nationality"
+msgstr "Yangi millat yaratadi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, newNationalityButton)
+#: ksirkskindefinition.ui:203
+#, kde-format
+msgid "Click here to add a new nationality. You will be prompted for its name."
+msgstr "Yangi millat qöşiş uçun şu yerni bosing. Sizdan uning nomi söraladi."
+
+#. i18n: ectx: property (text), widget (QPushButton, newNationalityButton)
+#: ksirkskindefinition.ui:206
+#, kde-format
+msgid "New Nationality"
+msgstr "Yangi millat"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteNationalityButton)
+#: ksirkskindefinition.ui:226
+#, kde-format
+msgid "Removes the currently selected nationality"
+msgstr "Hozir tanlangan millatni olib taşlaydi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, deleteNationalityButton)
+#: ksirkskindefinition.ui:229
+#, kde-format
+msgid ""
+"Click here to remove the currently selected nationality. You will be asked for"
+" confirmation."
+msgstr "Hozir tanlangan millatni olib taşlaş uçun şu yerni bosing. Sizdan tasdiq söraladi."
+
+#. i18n: ectx: property (text), widget (QPushButton, deleteNationalityButton)
+#. i18n: ectx: property (text), widget (QPushButton, deleteCountryButton)
+#. i18n: ectx: property (text), widget (QPushButton, deleteContinentButton)
+#. i18n: ectx: property (text), widget (QPushButton, deleteGoalButton)
+#: ksirkskindefinition.ui:232 ksirkskindefinition.ui:296
+#: ksirkskindefinition.ui:358 ksirkskindefinition.ui:420
+#, kde-format
+msgid "X"
+msgstr "X"
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, nationalitieslist)
+#: ksirkskindefinition.ui:241
+#, kde-format
+msgid "Nationality list"
+msgstr "Millatlar röyxati"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, nationalitieslist)
+#: ksirkskindefinition.ui:248
+#, kde-format
+msgid ""
+"This list shows the nationalities defined.\n"
+"\n"
+"Each nationality name should be unique. Select a nationality and edit its deta"
+"ils in the right dock.\n"
+"\n"
+"During the game, each player must choose a nationality. As such, you should ad"
+"d at least as many nationalities as the maximum number of players for this ski"
+"n."
+msgstr ""
+"Bu röyxatda belgilangan millatlar körsatiladi.\n"
+"\n"
+"Har bir millat nomi noyob bölişi kerak. Millatni tanlang va uning tafsilotlarini öng panelda tahrirlang.\n"
+"\n"
+"Öyin davomida har bir öyinçi bitta millatni tanlaşi kerak. Şu sababli, uşbu qobiq uçun kamida maksimal öyinçilar soniça millat qöşişingiz kerak."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newCountryButton)
+#: ksirkskindefinition.ui:264
+#, kde-format
+msgid "Creates a new country"
+msgstr "Yangi davlat yaratadi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, newCountryButton)
+#: ksirkskindefinition.ui:267
+#, kde-format
+msgid "Click here to add a new country. You will be prompted for its name."
+msgstr "Yangi davlat qöşiş uçun şu yerni bosing. Sizdan uning nomi söraladi."
+
+#. i18n: ectx: property (text), widget (QPushButton, newCountryButton)
+#: ksirkskindefinition.ui:270
+#, kde-format
+msgid "New Country"
+msgstr "Yangi davlat"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteCountryButton)
+#: ksirkskindefinition.ui:290
+#, kde-format
+msgid "Removes the currently selected country"
+msgstr "Hozir tanlangan davlatni olib taşlaydi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, deleteCountryButton)
+#: ksirkskindefinition.ui:293
+#, kde-format
+msgid ""
+"Click here to remove the currently selected country. You will be asked for con"
+"firmation."
+msgstr "Hozir tanlangan davlatni olib taşlaş uçun şu yerni bosing. Sizdan tasdiq söraladi."
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, countrieslist)
+#. i18n: ectx: property (toolTip), widget (QListWidget, countriesList)
+#: ksirkskindefinition.ui:305 ksirkskineditorcountriesselectiondialog.ui:19
+#, kde-format
+msgid "Country list"
+msgstr "Davlatlar röyxati"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, countrieslist)
+#: ksirkskindefinition.ui:310
+#, kde-format
+msgid ""
+"This list shows the countries defined.\n"
+"\n"
+"Each country name should be unique. Select a country and edit its details in t"
+"he right dock."
+msgstr ""
+"Bu röyxatda belgilangan davlatlar körsatiladi.\n"
+"\n"
+"Har bir davlat nomi noyob bölişi kerak. Davlatni tanlang va uning tafsilotlarini öng panelda tahrirlang."
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newContinentButton)
+#: ksirkskindefinition.ui:326
+#, kde-format
+msgid "Creates a new continent"
+msgstr "Yangi qit’a yaratadi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, newContinentButton)
+#: ksirkskindefinition.ui:329
+#, kde-format
+msgid "Click here to add a new continent. You will be prompted for its name."
+msgstr "Yangi qit’a qöşiş uçun şu yerni bosing. Sizdan uning nomi söraladi."
+
+#. i18n: ectx: property (text), widget (QPushButton, newContinentButton)
+#: ksirkskindefinition.ui:332
+#, kde-format
+msgid "New Continent"
+msgstr "Yangi qit’a"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteContinentButton)
+#: ksirkskindefinition.ui:352
+#, kde-format
+msgid "Removes the currently selected continent"
+msgstr "Hozir tanlangan qit’ani olib taşlaydi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, deleteContinentButton)
+#: ksirkskindefinition.ui:355
+#, kde-format
+msgid ""
+"Click here to remove the currently selected continent. You will be asked for c"
+"onfirmation."
+msgstr "Hozir tanlangan qit’ani olib taşlaş uçun şu yerni bosing. Sizdan tasdiq söraladi."
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, continentslist)
+#: ksirkskindefinition.ui:367
+#, kde-format
+msgid "Continent list"
+msgstr "Qit’alar röyxati"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, continentslist)
+#: ksirkskindefinition.ui:372
+#, kde-format
+msgid ""
+"This list shows the continents defined.\n"
+"\n"
+"Each continent name should be unique. Select a continent and edit its details "
+"in the right dock."
+msgstr ""
+"Bu röyxatda belgilangan qit’alar körsatiladi.\n"
+"\n"
+"Har bir qit’a nomi noyob bölişi kerak. Qit’ani tanlang va uning tafsilotlarini öng panelda tahrirlang."
+
+#. i18n: ectx: attribute (title), widget (QWidget, tabGoals)
+#: ksirkskindefinition.ui:380
+#, kde-format
+msgid "Goals"
+msgstr "Maqsadlar"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, newGoalButton)
+#: ksirkskindefinition.ui:388
+#, kde-format
+msgid "Creates a new goal"
+msgstr "Yangi maqsad yaratadi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, newGoalButton)
+#: ksirkskindefinition.ui:391
+#, kde-format
+msgid "Click here to add a new goal. It will be named automatically."
+msgstr "Yangi maqsad qöşiş uçun şu yerni bosing. Unga avtomatik nom beriladi."
+
+#. i18n: ectx: property (text), widget (QPushButton, newGoalButton)
+#: ksirkskindefinition.ui:394
+#, kde-format
+msgid "New Goal"
+msgstr "Yangi maqsad"
+
+#. i18n: ectx: property (toolTip), widget (QPushButton, deleteGoalButton)
+#: ksirkskindefinition.ui:414
+#, kde-format
+msgid "Removes the currently selected goal"
+msgstr "Hozir tanlangan maqsadni olib taşlaydi"
+
+#. i18n: ectx: property (whatsThis), widget (QPushButton, deleteGoalButton)
+#: ksirkskindefinition.ui:417
+#, kde-format
+msgid ""
+"Click here to remove the currently selected goal. You will be asked for confir"
+"mation."
+msgstr "Hozir tanlangan maqsadni olib taşlaş uçun şu yerni bosing. Sizdan tasdiq söraladi."
+
+#. i18n: ectx: property (toolTip), widget (QListWidget, goalslist)
+#: ksirkskindefinition.ui:429
+#, kde-format
+msgid "Goal list"
+msgstr "Maqsadlar röyxati"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, goalslist)
+#: ksirkskindefinition.ui:434
+#, kde-format
+msgid ""
+"This list shows the goals defined.\n"
+"\n"
+"Each goal name should be unique. Select a goal and edit its details in the rig"
+"ht dock."
+msgstr ""
+"Bu röyxatda belgilangan maqsadlar körsatiladi.\n"
+"\n"
+"Har bir maqsad nomi noyob bölişi kerak. Maqsadni tanlang va uning tafsilotlarini öng panelda tahrirlang."
+
+#: ksirkSkinEditorConfigDialog.cpp:55
+#, kde-format
+msgctxt "@title:tab"
+msgid "Preferences"
+msgstr "Afzalliklar"
+
+#. i18n: ectx: property (windowTitle), widget (QDialog, CountriesSelectionDialog)
+#: ksirkskineditorcountriesselectiondialog.ui:13
+#, kde-format
+msgid "Country Selection Dialog"
+msgstr "Davlat tanlaş oynasi"
+
+#. i18n: ectx: property (whatsThis), widget (QListWidget, countriesList)
+#: ksirkskineditorcountriesselectiondialog.ui:22
+#, kde-format
+msgid ""
+"List of all the countries defined in the world. Currently selected countries a"
+"re highlighted. You can modify the selection using the mouse and Ctrl and Shif"
+"t keys."
+msgstr "Dunyoda belgilangan barça davlatlar röyxati. Hozir tanlangan davlatlar ajratib körsatilgan. Tanlovni siçqonça hamda Ctrl va Shift tugmalari yordamida özgartirişingiz mumkin."
+
+#. i18n: ectx: Menu (game)
+#: ksirkskineditorui.rc:10
+#, kde-format
+msgid "&Game"
+msgstr "&Öyin"
+
+#. i18n: ectx: Menu (settings)
+#: ksirkskineditorui.rc:18
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: Menu (help)
+#: ksirkskineditorui.rc:20
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: ksirkskineditorui.rc:24
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"
+
+#. i18n: ectx: property (toolTip), widget (QScrollArea, buttonsScrollArea)
+#: ksirkskineditorwidget.ui:43
+#, kde-format
+msgid "Sprite placement buttons"
+msgstr "Sprayt joylaştiriş tugmalari"
+
+#. i18n: ectx: property (whatsThis), widget (QScrollArea, buttonsScrollArea)
+#: ksirkskineditorwidget.ui:46
+#, kde-format
+msgid ""
+"Use the buttons here to do the initial placement of the corresponding sprite f"
+"or the currently selected country. The buttons are available only if the sprit"
+"e is not already placed. "
+msgstr "Hozir tanlangan davlat uçun mos spraytni boşlanğiç joylaştirişda bu yerdagi tugmalardan foydalaning. Tugmalar faqat sprayt hali joylaştirilmagan bölsa mavjud böladi. "
+
+#. i18n: ectx: property (toolTip), widget (QScrollArea, mapScrollArea)
+#: ksirkskineditorwidget.ui:66
+#, kde-format
+msgid "Map with sprites"
+msgstr "Spraytli xarita"
+
+#. i18n: ectx: property (whatsThis), widget (QScrollArea, mapScrollArea)
+#: ksirkskineditorwidget.ui:71
+#, kde-format
+msgid ""
+"Shows the map of the skin with all already placed sprites, the country names, "
+"and the highlighting anchors.\n"
+"\n"
+"Drag and drop the sprites, the country names, and the highlighting anchors to "
+"change their place."
+msgstr ""
+"Allaqaçon joylaştirilgan barça spraytlar, davlat nomlari va ajratib körsatiş langarlari bilan qobiq xaritasini körsatadi.\n"
+"\n"
+"Spraytlar, davlat nomlari va ajratib körsatiş langarlarining örnini özgartiriş uçun ularni sudrab taşlang."
+
+#. i18n: ectx: property (text), widget (QLabel, label_26)
+#: ksirkspritesdefinition.ui:29
+#, kde-format
+msgid ""
+"Width between fighter\n"
+"and flag:"
+msgstr ""
+"Jangçi va bayroq\n"
+"orasidagi masofa:"
+
+#. i18n: ectx: property (toolTip), widget (QLineEdit, widthDiffLineEdit)
+#: ksirkspritesdefinition.ui:39
+#, kde-format
+msgid "Empty space size between fighting cannon and flag"
+msgstr "Jang qilayotgan töp va bayroq orasidagi böş joy ölçami"
+
+#. i18n: ectx: property (whatsThis), widget (QLineEdit, widthDiffLineEdit)
+#: ksirkspritesdefinition.ui:44
+#, kde-format
+msgid ""
+"Empty space size between fighting cannon and flag.\n"
+"\n"
+"During a battle, firing (end exploding) cannons of each player are placed in b"
+"oth sides of the defender country flag. This parameter is the number of pixels"
+" between the flag and each cannon, measured relatively to the map base size as"
+" set in the main skin definition panel."
+msgstr ""
+"Jang qilayotgan töp va bayroq orasidagi böş joy ölçami.\n"
+"\n"
+"Jang vaqtida har bir öyinçining otayotgan (va portlayotgan) töplari himoyalanuvçi davlat bayroğining ikki tomoniga joylaştiriladi. Uşbu parametr asosiy qobiq ta’rifi panelida belgilangan xarita asosiy ölçamiga nisbatan ölçangan bayroq va har bir töp orasidagi piksellar sonidir."
+
+#. i18n: ectx: property (toolTip), widget (QTabWidget, ktabwidget)
+#: ksirkspritesdefinition.ui:53
+#, kde-format
+msgid "Data about all sprites"
+msgstr "Barça spraytlar haqida ma’lumot"
+
+#. i18n: ectx: property (toolTip), widget (QWidget, flagTab)
+#: ksirkspritesdefinition.ui:63
+#, kde-format
+msgid "Data about the flag sprite"
+msgstr "Bayroq sprayti haqida ma’lumot"
+
+#. i18n: ectx: attribute (title), widget (QWidget, flagTab)
+#: ksirkspritesdefinition.ui:66
+#, kde-format
+msgid "Flag"
+msgstr "Bayroq"
+
+#. i18n: ectx: property (text), widget (QLabel, label)
+#. i18n: ectx: property (text), widget (QLabel, label_5)
+#. i18n: ectx: property (text), widget (QLabel, label_10)
+#. i18n: ectx: property (text), widget (QLabel, label_14)
+#. i18n: ectx: property (text), widget (QLabel, label_18)
+#. i18n: ectx: property (text), widget (QLabel, label_22)
+#: ksirkspritesdefinition.ui:74 ksirkspritesdefinition.ui:173
+#: ksirkspritesdefinition.ui:264 ksirkspritesdefinition.ui:357
+#: ksirkspritesdefinition.ui:452 ksirkspritesdefinition.ui:547
+#, kde-format
+msgid "Width:"
+msgstr "Kengligi:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, flagw)
+#: ksirkspritesdefinition.ui:81
+#, kde-format
+msgid "Flag individual frame width"
+msgstr "Bayroq alohida kadrining kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, flagw)
+#: ksirkspritesdefinition.ui:84
+#, kde-format
+msgid ""
+"<p>Flag individual frame width.</p><p>The pool <i>flag</i> element will be ren"
+"dered on a pixmap of width: <i>Width</i> * N<i>number of frames</i> and then s"
+"plit into individual frames.</p>"
+msgstr "<p>Bayroq alohida kadrining kengligi.</p><p>Töplamdagi <i>bayroq</i> elementi kengligi <i>Kenglik</i> * N<i>kadrlar soni</i> bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_2)
+#. i18n: ectx: property (text), widget (QLabel, label_6)
+#. i18n: ectx: property (text), widget (QLabel, label_9)
+#. i18n: ectx: property (text), widget (QLabel, label_13)
+#. i18n: ectx: property (text), widget (QLabel, label_17)
+#. i18n: ectx: property (text), widget (QLabel, label_21)
+#: ksirkspritesdefinition.ui:91 ksirkspritesdefinition.ui:190
+#: ksirkspritesdefinition.ui:281 ksirkspritesdefinition.ui:374
+#: ksirkspritesdefinition.ui:469 ksirkspritesdefinition.ui:564
+#, kde-format
+msgid "Height:"
+msgstr "Uzunasi:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, flagh)
+#: ksirkspritesdefinition.ui:98
+#, kde-format
+msgid "Flag individual frame height"
+msgstr "Bayroq alohida kadrining balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, flagh)
+#: ksirkspritesdefinition.ui:103
+#, kde-format
+msgid ""
+"Flag individual frame height.\n"
+"\n"
+"The pool flag element will be rendered on a pixmap of height: (Height * Number"
+" of versions) and then split into individual frames."
+msgstr ""
+"Bayroq alohida kadrining balandligi.\n"
+"\n"
+"Töplamdagi bayroq elementi balandligi (Balandlik * Versiyalar soni) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi."
+
+#. i18n: ectx: property (text), widget (QLabel, label_3)
+#. i18n: ectx: property (text), widget (QLabel, label_8)
+#. i18n: ectx: property (text), widget (QLabel, label_11)
+#. i18n: ectx: property (text), widget (QLabel, label_15)
+#. i18n: ectx: property (text), widget (QLabel, label_19)
+#. i18n: ectx: property (text), widget (QLabel, label_23)
+#: ksirkspritesdefinition.ui:110 ksirkspritesdefinition.ui:207
+#: ksirkspritesdefinition.ui:298 ksirkspritesdefinition.ui:391
+#: ksirkspritesdefinition.ui:486 ksirkspritesdefinition.ui:581
+#, kde-format
+msgid "Nb frames:"
+msgstr "Kadrlar soni:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, flagf)
+#: ksirkspritesdefinition.ui:117
+#, kde-format
+msgid "Number of individual flag frames"
+msgstr "Alohida bayroq kadrlari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, flagf)
+#: ksirkspritesdefinition.ui:120
+#, kde-format
+msgid ""
+"<p>Number of individual flag frames.</p><p>The pool <i>flag</i> element will b"
+"e rendered on a pixmap of width: (<i>Width</i> * <i>Number of frames</i>) and "
+"then split into individual frames.</p>"
+msgstr "<p>Alohida bayroq kadrlari soni.</p><p>Töplamdagi <i>bayroq</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (text), widget (QLabel, label_4)
+#. i18n: ectx: property (text), widget (QLabel, label_7)
+#. i18n: ectx: property (text), widget (QLabel, label_12)
+#. i18n: ectx: property (text), widget (QLabel, label_16)
+#. i18n: ectx: property (text), widget (QLabel, label_20)
+#. i18n: ectx: property (text), widget (QLabel, label_24)
+#: ksirkspritesdefinition.ui:127 ksirkspritesdefinition.ui:224
+#: ksirkspritesdefinition.ui:315 ksirkspritesdefinition.ui:408
+#: ksirkspritesdefinition.ui:503 ksirkspritesdefinition.ui:598
+#, kde-format
+msgid "Nb versions:"
+msgstr "Versiyalar soni:"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, flagv)
+#: ksirkspritesdefinition.ui:134
+#, kde-format
+msgid "Number of flag versions"
+msgstr "Bayroq versiyalari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, flagv)
+#: ksirkspritesdefinition.ui:141
+#, kde-format
+msgid ""
+"Number of flag versions.\n"
+"\n"
+"The pool flag element will be rendered on a pixmap of height: (Height * Number"
+" of versions) and then split into individual frames.\n"
+"\n"
+"Each version shows the sprite visible from one direction: the first one is dir"
+"ected towards the right, the second towards the left, the third one from the f"
+"ront and the last one from the back. However, not all sprites need all version"
+"s."
+msgstr ""
+"Bayroq versiyalari soni.\n"
+"\n"
+"Töplamdagi bayroq elementi balandligi (Balandlik * Versiyalar soni) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.\n"
+"\n"
+"Har bir versiya spraytning bir yönalişdan körinişini aks ettiradi: birinçisi öngga, ikkinçisi çapga, uçinçisi oldindan va oxirgisi orqadan qaratilgan. Biroq barça spraytlar uçun barça versiyalar şart emas."
+
+#. i18n: ectx: property (toolTip), widget (QWidget, infantryTab)
+#: ksirkspritesdefinition.ui:164
+#, kde-format
+msgid "Data about the infantry sprite"
+msgstr "Piyodalar sprayti haqida ma’lumot"
+
+#. i18n: ectx: attribute (title), widget (QWidget, infantryTab)
+#: ksirkspritesdefinition.ui:167
+#, kde-format
+msgid "Infantry"
+msgstr "Piyodalar"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, infantryw)
+#: ksirkspritesdefinition.ui:180
+#, kde-format
+msgid "Infantry individual frame width"
+msgstr "Piyodalar alohida kadrining kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, infantryw)
+#: ksirkspritesdefinition.ui:183
+#, kde-format
+msgid ""
+"<p>Infantry individual frame width.</p><p>The pool <i>infantry</i> element wil"
+"l be rendered on a pixmap of width: <i>Width</i> * <i>number of frames</i> and"
+" then split into individual frames.</p>"
+msgstr "<p>Piyodalar alohida kadrining kengligi.</p><p>Töplamdagi <i>piyodalar</i> elementi kengligi <i>Kenglik</i> * <i>kadrlar soni</i> bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, infantryh)
+#: ksirkspritesdefinition.ui:197
+#, kde-format
+msgid "Infantry individual frame height"
+msgstr "Piyodalar alohida kadrining balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, infantryh)
+#: ksirkspritesdefinition.ui:200
+#, kde-format
+msgid ""
+"<p>Infantry individual frame height.</p><p>The pool <i>infantry</i> element wi"
+"ll be rendered on a pixmap of height: <i>Height</i> * <i>Number of versions</i"
+"> and then split into individual frames.</p>"
+msgstr "<p>Piyodalar alohida kadrining balandligi.</p><p>Töplamdagi <i>piyodalar</i> elementi balandligi <i>Balandlik</i> * <i>Versiyalar soni</i> bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, infantryf)
+#: ksirkspritesdefinition.ui:214
+#, kde-format
+msgid "Number of individual infantry frames"
+msgstr "Piyodalar alohida kadrlari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, infantryf)
+#: ksirkspritesdefinition.ui:217
+#, kde-format
+msgid ""
+"<p>Infantry number of individual frames.</p><p>The pool <i>infantry</i> elemen"
+"t will be rendered on a pixmap of width: (<i>Width</i> * <i>Number of frames</"
+"i>) and then split into individual frames.</p>"
+msgstr "<p>Piyodalar alohida kadrlari soni.</p><p>Töplamdagi <i>piyodalar</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, infantryv)
+#: ksirkspritesdefinition.ui:231
+#, kde-format
+msgid "Number of infantry versions"
+msgstr "Piyodalar versiyalari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, infantryv)
+#: ksirkspritesdefinition.ui:234
+#, kde-format
+msgid ""
+"<p>Number of infantry versions.</p><p>The pool <i>infantry</i> element will be"
+" rendered on a pixmap of height: (<i>Height</i> * <i>Number of versions</i>) a"
+"nd then split into individual frames.</p><p>Each version shows the sprite visi"
+"ble from one direction: the first one is directed towards the right, the secon"
+"d towards the left, the third one from front and the last one from the back. H"
+"owever, not all sprites need all versions.</p>"
+msgstr "<p>Piyodalar versiyalari soni.</p><p>Töplamdagi <i>piyodalar</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p><p>Har bir versiya spraytning bir yönalişdan körinişini aks ettiradi: birinçisi öngga, ikkinçisi çapga, uçinçisi oldindan va oxirgisi orqadan qaratilgan. Biroq barça spraytlar uçun barça versiyalar şart emas.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QWidget, cavalryTab)
+#: ksirkspritesdefinition.ui:255
+#, kde-format
+msgid "Data about the cavalry sprite"
+msgstr "Otliqlar sprayti haqida ma’lumot"
+
+#. i18n: ectx: attribute (title), widget (QWidget, cavalryTab)
+#: ksirkspritesdefinition.ui:258
+#, kde-format
+msgid "Cavalry"
+msgstr "Otliqlar"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cavalryw)
+#: ksirkspritesdefinition.ui:271
+#, kde-format
+msgid "Individual cavalry frame width"
+msgstr "Otliqlar alohida kadrining kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cavalryw)
+#: ksirkspritesdefinition.ui:274
+#, kde-format
+msgid ""
+"<p>Individual cavalry frame width.</p><p>The pool <i>cavalry</i> element will "
+"be rendered on a pixmap of width (<i>Width</i> * <i>Number of frames</i>) and "
+"then split into individual frames.</p>"
+msgstr "<p>Otliqlar alohida kadrining kengligi.</p><p>Töplamdagi <i>otliqlar</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cavalryh)
+#: ksirkspritesdefinition.ui:288
+#, kde-format
+msgid "Individual cavalry frame height"
+msgstr "Otliqlar alohida kadrining balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cavalryh)
+#: ksirkspritesdefinition.ui:291
+#, kde-format
+msgid ""
+"<p>Individual cavalry frame height.</p><p>The pool <i>cavalry</i> element will"
+" be rendered on a pixmap of height (<i>Height</i> * <i>Number of versions</i>)"
+" and then split into individual frames.</p>"
+msgstr "<p>Otliqlar alohida kadrining balandligi.</p><p>Töplamdagi <i>otliqlar</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cavalryf)
+#: ksirkspritesdefinition.ui:305
+#, kde-format
+msgid "Number of individual cavalry frames"
+msgstr "Otliqlar alohida kadrlari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cavalryf)
+#: ksirkspritesdefinition.ui:308
+#, kde-format
+msgid ""
+"<p>Number of individual cavalry frames.</p><p>The pool <i>cavalry</i> element "
+"will be rendered on a pixmap of width: (<i>Width</i> * <i>Number of frames</i>"
+") and then split into individual frames.</p>"
+msgstr "<p>Otliqlar alohida kadrlari soni.</p><p>Töplamdagi <i>otliqlar</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cavalryv)
+#: ksirkspritesdefinition.ui:322
+#, kde-format
+msgid "Number of cavalry versions"
+msgstr "Otliqlar versiyalari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cavalryv)
+#: ksirkspritesdefinition.ui:325
+#, kde-format
+msgid ""
+"<p>Number of cavalry versions.</p><p>The pool <i>cavalry</i> element will be r"
+"endered on a pixmap of height (<i>Height</i> * <i>Number of versions</i>) and "
+"then split into individual frames.</p><p>Each version shows the sprite visible"
+" from one direction: the first one is directed towards the right, the second t"
+"owards the left, the third one from front and the last one from the back. Howe"
+"ver, not all sprites need all versions.</p>"
+msgstr "<p>Otliqlar versiyalari soni.</p><p>Töplamdagi <i>otliqlar</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p><p>Har bir versiya spraytning bir yönalişdan körinişini aks ettiradi: birinçisi öngga, ikkinçisi çapga, uçinçisi oldindan va oxirgisi orqadan qaratilgan. Biroq barça spraytlar uçun barça versiyalar şart emas.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QWidget, cannonTab)
+#: ksirkspritesdefinition.ui:346
+#, kde-format
+msgid "Data about the cannon sprite"
+msgstr "Töp sprayti haqida ma’lumot"
+
+#. i18n: ectx: attribute (title), widget (QWidget, cannonTab)
+#: ksirkspritesdefinition.ui:349
+#, kde-format
+msgid "Cannon"
+msgstr "Töp"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cannonw)
+#: ksirkspritesdefinition.ui:364
+#, kde-format
+msgid "Cannon individual frame width"
+msgstr "Töp alohida kadrining kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cannonw)
+#: ksirkspritesdefinition.ui:367
+#, kde-format
+msgid ""
+"<p>Cannon individual frame width.</p><p>The pool <i>cannon</i> element will be"
+" rendered on a pixmap of width (<i>Width</i> * <i>Number of frames</i>) and th"
+"en split into individual frames.</p>"
+msgstr "<p>Töp alohida kadrining kengligi.</p><p>Töplamdagi <i>töp</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cannonh)
+#: ksirkspritesdefinition.ui:381
+#, kde-format
+msgid "Individual cannon frame height"
+msgstr "Töp alohida kadrining balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cannonh)
+#: ksirkspritesdefinition.ui:384
+#, kde-format
+msgid ""
+"<p>Individual cannon frame height.</p><p>The pool <i>cannon<i> element will be"
+" rendered on a pixmap of height (<i>Height</i> * <i>Number of versions</i>) an"
+"d then split into individual frames.</p>"
+msgstr "<p>Töp alohida kadrining balandligi.</p><p>Töplamdagi <i>töp<i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cannonf)
+#: ksirkspritesdefinition.ui:398
+#, kde-format
+msgid "Number of individual cannon frames"
+msgstr "Töp alohida kadrlari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cannonf)
+#: ksirkspritesdefinition.ui:401
+#, kde-format
+msgid ""
+"<p>Number of individual cannon frames.</p><p>The pool <i>cannon</i> element wi"
+"ll be rendered on a pixmap of width (<i>Width</i> * <i>Number of frames</i>) a"
+"nd then split into individual frames.</p>"
+msgstr "<p>Töp alohida kadrlari soni.</p><p>Töplamdagi <i>töp</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, cannonv)
+#: ksirkspritesdefinition.ui:415
+#, kde-format
+msgid "Number of cannon versions"
+msgstr "Töp versiyalari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, cannonv)
+#: ksirkspritesdefinition.ui:418
+#, kde-format
+msgid ""
+"<p>Number of cannon versions.</p><p>The pool <i>cannon</i> element will be ren"
+"dered on a pixmap of height (<i>Height</i> * <i>Number of versions</i>) and th"
+"en split into individual frames.</p><p>Each version shows the sprite visible f"
+"rom one direction: the first one is directed towards the right, the second tow"
+"ards the left, the third one from front and the last one from the back. Howeve"
+"r, not all sprites need all versions.</p>"
+msgstr "<p>Töp versiyalari soni.</p><p>Töplamdagi <i>töp</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p><p>Har bir versiya spraytning bir yönalişdan körinişini aks ettiradi: birinçisi öngga, ikkinçisi çapga, uçinçisi oldindan va oxirgisi orqadan qaratilgan. Biroq barça spraytlar uçun barça versiyalar şart emas.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QWidget, firingTab)
+#: ksirkspritesdefinition.ui:441
+#, kde-format
+msgid "Data about the firing sprite"
+msgstr "Otiş sprayti haqida ma’lumot"
+
+#. i18n: ectx: attribute (title), widget (QWidget, firingTab)
+#: ksirkspritesdefinition.ui:444
+#, kde-format
+msgid "Firing"
+msgstr "Otiş"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, firingw)
+#: ksirkspritesdefinition.ui:459
+#, kde-format
+msgid "Firing cannon individual frame width"
+msgstr "Otayotgan töp alohida kadrining kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, firingw)
+#: ksirkspritesdefinition.ui:462
+#, kde-format
+msgid ""
+"<p>Firing cannon individual frame width.</p><p>The pool <i>firing cannon</i> e"
+"lement will be rendered on a pixmap of width (<i>Width</i> * <i>Number of fram"
+"es</i>) and then split into individual frames.</p>"
+msgstr "<p>Otayotgan töp alohida kadrining kengligi.</p><p>Töplamdagi <i>otayotgan töp</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, firingh)
+#: ksirkspritesdefinition.ui:476
+#, kde-format
+msgid "Firing cannon individual frame height"
+msgstr "Otayotgan töp alohida kadrining balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, firingh)
+#: ksirkspritesdefinition.ui:479
+#, kde-format
+msgid ""
+"<p>Firing cannon individual frame height.</p><p>The pool <i>firing cannon</i> "
+"element will be rendered on a pixmap of height (<i>Height</i> * <i>Number of v"
+"ersions</i>) and then split into individual frames.</p>"
+msgstr "<p>Otayotgan töp alohida kadrining balandligi.</p><p>Töplamdagi <i>otayotgan töp</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, firingf)
+#: ksirkspritesdefinition.ui:493
+#, kde-format
+msgid "Number of individual firing cannon frames"
+msgstr "Otayotgan töp alohida kadrlari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, firingf)
+#: ksirkspritesdefinition.ui:496
+#, kde-format
+msgid ""
+"<p>Number of individual firing cannon frames.</p><p>The pool <i>firing cannon<"
+"/i> element will be rendered on a pixmap of width (<i>Width</i> * <i>Number of"
+" frames</i>) and then split into individual frames.</p>"
+msgstr "<p>Otayotgan töp alohida kadrlari soni.</p><p>Töplamdagi <i>otayotgan töp</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, firingv)
+#: ksirkspritesdefinition.ui:510
+#, kde-format
+msgid "Number of firing cannon versions"
+msgstr "Otayotgan töp versiyalari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, firingv)
+#: ksirkspritesdefinition.ui:513
+#, kde-format
+msgid ""
+"<p>Number of firing cannon versions.</p><p>The pool <i>firing cannon</i> eleme"
+"nt will be rendered on a pixmap of height (<i>Height</i> * <i>Number of versio"
+"ns</i>) and then split into individual frames.</p><p>Each version shows the sp"
+"rite visible from one direction: the first one is directed towards the right, "
+"the second towards the left, the third one from front and the last one from th"
+"e back. However, not all sprites need all versions.</p>"
+msgstr "<p>Otayotgan töp versiyalari soni.</p><p>Töplamdagi <i>otayotgan töp</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p><p>Har bir versiya spraytning bir yönalişdan körinişini aks ettiradi: birinçisi öngga, ikkinçisi çapga, uçinçisi oldindan va oxirgisi orqadan qaratilgan. Biroq barça spraytlar uçun barça versiyalar şart emas.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QWidget, explodingTab)
+#: ksirkspritesdefinition.ui:536
+#, kde-format
+msgid "Data about the exploding sprite"
+msgstr "Portlaş sprayti haqida ma’lumot"
+
+#. i18n: ectx: attribute (title), widget (QWidget, explodingTab)
+#: ksirkspritesdefinition.ui:539
+#, kde-format
+msgid "Exploding"
+msgstr "Portlaş"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, explodingw)
+#: ksirkspritesdefinition.ui:554
+#, kde-format
+msgid "Exploding cannon individual frame width"
+msgstr "Portlayotgan töp alohida kadrining kengligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, explodingw)
+#: ksirkspritesdefinition.ui:557
+#, kde-format
+msgid ""
+"<p>Exploding cannon individual frame width.</p><p>The pool <i>exploding</i> el"
+"ement will be rendered on a pixmap of width (<i>Width</i> * <i>Number of frame"
+"s</i>) and then split into individual frames.</p>"
+msgstr "<p>Portlayotgan töp alohida kadrining kengligi.</p><p>Töplamdagi <i>portlaş</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, explodingh)
+#: ksirkspritesdefinition.ui:571
+#, kde-format
+msgid "Exploding cannon individual frame height"
+msgstr "Portlayotgan töp alohida kadrining balandligi"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, explodingh)
+#: ksirkspritesdefinition.ui:574
+#, kde-format
+msgid ""
+"<p>Exploding cannon individual frame height.</p><p>The pool <i>exploding</i> e"
+"lement will be rendered on a pixmap of height (<i>Height</i> * <i>Number of ve"
+"rsions</i>) and then split into individual frames.</p>"
+msgstr "<p>Portlayotgan töp alohida kadrining balandligi.</p><p>Töplamdagi <i>portlaş</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, explodingf)
+#: ksirkspritesdefinition.ui:588
+#, kde-format
+msgid "Number of individual exploding cannon frames"
+msgstr "Portlayotgan töp alohida kadrlari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, explodingf)
+#: ksirkspritesdefinition.ui:591
+#, kde-format
+msgid ""
+"<p>Number of individual exploding cannon frames.</p><p>The pool <i>exploding</"
+"i> element will be rendered on a pixmap of width (<i>Width</i> * <i>Number of "
+"frames</i>) and then split into individual frames.</p>"
+msgstr "<p>Portlayotgan töp alohida kadrlari soni.</p><p>Töplamdagi <i>portlaş</i> elementi kengligi (<i>Kenglik</i> * <i>Kadrlar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p>"
+
+#. i18n: ectx: property (toolTip), widget (QSpinBox, explodingv)
+#: ksirkspritesdefinition.ui:605
+#, kde-format
+msgid "Number of exploding cannon versions"
+msgstr "Portlayotgan töp versiyalari soni"
+
+#. i18n: ectx: property (whatsThis), widget (QSpinBox, explodingv)
+#: ksirkspritesdefinition.ui:608
+#, kde-format
+msgid ""
+"<p>Number of exploding cannon versions.</p><p>The pool <i>exploding</i> elemen"
+"t will be rendered on a pixmap of height (<i>Height</i> * <i>Number of version"
+"s</i>) and then split into individual frames.</p><p>Each version shows the spr"
+"ite visible from one direction: the first one is directed towards the right, t"
+"he second towards the left, the third one from front and the last one from the"
+" back. However, not all sprites need all versions.</p>"
+msgstr "<p>Portlayotgan töp versiyalari soni.</p><p>Töplamdagi <i>portlaş</i> elementi balandligi (<i>Balandlik</i> * <i>Versiyalar soni</i>) bölgan tasvirga çiziladi va keyin alohida kadrlarga bölinadi.</p><p>Har bir versiya spraytning bir yönalişdan körinişini aks ettiradi: birinçisi öngga, ikkinçisi çapga, uçinçisi oldindan va oxirgisi orqadan qaratilgan. Biroq barça spraytlar uçun barça versiyalar şart emas.</p>"
+
+#: main.cpp:52 main.cpp:54
+#, kde-format
+msgid "KsirK Skin Editor"
+msgstr "KsirK qobiq muharriri"
+
+#: main.cpp:56
+#, kde-format
+msgid "(c) 2008, Gaël de Chalendar\n"
+msgstr ""
+"© 2008, Gaël de Chalendar\n"
+""
+
+#: main.cpp:57
+#, kde-format
+msgid ""
+"For help and user manual, please see\n"
+"The KsirK Web site"
+msgstr ""
+"Yordam va foydalanuvçi qöllanmasi uçun\n"
+"KsirK veb-saytiga qarang"
+
+#: main.cpp:59
+#, kde-format
+msgid "Gaël de Chalendar aka Kleag"
+msgstr "Gaël de Chalendar (Kleag)"
+
+#: main.cpp:67
+#, kde-format
+msgid "file to open"
+msgstr "oçiladigan fayl"
+
+#: mainwindow.cpp:127 mainwindow.cpp:678 mainwindow.cpp:806 mainwindow.cpp:1193
+#, kde-format
+msgid "Cannot load anchor icon<br>Program cannot continue"
+msgstr "Langar nişonçasini yuklab bölmadi<br>Dastur davom eta olmaydi"
+
+#: mainwindow.cpp:141 mainwindow.cpp:707 mainwindow.cpp:823
+#, kde-format
+msgid "Cannot load center icon<br>Program cannot continue"
+msgstr "Markaz nişonçasini yuklab bölmadi<br>Dastur davom eta olmaydi"
+
+#: mainwindow.cpp:324
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open a saved skin"
+msgstr "Saqlangan qobiqni oçiş"
+
+#: mainwindow.cpp:328
+#, kde-format
+msgctxt "@action"
+msgid "Load &Recent"
+msgstr "&Yaqindagilarni yuklaş"
+
+#: mainwindow.cpp:329
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Open a recently saved skin"
+msgstr "Yaqinda saqlangan qobiqni oçiş"
+
+#: mainwindow.cpp:337
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Save the current skin"
+msgstr "Joriy qobiqni saqlaş"
+
+#: mainwindow.cpp:362
+#, kde-format
+msgctxt "@title:window"
+msgid "Choose the Root Folder of the Skin to Open"
+msgstr "Oçiladigan qobiqning ildiz jildini tanlang"
+
+#: mainwindow.cpp:526
+#, kde-format
+msgid "There are unsaved changes. What do you want to do?"
+msgstr "Saqlanmagan özgartirişlar mavjud. Nima qilişni istaysiz?"
+
+#: mainwindow.cpp:527
+#, kde-format
+msgctxt "@title:window"
+msgid "Unsaved Changes"
+msgstr "Saqlanmagan özgartirişlar"
+
+#: mainwindow.cpp:528
+#, kde-format
+msgctxt "@action:button"
+msgid "Quit Without Saving"
+msgstr "Saqlamasdan çiqiş"
+
+#: mainwindow.cpp:529
+#, kde-format
+msgctxt "@action:button"
+msgid "Save and Quit"
+msgstr "Saqlaş va çiqiş"
+
+#: mainwindow.cpp:1305
+#, kde-format
+msgctxt "@title:window"
+msgid "New Country Name"
+msgstr "Yangi davlat nomi"
+
+#: mainwindow.cpp:1305
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Enter the name of the new country:"
+msgstr "Yangi davlat nomini kiriting:"
+
+#: mainwindow.cpp:1315
+#, kde-format
+msgid "Do you really want to delete country '%1'?"
+msgstr "'%1' davlatini haqiqatan ham öçirmoqçimisiz?"
+
+#: mainwindow.cpp:1315
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Country Confirmation"
+msgstr "Davlatni öçirişni tasdiqlaş"
+
+#: mainwindow.cpp:1334
+#, kde-format
+msgctxt "@title:window"
+msgid "New Continent Name"
+msgstr "Yangi qit’a nomi"
+
+#: mainwindow.cpp:1334
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Enter the name of the new continent:"
+msgstr "Yangi qit’a nomini kiriting:"
+
+#: mainwindow.cpp:1344
+#, kde-format
+msgid "Do you really want to delete continent '%1'?"
+msgstr "'%1' qit’asini haqiqatan ham öçirmoqçimisiz?"
+
+#: mainwindow.cpp:1344
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Continent Confirmation"
+msgstr "Qit’ani öçirişni tasdiqlaş"
+
+#: mainwindow.cpp:1893
+#, kde-format
+msgid "Do you really want to delete goal '%1'?"
+msgstr "'%1' maqsadini haqiqatan ham öçirmoqçimisiz?"
+
+#: mainwindow.cpp:1893
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Goal Confirmation"
+msgstr "Maqsadni öçirişni tasdiqlaş"
+
+#: mainwindow.cpp:1952
+#, kde-format
+msgctxt "@title:window"
+msgid "New Nationality Name"
+msgstr "Yangi millat nomi"
+
+#: mainwindow.cpp:1952
+#, kde-format
+msgctxt "@label:textbox"
+msgid "Enter the name of the new nationality:"
+msgstr "Yangi millat nomini kiriting:"
+
+#: mainwindow.cpp:1962
+#, kde-format
+msgid "Do you really want to delete nationality '%1'?"
+msgstr "'%1' millatini haqiqatan ham öçirmoqçimisiz?"
+
+#: mainwindow.cpp:1962
+#, kde-format
+msgctxt "@title:window"
+msgid "Delete Nationality Confirmation"
+msgstr "Millatni öçirişni tasdiqlaş"
+
+#: onu.cpp:78
+#, kde-format
+msgid "Invalid skin definition file format. Expected %1 and got %2"
+msgstr "Qobiq ta’rifi fayli formati notöğri. %1 kutilgan edi, %2 olindi"
+
+#: onu.cpp:110
+#, kde-format
+msgid ""
+"Pool filename not found\n"
+"Program cannot continue"
+msgstr ""
+"Töplam fayli nomi topilmadi\n"
+"Dastur davom eta olmaydi"
+
+#: onu.cpp:128
+#, kde-format
+msgid ""
+"Map mask image not found\n"
+"Program cannot continue"
+msgstr ""
+"Xarita niqobi rasmi topilmadi\n"
+"Dastur davom eta olmaydi"
+
+#: onu.cpp:983
+#, kde-format
+msgid ""
+"Cannot read file %1:\n"
+"%2."
+msgstr ""
+"%1 faylini öqib bölmadi:\n"
+"%2."
+
+#: onu.cpp:984
+#, kde-format
+msgctxt "@title:window"
+msgid "PoolLoader"
+msgstr "PoolLoader"
+
+#: skinSpritesData.cpp:85
+#, kde-format
+msgid "Error - Unknown skin int data: "
+msgstr "Xato - Noma’lum qobiq butun son ma’lumoti: "
+
+#: skinSpritesData.cpp:86
+#, kde-format
+msgid "Fatal Error"
+msgstr "Jiddiy xatolik"
+
+#: skinSpritesData.cpp:101
+#, kde-format
+msgid "Error - Unknown skin string data: "
+msgstr "Xato - Noma’lum qobiq satr ma’lumoti: "
+
+#: skinSpritesData.cpp:102
+#, kde-format
+msgctxt "@title:window"
+msgid "Fatal Error"
+msgstr "Jiddiy xatolik"

@@ -1,0 +1,179 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: powerdevil._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-01-18 00:54+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: applets/batterymonitor/metadata.json
+msgctxt "Name"
+msgid "Power & Battery"
+msgstr "Quvvat va batareya"
+
+#: applets/brightness/metadata.json
+msgctxt "Name"
+msgid "Brightness & Color"
+msgstr "Yorqinlik va rang"
+
+#: daemon/actions/bundled/powerdevilbrightnesscontrolaction.json
+#: daemon/actions/bundled/powerdevilscreenbrightnesscontrolaction.json
+msgctxt "Name"
+msgid "Screen brightness"
+msgstr "Ekran yorqinligi"
+
+#: daemon/actions/bundled/powerdevildimdisplayaction.json
+msgctxt "Name"
+msgid "Dim screen"
+msgstr "Ekranni xiralaştiriş"
+
+#: daemon/actions/bundled/powerdevildpmsaction.json
+msgctxt "Name"
+msgid "Screen Energy Saving"
+msgstr "Ekranning energiya tejaş rejimi"
+
+#: daemon/actions/bundled/powerdevilhandlebuttoneventsaction.json
+msgctxt "Name"
+msgid "Button events handling"
+msgstr "Tugma hodisalarini boşqariş"
+
+#: daemon/actions/bundled/powerdevilkeyboardbrightnesscontrolaction.json
+msgctxt "Name"
+msgid "Keyboard backlight"
+msgstr "Klaviatura orqa nuri"
+
+#: daemon/actions/bundled/powerdevilpowerprofileaction.json
+msgctxt "Name"
+msgid "Power management profile"
+msgstr "Quvvat boşqaruvi profili"
+
+#: daemon/actions/bundled/powerdevilrunscriptaction.json
+msgctxt "Name"
+msgid "Run script"
+msgstr "Skriptni işga tuşiriş"
+
+#: daemon/actions/bundled/powerdevilsuspendsessionaction.json
+msgctxt "Name"
+msgid "Suspend session"
+msgstr "Seansni uyqu rejimiga ötkaziş"
+
+#: kcm/kcm_powerdevilprofilesconfig.json
+msgctxt "Name"
+msgid "Power Management"
+msgstr "Quvvat boşqaruvi"
+
+#: kcm_mobile/kcm_mobile_power.json
+msgctxt "Name"
+msgid "Energy"
+msgstr "Energiya"
+
+#: runners/powerdevil/plasma-runner-powerdevil.json
+msgctxt "Name"
+msgid "Power"
+msgstr "Quvvat"
+
+#: applets/batterymonitor/metadata.json
+msgctxt "Description"
+msgid "Control power management settings and see the power status of your battery"
+msgstr "Quvvat boşqaruvi parametrlarini sozlaş va batareya holatini köriş"
+
+#: applets/brightness/metadata.json
+msgctxt "Description"
+msgid "Control brightness and color of your screens and keyboards"
+msgstr "Ekran va klaviaturalarning yorqinligi hamda rangini boşqariş"
+
+#: daemon/actions/bundled/powerdevilbrightnesscontrolaction.json
+#: daemon/actions/bundled/powerdevilscreenbrightnesscontrolaction.json
+msgctxt "Description"
+msgid "Basic Controls for brightness"
+msgstr "Yorqinlik uçun asosiy boşqaruv elementlari"
+
+#: daemon/actions/bundled/powerdevildimdisplayaction.json
+msgctxt "Description"
+msgid "Dims gradually the display on a time basis"
+msgstr "Belgilangan vaqt asosida ekranni asta-sekin xiralaştiradi"
+
+#: daemon/actions/bundled/powerdevildpmsaction.json
+msgctxt "Description"
+msgid "Controls DPMS settings"
+msgstr "DPMS parametrlarini boşqaradi"
+
+#: daemon/actions/bundled/powerdevilhandlebuttoneventsaction.json
+msgctxt "Description"
+msgid "Performs an action whenever a button is pressed"
+msgstr "Tugma bosilganda belgilangan amalni bajaradi"
+
+#: daemon/actions/bundled/powerdevilkeyboardbrightnesscontrolaction.json
+msgctxt "Description"
+msgid "Basic Controls for the keyboard backlight brightness"
+msgstr "Klaviatura orqa nuri yorqinligi uçun asosiy boşqaruv"
+
+#: daemon/actions/bundled/powerdevilpowerprofileaction.json
+msgctxt "Description"
+msgid "Apply a power management profile"
+msgstr "Quvvatni boşqariş profilini qöllaş"
+
+#: daemon/actions/bundled/powerdevilrunscriptaction.json
+msgctxt "Description"
+msgid "Runs a custom script"
+msgstr "Maxsus skriptni işga tuşiradi"
+
+#: daemon/actions/bundled/powerdevilsuspendsessionaction.json
+msgctxt "Description"
+msgid "Suspends the session"
+msgstr "Seansni töxtatib turadi (uyqu holatiga ötkazadi)"
+
+#: kcm/kcm_powerdevilprofilesconfig.json
+msgctxt "Description"
+msgid "Power Management"
+msgstr "Quvvat boşqaruvi"
+
+#: kcm_mobile/kcm_mobile_power.json
+msgctxt "Description"
+msgid "Configure power management settings"
+msgstr "Quvvat boşqaruvi parametrlarini sozlaş"
+
+#: runners/powerdevil/plasma-runner-powerdevil.json
+msgctxt "Description"
+msgid "Basic Power Management Operations"
+msgstr "Quvvat boşqaruvining asosiy amallari"
+
+#: applets/batterymonitor/metadata.json applets/brightness/metadata.json
+msgctxt "Authors Name"
+msgid "Sebastian Kügler"
+msgstr "Sebastian Kügler"
+
+#: applets/batterymonitor/metadata.json applets/brightness/metadata.json
+msgctxt "Authors Name"
+msgid "Kai Uwe Broulik"
+msgstr "Kai Uwe Broulik"
+
+#: applets/brightness/metadata.json
+msgctxt "Authors Name"
+msgid "Natalie Clarius"
+msgstr "Natalie Clarius"
+
+#: runners/powerdevil/plasma-runner-powerdevil.json
+msgctxt "Authors Name"
+msgid "Dario Freddi"
+msgstr "Dario Freddi"
+
+#: kcm/kcm_powerdevilprofilesconfig.json
+msgctxt "X-KDE-Keywords"
+msgid "system,power,power management,energy,energy saving,laptop,battery,suspension,AC,suspend,suspending,hibernating,hibernate,brightness,performance,lid,power saving,charging,charge,limit,charge limit,charging limit,discharge,discharging,dim screen,sleep,lock screen,lockscreen,turn screen off,turn off,power button,power buttons,battery levels,low battery,low level,critical level,power notifications,plug,unplug"
+msgstr "tizim,quvvat,quvvatni boşqariş,energiya,energiyani tejaş,noutbuk,batareya,kutiş rejimi,tarmoq,uyqu,uyquga ketiş,gibernatsiya,yorqinlik,samaradorlik,qopqoq,quvvatni tejaş,zaryadlaş,zaryad,çeklov,zaryad çeklovi,zaryadsizlaniş,ekranni xiralaştiriş,uyqu,ekranni qulflaş,ekranni öçiriş,quvvat tugmasi,batareya darajalari,past batareya,kritik daraja,quvvat bildirişnomalari,ulaş,uziş"
+
+#: kcm_mobile/kcm_mobile_power.json
+msgctxt "X-KDE-Keywords"
+msgid "video, monitor, graphics, timeout, sleep, lock, screenlocker, screensaver"
+msgstr "video, monitor, grafika, kutiş vaqti, uyqu, qulflaş, ekran qulfi, ekran saqlagiçi"

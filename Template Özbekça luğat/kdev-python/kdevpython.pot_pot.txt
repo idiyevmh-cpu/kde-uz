@@ -1,0 +1,100 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+insert Shebang line - Shebang satrini qöyiş
+specify document encoding - hujjat kodlaşini belgilaş
+Add file header - Fayl sarlavhasini qöşiş
+specify default parameter - andoza parametrni belgilaş
+Insert next positional variable - Keyingi pozitsion özgaruvçini qöyiş
+Insert named variable - Nomlangan özgaruvçini qöyiş
+Format using str() - str() yordamida formatlaş
+Format using repr() - repr() yordamida formatlaş
+Format as left-aligned - Çapga tekislangan holda formatlaş
+Format as right-aligned - Öngga tekislangan holda formatlaş
+Format as centered - Markazga tekislangan holda formatlaş
+Specify precision - Aniqlikni belgilaş
+Format as percentage - Foiz sifatida formatlaş
+Format as character - Belgi sifatida formatlaş
+Format as binary number - Ikkilik son sifatida formatlaş
+Format as octal number - Sakkizlik son sifatida formatlaş
+Format as hexadecimal number - On oltilik son sifatida formatlaş
+Format in scientific (exponent) notation - Ilmiy (eksponensial) yozuvda formatlaş
+Format as fixed point number - Qözzalmas nuqtali son sifatida formatlaş
+Initialize property - Xususiyatni initsializatsiya qiliş
+function - funksiya
+Add "%1" - «%1» ni qöşiş
+Specify type for "%1"... - «%1» uçun turni belgilaş...
+Function return type - Funksiya qaytaruvçi turi
+Local variable - Mahalliy özgaruvçi
+Sorry, cannot create hints for files which are not part of a project. - Keçirasiz, loyiha qismi bölmağan fayllar uçun maslahatlar yaratib bölmaydi.
+Specify correct type - Töğri turni belgilaş
+Kind: - Turi:
+Identifier: - Identifikator:
+Correct type: - Töğri tur:
+Code which evaluates to the type, e.g. int() - Turga baho beradigan kod, masalan int()
+Required modules: - Kerakli modullar:
+A comma separated list of modules required for the type - Tur uçun zarur bölgan modullarning vergul bilan ajratilgan röyxati
+A plugin to debug Python applications with pdb. - Python ilovalarini pdb bilan sozlaş plagini.
+Sorry, debugging is only supported for Python 3.x applications. - Keçirasiz, sozlaş faqat Python 3.x ilovalari uçun qöllab-quvvatlanadi.
+Unsupported interpreter - Qöllab-quvvatlanmaydigan interpretator
+Return info - Qaytaruv maʼlumoti
+Globals - Global özgaruvçilar
+Failed to find a valid data directory for kdevpythonsupport. - kdevpythonsupport uçun yaroqli maʼlumotlar katalogini topib bölmadi.
+Generate... - Yaratış...
+Import From Editor - Tahrirlovçidan import qiliş
+Copy the contents of the active editor window to a new file in the documentation directory - Faol tahrirlovçi oynasi mazmunini hujjatlar katalogidagi yangi faylga nusxalaş
+Open File Manager - Fayl menejerini oçiş
+Edit Selected - Tanlanganini tahrirlaş
+Search Paths... - Qidiruv yöllari...
+Paths searched for documentation by kdev-python (in this order): - kdev-python tomonidan hujjatlar qidiriladigan yöllar (uşbu tartibda):
+Enter a relative target path to copy %1 to: - %1 ni nusxalaş uçun nisbiy maqsad yölini kiriting:
+This path must match what you use in Python to import this module. For example, enter "numpy/fft.py" for numpy.fft - Bu yöl Python da uşbu modulni import qiliş uçun işlatadigan yölga mos kelişi kerak. Masalan, numpy.fft uçun «numpy/fft.py» kiriting
+After copying, you will be editing the new document. - Nusxalangandan söng siz yangi hujjatni tahrirlaysiz.
+Please select at least one file from the list for editing. - Iltimos, tahrirlaş uçun röyxatdan kamida bitta faylni tanlang.
+Configure the Python interpreter to use - İşlatiladigan Python interpretatorini sozlaş
+Python executable - Python bajariladigan fayli
+Select a python module to generate documentation for - Hujjat yaratiladigan python modulini tanlang
+Target module (e.g. "math") - Maqsadli modul (masalan, «math»)
+Output filename - Çiqiş fayli nomi
+Status and output - Holat va çiqiş
+The process has not been run yet. - Jarayon hali işga tuşirilmagan.
+Script output - Skript çiqişi
+Results - Natijalar
+Close - Yopiş
+Save and close - Saqlaş va yopiş
+Generate - Yaratış
+Couldn't find the introspect.py script; check your installation! - introspect.py skriptini topib bölmadi; örnatişingizni tekşiring!
+Couldn't find a valid kdev-python data directory; check your installation! - Yaroqli kdev-python maʼlumotlar katalogini topib bölmadi; örnatişingizni tekşiring!
+Invalid output filename - Yaroqsiz çiqiş fayli nomi
+The output file <br/>%1<br/> already exists, do you want to overwrite it? - Çiqiş fayli <br/>%1<br/> allaqaçon mavjud, uning ustidan yozişni xohlaysizmi?
+This file contains auto-generated documentation extracted\nfrom python run-time information. It is analyzed by KDevelop\nto offer features such as code-completion and syntax highlighting.\nIf you discover errors in KDevelop's support for this module,\nyou can edit this file to correct the errors, e.g. you can add\nadditional return statements to functions to control the return\ntype to be used for that function by the analyzer.\nMake sure to keep a copy of your changes so you don't accidentally\noverwrite them by re-generating the file.\n - Uşbu fayl python iş vaqti maʼlumotlaridan olingan avtomatik yaratilgan hujjatlarni öz içiga oladi. U KDevelop tomonidan kodni töldiriş va sintaksisni ajratib körsatiş kabi imkoniyatlarni taqdim etiş uçun tahlil qilinadi.\nAgar KDevelop ning uşbu modulni qöllab-quvvatlaşida xatolarni topsangiz, xatolarni tuzatiş uçun uşbu faylni tahrirlaşingiz mumkin, masalan, tahlilçi tomonidan uşbu funksiya uçun işlatiladigan qaytaruv turini boşqariş uçun funksiyalarga qöşimça return operatorlarini qöşişingiz mumkin.\nFaylni qayta yaratış orqali özgartirişlaringizni tasodifan ustidan yozib yubormaslik uçun nusxasini saqlab qöyişga işonç hosil qiling.\n
+Manage Documentation Files Used by the Python Plugin - Python plagini tomonidan işlatiladigan hujjat fayllarini boşqariş
+Python Documentation - Python hujjatlari
+Generate documentation for module "%1"... - «%1» moduli uçun hujjat yaratilmoqda...
+Module "%1" not found - «%1» moduli topilmadi
+Declaration for "%1" not found in specified module - «%1» uçun eʼlon belgilangan modulda topilmadi
+First argument of class method is not called self or cls, this is deprecated - Sinf metodining birinçi argumenti self yoki cls deb nomlanmagan, bu eskirgan
+Non-static class method without arguments, must have at least one (self) - Argumentsiz nostatik sinf metodi, kamida bitta (self) argumentga ega bölişi kerak
+Return statement not within function declaration - Return operatori funksiya eʼloni içida emas
+unknown - nomaʼlum
+%1 of %2 - %2 dan %1
+<callable> - <çaqiriladigan>
+<iterable> - <takrorlanadigan>
+mixed - aralaş
+unsure (%1) - işonçsiz (%1)
+Undefined variable: %1 - Aniqlanmagan özgaruvçi: %1
+Attribute "%1" not found on accessed object - Murojaat qilingan obyektda «%1» atributi topilmadi
+Configure Python Style Checking - Python uslubini tekşirişni sozlaş
+Python Style Checking - Python uslubini tekşiriş
+Enable Style Checking - Uslubni tekşirişni yoqiş
+Comma-separated list of error codes - Xato kodlarining vergul bilan ajratilgan röyxati
+Enable these errors and warnings: - Uşbu xato va ogohlantirişlarni yoqiş:
+Maximum line length: - Maksimal satr uzunligi:
+Disable these errors and warnings: - Uşbu xato va ogohlantirişlarni öçiriş:
+The `pycodestyle` Python module must be installed in order to use style checking. - Uslubni tekşirişdan foydalaniş uçun `pycodestyle` Python moduli örnatilgan bölişi kerak.
+Python interpreter: - Python interpretatori:
+Full path to python interpreter, leave empty for default - Python interpretatorining töliq yöli, andoza uçun böş qoldiring
+Python Settings - Python sozlamalari
+Format source with the autopep8 formatter. - Manbani autopep8 formatlagiçi bilan formatlaş.
+PEP8 checker error: %1 - PEP8 tekşiruvçisi xatosi: %1
+The PEP8 syntax checker does not seem to work correctly. - PEP8 sintaksis tekşiruvçisi töğri işlamayotganga öxşaydi.

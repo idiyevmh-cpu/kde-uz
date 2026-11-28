@@ -1,0 +1,108 @@
+Source text - Tarjima text
+Unnamed - Nomsiz
+Unique identifier - Yagona identifikator
+User-visible transport name - Foydalanuvçiga körinadigan transport nomi
+The name that will be used when referring to this server. - Uşbu serverga murojaat qilganda işlatiladigan nom.
+Host name of the server - Serverning xost nomi
+The domain name or numerical address of the SMTP server. - SMTP serverining domen nomi yoki raqamli manzili.
+Port number of the server - Serverning port raqami
+The port number that the SMTP server is listening on. The default port is 465. - SMTP serveri tinglayotgan port raqami. Andoza port 465.
+User name needed for login - Kiriş uçun zarur bölgan foydalanuvçi nomi
+The user name to send to the server for authorization. - Avtorizatsiya uçun serverga yuboriladigan foydalanuvçi nomi.
+Command to execute before sending a mail - Xat yuborişdan oldin bajariladigan buyruq
+A command to run locally, prior to sending email. This can be used to set up SSH tunnels, for example. Leave it empty if no command should be run. - E-poçta yuborişdan oldin mahalliy ravişda işga tuşiriladigan buyruq. Masalan, SSH tunnellari örnatiş uçun işlatilişi mumkin. Agar heç qanday buyruq işga tuşirilmasliği kerak bölsa, böş qoldiring.
+Options added to mailtransport method - mailtransport usuliga qöşilgan parametrlar
+Server requires authentication - Server autentifikatsiyani talab qiladi
+Check this option if your SMTP server requires authentication before accepting mail. This is known as 'Authenticated SMTP' or simply ASMTP. - Agar SMTP serveringiz xatni qabul qilişdan oldin autentifikatsiyani talab qilsa, uşbu parametrni belgilang. Bu «Authenticated SMTP» yoki oddiygina ASMTP deb ataladi.
+Store password - Parolni saqlaş
+Check this option to have your password stored.\nIf KWallet is available the password will be stored there, which is considered safe.\nHowever, if KWallet is not available, the password will be stored in the configuration file. The password is stored in an obfuscated format, but should not be considered secure from decryption efforts if access to the configuration file is obtained. - Parolingiz saqlanişi uçun uşbu parametrni belgilang.\nAgar KWallet mavjud bölsa, parol u yerda saqlanadi, bu xavfsiz hisoblanadi.\nBiroq, agar KWallet mavjud bölmasa, parol konfiguratsiya faylida saqlanadi. Parol niqoblangan formatda saqlanadi, lekin konfiguratsiya fayliga kiriş imkoni qölga kiritilsa, şifrni yeçiş urinişlaridan xavfsiz deb hisoblanmasliği kerak.
+Encryption method used for communication - Aloqa uçun işlatiladigan şifrlaş usuli
+No encryption - Şifrlaş yöq
+SSL/TLS encryption - SSL/TLS şifrlaş
+STARTTLS encryption - STARTTLS şifrlaş
+Authentication method - Autentifikatsiya usuli
+<!-- TODO --> - <!-- TODO -->
+Check this option to use a custom hostname when identifying to the mail server. This is useful when your system's hostname may not be set correctly or to mask your system's true hostname. - Poçta serveriga tanitişda maxsus xost nomidan foydalaniş uçun uşbu parametrni belgilang. Bu tizimingizning xost nomi töğri örnatilmagan bölganida yoki tizimingizning haqiqiy xost nomini yaşiriş uçun foydalidir.
+Enter the hostname that should be used when identifying to the server. - Serverga tanitişda işlatilişi kerak bölgan xost nomini kiriting.
+Check this option to use a custom sender address when identifying to the mail server. If not checked, the address from the identity is used. - Poçta serveriga tanitişda maxsus yuboruvçi manzilidan foydalaniş uçun uşbu parametrni belgilang. Agar belgilanmasa, şaxsiyatdagi manzil işlatiladi.
+Enter the address that should be used to overwrite the default sender address. - Andoza yuboruvçi manzilini almaştiriş uçun işlatilişi kerak bölgan manzilni kiriting.
+Connect using the system proxy settings - Tizim proksi sozlamalari orqali ulaniş
+If checked, the system proxy settings will be used to connect to the mail server. - Agar belgilansa, poçta serveriga ulaniş uçun tizim proksi sozlamalari işlatiladi.
+The password to send to the server for authorization. - Avtorizatsiya uçun serverga yuboriladigan parol.
+%p% - %p%
+Activities - Faoliyatlar
+Failed to check capabilities. Please verify port and authentication mode. - Imkoniyatlarni tekşirib bölmadi. Iltimos, port va autentifikatsiya rejimini tekşiring.
+Check Capabilities Failed - Imkoniyatlarni tekşiriş amalga oşmadi
+You need to supply a username and a password to use this SMTP server. - Uşbu SMTP serveridan foydalaniş uçun foydalanuvçi nomi va parolni kiritişingiz kerak.
+SMTP - SMTP
+An SMTP server on the Internet - Internetdagi SMTP serveri
+Configure account - Hisobni sozlaş
+General - Umumiy
+Account Information - Hisob maʼlumotlari
+Outgoing &mail server: - Çiquvçi &poçta serveri:
+Server &requires authentication - Server &autentifikatsiyani talab qiladi
+&Login: - &Login:
+P&assword: - P&arol:
+&Store SMTP password - SMTP parolini &saqlaş
+Advanced - Kengaytirilgan
+Connection Settings - Ulaniş sozlamalari
+This server does not support authentication - Bu server autentifikatsiyani qöllab-quvvatlamaydi
+Auto Detect - Avtomatik aniqlaş
+Encryption: - Şifrlaş:
+&None - &Yöq
+&SSL/TLS - &SSL/TLS
+START&TLS - START&TLS
+&Port: - &Port:
+Authentication: - Autentifikatsiya:
+SMTP Settings - SMTP sozlamalari
+Hostna&me: - Xost &nomi:
+Sender Address: - Yuboruvçi manzili:
+Precommand: - Oldindan buyruq:
+Sen&d custom hostname to server - Serverga maxsus xost nomini &yuboriş
+Use custom sender address - Maxsus yuboruvçi manzilidan foydalaniş
+Executing precommand '%1'. - «%1» oldindan buyruği bajarilmoqda.
+Unable to start precommand '%1'. - «%1» oldindan buyruğini işga tuşirib bölmadi.
+Error while executing precommand '%1'. - «%1» oldindan buyruğini bajarişda xatolik.
+The precommand crashed. - Oldindan buyruq işdan çiqdi.
+The precommand exited with code %1. - Oldindan buyruq %1 kodi bilan yakunlandi.
+%1 #%2 - %1 #%2
+Clear text - Oçiq matn
+Anonymous - Anonim
+Unknown - Nomaʼlum
+QKeychain not found a backend for storing your password. It is strongly recommended to use strong backend for managing your passwords.\nHowever, the password can be stored in the configuration file instead. The password is stored in an obfuscated format, but should not be considered secure from decryption efforts if access to the configuration file is obtained.\nDo you want to store the password for server '%1' in the configuration file? - QKeychain parolingizni saqlaş uçun tizim topa olmadi. Parollaringizni boşqariş uçun işonçli tizimdan foydalaniş qatʼiy tavsiya etiladi.\nBiroq, buning örniga parol konfiguratsiya faylida saqlanişi mumkin. Parol niqoblangan formatda saqlanadi, lekin konfiguratsiya fayliga kiriş imkoni qölga kiritilsa, şifrni yeçiş urinişlaridan xavfsiz deb hisoblanmasliği kerak.\n«%1» serveri uçun parolni konfiguratsiya faylida saqlaşni xohlaysizmi?
+KWallet Not Available - KWallet mavjud emas
+Store Password - Parolni saqlaş
+Do Not Store Password - Parolni saqlamaslik
+The outgoing account "%1" is not correctly configured. - «%1» çiquvçi hisobi töğri sozlanmagan.
+You must create an outgoing account before sending. - Yuborişdan oldin çiquvçi hisob yaratişingiz kerak.
+Create Account Now? - Hisob hozir yaratilsinmi?
+Create Account Now - Hisobni hozir yaratış
+The following mail transports store their passwords in an unencrypted configuration file.\nFor security reasons, please consider migrating these passwords to KWallet, the KDE Wallet management tool,\nwhich stores sensitive data for you in a strongly encrypted file.\nDo you want to migrate your passwords to KWallet? - Quyidagi poçta transportlari öz parollarini şifrlanmagan konfiguratsiya faylida saqlaydi.\nXavfsizlik sababli, maxfiy maʼlumotlaringizni kuçli şifrlangan faylda saqlaydigan KDE Hamyon boşqaruvi vositasi — KWallet ga uşbu parollarni köçirişni öylab köring.\nParollaringizni KWallet ga köçirişni xohlaysizmi?
+Question - Savol
+Migrate - Köçiriş
+Keep - Saqlab qoliş
+ (default) -  (andoza)
+Name - Nomi
+Type - Turi
+Step One: Select Transport Type - Birinçi qadam: Transport turini tanlang
+Name: - Nomi:
+Make this the default outgoing account - Buni andoza çiquvçi hisob qiliş
+Select an account type from the list below: - Quyidagi röyxatdan hisob turini tanlang:
+Type - Turi
+Description - Tavsifi
+&Modify… - &Özgartiriş…
+Remo&ve - &Olib taşlaş
+A&dd… - &Qöşiş…
+&Rename - &Nomini özgartiriş
+&Set as Default - &Andoza sifatida örnatiş
+Show only transports on current activity - Faqat joriy faoliyatdagi transportlarni körsatiş
+Create Outgoing Account - Çiquvçi hisob yaratış
+Create and Configure - Yaratış va sozlaş
+Do you want to remove outgoing account '%1'? - «%1» çiquvçi hisobini olib taşlaşni xohlaysizmi?
+Do you really want to remove this %1 outgoing account? - Haqiqatan ham uşbu %1 çiquvçi hisobini olib taşlaşni xohlaysizmi?
+Remove outgoing account? - Çiquvçi hisob olib taşlansinmi?
+Add… - Qöşiş…
+Modify… - Özgartiriş…
+Rename - Nomini özgartiriş
+Remove - Olib taşlaş
+Set as Default - Andoza sifatida örnatiş

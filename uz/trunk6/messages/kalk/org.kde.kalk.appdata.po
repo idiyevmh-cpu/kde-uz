@@ -1,0 +1,112 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kalk.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kalk.appdata.xml:12
+msgid "Calculator"
+msgstr "Kalkulyator"
+
+#. (itstool) path: component/summary
+#: org.kde.kalk.appdata.xml:13
+msgid "A feature rich calculator"
+msgstr "Köp funksiyali kalkulyator"
+
+#. (itstool) path: description/p
+#: org.kde.kalk.appdata.xml:18
+msgid "Kalk is a convergent calculator for Plasma."
+msgstr "Kalk — Plasma uçun moslaşuvçan kalkulyator."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kalk.appdata.xml:22
+msgid "Calculator Page"
+msgstr "Kalkulyator sahifasi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:103
+msgid "Show decimal separator according to locale"
+msgstr "Önluk ajratgiçni mahalliy sozlamaga muvofiq körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:104
+msgid "Fix bug preventing input of comma"
+msgstr "Vergul kiritişga tösqinlik qiladigan xato tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:112
+msgid "General bugfixing and code quality improvements"
+msgstr "Umumiy xatoliklarni tuzatiş va kod sifatini yaxşilaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:120
+msgid "Rearrange trigonometric functions to be together"
+msgstr "Trigonometrik funksiyalar bir joyga jamlandi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:121
+msgid "Various user-interface improvements"
+msgstr "Turli foydalanuvçi interfeysi yaxşilaşlari"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:128
+msgid "Rework sidebar design"
+msgstr "Yon panel dizayni qayta işlandi"
+
+#. (itstool) path: description/p
+#: org.kde.kalk.appdata.xml:141
+msgid "Changes:"
+msgstr "Özgarişlar:"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:143
+msgid "Updated the application icon"
+msgstr "Ilova nişonçasi yangilandi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:144
+msgid "Added support for parentheses keyboard input"
+msgstr "Klaviaturadan qavslarni kiritiş qöllab-quvvatlovi qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:145
+msgid "Fixed the calculator drawer opening when the application opens"
+msgstr "Ilova oçilganda kalkulyator tortma paneli oçilib qoliş xatoligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:146
+msgid "Changed backspace icon to use a proper system icon instead of a font provided one"
+msgstr "Backspace nişonçasi şriftdagi belgi örniga töğri tizim nişonçasidan foydalanişga özgartirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:147
+msgid "Added keyboard support to unit converter"
+msgstr "Birliklar ögirgiçiga klaviatura qöllab-quvvatlovi qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:148
+msgid "Fixed page change animation for binary calculator"
+msgstr "Ikkilik kalkulyator uçun sahifa almaşiş animatsiyasi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:149
+msgid "Enabled qml debugging when compiled in debug mode"
+msgstr "Debug rejimida kompilyatsiya qilinganda qml sozlaş yoqildi"
+
+#. (itstool) path: ul/li
+#: org.kde.kalk.appdata.xml:150
+msgid "Added ability to recognize the decimal separator in other locales"
+msgstr "Boşqa mahalliy sozlamalardagi önluk ajratgiçni taniş imkoniyati qöşildi"

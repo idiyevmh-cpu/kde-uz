@@ -1,0 +1,402 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kate._json_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-10-07 01:00+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: addons/bookmarks/bookmarksplugin.json
+msgctxt "Name"
+msgid "Bookmarks"
+msgstr "Xatçöplar"
+
+#: addons/close-except-like/katecloseexceptplugin.json
+msgctxt "Name"
+msgid "Close Except/Like"
+msgstr "Bundan taşqari/kabi yopiş"
+
+#: addons/cmake-tools/cmaketoolsplugin.json
+msgctxt "Name"
+msgid "CMake Completion"
+msgstr "CMake avto-töldiriş"
+
+#: addons/colorpicker/katecolorpickerplugin.json
+msgctxt "Name"
+msgid "Color Picker"
+msgstr "Rang tanlagiç"
+
+#: addons/compiler-explorer/ce_plugin.json
+msgctxt "Name"
+msgid "Compiler Explorer"
+msgstr "Kompilyator tadqiqotçisi"
+
+#: addons/deployment/plugin.json
+msgctxt "Name"
+msgid "Deployment"
+msgstr "Joylaştiriş (Deployment)"
+
+#: addons/eslint/EslintPlugin.json
+msgctxt "Name"
+msgid "ESLint"
+msgstr "ESLint"
+
+#: addons/externaltools/externaltoolsplugin.json
+msgctxt "Name"
+msgid "External Tools"
+msgstr "Taşqi vositalar"
+
+#: addons/filebrowser/katefilebrowserplugin.json
+msgctxt "Name"
+msgid "File System Browser"
+msgstr "Fayl tizimi körib çiqiş vositasi"
+
+#: addons/filetree/katefiletreeplugin.json
+msgctxt "Name"
+msgid "Documents Tree"
+msgstr "Hujjatlar daraxti"
+
+#: addons/format/FormatPlugin.json
+msgctxt "Name"
+msgid "Formatting"
+msgstr "Sanani körinişi"
+
+#: addons/gdbplugin/kategdbplugin.json
+msgctxt "Name"
+msgid "Kate Debugger"
+msgstr "Kate sozlagiçi (Debugger)"
+
+#: addons/git-blame/kategitblameplugin.json
+msgctxt "Name"
+msgid "Git Blame"
+msgstr "Git Blame"
+
+#: addons/gitdecorations/gitdecorationsplugin.json
+msgctxt "Name"
+msgid "Git Decorations"
+msgstr "Git bezaklari"
+
+#: addons/katebuild-plugin/katebuildplugin.json
+msgctxt "Name"
+msgid "Build & Run"
+msgstr "Yiğiş va işga tuşiriş"
+
+#: addons/kate-ctags/katectagsplugin.json
+msgctxt "Name"
+msgid "CTags"
+msgstr "CTags"
+
+#: addons/kategpgplugin/kategpgplugin.json
+msgctxt "Name"
+msgid "GPG Plugin"
+msgstr "GPG plagini"
+
+#: addons/katesql/katesql.json
+msgctxt "Name"
+msgid "SQL Plugin"
+msgstr "SQL plagini"
+
+#: addons/keyboardmacros/keyboardmacrosplugin.json
+msgctxt "Name"
+msgid "Keyboard Macros"
+msgstr "Klaviatura makroslari"
+
+#: addons/konsole/katekonsoleplugin.json
+msgctxt "Name"
+msgid "Terminal"
+msgstr "Terminal"
+
+#: addons/latexunicodecompletion/latexcompletionplugin.json
+msgctxt "Name"
+msgid "LaTeX completion"
+msgstr "LaTeX töldiriş"
+
+#: addons/lspclient/lspclientplugin.json
+msgctxt "Name"
+msgid "LSP Client"
+msgstr "LSP mijozi"
+
+#: addons/openlink/OpenLinkPlugin.json
+msgctxt "Name"
+msgid "Open Link"
+msgstr "Havolani oçiş"
+
+#: addons/preview/ktexteditorpreview.json
+msgctxt "Name"
+msgid "Document Preview"
+msgstr "Hujjatni oldindan köriş"
+
+#: addons/project/kateprojectplugin.json
+msgctxt "Name"
+msgid "Project Plugin"
+msgstr "Loyiha plagini"
+
+#: addons/rainbow-parens/rainbowparens_plugin.json
+msgctxt "Name"
+msgid "Colored Brackets"
+msgstr "Rangli qavslar"
+
+#: addons/rbql/RBQLPlugin.json
+msgctxt "Name"
+msgid "Rainbow CSV"
+msgstr "Rangli CSV"
+
+#: addons/replicode/katereplicodeplugin.json
+msgctxt "Name"
+msgid "Replicode"
+msgstr "Replicode"
+
+#: addons/search/katesearch.json
+msgctxt "Name"
+msgid "Search & Replace"
+msgstr "Qidiriş va almaştiriş"
+
+#: addons/show-nonprintable/kateshownonprintableplugin.json
+msgctxt "Name"
+msgid "Show Non-Printable Characters"
+msgstr "Çop etilmaydigan belgilarni körsatiş"
+
+#: addons/snippets/katesnippetsplugin.json
+msgctxt "Name"
+msgid "Scripts & Snippets"
+msgstr "Skriptlar va snippetlar"
+
+#: addons/symbolviewer/katesymbolviewerplugin.json
+msgctxt "Name"
+msgid "Symbol Viewer"
+msgstr "Belgilar/funksiyalarni köruvçi"
+
+#: addons/tabswitcher/tabswitcherplugin.json
+msgctxt "Name"
+msgid "Document Switcher"
+msgstr "Hujjatlarni almaştirgiç"
+
+#: addons/template/plugin.json
+msgctxt "Name"
+msgid "File Templates"
+msgstr "Fayl andozalari"
+
+#: addons/template/templates/Applications/KDE/KatePlugin/plugin.json
+msgctxt "Name"
+msgid "TMPL_PLUGIN_UI_NAME_TMPL"
+msgstr "TMPL_PLUGIN_UI_NAME_TMPL"
+
+#: addons/textfilter/textfilterplugin.json
+msgctxt "Name"
+msgid "Text Filter"
+msgstr "Matn filtri"
+
+#: addons/xmlcheck/katexmlcheck.json
+msgctxt "Name"
+msgid "XML Validation"
+msgstr "XML tekşiruvi (validatsiya)"
+
+#: addons/xmltools/katexmltools.json
+msgctxt "Name"
+msgid "XML Completion"
+msgstr "XML töldiriş"
+
+#: addons/bookmarks/bookmarksplugin.json
+msgctxt "Description"
+msgid "Display and navigate bookmarks"
+msgstr "Xatçöplarni körsatiş va ular böyiça ötiş"
+
+#: addons/close-except-like/katecloseexceptplugin.json
+msgctxt "Description"
+msgid "Close group of documents based on a common path or file extension"
+msgstr "Umumiy yöl yoki fayl kengaytmasiga köra hujjatlar guruhini yopiş"
+
+#: addons/cmake-tools/cmaketoolsplugin.json
+msgctxt "Description"
+msgid "Code completion for CMake files"
+msgstr "CMake fayllari uçun kodni töldiriş"
+
+#: addons/colorpicker/katecolorpickerplugin.json
+msgctxt "Description"
+msgid "Adds an inline Color preview/picker to colors in the text (e.g. #FFFFFF, white)"
+msgstr "Matndagi ranglar uçun satr içida rangni oldindan köriş/tanlaş vositasini qöşadi (masalan, #FFFFFF, white)"
+
+#: addons/compiler-explorer/ce_plugin.json
+msgctxt "Description"
+msgid "View generated asm for C/C++ code"
+msgstr "C/C++ kodi uçun hosil qilingan assembler kodini köriş"
+
+#: addons/deployment/plugin.json
+msgctxt "Description"
+msgid "Upload project files over SFTP and browse the remote host"
+msgstr "Loyiha fayllarini SFTP orqali yuklaş va masofaviy serverni köriş"
+
+#: addons/eslint/EslintPlugin.json
+msgctxt "Description"
+msgid "Runs ESLint on current file"
+msgstr "Joriy faylda ESLint dasturini işga tuşiradi"
+
+#: addons/externaltools/externaltoolsplugin.json
+msgctxt "Description"
+msgid "External Tools"
+msgstr "Taşqi vositalar"
+
+#: addons/filebrowser/katefilebrowserplugin.json
+msgctxt "Description"
+msgid "File system browser tool view"
+msgstr "Fayl tizimi brauzeri vosita körinişi"
+
+#: addons/filetree/katefiletreeplugin.json
+msgctxt "Description"
+msgid "Displays the open documents in a file tree"
+msgstr "Oçiq hujjatlarni daraxtsimon röyxatda körsatadi"
+
+#: addons/format/FormatPlugin.json
+msgctxt "Description"
+msgid "Format using an external tool when the file is saved"
+msgstr "Fayl saqlanganda taşqi vosita orqali formatlaş"
+
+#: addons/gdbplugin/kategdbplugin.json
+msgctxt "Description"
+msgid "Provides debugger integration"
+msgstr "Sozlagiç (debugger) integratsiyasini taqdim etadi"
+
+#: addons/git-blame/kategitblameplugin.json
+msgctxt "Description"
+msgid "Adds an inline git-blame preview at the end of the line"
+msgstr "Satr oxirida satr içidagi git-blame körinişini qöşadi"
+
+#: addons/gitdecorations/gitdecorationsplugin.json
+msgctxt "Description"
+msgid "Displays Git change indicators in the editor margins"
+msgstr "Tahrirlovçi çetlarida Git özgariş körsatkiçlarini körsatadi"
+
+#: addons/katebuild-plugin/katebuildplugin.json
+msgctxt "Description"
+msgid "Build, parse output and run applications"
+msgstr "Ilovalarni yiğiş, natijalarni tahlil qiliş va işga tuşiriş"
+
+#: addons/kate-ctags/katectagsplugin.json
+msgctxt "Description"
+msgid "Look up definitions/declarations with CTags"
+msgstr "CTags yordamida taʼriflar/eʼlonlarni qidiriş"
+
+#: addons/kategpgplugin/kategpgplugin.json
+msgctxt "Description"
+msgid "A GPG plugin to decrypt and encrypt text files"
+msgstr "Matnli fayllarni şifrlaş va şifrdan çiqariş uçun GPG plagini"
+
+#: addons/katesql/katesql.json
+msgctxt "Description"
+msgid "Execute query on SQL databases"
+msgstr "SQL maʼlumotlar bazalarida sörovlarni bajariş"
+
+#: addons/keyboardmacros/keyboardmacrosplugin.json
+msgctxt "Description"
+msgid "Record and play keyboard macros (i.e., keyboard action sequences)"
+msgstr "Klaviatura makroslarini (yaʼni klaviatura amallari ketma-ketligini) yozib oliş va ijro etiş"
+
+#: addons/konsole/katekonsoleplugin.json
+msgctxt "Description"
+msgid "Have a terminal at the ready, using KDE's Konsole widget"
+msgstr "KDE Konsole vidjeti yordamida terminalni doimo tayyor holda saqlaş"
+
+#: addons/latexunicodecompletion/latexcompletionplugin.json
+msgctxt "Description"
+msgid "LaTeX syntax for unicode symbols"
+msgstr "Yunikod belgilari uçun LaTeX sintaksisi"
+
+#: addons/lspclient/lspclientplugin.json
+msgctxt "Description"
+msgid "Language Server Protocol Client"
+msgstr "Til serveri protokoli (LSP) mijozi"
+
+#: addons/openlink/OpenLinkPlugin.json
+msgctxt "Description"
+msgid "Highlight and open links (via CTRL-click)"
+msgstr "Havolalarni ajratib körsatiş va oçiş (CTRL+bosiş orqali)"
+
+#: addons/preview/ktexteditorpreview.json
+msgctxt "Description"
+msgid "Preview the document in the target format"
+msgstr "Hujjatni maqsadli formatda oldindan köriş"
+
+#: addons/project/kateprojectplugin.json
+msgctxt "Description"
+msgid "Integration with Git and other source control systems"
+msgstr "Git va boşqa versiyalar boşqaruvi tizimlari bilan integratsiya"
+
+#: addons/rainbow-parens/rainbowparens_plugin.json
+msgctxt "Description"
+msgid "Colored brackets for readability"
+msgstr "Öqişni osonlaştiriş uçun rangli qavslar"
+
+#: addons/rbql/RBQLPlugin.json
+msgctxt "Description"
+msgid "Run SQL-like queries using RBQL"
+msgstr "RBQL yordamida SQL ga öxşaş sörovlarni bajariş"
+
+#: addons/replicode/katereplicodeplugin.json
+msgctxt "Description"
+msgid "Replicode (constructivist AI language and runtime)"
+msgstr "Replicode (konstruktivistik SI tili va işga tuşiriş muhiti)"
+
+#: addons/search/katesearch.json
+msgctxt "Description"
+msgid "Search and replace in documents, folders, or projects"
+msgstr "Hujjatlar, jildlar yoki loyihalarda qidiriş va almaştiriş"
+
+#: addons/show-nonprintable/kateshownonprintableplugin.json
+msgctxt "Description"
+msgid "Allows you show non-printable characters"
+msgstr "Çop etilmaydigan (yaşirin) belgilarni körsatiş imkonini beradi"
+
+#: addons/snippets/katesnippetsplugin.json
+msgctxt "Description"
+msgid "Create or download code snippets and editor scripts"
+msgstr "Kod snippetlari va muharrir skriptlarini yaratiş yoki yuklab oliş"
+
+#: addons/symbolviewer/katesymbolviewerplugin.json
+msgctxt "Description"
+msgid "Extract and show reference symbols from source"
+msgstr "Manba kodidan funksiya va belgilar röyxatini ajratib körsatiş"
+
+#: addons/tabswitcher/tabswitcherplugin.json
+msgctxt "Description"
+msgid "Quick document switching with Alt+Tab behavior"
+msgstr "Alt+Tab tartibida hujjatlarni tezkor almaştiriş"
+
+#: addons/template/plugin.json
+msgctxt "Description"
+msgid "Project and file templates"
+msgstr "Loyiha va fayl andozalari"
+
+#: addons/template/templates/Applications/KDE/KatePlugin/plugin.json
+msgctxt "Description"
+msgid "TMPL_PLUGIN_UI_NAME_TMPL description"
+msgstr "TMPL_PLUGIN_UI_NAME_TMPL tavsifi"
+
+#: addons/textfilter/textfilterplugin.json
+msgctxt "Description"
+msgid "Process text using terminal commands"
+msgstr "Terminal buyruqlari yordamida matnni qayta işlaş"
+
+#: addons/xmlcheck/katexmlcheck.json
+msgctxt "Description"
+msgid "Validates XML files using xmllint"
+msgstr "xmllint yordamida XML fayllarini tekşiradi"
+
+#: addons/xmltools/katexmltools.json
+msgctxt "Description"
+msgid "Lists XML elements, attributes, attribute values and entities allowed by DTD"
+msgstr "DTD tomonidan ruxsat etilgan XML elementlari, atributlari, atribut qiymatlari va obyektlar röyxatini körsatadi"
+
+#: addons/preview/ktexteditorpreview.json
+msgctxt "Authors Name"
+msgid "Friedrich W. H. Kossebau"
+msgstr "Friedrich W. H. Kossebau"

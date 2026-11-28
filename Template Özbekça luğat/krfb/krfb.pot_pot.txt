@@ -1,0 +1,108 @@
+Source text - Tarjima text
+Your names - Ismingiz
+Your emails - E-poçtangiz
+New Connection - Yangi ulaniş
+Accept Connection - Ulanişni qabul qiliş
+Refuse Connection - Ulanişni rad etiş
+Accepted connection from %1 - %1 dan ulaniş qabul qilindi
+Received connection from %1, on hold (waiting for confirmation) - %1 dan ulaniş qabul qilindi, kutmoqda (tasdiqlaş kutilmoqda)
+%1@%2 (shared desktop) - %1@%2 (ulaşilgan iş stoli)
+Start minimized - Yiğilgan holda boşlaş
+Use the default port for VNC (5900) - VNC uçun andoza portdan (5900) foydalaniş
+This is the port on which krfb will listen. - Bu krfb tinglaydigan portdir.
+Accept connections over IPv6 as well as IPv4 - IPv4 bilan bir qatorda IPv6 orqali ham ulanişlarni qabul qiliş
+Announce the service on the local network - Mahalliy tarmoqda xizmatni eʼlon qiliş
+Do not store passwords in KWallet - Parollarni KWallet da saqlamaslik
+Allow remote connections to manage the desktop. - Masofaviy ulanişlarga iş stolini boşqarişga ruxsat beriş.
+Allow connections without an invitation. - Taklifnomasiz ulanişlarga ruxsat beriş.
+Password for uninvited connections. - Taklifnomasiz ulanişlar uçun parol.
+Preferred Frame Buffer Plugin - Afzal körilgan kadr buferi plagini
+Creating a Virtual Monitor from %1 - %1 dan virtual monitor yaratilmoqda
+Remote Virtual Monitor - Masofaviy virtual monitor
+Offer a Virtual Monitor that can be accessed remotely - Masofadan kiriş mumkin bölgan virtual monitorni taklif qiliş
+(c) 2009-2010, Collabora Ltd.\n(c) 2007, Alessandro Praduroux\n(c) 2001-2003, Tim Jansen\n(c) 2001, Johannes E. Schindelin\n(c) 2000-2001, Const Kaplinsky\n(c) 2000, Tridia Corporation\n(c) 1999, AT&T Laboratories Boston\n - (c) 2009-2010, Collabora Ltd.\n(c) 2007, Alessandro Praduroux\n(c) 2001-2003, Tim Jansen\n(c) 2001, Johannes E. Schindelin\n(c) 2000-2001, Const Kaplinsky\n(c) 2000, Tridia Corporation\n(c) 1999, AT&T Laboratories Boston\n
+Virtual Monitor implementation - Virtual monitorni amalga oşiriş
+George Kiagiadakis - George Kiagiadakis
+Alessandro Praduroux - Alessandro Praduroux
+KDE4 porting - KDE4 ga port qiliş
+Tim Jansen - Tim Jansen
+Original author - Asl muallif
+Johannes E. Schindelin - Johannes E. Schindelin
+libvncserver - libvncserver
+Const Kaplinsky - Const Kaplinsky
+TightVNC encoder - TightVNC kodlovçisi
+Tridia Corporation - Tridia Corporation
+ZLib encoder - ZLib kodlovçisi
+AT&T Laboratories Boston - AT&T Laboratories Boston
+original VNC encoders and protocol design - asl VNC kodlovçilari va protokol dizayni
+Logical resolution of the new monitor - Yangi monitorning mantiqiy ruxsati
+resolution - ruxsat
+Name of the monitor - Monitor nomi
+name - nom
+Password for the client to connect to it - Mijoz ulanişi uçun parol
+password - parol
+The device-pixel-ratio of the device, the scaling factor - Qurilmaning device-pixel-ratio qiymati, masştablaş koeffitsienti
+dpr - dpr
+The port we will be listening to - Biz tinglaydigan port
+number - raqam
+Your X11 Server does not support the required XTest extension version 2.2. Sharing your desktop is not possible. - X11 serveringiz talab qilinadigan XTest kengaytmasining 2.2 versiyasini qöllab-quvvatlamaydi. İş stolini ulaşiş imkonsiz.
+Desktop Sharing Error - İş stolini ulaşiş xatoligi
+Desktop Sharing - İş stolini ulaşiş
+VNC-compatible server to share desktops - İş stollarini ulaşiş uçun VNC bilan mos keladigan server
+George Goldberg - George Goldberg
+Telepathy tubes support - Telepathy kanallarini qöllab-quvvatlaş
+Do not show the invitations management dialog at startup - İşga tuşganda taklifnomalarni boşqariş muloqot oynasini körsatmaslik
+Desktop Sharing is not running under an X11 Server or Wayland.\nOther display servers are currently not supported. - İş stolini ulaşiş X11 serveri yoki Wayland ostida işlamayapti.\nBoşqa displey serverlari hozirda qöllab-quvvatlanmaydi.
+Storing passwords in config file is insecure! - Parollarni konfiguratsiya faylida saqlaş xavfsiz emas!
+Enter a new password for Unattended Access - Nazoratsiz kiriş uçun yangi parol kiriting
+Failed to start the krfb server. Desktop sharing will not work. Try setting another port in the settings and restart krfb. - krfb serverini işga tuşirib bölmadi. İş stolini ulaşiş işlamaydi. Sozlamalarda boşqa portni örnatib, krfb ni qayta işga tuşirib köring.
+KDE Desktop Sharing - KDE İş stolini ulaşiş
+This field contains the address of your computer and the port number, separated by a colon.\n\nThe address is just a hint - you can use any address that can reach your computer.\n\nDesktop Sharing tries to guess your address from your network configuration, but does not always succeed in doing so.\n\nIf your computer is behind a firewall it may have a different address or be unreachable for other computers. - Uşbu maydon kompyuteringiz manzili va ikki nuqta bilan ajratilgan port raqamini öz içiga oladi.\n\nManzil şunçaki ipuçi — kompyuteringizga yetib bora oladigan har qanday manzildan foydalanişingiz mumkin.\n\nİş stolini ulaşiş tarmoq konfiguratsiyangizdan manzilingizni aniqlaşga harakat qiladi, lekin har doim ham bunga erişa olmaydi.\n\nAgar kompyuteringiz xavfsizlik devori ortida bölsa, u boşqa manzilga ega bölişi yoki boşqa kompyuterlar uçun erişilmas bölişi mumkin.
+Any remote user with normal desktop sharing password will have to be authenticated.\n\nIf unattended access is on, and the remote user provides unattended mode password, desktop sharing access will be granted without explicit confirmation. - Oddiy iş stolini ulaşiş paroliga ega har qanday masofaviy foydalanuvçi autentifikatsiyadan ötişi kerak böladi.\n\nAgar nazoratsiz kiriş yoqilgan bölsa va masofaviy foydalanuvçi nazoratsiz rejim parolini taqdim etsa, iş stolini ulaşişga kiriş aniq tasdiqlaşsiz beriladi.
+Network - Tarmoq
+Security - Xavfsizlik
+Screen capture - Ekranni yozib oliş
+To apply framebuffer plugin setting, you need to restart the program. - Kadr buferi plagini sozlamasini qöllaş uçun dasturni qayta işga tuşirişingiz kerak.
+The remote user %1 is now connected. - Masofaviy foydalanuvçi %1 endi ulandi.
+The remote user %1 disconnected. - Masofaviy foydalanuvçi %1 uzildi.
+Disconnect - Uziliş
+Enable Remote Control - Masofadan boşqarişni yoqiş
+Desktop Sharing - disconnected - İş stolini ulaşiş — uzilgan
+Desktop Sharing - connected with %1 - İş stolini ulaşiş — %1 bilan ulangan
+Desktop Sharing - connected - İş stolini ulaşiş — ulangan
+Preferred frameb&uffer plugin: - Afzal körilgan &kadr buferi plagini:
+<html><head/><body><p>When using x11, <span style=" font-weight:600;">xcb</span> plugin should be preferred, because it is more performant.<br/><span style=" font-weight:600;">qt</span> plugin is a safe fallback, if for some reason others don't work. But also it is very slow.</p></body></html> - <html><head/><body><p>x11 dan foydalanganda <span style=" font-weight:600;">xcb</span> plagini afzal körilişi kerak, çunki u unumdorroq.<br/><span style=" font-weight:600;">qt</span> plagini agar biror sababga köra boşqalari işlamasa, xavfsiz zaxira variantidir. Lekin u juda sekin.</p></body></html>
+Allow remote connections to control your desktop - Masofaviy ulanişlarga iş stolingizni boşqarişga ruxsat beriş
+Do not store passwords using KDE wallet - Parollarni KDE hamyonidan foydalanib saqlamaslik
+Use default port - Andoza portdan foydalaniş
+Listening port: - Tinglaş porti:
+If this is unchecked, krfb only accepts connections over IPv4. - Agar bu belgilanmagan bölsa, krfb faqat IPv4 orqali ulanişlarni qabul qiladi.
+Also listen for connections over IPv6 - Şuningdek IPv6 orqali ulanişlarni tinglaş
+Attention - Diqqat
+Somebody is requesting a connection to your computer. Granting this will allow the remote user to watch your desktop.  - Kimdir kompyuteringizga ulanişni söramoqda. Ruxsat beriş masofaviy foydalanuvçiga iş stolingizni kuzatiş imkonini beradi. 
+Remote system: - Masofaviy tizim:
+123.234.123.234 - 123.234.123.234
+If you turn this option on, the remote user can enter keystrokes and use your mouse pointer. This gives them full control over your computer, so be careful. When the option is disabled the remote user can only watch your screen. - Agar uşbu parametrni yoqsangiz, masofaviy foydalanuvçi tugmalarni bosişi va siçqonça körsatkiçingizdan foydalanişi mumkin. Bu ularga kompyuteringiz ustidan töliq nazorat beradi, şuning uçun ehtiyot böling. Parametr öçirilganda masofaviy foydalanuvçi faqat ekraningizni tamoşa qilişi mumkin.
+Allow remote user to &control keyboard and mouse - Masofaviy foydalanuvçiga klaviatura va siçqonçani &boşqarişga ruxsat beriş
+KDE Desktop Sharing allows you to grant permission to someone at a remote location for viewing and possibly controlling your desktop. - KDE İş stolini ulaşiş masofaviy joyda turgan biror kişiga iş stolingizni köriş va ehtimol boşqariş uçun ruxsat beriş imkonini beradi.
+Starts/Stops Remote Desktop Sharing - Masofaviy iş stolini ulaşişni boşlaydi/töxtatadi
+&Enable Desktop Sharing - İş stolini ulaşişni &yoqiş
+Connection Details - Ulaniş tafsilotlari
+&Address - &Manzil
+More about this address - Uşbu manzil haqida köproq
+About - Haqida
+Address required by remote users to connect to your desktop. Click about button on the right for more info. - Masofaviy foydalanuvçilar iş stolingizga ulanişi uçun zarur bölgan manzil. Köproq maʼlumot uçun öng tarafdagi «Haqida» tugmasini bosing.
+127.0.0.1 : 5900 - 127.0.0.1 : 5900
+&Password - &Parol
+Edit/Save Desktop Sharing Password - İş stolini ulaşiş parolini tahrirlaş/saqlaş
+Edit - Tahrirlaş
+Password required by remote users to connect to your desktop. Click the edit button on the right to change password. - Masofaviy foydalanuvçilar iş stolingizga ulanişi uçun zarur bölgan parol. Parolni özgartiriş uçun öng tarafdagi tahrirlaş tugmasini bosing.
+TemporaryPassword - VaqtinçalıkParol
+Unattended Access allows a remote user with the password to gain control to your desktop without your explicit confirmation. - Nazoratsiz kiriş parolga ega masofaviy foydalanuvçiga sizning aniq tasdiqlaşingizsiz iş stolingizni boşqariş imkonini beradi.
+Unattended Access - Nazoratsiz kiriş
+Unattended Access allows a remote user with the password to gain control to your desktop without your explicit confirmation. Click "About" button on right to know more. - Nazoratsiz kiriş parolga ega masofaviy foydalanuvçiga sizning aniq tasdiqlaşingizsiz iş stolingizni boşqariş imkonini beradi. Köproq biliş uçun öng tarafdagi «Haqida» tugmasini bosing.
+Know more about Unattended Access - Nazoratsiz kiriş haqida köproq biliş
+Starts/Stops unattended access to your desktop. Click on button on right to change password, and "About" button to know more. - İş stolingizga nazoratsiz kirişni boşlaydi/töxtatadi. Parolni özgartiriş uçun öng tarafdagi tugmani, köproq biliş uçun esa «Haqida» tugmasini bosing.
+Enable &Unattended Access - &Nazoratsiz kirişni yoqiş
+Change password for Unattended Access - Nazoratsiz kiriş uçun parolni özgartiriş
+&Change Unattended Password - Nazoratsiz parolni &özgartiriş

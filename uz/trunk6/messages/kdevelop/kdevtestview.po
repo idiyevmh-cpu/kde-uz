@@ -1,0 +1,67 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: kdevtestview\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:51+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: testview.cpp:57 testviewplugin.cpp:70
+#, kde-format
+msgctxt "@title:window"
+msgid "Unit Tests"
+msgstr "Birlik testlari"
+
+#: testview.cpp:79
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Show Source"
+msgstr "Manbani körsatiş"
+
+#: testview.cpp:86
+#, kde-format
+msgctxt "@action"
+msgid "Run Selected Tests"
+msgstr "Tanlangan testlarni işga tuşiriş"
+
+#: testview.cpp:91
+#, kde-format
+msgctxt "@info:placeholder"
+msgid "Filter..."
+msgstr "Filtrlaş..."
+
+#: testview.cpp:293
+#, kde-format
+msgid "Run 1 test"
+msgid_plural "Run %1 tests"
+msgstr[0] "1 ta testni işga tuşiriş"
+msgstr[1] "%1 ta testni işga tuşiriş"
+
+#: testviewplugin.cpp:59
+#, kde-format
+msgctxt "@action"
+msgid "Run All Tests"
+msgstr "Barça testlarni işga tuşiriş"
+
+#: testviewplugin.cpp:63
+#, kde-format
+msgctxt "@action"
+msgid "Stop Running Tests"
+msgstr "Bajarilayotgan testlarni töxtatiş"
+
+#: testviewplugin.cpp:104
+#, kde-format
+msgid "Run 1 test in %2"
+msgid_plural "Run %1 tests in %2"
+msgstr[0] "%2 içida 1 ta testni işga tuşiriş"
+msgstr[1] "%2 içida %1 ta testni işga tuşiriş"

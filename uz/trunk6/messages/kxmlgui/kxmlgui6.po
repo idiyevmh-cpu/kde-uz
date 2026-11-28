@@ -1,0 +1,1373 @@
+# translation of kdelibs4.po to Uzbek
+# Copyright (C) 2003, 2004, 2005, 2006, 2008 Free Software Foundation, Inc.
+# This file is distributed under the same license as the package.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006, 2008.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kxmlgui6\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2025-11-17 11:49+0000\n"
+"PO-Revision-Date: 2026-11-21 20:03+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#: kaboutapplicationdialog.cpp:59 kaboutplugindialog.cpp:65
+#, kde-format
+msgctxt "@title:window"
+msgid "About %1"
+msgstr "%1 haqida"
+
+#: kaboutapplicationdialog.cpp:78 kaboutplugindialog.cpp:84
+#, kde-format
+msgctxt "@title:tab"
+msgid "About"
+msgstr "Haqida"
+
+#: kaboutapplicationdialog.cpp:84
+#, kde-format
+msgctxt "@title:tab"
+msgid "Components"
+msgstr "Komponentlar"
+
+#: kaboutapplicationdialog.cpp:94 kaboutplugindialog.cpp:92
+#, kde-format
+msgctxt "@title:tab"
+msgid "Author"
+msgid_plural "Authors"
+msgstr[0] "Muallif"
+msgstr[1] "Mualliflar"
+
+#: kaboutapplicationdialog.cpp:101 kaboutplugindialog.cpp:99
+#, kde-format
+msgctxt "@title:tab"
+msgid "Thanks To"
+msgstr "Minnatdorçilik"
+
+#: kaboutapplicationdialog.cpp:108 kaboutplugindialog.cpp:105
+#, kde-format
+msgctxt "@title:tab"
+msgid "Translation"
+msgstr "Tarjima"
+
+#: kaboutkdedialog_p.cpp:31
+#, kde-format
+msgctxt "@title:window"
+msgid "About KDE"
+msgstr "KDE haqida"
+
+#: kaboutkdedialog_p.cpp:34
+#, kde-format
+msgid "<html><font size=\"5\">KDE</font><br />Be Free!</html>"
+msgstr "<html><font size=\"5\">KDE</font><br />Erkin böling!</html>"
+
+#: kaboutkdedialog_p.cpp:45
+#, kde-format
+msgid ""
+"<html><b>KDE</b> is a world-wide community of software engineers, artists, wri"
+"ters, translators and creators who are committed to <a href=\"%1\">Free Softwa"
+"re</a> development. KDE produces the Plasma desktop environment, hundreds of a"
+"pplications, and the many software libraries that support them.<br /><br />KDE"
+" is a cooperative enterprise: no single entity controls its direction or produ"
+"cts. Instead, we work together to achieve the common goal of building the worl"
+"d's finest Free Software. Everyone is welcome to <a href=\"%2\">join and contr"
+"ibute</a> to KDE, including you.<br /><br />Visit <a href=\"%3\">%3</a> for mo"
+"re information about the KDE community and the software we produce.</html>"
+msgstr ""
+"<html><b>KDE</b> — bu <a href=\"%1\">Erkin dasturiy taʼminot</a> yaratişga baği"
+"şlangan dasturiy muhandislar, rassomlar, yozuvçilar, tarjimonlar va ijodkorlar"
+"ning butun dunyo hamjamiyati. KDE Plasma iş stoli muhitini, yuzlab ilovalarni "
+"va ularni qöllab-quvvatlovçi köplab dasturiy kutubxonalarni yaratadi.<br /><br"
+" />KDE hamkorlikka asoslangan taşkilotdir: heç bir alohida şaxs yoki taşkilot "
+"uning yönalişini yoki mahsulotlarini nazorat qilmaydi. Aksinça, biz dunyodagi "
+"eng yaxşi Erkin dasturiy taʼminotni yaratiş kabi umumiy maqsad sari birgalikda "
+"harakat qilamiz. KDEga <a href=\"%2\">qöşiliş va hissa qöşiş</a> uçun hamma, j"
+"umladan siz ham xuş kelibsiz.<br /><br />KDE hamjamiyati va biz yaratayotgan d"
+"asturlar haqida köproq maʼlumot oliş uçun <a href=\"%3\">%3</a> manziliga taşri"
+"f buyuring.</html>"
+
+#: kaboutkdedialog_p.cpp:66
+#, kde-format
+msgid ""
+"<html>Software can always be improved, and the KDE team is ready to do so. How"
+"ever, you - the user - must tell us when something does not work as expected o"
+"r could be done better.<br /><br />KDE has a bug tracking system. Visit <a hre"
+"f=\"%1\">%1</a> or use the \"Report Bug...\" dialog from the \"Help\" menu to "
+"report bugs.<br /><br />If you have a suggestion for improvement then you are "
+"welcome to use the bug tracking system to register your wish. Make sure you us"
+"e the severity called \"Wishlist\".</html>"
+msgstr ""
+"<html>Dasturiy taʼminotni har doim yaxşilaş mumkin va KDE jamoasi bunga tayyor."
+" Biroq siz — foydalanuvçi — biror narsa kutilganidek işlamasa yoki yaxşiroq qi"
+"linişi mumkin bölsa, bizga xabar berişingiz kerak.<br /><br />KDEda xatolarni "
+"kuzatiş tizimi mavjud. Xatolar haqida xabar beriş uçun <a href=\"%1\">%1</a> m"
+"anziliga taşrif buyuring yoki \"Yordam\" menyusidagi \"Xato haqida xabar beriş"
+"...\" oynasidan foydalaning.<br /><br />Agar yaxşilaş böyiça taklifingiz bölsa"
+", istagingizni röyxatdan ötkaziş uçun xatolarni kuzatiş tizimidan foydalanişin"
+"giz mumkin. \"Wishlist\" (Istaklar röyxati) darajasini tanlaşni unutmang.</htm"
+"l>"
+
+#: kaboutkdedialog_p.cpp:85
+#, kde-format
+msgid ""
+"<html>You do not have to be a software developer to be a member of the KDE tea"
+"m. You can join the language teams that translate program interfaces. You can "
+"provide graphics, themes, sounds, and improved documentation. You decide!<br /"
+"><br />Visit <a href=\"%1\">%1</a> for information on some projects in which y"
+"ou can participate.<br /><br />If you need more information or documentation, "
+"then a visit to <a href=\"%2\">%2</a> will provide you with what you need.</ht"
+"ml>"
+msgstr ""
+"<html>KDE jamoasining azosi böliş uçun dasturçi bölişingiz şart emas. Dastur i"
+"nterfeyslarini tarjima qiluvçi til jamoalariga qöşilişingiz mumkin. Siz grafik"
+"a, mavzular, tovuşlar va yaxşilangan hujjatlarni taqdim etişingiz mumkin. Qaro"
+"rni özingiz qabul qilasiz!<br /><br />Iştirok etişingiz mumkin bölgan bazi loy"
+"ihalar haqida maʼlumot oliş uçun <a href=\"%1\">%1</a> manziliga taşrif buyurin"
+"g.<br /><br />Agar köproq maʼlumot yoki hujjatlar kerak bölsa, <a href=\"%2\">%"
+"2</a> manziliga taşrif buyuriş sizga kerakli narsani beradi.</html>"
+
+#: kaboutkdedialog_p.cpp:108
+#, kde-format
+msgid ""
+"<html>KDE software is and will always be available free of charge, however cre"
+"ating it is not free.<br /><br />To support development the KDE community has "
+"formed the KDE e.V., a non-profit organization legally founded in Germany. KDE"
+" e.V. represents the KDE community in legal and financial matters. See <a href"
+"=\"%1\">%1</a> for information on KDE e.V.<br /><br />KDE benefits from many k"
+"inds of contributions, including financial. We use the funds to reimburse memb"
+"ers and others for expenses they incur when contributing. Further funds are us"
+"ed for legal support and organizing conferences and meetings. <br /> <br />We "
+"would like to encourage you to support our efforts with a financial donation, "
+"using one of the ways described at <a href=\"%2\">%2</a>.<br /><br />Thank you"
+" very much in advance for your support.</html>"
+msgstr ""
+"<html>KDE dasturiy taʼminoti doimo bepul taqdim etiladi va şunday bölib qoladi,"
+" biroq uni yaratiş bepul emas.<br /><br />Rivojlanişni qöllab-quvvatlaş uçun K"
+"DE hamjamiyati Germaniyada qonuniy ravişda taşkil etilgan notijorat taşkilot —"
+" KDE e.V.ni tuzdi. KDE e.V. huquqiy va moliyaviy masalalarda KDE hamjamiyatini"
+" himoya qiladi. KDE e.V. haqida maʼlumot oliş uçun <a href=\"%1\">%1</a> manzil"
+"iga qarang.<br /><br />KDE köplab turdagi hissalardan, jumladan moliyaviy hiss"
+"alardan foyda oladi. Biz mablağlarni azolar va boşqalarning hissa qöşişda qilg"
+"an xarajatlarini qoplaş uçun işlatamiz. Qolgan mablağlar huquqiy yordam hamda "
+"konferensiya va uçraşuvlarni taşkil etişga sarflanadi.<br /><br /><a href=\"%2"
+"\">%2</a> manzilida tavsiflangan usullardan biri orqali say-harakatlarimizni m"
+"oliyaviy xayriya bilan qöllab-quvvatlaşingizni söraymiz.<br /><br />Qöllab-quv"
+"vatlaşingiz uçun oldindan katta rahmat.</html>"
+
+#: kaboutkdedialog_p.cpp:128
+#, kde-format
+msgctxt "@title:tab About KDE"
+msgid "&About"
+msgstr "&Haqida"
+
+#: kaboutkdedialog_p.cpp:129
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Report Bugs or Wishes"
+msgstr "&Xato yoki istak haqida xabar beriş"
+
+#: kaboutkdedialog_p.cpp:130
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Join KDE"
+msgstr "KDEga &qöşiliş"
+
+#: kaboutkdedialog_p.cpp:131
+#, kde-format
+msgctxt "@title:tab"
+msgid "&Support KDE"
+msgstr "KDEni &qöllab-quvvatlaş"
+
+#: kabstractaboutdialog_p.cpp:47
+#, kde-format
+msgctxt "Version version-number"
+msgid "Version %1"
+msgstr "%1-versiya"
+
+#: kabstractaboutdialog_p.cpp:91
+#, kde-format
+msgid "License: %1"
+msgstr "Litsenziya: %1"
+
+#: kabstractaboutdialog_p.cpp:118
+#, kde-format
+msgctxt "@info Platform name"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kabstractaboutdialog_p.cpp:123
+#, kde-format
+msgid "KDE Frameworks"
+msgstr "KDE Frameworks"
+
+#: kabstractaboutdialog_p.cpp:124
+#, kde-format
+msgctxt "@info"
+msgid "Collection of libraries created by the KDE Community to extend Qt."
+msgstr ""
+"Qt ni kengaytiriş uçun KDE hamjamiyati tomonidan yaratilgan kutubxonalar töpla"
+"mi."
+
+#: kabstractaboutdialog_p.cpp:128
+#, kde-format
+msgid "Qt"
+msgstr "Qt"
+
+#: kabstractaboutdialog_p.cpp:129
+#, kde-format
+msgctxt "@info"
+msgid "Cross-platform application development framework."
+msgstr "Kross-platforma ilovalar yaratiş freymvorki."
+
+#: kabstractaboutdialog_p.cpp:130
+#, kde-format
+msgid "Using %1 and built against %2"
+msgstr "%1 dan foydalanilmoqda va %2 asosida yiğilgan"
+
+#: kabstractaboutdialog_p.cpp:136
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Flatpak"
+msgstr "Flatpak"
+
+#: kabstractaboutdialog_p.cpp:139
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "Snap"
+msgstr "Snap"
+
+#: kabstractaboutdialog_p.cpp:142
+#, kde-format
+msgctxt "Linux packaging format"
+msgid "AppImage"
+msgstr "AppImage"
+
+#: kabstractaboutdialog_p.cpp:145
+#, kde-format
+msgctxt "@info"
+msgid "Distribution method."
+msgstr "Tarqatiş usuli."
+
+#: kabstractaboutdialog_p.cpp:148
+#, kde-format
+msgctxt "@info"
+msgid "Underlying platform."
+msgstr "Asosiy platforma."
+
+#: kabstractaboutdialog_p.cpp:176
+#, kde-format
+msgctxt "@action:button"
+msgid "Visit component's homepage"
+msgstr "Komponentning uy sahifasiga taşrif buyuriş"
+
+#: kabstractaboutdialog_p.cpp:177
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Visit components's homepage\n"
+"%1"
+msgstr ""
+"Komponentning uy sahifasiga taşrif buyuriş\n"
+"%1"
+
+#: kabstractaboutdialog_p.cpp:199
+#, kde-format
+msgctxt "@action:button"
+msgid "Copy to Clipboard"
+msgstr "Almaşuv buferiga nusxalaş"
+
+#: kabstractaboutdialog_p.cpp:259
+#, kde-format
+msgctxt "@action:button"
+msgid "Visit author's homepage"
+msgstr "Muallifning uy sahifasiga taşrif buyuriş"
+
+#: kabstractaboutdialog_p.cpp:260
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Visit author's homepage\n"
+"%1"
+msgstr ""
+"Muallifning uy sahifasiga taşrif buyuriş\n"
+"%1"
+
+#: kabstractaboutdialog_p.cpp:274
+#, kde-format
+msgctxt "@action:button Send an email to a contributor"
+msgid "Email contributor"
+msgstr "Hissa qöşuvçiga xat yoziş"
+
+#: kabstractaboutdialog_p.cpp:275
+#, kde-format
+msgctxt "@info:tooltip"
+msgid "Email contributor: %1"
+msgstr "Hissa qöşuvçiga xat yoziş: %1"
+
+#: kabstractaboutdialog_p.cpp:314
+#, kde-format
+msgctxt "Reference to website"
+msgid ""
+"Please use %1 to report bugs.<br/>If you have questions or need help, please v"
+"isit %2.<br/>"
+msgstr ""
+"Xatolar haqida xabar beriş uçun %1 dan foydalaning.<br/>Agar savollaringiz böl"
+"sa yoki yordam kerak bölsa, %2 manziliga taşrif buyuring.<br/>"
+
+#: kabstractaboutdialog_p.cpp:324
+#, kde-format
+msgctxt "Reference to email address"
+msgid "Please report bugs to %1.\n"
+msgstr "Xatolar haqida %1 manziliga xabar bering.\n"
+
+#: kactionconflictdetector_p.h:37
+#, kde-format
+msgid ""
+"The key sequence '%1' is ambiguous. Use 'Configure Keyboard Shortcuts'\n"
+"from the 'Settings' menu to solve the ambiguity.\n"
+"No action will be triggered."
+msgstr ""
+"«%1» tugmalar ketma-ketligi noaniq. Noaniqlikni bartaraf etiş uçun\n"
+"«Moslamalar» menyusidagi «Tugmalar birikmasini moslaş»dan foydalaning.\n"
+"Heç qanday amal bajarilmaydi."
+
+#: kactionconflictdetector_p.h:41
+#, kde-format
+msgctxt "@title:window"
+msgid "Ambiguous shortcut detected"
+msgstr "Noaniq tugmalar birikmasi aniqlandi"
+
+#: kbugreport.cpp:68
+#, kde-format
+msgctxt "@title:window"
+msgid "Submit Bug Report"
+msgstr "Xato hisobotini yuboriş"
+
+#: kbugreport.cpp:90
+#, kde-format
+msgid "Submit Bug Report"
+msgstr "Xato hisobotini yuboriş"
+
+#: kbugreport.cpp:102
+#, kde-format
+msgid ""
+"The application for which you wish to submit a bug report - if incorrect, plea"
+"se use the Report Bug menu item of the correct application"
+msgstr ""
+"Xato hisobotini yubormoqçi bölgan ilova — agar notöğri bölsa, töğri ilovaning "
+"\"Xato haqida xabar beriş\" menyu bandidan foydalaning"
+
+#: kbugreport.cpp:103
+#, kde-format
+msgid "Application: "
+msgstr "Ilova: "
+
+#: kbugreport.cpp:113
+#, kde-format
+msgid ""
+"The version of this application - please make sure that no newer version is av"
+"ailable before sending a bug report"
+msgstr ""
+"Uşbu ilovaning versiyasi — xato hisobotini yuborişdan oldin yangiroq versiya m"
+"avjud emasligiga işonç hosil qiling"
+
+#: kbugreport.cpp:114
+#, kde-format
+msgid "Version:"
+msgstr "Versiya:"
+
+#: kbugreport.cpp:119
+#, kde-format
+msgid "no version set (programmer error)"
+msgstr "versiya belgilanmagan (dasturçi xatosi)"
+
+#: kbugreport.cpp:123
+#, kde-format
+msgctxt "%1 is the program version, %2 is the kde framework version"
+msgid "%1 with KDE Frameworks %2"
+msgstr "%1 (KDE Frameworks %2 bilan)"
+
+#: kbugreport.cpp:131
+#, kde-format
+msgid "OS:"
+msgstr "OT:"
+
+#: kbugreport.cpp:136
+#, kde-format
+msgctxt ""
+"%1 is the operating system name, e.g. 'Windows 10', %2 is the CPU architecture"
+", e.g. 'x86_64'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kbugreport.cpp:143
+#, kde-format
+msgctxt ""
+"%1 is the operating system name, e.g. 'Fedora Linux', %2 is the operating syst"
+"em version, e.g. '35', %3 is the CPU architecture, e.g. 'x86_64'"
+msgid "%1 %2 (%3)"
+msgstr "%1 %2 (%3)"
+
+#: kbugreport.cpp:149
+#, kde-format
+msgctxt ""
+"%1 is the operating system name, e.g. 'Fedora Linux', %2 is the CPU architectu"
+"re, e.g. 'x86_64'"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: kbugreport.cpp:163
+#, kde-format
+msgid ""
+"<qt>To submit a bug report, click on the button below. This will open a web br"
+"owser window on <a href=\"https://bugs.kde.org\">https://bugs.kde.org</a> wher"
+"e you will find a form to fill in. The information displayed above will be tra"
+"nsferred to that server.</qt>"
+msgstr ""
+"<qt>Xato hisobotini yuboriş uçun quyidagi tugmani bosing. Bu <a href=\"https:/"
+"/bugs.kde.org\">https://bugs.kde.org</a> manzilida veb-brauzer oynasini oçadi,"
+" u yerda töldiriş uçun şakl mavjud. Yuqorida körsatilgan maʼlumotlar uşbu serve"
+"rga uzatiladi.</qt>"
+
+#: kbugreport.cpp:169
+#, kde-format
+msgid ""
+"<qt>To submit a bug report, click on the button below. This will open a web br"
+"owser window on <a href=\"%1\">%2</a>.</qt>"
+msgstr ""
+"<qt>Xato hisobotini yuboriş uçun quyidagi tugmani bosing. Bu <a href=\"%1\">%2"
+"</a> manzilida veb-brauzer oynasini oçadi.</qt>"
+
+#: kbugreport.cpp:186
+#, kde-format
+msgctxt "@action:button"
+msgid "&Launch Bug Report Wizard"
+msgstr "Xato hisoboti &ustasini işga tuşiriş"
+
+#: kbugreport.cpp:188
+#, kde-format
+msgctxt "@action:button"
+msgid "&Submit Bug Report"
+msgstr "Xato hisobotini &yuboriş"
+
+#: kcheckaccelerators.cpp:121
+#, kde-format
+msgctxt "@title:window"
+msgid "Dr. Klash' Accelerator Diagnosis"
+msgstr "Dr. Klash tugmalar birikmalari tekşiruvi"
+
+#: kcheckaccelerators.cpp:128
+#, kde-format
+msgctxt "@option:check"
+msgid "Disable automatic checking"
+msgstr "Avtomatik tekşiruvni öçiriş"
+
+#: kcheckaccelerators.cpp:174
+#, kde-format
+msgid "<h2>Accelerators changed</h2>"
+msgstr "<h2>Tugmalar birikmalari özgardi</h2>"
+
+#: kcheckaccelerators.cpp:178 kcheckaccelerators.cpp:182
+#, kde-format
+msgid "Old Text"
+msgstr "Eski matn"
+
+#: kcheckaccelerators.cpp:178 kcheckaccelerators.cpp:187
+#, kde-format
+msgid "New Text"
+msgstr "Yangi matn"
+
+#: kcheckaccelerators.cpp:182
+#, kde-format
+msgid "<h2>Accelerators removed</h2>"
+msgstr "<h2>Tugmalar birikmalari olib taşlandi</h2>"
+
+#: kcheckaccelerators.cpp:186
+#, kde-format
+msgid "<h2>Accelerators added (just for your info)</h2>"
+msgstr "<h2>Tugmalar birikmalari qöşildi (faqat maʼlumot uçun)</h2>"
+
+#: kedittoolbar.cpp:353
+#, kde-format
+msgctxt "@title:window"
+msgid "Change Text"
+msgstr "Matnni özgartiriş"
+
+#: kedittoolbar.cpp:363
+#, kde-format
+msgid "Icon te&xt:"
+msgstr "Belgi &matni:"
+
+#: kedittoolbar.cpp:368
+#, kde-format
+msgctxt "@option:check"
+msgid "&Hide text when toolbar shows text alongside icons"
+msgstr "Asboblar paneli belgilar yonida matnni körsatganda matnni &yaşiriş"
+
+#: kedittoolbar.cpp:621
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Toolbars"
+msgstr "Asboblar panellarini moslaş"
+
+#: kedittoolbar.cpp:684
+#, kde-format
+msgid ""
+"Do you really want to reset all toolbars of this application to their default?"
+" The changes will be applied immediately."
+msgstr ""
+"Haqiqatan ham uşbu ilovaning barça asboblar panellarini standart holatga qayta"
+"rişni istaysizmi? Özgarişlar darhol qöllaniladi."
+
+#: kedittoolbar.cpp:685
+#, kde-format
+msgid "Reset Toolbars"
+msgstr "Asboblar panellarini tiklaş"
+
+#: kedittoolbar.cpp:686
+#, kde-format
+msgid "Reset"
+msgstr "Tiklaş"
+
+#: kedittoolbar.cpp:1007
+#, kde-format
+msgid "&Toolbar:"
+msgstr "Asboblar &paneli:"
+
+#. i18n("&New"), this);
+#. new_toolbar->setPixmap(BarIcon("document-new", KIconLoader::SizeSmall));
+#. new_toolbar->setEnabled(false); // disabled until implemented
+#. QPushButton *del_toolbar = new QPushButton(i18n("&Delete"), this);
+#. del_toolbar->setPixmap(BarIcon("edit-delete", KIconLoader::SizeSmall));
+#. del_toolbar->setEnabled(false); // disabled until implemented
+#. our list of inactive actions
+#: kedittoolbar.cpp:1023
+#, kde-format
+msgid "A&vailable actions:"
+msgstr "Ma&vjud amallar:"
+
+#: kedittoolbar.cpp:1044 kedittoolbar.cpp:1069
+#, kde-format
+msgid "Filter"
+msgstr "Filtr"
+
+#: kedittoolbar.cpp:1047
+#, kde-format
+msgid "Curr&ent actions:"
+msgstr "Jo&riy amallar:"
+
+#: kedittoolbar.cpp:1072
+#, kde-format
+msgctxt "@action:button"
+msgid "Change &Icon…"
+msgstr "&Belgini özgartiriş…"
+
+#: kedittoolbar.cpp:1081
+#, kde-format
+msgctxt "@action:button"
+msgid "Change Te&xt…"
+msgstr "Ma&tnni özgartiriş…"
+
+#: kedittoolbar.cpp:1223
+#, kde-format
+msgid "--- separator ---"
+msgstr "--- ajratkiç ---"
+
+#: kedittoolbar.cpp:1224
+#, kde-format
+msgid "--- expanding spacer ---"
+msgstr "--- kengayuvçi böşliq ---"
+
+#: kedittoolbar.cpp:1246
+#, kde-format
+msgctxt "@item:intable Action name in toolbar editor"
+msgid "%1"
+msgstr "%1"
+
+#: kedittoolbar.cpp:1274
+#, kde-format
+msgid ""
+"This element will be replaced with all the elements of an embedded component."
+msgstr ""
+"Uşbu element örnatilgan komponentning barça elementlari bilan almaştiriladi."
+
+#: kedittoolbar.cpp:1276
+#, kde-format
+msgid "<Merge>"
+msgstr "<Birlaştiriş>"
+
+#: kedittoolbar.cpp:1278
+#, kde-format
+msgid "<Merge %1>"
+msgstr "<%1 birlaştiriş>"
+
+#: kedittoolbar.cpp:1288
+#, kde-format
+msgid ""
+"This is a dynamic list of actions. You can move it, but if you remove it you w"
+"ill not be able to re-add it."
+msgstr ""
+"Bu dinamik amallar röyxati. Uni köçirişingiz mumkin, ammo olib taşlasangiz, qa"
+"yta qöşa olmaysiz."
+
+#: kedittoolbar.cpp:1289
+#, kde-format
+msgid "ActionList: %1"
+msgstr "Amallar röyxati: %1"
+
+#: kedittoolbar.cpp:1390 kedittoolbar.cpp:1415
+#, kde-format
+msgctxt "@label Action tooltip in toolbar editor, below the action list"
+msgid "%1"
+msgstr "%1"
+
+#: kedittoolbar.cpp:1643
+#, kde-format
+msgid "Change Icon"
+msgstr "Belgini özgartiriş"
+
+#. i18n: ectx: Menu (help)
+#: khelpmenu.cpp:172 ui_standards.rc:179
+#, kde-format
+msgid "&Help"
+msgstr "&Yordam"
+
+#: kkeysequencewidget.cpp:147
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Click on the button, then enter the shortcut like you would in the program.\n"
+"Example for Ctrl+A: hold the Ctrl key and press A."
+msgstr ""
+"Tugmani bosing, söngra dasturdagidek tugmalar birikmasini kiriting.\n"
+"Ctrl+A uçun misol: Ctrl tugmasini bosib turing va A ni bosing."
+
+#: kkeysequencewidget.cpp:151
+#, kde-format
+msgctxt "@action:button"
+msgid "Clear"
+msgstr "Tozalaş"
+
+#: kkeysequencewidget.cpp:170
+#, kde-format
+msgctxt "%1 is the number of conflicts"
+msgid "Shortcut Conflict"
+msgid_plural "Shortcut Conflicts"
+msgstr[0] "Tugmalar birikmasi ziddiyati"
+msgstr[1] "Tugmalar birikmasi ziddiyatlari"
+
+#: kkeysequencewidget.cpp:174
+#, kde-format
+msgid "Shortcut '%1' for action '%2'\n"
+msgstr "«%2» amali uçun «%1» tugmalar birikmasi\n"
+
+#: kkeysequencewidget.cpp:179
+#, kde-format
+msgctxt "%1 is the number of ambiguous shortcut clashes (hidden)"
+msgid ""
+"The \"%2\" shortcut is ambiguous with the following shortcut.\n"
+"Do you want to assign an empty shortcut to this action?\n"
+"%3"
+msgid_plural ""
+"The \"%2\" shortcut is ambiguous with the following shortcuts.\n"
+"Do you want to assign an empty shortcut to these actions?\n"
+"%3"
+msgstr[0] ""
+"\"%2\" tugmalar birikmasi quyidagi birikma bilan noaniq.\n"
+"Uşbu amalga böş tugmalar birikmasini tayinlaşni istaysizmi?\n"
+"%3"
+msgstr[1] ""
+"\"%2\" tugmalar birikmasi quyidagi birikmalar bilan noaniq.\n"
+"Uşbu amallarga böş tugmalar birikmasini tayinlaşni istaysizmi?\n"
+"%3"
+
+#: kkeysequencewidget.cpp:189 kkeysequencewidget.cpp:296
+#: kkeysequencewidget.cpp:358
+#, kde-format
+msgctxt "@action:button"
+msgid "Reassign"
+msgstr "Qayta tayinlaş"
+
+#: kkeysequencewidget.cpp:194
+#, kde-format
+msgctxt "@title:window"
+msgid "Shortcut conflict"
+msgstr "Tugmalar birikmasi ziddiyati"
+
+#: kkeysequencewidget.cpp:196
+#, kde-format
+msgid ""
+"<qt>The '%1' key combination is already used by the <b>%2</b> action.<br>Pleas"
+"e select a different one.</qt>"
+msgstr ""
+"<qt>«%1» tugmalar birikmasi allaqaçon <b>%2</b> amali tomonidan işlatilmoqda.<"
+"br>Iltimos, boşqasini tanlang.</qt>"
+
+#: kkeysequencewidget.cpp:276
+#, kde-format
+msgid "Shortcut '%1' in Application '%2' for action '%3'\n"
+msgstr "«%2» ilovasida «%3» amali uçun «%1» tugmalar birikmasi\n"
+
+#: kkeysequencewidget.cpp:285
+#, kde-format
+msgctxt ""
+"%1 is the number of conflicts (hidden), %2 is the key sequence of the shortcut"
+" that is problematic"
+msgid "The shortcut '%2' conflicts with the following key combination:\n"
+msgid_plural ""
+"The shortcut '%2' conflicts with the following key combinations:\n"
+msgstr[0] ""
+"«%2» tugmalar birikmasi quyidagi tugmalar birikmasi bilan ziddiyatda:\n"
+msgstr[1] ""
+"«%2» tugmalar birikmasi quyidagi tugmalar birikmalari bilan ziddiyatda:\n"
+
+#: kkeysequencewidget.cpp:292
+#, kde-format
+msgctxt "%1 is the number of shortcuts with which there is a conflict"
+msgid "Conflict with Registered Global Shortcut"
+msgid_plural "Conflict with Registered Global Shortcuts"
+msgstr[0] "Röyxatdan ötgan global tugmalar birikmasi bilan ziddiyat"
+msgstr[1] "Röyxatdan ötgan global tugmalar birikmalari bilan ziddiyat"
+
+#: kkeysequencewidget.cpp:305
+#, kde-format
+msgid "Reserved Shortcut"
+msgstr "Zaxiralangan tugmalar birikmasi"
+
+#: kkeysequencewidget.cpp:307
+#, kde-format
+msgid ""
+"The F12 key is reserved on Windows, so cannot be used for a global shortcut.\n"
+"Please choose another one."
+msgstr ""
+"F12 tugmasi Windows da zaxiralangan, şuning uçun uni global tugmalar birikmasi"
+" sifatida işlatib bölmaydi.\n"
+"Iltimos, boşqasini tanlang."
+
+#: kkeysequencewidget.cpp:350
+#, kde-format
+msgctxt "@title:window"
+msgid "Conflict with Standard Application Shortcut"
+msgstr "Standart ilova tugmalar birikmasi bilan ziddiyat"
+
+#: kkeysequencewidget.cpp:352
+#, kde-format
+msgid ""
+"The '%1' key combination is also used for the standard action \"%2\" that some"
+" applications use.\n"
+"Do you really want to use it as a global shortcut as well?"
+msgstr ""
+"«%1» tugmalar birikmasi bazi ilovalar işlatadigan standart \"%2\" amali uçun h"
+"am işlatiladi.\n"
+"Haqiqatan ham uni global tugmalar birikmasi sifatida ham işlatişni istaysizmi?"
+
+#: kkeysequencewidget.cpp:396
+#, kde-format
+msgctxt "What the user inputs now will be taken as the new shortcut"
+msgid "Input"
+msgstr "Kiritiş"
+
+#: kkeysequencewidget.cpp:398 kshortcuteditwidget.cpp:54
+#, kde-format
+msgctxt "No shortcut defined"
+msgid "None"
+msgstr "Yöq"
+
+#: klicensedialog_p.cpp:33
+#, kde-format
+msgctxt "@title:window"
+msgid "License Agreement"
+msgstr "Litsenziya şartnomasi"
+
+#: kmainwindow.cpp:263
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
+
+#: kmainwindow.cpp:264
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
+
+#: kmenumenuhandler_p.cpp:37
+#, kde-format
+msgid "Add to Toolbar"
+msgstr "Asboblar paneliga qöşiş"
+
+#: kmenumenuhandler_p.cpp:224
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Configure Shortcut…"
+msgstr "Tugmalar birikmasini moslaş…"
+
+#: kshortcuteditwidget.cpp:58
+#, kde-format
+msgctxt "@option:radio"
+msgid "Default:"
+msgstr "Standart:"
+
+#: kshortcuteditwidget.cpp:65
+#, kde-format
+msgctxt "@option:radio"
+msgid "Custom:"
+msgstr "Maxsus:"
+
+#: kshortcutschemeseditor.cpp:32
+#, kde-format
+msgctxt "@title:group"
+msgid "Shortcut Schemes"
+msgstr "Tugmalar birikmasi sxemalari"
+
+#: kshortcutschemeseditor.cpp:37
+#, kde-format
+msgid "Current scheme:"
+msgstr "Joriy sxema:"
+
+#: kshortcutschemeseditor.cpp:47
+#, kde-format
+msgctxt "@action:button"
+msgid "New…"
+msgstr "Yangi…"
+
+#: kshortcutschemeseditor.cpp:50
+#, kde-format
+msgctxt "@action:button"
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: kshortcutschemeseditor.cpp:53
+#, kde-format
+msgctxt "@action:button"
+msgid "More Actions"
+msgstr "Köproq amallar"
+
+#: kshortcutschemeseditor.cpp:58
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Save shortcuts to scheme"
+msgstr "Tugmalar birikmalarini sxemaga saqlaş"
+
+#: kshortcutschemeseditor.cpp:62
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Export Scheme…"
+msgstr "Sxemani eksport qiliş…"
+
+#: kshortcutschemeseditor.cpp:66
+#, kde-format
+msgctxt "@action:inmenu"
+msgid "Import Scheme…"
+msgstr "Sxemani import qiliş…"
+
+#: kshortcutschemeseditor.cpp:115
+#, kde-format
+msgctxt "@title:window"
+msgid "Name for New Scheme"
+msgstr "Yangi sxema nomi"
+
+#: kshortcutschemeseditor.cpp:115
+#, kde-format
+msgid "Name for new scheme:"
+msgstr "Yangi sxema nomi:"
+
+#: kshortcutschemeseditor.cpp:115
+#, kde-format
+msgid "New Scheme"
+msgstr "Yangi sxema"
+
+#: kshortcutschemeseditor.cpp:121
+#, kde-format
+msgid "A scheme with this name already exists."
+msgstr "Bunday nomli sxema allaqaçon mavjud."
+
+#: kshortcutschemeseditor.cpp:151
+#, kde-format
+msgid ""
+"Do you really want to delete the scheme %1?\n"
+"Note that this will not remove any system wide shortcut schemes."
+msgstr ""
+"Haqiqatan ham %1 sxemasini öçirişni istaysizmi?\n"
+"Şuni yodda tutingki, bu tizim miqyosidagi heç qanday tugmalar birikmasi sxemal"
+"arini olib taşlamaydi."
+
+#: kshortcutschemeseditor.cpp:187
+#, kde-format
+msgctxt "@title:window"
+msgid "Export Shortcuts"
+msgstr "Tugmalar birikmalarini eksport qiliş"
+
+#: kshortcutschemeseditor.cpp:187 kshortcutschemeseditor.cpp:202
+#, kde-format
+msgid "Shortcuts (*.shortcuts)"
+msgstr "Tugmalar birikmalari (*.shortcuts)"
+
+#: kshortcutschemeseditor.cpp:202
+#, kde-format
+msgctxt "@title:window"
+msgid "Import Shortcuts"
+msgstr "Tugmalar birikmalarini import qiliş"
+
+#: kshortcutschemeseditor.cpp:213
+#, kde-format
+msgid "Shortcut scheme successfully saved."
+msgstr "Tugmalar birikmasi sxemasi muvaffaqiyatli saqlandi."
+
+#: kshortcutschemeseditor.cpp:216
+#, kde-format
+msgid "Error saving the shortcut scheme."
+msgstr "Tugmalar birikmasi sxemasini saqlaşda xato."
+
+#: kshortcutsdialog.cpp:70
+#, kde-format
+msgid ""
+"The current shortcut scheme is modified. Save before switching to the new one?"
+msgstr ""
+"Joriy tugmalar birikmasi sxemasi özgargan. Yangisiga ötişdan oldin saqlansinmi"
+"?"
+
+#: kshortcutsdialog.cpp:124
+#, kde-format
+msgid "Manage &Schemes"
+msgstr "&Sxemalarni boşqariş"
+
+#: kshortcutsdialog.cpp:151
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Keyboard Shortcuts"
+msgstr "Klaviatura tugmalar birikmalarini moslaş"
+
+#. i18n: ectx: property (whatsThis), widget (KTreeWidgetSearchLineWidget, searchFilter)
+#: kshortcutsdialog.ui:16
+#, kde-format
+msgid ""
+"Search interactively for shortcut names (e.g. Copy) or combination of keys (e."
+"g. Ctrl+C) by typing them here."
+msgstr ""
+"Tugmalar birikmasi nomlarini (masalan, Nusxalaş) yoki tugmalar birikmasini (ma"
+"salan, Ctrl+C) bu yerga yozib interaktiv qidiring."
+
+#. i18n: ectx: property (whatsThis), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:23
+#, kde-format
+msgid ""
+"Here you can see a list of key bindings, i.e. associations between actions (e."
+"g. 'Copy') shown in the left column and keys or combination of keys (e.g. Ctrl"
+"+V) shown in the right column."
+msgstr ""
+"Bu yerda tugmalar boğlanişi röyxatini, yani çap ustunda körsatilgan amallar (m"
+"asalan, «Nusxalaş») va öng ustunda körsatilgan tugmalar yoki tugmalar birikmal"
+"ari (masalan, Ctrl+V) örtasidagi boğliqlikni körişingiz mumkin."
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:33
+#, kde-format
+msgid "Action"
+msgstr "Amal"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:38
+#, kde-format
+msgid "Shortcut"
+msgstr "Tugmalar birikmasi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:43
+#, kde-format
+msgid "Alternate"
+msgstr "Muqobil"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:48
+#, kde-format
+msgid "Global"
+msgstr "Global"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:53
+#, kde-format
+msgid "Global Alternate"
+msgstr "Global muqobil"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:58
+#, kde-format
+msgid "Mouse Button Gesture"
+msgstr "Siçqonça tugmasi işorasi"
+
+#. i18n: ectx: property (text), widget (QTreeWidget, list)
+#: kshortcutsdialog.ui:63
+#, kde-format
+msgid "Mouse Shape Gesture"
+msgstr "Siçqonça şakli işorasi"
+
+#: kshortcutseditor.cpp:526
+#, kde-format
+msgctxt "header for an applications shortcut list"
+msgid "Shortcuts for %1"
+msgstr "%1 uçun tugmalar birikmalari"
+
+#. i18n: ectx: property (text), widget (QLabel, priLabel)
+#: kshortcutseditor.cpp:546 kshortcutwidget.ui:22
+#, kde-format
+msgid "Main:"
+msgstr "Asosiy:"
+
+#. i18n: ectx: property (text), widget (QLabel, altLabel)
+#: kshortcutseditor.cpp:547 kshortcutwidget.ui:52
+#, kde-format
+msgid "Alternate:"
+msgstr "Muqobil:"
+
+#: kshortcutseditor.cpp:548
+#, kde-format
+msgid "Global:"
+msgstr "Global:"
+
+#: kshortcutseditor.cpp:549
+#, kde-format
+msgid "Global alternate:"
+msgstr "Global muqobil:"
+
+#: kshortcutseditor.cpp:565
+#, kde-format
+msgid "Action Name"
+msgstr "Amal nomi"
+
+#: kshortcutseditor.cpp:569
+#, kde-format
+msgid "Shortcuts"
+msgstr "Tugmalar birikmalari"
+
+#: kshortcutseditor.cpp:573
+#, kde-format
+msgid "Description"
+msgstr "Tavsif"
+
+#: kshortcutseditoritem.cpp:33
+#, kde-format
+msgctxt "@item:intable Action name in shortcuts configuration"
+msgid "%1"
+msgstr "%1"
+
+#: kswitchlanguagedialog_p.cpp:138
+#, kde-format
+msgctxt "@title:window"
+msgid "Configure Language"
+msgstr "Tilni moslaş"
+
+#: kswitchlanguagedialog_p.cpp:142
+#, kde-format
+msgid "Please choose the language which should be used for this application:"
+msgstr "Uşbu ilova uçun işlatilişi kerak bölgan tilni tanlang:"
+
+#: kswitchlanguagedialog_p.cpp:169
+#, kde-format
+msgctxt "@action:button"
+msgid "Add Fallback Language"
+msgstr "Zaxira tilni qöşiş"
+
+#: kswitchlanguagedialog_p.cpp:170
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"Adds one more language which will be used if other translations do not contain"
+" a proper translation."
+msgstr ""
+"Boşqa tarjimalarda töğri tarjima bölmasa işlatiladigan yana bir tilni qöşadi."
+
+#: kswitchlanguagedialog_p.cpp:262 kswitchlanguagedialog_p.cpp:283
+#, kde-format
+msgid ""
+"The language for this application has been changed. The change will take effec"
+"t the next time the application is started."
+msgstr ""
+"Uşbu ilova tili özgardi. Özgariş ilova keyingi safar işga tuşirilganda kuçga k"
+"iradi."
+
+#: kswitchlanguagedialog_p.cpp:263
+#, kde-format
+msgctxt "@title:window"
+msgid "Application Language Changed"
+msgstr "Ilova tili özgardi"
+
+#: kswitchlanguagedialog_p.cpp:284
+#, kde-format
+msgid "Application Language Changed"
+msgstr "Ilova tili özgardi"
+
+#: kswitchlanguagedialog_p.cpp:369
+#, kde-format
+msgid "Primary language:"
+msgstr "Asosiy til:"
+
+#: kswitchlanguagedialog_p.cpp:369
+#, kde-format
+msgid "Fallback language:"
+msgstr "Zaxira til:"
+
+#: kswitchlanguagedialog_p.cpp:384
+#, kde-format
+msgctxt "@action:button"
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kswitchlanguagedialog_p.cpp:390
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"This is the main application language which will be used first, before any oth"
+"er languages."
+msgstr ""
+"Bu boşqa barça tillardan oldin birinçi bölib işlatiladigan asosiy ilova tilidi"
+"r."
+
+#: kswitchlanguagedialog_p.cpp:391
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"This is the language which will be used if any previous languages do not conta"
+"in a proper translation."
+msgstr ""
+"Bu oldingi tillarning birortasida töğri tarjima bölmasa işlatiladigan tildir."
+
+#: ktoolbar.cpp:311 ktoolbar.cpp:318
+#, kde-format
+msgctxt "@title:menu"
+msgid "Toolbar Settings"
+msgstr "Asboblar paneli moslamalari"
+
+#: ktoolbar.cpp:313
+#, kde-format
+msgctxt "@title:menu"
+msgid "Show Text"
+msgstr "Matnni körsatiş"
+
+#: ktoolbar.cpp:320
+#, kde-format
+msgctxt "Toolbar orientation"
+msgid "Orientation"
+msgstr "Yönaliş"
+
+#: ktoolbar.cpp:322
+#, kde-format
+msgctxt "toolbar position string"
+msgid "Top"
+msgstr "Yuqori"
+
+#: ktoolbar.cpp:326
+#, kde-format
+msgctxt "toolbar position string"
+msgid "Left"
+msgstr "Çap"
+
+#: ktoolbar.cpp:329
+#, kde-format
+msgctxt "toolbar position string"
+msgid "Right"
+msgstr "Öng"
+
+#: ktoolbar.cpp:332
+#, kde-format
+msgctxt "toolbar position string"
+msgid "Bottom"
+msgstr "Pastki"
+
+#: ktoolbar.cpp:343
+#, kde-format
+msgid "Text Position"
+msgstr "Matn joylaşuvi"
+
+#: ktoolbar.cpp:345
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Icons Only"
+msgstr "Faqat belgilar"
+
+#: ktoolbar.cpp:348
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Text Only"
+msgstr "Faqat matn"
+
+#: ktoolbar.cpp:351
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Text Alongside Icons"
+msgstr "Belgilar yonida matn"
+
+#: ktoolbar.cpp:354
+#, kde-format
+msgctxt "@item:inmenu"
+msgid "Text Under Icons"
+msgstr "Belgilar ostida matn"
+
+#: ktoolbar.cpp:365
+#, kde-format
+msgid "Icon Size"
+msgstr "Belgi ölçami"
+
+#: ktoolbar.cpp:367
+#, kde-format
+msgctxt "@item:inmenu Icon size"
+msgid "Default"
+msgstr "Standart"
+
+#: ktoolbar.cpp:387 ktoolbar.cpp:411
+#, kde-format
+msgid "Small (%1x%2)"
+msgstr "Kiçik (%1x%2)"
+
+#: ktoolbar.cpp:389 ktoolbar.cpp:413
+#, kde-format
+msgid "Medium (%1x%2)"
+msgstr "Örta (%1x%2)"
+
+#: ktoolbar.cpp:391 ktoolbar.cpp:415
+#, kde-format
+msgid "Large (%1x%2)"
+msgstr "Katta (%1x%2)"
+
+#: ktoolbar.cpp:393 ktoolbar.cpp:417
+#, kde-format
+msgid "Huge (%1x%2)"
+msgstr "Ulkan (%1x%2)"
+
+#: ktoolbar.cpp:443
+#, kde-format
+msgid "Lock Toolbar Positions"
+msgstr "Asboblar paneli joylaşuvini qulflaş"
+
+#: ktoolbarhandler.cpp:93
+#, kde-format
+msgid "Toolbars Shown"
+msgstr "Körsatilgan asboblar panellari"
+
+#: ktooltiphelper.cpp:211
+#, kde-format
+msgctxt ""
+"@info:tooltip %1 is the tooltip of an action, %2 is its keyboard shorcut"
+msgid "%1 (%2)"
+msgstr "%1 (%2)"
+
+#: ktooltiphelper.cpp:279
+#, kde-format
+msgctxt "@info:tooltip"
+msgid ""
+"<small><font color=\"%1\">Press <b>Shift</b> for more Info.</font></small>"
+msgstr ""
+"<small><font color=\"%1\">Köproq maʼlumot uçun <b>Shift</b> tugmasini bosing.</"
+"font></small>"
+
+#: ktooltiphelper.cpp:295
+#, kde-format
+msgctxt "@info:tooltip keep short"
+msgid ""
+"%1<br/><small><font color=\"%2\">Press <b>Shift</b> for more.</font></small>"
+msgstr ""
+"%1<br/><small><font color=\"%2\">Köproq maʼlumot uçun <b>Shift</b> tugmasini bo"
+"sing.</font></small>"
+
+#: kundoactions.cpp:30
+#, kde-format
+msgid "Redo"
+msgstr "Qaytariş"
+
+#: kundoactions.cpp:49
+#, kde-format
+msgid "Undo"
+msgstr "Bekor qiliş"
+
+#: kxmlguibuilder.cpp:173 kxmlguibuilder.cpp:352
+#, kde-format
+msgid "No text"
+msgstr "Matn yöq"
+
+#: kxmlguiwindow.cpp:203
+#, kde-format
+msgid "Find Action…"
+msgstr "Amalni topiş…"
+
+#: kxmlguiwindow.cpp:572
+#, kde-format
+msgid ""
+"There are two actions (%1, %2) that want to use the same shortcut (%3). This i"
+"s most probably a bug. Please report it in <a href=\"%4\">%4</a>"
+msgstr ""
+"Ikkita amal (%1, %2) bir xil tugmalar birikmasidan (%3) foydalanmoqçi. Bu katt"
+"a ehtimol bilan xatodir. Iltimos, bu haqda <a href=\"%4\">%4</a> manziliga xab"
+"ar bering"
+
+#: kxmlguiwindow.cpp:578
+#, kde-format
+msgid "Ambiguous Shortcuts"
+msgstr "Noaniq tugmalar birikmalari"
+
+#. i18n: ectx: Menu (file)
+#: ui_standards.rc:5
+#, kde-format
+msgid "&File"
+msgstr "&Fayl"
+
+#. i18n: ectx: Menu (game)
+#: ui_standards.rc:34
+#, kde-format
+msgid "&Game"
+msgstr "&Öyin"
+
+#. i18n: ectx: Menu (edit)
+#: ui_standards.rc:61
+#, kde-format
+msgid "&Edit"
+msgstr "&Tahrirlaş"
+
+#. i18n: ectx: Menu (move)
+#: ui_standards.rc:84
+#, kde-format
+msgctxt "@title:menu Game move"
+msgid "&Move"
+msgstr "&Köçiriş"
+
+#. i18n: ectx: Menu (view)
+#: ui_standards.rc:102
+#, kde-format
+msgid "&View"
+msgstr "&Köriniş"
+
+#. i18n: ectx: Menu (go)
+#: ui_standards.rc:122
+#, kde-format
+msgid "&Go"
+msgstr "&Ötiş"
+
+#. i18n: ectx: Menu (bookmarks)
+#: ui_standards.rc:143
+#, kde-format
+msgid "&Bookmarks"
+msgstr "&Xatçöplar"
+
+#. i18n: ectx: Menu (tools)
+#: ui_standards.rc:149
+#, kde-format
+msgid "&Tools"
+msgstr "&Asboblar"
+
+#. i18n: ectx: Menu (settings)
+#: ui_standards.rc:153
+#, kde-format
+msgid "&Settings"
+msgstr "&Moslamalar"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: ui_standards.rc:195
+#, kde-format
+msgid "Main Toolbar"
+msgstr "Asosiy asboblar paneli"

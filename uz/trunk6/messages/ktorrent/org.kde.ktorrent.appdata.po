@@ -1,0 +1,297 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.ktorrent.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:55+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.ktorrent.appdata.xml:10
+msgid "KTorrent"
+msgstr "KTorrent"
+
+#. (itstool) path: component/summary
+#: org.kde.ktorrent.appdata.xml:11
+msgid "BitTorrent Client"
+msgstr "BitTorrent mijozi"
+
+#. (itstool) path: description/p
+#: org.kde.ktorrent.appdata.xml:13
+msgid "KTorrent is a BitTorrent application by KDE which allows you to download files using the BitTorrent protocol. It enables you to run multiple torrents at the same time and comes with extended features to make it a full-featured client for BitTorrent."
+msgstr "KTorrent — bu KDE tomonidan yaratilgan BitTorrent ilovasi bölib, BitTorrent protokoli yordamida fayllarni yuklab oliş imkonini beradi. U bir vaqtning özida bir neçta torrentlarni işga tuşirişga imkon beradi va uni BitTorrent uçun töliq imkoniyatli mijozga aylantiruvçi kengaytirilgan imkoniyatlar bilan birga keladi."
+
+#. (itstool) path: description/p
+#: org.kde.ktorrent.appdata.xml:18
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:20
+msgid "Queuing of torrents"
+msgstr "Torrentlarni navbatga qöyiş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:21
+msgid "Global and per torrent speed limits"
+msgstr "Global va har bir torrent uçun tezlik çegaralari"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:22
+msgid "Previewing of certain file types, build in (video and audio)"
+msgstr "Maʼlum fayl turlarini (video va audio) oldindan köriş imkoniyati"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:23
+msgid "Importing of partially or fully downloaded files"
+msgstr "Qisman yoki töliq yuklab olingan fayllarni import qiliş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:24
+msgid "File prioritization for multi-file torrents"
+msgstr "Köp faylli torrentlar uçun fayl ustuvorligini belgilaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:25
+msgid "Selective downloading for multi-file torrents"
+msgstr "Köp faylli torrentlar uçun tanlab yuklab oliş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:26
+msgid "Kick/ban peers with an additional IP Filter dialog for list/edit purposes"
+msgstr "Röyxatga oliş/tahrirlaş uçun qöşimça IP filtri muloqot oynasi bilan pirlarni haydaş/taqiqlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:27
+msgid "UDP tracker support"
+msgstr "UDP trekerini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:28
+msgid "Support for private trackers and torrents"
+msgstr "Şaxsiy trekerlar va torrentlarni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:29
+msgid "Support for µTorrent's peer exchange"
+msgstr "µTorrent pir almaşinuvini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:30
+msgid "Support for protocol encryption (compatible with Azureus)"
+msgstr "Protokol şifrlaşini qöllab-quvvatlaş (Azureus bilan mos)"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:31
+msgid "Support for creating trackerless torrents"
+msgstr "Trekersiz torrentlar yaratişni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:32
+msgid "Support for distributed hash tables (DHT, the Mainline version)"
+msgstr "Taqsimlangan xeş-jadvallarni (DHT, Mainline versiyasi) qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:33
+msgid "Support for UPnP to automatically forward ports on a LAN with dynamic assigned hosts"
+msgstr "Dinamik tayinlangan xostlarga ega mahalliy tarmoqda portlarni avtomatik yönaltiriş uçun UPnP ni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:34
+msgid "Support for webseeds"
+msgstr "Veb-sidlarni qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:35
+msgid "System tray integration"
+msgstr "Tizim patnisi bilan integratsiya"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:36
+msgid "Tracker authentication support"
+msgstr "Treker autentifikatsiyasini qöllab-quvvatlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:37
+msgid "Connection through a proxy"
+msgstr "Proksi orqali ulaniş"
+
+#. (itstool) path: description/p
+#: org.kde.ktorrent.appdata.xml:39
+msgid "In addition to the built-in functionalities, there are some plugins available for KTorrent."
+msgstr "Örnatilgan funksiyalardan taşqari, KTorrent uçun bir neçta plaginlar ham mavjud."
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:67
+msgid "Fixed a crash when disabling the Scan Folder plugin"
+msgstr "Jildni skanerlaş plaginini öçirişda yuzaga keladigan işdan çiqiş tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:68
+msgid "Fixed the data checker progress bar skipping to 100% when an error occurred or the checker was cancelled"
+msgstr "Xatolik yuz berganda yoki tekşiruvçi bekor qilinganda maʼlumot tekşiruvçisi jarayon satrining 100% ga sakrab ötişi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:69
+msgid "Added an option to the Shutdown plugin to quit KTorrent when a torrent is completed"
+msgstr "Öçiriş plaginiga torrent yakunlanganda KTorrent dan çiqiş parametri qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:70
+msgid "Fixed calculating the stalled time of a torrent. This fixes a bug where the torrent queue would randomly shuffle if the \"Decrease priority of torrents which are stalled for more than x minutes\" option was enabled."
+msgstr "Torrentning töxtab qoliş vaqtini hisoblaş tuzatildi. Bu \"x daqiqadan ortiq töxtab qolgan torrentlarning ustuvorligini pasaytiriş\" parametri yoqilganda torrent navbati tasodifiy aralaşib ketişi xatoligini tuzatadi."
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:71
+msgid "Fixed the peer country flags not being displayed correctly in the Information Widget plugin"
+msgstr "Maʼlumot vidjeti plaginida pirlar mamlakati bayroqlari töğri körsatilmasligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:72
+msgid "Improved the efficiency of parsing .torrent files by avoiding lots of memory allocations"
+msgstr "Köp xotira ajratişlardan qoçiş orqali .torrent fayllarini tahlil qiliş samaradorligi oşirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:73
+msgid "Fixed an incorrect calculation of number of peers for the ANNOUNCE response from a UDP tracker. This meant KTorrent was attempting to connect to non-existant peers"
+msgstr "UDP trekeridan ANNOUNCE javobi uçun pirlar sonini notöğri hisoblaş tuzatildi. Bu KTorrent mavjud bölmas pirlarga ulanişga urinayotganini anglatardi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:82
+msgid "Fixed filters for different log levels in the Log Viewer plugin"
+msgstr "Jurnal köruvçisi plaginidagi turli jurnal darajalari uçun filtrlar tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:83
+msgid "Fixed the way KTorrent's peer ID is created. Previously 26.04.00 was converted to \"-KT2640-\", now it is \"-KT260400\""
+msgstr "KTorrent pir ID sini yaratiş usuli tuzatildi. Avval 26.04.00 \"-KT2640-\" ga ögirilardi, endi u \"-KT260400\""
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:84
+msgid "Fixed a bug where KTorrent would try to connect to peers with TCP even if the only use uTP setting was enabled"
+msgstr "Faqat uTP dan foydalaniş sozlamasi yoqilgan bölsa ham KTorrent pirlarga TCP bilan ulanişga urinişi xatoligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:102
+msgid "Fixed a bug causing the magnets file to be constantly updated"
+msgstr "Magnitlar faylining doimiy yangilanişiga sabab bölgan xatolik tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:103
+msgid "Fixed the progress bar highlight color"
+msgstr "Jarayon satrining ajratib körsatiş rangi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:104
+msgid "Fixed the log viewer settings tooltip showing raw HTML"
+msgstr "Jurnal köruvçisi sozlamalari maslahatida xom HTML körsatilişi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:114
+msgid "Added a \"Last Activity\" column showing the time the torrent last had upload or download activity. These values are kept accurate among sessions, i.e. after restarting the app."
+msgstr "Torrentda oxirgi marta yuklaş yoki yuklab oliş faolligi bölgan vaqtni körsatuvçi \"Oxirgi faollik\" ustuni qöşildi. Uşbu qiymatlar seanslar orasida, yaʼni ilovani qayta işga tuşirgandan keyin ham aniq saqlanadi."
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:115
+msgid "Fixed the background color of the syndication widget's feed-item status panel"
+msgstr "Sindikatsiya vidjeti tasma elementi holat panelining fon rangi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:116
+msgid "Added columns to the main view showing the number of bytes uploaded and downloaded in the current session"
+msgstr "Asosiy körinişga joriy seansda yuklangan va yuklab olingan baytlar sonini körsatuvçi ustunlar qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:130
+msgid "The \"Added\" column now uses a shorter date format"
+msgstr "\"Qöşilgan\" ustuni endi qisqaroq sana formatidan foydalanadi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:131
+msgid "Fixed a crash when closing the video widget"
+msgstr "Video vidjetini yopişda yuzaga keladigan işdan çiqiş tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:138
+msgid "Accept webseeds using HTTPS"
+msgstr "HTTPS dan foydalanadigan veb-sidlarni qabul qiliş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:139
+msgid "Fixed charts having white text on a white background in the Statistics plugin"
+msgstr "Statistika plaginida diagrammalarda oq fonda oq matn bölişi xatoligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:146
+msgid "Fixed the Import Torrent dialog not allowing .torrent files to be selected"
+msgstr "Torrentni import qiliş muloqot oynasida .torrent fayllarini tanlaşga ruxsat bermaslik xatoligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:157
+msgid "Added an action to rename files in the Info Widget context menu"
+msgstr "Maʼlumot vidjeti kontekst menyusiga fayllar nomini özgartiriş amali qöşildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:158
+msgid "Save the magnets file whenever it is updated, so that magnet data is not lost if the app crashes"
+msgstr "Ilova işdan çiqsa magnit maʼlumotlari yöqolmasligi uçun magnitlar faylini har yangilanganda saqlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:159
+msgid "Use a different icon for queued seeding and queued downloading"
+msgstr "Navbatdagi tarqatiş va navbatdagi yuklab oliş uçun turli nişonçalardan foydalaniş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:168
+msgid "Ported to Qt 6"
+msgstr "Qt 6 ga köçirildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:169
+msgid "Use a symbolic tray icon"
+msgstr "Simvolik patnis nişonçasidan foydalaniş"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:170
+msgid "Improved the search plugin: removed redundant search bar; used removable tabs instead of a custom delete button; used icon-only buttons for Back, Forward and Reload"
+msgstr "Qidiriş plagini yaxşilandi: ortiqça qidiriş satri olib taşlandi; ixtiyoriy öçiriş tugmasi örniga olib taşlanadigan varaqlar işlatildi; Orqaga, Oldinga va Qayta yuklaş uçun faqat nişonçali tugmalar işlatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:171
+msgid "Improved the spacings of various widgets, and ported much of the UI to use a new frameless look"
+msgstr "Turli vidjetlar orasidagi masofalar yaxşilandi va interfeysning katta qismi yangi romsiz körinişga ötkazildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:172
+msgid "Fixed the country flags being in the Peers tab of the Info Widget"
+msgstr "Maʼlumot vidjetining Pirlar varaqasidagi mamlakat bayroqlari tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:173
+msgid "Fixed the Import Torrent dialog failing to copy the given .torrent file"
+msgstr "Torrentni import qiliş muloqot oynasida berilgan .torrent faylini nusxalab bölmasligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:174 org.kde.ktorrent.appdata.xml:176
+msgid "Fixed the chunkbar tooltip not displaying the legend properly"
+msgstr "Bölaklar paneli maslahatida izohlar töğri körsatilmasligi tuzatildi"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:175
+msgid "Disable logging to file by default to avoid unnecessary writes to the filesystem, the commandline argument `--enable-logging` can be passed to enable logging to file"
+msgstr "Fayl tizimiga keraksiz yozişlarning oldini oliş uçun standart böyiça faylga jurnal yoziş öçirildi, faylga jurnal yozişni yoqiş uçun `--enable-logging` buyruqlar satri argumentini uzatiş mumkin"
+
+#. (itstool) path: ul/li
+#: org.kde.ktorrent.appdata.xml:177
+msgid "Fixed global shortcut actions"
+msgstr "Global tezkor tugma amallari tuzatildi"

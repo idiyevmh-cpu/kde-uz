@@ -1,0 +1,31 @@
+Source text - Tarjima text
+Your names - İsmingiz
+Your emails - Elektron poçtangiz
+<typeString>     Description - <turSatri>       Tavsif
+Metadata Property Name                 Description - Metamaʼlumot xususiyati nomi              Tavsif
+File Property Name                     Description - Fayl xususiyati nomi                     Tavsif
+<searchScope>   Description - <qidiruvDoirasi>  Tavsif
+Baloo Search - Baloo qidiruvi
+A tool to search through the files indexed by Baloo - Baloo tomonidan indekslangan fayllar orasidan qidiriş vositasi
+Vishesh Handa - Vishesh Handa
+The maximum number of results - Natijalarning maksimal soni
+limit - çegara
+Offset from which to start the search - Qidiruvni boşlaş siljişi
+offset - siljiş
+Scope used to look for matches - Mosliklarni qidiriş uçun işlatiladigan doira
+searchScope - qidiruvDoirasi
+Type of data to be searched - Qidiriladigan maʼlumotlar turi
+typeString - turSatri
+Show supported <searchScope> values - Qöllab-quvvatlanadigan <searchScope> qiymatlarini körsatiş
+Show supported <typeString> values - Qöllab-quvvatlanadigan <typeString> qiymatlarini körsatiş
+Show property names supported in query. - Sörovda qöllab-quvvatlanadigan xususiyat nomlarini körsatiş.
+Limit search to specified directory - Qidiruvni körsatilgan katalog bilan çeklaş
+directory - katalog
+Show document IDs - Hujjat ID larini körsatiş
+Sorting criteria - Saralaş mezonlari
+query [(|AND|OR) query ...] - sörov [(|AND|OR) sörov ...]
+List of words to query for.\nEach query may be single value, or a value prefixed with a property name.\nQueries may be nested, and grouped with parentheses.\n\n\nExample:\nbaloosearch6 -t image 'width<=2000 (filename:png OR filename:jpeg OR filename:jpg)' - Qidiriladigan sözlar röyxati.\nHar bir sörov yagona qiymat yoki xususiyat nomi bilan boşlanadigan qiymat bölişi mumkin.\nSörovlar içma-iç joylaştırilişi va qavslar bilan guruhlanişi mumkin.\n\n\nMisol:\nbaloosearch6 -t image 'width<=2000 (filename:png OR filename:jpeg OR filename:jpg)'
+ERROR: Invalid \"type\" value, supported values:\n - XATO: Yaroqsiz \"type\" qiymati, qöllab-quvvatlanadigan qiymatlar:\n
+%1 is not a valid directory - %1 töğri katalog emas
+Using canonical path '%1' for '%2' - '%2' uçun kanonik '%1' yöli işlatilmoqda
+Elapsed: %1 msecs - Ötgan vaqt: %1 ms

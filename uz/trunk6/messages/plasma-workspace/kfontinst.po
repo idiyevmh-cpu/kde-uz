@@ -1,0 +1,2178 @@
+# translation of kfontinst.po to
+# Copyright (C) 2003, 2004, 2005, 2006 Free Software Foundation, Inc.
+#
+# Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2003, 2004, 2005, 2006.
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
+msgid ""
+msgstr ""
+"Project-Id-Version: kfontinst\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-08 03:00+0000\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
+
+#, kde-format
+msgctxt "NAME OF TRANSLATORS"
+msgid "Your names"
+msgstr "Mashrab Quvatov, Mirzobek Idiyev"
+
+#, kde-format
+msgctxt "EMAIL OF TRANSLATORS"
+msgid "Your emails"
+msgstr "kmashrab@uni-bremen.de, idiyevmh@gmail.com"
+
+#: kcmfontinst/DuplicatesDialog.cpp:49
+#, kde-format
+msgid "Duplicate Fonts"
+msgstr "Takroriy şriftlar"
+
+#: kcmfontinst/DuplicatesDialog.cpp:79
+#, kde-format
+msgid "Scanning for duplicate fonts. Please wait…"
+msgstr "Takroriy şriftlar qidirilmoqda. Iltimos, kuting…"
+
+#: kcmfontinst/DuplicatesDialog.cpp:98
+#, kde-format
+msgid "No duplicate fonts found."
+msgstr "Takroriy şriftlar topilmadi."
+
+#: kcmfontinst/DuplicatesDialog.cpp:106
+#, kde-format
+msgid "Delete Marked Files"
+msgstr "Belgilangan fayllarni öçiriş"
+
+#: kcmfontinst/DuplicatesDialog.cpp:108
+#, kde-format
+msgid "%1 duplicate font found."
+msgid_plural "%1 duplicate fonts found."
+msgstr[0] "%1 ta takroriy şrift topildi."
+msgstr[1] "%1 ta takroriy şrift topildi."
+
+#: kcmfontinst/DuplicatesDialog.cpp:189
+#, kde-format
+msgid ""
+"Are you sure you wish to delete:\n"
+"%1"
+msgstr ""
+"Rostdan ham öçirmoqçimisiz:\n"
+"%1"
+
+#: kcmfontinst/DuplicatesDialog.cpp:195
+#, kde-format
+msgid "Are you sure you wish to delete:"
+msgstr "Haqiqatan ham öçirmoqçimisiz:"
+
+#: kcmfontinst/DuplicatesDialog.cpp:223
+#, kde-format
+msgid "Cancel font scan?"
+msgstr "Şriftlarni tekşiriş bekor qilinsinmi?"
+
+#: kcmfontinst/DuplicatesDialog.cpp:224
+#, kde-format
+msgid "Canceling…"
+msgstr "Bekor qilinmoqda…"
+
+#: kcmfontinst/DuplicatesDialog.cpp:384
+#, kde-format
+msgid "Font/File"
+msgstr "Şrift/Fayl"
+
+#: kcmfontinst/DuplicatesDialog.cpp:386
+#, kde-format
+msgid "Size"
+msgstr "Ölçami"
+
+#: kcmfontinst/DuplicatesDialog.cpp:387
+#, kde-format
+msgid "Date"
+msgstr "Sana"
+
+#: kcmfontinst/DuplicatesDialog.cpp:388
+#, kde-format
+msgid "Links To"
+msgstr "Havola:"
+
+#: kcmfontinst/DuplicatesDialog.cpp:401 kcmfontinst/FontList.cpp:1310
+#, kde-format
+msgid "Open in Font Viewer"
+msgstr "Şriftlarni köriş dasturida oçiş"
+
+#: kcmfontinst/DuplicatesDialog.cpp:403
+#, kde-format
+msgid "Properties"
+msgstr "Xossalar"
+
+#: kcmfontinst/DuplicatesDialog.cpp:405
+#, kde-format
+msgid "Unmark for Deletion"
+msgstr "Öçiriş belgisini olib taşlaş"
+
+#: kcmfontinst/DuplicatesDialog.cpp:406
+#, kde-format
+msgid "Mark for Deletion"
+msgstr "Öçiriş uçun belgilaş"
+
+#: kcmfontinst/DuplicatesDialog.cpp:504
+#, kde-format
+msgid "Open font in font viewer?"
+msgid_plural "Open all %1 fonts in font viewer?"
+msgstr[0] "Şrift köriş dasturida oçilsinmi?"
+msgstr[1] "Barça %1 ta şrift köriş dasturida oçilsinmi?"
+
+#: kcmfontinst/FontFilter.cpp:106
+#, kde-format
+msgid "Family"
+msgstr "Şrift oilasi"
+
+#: kcmfontinst/FontFilter.cpp:108
+#, kde-format
+msgid "Style"
+msgstr "Uslub"
+
+#: kcmfontinst/FontFilter.cpp:110
+#, kde-format
+msgid "Foundry"
+msgstr "Işlab çiqaruvçi"
+
+#: kcmfontinst/FontFilter.cpp:112
+#, kde-format
+msgid "FontConfig Match"
+msgstr "FontConfig mosligi"
+
+#: kcmfontinst/FontFilter.cpp:114
+#, kde-format
+msgid "File Type"
+msgstr "Fayl turi"
+
+#: kcmfontinst/FontFilter.cpp:116
+#, kde-format
+msgid "File Name"
+msgstr "Fayl nomi"
+
+#: kcmfontinst/FontFilter.cpp:118
+#, kde-format
+msgid "File Location"
+msgstr "Fayl joylaşuvi"
+
+#: kcmfontinst/FontFilter.cpp:120
+#, kde-format
+msgid "Writing System"
+msgstr "Yozuv tizimi"
+
+#: kcmfontinst/FontFilter.cpp:131
+#, kde-format
+msgid "Set Criteria"
+msgstr "Mezonlarni belgilaş"
+
+#: kcmfontinst/FontFilter.cpp:190
+#, kde-format
+msgid "Symbol/Other"
+msgstr "Belgi/Boşqa"
+
+#: kcmfontinst/FontFilter.cpp:268 kcmfontinst/FontFilter.cpp:336
+#, kde-format
+msgid "Filter by %1…"
+msgstr "%1 böyiça filtrlaş…"
+
+#: kcmfontinst/FontList.cpp:548
+#, kde-format
+msgid "Font"
+msgstr "Şrift"
+
+#: kcmfontinst/FontList.cpp:550
+#, kde-format
+msgid "Status"
+msgstr "Holati"
+
+#: kcmfontinst/FontList.cpp:564
+#, kde-format
+msgid ""
+"This column shows the status of the font family, and of the individual font st"
+"yles."
+msgstr ""
+"Bu ustun şrift oilasining va alohida şrift uslublarining holatini körsatadi."
+
+#: kcmfontinst/FontList.cpp:671
+#, kde-format
+msgid ""
+"<p>This list shows your installed fonts. The fonts are grouped by family, and "
+"the number in square brackets represents the number of styles in which the fam"
+"ily is available. e.g.</p><ul><li>Times [4]<ul><li>Regular</li><li>Bold</li><l"
+"i>Bold Italic</li><li>Italic</li></ul></li></ul>"
+msgstr ""
+"<p>Bu röyxat örnatilgan şriftlaringizni körsatadi. Şriftlar oilasi böyiça guru"
+"hlangan va kvadrat qavslar içidagi raqam uşbu oila mavjud bölgan uslublar soni"
+"ni bildiradi. Masalan:</p><ul><li>Times [4]<ul><li>Oddiy (Regular)</li><li>Qal"
+"in (Bold)</li><li>Qalin kursiv (Bold Italic)</li><li>Kursiv (Italic)</li></ul>"
+"</li></ul>"
+
+#: kcmfontinst/FontList.cpp:950 kcmfontinst/FontList.cpp:974
+#, kde-format
+msgid "…plus %1 more"
+msgstr "…yana %1 ta"
+
+#: kcmfontinst/FontList.cpp:1001
+#, kde-format
+msgid "%1 [%2]"
+msgstr "%1 [%2]"
+
+#: kcmfontinst/FontList.cpp:1300
+#, kde-format
+msgid "Delete"
+msgstr "Öçiriş"
+
+#: kcmfontinst/FontList.cpp:1302 kcmfontinst/GroupList.cpp:790
+#: kcmfontinst/KCmFontInst.cpp:1112 kcmfontinst/KCmFontInst.cpp:1132
+#, kde-format
+msgid "Enable"
+msgstr "Yoqiş"
+
+#: kcmfontinst/FontList.cpp:1303 kcmfontinst/GroupList.cpp:791
+#: kcmfontinst/KCmFontInst.cpp:1113 kcmfontinst/KCmFontInst.cpp:1132
+#, kde-format
+msgid "Disable"
+msgstr "Öçiriş (nofaol qiliş)"
+
+#: kcmfontinst/FontList.cpp:1308 kcmfontinst/GroupList.cpp:797
+#, kde-format
+msgid "Print…"
+msgstr "Çop etiş…"
+
+#: kcmfontinst/FontList.cpp:1312
+#, kde-format
+msgid "Reload"
+msgstr "Qayta yuklaş"
+
+#: kcmfontinst/FontList.cpp:1690
+#, kde-format
+msgid "Open all %1 fonts in font viewer?"
+msgstr "Barça %1 ta şriftni şriftlarni köriş dasturida oçmoqçimisiz?"
+
+#: kcmfontinst/GroupList.cpp:62
+#, kde-format
+msgid "All Fonts"
+msgstr "Barça şriftlar"
+
+#: kcmfontinst/GroupList.cpp:65
+#, kde-format
+msgid "Personal Fonts"
+msgstr "Şaxsiy şriftlar"
+
+#: kcmfontinst/GroupList.cpp:68
+#, kde-format
+msgid "System Fonts"
+msgstr "Tizim şriftlari"
+
+#: kcmfontinst/GroupList.cpp:71
+#, kde-format
+msgid "Unclassified"
+msgstr "Tasniflanmagan"
+
+#: kcmfontinst/GroupList.cpp:353
+#, kde-format
+msgid "Group"
+msgstr "Guruh"
+
+#: kcmfontinst/GroupList.cpp:538
+#, kde-format
+msgid ""
+"<p>Do you really want to remove '<b>%1</b>'?</p><p><i>This will only remove th"
+"e group, and not the actual fonts.</i></p>"
+msgstr ""
+"<p>Haqiqatan ham '<b>%1</b>' guruhini olib taşlamoqçimisiz?</p><p><i>Bu faqat "
+"guruhni olib taşlaydi, şriftlarning özini emas.</i></p>"
+
+#: kcmfontinst/GroupList.cpp:542
+#, kde-format
+msgid "Remove Group"
+msgstr "Guruhni olib taşlaş"
+
+#: kcmfontinst/GroupList.cpp:543 kcmfontinst/GroupList.cpp:788
+#, kde-format
+msgid "Remove"
+msgstr "Olib taşlaş"
+
+#: kcmfontinst/GroupList.cpp:543
+#, kde-format
+msgid "Remove group"
+msgstr "Guruhni olib taşlaş"
+
+#: kcmfontinst/GroupList.cpp:589
+#, kde-format
+msgid ""
+"<h3>Font Groups</h3><p>This list displays the font groups available on your sy"
+"stem. There are 2 main types of font groups:<ul><li><b>Standard</b> are specia"
+"l groups used by the font manager.<ul>%1</ul></li><li><b>Custom</b> are groups"
+" created by you. To add a font family to one of these groups simply drag it fr"
+"om the list of fonts, and drop onto the desired group. To remove a family from"
+" the group, drag the font onto the \"All Fonts\" group.</li></ul></p>"
+msgstr ""
+"<h3>Şrift guruhlari</h3><p>Uşbu röyxat tizimingizda mavjud bölgan şrift guruhl"
+"arini körsatadi. Şrift guruhlarining 2 ta asosiy turi mavjud:<ul><li><b>Standa"
+"rt</b> — şrift boşqaruvçisi tomonidan foydalaniladigan maxsus guruhlar.<ul>%1<"
+"/ul></li><li><b>Maxsus</b> — siz yaratgan guruhlar. Şrift oilasini uşbu guruhl"
+"ardan biriga qöşiş uçun uni şriftlar röyxatidan tortib, kerakli guruh ustiga t"
+"aşlang. Oilani guruhdan olib taşlaş uçun şriftni \"Barça şriftlar\" guruhiga t"
+"ortib ötkazing.</li></ul></p>"
+
+#: kcmfontinst/GroupList.cpp:597
+#, kde-format
+msgid ""
+"<li><i>All Fonts</i> contains all the fonts installed on your system.</li><li>"
+"<i>Unclassified</i> contains all fonts that have not yet been placed within a "
+"\"Custom\" group.</li>"
+msgstr ""
+"<li><i>Barça şriftlar</i> tizimingizda örnatilgan barça şriftlarni öz içiga ol"
+"adi.</li><li><i>Tasniflanmagan</i> hali \"Maxsus\" guruhga joylaştirilmagan ba"
+"rça şriftlarni öz içiga oladi.</li>"
+
+#: kcmfontinst/GroupList.cpp:600
+#, kde-format
+msgid ""
+"<li><i>All Fonts</i> contains all the fonts installed on your system - both  "
+"\"System\" and \"Personal\".</li><li><i>System</i> contains all fonts that are"
+" installed system-wide (i.e. available to all users).</li><li><i>Personal</i> "
+"contains your personal fonts.</li><li><i>Unclassified</i> contains all fonts t"
+"hat have not yet been placed within a \"Custom\" group.</li>"
+msgstr ""
+"<li><i>Barça şriftlar</i> tizimingizga örnatilgan barça şriftlarni — ham \"Tiz"
+"im\", ham \"Şaxsiy\" şriftlarni öz içiga oladi.</li><li><i>Tizim</i> butun tiz"
+"im böylab örnatilgan (yaʼni barça foydalanuvçilar uçun mavjud) barça şriftlarn"
+"i öz içiga oladi.</li><li><i>Şaxsiy</i> sizning şaxsiy şriftlaringizni öz içig"
+"a oladi.</li><li><i>Tasniflanmagan</i> hali \"Maxsus\" guruhiga joylaştirilmag"
+"an barça şriftlarni öz içiga oladi.</li>"
+
+#: kcmfontinst/GroupList.cpp:702
+#, kde-format
+msgid "<qt>A group named <b>'%1'</b> already exists.</qt>"
+msgstr "<qt><b>'%1'</b> nomli guruh allaqaçon mavjud.</qt>"
+
+#: kcmfontinst/GroupList.cpp:793
+#, kde-format
+msgid "Rename…"
+msgstr "Nomini özgartiriş…"
+
+#: kcmfontinst/GroupList.cpp:802
+#, kde-format
+msgid "Export…"
+msgstr "Eksport qiliş…"
+
+#: kcmfontinst/GroupList.cpp:896
+#, kde-format
+msgid "Add to \"%1\"."
+msgstr "\"%1\" guruhiga qöşiş."
+
+#: kcmfontinst/GroupList.cpp:898
+#, kde-format
+msgid "Remove from current group."
+msgstr "Joriy guruhdan olib taşlaş."
+
+#: kcmfontinst/GroupList.cpp:900
+#, kde-format
+msgid "Move to personal folder."
+msgstr "Şaxsiy jildga köçiriş."
+
+#: kcmfontinst/GroupList.cpp:902
+#, kde-format
+msgid "Move to system folder."
+msgstr "Tizim jildiga köçiriş."
+
+#: kcmfontinst/JobRunner.cpp:139
+#, kde-format
+msgid "Skip"
+msgstr "Ötkazib yuboriş"
+
+#: kcmfontinst/JobRunner.cpp:142
+#, kde-format
+msgid "AutoSkip"
+msgstr "Avtomatik ötkazib yuboriş"
+
+#: kcmfontinst/JobRunner.cpp:187
+#, kde-format
+msgid "<h3>Cancel?</h3><p>Are you sure you wish to cancel?</p>"
+msgstr "<h3>Bekor qilinsinmi?</h3><p>Haqiqatan ham bekor qilmoqçimisiz?</p>"
+
+#: kcmfontinst/JobRunner.cpp:199
+#, kde-format
+msgid ""
+"<h3>Finished</h3><p>Please note that any open applications will need to be res"
+"tarted in order for any changes to be noticed.</p>"
+msgstr ""
+"<h3>Yakunlandi</h3><p>Özgartirişlar kuçga kirişi uçun barça oçiq ilovalarni qa"
+"yta işga tuşiriş kerakligiga eʼtibor bering.</p>"
+
+#: kcmfontinst/JobRunner.cpp:207
+#, kde-format
+msgid "Do not show this message again"
+msgstr "Bu xabar qayta körsatilmasin"
+
+#: kcmfontinst/JobRunner.cpp:315
+#, kde-format
+msgid "Installing"
+msgstr "Örnatilmoqda"
+
+#: kcmfontinst/JobRunner.cpp:318
+#, kde-format
+msgid "Uninstalling"
+msgstr "Öçirilmoqda"
+
+#: kcmfontinst/JobRunner.cpp:321 kcmfontinst/JobRunner.cpp:417
+#, kde-format
+msgid "Enabling"
+msgstr "Yoqilmoqda"
+
+#: kcmfontinst/JobRunner.cpp:324 kcmfontinst/JobRunner.cpp:421
+#, kde-format
+msgid "Moving"
+msgstr "Köçirilmoqda"
+
+#: kcmfontinst/JobRunner.cpp:327
+#, kde-format
+msgid "Updating"
+msgstr "Yangilanmoqda"
+
+#: kcmfontinst/JobRunner.cpp:331
+#, kde-format
+msgid "Removing"
+msgstr "Olib taşlanmoqda"
+
+#: kcmfontinst/JobRunner.cpp:335
+#, kde-format
+msgid "Disabling"
+msgstr "Nofaol qilinmoqda"
+
+#: kcmfontinst/JobRunner.cpp:372
+#, kde-format
+msgid "Updating font configuration. Please wait…"
+msgstr "Şrift konfiguratsiyasi yangilanmoqda. Iltimos, kuting…"
+
+#: kcmfontinst/JobRunner.cpp:444
+#, kde-format
+msgid "Unable to start backend."
+msgstr "Orqa fon xizmatini (backend) işga tuşirib bölmadi."
+
+#: kcmfontinst/JobRunner.cpp:453
+#, kde-format
+msgid "Backend died, but has been restarted. Please try again."
+msgstr ""
+"Orqa fon xizmati töxtab qoldi, lekin qayta işga tuşirildi. Iltimos, qayta urin"
+"ib köring."
+
+#: kcmfontinst/JobRunner.cpp:618 kcmfontinst/JobRunner.cpp:625
+#, kde-format
+msgid "<h3>Error</h3>"
+msgstr "<h3>Xato</h3>"
+
+#: kcmfontinst/JobRunner.cpp:693
+#, kde-format
+msgid "Failed to download <i>%1</i>"
+msgstr "<i>%1</i> faylini yuklab olib bölmadi"
+
+#: kcmfontinst/JobRunner.cpp:695
+#, kde-format
+msgid "System backend died. Please try again.<br><i>%1</i>"
+msgstr ""
+"Tizim orqa fon xizmati töxtab qoldi. Iltimos, qayta urinib köring.<br><i>%1</i"
+">"
+
+#: kcmfontinst/JobRunner.cpp:697
+#, kde-format
+msgid ""
+"<i>%1</i> is a bitmap font, and these have been disabled on your system."
+msgstr ""
+"<i>%1</i> rastrli şrift bölganligi sababli, bunday şriftlar tizimingizda öçiri"
+"b qöyilgan."
+
+#: kcmfontinst/JobRunner.cpp:699
+#, kde-format
+msgid ""
+"<i>%1</i> contains the font <b>%2</b>, which is already installed on your syst"
+"em."
+msgstr ""
+"<i>%1</i> tizimingizda allaqaçon örnatilgan <b>%2</b> şriftini öz içiga oladi."
+
+#: kcmfontinst/JobRunner.cpp:701
+#, kde-format
+msgid "<i>%1</i> is not a font."
+msgstr "<i>%1</i> şrift emas."
+
+#: kcmfontinst/JobRunner.cpp:703
+#, kde-format
+msgid "Could not remove all files associated with <i>%1</i>"
+msgstr "<i>%1</i> bilan boğliq barça fayllarni olib taşlab bölmadi"
+
+#: kcmfontinst/JobRunner.cpp:705
+#, kde-format
+msgid "Failed to start the system daemon.<br><i>%1</i>"
+msgstr "Tizim xizmatini işga tuşirib bölmadi.<br><i>%1</i>"
+
+#: kcmfontinst/JobRunner.cpp:708 kio/KioFonts.cpp:719
+#, kde-format
+msgid "<i>%1</i> already exists."
+msgstr "<i>%1</i> allaqaçon mavjud."
+
+#: kcmfontinst/JobRunner.cpp:711
+#, kde-format
+msgid "<i>%1</i> does not exist."
+msgstr "<i>%1</i> mavjud emas."
+
+#: kcmfontinst/JobRunner.cpp:713
+#, kde-format
+msgid "Permission denied.<br><i>%1</i>"
+msgstr "Ruxsat berilmadi.<br><i>%1</i>"
+
+#: kcmfontinst/JobRunner.cpp:715
+#, kde-format
+msgid "Unsupported action.<br><i>%1</i>"
+msgstr "Qöllab-quvvatlanmaydigan amal.<br><i>%1</i>"
+
+#: kcmfontinst/JobRunner.cpp:717
+#, kde-format
+msgid "Authentication failed.<br><i>%1</i>"
+msgstr "Autentifikatsiya xatosi.<br><i>%1</i>"
+
+#: kcmfontinst/JobRunner.cpp:719
+#, kde-format
+msgid "Unexpected error while processing: <i>%1</i>"
+msgstr "Qayta işlaş vaqtida kutilmagan xatolik: <i>%1</i>"
+
+#: kcmfontinst/KCmFontInst.cpp:211
+#, kde-format
+msgid "Create New Group…"
+msgstr "Yangi guruh yaratiş…"
+
+#: kcmfontinst/KCmFontInst.cpp:214
+#, kde-format
+msgid "Remove Group…"
+msgstr "Guruhni olib taşlaş…"
+
+#: kcmfontinst/KCmFontInst.cpp:217
+#, kde-format
+msgid "Enable Fonts in Group…"
+msgstr "Guruhdagi şriftlarni yoqiş…"
+
+#: kcmfontinst/KCmFontInst.cpp:220
+#, kde-format
+msgid "Disable Fonts in Group…"
+msgstr "Guruhdagi şriftlarni öçiriş (nofaol qiliş)…"
+
+#: kcmfontinst/KCmFontInst.cpp:241
+#, kde-format
+msgid "This displays a preview of the selected font."
+msgstr "Bu yerda tanlangan şriftning namunasi körsatiladi."
+
+#: kcmfontinst/KCmFontInst.cpp:258
+#, kde-format
+msgid "Find Duplicates…"
+msgstr "Takroriylarini topiş…"
+
+#: kcmfontinst/KCmFontInst.cpp:258
+#, kde-format
+msgid "Scan for Duplicate Fonts…"
+msgstr "Takroriy şriftlarni qidiriş…"
+
+#: kcmfontinst/KCmFontInst.cpp:260
+#, kde-format
+msgid "Install from File…"
+msgstr "Fayldan örnatiş…"
+
+#: kcmfontinst/KCmFontInst.cpp:260
+#, kde-format
+msgid "Install fonts from a local file"
+msgstr "Mahalliy fayldan şriftlarni örnatiş"
+
+#: kcmfontinst/KCmFontInst.cpp:261
+#, kde-format
+msgid "Get New Fonts…"
+msgstr "Yangi şriftlarni oliş…"
+
+#: kcmfontinst/KCmFontInst.cpp:262
+#, kde-format
+msgid "Download new fonts"
+msgstr "Yangi şriftlarni yuklab oliş"
+
+#: kcmfontinst/KCmFontInst.cpp:264
+#, kde-format
+msgid "Delete Selected Fonts…"
+msgstr "Tanlangan şriftlarni öçiriş…"
+
+#: kcmfontinst/KCmFontInst.cpp:329
+#, kde-format
+msgid "Change Preview Text…"
+msgstr "Namuna matnini özgartiriş…"
+
+#: kcmfontinst/KCmFontInst.cpp:428
+#, kde-format
+msgid "Add Fonts"
+msgstr "Şriftlarni qöşiş"
+
+#: kcmfontinst/KCmFontInst.cpp:552
+#, kde-format
+msgid "Failed to save list of fonts to print."
+msgstr "Çop etiş uçun şriftlar röyxatini saqlab bölmadi."
+
+#: kcmfontinst/KCmFontInst.cpp:573
+#, kde-format
+msgid "Failed to start font printer."
+msgstr "Şrift çop etiş vositasini işga tuşirib bölmadi."
+
+#: kcmfontinst/KCmFontInst.cpp:580
+#, kde-format
+msgid ""
+"There are no printable fonts.\n"
+"You can only print non-bitmap and enabled fonts."
+msgstr ""
+"Çop etiladigan şriftlar yöq.\n"
+"Siz faqat rastrli bölmagan va yoqilgan şriftlarni çop etişingiz mumkin."
+
+#: kcmfontinst/KCmFontInst.cpp:582
+#, kde-format
+msgid "Cannot Print"
+msgstr "Çop etib bölmadi"
+
+#: kcmfontinst/KCmFontInst.cpp:597
+#, kde-format
+msgid "You did not select anything to delete."
+msgstr "Öçiriş uçun heç narsa tanlamadingiz."
+
+#: kcmfontinst/KCmFontInst.cpp:597
+#, kde-format
+msgid "Nothing to Delete"
+msgstr "Öçiriş uçun heç narsa yöq"
+
+#: kcmfontinst/KCmFontInst.cpp:612
+#, kde-format
+msgid "<p>Do you really want to delete</p><p>'<b>%1</b>'?</p>"
+msgstr "<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini öçirmoqçimisiz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:615
+#, kde-format
+msgid "Delete Font"
+msgstr "Şriftni öçiriş"
+
+#: kcmfontinst/KCmFontInst.cpp:622
+#, kde-format
+msgid "Do you really want to delete this font?"
+msgid_plural "Do you really want to delete these %1 fonts?"
+msgstr[0] "Rostdan ham uşbu şriftni öçirmoqçimisiz?"
+msgstr[1] "Rostdan ham uşbu %1 ta şriftni öçirmoqçimisiz?"
+
+#: kcmfontinst/KCmFontInst.cpp:624
+#, kde-format
+msgid "Delete Fonts"
+msgstr "Şriftlarni öçiriş"
+
+#: kcmfontinst/KCmFontInst.cpp:629
+#, kde-format
+msgid "Deleting font(s)…"
+msgstr "Şriftlar öçirilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:644
+#, kde-format
+msgid "You did not select anything to move."
+msgstr "Köçiriş uçun heç narsa tanlamadingiz."
+
+#: kcmfontinst/KCmFontInst.cpp:644
+#, kde-format
+msgid "Nothing to Move"
+msgstr "Köçiriş uçun heç narsa yöq"
+
+#: kcmfontinst/KCmFontInst.cpp:654
+#, kde-format
+msgid ""
+"<p>Do you really want to move</p><p>'<b>%1</b>'</p><p>from <i>%2</i> to <i>%3<"
+"/i>?</p>"
+msgstr ""
+"<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini</p><p><i>%2</i> jildidan <i>%3</i>"
+" jildiga köçirmoqçimisiz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:659
+#, kde-format
+msgid "Move Font"
+msgstr "Şriftni köçiriş"
+
+#: kcmfontinst/KCmFontInst.cpp:660 kcmfontinst/KCmFontInst.cpp:672
+#, kde-format
+msgid "Move"
+msgstr "Köçiriş"
+
+#: kcmfontinst/KCmFontInst.cpp:665
+#, kde-format
+msgid ""
+"<p>Do you really want to move this font from <i>%2</i> to <i>%3</i>?</p>"
+msgid_plural ""
+"<p>Do you really want to move these %1 fonts from <i>%2</i> to <i>%3</i>?</p>"
+msgstr[0] ""
+"<p>Rostdan ham uşbu şriftni <i>%2</i> dan <i>%3</i> ga köçirmoqçimisiz?</p>"
+msgstr[1] ""
+"<p>Rostdan ham uşbu %1 ta şriftni <i>%2</i> dan <i>%3</i> ga köçirmoqçimisiz?<"
+"/p>"
+
+#: kcmfontinst/KCmFontInst.cpp:671
+#, kde-format
+msgid "Move Fonts"
+msgstr "Şriftlarni köçiriş"
+
+#: kcmfontinst/KCmFontInst.cpp:676
+#, kde-format
+msgid "Moving font(s)…"
+msgstr "Şriftlar köçirilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:690
+#, kde-format
+msgid "Export Group"
+msgstr "Guruhni eksport qiliş"
+
+#: kcmfontinst/KCmFontInst.cpp:716
+#, kde-format
+msgid "No files?"
+msgstr "Fayllar yöqmi?"
+
+#: kcmfontinst/KCmFontInst.cpp:719
+#, kde-format
+msgid "Failed to open %1 for writing"
+msgstr "Yoziş uçun %1 faylini oçib bölmadi"
+
+#: kcmfontinst/KCmFontInst.cpp:739
+#, kde-format
+msgid "Create New Group"
+msgstr "Yangi guruh yaratiş"
+
+#: kcmfontinst/KCmFontInst.cpp:739
+#, kde-format
+msgid "Name of new group:"
+msgstr "Yangi guruh nomi:"
+
+#: kcmfontinst/KCmFontInst.cpp:739
+#, kde-format
+msgid "New Group"
+msgstr "Yangi guruh"
+
+#: kcmfontinst/KCmFontInst.cpp:767
+#, kde-format
+msgid "Preview Text"
+msgstr "Namuna matni"
+
+#: kcmfontinst/KCmFontInst.cpp:767
+#, kde-format
+msgid "Please enter new text:"
+msgstr "Iltimos, yangi matnni kiriting:"
+
+#: kcmfontinst/KCmFontInst.cpp:819
+#, kde-format
+msgid "Scanning font list…"
+msgstr "Şriftlar röyxati tekşirilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:878
+#, kde-format
+msgid "No fonts"
+msgstr "Şriftlar yöq"
+
+#: kcmfontinst/KCmFontInst.cpp:883
+#, kde-format
+msgid "1 Font"
+msgid_plural "%1 Fonts"
+msgstr[0] "1 ta şrift"
+msgstr[1] "%1 ta şrift"
+
+#: kcmfontinst/KCmFontInst.cpp:892
+#, kde-format
+msgid ""
+"<table><tr><td align=\"right\">Enabled:</td><td>%1</td></tr><tr><td align=\"ri"
+"ght\">Disabled:</td><td>%2</td></tr><tr><td align=\"right\">Partially enabled:"
+"</td><td>%3</td></tr><tr><td align=\"right\">Total:</td><td>%4</td></tr></tabl"
+"e>"
+msgstr ""
+"<table><tr><td align=\"right\">Yoqilgan:</td><td>%1</td></tr><tr><td align=\"r"
+"ight\">Öçirilgan:</td><td>%2</td></tr><tr><td align=\"right\">Qisman yoqilgan:"
+"</td><td>%3</td></tr><tr><td align=\"right\">Jami:</td><td>%4</td></tr></table"
+">"
+
+#: kcmfontinst/KCmFontInst.cpp:902
+#, kde-format
+msgid ""
+"<table><tr><td align=\"right\">Enabled:</td><td>%1</td></tr><tr><td align=\"ri"
+"ght\">Disabled:</td><td>%2</td></tr><tr><td align=\"right\">Total:</td><td>%3<"
+"/td></tr></table>"
+msgstr ""
+"<table><tr><td align=\"right\">Yoqilgan:</td><td>%1</td></tr><tr><td align=\"r"
+"ight\">Öçirilgan:</td><td>%2</td></tr><tr><td align=\"right\">Jami:</td><td>%3"
+"</td></tr></table>"
+
+#: kcmfontinst/KCmFontInst.cpp:946
+#, kde-format
+msgid ""
+"Do you wish to install the font(s) for personal use (only available to you), o"
+"r system-wide (available to all users)?"
+msgstr ""
+"Şrift(lar)ni şaxsiy foydalaniş uçun (faqat sizga mavjud) yoki butun tizim böyl"
+"ab (barça foydalanuvçilarga mavjud) örnatmoqçimisiz?"
+
+#: kcmfontinst/KCmFontInst.cpp:949
+#, kde-format
+msgid "Where to Install"
+msgstr "Qayerga örnatilsin?"
+
+#: kcmfontinst/KCmFontInst.cpp:979
+#, kde-format
+msgid "Looking for any associated files…"
+msgstr "Boğliq fayllar qidirilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:983
+#, kde-format
+msgid "Scanning Files…"
+msgstr "Fayllar tekşirilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:984
+#, kde-format
+msgid "Looking for additional files to install…"
+msgstr "Örnatiş uçun qöşimça fayllar qidirilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:999
+#, kde-format
+msgid "Looking for files associated with %1"
+msgstr "%1 bilan boğliq fayllar qidirilmoqda"
+
+#: kcmfontinst/KCmFontInst.cpp:1027
+#, kde-format
+msgid "Installing font(s)…"
+msgstr "Şriftlar örnatilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:1092
+#, kde-format
+msgid "You did not select anything to enable."
+msgstr "Yoqiş uçun heç narsa tanlamadingiz."
+
+#: kcmfontinst/KCmFontInst.cpp:1092
+#, kde-format
+msgid "You did not select anything to disable."
+msgstr "Öçiriş uçun heç narsa tanlamadingiz."
+
+#: kcmfontinst/KCmFontInst.cpp:1093
+#, kde-format
+msgid "Nothing to Enable"
+msgstr "Yoqiş uçun heç narsa yöq"
+
+#: kcmfontinst/KCmFontInst.cpp:1093
+#, kde-format
+msgid "Nothing to Disable"
+msgstr "Öçiriş uçun heç narsa yöq"
+
+#: kcmfontinst/KCmFontInst.cpp:1107
+#, kde-format
+msgid "<p>Do you really want to enable</p><p>'<b>%1</b>'?</p>"
+msgstr "<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini yoqmoqçimisiz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:1108
+#, kde-format
+msgid "<p>Do you really want to disable</p><p>'<b>%1</b>'?</p>"
+msgstr "<p>Haqiqatan ham</p><p>'<b>%1</b>' şriftini öçirmoqçimisiz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:1109
+#, kde-format
+msgid ""
+"<p>Do you really want to enable</p><p>'<b>%1</b>', contained within group '<b>"
+"%2</b>'?</p>"
+msgstr ""
+"<p>Haqiqatan ham '<b>%2</b>' guruhidagi</p><p>'<b>%1</b>' şriftini yoqmoqçimis"
+"iz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:1110
+#, kde-format
+msgid ""
+"<p>Do you really want to disable</p><p>'<b>%1</b>', contained within group '<b"
+">%2</b>'?</p>"
+msgstr ""
+"<p>Haqiqatan ham '<b>%2</b>' guruhidagi</p><p>'<b>%1</b>' şriftini öçirmoqçimi"
+"siz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:1111 kcmfontinst/KCmFontInst.cpp:1112
+#, kde-format
+msgid "Enable Font"
+msgstr "Şriftni yoqiş"
+
+#: kcmfontinst/KCmFontInst.cpp:1111 kcmfontinst/KCmFontInst.cpp:1113
+#, kde-format
+msgid "Disable Font"
+msgstr "Şriftni nofaol qiliş"
+
+#: kcmfontinst/KCmFontInst.cpp:1119
+#, kde-format
+msgid "Do you really want to enable this font?"
+msgid_plural "Do you really want to enable these %1 fonts?"
+msgstr[0] "Rostdan ham uşbu şriftni yoqmoqçimisiz?"
+msgstr[1] "Rostdan ham uşbu %1 ta şriftni yoqmoqçimisiz?"
+
+#: kcmfontinst/KCmFontInst.cpp:1120
+#, kde-format
+msgid "Do you really want to disable this font?"
+msgid_plural "Do you really want to disable these %1 fonts?"
+msgstr[0] "Rostdan ham uşbu şriftni öçirmoqçimisiz?"
+msgstr[1] "Rostdan ham uşbu %1 ta şriftni öçirmoqçimisiz?"
+
+#: kcmfontinst/KCmFontInst.cpp:1122
+#, kde-format
+msgid ""
+"<p>Do you really want to enable this font contained within group '<b>%2</b>'?<"
+"/p>"
+msgid_plural ""
+"<p>Do you really want to enable these %1 fonts contained within group '<b>%2</"
+"b>'?</p>"
+msgstr[0] ""
+"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu şriftni yoqmoqçimisiz?</p>"
+msgstr[1] ""
+"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu %1 ta şriftni yoqmoqçimisiz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:1126
+#, kde-format
+msgid ""
+"<p>Do you really want to disable this font contained within group '<b>%2</b>'?"
+"</p>"
+msgid_plural ""
+"<p>Do you really want to disable these %1 fonts contained within group '<b>%2<"
+"/b>'?</p>"
+msgstr[0] ""
+"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu şriftni öçirmoqçimisiz?</p>"
+msgstr[1] ""
+"<p>Rostdan ham '<b>%2</b>' guruhidagi uşbu %1 ta şriftni öçirmoqçimisiz?</p>"
+
+#: kcmfontinst/KCmFontInst.cpp:1130 kcmfontinst/KCmFontInst.cpp:1132
+#, kde-format
+msgid "Enable Fonts"
+msgstr "Şriftlarni yoqiş"
+
+#: kcmfontinst/KCmFontInst.cpp:1130 kcmfontinst/KCmFontInst.cpp:1132
+#, kde-format
+msgid "Disable Fonts"
+msgstr "Şriftlarni nofaol qiliş"
+
+#: kcmfontinst/KCmFontInst.cpp:1139
+#, kde-format
+msgid "Enabling font(s)…"
+msgstr "Şriftlar yoqilmoqda…"
+
+#: kcmfontinst/KCmFontInst.cpp:1141
+#, kde-format
+msgid "Disabling font(s)…"
+msgstr "Şriftlar nofaol qilinmoqda…"
+
+#: kcmfontinst/PrintDialog.cpp:21
+#, kde-format
+msgid "Print Font Samples"
+msgstr "Şrift namunalarini çop etiş"
+
+#: kcmfontinst/PrintDialog.cpp:37
+#, kde-format
+msgid "Select size to print font:"
+msgstr "Şriftni çop etiş uçun ölçamni tanlang:"
+
+#: kcmfontinst/PrintDialog.cpp:41
+#, kde-format
+msgid "Waterfall"
+msgstr "Şarşara (Waterfall)"
+
+#: kcmfontinst/PrintDialog.cpp:42
+#, kde-format
+msgid "12pt"
+msgstr "12 pt"
+
+#: kcmfontinst/PrintDialog.cpp:43
+#, kde-format
+msgid "18pt"
+msgstr "18 pt"
+
+#: kcmfontinst/PrintDialog.cpp:44
+#, kde-format
+msgid "24pt"
+msgstr "24 pt"
+
+#: kcmfontinst/PrintDialog.cpp:45
+#, kde-format
+msgid "36pt"
+msgstr "36 pt"
+
+#: kcmfontinst/PrintDialog.cpp:46
+#, kde-format
+msgid "48pt"
+msgstr "48 pt"
+
+#: kio/KioFonts.cpp:209
+#, kde-format
+msgid "Can only install fonts to either \"%1\" or \"%2\"."
+msgstr "Şriftlarni faqat \"%1\" yoki \"%2\" jildiga örnatiş mumkin."
+
+#: kio/KioFonts.cpp:212
+#, kde-format
+msgid ""
+"You cannot install a fonts package directly.\n"
+"Please extract %1, and install the components individually."
+msgstr ""
+"Şriftlar paketini töğridan-töğri örnatib bölmaydi.\n"
+"Iltimos, %1 faylini arxivdan çiqaring va komponentlarni alohida örnating."
+
+#: kio/KioFonts.cpp:434
+#, kde-format
+msgid "Cannot copy fonts"
+msgstr "Şriftlardan nusxa olib bölmadi"
+
+#: kio/KioFonts.cpp:439
+#, kde-format
+msgid "Cannot move fonts"
+msgstr "Şriftlarni köçirib bölmadi"
+
+#: kio/KioFonts.cpp:450
+#, kde-format
+msgid "Only fonts may be deleted."
+msgstr "Faqat şriftlarni öçiriş mumkin."
+
+#: kio/KioFonts.cpp:455
+#, kde-format
+msgid "Can only remove fonts from either \"%1\" or \"%2\"."
+msgstr "Şriftlarni faqat \"%1\" yoki \"%2\" jildidan olib taşlaş mumkin."
+
+#: kio/KioFonts.cpp:484
+#, kde-format
+msgid "Please specify \"%1\" or \"%2\"."
+msgstr "Iltimos, \"%1\" yoki \"%2\" ni körsating."
+
+#: kio/KioFonts.cpp:502
+#, kde-format
+msgid "No special methods supported."
+msgstr "Maxsus usullar qöllab-quvvatlanmaydi."
+
+#: kio/KioFonts.cpp:576
+#, kde-format
+msgid "Fonts"
+msgstr "Şriftlar"
+
+#: kio/KioFonts.cpp:705
+#, kde-format
+msgid "Failed to start the system daemon"
+msgstr "Tizim xizmatini işga tuşirib bölmadi"
+
+#: kio/KioFonts.cpp:707
+#, kde-format
+msgid "Backend died"
+msgstr "Orqa fon xizmati töxtab qoldi"
+
+#: kio/KioFonts.cpp:709
+#, kde-format
+msgid "%1 is a bitmap font, and these have been disabled on your system."
+msgstr ""
+"%1 rastrli şrift bölganligi sababli, bunday şriftlar tizimingizda öçirib qöyil"
+"gan."
+
+#: kio/KioFonts.cpp:712
+#, kde-format
+msgid ""
+"%1 contains the font <b>%2</b>, which is already installed on your system."
+msgstr ""
+"%1 tizimingizda allaqaçon örnatilgan <b>%2</b> şriftini öz içiga oladi."
+
+#: kio/KioFonts.cpp:714
+#, kde-format
+msgid "%1 is not a font."
+msgstr "%1 şrift emas."
+
+#: kio/KioFonts.cpp:716
+#, kde-format
+msgid "Could not remove all files associated with %1"
+msgstr "%1 bilan boğliq barça fayllarni olib taşlab bölmadi"
+
+#: lib/Fc.cpp:407 lib/KfiConstants.h:108
+#, kde-format
+msgid "Unknown"
+msgstr "Nomaʼlum"
+
+#: lib/FcEngine.cpp:889
+#, kde-format
+msgctxt "First letter of the alphabet (in upper then lower case)"
+msgid "Aa"
+msgstr "Aa"
+
+#: lib/FcEngine.cpp:892
+#, kde-format
+msgctxt ""
+"All letters of the alphabet (in upper/lower case pairs), followed by numbers"
+msgid "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZz0123456789"
+msgstr "AaBbCcDdEeFfGgHhIiJjKkLlMmNnOoPpQqRrSsTtUuVvWwXxYyZzÖöĞğŞşÇç0123456789"
+
+#: lib/FcEngine.cpp:1054
+#, kde-format
+msgid "No characters found."
+msgstr "Belgilar topilmadi."
+
+#: lib/FcEngine.cpp:1092
+#, kde-format
+msgctxt "A sentence that uses all of the letters of the alphabet"
+msgid "The quick brown fox jumps over the lazy dog"
+msgstr "Oq çoynakka oq qopqoq, kök çoynakka kök qopqoq"
+
+#: lib/FcEngine.cpp:1097
+#, kde-format
+msgctxt "All of the letters of the alphabet, uppercase"
+msgid "ABCDEFGHIJKLMNOPQRSTUVWXYZ"
+msgstr "ABCDEFGHIJKLMNOPQRSTUVWXYZÖĞŞÇʼ"
+
+#: lib/FcEngine.cpp:1102
+#, kde-format
+msgctxt "All of the letters of the alphabet, lowercase"
+msgid "abcdefghijklmnopqrstuvwxyz"
+msgstr "abcdefghijklmnopqrstuvwxyzöğşçʼ"
+
+#: lib/FcEngine.cpp:1107
+#, c++-format, kde-format
+msgctxt "Numbers and characters"
+msgid "0123456789.:,;(*!?'/\\\")£$€%^&-+@~#<>{}[]"
+msgstr "0123456789.:,;(*!?'/\")£$€%^&-+@~#<>{}[]"
+
+#: lib/FcEngine.cpp:1505
+#, kde-format
+msgid "ERROR: Could not determine font's name."
+msgstr "XATO: Şriftning nomini aniqlab bölmadi."
+
+#: lib/FcEngine.cpp:1508
+#, kde-format
+msgid "%2 [1 pixel]"
+msgid_plural "%2 [%1 pixels]"
+msgstr[0] "%2 [1 piksel]"
+msgstr[1] "%2 [%1 piksel]"
+
+#: lib/KfiConstants.h:22
+msgid "Personal"
+msgstr "Şaxsiy"
+
+#: lib/KfiConstants.h:23
+msgid "System"
+msgstr "Tizim"
+
+#: lib/KfiConstants.h:24
+msgid "All"
+msgstr "Hammasi"
+
+#: lib/KfiConstants.h:38
+msgid "Administrator"
+msgstr "Administrator"
+
+#: lib/KfiConstants.h:75
+msgid "Thin"
+msgstr "Yupqa"
+
+#: lib/KfiConstants.h:76
+msgid "Extra Light"
+msgstr "Juda yengil (Extra Light)"
+
+#: lib/KfiConstants.h:77
+msgid "Ultra Light"
+msgstr "Öta yengil (Ultra Light)"
+
+#: lib/KfiConstants.h:78
+msgid "Light"
+msgstr "Yengil (Light)"
+
+#: lib/KfiConstants.h:79
+msgid "Regular"
+msgstr "Odatiy (Regular)"
+
+#: lib/KfiConstants.h:80 lib/KfiConstants.h:98
+msgid "Normal"
+msgstr "Oddiy (Normal)"
+
+#: lib/KfiConstants.h:81
+msgid "Medium"
+msgstr "Örtaça (Medium)"
+
+#: lib/KfiConstants.h:82
+msgid "Demi Bold"
+msgstr "Yarim qalin (Demi Bold)"
+
+#: lib/KfiConstants.h:83
+msgid "Semi Bold"
+msgstr "Yarim qalin (Semi Bold)"
+
+#: lib/KfiConstants.h:84
+msgid "Bold"
+msgstr "Qalin (Bold)"
+
+#: lib/KfiConstants.h:85
+msgid "Extra Bold"
+msgstr "Juda qalin (Extra Bold)"
+
+#: lib/KfiConstants.h:86
+msgid "Ultra Bold"
+msgstr "Öta qalin (Ultra Bold)"
+
+#: lib/KfiConstants.h:87
+msgid "Black"
+msgstr "Öta qalin (Black)"
+
+#: lib/KfiConstants.h:88
+msgid "Heavy"
+msgstr "Oğir (Heavy)"
+
+#: lib/KfiConstants.h:90
+msgid "Roman"
+msgstr "Tik (Roman)"
+
+#: lib/KfiConstants.h:91
+msgid "Italic"
+msgstr "Kursiv (Italic)"
+
+#: lib/KfiConstants.h:92
+msgid "Oblique"
+msgstr "Qiya (Oblique)"
+
+#: lib/KfiConstants.h:94
+msgid "Ultra Condensed"
+msgstr "Öta ziç (Ultra Condensed)"
+
+#: lib/KfiConstants.h:95
+msgid "Extra Condensed"
+msgstr "Juda ziç (Extra Condensed)"
+
+#: lib/KfiConstants.h:96
+msgid "Condensed"
+msgstr "Ziç (Condensed)"
+
+#: lib/KfiConstants.h:97
+msgid "Semi Condensed"
+msgstr "Yarim ziç (Semi Condensed)"
+
+#: lib/KfiConstants.h:99
+msgid "Semi Expanded"
+msgstr "Yarim kengaytirilgan (Semi Expanded)"
+
+#: lib/KfiConstants.h:100
+msgid "Expanded"
+msgstr "Kengaytirilgan (Expanded)"
+
+#: lib/KfiConstants.h:101
+msgid "Extra Expanded"
+msgstr "Juda kengaytirilgan (Extra Expanded)"
+
+#: lib/KfiConstants.h:102
+msgid "Ultra Expanded"
+msgstr "Öta kengaytirilgan (Ultra Expanded)"
+
+#: lib/KfiConstants.h:104
+msgid "Monospaced"
+msgstr "Bir xil kenglikdagi (Monospaced)"
+
+#: lib/KfiConstants.h:105
+msgid "Charcell"
+msgstr "Katakçali (Charcell)"
+
+#: lib/KfiConstants.h:106
+msgid "Proportional"
+msgstr "Mutanosib (Proportional)"
+
+#: viewpart/CharTip.cpp:44
+#, kde-format
+msgid "Other, Control"
+msgstr "Boşqa, boşqaruv"
+
+#: viewpart/CharTip.cpp:46
+#, kde-format
+msgid "Other, Format"
+msgstr "Boşqa, formatlaş"
+
+#: viewpart/CharTip.cpp:48
+#, kde-format
+msgid "Other, Not Assigned"
+msgstr "Boşqa, tayinlanmagan"
+
+#: viewpart/CharTip.cpp:50
+#, kde-format
+msgid "Other, Private Use"
+msgstr "Boşqa, şaxsiy foydalaniş"
+
+#: viewpart/CharTip.cpp:52
+#, kde-format
+msgid "Other, Surrogate"
+msgstr "Boşqa, surrogat"
+
+#: viewpart/CharTip.cpp:54
+#, kde-format
+msgid "Letter, Lowercase"
+msgstr "Harf, kiçik harf"
+
+#: viewpart/CharTip.cpp:56
+#, kde-format
+msgid "Letter, Modifier"
+msgstr "Harf, modifikator"
+
+#: viewpart/CharTip.cpp:58
+#, kde-format
+msgid "Letter, Other"
+msgstr "Harf, boşqa"
+
+#: viewpart/CharTip.cpp:60
+#, kde-format
+msgid "Letter, Titlecase"
+msgstr "Harf, sarlavha harfi"
+
+#: viewpart/CharTip.cpp:62
+#, kde-format
+msgid "Letter, Uppercase"
+msgstr "Harf, katta harf"
+
+#: viewpart/CharTip.cpp:64
+#, kde-format
+msgid "Mark, Spacing Combining"
+msgstr "Belgi, oraliqli birikuvçi"
+
+#: viewpart/CharTip.cpp:66
+#, kde-format
+msgid "Mark, Enclosing"
+msgstr "Belgi, örab oluvçi"
+
+#: viewpart/CharTip.cpp:68
+#, kde-format
+msgid "Mark, Non-Spacing"
+msgstr "Belgi, oraliqsiz"
+
+#: viewpart/CharTip.cpp:70
+#, kde-format
+msgid "Number, Decimal Digit"
+msgstr "Son, önlik raqam"
+
+#: viewpart/CharTip.cpp:72
+#, kde-format
+msgid "Number, Letter"
+msgstr "Son, harfli"
+
+#: viewpart/CharTip.cpp:74
+#, kde-format
+msgid "Number, Other"
+msgstr "Son, boşqa"
+
+#: viewpart/CharTip.cpp:76
+#, kde-format
+msgid "Punctuation, Connector"
+msgstr "Tiniş belgisi, boğlovçi"
+
+#: viewpart/CharTip.cpp:78
+#, kde-format
+msgid "Punctuation, Dash"
+msgstr "Tiniş belgisi, tire"
+
+#: viewpart/CharTip.cpp:80
+#, kde-format
+msgid "Punctuation, Close"
+msgstr "Tiniş belgisi, yopuvçi"
+
+#: viewpart/CharTip.cpp:82
+#, kde-format
+msgid "Punctuation, Final Quote"
+msgstr "Tiniş belgisi, yopuvçi qöştirnoq"
+
+#: viewpart/CharTip.cpp:84
+#, kde-format
+msgid "Punctuation, Initial Quote"
+msgstr "Tiniş belgisi, oçuvçi qöştirnoq"
+
+#: viewpart/CharTip.cpp:86
+#, kde-format
+msgid "Punctuation, Other"
+msgstr "Tiniş belgisi, boşqa"
+
+#: viewpart/CharTip.cpp:88
+#, kde-format
+msgid "Punctuation, Open"
+msgstr "Tiniş belgisi, oçuvçi"
+
+#: viewpart/CharTip.cpp:90
+#, kde-format
+msgid "Symbol, Currency"
+msgstr "Belgi, valyuta"
+
+#: viewpart/CharTip.cpp:92
+#, kde-format
+msgid "Symbol, Modifier"
+msgstr "Belgi, modifikator"
+
+#: viewpart/CharTip.cpp:94
+#, kde-format
+msgid "Symbol, Math"
+msgstr "Belgi, matematik"
+
+#: viewpart/CharTip.cpp:96
+#, kde-format
+msgid "Symbol, Other"
+msgstr "Belgi, boşqa"
+
+#: viewpart/CharTip.cpp:98
+#, kde-format
+msgid "Separator, Line"
+msgstr "Ajratuvçi, satr"
+
+#: viewpart/CharTip.cpp:100
+#, kde-format
+msgid "Separator, Paragraph"
+msgstr "Ajratuvçi, xatboşi"
+
+#: viewpart/CharTip.cpp:102
+#, kde-format
+msgid "Separator, Space"
+msgstr "Ajratuvçi, böş joy"
+
+#: viewpart/CharTip.cpp:152
+#, kde-format
+msgid "Category"
+msgstr "Turkum"
+
+#: viewpart/CharTip.cpp:154
+#, kde-format
+msgid "UCS-4"
+msgstr "UCS-4"
+
+#: viewpart/CharTip.cpp:158
+#, kde-format
+msgid "UTF-16"
+msgstr "UTF-16"
+
+#: viewpart/CharTip.cpp:169
+#, kde-format
+msgid "UTF-8"
+msgstr "UTF-8"
+
+#: viewpart/CharTip.cpp:186
+#, kde-format
+msgid "XML Decimal Entity"
+msgstr "XML belgisi (önlik kod)"
+
+#: viewpart/FontViewPart.cpp:90
+#, kde-format
+msgid "Show Face:"
+msgstr "Köriniş:"
+
+#: viewpart/FontViewPart.cpp:93
+#, kde-format
+msgid "Install…"
+msgstr "Örnatiş…"
+
+#: viewpart/FontViewPart.cpp:114
+#, kde-format
+msgid "Change Text…"
+msgstr "Matnni özgartiriş…"
+
+#: viewpart/FontViewPart.cpp:337
+#, kde-format
+msgid "Could not read font."
+msgstr "Şriftni öqib bölmadi."
+
+#: viewpart/FontViewPart.cpp:395
+#, kde-format
+msgid "Preview String"
+msgstr "Namuna satri"
+
+#: viewpart/FontViewPart.cpp:395
+#, kde-format
+msgid "Please enter new string:"
+msgstr "Yangi satrni kiriting:"
+
+#. i18n: ectx: ToolBar (mainToolBar)
+#: viewpart/kfontviewpart.rc:4
+#, kde-format
+msgid "&Main Toolbar"
+msgstr "&Asosiy asboblar paneli"
+
+#: viewpart/PreviewSelectAction.cpp:15
+#, kde-format
+msgid "Preview Type"
+msgstr "Namuna turi"
+
+#: viewpart/PreviewSelectAction.cpp:33
+#, kde-format
+msgid "Standard Preview"
+msgstr "Standart namuna"
+
+#: viewpart/PreviewSelectAction.cpp:34
+#, kde-format
+msgid "All Characters"
+msgstr "Barça belgilar"
+
+#: viewpart/PreviewSelectAction.cpp:42
+#, kde-format
+msgid "Unicode Block: %1"
+msgstr "Yunikod bloki: %1"
+
+#: viewpart/PreviewSelectAction.cpp:46
+#, kde-format
+msgid "Unicode Script: %1"
+msgstr "Yunikod yozuvi: %1"
+
+#: viewpart/UnicodeBlocks.h:17
+msgid "Basic Latin"
+msgstr "Asosiy lotin"
+
+#: viewpart/UnicodeBlocks.h:18
+msgid "Latin-1 Supplement"
+msgstr "Lotin-1 qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:19
+msgid "Latin Extended-A"
+msgstr "Kengaytirilgan lotin-A"
+
+#: viewpart/UnicodeBlocks.h:20
+msgid "Latin Extended-B"
+msgstr "Kengaytirilgan lotin-B"
+
+#: viewpart/UnicodeBlocks.h:21
+msgid "IPA Extensions"
+msgstr "IPA kengaytmalari"
+
+#: viewpart/UnicodeBlocks.h:22
+msgid "Spacing Modifier Letters"
+msgstr "Oraliqli modifikator harflar"
+
+#: viewpart/UnicodeBlocks.h:23
+msgid "Combining Diacritical Marks"
+msgstr "Birikuvçi diakritik belgilar"
+
+#: viewpart/UnicodeBlocks.h:24
+msgid "Greek and Coptic"
+msgstr "Yunon va kopt"
+
+#: viewpart/UnicodeBlocks.h:25 viewpart/UnicodeScripts.h:29
+msgid "Cyrillic"
+msgstr "Kirill"
+
+#: viewpart/UnicodeBlocks.h:26
+msgid "Cyrillic Supplement"
+msgstr "Kirill qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:27 viewpart/UnicodeScripts.h:16
+msgid "Armenian"
+msgstr "Arman"
+
+#: viewpart/UnicodeBlocks.h:28 viewpart/UnicodeScripts.h:42
+msgid "Hebrew"
+msgstr "Ivrit"
+
+#: viewpart/UnicodeBlocks.h:29 viewpart/UnicodeScripts.h:15
+msgid "Arabic"
+msgstr "Arab"
+
+#: viewpart/UnicodeBlocks.h:30 viewpart/UnicodeScripts.h:69
+msgid "Syriac"
+msgstr "Suryoniy"
+
+#: viewpart/UnicodeBlocks.h:31
+msgid "Arabic Supplement"
+msgstr "Arab qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:32 viewpart/UnicodeScripts.h:75
+msgid "Thaana"
+msgstr "Taana"
+
+#: viewpart/UnicodeBlocks.h:33
+msgid "NKo"
+msgstr "Nko"
+
+#: viewpart/UnicodeBlocks.h:34 viewpart/UnicodeScripts.h:31
+msgid "Devanagari"
+msgstr "Devanagari"
+
+#: viewpart/UnicodeBlocks.h:35 viewpart/UnicodeScripts.h:18
+msgid "Bengali"
+msgstr "Bengal"
+
+#: viewpart/UnicodeBlocks.h:36 viewpart/UnicodeScripts.h:38
+msgid "Gurmukhi"
+msgstr "Gurmukhi"
+
+#: viewpart/UnicodeBlocks.h:37 viewpart/UnicodeScripts.h:37
+msgid "Gujarati"
+msgstr "Gujarot"
+
+#: viewpart/UnicodeBlocks.h:38 viewpart/UnicodeScripts.h:61
+msgid "Oriya"
+msgstr "Oriya"
+
+#: viewpart/UnicodeBlocks.h:39 viewpart/UnicodeScripts.h:73
+msgid "Tamil"
+msgstr "Tamil"
+
+#: viewpart/UnicodeBlocks.h:40 viewpart/UnicodeScripts.h:74
+msgid "Telugu"
+msgstr "Telugu"
+
+#: viewpart/UnicodeBlocks.h:41 viewpart/UnicodeScripts.h:45
+msgid "Kannada"
+msgstr "Kannada"
+
+#: viewpart/UnicodeBlocks.h:42 viewpart/UnicodeScripts.h:53
+msgid "Malayalam"
+msgstr "Malayalam"
+
+#: viewpart/UnicodeBlocks.h:43 viewpart/UnicodeScripts.h:67
+msgid "Sinhala"
+msgstr "Singal"
+
+#: viewpart/UnicodeBlocks.h:44 viewpart/UnicodeScripts.h:76
+msgid "Thai"
+msgstr "Tay"
+
+#: viewpart/UnicodeBlocks.h:45 viewpart/UnicodeScripts.h:49
+msgid "Lao"
+msgstr "Laos"
+
+#: viewpart/UnicodeBlocks.h:46 viewpart/UnicodeScripts.h:77
+msgid "Tibetan"
+msgstr "Tibet"
+
+#: viewpart/UnicodeBlocks.h:47 viewpart/UnicodeScripts.h:55
+msgid "Myanmar"
+msgstr "Myanma"
+
+#: viewpart/UnicodeBlocks.h:48 viewpart/UnicodeScripts.h:33
+msgid "Georgian"
+msgstr "Gruzin"
+
+#: viewpart/UnicodeBlocks.h:49
+msgid "Hangul Jamo"
+msgstr "Hangil Çamo"
+
+#: viewpart/UnicodeBlocks.h:50 viewpart/UnicodeScripts.h:32
+msgid "Ethiopic"
+msgstr "Efiopiya"
+
+#: viewpart/UnicodeBlocks.h:51
+msgid "Ethiopic Supplement"
+msgstr "Efiopiya qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:52 viewpart/UnicodeScripts.h:24
+msgid "Cherokee"
+msgstr "Çeroki"
+
+#: viewpart/UnicodeBlocks.h:53
+msgid "Unified Canadian Aboriginal Syllabics"
+msgstr "Birlaşgan Kanada aborigenlari böğin yozuvi"
+
+#: viewpart/UnicodeBlocks.h:54 viewpart/UnicodeScripts.h:58
+msgid "Ogham"
+msgstr "Ogam"
+
+#: viewpart/UnicodeBlocks.h:55 viewpart/UnicodeScripts.h:65
+msgid "Runic"
+msgstr "Runik"
+
+#: viewpart/UnicodeBlocks.h:56 viewpart/UnicodeScripts.h:70
+msgid "Tagalog"
+msgstr "Tagalog"
+
+#: viewpart/UnicodeBlocks.h:57 viewpart/UnicodeScripts.h:41
+msgid "Hanunoo"
+msgstr "Xanunoo"
+
+#: viewpart/UnicodeBlocks.h:58 viewpart/UnicodeScripts.h:22
+msgid "Buhid"
+msgstr "Buxid"
+
+#: viewpart/UnicodeBlocks.h:59 viewpart/UnicodeScripts.h:71
+msgid "Tagbanwa"
+msgstr "Tagbanva"
+
+#: viewpart/UnicodeBlocks.h:60 viewpart/UnicodeScripts.h:48
+msgid "Khmer"
+msgstr "Kxmer"
+
+#: viewpart/UnicodeBlocks.h:61 viewpart/UnicodeScripts.h:54
+msgid "Mongolian"
+msgstr "Möğul"
+
+#: viewpart/UnicodeBlocks.h:62 viewpart/UnicodeScripts.h:51
+msgid "Limbu"
+msgstr "Limbu"
+
+#: viewpart/UnicodeBlocks.h:63 viewpart/UnicodeScripts.h:72
+msgid "Tai Le"
+msgstr "Tay Le"
+
+#: viewpart/UnicodeBlocks.h:64 viewpart/UnicodeScripts.h:56
+msgid "New Tai Lue"
+msgstr "Yangi Tay Li"
+
+#: viewpart/UnicodeBlocks.h:65
+msgid "Khmer Symbols"
+msgstr "Kxmer belgilari"
+
+#: viewpart/UnicodeBlocks.h:66 viewpart/UnicodeScripts.h:21
+msgid "Buginese"
+msgstr "Bugiy"
+
+#: viewpart/UnicodeBlocks.h:67 viewpart/UnicodeScripts.h:17
+msgid "Balinese"
+msgstr "Baliy"
+
+#: viewpart/UnicodeBlocks.h:68
+msgid "Phonetic Extensions"
+msgstr "Fonetik kengaytmalar"
+
+#: viewpart/UnicodeBlocks.h:69
+msgid "Phonetic Extensions Supplement"
+msgstr "Fonetik kengaytmalar qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:70
+msgid "Combining Diacritical Marks Supplement"
+msgstr "Birikuvçi diakritik belgilar qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:71
+msgid "Latin Extended Additional"
+msgstr "Qöşimça kengaytirilgan lotin"
+
+#: viewpart/UnicodeBlocks.h:72
+msgid "Greek Extended"
+msgstr "Kengaytirilgan yunon"
+
+#: viewpart/UnicodeBlocks.h:73
+msgid "General Punctuation"
+msgstr "Umumiy tiniş belgilari"
+
+#: viewpart/UnicodeBlocks.h:74
+msgid "Superscripts and Subscripts"
+msgstr "Satr usti va satr osti belgilari"
+
+#: viewpart/UnicodeBlocks.h:75
+msgid "Currency Symbols"
+msgstr "Valyuta belgilari"
+
+#: viewpart/UnicodeBlocks.h:76
+msgid "Combining Diacritical Marks for Symbols"
+msgstr "Belgilar uçun birikuvçi diakritik belgilar"
+
+#: viewpart/UnicodeBlocks.h:77
+msgid "Letter-Like Symbols"
+msgstr "Harfga öxşaş belgilar"
+
+#: viewpart/UnicodeBlocks.h:78
+msgid "Number Forms"
+msgstr "Son şakllari"
+
+#: viewpart/UnicodeBlocks.h:79
+msgid "Arrows"
+msgstr "Öqlar"
+
+#: viewpart/UnicodeBlocks.h:80
+msgid "Mathematical Operators"
+msgstr "Matematik operatorlar"
+
+#: viewpart/UnicodeBlocks.h:81
+msgid "Miscellaneous Technical"
+msgstr "Turli texnik belgilar"
+
+#: viewpart/UnicodeBlocks.h:82
+msgid "Control Pictures"
+msgstr "Boşqaruv tasvirlari"
+
+#: viewpart/UnicodeBlocks.h:83
+msgid "Optical Character Recognition"
+msgstr "Belgilarni optik taniş (OCR)"
+
+#: viewpart/UnicodeBlocks.h:84
+msgid "Enclosed Alphanumerics"
+msgstr "Qobiqqa olingan harf va raqamlar"
+
+#: viewpart/UnicodeBlocks.h:85
+msgid "Box Drawing"
+msgstr "Ramka çiziş belgilari"
+
+#: viewpart/UnicodeBlocks.h:86
+msgid "Block Elements"
+msgstr "Blok elementlari"
+
+#: viewpart/UnicodeBlocks.h:87
+msgid "Geometric Shapes"
+msgstr "Geometrik şakllar"
+
+#: viewpart/UnicodeBlocks.h:88
+msgid "Miscellaneous Symbols"
+msgstr "Turli belgilar"
+
+#: viewpart/UnicodeBlocks.h:89
+msgid "Dingbats"
+msgstr "Bezak belgilari (Dingbats)"
+
+#: viewpart/UnicodeBlocks.h:90
+msgid "Miscellaneous Mathematical Symbols-A"
+msgstr "Turli matematik belgilar-A"
+
+#: viewpart/UnicodeBlocks.h:91
+msgid "Supplemental Arrows-A"
+msgstr "Qöşimça öqlar-A"
+
+#: viewpart/UnicodeBlocks.h:92
+msgid "Braille Patterns"
+msgstr "Brayl namunalari"
+
+#: viewpart/UnicodeBlocks.h:93
+msgid "Supplemental Arrows-B"
+msgstr "Qöşimça öqlar-B"
+
+#: viewpart/UnicodeBlocks.h:94
+msgid "Miscellaneous Mathematical Symbols-B"
+msgstr "Turli matematik belgilar-B"
+
+#: viewpart/UnicodeBlocks.h:95
+msgid "Supplemental Mathematical Operators"
+msgstr "Qöşimça matematik operatorlar"
+
+#: viewpart/UnicodeBlocks.h:96
+msgid "Miscellaneous Symbols and Arrows"
+msgstr "Turli belgilar va öqlar"
+
+#: viewpart/UnicodeBlocks.h:97 viewpart/UnicodeScripts.h:34
+msgid "Glagolitic"
+msgstr "Glagolitsa"
+
+#: viewpart/UnicodeBlocks.h:98
+msgid "Latin Extended-C"
+msgstr "Kengaytirilgan lotin-C"
+
+#: viewpart/UnicodeBlocks.h:99 viewpart/UnicodeScripts.h:26
+msgid "Coptic"
+msgstr "Kopt"
+
+#: viewpart/UnicodeBlocks.h:100
+msgid "Georgian Supplement"
+msgstr "Gruzin qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:101 viewpart/UnicodeScripts.h:78
+msgid "Tifinagh"
+msgstr "Tifinag"
+
+#: viewpart/UnicodeBlocks.h:102
+msgid "Ethiopic Extended"
+msgstr "Kengaytirilgan efiopiya"
+
+#: viewpart/UnicodeBlocks.h:103
+msgid "Supplemental Punctuation"
+msgstr "Qöşimça tiniş belgilari"
+
+#: viewpart/UnicodeBlocks.h:104
+msgid "CJK Radicals Supplement"
+msgstr "CJK iyeroglif kalitlari qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:105
+msgid "Kangxi Radicals"
+msgstr "Kansi luğati iyeroglif kalitlari"
+
+#: viewpart/UnicodeBlocks.h:106
+msgid "Ideographic Description Characters"
+msgstr "Iyerogliflarni tavsiflaş belgilari"
+
+#: viewpart/UnicodeBlocks.h:107
+msgid "CJK Symbols and Punctuation"
+msgstr "CJK belgilari va tiniş belgilari"
+
+#: viewpart/UnicodeBlocks.h:108 viewpart/UnicodeScripts.h:43
+msgid "Hiragana"
+msgstr "Xiragana"
+
+#: viewpart/UnicodeBlocks.h:109 viewpart/UnicodeScripts.h:46
+msgid "Katakana"
+msgstr "Katakana"
+
+#: viewpart/UnicodeBlocks.h:110 viewpart/UnicodeScripts.h:19
+msgid "Bopomofo"
+msgstr "Bopomofo"
+
+#: viewpart/UnicodeBlocks.h:111
+msgid "Hangul Compatibility Jamo"
+msgstr "Hangil moslaşuvçan Çamo"
+
+#: viewpart/UnicodeBlocks.h:112
+msgid "Kanbun"
+msgstr "Kanbun"
+
+#: viewpart/UnicodeBlocks.h:113
+msgid "Bopomofo Extended"
+msgstr "Kengaytirilgan Bopomofo"
+
+#: viewpart/UnicodeBlocks.h:114
+msgid "CJK Strokes"
+msgstr "CJK çiziqlari"
+
+#: viewpart/UnicodeBlocks.h:115
+msgid "Katakana Phonetic Extensions"
+msgstr "Katakana fonetik kengaytmalari"
+
+#: viewpart/UnicodeBlocks.h:116
+msgid "Enclosed CJK Letters and Months"
+msgstr "Qobiqqa olingan CJK harflari va oylari"
+
+#: viewpart/UnicodeBlocks.h:117
+msgid "CJK Compatibility"
+msgstr "CJK mosligi"
+
+#: viewpart/UnicodeBlocks.h:118
+msgid "CJK Unified Ideographs Extension A"
+msgstr "Unifikatsiyalangan CJK iyerogliflari (A kengaytmasi)"
+
+#: viewpart/UnicodeBlocks.h:119
+msgid "Yijing Hexagram Symbols"
+msgstr "I-szin geksagramma belgilari"
+
+#: viewpart/UnicodeBlocks.h:120
+msgid "CJK Unified Ideographs"
+msgstr "Unifikatsiyalangan CJK iyerogliflari"
+
+#: viewpart/UnicodeBlocks.h:121
+msgid "Yi Syllables"
+msgstr "I yozuvi böğinlari"
+
+#: viewpart/UnicodeBlocks.h:122
+msgid "Yi Radicals"
+msgstr "I yozuvi kalitlari"
+
+#: viewpart/UnicodeBlocks.h:123
+msgid "Modifier Tone Letters"
+msgstr "Ohangni özgartiruvçi harflar"
+
+#: viewpart/UnicodeBlocks.h:124
+msgid "Latin Extended-D"
+msgstr "Kengaytirilgan lotin-D"
+
+#: viewpart/UnicodeBlocks.h:125 viewpart/UnicodeScripts.h:68
+msgid "Syloti Nagri"
+msgstr "Siloti Nagri"
+
+#: viewpart/UnicodeBlocks.h:126
+msgid "Phags-pa"
+msgstr "Pagba-lama kvadrat yozuvi"
+
+#: viewpart/UnicodeBlocks.h:127
+msgid "Hangul Syllables"
+msgstr "Hangil böğinlari"
+
+#: viewpart/UnicodeBlocks.h:128
+msgid "High Surrogates"
+msgstr "Yuqori surrogatlar"
+
+#: viewpart/UnicodeBlocks.h:129
+msgid "High Private Use Surrogates"
+msgstr "Şaxsiy foydalaniş uçun yuqori surrogatlar"
+
+#: viewpart/UnicodeBlocks.h:130
+msgid "Low Surrogates"
+msgstr "Quyi surrogatlar"
+
+#: viewpart/UnicodeBlocks.h:131
+msgid "Private Use Area"
+msgstr "Şaxsiy foydalaniş sohasi"
+
+#: viewpart/UnicodeBlocks.h:132
+msgid "CJK Compatibility Ideographs"
+msgstr "CJK moslaşuvçan iyerogliflari"
+
+#: viewpart/UnicodeBlocks.h:133
+msgid "Alphabetic Presentation Forms"
+msgstr "Alifbo taqdimot şakllari"
+
+#: viewpart/UnicodeBlocks.h:134
+msgid "Arabic Presentation Forms-A"
+msgstr "Arab taqdimot şakllari-A"
+
+#: viewpart/UnicodeBlocks.h:135
+msgid "Variation Selectors"
+msgstr "Variant tanlagiçlari"
+
+#: viewpart/UnicodeBlocks.h:136
+msgid "Vertical Forms"
+msgstr "Vertikal şakllar"
+
+#: viewpart/UnicodeBlocks.h:137
+msgid "Combining Half Marks"
+msgstr "Birikuvçi yarim belgilar"
+
+#: viewpart/UnicodeBlocks.h:138
+msgid "CJK Compatibility Forms"
+msgstr "CJK moslaşuvçan şakllari"
+
+#: viewpart/UnicodeBlocks.h:139
+msgid "Small Form Variants"
+msgstr "Kiçik şakl variantlari"
+
+#: viewpart/UnicodeBlocks.h:140
+msgid "Arabic Presentation Forms-B"
+msgstr "Arab taqdimot şakllari-B"
+
+#: viewpart/UnicodeBlocks.h:141
+msgid "Half-Width and Full-Width Forms"
+msgstr "Yarim kenglikdagi va töliq kenglikdagi şakllar"
+
+#: viewpart/UnicodeBlocks.h:142
+msgid "Specials"
+msgstr "Maxsus belgilar"
+
+#: viewpart/UnicodeBlocks.h:143
+msgid "Linear B Syllabary"
+msgstr "Çiziqli B böğin yozuvi"
+
+#: viewpart/UnicodeBlocks.h:144
+msgid "Linear B Ideograms"
+msgstr "Çiziqli B ideogrammalari"
+
+#: viewpart/UnicodeBlocks.h:145
+msgid "Aegean Numbers"
+msgstr "Egey raqamlari"
+
+#: viewpart/UnicodeBlocks.h:146
+msgid "Ancient Greek Numbers"
+msgstr "Qadimgi yunon raqamlari"
+
+#: viewpart/UnicodeBlocks.h:147 viewpart/UnicodeScripts.h:59
+msgid "Old Italic"
+msgstr "Qadimgi italik yozuvlar"
+
+#: viewpart/UnicodeBlocks.h:148 viewpart/UnicodeScripts.h:35
+msgid "Gothic"
+msgstr "Gotik"
+
+#: viewpart/UnicodeBlocks.h:149 viewpart/UnicodeScripts.h:79
+msgid "Ugaritic"
+msgstr "Ugarit"
+
+#: viewpart/UnicodeBlocks.h:150 viewpart/UnicodeScripts.h:60
+msgid "Old Persian"
+msgstr "Qadimgi fors mixxati"
+
+#: viewpart/UnicodeBlocks.h:151 viewpart/UnicodeScripts.h:30
+msgid "Deseret"
+msgstr "Dezeret"
+
+#: viewpart/UnicodeBlocks.h:152 viewpart/UnicodeScripts.h:66
+msgid "Shavian"
+msgstr "Bernard Şou alifbosi"
+
+#: viewpart/UnicodeBlocks.h:153 viewpart/UnicodeScripts.h:62
+msgid "Osmanya"
+msgstr "Usmoniya (Somali)"
+
+#: viewpart/UnicodeBlocks.h:154
+msgid "Cypriot Syllabary"
+msgstr "Kipr böğin yozuvi"
+
+#: viewpart/UnicodeBlocks.h:155 viewpart/UnicodeScripts.h:64
+msgid "Phoenician"
+msgstr "Finikiya"
+
+#: viewpart/UnicodeBlocks.h:156 viewpart/UnicodeScripts.h:47
+msgid "Kharoshthi"
+msgstr "Kxaroştxi"
+
+#: viewpart/UnicodeBlocks.h:157 viewpart/UnicodeScripts.h:27
+msgid "Cuneiform"
+msgstr "Mixxat"
+
+#: viewpart/UnicodeBlocks.h:158
+msgid "Cuneiform Numbers and Punctuation"
+msgstr "Mixxat raqamlari va tiniş belgilari"
+
+#: viewpart/UnicodeBlocks.h:159
+msgid "Byzantine Musical Symbols"
+msgstr "Vizantiya musiqa belgilari"
+
+#: viewpart/UnicodeBlocks.h:160
+msgid "Musical Symbols"
+msgstr "Musiqa belgilari"
+
+#: viewpart/UnicodeBlocks.h:161
+msgid "Ancient Greek Musical Notation"
+msgstr "Qadimgi yunon musiqa notalari"
+
+#: viewpart/UnicodeBlocks.h:162
+msgid "Tai Xuan Jing Symbols"
+msgstr "Tay Syuan Szin belgilari"
+
+#: viewpart/UnicodeBlocks.h:163
+msgid "Counting Rod Numerals"
+msgstr "Sanoq çöpçalaridagi raqamlar"
+
+#: viewpart/UnicodeBlocks.h:164
+msgid "Mathematical Alphanumeric Symbols"
+msgstr "Matematik harf-raqam belgilari"
+
+#: viewpart/UnicodeBlocks.h:165
+msgid "CJK Unified Ideographs Extension B"
+msgstr "Unifikatsiyalangan CJK iyerogliflari (B kengaytmasi)"
+
+#: viewpart/UnicodeBlocks.h:166
+msgid "CJK Compatibility Ideographs Supplement"
+msgstr "CJK moslaşuvçan iyerogliflari qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:167
+msgid "Tags"
+msgstr "Teglar"
+
+#: viewpart/UnicodeBlocks.h:168
+msgid "Variation Selectors Supplement"
+msgstr "Variant tanlagiçlari qöşimçasi"
+
+#: viewpart/UnicodeBlocks.h:169
+msgid "Supplementary Private Use Area-A"
+msgstr "Qöşimça şaxsiy foydalaniş sohasi-A"
+
+#: viewpart/UnicodeBlocks.h:170
+msgid "Supplementary Private Use Area-B"
+msgstr "Qöşimça şaxsiy foydalaniş sohasi-B"
+
+#: viewpart/UnicodeScripts.h:20
+msgid "Braille"
+msgstr "Brayl yozuvi"
+
+#: viewpart/UnicodeScripts.h:23
+msgid "Canadian Aboriginal"
+msgstr "Kanada aborigenlari yozuvi"
+
+#: viewpart/UnicodeScripts.h:25
+msgid "Common"
+msgstr "Umumiy yozuv"
+
+#: viewpart/UnicodeScripts.h:28
+msgid "Cypriot"
+msgstr "Kipr yozuvi"
+
+#: viewpart/UnicodeScripts.h:36
+msgid "Greek"
+msgstr "Yunon yozuvi"
+
+#: viewpart/UnicodeScripts.h:39
+msgid "Han"
+msgstr "Xan yozuvi"
+
+#: viewpart/UnicodeScripts.h:40
+msgid "Hangul"
+msgstr "Hangil yozuvi"
+
+#: viewpart/UnicodeScripts.h:44
+msgid "Inherited"
+msgstr "Meros qolgan yozuv"
+
+#: viewpart/UnicodeScripts.h:50
+msgid "Latin"
+msgstr "Lotin yozuvi"
+
+#: viewpart/UnicodeScripts.h:52
+msgid "Linear B"
+msgstr "Çiziqli B yozuvi"
+
+#: viewpart/UnicodeScripts.h:57
+msgid "Nko"
+msgstr "Nko yozuvi"
+
+#: viewpart/UnicodeScripts.h:63
+msgid "Phags Pa"
+msgstr "Pagba-lama yozuvi"
+
+#: viewpart/UnicodeScripts.h:80
+msgid "Yi"
+msgstr "I yozuvi"

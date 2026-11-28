@@ -1,0 +1,497 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.CrowTranslate.metainfo\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-27 00:45+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.CrowTranslate.metainfo.xml:10
+msgid "Crow Translate"
+msgstr "Crow Translate"
+
+#. (itstool) path: component/summary
+#: org.kde.CrowTranslate.metainfo.xml:14
+msgid "Application that allows you to translate and speak text using Mozhi"
+msgstr "Mozhi yordamida matnni tarjima qiliş va ovozli öqiş imkonini beruvçi ilova"
+
+#. (itstool) path: description/p
+#: org.kde.CrowTranslate.metainfo.xml:18
+msgid "Application written in C++ / Qt that allows you to translate and speak text using Mozhi."
+msgstr "C++ / Qt da yozilgan bölib, Mozhi yordamida matnni tarjima qiliş va ovozli öqiş imkonini beruvçi ilova."
+
+#. (itstool) path: description/p
+#: org.kde.CrowTranslate.metainfo.xml:19
+msgid "Features:"
+msgstr "Xususiyatlari:"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:21
+msgid "Multiple translation engines provided by Mozhi (some instances can disable specific engines)*"
+msgstr "Mozhi tomonidan taqdim etiladigan bir neçta tarjima dvigatellari (baʼzi nusxalarda ayrim dvigatellar öçirilgan bölişi mumkin)*"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:22
+msgid "Translate and speak text from screen or selection"
+msgstr "Ekrandan yoki tanlangan qismdan matnni tarjima qiliş va ovozli öqiş"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:23
+msgid "Highly customizable shortcuts"
+msgstr "Keng moslanuvçan tezkor tugmalar"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:24
+msgid "Command-line interface with rich options"
+msgstr "Boy imkoniyatlarga ega buyruq satri interfeysi"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:25
+msgid "D-Bus API"
+msgstr "D-Bus API"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:26
+msgid "Available for Linux and Windows"
+msgstr "Linux va Windows uçun mavjud"
+
+#. (itstool) path: description/p
+#: org.kde.CrowTranslate.metainfo.xml:28
+msgid "*While Mozhi acts as a proxy to protect your privacy, the third-party services it uses may store and analyze the text you send."
+msgstr "*Mozhi maxfiyligingizni himoya qiliş uçun proksi vazifasini bajarsa-da, u foydalanadigan uçinçi tomon xizmatlari siz yuborgan matnni saqlaşi va tahlil qilişi mumkin."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.CrowTranslate.metainfo.xml:38
+msgid "Main window"
+msgstr "Asosiy oyna"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.CrowTranslate.metainfo.xml:42
+msgid "Settings"
+msgstr "Sozlamalar"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.CrowTranslate.metainfo.xml:46
+msgid "Main window on Plasma Mobile"
+msgstr "Plasma Mobile'dagi asosiy oyna"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.CrowTranslate.metainfo.xml:50
+msgid "Portrait main window on Plasma Mobile"
+msgstr "Plasma Mobile'dagi portret asosiy oyna"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.CrowTranslate.metainfo.xml:54
+msgid "Settings on Plasma Mobile"
+msgstr "Plasma Mobile'dagi sozlamalar"
+
+#. (itstool) path: description/p
+#: org.kde.CrowTranslate.metainfo.xml:61 org.kde.CrowTranslate.metainfo.xml:93
+#: org.kde.CrowTranslate.metainfo.xml:115
+#: org.kde.CrowTranslate.metainfo.xml:123
+#: org.kde.CrowTranslate.metainfo.xml:136
+#: org.kde.CrowTranslate.metainfo.xml:165
+#: org.kde.CrowTranslate.metainfo.xml:196
+#: org.kde.CrowTranslate.metainfo.xml:207
+#: org.kde.CrowTranslate.metainfo.xml:216
+#: org.kde.CrowTranslate.metainfo.xml:224
+#: org.kde.CrowTranslate.metainfo.xml:232
+#: org.kde.CrowTranslate.metainfo.xml:240
+#: org.kde.CrowTranslate.metainfo.xml:248
+#: org.kde.CrowTranslate.metainfo.xml:260
+#: org.kde.CrowTranslate.metainfo.xml:268
+#: org.kde.CrowTranslate.metainfo.xml:278
+#: org.kde.CrowTranslate.metainfo.xml:287
+#: org.kde.CrowTranslate.metainfo.xml:296
+#: org.kde.CrowTranslate.metainfo.xml:304
+#: org.kde.CrowTranslate.metainfo.xml:312
+#: org.kde.CrowTranslate.metainfo.xml:320
+#: org.kde.CrowTranslate.metainfo.xml:328
+#: org.kde.CrowTranslate.metainfo.xml:336
+#: org.kde.CrowTranslate.metainfo.xml:345
+#: org.kde.CrowTranslate.metainfo.xml:354
+#: org.kde.CrowTranslate.metainfo.xml:364
+#: org.kde.CrowTranslate.metainfo.xml:372
+msgid "Changelog:"
+msgstr "Özgartirişlar tarixi:"
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:63
+msgid "Translate through any OpenAI-compatible endpoint with the new LocalAI backend."
+msgstr "Yangi LocalAI backendi bilan istalgan OpenAI-mos nuqta orqali tarjima qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:64
+msgid "Recognize text in images with a vision model, as an alternative OCR engine to Tesseract."
+msgstr "Tesseract'ga muqobil OCR dvigateli sifatida köriş modeli yordamida rasmlardagi matnni taniş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:65
+msgid "Open, drop or paste an image to recognize text from it."
+msgstr "Matnni taniş uçun rasmni oçing, sudrab taşlang yoki joylang."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:66
+msgid "Show what is currently running, and what failed, in a status strip."
+msgstr "Holat satrida hozirda nima işlayotganini va nima muvaffaqiyatsiz tugaganini körsatiş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:67
+msgid "Use an API key with LibreTranslate, either through Mozhi or directly."
+msgstr "LibreTranslate bilan Mozhi orqali yoki töğridan-töğri API kalitidan foydalaniş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:68
+msgid "Report a bug from the tray menu."
+msgstr "Tizim patnisi menyusidan xatolik haqida xabar beriş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:69
+msgid "Fix the capture area on Windows with multiple monitors at different scaling."
+msgstr "Turli masştabdagi bir neçta monitorli Windows tizimlarida suratga oliş maydoni tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:70
+msgid "Fix the missing application icon on Windows and macOS."
+msgstr "Windows va macOS'da yöqolgan ilova belgicasi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:71
+msgid "Fix starting up again after an unclean shutdown."
+msgstr "Notöğri öçirilgandan söng qayta işga tuşiş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:72
+msgid "Fix the translate selection shortcut on Wayland."
+msgstr "Wayland'da tanlangan matnni tarjima qiliş tezkor tugmasi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:73
+msgid "Name icon-only buttons for screen readers, and make error messages translatable."
+msgstr "Ekran öquvçilari uçun faqat belgicadan iborat tugmalarga nom berildi va xatolik xabarlari tarjima qilinadigan qilindi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:95
+msgid "Work around broken text-to-speech on Windows with Qt 6.9.x by building the Windows binaries against Qt 6.8.3."
+msgstr "Windows binar fayllarini Qt 6.8.3 bilan yiğiş orqali Windows'da Qt 6.9.x bilan işlamay qolgan matnni ovozli öqiş muammosi çetlab ötildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:117
+msgid "Fix Windows packaging: some libraries were installed next to the libraries instead of next to the program."
+msgstr "Windows paketlaşi tuzatildi: baʼzi kutubxonalar dastur yoniga emas, kutubxonalar yoniga örnatilgan edi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:125
+msgid "Port to Qt 6."
+msgstr "Qt 6 ga ötkazildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:126
+msgid "Rework translation and text-to-speech into interchangeable providers."
+msgstr "Tarjima va matnni ovozli öqiş almaştiriladigan provayderlar sifatida qayta işlandi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:127
+msgid "Speak text with the system voice through Qt TextToSpeech."
+msgstr "Qt TextToSpeech orqali matnni tizim ovozi bilan öqiş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:128
+msgid "Speak text offline with Piper neural text-to-speech."
+msgstr "Piper neyron matnni ovozli öqiş dvigateli bilan matnni oflayn öqiş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:129
+msgid "Support custom languages beyond the standard locales."
+msgstr "Standart mahalliy sozlamalardan taşqari maxsus tillarni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:130
+msgid "Invert images before recognition to read light text on a dark background."
+msgstr "Qoronği fondagi yoruğ matnni öqiş uçun tanişdan oldin rasmlarni inversiya qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:138
+msgid "Automate fastest Mozhi instance selection."
+msgstr "Eng tez Mozhi nusxasini tanlaşni avtomatlaştiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:139
+msgid "Automatically assign the fastest instance on the first startup instead of selecting it randomly."
+msgstr "Birinçi marta işga tuşganda tasodifiy tanlaş örniga eng tez nusxani avtomatik belgilaş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:140
+msgid "CLI: By default, use the instance from settings."
+msgstr "CLI: Sukut böyça sozlamalardagi nusxadan foydalaniladi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:141
+msgid "CLI: Verify language codes."
+msgstr "CLI: Til kodlarini tekşiriş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:142
+msgid "CLI: Do not print empty translations on error."
+msgstr "CLI: Xatolik yuz berganda böş tarjimalarni çop etmaslik."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:143
+msgid "CLI: The --help command returns exit code 1."
+msgstr "CLI: --help buyruği 1 çiqiş kodini qaytaradi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:144
+msgid "Fix language codes for Persian and Chinese Simplified."
+msgstr "Fors va soddalaştirilgan xitoy tillari uçun til kodlari tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:145
+msgid "Fix loading of Qt translations."
+msgstr "Qt tarjimalarini yuklaş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:167
+msgid "Migrate from direct API calls to Mozhi. If you experience slow translation speeds, try selecting a closer instance in the settings."
+msgstr "Töğridan-töğri API sörovlaridan Mozhi'ga ötildi. Agar tarjima tezligi sekin bölsa, sozlamalarda yaqinroq nusxani tanlab köring."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:168
+msgid "Change short option for --speak-translation to -r."
+msgstr "--speak-translation uçun qisqa parametr -r ga özgartirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:169
+msgid "Change short option for --speak-source to -o."
+msgstr "--speak-source uçun qisqa parametr -o ga özgartirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:170
+msgid "Remove flags from languages."
+msgstr "Tillardan bayroqlar olib taşlandi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:171
+msgid "Fix autotranslate checkbox overlap."
+msgstr "Avtotarjima belgilaş katakçasining ustma-ust tuşişi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:172
+msgid "Change application ID to org.kde.CrowTranslate."
+msgstr "Ilova IDsi org.kde.CrowTranslate ga özgartirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:173
+msgid "Disable \"Start minimized\" by default."
+msgstr "Sukut böyça \"Yiğilgan holda işga tuşiriş\" öçirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:174
+msgid "Use icons that are compatible with Adwaita."
+msgstr "Adwaita bilan mos keladigan belgicalardan foydalaniş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:175
+msgid "Use Breeze icons as fallback."
+msgstr "Zaxira sifatida Breeze belgicalaridan foydalaniş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:176
+msgid "Remove updater functionality for Windows."
+msgstr "Windows uçun yangilaş funksiyasi olib taşlandi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:198
+msgid "Enable new LibreTranslate langs."
+msgstr "Yangi LibreTranslate tillari yoqildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:199
+msgid "Require Qt5X11Extras on Linux."
+msgstr "Linux'da Qt5X11Extras talab qilinadi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:200
+msgid "Add and remove old, non-existed, broken Libre and Lingva instances."
+msgstr "Eski, mavjud bölmagan, işlamaydigan Libre va Lingva nusxalari qöşildi va olib taşlandi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:201
+msgid "Improve accessibility for screen readers."
+msgstr "Ekran öquvçilari uçun qulaylik yaxşilandirildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:209
+msgid "Remove spaces in settings paths. Everywhere instead of \"Crow Translate\" now \"crow-translate\"."
+msgstr "Sozlamalar yöllaridagi böşliqlar olib taşlandi. Hamma joyda \"Crow Translate\" örniga endi \"crow-translate\" işlatiladi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:210
+msgid "Use lingva.garudalinux.org by default for Lingva engine."
+msgstr "Lingva dvigateli uçun sukut böyça lingva.garudalinux.org işlatiladi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:218
+msgid "Fix selection translation on Windows."
+msgstr "Windows'da tanlangan matnni tarjima qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:226
+msgid "Fix selection translation regression."
+msgstr "Tanlangan matnni tarjima qilişdagi regressiya tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:234
+msgid "Fix selection translation on Wayland."
+msgstr "Wayland'da tanlangan matnni tarjima qiliş tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:242
+msgid "Fix settings in portable mode."
+msgstr "Portativ rejimdagi sozlamalar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:250
+msgid "Fix screen capture DPI."
+msgstr "Ekranni suratga oliş DPI'si tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:251
+msgid "Do not apply smoothing to the magnifier's image."
+msgstr "Lupa rasmiga silliqlaşni qöllamaslik."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:252
+msgid "Read settings from application directory when building in portable mode."
+msgstr "Portativ rejimda yiğilganda sozlamalarni ilova jildidan öqiş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:253
+msgid "Add missing Basque localization."
+msgstr "Yetişmayotgan bask tiliga mahalliylaştiriş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:254
+msgid "Use correct flags for Cantonese, Chinese (Traditional), and Uighur."
+msgstr "Kanton, xitoy (anʼanaviy) va uyğur tillari uçun töğri bayroqlar işlatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:262
+msgid "Fix Yandex translation due to API changes."
+msgstr "API özgartirişlari tufayli Yandex tarjimasi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:270
+msgid "Added OCR actions to desktop file."
+msgstr "Desktop fayliga OCR amallari qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:271
+msgid "Autoselect source text when showing main window."
+msgstr "Asosiy oynani körsatganda manba matnini avtomatik tanlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:272
+msgid "Fixed an issue where the TTS engine would sometimes pronounce the space as \"percent twenty\"."
+msgstr "TTS dvigateli baʼzida böşliqni \"percent twenty\" deb talaffuz qiladigan muammo tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:280
+msgid "Add examples support for Lingva."
+msgstr "Lingva uçun misollarni qöllab-quvvatlaş qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:281
+msgid "Parse all examples for Google."
+msgstr "Google uçun barça misollarni tahlil qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:289
+msgid "Add transliterations and type of speeches for Lingva."
+msgstr "Lingva uçun transliteratsiya va söz turkumlari qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:290
+msgid "Fix Bing translation."
+msgstr "Bing tarjimasi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:298
+msgid "Remove Network category from desktop file."
+msgstr "Desktop faylidan Tarmoq toifasi olib taşlandi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:306
+msgid "Add an option to select regional voice for Google."
+msgstr "Google uçun mintaqaviy ovozni tanlaş parametri qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:314
+msgid "Use the correct approach to remove invalid symbols from translations."
+msgstr "Tarjimalardan notöğri belgilarni olib taşlaş uçun töğri yondaşuvdan foydalaniş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:322
+msgid "Fix regression in translation formatting."
+msgstr "Tarjimani formatlaşdagi regressiya tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:330
+msgid "Fix popup window not displaying text if text contains UTF-8 special characters."
+msgstr "Agar matnda UTF-8 maxsus belgilari bölsa, qalqib çiquvçi oyna matnni körsatmasligi tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:338
+msgid "Add missing Basque and Finnish localizations."
+msgstr "Yetişmayotgan bask va fin tillariga mahalliylaştirişlar qöşildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:339
+msgid "Respect URL settings in CLI."
+msgstr "CLI'da URL sozlamalariga rioya qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:347
+msgid "Bundle application icons only for Windows."
+msgstr "Ilova belgicalarini faqat Windows uçun töplamga qöşiş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:348
+msgid "Make XDG dialogs modal on Wayland."
+msgstr "Wayland'da XDG muloqot oynalarini modal qiliş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:356
+msgid "Autostart support via xdg-desktop-portal."
+msgstr "xdg-desktop-portal orqali avtomatik işga tuşişni qöllab-quvvatlaş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:357
+msgid "Close settings window after all settings applied."
+msgstr "Barça sozlamalar qöllanilgandan söng sozlamalar oynasini yopiş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:358
+msgid "Retrieve parent window ID for XDG desktop portal dialogs."
+msgstr "XDG desktop portal muloqot oynalari uçun asosiy oyna IDsini oliş."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:366
+msgid "Fix icons fallback on GNOME."
+msgstr "GNOME'da zaxira belgicalar tuzatildi."
+
+#. (itstool) path: ul/li
+#: org.kde.CrowTranslate.metainfo.xml:374
+msgid "Remove \"The application is already running\" dialog."
+msgstr "\"Ilova allaqaçon işlamoqda\" muloqot oynasi olib taşlandi."

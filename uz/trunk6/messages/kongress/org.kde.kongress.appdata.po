@@ -1,0 +1,177 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kongress.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-03 00:58+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kongress.appdata.xml:13
+msgid "Kongress"
+msgstr "Kongress"
+
+#. (itstool) path: component/summary
+#: org.kde.kongress.appdata.xml:14
+msgid "Conference companion"
+msgstr "Konferensiya hamrohi"
+
+#. (itstool) path: description/p
+#: org.kde.kongress.appdata.xml:16
+msgid "Kongress is a companion application for conferences made by KDE"
+msgstr "Kongress — KDE tomonidan konferensiyalar uçun yaratilgan hamroh ilova"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kongress.appdata.xml:20
+msgid "Kongress on Mobile"
+msgstr "Mobil qurilmada Kongress"
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kongress.appdata.xml:24
+msgid "Kongress on Desktop"
+msgstr "Iş stolida Kongress"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:88
+msgid "Proper version handling on Android"
+msgstr "Android da versiyani töğri qayta işlaş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:99
+msgid "Ensure that export message is always shown"
+msgstr "Eksport xabari har doim körsatilişini taʼminlaş"
+
+#. (itstool) path: description/p
+#: org.kde.kongress.appdata.xml:114
+msgid "Improvements and translations"
+msgstr "Yaxşilaşlar va tarjimalar"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:116
+msgid "Streamline Android build"
+msgstr "Android yiğişini soddalaştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:117
+msgid "Update translations"
+msgstr "Tarjimalarni yangilaş"
+
+#. (itstool) path: description/p
+#: org.kde.kongress.appdata.xml:124
+msgid "Kongress 21.05 release"
+msgstr "Kongress 21.05 relizi"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:126
+msgid "Add bugtracking url"
+msgstr "Xatolarni kuzatiş URL manzilini qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:127
+msgid "Simplify flatpak manifest"
+msgstr "Flatpak manifestini soddalaştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:128
+msgid "Streamline favorites view"
+msgstr "Sevimlilar körinişini soddalaştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:129
+msgid "Simplify conference selection"
+msgstr "Konferensiya tanlaşni soddalaştiriş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:130
+msgid "Add placeholder icon to the Favorites page"
+msgstr "Sevimlilar sahifasiga töldiruvçi belgiça qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:131
+msgid "Offer favorites export"
+msgstr "Sevimlilarni eksport qilişni taklif qiliş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:132
+msgid "Add generic name"
+msgstr "Umumiy nom qöşiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:133
+msgid "Remove cmake functions not needed"
+msgstr "Keraksiz cmake funksiyalarini olib taşlaş"
+
+#. (itstool) path: description/p
+#: org.kde.kongress.appdata.xml:139
+msgid "Kongress bugfix release"
+msgstr "Kongress xatolarni tuzatiş relizi"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:141
+msgid "Fix display of talk time on notifications"
+msgstr "Bildirişnomalarda maʼruza vaqti körsatilişini tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:142
+msgid "Prevent kongressac from crashing"
+msgstr "kongressac ning işdan çiqişini oldini oliş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:143
+msgid "Fix grouping of talks into conference days"
+msgstr "Maʼruzalarni konferensiya kunlariga guruhlaşni tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:144
+msgid "Fix alarm schedule times"
+msgstr "Budilnik jadvali vaqtlarini tuzatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:145
+msgid "Prevent duplicate conference entries from being displayed"
+msgstr "Takroriy konferensiya yozuvlari körsatilişini oldini oliş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:146
+msgid "Do not display generic, multi-day calendar events on the daily schedules"
+msgstr "Kunlik jadvallarda umumiy, köp kunlik taqvim tadbirlarini körsatmaslik"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:147
+msgid "Fix translation configurations"
+msgstr "Tarjima konfiguratsiyalarini tuzatiş"
+
+#. (itstool) path: description/p
+#: org.kde.kongress.appdata.xml:153
+msgid "Kongress first official release"
+msgstr "Kongress ning birinçi rasmiy relizi"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:155
+msgid "Display the schedule of a collection of conferences"
+msgstr "Konferensiyalar töplami jadvalini körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:156
+msgid "Show the schedule of the talks by conference day"
+msgstr "Konferensiya kunlari böyiça maʼruzalar jadvalini körsatiş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:157
+msgid "Manage a list of favorite talks"
+msgstr "Sevimli maʼruzalar röyxatini boşqariş"
+
+#. (itstool) path: ul/li
+#: org.kde.kongress.appdata.xml:158
+msgid "Notify the user before talk starts (only on KDE Plasma)"
+msgstr "Maʼruza boşlanişidan oldin foydalanuvçini xabardor qiliş (faqat KDE Plasma da)"

@@ -1,0 +1,67 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: plasma-thunderbolt._desktop_\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-11-05 01:05+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: src/kded/kded_bolt.notifyrc:3
+msgctxt "Name"
+msgid "Thunderbolt Device Monitor"
+msgstr "Thunderbolt qurilmalari monitori"
+
+#: src/kded/kded_bolt.notifyrc:54
+msgctxt "Comment"
+msgid "Thunderbolt Device Monitor"
+msgstr "Thunderbolt qurilmalari monitori"
+
+#: src/kded/kded_bolt.notifyrc:107
+msgctxt "Name"
+msgid "Warning"
+msgstr "Ogohlantiriş"
+
+#: src/kded/kded_bolt.notifyrc:158
+msgctxt "Comment"
+msgid "Used for warning notifications"
+msgstr "Ogohlantiruvçi bildirişnomalar uçun işlatiladi"
+
+#: src/kded/kded_bolt.notifyrc:211
+msgctxt "Name"
+msgid "Error"
+msgstr "Xato"
+
+#: src/kded/kded_bolt.notifyrc:263
+msgctxt "Comment"
+msgid "Used for error notifications"
+msgstr "Xatolik bildirişnomalari uçun işlatiladi"
+
+#: src/kded/kded_bolt.notifyrc:317
+msgctxt "Name"
+msgid "Unauthorized device is plugged in"
+msgstr "Ruxsat berilmagan qurilma ulandi"
+
+#: src/kded/kded_bolt.notifyrc:368
+msgctxt "Comment"
+msgid "An unauthorized Thunderbolt device has been plugged into the computer"
+msgstr "Kompyuterga ruxsat etilmagan Thunderbolt qurilmasi ulandi"
+
+#: src/kded/kded_bolt.notifyrc:422
+msgctxt "Name"
+msgid "Error during device authorization"
+msgstr "Qurilmani avtorizatsiya qilişda xatolik yuz berdi"
+
+#: src/kded/kded_bolt.notifyrc:472
+msgctxt "Comment"
+msgid "An error occurred while authorizing or blocking a Thunderbolt device"
+msgstr "Thunderbolt qurilmasiga ruxsat beriş yoki uni bloklaşda xatolik yuz berdi"

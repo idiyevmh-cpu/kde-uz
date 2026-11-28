@@ -1,0 +1,56 @@
+Source text - Tarjima text
+Failed to create decoder - Dekoderni yaratib bölmadi
+Stream error - Oqim xatoligi
+Failed to initialize media input - Media kirişini işga tuşirib bölmadi
+Failed to open media container - Media konteynerini oçib bölmadi
+No supported audio stream found - Qöllab-quvvatlanadigan audio oqim topilmadi
+Audio codec setup failed - Audio kodekni sozlaş amalga oşmadi
+Audio resampler setup failed - Audio resamplerʼni sozlaş amalga oşmadi
+Failed to allocate decoder resources - Dekoder resurslarini ajratib bölmadi
+Decoder not initialized - Dekoder işga tuşirilmagan
+Resampler reinitialization failed after seek - Ötkazişdan söng resamplerʼni qayta işga tuşiriş amalga oşmadi
+Read error after %1 attempts: %2 - %1 urinişdan söng öqiş xatoligi: %2
+Failed to open the audio output device. - Audio çiqiş qurilmasini oçib bölmadi.
+Fatal error while decoding media - Mediani dekodlaşda jiddiy xatolik
+Error while decoding media - Mediani dekodlaşda xatolik
+Failed to open media source - Media manbasini oçib bölmadi
+Network error - Tarmoq xatoligi
+Could not find any audio sink plugins. - Heç qanday audio çiqiş plaginlari topilmadi.
+PipeWire: failed to create thread loop - PipeWire: oqim siklini yaratib bölmadi
+PipeWire: failed to create stream - PipeWire: oqimni yaratib bölmadi
+PipeWire: failed to build audio format - PipeWire: audio formatini tuzib bölmadi
+PipeWire: failed to connect stream - PipeWire: oqimni ulab bölmadi
+PipeWire: failed to start thread loop - PipeWire: oqim siklini işga tuşirib bölmadi
+PulseAudio: failed to create mainloop - PulseAudio: asosiy siklni yaratib bölmadi
+PulseAudio: failed to start mainloop - PulseAudio: asosiy siklni işga tuşirib bölmadi
+PulseAudio: failed to get mainloop API - PulseAudio: asosiy sikl APIʼsini olib bölmadi
+PulseAudio: failed to create context - PulseAudio: kontekstni yaratib bölmadi
+PulseAudio: failed to connect context - PulseAudio: kontekstni ulab bölmadi
+PulseAudio: context not ready - PulseAudio: kontekst tayyor emas
+PulseAudio: failed to init channel map - PulseAudio: kanal xaritasini işga tuşirib bölmadi
+PulseAudio: failed to create stream proplist - PulseAudio: oqim xususiyatlari röyxatini yaratib bölmadi
+PulseAudio: failed to create stream - PulseAudio: oqimni yaratib bölmadi
+PulseAudio: failed to connect stream - PulseAudio: oqimni ulab bölmadi
+PulseAudio: stream not ready - PulseAudio: oqim tayyor emas
+The CD has no tracks. - CD da treklar yöq.
+The disc is not an Audio CD. - Bu disk Audio CD emas.
+Could not open the CD device. Check that a disc is present. - CD qurilmasini oçib bölmadi. Disk borligini tekşiring.
+The audiocd:/ URL does not name a track to play. - audiocd:/ URL manzili ijro etiladigan trekni körsatmaydi.
+Track not found on the CD: %1 - CD da trek topilmadi: %1
+CD track %1 is not an audio track. - %1 CD treki audio trek emas.
+Could not determine the length of CD track %1. - %1 CD trekining uzunligini aniqlab bölmadi.
+The CD is no longer available. - CD endi mavjud emas.
+Attempted to read past the end of the CD track. - CD treki oxiridan taşqarini öqişga urinildi.
+Error reading the CD. The disc may have been ejected. - CD ni öqişda xatolik. Disk çiqarib yuborilgan bölişi mumkin.
+This build of Dragon Media Backend was made without CD support. - Dragon Media Backendʼning uşbu yiğilmasi CD qöllab-quvvatlovişisiz tayyorlangan.
+Malformed response - Buzilgan javob
+Stream stopped sending data - Oqim maʼlumot yuborişni töxtatdi
+Invalid stream URL: %1 - Notöğri oqim URL manzili: %1
+Connection closed - Ulaniş yopildi
+Server responded with status %1 - Server %1 holat kodi bilan javob berdi
+Proxy requires authentication - Proksi autentifikatsiyani talab qiladi
+Server returned unexpected byte range - Server kutilmagan baytlar diapazonini qaytardi
+Server ignored requested byte range - Server söralgan baytlar diapazonini eʼtiborsiz qoldirdi
+Unusable redirect address - Yaroqsiz qayta yönaltiriş manzili
+Too many redirects - Juda köp qayta yönaltirişlar
+Network error: %1 - Tarmoq xatoligi: %1

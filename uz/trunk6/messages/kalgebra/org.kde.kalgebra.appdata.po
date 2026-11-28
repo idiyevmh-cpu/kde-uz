@@ -1,0 +1,37 @@
+# Uzbek (New Latin) translation for KDE.
+# Copyright (C) 2026 KDE Community
+# This file is distributed under the same license as the package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: org.kde.kalgebra.appdata\n"
+"Report-Msgid-Bugs-To: https://bugs.kde.org\n"
+"POT-Creation-Date: 2026-08-16 00:39+0000\n"
+"PO-Revision-Date: 2026-11-20 15:46+0500\n"
+"Last-Translator: Mirzobek Idiyev <info@idiyev.uz>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
+"Language: uz\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#. (itstool) path: component/name
+#: org.kde.kalgebra.appdata.xml:9
+msgid "KAlgebra"
+msgstr "KAlgebra"
+
+#. (itstool) path: component/summary
+#: org.kde.kalgebra.appdata.xml:10
+msgid "Graph Calculator"
+msgstr "Grafik kalkulyator"
+
+#. (itstool) path: description/p
+#: org.kde.kalgebra.appdata.xml:12
+msgid "KAlgebra is an application that can replace your graphing calculator. It has numerical, logical, symbolic, and analysis features that let you calculate mathematical expressions on the console and graphically plot the results in 2D or 3D. KAlgebra is rooted in the Mathematical Markup Language (MathML); however, one does not need to know MathML to use KAlgebra."
+msgstr "KAlgebra — grafik kalkulyatoringiz örnini bosa oladigan ilova. U konsolda matematik ifodalarni hisoblaş va natijalarni 2D yoki 3D körinişda grafik tarzda çiziş imkonini beruvçi sonli, mantiqiy, ramziy va tahliliy imkoniyatlarga ega. KAlgebra Mathematical Markup Language (MathML) ga asoslangan; biroq KAlgebra dan foydalaniş uçun MathML ni biliş şart emas."
+
+#. (itstool) path: screenshot/caption
+#: org.kde.kalgebra.appdata.xml:23
+msgid "2D plot in KAlgebra"
+msgstr "KAlgebra da 2D grafik"
